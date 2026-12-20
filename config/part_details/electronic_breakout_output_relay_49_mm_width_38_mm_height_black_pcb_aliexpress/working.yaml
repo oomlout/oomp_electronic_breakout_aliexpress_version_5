@@ -4,4 +4,61 @@ taxonomy_3: output
 taxonomy_4: relay
 taxonomy_5: 49_mm_width_38_mm_height_black_pcb
 taxonomy_14: aliexpress
-webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html
+webpage_aliexpress: 'https://www.aliexpress.com/item/1005002867727977.html'
+title: Two-channel relay module · black PCB
+part_number_aliexpress: '1005002867727977'
+variant: '2 Way, 12V selected on listing; one board. The listing also offers other channel counts and voltages.'
+identity_evidence: >-
+  Exact item opened in the in-app browser on 2026-12-20. EARU AUTO Store
+  shows a black two-relay board for the selected 2 Way option and 12V selected.
+  The listing serves several different channel counts and voltage variants.
+sources:
+  listing: 'https://www.aliexpress.com/item/1005002867727977.html'
+listing_review:
+  checked: '2026-12-20'
+  item: '1005002867727977'
+  store: EARU AUTO Store
+  selected_variant: '2 Way, 12V'
+  unit_of_record: one board
+  source: Exact item viewed in the in-app browser; seller gallery, expanded description and specifications. AI overview and reviews excluded.
+  observations:
+    - 'Gallery overview shows multiple channel counts. Individual gallery views include one-, four- and eight-relay boards; do not transfer their features to this board without corroboration.'
+    - 'Two-way diagram: black board, two blue relays, six screw positions, four apparent corner mounting holes and a separate control header and jumper. Dimension arrows say 51 mm by 39 mm. Diagram labels GND as supply negative, relay control port, and positive supply.'
+    - 'Two-way option image: angled component face with six output screw positions, two relays, control header, jumper and four apparent corner holes. It also labels the outline 51 mm by 39 mm.'
+    - 'A gallery product-character image describes a different one-relay board; it is not a pinout for the two-way option. No clear reverse face of the selected board was observed.'
+    - 'Expanded description claims four 3.1 mm fixing holes, SPDT relays, optocoupler isolation and low-level activation; it names VCC, GND, JD_VCC and IN1–IN2. These seller claims require verification on the actual variant.'
+    - 'Expanded specifications list DC electromagnetic relay, 12 V and also 5 V / 12 V / 24 V, with model 1 2 4 6 8 Way. The selected option is 12 V.'
+  conflicts:
+    - 'The taxonomy says 49 × 38 mm; both two-way seller images label 51 × 39 mm. Preserve the ID and measure a physical board.'
+    - 'Gallery diagrams depict different relay markings and channel variants; the pictured relay voltage is not proof of the delivered 12 V variant.'
+    - 'Seller load and supply-current claims are unverified; no operating limits are established.'
+shape: breakout_board
+breakout_pcb_width: 51
+breakout_pcb_height: 39
+hole_diameter_mm: 3.1
+coordinate_system: Component side with output screw terminal edge at the top. No hole centres are assigned; a reverse image and physical measurements are needed.
+geometry_evidence: >-
+  Seller two-way images label 51 × 39 mm and the expanded description claims
+  four 3.1 mm fixing holes. These are listing claims, not measurements. The
+  taxonomy says 49 × 38 mm. Perspective views do not establish reliable hole
+  centres, PCB thickness or corner radius. Confirm outline, holes and reverse
+  side on a sample before manufacturing.
+electronics:
+  function: Seller describes a two-channel optocoupled relay output module.
+  placement_assumption: No interface or copper layout has been generated from the photographs.
+  matching_notes: The photos show a six-position screw output and a separate control header and jumper. Connector pitch and packages are unverified, so no catalogue part is matched.
+  unknowns: Verify relay coil marking, control-header order, screw-terminal order, jumper function, isolation, electrical limits, component markings and reverse-side connections.
+components:
+  - {item: Relay, quantity: 2, marking: 'Blue cases; delivered 12 V marking unverified', status: unmatched}
+  - {item: Output screw terminal positions, quantity: 6, marking: 'Blue; pitch and arrangement unverified', status: unmatched}
+  - {item: Control header, quantity: 1, marking: 'Pin count and order unverified', status: unmatched}
+  - {item: Jumper, quantity: 1, marking: 'Function unverified', status: unmatched}
+  - {item: Optocouplers and driver circuitry, marking: 'Seller describes optocoupler isolation; markings and counts unverified', status: unmatched}
+board_revision: null
+measurements: null
+component_review: null
+connections: null
+continuity_review: null
+pinout_review: null
+schematic_review: null
+verification: null
