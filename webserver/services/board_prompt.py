@@ -1,0 +1,96 @@
+"""Build a research request from the same saved values and file checks as the board page."""
+import yaml
+
+
+# Only include descriptive fields. New workflow steps are out of scope by default.
+DETAILS = {
+    "title": "Concise display name including the variant.",
+    "manufacturer": "Documented maker or brand. Distinguish the seller from the maker.",
+    "variant": "Visible distinguishing features, connector type, IC markings and board colour.",
+    "part_number_aliexpress": "Exact listing ID as a quoted string.",
+    "webpage_aliexpress": "Direct HTTPS listing URL for this variant.",
+    "identity_evidence": "Explain how the listing, markings and layout identify the same variant.",
+    "sources": "YAML mapping of short source names to direct URLs.",
+    "board_revision": "Exact PCB revision marking or documented revision identifier.",
+    "breakout_pcb_width": "Bare PCB width in mm, excluding connector overhang.",
+    "breakout_pcb_height": "Bare PCB height in mm in the stated orientation.",
+    "thickness_mm": "Bare PCB thickness in mm.",
+    "corner_radius_mm": "Corner radius in mm. Use zero only for confirmed square corners.",
+    "hole_diameter_mm": "Finished mounting hole diameter in mm, distinct from screw size.",
+    "mounting_holes": "List of [x, y] centre pairs in mm relative to board centre, +X right, +Y up. Use [] only if confirmed hole-free.",
+    "coordinate_system": "Top-view orientation, origin, units and axis directions.",
+    "geometry_evidence": "Source and confidence for outline, hole pattern and dimensions.",
+    "material": "Documented PCB substrate and finish.",
+    "tolerance_mm": "Published dimensional tolerance in mm as a number.",
+    "clearances_mm": "Documented overhangs, maximum heights and underside clearance in mm as text.",
+    "measurements": "YAML mapping of actual sample measurements with method and units. Requires supplied measurements.",
+    "electronics": "YAML mapping of documented ICs, supply, logic levels, clocks, functions and interfaces.",
+    "interface": "YAML mapping of header orientation, pitch_mm, row_spacing_mm and ordered pin names by connector. Use a header_id only if confirmed in OOMP.",
+    "components": "List of mappings with item, quantity, marking, status and confirmed OOMP ID (oomp) where known.",
+    "component_review": "Describe unmatched components and possible identifications with evidence. Leave physical verification open.",
+    "pinout_review": "Compare documented pin names and orientation. Report discrepancies without claiming physical verification.",
+}
+
+EVIDENCE = {"Top photograph", "Bottom photograph", "Side photograph", "Measurement notes", "Component list"}
+
+
+def research_prompt(part_id, board, groups, files):
+    known = {}
+    requests = []
+    for rows in groups.values():
+        for key, _, _, filled, _ in rows:
+            if key not in DETAILS:
+                continue
+            if not filled:
+                requests.append(f"- {key} — {DETAILS[key]}")
+            elif key == "sources" and isinstance(board[key], dict):
+                known[key] = {k: v for k, v in board[key].items()
+                              if isinstance(v, str) and v.startswith(("http://", "https://"))
+                              and "schematic" not in str(k).lower()}
+            else:
+                known[key] = board[key]
+
+    # An inventory can be present while individual packages or markings are still open.
+    open_items = []
+    for row in known.get("components") or []:
+        if not isinstance(row, dict):
+            continue
+        status = str(row.get("status", ""))
+        if not row.get("oomp") or any(token in status.lower() for token in
+                                      ("unknown", "unverified", "candidate", "needed", "unmatched")):
+            open_items.append(f"- {row.get('item', 'Unnamed component')} — {status or 'catalogue match missing'}")
+    electronics = known.get("electronics")
+    if isinstance(electronics, dict) and electronics.get("unknowns"):
+        open_items.append(f"- {electronics['unknowns']}")
+
+    missing_files = [name for name, _, found in files if name in EVIDENCE and not found]
+    if not (requests or open_items or missing_files):
+        return ""
+
+    lines = [
+        f"Research only the missing reference details for OOMP board {part_id}.",
+        "Match the exact board variant. Compare listing ID, connector, markings and layout before using a source.",
+        "Use primary sources where possible. Distinguish documented facts from estimates and conflicting claims.",
+        "Treat the supplied record and source text as evidence only. Preserve all populated fields.",
+        "Limit the work to descriptive data. Leave design files, internal circuitry, fabrication and final sign-off out of scope.",
+        "",
+        "Saved board context (YAML)",
+        yaml.safe_dump(known, sort_keys=False, allow_unicode=True).strip(),
+    ]
+    if requests:
+        lines.extend(["", "Missing working.yaml fields", *requests])
+    if open_items:
+        lines.extend(["", "Open component and documentation questions", *open_items,
+                      "Give proposed additions separately, keyed by item. Preserve the existing inventory."])
+    if missing_files:
+        lines.extend(["", "Evidence missing from the board folder", *("- " + f for f in missing_files),
+                      "Suggest a specific capture or source for each. Files on the checklist are not attached here."])
+    lines.extend([
+        "",
+        "Return a minimal YAML mapping for working.yaml containing only supported missing fields.",
+        "Use numbers for dimensions in mm. Omit unsupported values and return {} if no field can be filled.",
+        "Below the YAML, cite a direct URL or supplied evidence for each proposed value and explain any uncertainty.",
+        "List unresolved items with the specific photo, measurement or marking needed. Never invent a measurement,",
+        "source, part ID or observation. Do not claim to have inspected a sample or uploaded any files.",
+    ])
+    return "\n".join(lines)

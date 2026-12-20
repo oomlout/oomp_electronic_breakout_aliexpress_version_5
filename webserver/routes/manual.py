@@ -41,6 +41,8 @@ def add_item():
                 image_viewer_enabled=False,
             )
 
+        if selected_slug == "breakout" and target.parent.name.startswith("electronic_breakout_"):
+            return redirect(url_for("boards.detail", part_id=target.parent.name))
         flash(
             f"Created {target.relative_to(root).as_posix()}. Run generation to build the part.",
             "success",

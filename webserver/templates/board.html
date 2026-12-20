@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}{{ b.title or part_id }} · Breakouts{% endblock %}
+{% block head_extra %}<link rel="stylesheet" href="{{ url_for('static',filename='boards.css') }}">{% endblock %}
+{% macro hidden(key,section) %}
+<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<input type="hidden" name="key" value="{{ key }}">
+<input type="hidden" name="section" value="{{ section }}">
+<input type="hidden" name="version" value="{{ version }}">
+{% endmacro %}
+{% macro filelink(kind,key) %}{{ url_for("boards.download",part_id=part_id,kind=kind,key=key) }}{% endmacro %}
+{% block content %}
+<article class="board">
+<header>
+<div>
+<a href="{{ url_for('boards.index') }}">← Breakouts</a>
+<h1>{{ b.title or part_id }}</h1>
+<p>{{ b.variant or 'Add the board variant below.' }}</p>
+<code>{{ part_id }}</code>
+<p>{{ count }} of {{ total }} fields supplied · {{ files|selectattr('2')|list|length }} of {{ files|length }} evidence files · {{ outputs|selectattr('2')|list|length }} of {{ outputs|length }} outputs</p>
+</div>
+{% if sheet %}<a href="{{ filelink('output','Contact sheet') }}"><img alt="Open contact sheet" src="{{ filelink('output','Contact sheet') }}"></a>{% endif %}
+</header>
+<nav><a href="#definition">Definition</a><a href="#evidence">Evidence &amp; KiCad</a><a href="#research">Research prompt</a><a href="#generated">Generated files</a></nav>
+{% if stale %}<p class="warning">Definition changed since the last build. Generated files may be out of date.</p>{% endif %}
+<section id="definition">
+<h2>01 &nbsp; Definition</h2>
+<p>Saved fields describe the reference. Measurements and review notes establish which details have been checked on a sample.</p>
+<details><summary><strong>Taxonomy</strong><span class="present">Defined · stable ID</span></summary>
+{% for key,value in b.items() if key.startswith('taxonomy_') %}<p><code>{{ key }}</code> &nbsp; {{ value }}</p>{% endfor %}
+<p>Use Add breakout for a new variant. Taxonomy sets the folder name.</p></details>
+{% for title,rows in groups.items() %}
+<h3>{{ title }}</h3>
+{% for key,label,value,filled,structured in rows %}
+<details id="field-{{ key }}"><summary><strong>{{ label }}</strong>
+<span class="val">{{ value|truncate(78) }}</span><span class="{{ 'present' if filled else 'missing' }}">{{ 'Supplied' if filled else 'Needed' }}</span></summary>
+<form method="post">{{ hidden(key,"field-"+key) }}
+<label>{{ label }}{% if structured %} · YAML{% endif %}
+<textarea name="value" rows="{{ 12 if structured else 2 }}" {% if not editable %}readonly{% endif %}
+placeholder="{{ 'List of [x, y] pairs' if key=='mounting_holes' else '- item: Header' if key=='components' else 'Enter a YAML mapping' if structured else 'Add a value or note' }}">{{ value }}</textarea></label>
+{% if editable %}<button class="button button--accent">Save to working.yaml</button>{% endif %}</form></details>
+{% endfor %}
+{% endfor %}
+</section>
+<section id="evidence">
+<h2>02 &nbsp; Evidence &amp; reverse engineering</h2>
+<p>Upload original evidence and editable native files. A supplied file still needs review. Use the physical verification fields above to record findings.</p>
+{% for key,name,found in files %}
+<details id="file-{{ loop.index }}"><summary><strong>{{ key }}</strong><span class="val">{{ name if not name.endswith('.jpg') else 'JPEG or PNG' }}</span>
+<span class="{{ 'present' if found else 'missing' }}">{{ 'Uploaded' if found else 'Upload needed' }}</span></summary>
+{% if found %}<p><a href="{{ filelink('source',key) }}">Open saved file</a></p>{% endif %}
+{% if editable %}<form method="post" enctype="multipart/form-data">{{ hidden(key,"file-"~loop.index) }}
+<input type="file" aria-label="{{ key }}" name="file" required accept="{{ '.jpg,.jpeg,.png' if name.endswith('.jpg') else '.'+name.split('.')[-1] }}">
+{% if found %}<label><input name="replace" type="checkbox" required> Replace saved file</label>{% endif %}
+<button class="button button--accent">Upload</button></form>{% endif %}</details>
+{% endfor %}
+</section>
+<section id="generated"><h2>03 &nbsp; Generated files</h2>
+<div id="research">
+<h3>Research prompt</h3>
+{% if prompt %}
+<p>Copy this request into an LLM to research the missing board details. It refreshes after each save. Review the suggested YAML before adding it to the definition.</p>
+<div class="prompt-actions">
+  <button type="button" class="button button--accent" id="copy-prompt">Copy prompt</button>
+  <button type="button" class="button" id="download-prompt" data-filename="{{ part_id }}-research.txt">Download .txt</button>
+  <span role="status" id="prompt-status"></span>
+</div>
+<details id="prompt-preview"><summary><strong>Preview prompt</strong></summary>
+<textarea readonly rows="16" id="research-prompt" aria-label="Board research prompt">{{ prompt }}</textarea>
+</details>
+{% else %}
+<p>No missing reference details or supporting evidence to request.</p>
+{% endif %}
+</div>
+<p>Population · {{ 'parts_source ready' if populated else 'parts_source pending' }} · {% if published %}<a href="{{ url_for('parts.part_detail',part_id=part_id) }}">Open generated part</a>{% else %}Part pending{% endif %}</p>
+<p>The header study models the external interface. Reverse-engineered source files are tracked separately above.</p>
+<p>Rebuild from the repository root using <code>py -3.12 action_generate_breakout.py {{ part_id }}</code></p>
+{% if editable %}<form method="post" action="{{ url_for('boards.generate',part_id=part_id) }}" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Building… Keep this tab open'">
+{{ hidden('build','generated') }}<button class="button button--accent">Populate &amp; generate this board</button>
+</form>{% endif %}
+<div class="artifacts">
+{% for key,name,found in outputs %}
+<div>{% if found %}<a href="{{ filelink('output',key) }}">{{ key }} ↗</a>
+<span class="{{ 'missing' if stale else 'present' }}">{{ 'Rebuild' if stale else 'Generated' }}</span>
+{% else %}<strong>{{ key }}</strong><span class="missing">Pending</span>{% endif %}</div>
+{% endfor %}
+</div></section>
+</article>
+{% endblock %}
+{% block scripts %}
+{% if prompt %}<script src="{{ url_for('static',filename='board_prompt.js') }}"></script>{% endif %}
+{% endblock %}

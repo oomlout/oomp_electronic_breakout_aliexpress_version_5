@@ -1,6 +1,20 @@
 default_family: generic
 
 families:
+  breakout:
+    label: AliExpress breakout
+    description: Create an electronic breakout. Add measurements, evidence and KiCad files from Breakouts.
+    defaults:
+      taxonomy_1: electronic
+      taxonomy_2: breakout
+      taxonomy_14: aliexpress
+    fields:
+      - {name: taxonomy_3, label: Function, required: true, placeholder: microcontroller}
+      - {name: taxonomy_4, label: Family, required: true, placeholder: arduino}
+      - {name: taxonomy_5, label: Model, required: true, placeholder: nano_v3}
+      - {name: taxonomy_6, label: Variant, placeholder: ch340g}
+      - {name: taxonomy_7, label: Connector or PCB variant, placeholder: mini_usb}
+      - {name: title, label: Display name, required: true}
   generic:
     label: Hole cover entry
     description: Create a hole cover definition in config/part_details.

@@ -1,0 +1,34 @@
+.board{width:min(1140px,100%);margin:auto;color:#16364a;overflow-wrap:anywhere}
+.board header{display:flex;justify-content:space-between;align-items:center;gap:24px;background:#102d40;color:white;padding:28px 34px;border-radius:18px}
+.board header a{color:#90ebdc}
+.board header img{width:min(25vw,260px);border-radius:10px;display:block}
+.board h1{font-size:clamp(24px,3vw,40px);letter-spacing:-.035em;line-height:1.12;margin:18px 0 12px}
+.board p{font-size:15px;line-height:1.55}
+.board header code{color:#b4d5df}
+.board nav{display:flex;gap:24px;padding:18px 0;flex-wrap:wrap}
+.board nav a,.board section a{font-weight:650;color:#00695f}
+.board section{background:white;border:1px solid #dbe4e7;padding:24px 30px;border-radius:16px;margin-bottom:18px}
+.board h2{font-size:23px;margin:0}
+.board h3{margin:28px 0 10px;font-size:15px;color:#456476;text-transform:uppercase;letter-spacing:.07em}
+.board details{border-top:1px solid #e6ebef;scroll-margin-top:110px}
+.board summary,.board .artifacts div{display:flex;gap:16px;align-items:center;padding:12px 0;font-size:14px}
+.board summary{cursor:pointer}
+.board summary:before{content:'+';font-size:19px;color:#00695f}
+.board details[open] summary:before{content:'−'}
+.board summary strong{min-width:28%}
+.board summary:hover{background:#f4f9fa}
+.board .val{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#547180}
+.board .present,.board .missing{margin-left:auto;padding:4px 10px;font-size:12px;font-weight:650;border-radius:14px;white-space:nowrap}
+.board .present{color:#006153;background:#dcf6ed}
+.board .missing,.board .warning{color:#905100;background:#fff1d6}
+.board .warning{padding:14px;border-radius:8px}
+.board form{padding:15px;background:#f4f7fa;border-radius:10px;margin-bottom:12px}
+.board textarea{display:block;width:100%;font:14px/1.5 monospace;border:1px solid #adc4cf;border-radius:7px;padding:12px;margin:10px 0;resize:vertical}
+.board .artifacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:0 30px}
+.board .artifacts div{border-bottom:1px solid #dbe4e7}
+.board #research{background:#f2f8f8;border-radius:12px;margin:18px 0;padding:18px;scroll-margin-top:90px}
+.board #research h3{margin-top:0}
+.board .prompt-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.board #prompt-status{color:#006153;font-weight:600}
+.board #research summary{padding-bottom:0}
+@media(max-width:720px){.board header,.board section{padding:18px}.board header{display:block}.board header img{width:100%}.board .val{display:none}.board summary{gap:8px}.board input{max-width:100%}}

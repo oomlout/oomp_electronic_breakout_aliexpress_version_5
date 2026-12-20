@@ -7,6 +7,10 @@ from part_details import load_definitions
 
 def main(**kwargs):
     parts = load_definitions(Path.cwd())
+    if kwargs.get("only_part"):
+        parts = [p for p in parts if build_oomp_id(dict(p)) == kwargs["only_part"]]
+        if not parts:
+            raise ValueError("Unknown part definition")
     import working_oomp_populate_extra_detail
     working_oomp_populate_extra_detail.main(extras=parts)
 

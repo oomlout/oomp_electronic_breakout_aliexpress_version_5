@@ -1,0 +1,579 @@
+bip_39_2_word_array:
+- despair
+- draft
+bip_39_2_word_no_space: despairdraft
+bip_39_2_word_space: despair draft
+bip_39_2_word_underscore: despair_draft
+bip_39_3_word_array:
+- despair
+- draft
+- hammer
+bip_39_3_word_no_space: despairdrafthammer
+bip_39_3_word_space: despair draft hammer
+bip_39_3_word_underscore: despair_draft_hammer
+bip_39_4_word_array:
+- despair
+- draft
+- hammer
+- shop
+bip_39_4_word_no_space: despairdrafthammershop
+bip_39_4_word_space: despair draft hammer shop
+bip_39_4_word_underscore: despair_draft_hammer_shop
+bip_39_full_array:
+- despair
+- draft
+- hammer
+- shop
+- clump
+- banner
+- team
+- gesture
+- drama
+- opera
+- eagle
+- acoustic
+bip_39_full_no_space: despairdrafthammershopclumpbannerteamgesturedramaoperaeagleacoustic
+bip_39_full_space: despair draft hammer shop clump banner team gesture drama opera
+    eagle acoustic
+bip_39_full_underscore: despair_draft_hammer_shop_clump_banner_team_gesture_drama_opera_eagle_acoustic
+board_revision: null
+breakout_pcb_height: 18
+breakout_pcb_width: 45
+clearances_mm: null
+component_review: null
+components:
+-   item: Side headers
+    marking: 1x15 P2.54
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    quantity: 2
+    status: interface model
+-   item: MCU
+    marking: ATmega328P-AU
+    oomp: electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au
+    quantity: 1
+    status: manual candidate
+-   item: USB UART
+    marking: CH340G
+    quantity: 1
+    status: manual only
+-   item: USB connector
+    marking: Mini-B
+    quantity: 1
+    status: footprint unknown
+-   item: Reset switch
+    quantity: 1
+    status: footprint unknown
+-   item: ICSP
+    marking: 2x3
+    quantity: 1
+    status: fitting unverified
+-   item: D13 LED
+    quantity: 1
+    status: package unknown
+-   item: Remaining passives and power circuitry
+    status: inventory needed
+connections: null
+continuity_review: null
+coordinate_system: Top view, USB left. Holes in mm from PCB centre, +X right, +Y up.
+    Drawing and interface use upper left, +Y down.
+corner_radius_mm: 0
+directory: parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+electronics:
+    analog: A0-A7 (A6 and A7 analog only)
+    builtin_led: D13
+    clock_mhz: 16
+    connector: USB Mini-B
+    digital: D0-D13
+    i2c:
+        SCL: A5
+        SDA: A4
+    icsp_classic_pin_order:
+    - D12
+    - +5V
+    - D13
+    - D11
+    - RESET
+    - GND
+    logic_v: 5
+    matching_notes: No exact CH340G catalogue ID found. Do not substitute CH340C or
+        CH340E. MCU is a candidate until markings are read.
+    mcu: ATmega328P-AU
+    mcu_evidence: Microchip ATmega328P family specification. Flash available to applications
+        depends on bootloader.
+    mcu_specification:
+        adc_bits: 10
+        eeprom_bytes: 1024
+        flash_kb: 32
+        package: TQFP-32
+        sram_kb: 2
+    placement_assumption: Both OOMP header models are drawn on the front for the fit
+        study. Verify actual side, soldering and projection.
+    pwm:
+    - D3
+    - D5
+    - D6
+    - D9
+    - D10
+    - D11
+    serial_bridge: CH340G
+    source: manual and classic Nano pinout, not measured
+    spi:
+        CIPO: D12
+        COPI: D11
+        SCK: D13
+        SS: D10
+    uart:
+        RX: D0
+        TX: D1
+    unknowns: Verify regulator and power selection, bridge clock, auto-reset circuit,
+        LED polarity, bootloader, ICSP position and underside components.
+geometry_evidence: Manual figure 4 gives nominal 45 by 18 mm. Centred header and optional
+    hole patterns derived from KiCad module. Thickness and square corners are modelling
+    assumptions. Confirm even the presence of holes.
+hole_diameter_mm: 1.78
+id: electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+id_no_class: electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+id_no_size: electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+id_no_type: electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+identity_evidence: Secondary manual indexed by listing number. Live seller and exact
+    PCB revision unconfirmed. Exclude USB-C versions.
+interface:
+    J1:
+    - D12
+    - D11
+    - D10
+    - D9
+    - D8
+    - D7
+    - D6
+    - D5
+    - D4
+    - D3
+    - D2
+    - GND
+    - RESET
+    - D0
+    - D1
+    J2:
+    - D13
+    - +3V3
+    - AREF
+    - A0
+    - A1
+    - A2
+    - A3
+    - A4
+    - A5
+    - A6
+    - A7
+    - +5V
+    - RESET
+    - GND
+    - VIN
+    header_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    orientation: Both rows read from USB end. J1 and J2 are local reference names.
+    pitch_mm: 2.54
+    row_spacing_mm: 15.24
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+manufacturer: AYWHP
+material: null
+md5: 3c083da26352c424b7ab0b4233691401
+md5_10: 3c083da263
+md5_10_upper: 3C083DA263
+md5_5: 3c083
+md5_5_upper: 3C083
+md5_6: 3c083d
+md5_6_alpha: 2cbp9v
+md5_6_alpha_legacy: 2cbp9
+md5_6_alpha_upper: 2CBP9V
+md5_6_upper: 3C083D
+measurements: null
+mounting_holes:
+-   - -20.32
+    - 7.62
+-   - 20.32
+    - 7.62
+-   - 20.32
+    - -7.62
+-   - -20.32
+    - -7.62
+name: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G Mini Usb Aliexpress
+name_no_class: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G Mini Usb
+    Aliexpress
+name_no_size: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G Mini Usb
+    Aliexpress
+name_no_type: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G Mini Usb
+    Aliexpress
+name_proper: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G Mini Usb Aliexpress
+name_space: electronic breakout microcontroller arduino nano v3 ch340g mini usb aliexpress
+name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ARDUINO NANO V3 CH340G MINI USB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: despair draft hammer shop
+            bip_39_4_word_underscore: despair_draft_hammer_shop
+            board_revision: null
+            breakout_pcb_height: 18
+            breakout_pcb_width: 45
+            clearances_mm: null
+            component_review: null
+            components:
+            -   item: Side headers
+                marking: 1x15 P2.54
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+                quantity: 2
+                status: interface model
+            -   item: MCU
+                marking: ATmega328P-AU
+                oomp: electronic_ic_microcontroller_8_bit_avr_tqfp_32_7_mm_x_7_mm_microchip_atmega328p_au
+                quantity: 1
+                status: manual candidate
+            -   item: USB UART
+                marking: CH340G
+                quantity: 1
+                status: manual only
+            -   item: USB connector
+                marking: Mini-B
+                quantity: 1
+                status: footprint unknown
+            -   item: Reset switch
+                quantity: 1
+                status: footprint unknown
+            -   item: ICSP
+                marking: 2x3
+                quantity: 1
+                status: fitting unverified
+            -   item: D13 LED
+                quantity: 1
+                status: package unknown
+            -   item: Remaining passives and power circuitry
+                status: inventory needed
+            connections: null
+            continuity_review: null
+            coordinate_system: Top view, USB left. Holes in mm from PCB centre, +X
+                right, +Y up. Drawing and interface use upper left, +Y down.
+            corner_radius_mm: 0
+            directory: parts\electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+            electronics:
+                analog: A0-A7 (A6 and A7 analog only)
+                builtin_led: D13
+                clock_mhz: 16
+                connector: USB Mini-B
+                digital: D0-D13
+                i2c:
+                    SCL: A5
+                    SDA: A4
+                icsp_classic_pin_order:
+                - D12
+                - +5V
+                - D13
+                - D11
+                - RESET
+                - GND
+                logic_v: 5
+                matching_notes: No exact CH340G catalogue ID found. Do not substitute
+                    CH340C or CH340E. MCU is a candidate until markings are read.
+                mcu: ATmega328P-AU
+                mcu_evidence: Microchip ATmega328P family specification. Flash available
+                    to applications depends on bootloader.
+                mcu_specification:
+                    adc_bits: 10
+                    eeprom_bytes: 1024
+                    flash_kb: 32
+                    package: TQFP-32
+                    sram_kb: 2
+                placement_assumption: Both OOMP header models are drawn on the front
+                    for the fit study. Verify actual side, soldering and projection.
+                pwm:
+                - D3
+                - D5
+                - D6
+                - D9
+                - D10
+                - D11
+                serial_bridge: CH340G
+                source: manual and classic Nano pinout, not measured
+                spi:
+                    CIPO: D12
+                    COPI: D11
+                    SCK: D13
+                    SS: D10
+                uart:
+                    RX: D0
+                    TX: D1
+                unknowns: Verify regulator and power selection, bridge clock, auto-reset
+                    circuit, LED polarity, bootloader, ICSP position and underside
+                    components.
+            geometry_evidence: Manual figure 4 gives nominal 45 by 18 mm. Centred
+                header and optional hole patterns derived from KiCad module. Thickness
+                and square corners are modelling assumptions. Confirm even the presence
+                of holes.
+            hole_diameter_mm: 1.78
+            identity_evidence: Secondary manual indexed by listing number. Live seller
+                and exact PCB revision unconfirmed. Exclude USB-C versions.
+            interface:
+                J1:
+                - D12
+                - D11
+                - D10
+                - D9
+                - D8
+                - D7
+                - D6
+                - D5
+                - D4
+                - D3
+                - D2
+                - GND
+                - RESET
+                - D0
+                - D1
+                J2:
+                - D13
+                - +3V3
+                - AREF
+                - A0
+                - A1
+                - A2
+                - A3
+                - A4
+                - A5
+                - A6
+                - A7
+                - +5V
+                - RESET
+                - GND
+                - VIN
+                header_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+                orientation: Both rows read from USB end. J1 and J2 are local reference
+                    names.
+                pitch_mm: 2.54
+                row_spacing_mm: 15.24
+            manufacturer: AYWHP
+            material: null
+            md5: 3c083da26352c424b7ab0b4233691401
+            md5_6_alpha: 2cbp9v
+            md5_6_alpha_legacy: 2cbp9
+            md5_6_alpha_upper: 2CBP9V
+            measurements: null
+            mounting_holes:
+            -   - -20.32
+                - 7.62
+            -   - 20.32
+                - 7.62
+            -   - 20.32
+                - -7.62
+            -   - -20.32
+                - -7.62
+            name: electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+            name_proper: Electronic Breakout Microcontroller Arduino Nano V3 Ch340G
+                Mini Usb Aliexpress
+            name_space: electronic breakout microcontroller arduino nano v3 ch340g
+                mini usb aliexpress
+            name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ARDUINO NANO V3 CH340G
+                MINI USB ALIEXPRESS
+            part_number_aliexpress: '1005006783113375'
+            pinout_review: null
+            research_date: '2026-12-20'
+            schematic_review: null
+            shape: breakout_board
+            sources:
+                bridge_reference: https://www.wch-ic.com/downloads/CH340DS1_PDF.html
+                classic_pinout: https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf
+                classic_reference: https://docs.arduino.cc/hardware/nano/
+                classic_schematic: https://docs.arduino.cc/resources/schematics/A000005-schematics.pdf
+                connector: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+                local_comparison: references/easyduino/oomp_normalized
+                manual: https://manuals.plus/ae/1005006783113375
+                microcontroller: https://www.microchip.com/en-us/product/atmega328p
+                module_geometry: KiCad 10.99 Module/Arduino_Nano_WithMountingHoles.kicad_mod
+                project_difference: Easyduino has USB-C and CP2102N. Use only as a
+                    directory example. The Arduino original uses FT232RL.
+                project_example: https://github.com/Hanqaqa/Easyduino
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: microcontroller
+            taxonomy_4: arduino
+            taxonomy_5: nano_v3
+            taxonomy_6: ch340g
+            taxonomy_7: mini_usb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "Arduino Nano compatible \xB7 V3.0 Mini-USB"
+            tolerance_mm: null
+            url_chat: ''
+            variant: ATmega328P-AU / CH340G / Mini-B / two 15-way headers
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006783113375.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress
+part_number_aliexpress: '1005006783113375'
+pinout_review: null
+research_date: '2026-12-20'
+schematic_review: null
+shape: breakout_board
+sources:
+    bridge_reference: https://www.wch-ic.com/downloads/CH340DS1_PDF.html
+    classic_pinout: https://docs.arduino.cc/resources/pinouts/A000005-full-pinout.pdf
+    classic_reference: https://docs.arduino.cc/hardware/nano/
+    classic_schematic: https://docs.arduino.cc/resources/schematics/A000005-schematics.pdf
+    connector: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+    local_comparison: references/easyduino/oomp_normalized
+    manual: https://manuals.plus/ae/1005006783113375
+    microcontroller: https://www.microchip.com/en-us/product/atmega328p
+    module_geometry: KiCad 10.99 Module/Arduino_Nano_WithMountingHoles.kicad_mod
+    project_difference: Easyduino has USB-C and CP2102N. Use only as a directory example.
+        The Arduino original uses FT232RL.
+    project_example: https://github.com/Hanqaqa/Easyduino
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: arduino
+taxonomy_4_capital: Arduino
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: ar
+taxonomy_4_length_3: ard
+taxonomy_4_length_4: ardu
+taxonomy_4_length_5: ardui
+taxonomy_4_upper: ARDUINO
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AR
+taxonomy_4_upper_length_3: ARD
+taxonomy_4_upper_length_4: ARDU
+taxonomy_4_upper_length_5: ARDUI
+taxonomy_5: nano_v3
+taxonomy_5_capital: Nano V3
+taxonomy_5_first_letter: n
+taxonomy_5_first_letter_upper: N
+taxonomy_5_length_1: n
+taxonomy_5_length_2: na
+taxonomy_5_length_3: nan
+taxonomy_5_length_4: nano
+taxonomy_5_length_5: nano_
+taxonomy_5_upper: NANO_V3
+taxonomy_5_upper_length_1: N
+taxonomy_5_upper_length_2: NA
+taxonomy_5_upper_length_3: NAN
+taxonomy_5_upper_length_4: NANO
+taxonomy_5_upper_length_5: NANO_
+taxonomy_6: ch340g
+taxonomy_6_capital: Ch340G
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: ch
+taxonomy_6_length_3: ch3
+taxonomy_6_length_4: ch34
+taxonomy_6_length_5: ch340
+taxonomy_6_upper: CH340G
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CH
+taxonomy_6_upper_length_3: CH3
+taxonomy_6_upper_length_4: CH34
+taxonomy_6_upper_length_5: CH340
+taxonomy_7: mini_usb
+taxonomy_7_capital: Mini Usb
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mi
+taxonomy_7_length_3: min
+taxonomy_7_length_4: mini
+taxonomy_7_length_5: mini_
+taxonomy_7_upper: MINI_USB
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MI
+taxonomy_7_upper_length_3: MIN
+taxonomy_7_upper_length_4: MINI
+taxonomy_7_upper_length_5: MINI_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "Arduino Nano compatible \xB7 V3.0 Mini-USB"
+tolerance_mm: null
+url_chat: ''
+variant: ATmega328P-AU / CH340G / Mini-B / two 15-way headers
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005006783113375.html

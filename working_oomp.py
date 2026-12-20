@@ -39,6 +39,11 @@ def create_generic(**kwargs):
         #create it
         os.makedirs(directory_source)
     directories = os.listdir(directory_source)
+    selected = kwargs.pop("only_part", None)
+    if selected:
+        if selected not in directories:
+            raise ValueError("Populate the selected part first")
+        directories = [selected]
     for directory  in directories:
         directory_full = f"{directory_source}/{directory}"
         filenames = os.listdir(f"{directory_full}")

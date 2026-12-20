@@ -25,6 +25,7 @@
         <nav class="main-nav" aria-label="Main navigation">
           {% for target, label, glyph, active in [
             ('explore.explore', 'Explore', 'panels-top-left', endpoint.startswith(('explore.', 'parts.'))),
+            ('boards.index', 'Breakouts', 'tags', endpoint.startswith('boards.')),
             ('short_names.short_names', 'Short names', 'tags', endpoint.startswith('short_names.')),
             ('manual.add_item', 'Add item', 'plus', endpoint.startswith('manual.'))
           ] %}
