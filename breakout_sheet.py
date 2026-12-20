@@ -2,7 +2,7 @@
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
-from breakout_interface import header_rows
+from breakout_interface import connector_rows, header_rows
 
 
 FONTS = Path(__file__).parent / "webserver/static/fonts"
@@ -36,7 +36,7 @@ class Page:
         self.text(RIGHT, 1613, str(number), 26, "number", MUTED, anchor="rt")
 
     def text(self, x, y, value, size=32, role="text", colour=INK, limit=2200, anchor="lt"):
-        value = " ".join(str(value).split())
+        value = " ".join(str(value).split()).replace("kΩ", "kOhm").replace("Ω", "ohm")
         while size > 18 and font(size, role).getlength(value) > limit:
             size -= 1
         face = font(size, role)
@@ -55,16 +55,62 @@ class Page:
         if name.startswith("pcb_"):
             im = im.crop(im.getbbox())
         elif name == "schematic":
-            # Both header symbols sit in the middle of the exported A4 sheet.
+            # Exclude the A4 frame and trim whitespace around the interface.
+            from PIL import ImageChops
             im = im.crop((int(im.width*.29), int(im.height*.34),
                           int(im.width*.71), int(im.height*.61)))
+            flat = Image.new("RGB", im.size, "white")
+            flat.paste(im, mask=im.getchannel("A"))
+            background = Image.new("RGB", im.size, flat.getpixel((0, 0)))
+            bounds = ImageChops.difference(flat, background).getbbox()
+            if bounds:
+                left, top, right, bottom = bounds
+                im = im.crop((left-6, top-6, right+6, bottom+6))
         scale = min(width / im.width, height / im.height)
         im = im.resize((round(im.width*scale), round(im.height*scale)), Image.Resampling.LANCZOS)
         self.paper.paste(im, (x + (width-im.width)//2, y + (height-im.height)//2), im)
 
 
+def terminal_overview(board, images):
+    spec = board["interface"]
+    pins, = connector_rows(spec)
+    size = f'{board["breakout_pcb_width"]} × {board["breakout_pcb_height"]} mm'
+    page = Page(images, board["title"], f'{size} PCB     /     {len(pins)} terminals     /     AliExpress {board.get("part_number_aliexpress", "")}', 1)
+    page.draw.rectangle((LEFT, 280, 1500, 1120), fill="#F6F5F0")
+    page.figure("pcb_isometric", 142, 309, 1316, 782)
+    page.text(LEFT, 1148, "Fit study with estimated component sizes and positions", 34, "title", limit=1400)
+    for i, (name, caption) in enumerate([("pcb_front", "Component side"), ("pcb_back", "Reverse"), ("dimensions", "Provisional mounting plan")]):
+        x = LEFT + i * 432
+        page.figure(name, x, 1218, 380 if i < 2 else 535, 266)
+        page.text(x + (190 if i < 2 else 267), 1517, caption, 28, colour=MUTED, anchor="mt")
+    x = 1600
+    page.text(x, 280, "Terminal order", 48, "title")
+    page.text(x, 362, spec.get("orientation", "Top view, J1 at bottom"), 30, colour=MUTED, limit=700)
+    step = 700 / len(pins)
+    for i, pin in enumerate(pins):
+        cx = round(x + step * (i+0.5))
+        page.draw.rectangle((round(x+i*step)+1, 433, round(x+(i+1)*step)-1, 575), fill=DEEP)
+        r = min(41, round(step*.36))
+        page.draw.ellipse((cx-r,504-r,cx+r,504+r), fill=YELLOW if i==0 else "white")
+        page.text(cx, 503, pin.number, min(37, r), "number", anchor="mm")
+        page.text(cx, 619, pin.signal, 43, "number", limit=step-8, anchor="mm")
+    labels = spec.get("legend", [])
+    step = min(64, 280 / len(pins))
+    for i, (pin, label) in enumerate(zip(pins, labels)):
+        y = round(694 + step*i)
+        page.text(x, y, f"J1.{pin.pad}", min(30, int(step*.7)), "number", DEEP)
+        page.text(x+150, y, label, min(32, int(step*.7)), limit=550)
+    page.rule(x, 960, RIGHT, TEAL, 6)
+    for i, (label, note) in enumerate(spec.get("survey", [])[:4]):
+        page.text(x, 999+i*136, label, 35, "title", limit=700)
+        page.text(x, 1054+i*136, note, 31, colour=MUTED, limit=700)
+    return page.paper
+
+
 def overview(board, images):
     interface = board["interface"]
+    if interface.get("kind") == "screw_terminal":
+        return terminal_overview(board, images)
     top, bottom = header_rows(interface)
     rows = list(zip(top, reversed(bottom)))
     size = f'{board["breakout_pcb_width"]} × {board["breakout_pcb_height"]} mm'
@@ -105,24 +151,25 @@ def details(board, images):
     page = Page(images, "Mounting and components",
                 f'{board["title"]}. Confirm the hole pattern and component markings on a sample.', 2)
     page.figure("dimensions", LEFT, 260, 1160, 630)
-    page.text(LEFT, 902, "Nominal mounting dimensions in mm", 32, "title")
+    page.text(LEFT, 902, "Provisional mounting dimensions in mm", 32, "title")
     page.figure("schematic", LEFT, 1000, 670, 440)
     page.figure("pcb_back", 810, 1000, 450, 440)
-    page.text(LEFT, 1470, "Header connections only", 32, "title")
+    page.text(LEFT, 1470, "External connections only", 32, "title")
     page.text(810, 1470, "Underside", 32, "title")
     page.text(1370, 280, "Component survey", 48, "title")
     page.text(1370, 365, "Candidate parts include unconfirmed packages.", 31, colour=MUTED, limit=930)
     page.rule(1370, 430, RIGHT, DEEP, 5)
     items = board["components"]
-    for i, row in enumerate(items[:9]):
-        y = 465 + 117*i
+    step = min(117, 1060 // min(12, max(1, len(items))))
+    for i, row in enumerate(items[:12]):
+        y = 458 + step*i
         qty = row.get("quantity")
         name = row["item"] + (f"  × {qty}" if qty and qty != 1 else "")
-        page.text(1370, y, name, 35, "title", limit=910)
+        page.text(1370, y, name, min(35, step//3), "title", limit=910)
         detail = " — ".join(str(row[k]) for k in ("marking", "status") if row.get(k))
-        page.text(1370, y+47, detail, 30, colour=MUTED, limit=910)
-        page.rule(1370, y+89, RIGHT)
-    if len(items) > 9:
+        page.text(1370, y+round(step*.42), detail, min(30, round(step*.3)), colour=MUTED, limit=910)
+        page.rule(1370, y+step-14, RIGHT)
+    if len(items) > 12:
         page.text(1370, 1530, f"See bom.csv for all {len(items)} entries.", 28, colour=DEEP)
     return page.paper
 
@@ -201,5 +248,11 @@ def create(board, presentation):
     second = details(board, images)
     save_summary(first, board["title"], presentation)
     preview_gallery(first, second, presentation)
+    # Both pages in one image for inline review. Keep the printable overview separate.
+    combined = Image.new("RGB", (WIDTH, 2*HEIGHT+14), DEEP)
+    combined.paste(first)
+    combined.paste(second, (0, HEIGHT+14))
+    combined.save(presentation / "survey.png")
+
     first.save(presentation / "contact_sheet.pdf", resolution=WIDTH*25.4/297, quality=96,
                save_all=True, append_images=[second], title=board["title"])

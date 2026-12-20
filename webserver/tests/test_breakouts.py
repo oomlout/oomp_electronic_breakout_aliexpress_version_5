@@ -41,6 +41,9 @@ class BoardTests(unittest.TestCase):
     def test_research_prompt_tracks_missing_details(self):
         prompt = self.prompt()
         self.assertIn(self.part, prompt)
+        self.assertIn("visible in-app browser", prompt)
+        self.assertIn("pause and ask the user", prompt)
+        self.assertIn("Never search elsewhere", prompt)
         self.assertIn("- breakout_pcb_width —", prompt)
         self.assertIn("- Top photograph", prompt)
         for forbidden in ("KiCad", "kicad_", "schematic_review", "continuity_review", "connections",
@@ -70,6 +73,19 @@ class BoardTests(unittest.TestCase):
         page=self.client.get(self.url).data
         self.assertIn(b"No missing reference details",page)
         self.assertNotIn(b"Copy prompt",page)
+
+    def test_direct_listing_and_survey(self):
+        url = "https://www.aliexpress.com/item/123.html"
+        self.path.write_text(self.path.read_text()+f"webpage_aliexpress: {url}\n")
+        pres = self.root/"parts"/self.part/"oomp_normalized/presentation"
+        pres.mkdir(parents=True)
+        (pres/"contact_sheet.png").write_bytes(b"one page")
+        (pres/"survey.png").write_bytes(b"both pages")
+        page = self.client.get(self.url).get_data(as_text=True)
+        self.assertIn(f'href="{url}"', page)
+        self.assertIn("Full%20survey", page)
+        self.path.write_text(self.path.read_text().replace(url, "https://example.com/item/123.html"))
+        self.assertNotIn(b"Open AliExpress item", self.client.get(self.url).data)
 
     def test_fields(self):
         payload=self.form(key="breakout_pcb_width",value="44.1")

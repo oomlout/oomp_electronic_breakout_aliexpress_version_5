@@ -23,7 +23,7 @@ class Board:
         if 2*r >= min(w, h):
             raise ValueError("Leave straight edges between the corner radii")
         if len(self.holes) not in (2, 4):
-            raise ValueError("Provide four grid holes or two diagonal holes")
+            raise ValueError("Provide four grid holes or a pair of holes")
         for point in self.holes:
             if not isinstance(point, (tuple, list)) or len(point) != 2:
                 raise ValueError("Each mounting centre needs an X and a Y coordinate")
@@ -39,10 +39,11 @@ class Board:
             for u, v in self.holes[:i]:
                 if hypot(x-u, y-v) <= d:
                     raise ValueError("Overlapping mounting holes")
-        if len({x for x, y in self.holes}) != 2 or len({y for x, y in self.holes}) != 2:
-            raise ValueError("Use two distinct rows and two distinct columns")
         xs, ys = zip(*self.holes)
-        if not min(xs) < w/2 < max(xs) or not min(ys) < h/2 < max(ys):
+        single_row = len(xs) == 2 and ys[0] == ys[1]
+        if len(set(xs)) != 2 or (not single_row and len(set(ys)) != 2):
+            raise ValueError("Use two columns with one or two rows")
+        if not min(xs) < w/2 < max(xs) or (not single_row and not min(ys) < h/2 < max(ys)):
             raise ValueError("Place the holes on opposite sides of each centre line")
         for v in (w, h, r, d, self.thickness, *xs, *ys):
             if round(v, 3) != v:

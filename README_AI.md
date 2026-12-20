@@ -4,6 +4,10 @@
 
 This repository is largely AI-generated and primarily intended for further AI-assisted work. A generated file confirms that a tool ran. Physical evidence establishes whether a specific board matches it.
 
+## Ingest one AliExpress item
+
+Follow [the single-board agent instructions](AGENT_INGEST.md). Start with `.\make <id> --plan`, then open the exact configured item in the visible in-app browser. If it fails, pause and ask the user for help. Never substitute another source. After recording the evidence use `.\make <id>`, then review the printed contact sheet path. See the [terminal example](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml).
+
 ## Read and edit
 
 1. Use `config/part_details/<id>/working.yaml` as the source of truth. See the [Nano example](config/part_details/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml). Preserve existing fields and evidence. The taxonomy determines the folder name.
@@ -38,8 +42,8 @@ Each board gets a landscape A4 PDF at `presentation/board_reference.pdf`. Early 
 
 ## Pin numbering and checks
 
-Use a top view. Keep J1 (upper) and J2 (lower) arrays in physical left-to-right order. [The interface generator](breakout_interface.py) starts at the upper right, counts counterclockwise along J1, then continues along J2. For N contacts per row, board pin N+1 is J2 pad 1. The diagram turns this view 90° counterclockwise, putting pin 1 at the upper left. Use the CSV to translate board pins to local OOMP pads.
+For dual headers use a top view. Keep J1 (upper) and J2 (lower) arrays in physical left-to-right order. [The interface generator](breakout_interface.py) starts at the upper right, counts counterclockwise along J1, then continues along J2. For N contacts per row, board pin N+1 is J2 pad 1. The diagram turns this view 90° counterclockwise, putting pin 1 at the upper left. Use the CSV to translate board pins to local OOMP pads.
 
-The [drawing helper](helper/dimension/breakout_board/reference.md) supports rectangular outlines with four grid holes or two diagonal holes. Convert centre-origin, Y-up coordinates to the drawing's upper-left, Y-down frame. Confirm actual holes, pitch, thickness and overhangs. The current interface recipe needs equal-length straight rows, a compatible OOMP header and a component survey.
+The [drawing helper](helper/dimension/breakout_board/reference.md) supports rectangular outlines with four grid holes, two diagonal holes or two holes along one horizontal edge. Convert centre-origin, Y-up coordinates to the drawing's upper-left, Y-down frame. Confirm actual holes, pitch, thickness and overhangs. The interface recipe accepts equal-length dual headers or one bottom-edge screw terminal. Both require a compatible catalogue footprint, symbol and component survey. The optional clearance solids require the dependency listed in the agent guide.
 
 Compare pin labels, connector pad identities and physical positions after edits. Read both the DRC unconnected pads section and ERC warnings. A clean geometry check cannot verify routing or solderability. Keep circuit completion and sample sign-off open until supported by measurements and continuity evidence.

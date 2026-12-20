@@ -3,6 +3,7 @@ from hashlib import sha256
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
+import re
 
 import yaml
 from readme_gallery import gallery, grid
@@ -48,6 +49,10 @@ def part_pages(folder, source, data):
     human = [f"# {title}", NOTICE, "[AI notes](README_AI.md) · [Project overview](../../README.md)"]
     tech = [f"# {title} · AI notes", f"Part ID `{folder.name}`",
             "[Part overview](README.md) · [Project workflow](../../README_AI.md)"]
+    listing = data.get("webpage_aliexpress") or ""
+    if re.fullmatch(r"https://(?:www\.)?aliexpress\.com/item/\d+\.html", listing):
+        human[-1] += f" · [AliExpress listing]({listing})"
+        tech.append(f"[Exact item]({listing}) · Open in the in-app browser. If it fails to load, pause and ask for help.")
     if source.is_file():
         tech.append(f"Edit the [source definition](../../config/part_details/{folder.name}/working.yaml). "
                     "Preserve taxonomy, evidence and unrelated fields.")
@@ -62,7 +67,8 @@ def part_pages(folder, source, data):
     if data.get("variant"):
         human.append(plain(data["variant"]))
     if (norm/"oomp/interface.step").is_file():
-        human.append("This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use.")
+        human.append(plain((data.get("interface") or {}).get("model_note") or
+                           "This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use."))
     if norm.is_dir():
         human.append(gallery(norm, prefix))
     else:
@@ -89,15 +95,19 @@ def part_pages(folder, source, data):
             if record.get("origin"):
                 tech.append("Source origin — "+plain(record["origin"])+". "+plain(record.get("scope","")))
         if (folder.parents[1]/"action_generate_breakout.py").is_file():
-            tech.append(f"Rebuild from the repository root with `py -3.12 action_generate_breakout.py {folder.name}`.")
+            tech.append(f"Rebuild from the repository root with `.\\make {folder.name}`.")
         tech.append("## Evidence and checks")
         for key in ("identity_evidence","geometry_evidence","coordinate_system"):
             if data.get(key):
                 tech.append(plain(data[key]))
-        for group, keys in (("interface", ("numbering","orientation","row_order")),
+        for group, keys in (("interface", ("numbering","orientation","row_order","placement")),
                             ("electronics", ("placement_assumption","matching_notes","unknowns"))):
             details = data.get(group) or {}
             tech.append(" ".join(plain(details[k]) for k in keys if details.get(k)))
+        review = data.get("listing_review") or {}
+        for section, key in (("Seller gallery", "observations"), ("Discrepancies", "conflicts")):
+            if review.get(key):
+                tech.append(f"### {section}\n\n" + "\n".join("- " + plain(item) for item in review[key]))
         tech.append(links(folder, [("Pin numbers and local pads", pres+"pinout.csv"),
                                    ("Component evidence", pres+"bom.csv"),
                                    ("Board checks", cad+"working.kicad.drc"),

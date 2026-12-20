@@ -28,19 +28,20 @@ def plan(s, b, x, y, k):
     x1, x2 = x+min(xs)*k, x+max(xs)*k
     y1, y2 = y+min(ys)*k, y+max(ys)*k
     # On narrow edge margins leave the offsets to the coordinate schedule.
-    compact = len(b.holes) == 4 and min(x1-x, right-x2, y1-y, bottom-y2) < 9
+    single_row = y1 == y2
+    compact = (single_row or len(b.holes) == 4) and min(x1-x, right-x2, y1-y, bottom-y2) < 9
     if ((not compact and min(x1-x, right-x2, y1-y, bottom-y2) < r+2.5) or
-            x2-x1 < 2*r+45 or y2-y1 < 2*r+20):
+            x2-x1 < 2*r+45 or (not single_row and y2-y1 < 2*r+20)):
         raise ValueError("Use a separate detail for this closely spaced hole layout")
-    if ((not compact and min(x1-x, y2-y1, y1-y) < 9) or x1+r+21 > x+w/2
-            or x2-r-21 < x+w/2 or y1+r+8 > y+h/2 or y2-r-8 < y+h/2):
+    if ((not compact and min(x1-x, y1-y) < 9) or x1+r+21 > x+w/2
+            or x2-r-21 < x+w/2 or (not single_row and (y1+r+8 > y+h/2 or y2-r-8 < y+h/2))):
         raise ValueError("Move the dimension lanes or use a separate enlarged detail")
     outline(s, b, x, y, k, OUTLINE)
     for n, (u, v) in enumerate(b.holes, 1):
         cx, cy = x+u*k, y+v*k
         # Project across the board only where a dimension has no nearer hole.
-        down = len(b.holes) == 2 and v == min(ys)
-        across = len(b.holes) == 2 and u == min(xs)
+        down = not single_row and len(b.holes) == 2 and v == min(ys)
+        across = not single_row and len(b.holes) == 2 and u == min(xs)
         for dx, dy in [(1, 0), (0, 1), (-1, 0), (0, -1)]:
             reach = r+2
             if dx == 1 and across:
@@ -66,7 +67,8 @@ def plan(s, b, x, y, k):
         s.vertical(y, y1, right, right+14, number(min(ys)))
     else:
         s.text(x+w/2, y+h/2+12, f"H1   X {number(xs[0])}   Y {number(ys[0])} mm", 3.1, anchor="middle")
-    s.vertical(y1, y2, right, right+14, number(max(ys)-min(ys)))
+    if not single_row:
+        s.vertical(y1, y2, right, right+14, number(max(ys)-min(ys)))
 
     # Mark the theoretical corner even when there is no material at (0,0).
     tangent = b.corner_radius*k

@@ -109,7 +109,8 @@ def gallery(norm, base=""):
 
     add("Board reference", "contact_sheet.png", thumb("contact_sheet","contact_sheet.png"),
         [("Print A4","presentation/board_reference.pdf")])
-    add("Two-page survey","contact_sheet.pdf",thumb("survey","contact_sheet.png"))
+    add("Two-page survey","contact_sheet.pdf",thumb("survey","contact_sheet.png"),
+        [("Full image","presentation/survey.png")])
     add("Pin map","pinout.csv",thumb("pinout",""))
     views = [
         ("pcb_studio","Studio view",[]),
@@ -139,7 +140,7 @@ def gallery(norm, base=""):
         ("Pin map","presentation/pinout.csv"),("Component CSV","presentation/bom.csv"),
         ("KiCad project","oomp/working.kicad_pro"),("PCB","oomp/working.kicad_pcb"),
         ("Schematic","oomp/working.kicad_sch"),("Bare STEP","oomp/bare.step"),
-        ("Header STEP","oomp/interface.step"),("Matches","oomp/matches.json"),
+        ("Interface STEP","oomp/interface.step"),("Matches","oomp/matches.json"),
         ("DRC","oomp/working.kicad.drc"),("ERC","oomp/working.kicad.erc"),
         ("Interactive BOM","presentation/ibom.html"),("Board explorer","presentation/board_explorer.html"),
     ]

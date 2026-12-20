@@ -13,13 +13,14 @@
 <header>
 <div>
 <a href="{{ url_for('boards.index') }}">← Breakouts</a>
+{% if listing %} &nbsp; <a href="{{ listing }}" target="_blank" rel="noopener noreferrer">Open AliExpress item</a>{% endif %}
 {% if printable %} &nbsp; <a href="{{ filelink('output','Print one page') }}">Print A4 reference</a>{% endif %}
 <h1>{{ b.title or part_id }}</h1>
 <p>{{ b.variant or 'Add the board variant below.' }}</p>
 <code>{{ part_id }}</code>
 <p>{{ count }} of {{ total }} fields supplied · {{ files|selectattr('2')|list|length }} of {{ files|length }} evidence files · {{ outputs|selectattr('2')|list|length }} of {{ outputs|length }} outputs</p>
 </div>
-{% if sheet %}<a href="{{ filelink('output','Contact sheet') }}"><img alt="Open contact sheet" src="{{ filelink('output','Contact sheet') }}"></a>{% endif %}
+{% if sheet %}<a href="{{ filelink('output','Full survey' if survey else 'Contact sheet') }}"><img alt="Open contact sheet" src="{{ filelink('output','Contact sheet') }}"></a>{% endif %}
 </header>
 <nav><a href="#definition">Definition</a><a href="#evidence">Evidence &amp; KiCad</a><a href="#research">Research prompt</a><a href="#generated">Generated files</a></nav>
 {% if stale %}<p class="warning">Definition changed since the last build. Generated files may be out of date.</p>{% endif %}
@@ -73,8 +74,8 @@ placeholder="{{ 'List of [x, y] pairs' if key=='mounting_holes' else '- item: He
 {% endif %}
 </div>
 <p>Population · {{ 'parts_source ready' if populated else 'parts_source pending' }} · {% if published %}<a href="{{ url_for('parts.part_detail',part_id=part_id) }}">Open generated part</a>{% else %}Part pending{% endif %}</p>
-<p>The header study models the external interface. Reverse-engineered source files are tracked separately above.</p>
-<p>Rebuild from the repository root using <code>py -3.12 action_generate_breakout.py {{ part_id }}</code></p>
+<p>The fit study models the external interface. Reverse-engineered source files are tracked separately above.</p>
+<p>Rebuild from the repository root using <code>.\make {{ part_id }}</code></p>
 {% if editable %}<form method="post" action="{{ url_for('boards.generate',part_id=part_id) }}" onsubmit="this.querySelector('button').disabled=true;this.querySelector('button').textContent='Building… Keep this tab open'">
 {{ hidden('build','generated') }}<button class="button button--accent">Populate &amp; generate this board</button>
 </form>{% endif %}

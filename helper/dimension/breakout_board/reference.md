@@ -1,6 +1,6 @@
 # dimension/breakout_board
 
-Show a rounded rectangular PCB outline with four corner holes or two diagonally opposite holes.
+Show a rounded rectangular PCB outline with four corner holes or a pair of holes arranged diagonally or along one horizontal edge.
 
 Avoid when slots, irregular edges, mixed hole diameters or layouts needing more than two rows or columns.
 
@@ -56,7 +56,7 @@ A focused dimensioned SVG by default or a companion A4 drawing with a hole table
 
 Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the intersection of the left and top bounding lines. X increases right and Y increases down. When importing KiCad page coordinates, subtract the board's minimum X and minimum Y from each centre. List hole centres in the intended H1 to H4 order. Use two diagonal holes or four holes on a two-column, two-row grid. The outline, hole centre marks and pitch dimensions appear in both outputs. The A4 sheet adds a coordinate table, angled view and a 1:1 print check. Pass the same record to both formats and keep both SVG files. See helper/A4_GUIDE.md. These examples are illustrative. Verify the board revision, hole sizes and tolerances before fabrication.
+Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the intersection of the left and top bounding lines. X increases right and Y increases down. When importing KiCad page coordinates, subtract the board's minimum X and minimum Y from each centre. List hole centres in the intended H1 to H4 order. Use two holes arranged diagonally or in one horizontal row, or four holes on a two-column, two-row grid. The outline, hole centre marks and pitch dimensions appear in both outputs. The A4 sheet adds a coordinate table, angled view and a 1:1 print check. Pass the same record to both formats and keep both SVG files. See helper/A4_GUIDE.md. These examples are illustrative. Verify the board revision, hole sizes and tolerances before fabrication.
 
 ## Local dependencies
 

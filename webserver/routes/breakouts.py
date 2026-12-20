@@ -35,7 +35,7 @@ STRUCTURED = {"sources":dict,"mounting_holes":list,"electronics":dict,"interface
               "components":list,"connections":dict,"measurements":dict}
 NUMBERS = {"breakout_pcb_width","breakout_pcb_height","thickness_mm","corner_radius_mm",
            "hole_diameter_mm","tolerance_mm"}
-LABELS = {"interface":"Pin map and headers", "components":"Component inventory", "connections":"Traced nets",
+LABELS = {"interface":"Pin map and connectors", "components":"Component inventory", "connections":"Traced nets",
           "measurements":"Measured sample record", "verification":"Final physical sign-off",
           "component_review":"BOM and unmatched parts review", "webpage_aliexpress":"AliExpress URL",
           "mounting_holes":"Mount centres · mm from centre, Y up", "part_number_aliexpress":"Listing ID",
@@ -54,10 +54,10 @@ OUTPUTS = {
     "Front":"presentation/images/pcb_front.png","Back":"presentation/images/pcb_back.png",
     "Isometric":"presentation/images/pcb_isometric.png","Schematic view":"presentation/images/schematic.svg",
     "Native source":"original/source_manifest.yaml","Converted PCB":"original_converted/working.kicad_pcb",
-    "OOMP header PCB":"oomp/working.kicad_pcb","OOMP header schematic":"oomp/working.kicad_sch",
+    "OOMP interface PCB":"oomp/working.kicad_pcb","OOMP interface schematic":"oomp/working.kicad_sch",
     "KiCad project":"oomp/working.kicad_pro","Footprint table":"oomp/fp-lib-table",
     "OOMP matches":"oomp/matches.json","DRC report":"oomp/working.kicad.drc","ERC report":"oomp/working.kicad.erc",
-    "Contact sheet":"presentation/contact_sheet.png","Two-page reference":"presentation/contact_sheet.pdf",
+    "Contact sheet":"presentation/contact_sheet.png","Full survey":"presentation/survey.png","Two-page reference":"presentation/contact_sheet.pdf",
     "Print one page":"presentation/board_reference.pdf",
     "Fully populated render":"presentation/images/pcb_3d_populated.png",
     "Interactive BOM":"presentation/ibom.html","Board explorer":"presentation/board_explorer.html",
@@ -105,7 +105,7 @@ def generate(part_id):
         else:
             current_app.config["PARTS_CACHE"].reload_changed()
             flash("Board files refreshed." if (built(part_id)/"oomp/interface.step").is_file() else
-                  "A4 worksheet ready. Supply the geometry, header details and component survey for the full study.","success")
+                  "A4 worksheet ready. Supply the geometry, connector details and component survey for the full study.","success")
     except subprocess.TimeoutExpired:
         flash("Build timed out. Check the local KiCad installation.","error")
     finally:
@@ -158,7 +158,11 @@ def detail(part_id):
     outputs=[(key,name,safe(out/name).is_file() and (out/name).stat().st_size>0) for key,name in OUTPUTS.items()]
     marker=safe(out/"definition.sha256")
     stale=marker.exists() and marker.read_text()!=version
+    listing = str(b.get("webpage_aliexpress") or "")
+    if not re.fullmatch(r"https://(?:www\.)?aliexpress\.com/item/\d+\.html", listing):
+        listing = None
     return render_template("board.html",part_id=part_id,b=b,groups=groups,files=files,outputs=outputs,
+                           listing=listing, survey=safe(out/OUTPUTS["Full survey"]).is_file(),
                            printable=safe(out/OUTPUTS["Print one page"]).is_file(),
                            prompt=research_prompt(part_id,b,groups,files),
                            version=version,stale=stale,editable=editable(part_id),
