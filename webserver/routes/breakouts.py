@@ -15,6 +15,7 @@ from PIL import Image
 import yaml
 
 import part_details
+from oomp_labels import board_labels
 from webserver.services.board_prompt import research_prompt
 from webserver.services.request_security import valid_csrf
 from webserver.services.source_writer import write_yaml_atomically
@@ -137,7 +138,11 @@ def index():
     for path in sorted((root()/part_details.SOURCE).glob("electronic_breakout_*/working.yaml")):
         part_id=path.parent.name
         _,b,_=record(part_id)
-        items.append((part_id,b.get("title") or part_id))
+        choice = b.get("listing_selection") or {}
+        label = b.get("title") or ("Relay module" if choice else part_id)
+        if choice:
+            label += f" · {choice['size']} · {choice['current_range']}"
+        items.append((part_id,label))
     return render_template("breakouts.html",items=items)
 
 
@@ -162,6 +167,7 @@ def detail(part_id):
     if not re.fullmatch(r"https://(?:www\.)?aliexpress\.com/item/\d+\.html", listing):
         listing = None
     return render_template("board.html",part_id=part_id,b=b,groups=groups,files=files,outputs=outputs,
+                           codes=board_labels({"id":part_id}),
                            listing=listing, survey=safe(out/OUTPUTS["Full survey"]).is_file(),
                            printable=safe(out/OUTPUTS["Print one page"]).is_file(),
                            prompt=research_prompt(part_id,b,groups,files),

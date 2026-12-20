@@ -6,7 +6,7 @@ This repository is largely AI-generated and primarily intended for further AI-as
 
 ## Ingest one AliExpress item
 
-Follow [the single-board agent instructions](AGENT_INGEST.md). Start with `.\make <id> --plan`, then open the exact configured item in the visible in-app browser. If it fails, pause and ask the user for help. Never substitute another source. After recording the evidence use `.\make <id>`, then review the printed contact sheet path. See the [terminal example](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml).
+Follow [the single-board agent instructions](AGENT_INGEST.md). For relay counts use the [relay study recipe](AGENT_RELAY.md). Select both saved listing options and confirm the board count before recording observations. Start with `.\make <id> --plan`, then open the exact configured item in the visible in-app browser. If it fails, pause and ask the user for help. Never substitute another source. After recording the evidence use `.\make <id>`, then review the printed contact sheet path. See the [terminal example](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml).
 
 ## Read and edit
 

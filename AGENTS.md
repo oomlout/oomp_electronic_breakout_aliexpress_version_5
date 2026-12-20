@@ -1,6 +1,6 @@
 # Part definitions
 
-For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact configured item in the visible in-app browser first. If the listing or its evidence fails to load, pause and ask the user for help. Never look for it elsewhere. Build only that ID with `.\make <oomp_id>`.
+For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact configured item in the visible in-app browser first. If the listing or its evidence fails to load, pause and ask the user for help. Never look for it elsewhere. Build only the requested IDs, one at a time, with `.\make <oomp_id>`. For a relay, follow [AGENT_RELAY.md](AGENT_RELAY.md) and require the full connector study.
 
 Keep paired `README.md` and `README_AI.md` files in the project root and generated part folders. Put the purpose, main image, AI origin and finished-file links in the short overview. Keep provenance, reproducible commands, assumptions and open checks in the AI guide. Link existing assets in `oomp_normalized/` directly when present. Run `python action_generate_readmes.py` for a documentation-only refresh and keep manual notes outside the generated markers.
 

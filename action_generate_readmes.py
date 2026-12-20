@@ -6,6 +6,7 @@ from urllib.parse import quote
 import re
 
 import yaml
+from oomp_labels import board_labels
 from readme_gallery import gallery, grid
 
 ROOT = Path(__file__).resolve().parent
@@ -49,6 +50,11 @@ def part_pages(folder, source, data):
     human = [f"# {title}", NOTICE, "[AI notes](README_AI.md) · [Project overview](../../README.md)"]
     tech = [f"# {title} · AI notes", f"Part ID `{folder.name}`",
             "[Part overview](README.md) · [Project workflow](../../README_AI.md)"]
+    identifiers = board_labels({"id": folder.name})
+    line = (f'[oom.lt]({identifiers["url"]}) · BIP39 **{identifiers["bip39"]}** · '
+            f'MD5-6 `{identifiers["md5_6"]}`')
+    human.insert(1, line)
+    tech.append(line)
     listing = data.get("webpage_aliexpress") or ""
     if re.fullmatch(r"https://(?:www\.)?aliexpress\.com/item/\d+\.html", listing):
         human[-1] += f" · [AliExpress listing]({listing})"

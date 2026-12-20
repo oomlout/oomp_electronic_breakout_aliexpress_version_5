@@ -9,6 +9,7 @@ from typing import Any
 import yaml
 from flask import Blueprint, abort, current_app, flash, jsonify, redirect, render_template, request, send_file, url_for
 
+from oomp_labels import board_labels
 from webserver.presentation import build_manual_form_values, part_image_url, positive_int_arg
 from webserver.runtime import reload_part_source_config, reload_ui_config
 from webserver.services import file_actions, file_previews, generation_runner, image_derivatives, print_client, source_writer, svg_print_runner
@@ -266,6 +267,7 @@ def part_detail(part_id: str):
     return render_template(
         "part_detail.html",
         part=part,
+        codes=board_labels({"id":part_id}) if part_id.startswith("electronic_breakout_") else None,
         file_inventory_tree=file_inventory_tree,
         breadcrumb_links=breadcrumb_links,
         action_legend=action_legend,

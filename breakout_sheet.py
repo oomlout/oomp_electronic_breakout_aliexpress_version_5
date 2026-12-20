@@ -2,6 +2,7 @@
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from oomp_labels import board_labels
 from breakout_interface import connector_rows, header_rows
 
 
@@ -25,14 +26,18 @@ def font(size, role):
 
 
 class Page:
-    def __init__(self, images, title, subtitle, number):
+    def __init__(self, images, title, subtitle, number, board):
         self.images = images
         self.paper = Image.new("RGB", (WIDTH, HEIGHT), "white")
         self.draw = ImageDraw.Draw(self.paper)
         self.text(LEFT, 78, title, 82, "title", limit=2200)
         self.text(LEFT, 184, subtitle, 36, colour=MUTED, limit=2200)
         self.rule(LEFT, 1588, RIGHT)
-        self.text(LEFT, 1613, "AI-generated reference. Check dimensions and pin assignments on the actual board.", 26, colour=MUTED)
+        labels = board_labels(board)
+        self.text(LEFT, 1613, labels["short_url"], 29, "title", DEEP)
+        self.text(408, 1613, "BIP39  " + labels["bip39"], 26, "number", limit=805)
+        self.text(1250, 1613, "MD5-6  " + labels["md5_6"], 26, "number")
+        self.text(1540, 1613, "AI study. Verify on a physical board.", 26, colour=MUTED, limit=680)
         self.text(RIGHT, 1613, str(number), 26, "number", MUTED, anchor="rt")
 
     def text(self, x, y, value, size=32, role="text", colour=INK, limit=2200, anchor="lt"):
@@ -57,8 +62,8 @@ class Page:
         elif name == "schematic":
             # Exclude the A4 frame and trim whitespace around the interface.
             from PIL import ImageChops
-            im = im.crop((int(im.width*.29), int(im.height*.34),
-                          int(im.width*.71), int(im.height*.61)))
+            im = im.crop((int(im.width*.29), int(im.height*.20),
+                          int(im.width*.71), int(im.height*.78)))
             flat = Image.new("RGB", im.size, "white")
             flat.paste(im, mask=im.getchannel("A"))
             background = Image.new("RGB", im.size, flat.getpixel((0, 0)))
@@ -73,9 +78,14 @@ class Page:
 
 def terminal_overview(board, images):
     spec = board["interface"]
-    pins, = connector_rows(spec)
+    rows = connector_rows(spec)
+    bank = spec.get("kind") == "relay_bank"
+    pins = rows[0]
     size = f'{board["breakout_pcb_width"]} × {board["breakout_pcb_height"]} mm'
-    page = Page(images, board["title"], f'{size} PCB     /     {len(pins)} terminals     /     AliExpress {board.get("part_number_aliexpress", "")}', 1)
+    summary = f'{len(pins)} terminals'
+    if bank:
+        summary = "1 relay" if board["relay_count"] == 1 else f'{board["relay_count"]} relays'
+    page = Page(images, board["title"], f'{size} PCB     /     {summary}     /     AliExpress {board.get("part_number_aliexpress", "")}', 1, board)
     page.draw.rectangle((LEFT, 280, 1500, 1120), fill="#F6F5F0")
     page.figure("pcb_isometric", 142, 309, 1316, 782)
     page.text(LEFT, 1148, "Fit study with estimated component sizes and positions", 34, "title", limit=1400)
@@ -84,6 +94,34 @@ def terminal_overview(board, images):
         page.figure(name, x, 1218, 380 if i < 2 else 535, 266)
         page.text(x + (190 if i < 2 else 267), 1517, caption, 28, colour=MUTED, anchor="mt")
     x = 1600
+    if bank:
+        page.text(x, 280, "Connector positions", 48, "title")
+        page.text(x, 362, spec["orientation"], 30, colour=MUTED, limit=700)
+        if len(rows) <= 4:
+            # A short pin map can show individual contacts at a useful size.
+            step = min(204, 490 // len(rows))
+            for i, row in enumerate(rows):
+                y = 433 + step*i
+                page.text(x, y+34, row[0].connector, 34, "title", DEEP)
+                span = 600 / len(row)
+                for j, pin in enumerate(row):
+                    cx = round(x+100 + (j+.5)*span)
+                    page.draw.rounded_rectangle((round(cx-span/2)+3, y, round(cx+span/2)-3, y+53), 5, fill=DEEP)
+                    page.text(cx, y+26, pin.number, 30, "number", "white", anchor="mm")
+                    page.text(cx, y+84, pin.signal, 28, "number", limit=span-4, anchor="mm")
+            page.text(x, 915, "Board positions read from left to right.", 26, colour=MUTED, limit=700)
+        else:
+            step = 505 // len(rows)
+            for i, row in enumerate(rows):
+                y = 434 + i*step
+                page.text(x, y, row[0].connector, 30, "title", DEEP)
+                page.text(x+91, y, "  ".join(pin.signal for pin in row), 29, "number", limit=606)
+                page.rule(x, y+step-10, RIGHT)
+        page.rule(x, 960, RIGHT, TEAL, 6)
+        for i, (label, note) in enumerate(spec["survey"][:4]):
+            page.text(x, 999+i*136, label, 35, "title", limit=700)
+            page.text(x, 1054+i*136, note, 31, colour=MUTED, limit=700)
+        return page.paper
     page.text(x, 280, "Terminal order", 48, "title")
     page.text(x, 362, spec.get("orientation", "Top view, J1 at bottom"), 30, colour=MUTED, limit=700)
     step = 700 / len(pins)
@@ -109,14 +147,14 @@ def terminal_overview(board, images):
 
 def overview(board, images):
     interface = board["interface"]
-    if interface.get("kind") == "screw_terminal":
+    if interface.get("kind") in ("screw_terminal", "relay_bank"):
         return terminal_overview(board, images)
     top, bottom = header_rows(interface)
     rows = list(zip(top, reversed(bottom)))
     size = f'{board["breakout_pcb_width"]} × {board["breakout_pcb_height"]} mm'
     title = board["title"].replace(" · ", " ")
     page = Page(images, title,
-                f'Nominal size {size}. Two {len(rows)}-pin headers on a {interface["pitch_mm"]} mm pitch, {interface["row_spacing_mm"]} mm apart.', 1)
+                f'Nominal size {size}. Two {len(rows)}-pin headers on a {interface["pitch_mm"]} mm pitch, {interface["row_spacing_mm"]} mm apart.', 1, board)
     page.draw.rectangle((LEFT, 280, 1500, 1070), fill="#F6F5F0")
     page.figure("pcb_isometric", 145, 312, 1310, 726)
     page.text(LEFT, 1100, "Header fit study. Only the connectors are modelled.", 32, "title")
@@ -149,9 +187,9 @@ def overview(board, images):
 
 def details(board, images):
     page = Page(images, "Mounting and components",
-                f'{board["title"]}. Confirm the hole pattern and component markings on a sample.', 2)
+                f'{board["title"]}. Confirm the hole pattern and component markings on a sample.', 2, board)
     page.figure("dimensions", LEFT, 260, 1160, 630)
-    page.text(LEFT, 902, "Provisional mounting dimensions in mm", 32, "title")
+    page.text(LEFT, 902, board["interface"].get("mounting_note") or "Provisional mounting dimensions in mm", 32, "title", limit=1160)
     page.figure("schematic", LEFT, 1000, 670, 440)
     page.figure("pcb_back", 810, 1000, 450, 440)
     page.text(LEFT, 1470, "External connections only", 32, "title")
@@ -197,7 +235,7 @@ def save_summary(first, title, presentation):
 def worksheet(board, source, presentation):
     """A printable measuring sheet for boards without a complete interface model."""
     title = board.get("title") or board["id"].replace("_", " ")
-    page = Page(None, title, board.get("variant") or "Board measurements and identification", 1)
+    page = Page(None, title, board.get("variant") or "Board measurements and identification", 1, board)
     page.text(LEFT, 300, "Top view", 44, "title")
     page.text(1500, 300, "Sample record", 44, "title")
     # Use only the fixed upload locations, never an arbitrary path supplied in YAML.

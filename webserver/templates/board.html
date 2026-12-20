@@ -18,6 +18,8 @@
 <h1>{{ b.title or part_id }}</h1>
 <p>{{ b.variant or 'Add the board variant below.' }}</p>
 <code>{{ part_id }}</code>
+{% include "board_codes.html" %}
+{% if b.listing_selection %}<p>Select <strong>{{ b.listing_selection.size }}</strong> and <strong>{{ b.listing_selection.current_range }}</strong> on the listing.</p>{% endif %}
 <p>{{ count }} of {{ total }} fields supplied · {{ files|selectattr('2')|list|length }} of {{ files|length }} evidence files · {{ outputs|selectattr('2')|list|length }} of {{ outputs|length }} outputs</p>
 </div>
 {% if sheet %}<a href="{{ filelink('output','Full survey' if survey else 'Contact sheet') }}"><img alt="Open contact sheet" src="{{ filelink('output','Contact sheet') }}"></a>{% endif %}

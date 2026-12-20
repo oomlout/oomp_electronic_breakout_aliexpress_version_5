@@ -6,6 +6,15 @@ import re
 import string
 
 
+def board_labels(record):
+    """Shared printable identifiers for the board, independent of the listing variant."""
+    identity = record.get("oomp_id") or record["id"]
+    digest = digest_for(identity)
+    _, words = printed_codes(record)
+    return dict(url="https://oom.lt/" + identity, short_url="oom.lt/" + digest[:6],
+                bip39=words.replace("_", " "), md5_6=digest[:6].upper())
+
+
 def digest_for(identity):
     if not isinstance(identity, str) or not identity.strip():
         raise ValueError("A full OOMP identity is required")

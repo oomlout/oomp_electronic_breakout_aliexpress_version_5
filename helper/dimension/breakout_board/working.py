@@ -22,6 +22,8 @@ class Board:
         w, h, r, d = self.width, self.height, self.corner_radius, self.hole_diameter
         if 2*r >= min(w, h):
             raise ValueError("Leave straight edges between the corner radii")
+        if not self.holes and d == 0:
+            return
         if len(self.holes) not in (2, 4):
             raise ValueError("Provide four grid holes or a pair of holes")
         for point in self.holes:
@@ -75,7 +77,7 @@ def action(part_id, width, height, thickness, corner_radius, hole_diameter, hole
 """
     sheet_views(s, board)
     return s.finish(
-        brand="Project Base", title={4: "Four-hole breakout board", 2: "Two-hole breakout board"}[len(holes)],
+        brand=f"oom.lt/{code.lower()}", title={0: "PCB outline only", 4: "Four-hole breakout board", 2: "Two-hole breakout board"}[len(holes)],
         subtitle=f"{number(width)} × {number(height)} × {number(thickness)} mm  ·  Bare PCB  ·  Top view",
         scale=ratio(scale), code=code, phrase=words,
         notes=[

@@ -4,7 +4,7 @@ Give Terra just this instruction, replacing the bracketed ID.
 
 > Read AGENT_INGEST.md and ingest <oomp_id>. Show the contact sheet.
 
-Work in this checkout. Use PowerShell. Do one board at a time. The agent gathers evidence. The local build reads saved YAML and does no supplier research.
+Work in this checkout. Use PowerShell. Do one board at a time. For a requested list, finish and verify each ID before starting the next. Never process an unrequested ID. A blocked listing pauses the batch. The agent gathers evidence. The local build reads saved YAML and does no supplier research.
 
 ## 1. Find the record
 
@@ -14,12 +14,14 @@ $id = '<oomp_id>'
 Get-Content -Encoding UTF8 -LiteralPath "config/part_details/$id/working.yaml"
 ```
 
+**If the YAML contains relay_count, read [AGENT_RELAY.md](AGENT_RELAY.md) now.** It specifies the relay layout, dimension convention, candidate policy and required deliverables. A worksheet alone is an incomplete relay intake.
+
 Copy the exact ID from the request. The plan prints the definition, URL and missing model inputs. If the definition is absent or the ID differs, ask for the correct ID. Keep the existing taxonomy and any manual fields.
 
 ## 2. Open only this listing
 
 1. Use the **in-app browser**. Open the exact `webpage_aliexpress` from the YAML in a visible tab. In Computer Use, use `cua.createBrowserTab("iab", url, {visible:true})` with that URL. Reuse the exact item tab if already open. Do not use a search tool, HTTP client, archive, mirror, related listing, alternate seller or external browser.
-2. Check the live URL still contains the configured numeric item ID. Confirm the product title, selected variant, gallery and description actually belong to that item. A page title by itself is insufficient. A country home page or a page of recommendations is a failure. Dismiss an optional overlay with its close control if necessary.
+2. Check the live URL still contains the configured numeric item ID. For a multi-option listing, actively select both values in `listing_selection` before deciding there is a mismatch. Read Size and Current Range back from the page. A title can advertise unavailable options. Confirm the product title, selected variant, gallery and description actually belong to that item. A page title by itself is insufficient. A country home page or a page of recommendations is a failure. Dismiss an optional overlay with its close control if necessary.
 3. **If the URL is missing, the item or photos fail to load, the variant conflicts, or AliExpress asks for verification or sign-in, pause the task immediately.** Leave the tab available. Follow the browser's handoff instructions if manual interaction is needed. Ask the user for help and wait. No searching elsewhere, guessing, bypasses, worksheet builds or edits while blocked.
 4. Use this message, adapted to the actual issue.
 
@@ -30,7 +32,8 @@ Copy the exact ID from the request. The plan prints the definition, URL and miss
 ## 3. Read the evidence before editing
 
 - Inspect each gallery thumbnail in order. Hover to zoom into markings. Read the expanded seller **Description** and **Specifications**. Ignore the AI overview, reviews and related products. Save concise observations with the image number, seller, selected option, date and conflicts. Distinguish a pack count from a per-board count. Leave live prices out.
-- Fix one component-side orientation. Name the edge with the main connector. Read both faces. Mirror the reverse once when the same edge stays at the top. Distinguish large mounting holes from connector pads, vias and panel bushings. Count holes on both faces. If dimension arrows disagree with the taxonomy, preserve the ID and describe the difference.
+- Zoom the selected option itself, even if it duplicates a gallery thumbnail. Record observed text verbatim, including header labels, silk references and part codes. Keep selected voltage, photographed markings and confirmed hardware separate. Add the manual URL if shown, with review status.
+- Fix one component-side orientation. Follow arrows parallel to each edge. With the screws along the top, width is parallel to the row and height is perpendicular. Never sort the two numbers by size. Name the edge with the main connector. Read both faces. Mirror the reverse once when the same edge stays at the top. Distinguish large mounting holes from connector pads, vias and panel bushings. Count holes on both faces. If dimension arrows disagree with the taxonomy, preserve the ID and describe the difference.
 - For photo estimates use a straight-on view with a known outline. Scale X and Y separately. Record the reference span and calculation, confidence and open checks. Never claim an estimate as a measurement. For a top-left point (u, v) on a W by H PCB, store the hole at [u − W/2, H/2 − v] in mm. Leave tolerances, materials, exact part numbers, current limits and unseen traces unresolved without evidence.
 - Use the local electronic catalogue only to identify **component** IDs. Check each proposed ID exists, with compatible pitch and package. A visually similar model is a candidate. Keep unmatched rows. Do not use the catalogue to replace the listing evidence.
 
@@ -58,6 +61,8 @@ Edit `config/part_details/<id>/working.yaml`. No duplicate keys. Never edit popu
 
 **One screw terminal row** follows the [motor controller layout](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml). Set kind to screw_terminal, terminal_id to a local OOMP ID, pitch_mm, pad_inset_mm from the lower edge and J1 left to right. Add orientation, numbering, row_order, model_note, a legend per pin and up to four short survey pairs. The connector is centred. A candidate model is unverified. Quote unusual labels. Use T1, T2 and so on for genuinely unknown labels if positions are known.
 
+**Relay banks** use [the relay guide](AGENT_RELAY.md). Complete all supported stages with an explicitly provisional fit study.
+
 **Other layouts or insufficient evidence** get a worksheet. Never force a board into the wrong layout, invent holes or create unsupported pins. Report what prevents a full study. Keep supplier CAD and hand-traced designs separate from the generated interface. Do not infer a full circuit from appearance.
 
 ## 5. Build and review
@@ -71,7 +76,7 @@ In cmd.exe use `make <oomp_id>`. This runs population, staging, CAD, renders, ST
 
 1. Open the printed contact sheet. Check the knob or connectors are fully visible, the mounting count and dimensions agree, and the top and reverse sides mirror correctly. Compare the numbered labels to pinout.csv and the actual gallery.
 2. Open the part README. Verify the candidate links, unresolved inventory and source notes. Inspect working.kicad.drc and working.kicad.erc under oomp_normalized/oomp. Count and explain warnings. An isolated label can be expected on a connector-only schematic. Never suppress it to claim success.
-3. Report the exact item, outputs, verification result, remaining uncertainties and links to the YAML, README and printable PDF. Embed `parts/<id>/oomp_normalized/presentation/survey.png` for a study or `contact_sheet.png` for a worksheet using its absolute path. Do not commit, push or process another board.
+3. Report the exact item, outputs, verification result, remaining uncertainties and links to the YAML, README and printable PDF. Embed `parts/<id>/oomp_normalized/presentation/survey.png` for a study or `contact_sheet.png` for a worksheet using its absolute path. Check the oom.lt link, four BIP39 words and six hexadecimal MD5 characters against the generated record. Do not commit or push. Continue only with the next requested ID.
 
 ## Recovery
 

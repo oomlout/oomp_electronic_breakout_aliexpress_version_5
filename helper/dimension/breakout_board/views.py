@@ -24,6 +24,12 @@ def plan(s, b, x, y, k):
     w, h = b.width*k, b.height*k
     right, bottom = x+w, y+h
     r = b.hole_diameter*k/2
+    if not b.holes:
+        outline(s, b, x, y, k, OUTLINE)
+        s.horizontal(x, right, y, y-14, number(b.width))
+        s.vertical(y, bottom, x, x-14, number(b.height))
+        s.text(x+w/2, y+h/2, "Outline only", 3.1, anchor="middle")
+        return
     xs, ys = zip(*b.holes)
     x1, x2 = x+min(xs)*k, x+max(xs)*k
     y1, y2 = y+min(ys)*k, y+max(ys)*k
@@ -118,13 +124,17 @@ def sheet_views(s, b):
     for cx, label in zip(columns, ("ID", "X", "Y", "Ø")):
         s.text(cx, 90, label, 3.45, bold=True, mono=True, anchor="middle")
     s.line(220, 92, 287, 92, DETAIL)
-    step = 28 / len(b.holes)
+    if not b.holes:
+        s.text(253.5, 106, "Bores omitted from study", 3.1, anchor="middle")
+    step = 28 / max(1, len(b.holes))
     for i, (u, v) in enumerate(b.holes):
         row = (f"H{i+1}", coordinate(u), coordinate(v), coordinate(b.hole_diameter))
         for cx, value in zip(columns, row):
             s.text(cx, 93.5+(i+0.5)*step, value, 3.65, mono=True, anchor="middle")
         if i+1 < len(b.holes):
             s.line(220, 92.3+(i+1)*step, 287, 92.3+(i+1)*step, AXIS)
-    s.caption(221, 131, "Actual size")
-    s.text(286, 131, "1:1", 3.35, mono=True, anchor="end")
-    outline(s, b, 253.5-b.width/2, 150-b.height/2, 1, DETAIL)
+    from helper.dimension.a4 import fit_scale, ratio
+    scale = min(1, fit_scale(b.width, b.height, 65, 32))
+    s.caption(221, 131, "Actual size" if scale == 1 else "Scaled profile")
+    s.text(286, 131, ratio(scale), 3.35, mono=True, anchor="end")
+    outline(s, b, 253.5-b.width*scale/2, 150-b.height*scale/2, scale, DETAIL)

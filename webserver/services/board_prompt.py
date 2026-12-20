@@ -17,7 +17,7 @@ DETAILS = {
     "thickness_mm": "Bare PCB thickness in mm.",
     "corner_radius_mm": "Corner radius in mm. Use zero only for confirmed square corners.",
     "hole_diameter_mm": "Finished mounting hole diameter in mm, distinct from screw size.",
-    "mounting_holes": "List of [x, y] centre pairs in mm relative to board centre, +X right, +Y up. Use [] only if confirmed hole-free.",
+    "mounting_holes": "List of [x, y] centre pairs in mm relative to board centre, +X right, +Y up. Use [] only if confirmed hole-free or to omit unsupported bores in a relay study with an explicit mounting_note.",
     "coordinate_system": "Top-view orientation, origin, units and axis directions.",
     "geometry_evidence": "Source and confidence for outline, hole pattern and dimensions.",
     "material": "Documented PCB substrate and finish.",
@@ -35,7 +35,7 @@ EVIDENCE = {"Top photograph", "Bottom photograph", "Side photograph", "Measureme
 
 
 def research_prompt(part_id, board, groups, files):
-    known = {}
+    known = {key: board[key] for key in ("relay_count", "listing_selection") if key in board}
     requests = []
     for rows in groups.values():
         for key, _, _, filled, _ in rows:
@@ -79,6 +79,9 @@ def research_prompt(part_id, board, groups, files):
         "Saved board context (YAML)",
         yaml.safe_dump(known, sort_keys=False, allow_unicode=True).strip(),
     ]
+    if board.get("relay_count"):
+        requests = [("- interface — Relay bank with terminal blocks and separately counted headers. See AGENT_RELAY.md." if line.startswith("- interface ") else line) for line in requests]
+        lines.insert(1, "Select the saved Size and Current Range before inspecting the option image. Follow AGENT_RELAY.md. Count components on this variant only.")
     if requests:
         lines.extend(["", "Missing working.yaml fields", *requests])
     if open_items:
