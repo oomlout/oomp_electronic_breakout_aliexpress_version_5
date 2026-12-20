@@ -21,6 +21,12 @@ BASE = Path(os.getenv("KICAD_ROOT", "C:/Program Files/KiCad/10.99"))
 CLI = BASE / "bin/kicad-cli.exe"
 
 
+def clean_svg_styles(path):
+    # KiCad emits trailing blanks on multiline CSS declarations.
+    lines = path.read_text(encoding="utf-8").splitlines()
+    path.write_text("\n".join(line.rstrip() for line in lines)+"\n", encoding="utf-8", newline="\n")
+
+
 def run(*args):
     print(Path(args[0]).name, *args[1:3], flush=True)
     result = subprocess.run(args, capture_output=True, timeout=180)
@@ -49,10 +55,19 @@ def drawings(b, images):
 def normalized(b, dst, source):
     """Keep received native CAD separate from the synthetic header study."""
     oomp = dst/"oomp"
-    if b.get("interface"):
+    interface = b.get("interface") or {}
+    header_study = (all(interface.get(key) for key in ("header_id","pitch_mm","row_spacing_mm","J1","J2"))
+                    and all(b.get(key) is not None for key in ("title","breakout_pcb_width","breakout_pcb_height",
+                                                              "thickness_mm","corner_radius_mm","hole_diameter_mm",
+                                                              "components"))
+                    and len(b.get("mounting_holes") or []) in (2,4))
+    if header_study:
         breakout_interface.build(b, oomp, ROOT.parent/"oomp_electronic_version_5/parts", BASE/"share/kicad")
         licence = ROOT/"references/easyduino/oomp_normalized/oomp/libraries/LICENSE.md"
         shutil.copyfile(licence,oomp/"libraries/LICENSE.md")
+    else:
+        from breakout_sheet import worksheet
+        worksheet(b, source, dst/"presentation")
     original = dst/"original"
     original.mkdir()
     files = []
@@ -64,7 +79,7 @@ def normalized(b, dst, source):
             files.append(dict(path=path.name,sha256=sha256(path.read_bytes()).hexdigest()))
     if files:
         shutil.copytree(original, dst/"original_converted")
-    elif b.get("interface"):
+    elif header_study:
         # Already native. Preserve the initial interface snapshot, with its relative libraries.
         for folder in [original,dst/"original_converted"]:
             shutil.copytree(oomp,folder,dirs_exist_ok=True,ignore=shutil.ignore_patterns("matches.json"))
@@ -74,20 +89,22 @@ def normalized(b, dst, source):
     manifest = dict(format="kicad", origin="user supplied" if uploaded.exists() and any(uploaded.glob("working.kicad_*")) else "generated header interface",
                     scope="OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.", files=files)
     (original/"source_manifest.yaml").write_text(yaml.safe_dump(manifest),encoding="utf-8")
-    if not b.get("interface"):
+    if not header_study:
         return
     images = dst/"presentation/images"
     images.mkdir(parents=True)
     pcb = oomp/"working.kicad_pcb"
     sch = oomp/"working.kicad_sch"
     for name, side, rotation in [("pcb_isometric","top","330,0,345"), ("pcb_front","top","0,0,0"), ("pcb_back","bottom","0,0,0")]:
-        run(CLI,"pcb","render","--width","1600","--height","850","--side",side,"--rotate",rotation,
+        width, height = ("3200", "1700") if name == "pcb_isometric" else ("1600", "850")
+        run(CLI,"pcb","render","--width",width,"--height",height,"--side",side,"--rotate",rotation,
             "--zoom","0.87","-o",images/(name+".png"),pcb)
     run(CLI,"pcb","export","step","--include-pads","-o",oomp/"interface.step",pcb)
     run(CLI,"pcb","export","step","--board-only","-o",oomp/"bare.step",pcb)
     run(CLI,"sch","export","svg","-o",str(images)+os.sep,sch)
     svg = next(images.glob("*.svg")).rename(images/"schematic.svg")
-    export_svg(svg, images/"schematic.png",2100)
+    clean_svg_styles(svg)
+    export_svg(svg, images/"schematic.png",3200)
     run(CLI,"sch","erc","-o",oomp/"working.kicad.erc",sch)
     run(CLI,"pcb","drc","--schematic-parity","-o",oomp/"working.kicad.drc",pcb)
     (oomp/"working.kicad_prl").unlink(missing_ok=True)
@@ -99,9 +116,9 @@ def normalized(b, dst, source):
         writer.writerows({key:row.get(key,"") for key in writer.fieldnames} for row in b["components"])
     with (presentation/"pinout.csv").open("w",encoding="utf-8",newline="") as f:
         writer = csv.writer(f)
-        writer.writerow(["Position from USB","J1","J2"])
-        for i, (a,c) in enumerate(zip(b["interface"]["J1"],b["interface"]["J2"]),1):
-            writer.writerow([i,a,c])
+        writer.writerow(["Board pin","Connector","Local pad","Signal"])
+        for row in breakout_interface.header_rows(b["interface"]):
+            writer.writerows(row)
     from breakout_sheet import create
     create(b,presentation)
     (dst/"README.md").write_text(f"""# {b['title']}
@@ -110,7 +127,7 @@ def normalized(b, dst, source):
 
 ![Reference contact sheet](presentation/contact_sheet.png)
 
-[Printable sheet](presentation/contact_sheet.pdf) · [Mounting drawing](presentation/images/dimensions_a4.pdf) · [Pin map](presentation/pinout.csv) · [Component survey](presentation/bom.csv)
+[Print one A4 page](presentation/board_reference.pdf) · [Two-page reference](presentation/contact_sheet.pdf) · [Mounting drawing](presentation/images/dimensions_a4.pdf) · [Pin map](presentation/pinout.csv) · [Component survey](presentation/bom.csv)
 
 ## Scope
 
@@ -168,6 +185,8 @@ def main(part):
             raise ValueError("Source changed during generation. Please rebuild.")
         (stage/"definition.sha256").write_text(sha256(config.read_bytes()).hexdigest())
         publish(stage,folder/"oomp_normalized")
+    from action_generate_readmes import generate
+    generate(ROOT, only=part)
     print("Built",folder)
 
 

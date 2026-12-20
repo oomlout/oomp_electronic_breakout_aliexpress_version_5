@@ -13,6 +13,7 @@
 <header>
 <div>
 <a href="{{ url_for('boards.index') }}">← Breakouts</a>
+{% if printable %} &nbsp; <a href="{{ filelink('output','Print one page') }}">Print A4 reference</a>{% endif %}
 <h1>{{ b.title or part_id }}</h1>
 <p>{{ b.variant or 'Add the board variant below.' }}</p>
 <code>{{ part_id }}</code>

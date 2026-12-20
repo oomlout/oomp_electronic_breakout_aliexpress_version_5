@@ -1,10 +1,29 @@
 """Generate an editable two-row interface. Never infer the circuit behind the pins."""
 import json
 import re
+from typing import NamedTuple
 from pathlib import Path
 from uuid import uuid5, NAMESPACE_URL
 
 FAMILY = "OOMP_MachineSolder"
+
+
+class Pin(NamedTuple):
+    number: int
+    connector: str
+    pad: int
+    signal: str
+
+
+def header_rows(spec):
+    """The source arrays are physical left to right. Count CCW from upper right."""
+    top, bottom = spec["J1"], spec["J2"]
+    if not top or len(top) != len(bottom):
+        raise ValueError("Two non-empty header rows of equal length are required")
+    return (
+        [Pin(i, "J1", i, net) for i, net in enumerate(reversed(top), 1)],
+        [Pin(len(top) + i, "J2", i, net) for i, net in enumerate(bottom, 1)],
+    )
 
 
 def build(board, target, catalog, share):
@@ -37,7 +56,7 @@ def build(board, target, catalog, share):
 
     w, h = board["breakout_pcb_width"], board["breakout_pcb_height"]
     pitch, gap = spec["pitch_mm"], spec["row_spacing_mm"]
-    rows = [spec["J1"], spec["J2"]]
+    rows = header_rows(spec)
     pads = re.findall(r'\(pad "(\d+)" thru_hole \w+ \(at 0 ([\d.]+)\)', mod)
     pins = re.findall(r'\(pin passive line \(at ([-.\d]+) ([-.\d]+) 0\)', sym)
     n = len(pads)
@@ -45,7 +64,7 @@ def build(board, target, catalog, share):
         raise ValueError("Header pin count disagrees with the OOMP footprint or symbol")
     if any(int(num) != i+1 or abs(float(y)-pitch*i) > 0.001 for i,(num,y) in enumerate(pads)):
         raise ValueError("Header pitch disagrees with the footprint")
-    nets = sorted(set(rows[0] + rows[1]))
+    nets = {pin.signal for row in rows for pin in row}
     if not all(re.fullmatch(r"[A-Za-z0-9_+./-]{1,32}", net) for net in nets):
         raise ValueError("Use short pin labels with no spaces")
     ox, oy = 100, 80
@@ -65,13 +84,16 @@ def build(board, target, catalog, share):
     matches = []
     for j, row in enumerate(rows):
         ref = "J" + str(j+1)
-        x, y = ox+(w-(n-1)*pitch)/2, oy+(h+gap*(2*j-1))/2
+        direction = -1 if j == 0 else 1
+        angle = 90 * direction
+        x = ox + (w - direction*(n-1)*pitch)/2
+        y = oy + (h + direction*gap)/2
         fp = mod[mod.index('(attr '):mod.rindex(')')]
         def pad(m):
-            return m[1] + ' (net "/' + row[int(m[2])-1] + '"))'
+            return m[1] + ' (net "/' + row[int(m[2])-1].signal + '"))'
         fp = re.sub(r'(\(pad "(\d+)" [^\n]+)\)', pad, fp)
-        fp = re.sub(r'(\(at 0 [\d.]+)\)',r'\1 90)',fp)
-        pcb.append(f'(footprint "{FAMILY}:{part}" (layer "F.Cu") (uuid "{uid("fp"+ref)}") (at {x} {y} 90) '
+        fp = re.sub(r'(\(at 0 [\d.]+)\)',lambda m: f"{m[1]} {angle})",fp)
+        pcb.append(f'(footprint "{FAMILY}:{part}" (layer "F.Cu") (uuid "{uid("fp"+ref)}") (at {x} {y} {angle}) '
                    f'(property "Reference" "{ref}" (at 0 0 0) (layer "F.SilkS") (hide yes)) '
                    f'(property "Value" "Header {n}P" (at 0 0 0) (layer "F.Fab") (hide yes)) '
                    f'(path "/{uid(ref)}") (sheetname "/") (sheetfile "working.kicad_sch") {fp})')
@@ -83,12 +105,15 @@ def build(board, target, catalog, share):
         for i in range(n):
             sch.append(f'(pin "{i+1}" (uuid "{uid(ref+":"+str(i))}"))')
         sch.append(f'(instances (project "working" (path "/{root}" (reference "{ref}") (unit 1)))))')
-        for i, net in enumerate(row):
+        for i, pin in enumerate(row):
+            net = pin.signal
             px, py = float(pins[i][0])+sx, sy-float(pins[i][1])
             sch.append(f'(label "{net}" (at {px:.4f} {py:.4f} 180) (effects (font (size 1.27 1.27)) (justify right bottom)))')
-            pcb.append(f'(gr_text "{net}" (at {x+i*pitch:.4f} {y+(3.8 if not j else -3.8):.4f} 90) '
+            sch.append(f'(text "Pin {pin.number}" (at {sx+5.08:.4f} {py:.4f} 0) (effects (font (size 1.1 1.1)) (justify left)))')
+            pcb.append(f'(gr_text "{net}" (at {x+direction*i*pitch:.4f} {y-3.8*direction:.4f} 90) '
                        '(layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.11))))')
-        matches.append(dict(reference=ref, oomp_id=part, footprint=FAMILY+":"+part, status="interface only"))
+        matches.append(dict(reference=ref, oomp_id=part, footprint=FAMILY+":"+part, status="interface only",
+                            board_pins=[pin.number for pin in row]))
     sch += ['(sheet_instances (path "/" (page "1")))',' )']
     pcb += [f'(gr_text "INTERFACE ONLY" (at {ox+w/2} {oy+h/2}) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.17))))',')']
     for ext, data in [('pcb',pcb),('sch',sch),('pro',['{}'])]:

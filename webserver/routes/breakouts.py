@@ -57,7 +57,8 @@ OUTPUTS = {
     "OOMP header PCB":"oomp/working.kicad_pcb","OOMP header schematic":"oomp/working.kicad_sch",
     "KiCad project":"oomp/working.kicad_pro","Footprint table":"oomp/fp-lib-table",
     "OOMP matches":"oomp/matches.json","DRC report":"oomp/working.kicad.drc","ERC report":"oomp/working.kicad.erc",
-    "Contact sheet":"presentation/contact_sheet.png","Printable sheet":"presentation/contact_sheet.pdf",
+    "Contact sheet":"presentation/contact_sheet.png","Two-page reference":"presentation/contact_sheet.pdf",
+    "Print one page":"presentation/board_reference.pdf",
     "Fully populated render":"presentation/images/pcb_3d_populated.png",
     "Interactive BOM":"presentation/ibom.html","Board explorer":"presentation/board_explorer.html",
 }
@@ -103,8 +104,8 @@ def generate(part_id):
             flash("Build failed. "+result.stderr.decode(errors="replace")[-480:],"error")
         else:
             current_app.config["PARTS_CACHE"].reload_changed()
-            flash("Board files refreshed." if b.get("interface") else
-                  "Populated and copied any supplied KiCad files. Add the interface to build the header study.","success")
+            flash("Board files refreshed." if (built(part_id)/"oomp/interface.step").is_file() else
+                  "A4 worksheet ready. Supply the geometry, header details and component survey for the full study.","success")
     except subprocess.TimeoutExpired:
         flash("Build timed out. Check the local KiCad installation.","error")
     finally:
@@ -158,6 +159,7 @@ def detail(part_id):
     marker=safe(out/"definition.sha256")
     stale=marker.exists() and marker.read_text()!=version
     return render_template("board.html",part_id=part_id,b=b,groups=groups,files=files,outputs=outputs,
+                           printable=safe(out/OUTPUTS["Print one page"]).is_file(),
                            prompt=research_prompt(part_id,b,groups,files),
                            version=version,stale=stale,editable=editable(part_id),
                            count=sum(r[3] for rows in groups.values() for r in rows),

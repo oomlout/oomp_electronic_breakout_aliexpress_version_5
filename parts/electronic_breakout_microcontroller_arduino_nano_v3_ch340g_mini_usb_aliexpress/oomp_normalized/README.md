@@ -4,7 +4,7 @@ ATmega328P-AU / CH340G / Mini-B / two 15-way headers
 
 ![Reference contact sheet](presentation/contact_sheet.png)
 
-[Printable sheet](presentation/contact_sheet.pdf) · [Mounting drawing](presentation/images/dimensions_a4.pdf) · [Pin map](presentation/pinout.csv) · [Component survey](presentation/bom.csv)
+[Print one A4 page](presentation/board_reference.pdf) · [Two-page reference](presentation/contact_sheet.pdf) · [Mounting drawing](presentation/images/dimensions_a4.pdf) · [Pin map](presentation/pinout.csv) · [Component survey](presentation/bom.csv)
 
 ## Scope
 

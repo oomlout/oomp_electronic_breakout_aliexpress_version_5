@@ -25,7 +25,7 @@ DETAILS = {
     "clearances_mm": "Documented overhangs, maximum heights and underside clearance in mm as text.",
     "measurements": "YAML mapping of actual sample measurements with method and units. Requires supplied measurements.",
     "electronics": "YAML mapping of documented ICs, supply, logic levels, clocks, functions and interfaces.",
-    "interface": "YAML mapping of header orientation, pitch_mm, row_spacing_mm and ordered pin names by connector. Use a header_id only if confirmed in OOMP.",
+    "interface": "YAML mapping of orientation, pitch_mm, row_spacing_mm and pin names in physical left-to-right order for J1 (top) and J2 (bottom). Board numbering runs counterclockwise from the upper right. Use a header_id only if confirmed in OOMP.",
     "components": "List of mappings with item, quantity, marking, status and confirmed OOMP ID (oomp) where known.",
     "component_review": "Describe unmatched components and possible identifications with evidence. Leave physical verification open.",
     "pinout_review": "Compare documented pin names and orientation. Report discrepancies without claiming physical verification.",
