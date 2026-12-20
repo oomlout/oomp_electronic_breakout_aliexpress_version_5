@@ -127,9 +127,23 @@ def details(board, images):
     return page.paper
 
 
+def thumbnail(image, presentation, name):
+    """Use a consistent print-page aspect ratio for the linked README grid."""
+    folder = presentation / "previews"
+    folder.mkdir(exist_ok=True)
+    view = image.convert("RGBA")
+    if name.startswith("pcb_"):
+        view = view.crop(view.getbbox())
+    view.thumbnail((490, 346), Image.Resampling.LANCZOS)
+    page = Image.new("RGB", (490, 346), "#F6F5F0" if name.startswith("pcb_") else "white")
+    page.paste(view, ((490-view.width)//2, (346-view.height)//2), view)
+    page.save(folder / (name+".webp"), quality=90, method=6)
+
+
 def save_summary(first, title, presentation):
     presentation.mkdir(exist_ok=True, parents=True)
     first.save(presentation / "contact_sheet.png")
+    thumbnail(first, presentation, "contact_sheet")
     first.save(presentation / "board_reference.pdf", resolution=WIDTH*25.4/297, quality=96, title=title)
 
 
@@ -173,10 +187,19 @@ def worksheet(board, source, presentation):
     save_summary(page.paper, title, presentation)
 
 
+def preview_gallery(first, second, presentation):
+    thumbnail(second, presentation, "survey")
+    thumbnail(first.crop((1570, 410, 2340, 1555)), presentation, "pinout")
+    for path in (presentation / "images").glob("*.png"):
+        with Image.open(path) as view:
+            thumbnail(view, presentation, path.stem)
+
+
 def create(board, presentation):
     images = presentation / "images"
     first = overview(board, images)
     second = details(board, images)
     save_summary(first, board["title"], presentation)
+    preview_gallery(first, second, presentation)
     first.save(presentation / "contact_sheet.pdf", resolution=WIDTH*25.4/297, quality=96,
                save_all=True, append_images=[second], title=board["title"])

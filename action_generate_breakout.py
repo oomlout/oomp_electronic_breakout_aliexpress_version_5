@@ -121,13 +121,18 @@ def normalized(b, dst, source):
             writer.writerows(row)
     from breakout_sheet import create
     create(b,presentation)
+    package_notes(b, dst)
+
+
+def package_notes(b, dst):
+    from readme_gallery import gallery
     (dst/"README.md").write_text(f"""# {b['title']}
 
 {b.get('variant','')}
 
-![Reference contact sheet](presentation/contact_sheet.png)
+AI-generated reference. Check the physical board before using the dimensions or pinout.
 
-[Print one A4 page](presentation/board_reference.pdf) · [Two-page reference](presentation/contact_sheet.pdf) · [Mounting drawing](presentation/images/dimensions_a4.pdf) · [Pin map](presentation/pinout.csv) · [Component survey](presentation/bom.csv)
+{gallery(dst)}
 
 ## Scope
 
@@ -136,8 +141,6 @@ def normalized(b, dst, source):
 {b.get('geometry_evidence','')}
 
 The [source manifest](original/source_manifest.yaml) identifies user files or a generated snapshot. Native files pass through to original_converted. The separate [OOMP project](oomp/working.kicad_pro) models two header rows only. Do not fabricate from this reference. See [ERC](oomp/working.kicad.erc) and [DRC](oomp/working.kicad.drc).
-
-[Bare STEP](oomp/bare.step) · [Header STEP](oomp/interface.step) · [Board](oomp/working.kicad_pcb) · [Schematic](oomp/working.kicad_sch) · [Matches](oomp/matches.json)
 
 Header footprint and symbol from the OOMP electronic catalogue. Local footprint silkscreen trimmed for edge clearance. The model is from the KiCad 3D library. [Library licence](oomp/libraries/LICENSE.md).
 
