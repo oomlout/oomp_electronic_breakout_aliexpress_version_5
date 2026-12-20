@@ -55,7 +55,7 @@ def component_table(norm):
             if is_match:
                 status = "Matched" if status != "interface model" else "Matched in header model"
             else:
-                status = "Candidate — unverified"
+                status = "Candidate — assumed, unverified" if "assumed" in state else "Candidate — unverified"
         rows.append(f"| {name} | {label(status or 'Unmatched')} |")
 
     for row in inventory:

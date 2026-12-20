@@ -27,7 +27,7 @@ Top view, USB left. Holes in mm from PCB centre, +X right, +Y up. Drawing and in
 
 Counterclockwise in top view. J1 spans 1–15 from right to left. J2 spans 16–30 from left to right. USB at left in the top view. Pin 1 is D1 at upper right. J1 and J2 arrays list signals in physical left-to-right order. Each OOMP connector uses local pads 1–15.
 
-Both OOMP header models are drawn on the front for the fit study. Verify actual side, soldering and projection. No exact CH340G catalogue ID found. Do not substitute CH340C or CH340E. MCU is a candidate until markings are read. Verify regulator and power selection, bridge clock, auto-reset circuit, LED polarity, bootloader, ICSP position and underside components.
+Both OOMP header models are drawn on the front for the fit study. Verify actual side, soldering and projection. The ICSP catalogue footprint has two columns of three through-hole pads at 2.54 mm pitch. Confirm header fit and pin 1 orientation on the sample. The red 0603 D13 LED is a user-specified assumption. Check the package, colour and polarity. No exact CH340G catalogue ID found. Do not substitute CH340C or CH340E. MCU is a candidate until markings are read. Verify regulator and power selection, bridge clock, auto-reset circuit, LED polarity, bootloader, ICSP position and underside components.
 
 [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
 

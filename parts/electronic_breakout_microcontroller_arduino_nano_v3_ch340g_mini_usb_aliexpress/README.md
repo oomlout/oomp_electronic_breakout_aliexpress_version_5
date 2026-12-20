@@ -30,8 +30,8 @@ This model shows the board outline and headers only. Verify the mounting pattern
 | USB UART · CH340G | manual only |
 | USB connector · Mini-B | footprint unknown |
 | Reset switch | footprint unknown |
-| ICSP · 2x3 | fitting unverified |
-| D13 LED | package unknown |
+| [ICSP header · 2×3 2.54 mm](https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin) | Matched |
+| [D13 LED · Red 0603](https://oom.lt/electronic_led_0603_red) | Candidate — assumed, unverified |
 | Remaining passives and power circuitry | inventory needed |
 
 [Package notes](oomp_normalized/README.md)

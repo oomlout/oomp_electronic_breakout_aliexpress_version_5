@@ -25,13 +25,16 @@ components:
 - item: Reset switch
   quantity: 1
   status: footprint unknown
-- item: ICSP
-  marking: 2x3
+- item: ICSP header
+  marking: 2×3 2.54 mm
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
   quantity: 1
-  status: fitting unverified
+  status: matched
 - item: D13 LED
+  marking: Red 0603
+  oomp: electronic_led_0603_red
   quantity: 1
-  status: package unknown
+  status: assumed, unverified
 - item: Remaining passives and power circuitry
   status: inventory needed
 connections: null
@@ -56,7 +59,10 @@ electronics:
   - RESET
   - GND
   logic_v: 5
-  matching_notes: No exact CH340G catalogue ID found. Do not substitute CH340C or
+  matching_notes: The ICSP catalogue footprint has two columns of three through-hole
+    pads at 2.54 mm pitch. Confirm header fit and pin 1 orientation on the sample.
+    The red 0603 D13 LED is a user-specified assumption. Check the package, colour
+    and polarity. No exact CH340G catalogue ID found. Do not substitute CH340C or
     CH340E. MCU is a candidate until markings are read.
   mcu: ATmega328P-AU
   mcu_evidence: Microchip ATmega328P family specification. Flash available to applications
@@ -158,6 +164,8 @@ sources:
   classic_reference: https://docs.arduino.cc/hardware/nano/
   classic_schematic: https://docs.arduino.cc/resources/schematics/A000005-schematics.pdf
   connector: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+  d13_led_candidate: https://oom.lt/electronic_led_0603_red
+  icsp_header: https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
   local_comparison: references/easyduino/oomp_normalized
   manual: https://manuals.plus/ae/1005006783113375
   microcontroller: https://www.microchip.com/en-us/product/atmega328p

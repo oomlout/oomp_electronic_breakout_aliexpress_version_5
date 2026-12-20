@@ -22,6 +22,8 @@ sources:
   classic_schematic: https://docs.arduino.cc/resources/schematics/A000005-schematics.pdf
   module_geometry: KiCad 10.99 Module/Arduino_Nano_WithMountingHoles.kicad_mod
   connector: https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+  icsp_header: https://oom.lt/electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+  d13_led_candidate: https://oom.lt/electronic_led_0603_red
   project_example: https://github.com/Hanqaqa/Easyduino
   project_difference: Easyduino has USB-C and CP2102N. Use only as a directory example. The Arduino original uses FT232RL.
 research_date: '2026-12-20'
@@ -47,7 +49,11 @@ electronics:
   mcu_specification: {package: TQFP-32, flash_kb: 32, sram_kb: 2, eeprom_bytes: 1024, adc_bits: 10}
   mcu_evidence: Microchip ATmega328P family specification. Flash available to applications depends on bootloader.
   placement_assumption: Both OOMP header models are drawn on the front for the fit study. Verify actual side, soldering and projection.
-  matching_notes: No exact CH340G catalogue ID found. Do not substitute CH340C or CH340E. MCU is a candidate until markings are read.
+  matching_notes: >-
+    The ICSP catalogue footprint has two columns of three through-hole pads at 2.54 mm pitch.
+    Confirm header fit and pin 1 orientation on the sample.
+    The red 0603 D13 LED is a user-specified assumption. Check the package, colour and polarity.
+    No exact CH340G catalogue ID found. Do not substitute CH340C or CH340E. MCU is a candidate until markings are read.
   serial_bridge: CH340G
   connector: USB Mini-B
   digital: D0-D13
@@ -74,8 +80,8 @@ components:
   - {item: USB UART, quantity: 1, marking: CH340G, status: manual only}
   - {item: USB connector, quantity: 1, marking: Mini-B, status: footprint unknown}
   - {item: Reset switch, quantity: 1, status: footprint unknown}
-  - {item: ICSP, quantity: 1, marking: 2x3, status: fitting unverified}
-  - {item: D13 LED, quantity: 1, status: package unknown}
+  - {item: ICSP header, quantity: 1, marking: 2×3 2.54 mm, status: matched, oomp: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin}
+  - {item: D13 LED, quantity: 1, marking: Red 0603, status: "assumed, unverified", oomp: electronic_led_0603_red}
   - {item: Remaining passives and power circuitry, status: inventory needed}
 connections: null
 component_review: null

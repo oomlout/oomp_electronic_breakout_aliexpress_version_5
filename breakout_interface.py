@@ -118,5 +118,15 @@ def build(board, target, catalog, share):
     pcb += [f'(gr_text "INTERFACE ONLY" (at {ox+w/2} {oy+h/2}) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.17))))',')']
     for ext, data in [('pcb',pcb),('sch',sch),('pro',['{}'])]:
         (target / ("working.kicad_"+ext)).write_text("\n".join(data)+"\n",encoding="utf-8")
+    # Catalogue matches need no invented PCB reference, position or net assignment.
+    for component in board.get("components", []):
+        code = component.get("oomp")
+        status = component.get("status", "")
+        if not code or status == "interface model":
+            continue
+        accepted = status in ("matched", "confirmed", "accepted")
+        matches.append(dict(item=component["item"], scope="inventory only", status=status,
+                            accepted=accepted, oomp_id=code if accepted else None,
+                            proposed_oomp_id=None if accepted else code))
     (target / "matches.json").write_text(json.dumps(matches,indent=2))
 
