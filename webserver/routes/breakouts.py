@@ -49,6 +49,8 @@ FILES = {
     "KiCad project":"kicad/working.kicad_pro",
 }
 OUTPUTS = {
+    "Pin guide":"presentation/images/pinout.png","Pin guide PDF":"presentation/images/pinout.pdf",
+    "Pin guide SVG":"presentation/images/pinout.svg",
     "A4 drawing":"presentation/images/dimensions_a4.pdf", "Dimensions":"presentation/images/dimensions.svg",
     "Pin table":"presentation/pinout.csv","BOM survey":"presentation/bom.csv",
     "Bare STEP":"oomp/bare.step","Interface STEP":"oomp/interface.step",
@@ -139,7 +141,7 @@ def index():
         part_id=path.parent.name
         _,b,_=record(part_id)
         choice = b.get("listing_selection") or {}
-        label = b.get("title") or ("Relay module" if choice else part_id)
+        label = b.get("title") or part_id
         if choice:
             label += f" · {choice['size']} · {choice['current_range']}"
         items.append((part_id,label))
@@ -168,6 +170,7 @@ def detail(part_id):
         listing = None
     return render_template("board.html",part_id=part_id,b=b,groups=groups,files=files,outputs=outputs,
                            codes=board_labels({"id":part_id}),
+                           has_pinout=all(safe(out/OUTPUTS[k]).is_file() for k in ("Pin guide","Pin guide PDF")),
                            listing=listing, survey=safe(out/OUTPUTS["Full survey"]).is_file(),
                            printable=safe(out/OUTPUTS["Print one page"]).is_file(),
                            prompt=research_prompt(part_id,b,groups,files),

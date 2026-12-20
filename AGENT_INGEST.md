@@ -14,7 +14,7 @@ $id = '<oomp_id>'
 Get-Content -Encoding UTF8 -LiteralPath "config/part_details/$id/working.yaml"
 ```
 
-**If the YAML contains relay_count, read [AGENT_RELAY.md](AGENT_RELAY.md) now.** It specifies the relay layout, dimension convention, candidate policy and required deliverables. A worksheet alone is an incomplete relay intake.
+**If the YAML contains relay_count, read [AGENT_RELAY.md](AGENT_RELAY.md) now.** It covers the evidence, accepted contact maps and the scope for a fresh mixed-connector implementation. A worksheet alone is an incomplete relay intake.
 
 Copy the exact ID from the request. The plan prints the definition, URL and missing model inputs. If the definition is absent or the ID differs, ask for the correct ID. Keep the existing taxonomy and any manual fields.
 
@@ -33,7 +33,7 @@ Copy the exact ID from the request. The plan prints the definition, URL and miss
 
 - Inspect each gallery thumbnail in order. Hover to zoom into markings. Read the expanded seller **Description** and **Specifications**. Ignore the AI overview, reviews and related products. Save concise observations with the image number, seller, selected option, date and conflicts. Distinguish a pack count from a per-board count. Leave live prices out.
 - Zoom the selected option itself, even if it duplicates a gallery thumbnail. Record observed text verbatim, including header labels, silk references and part codes. Keep selected voltage, photographed markings and confirmed hardware separate. Add the manual URL if shown, with review status.
-- Fix one component-side orientation. Follow arrows parallel to each edge. With the screws along the top, width is parallel to the row and height is perpendicular. Never sort the two numbers by size. Name the edge with the main connector. Read both faces. Mirror the reverse once when the same edge stays at the top. Distinguish large mounting holes from connector pads, vias and panel bushings. Count holes on both faces. If dimension arrows disagree with the taxonomy, preserve the ID and describe the difference.
+- Fix one component-side orientation. Follow arrows parallel to each edge. With the screws along the top, width is parallel to the row and height is perpendicular. Never sort the two numbers by size. Name the edge with the main connector. Read both faces. Mirror the reverse once when the same edge stays at the top. Distinguish large mounting holes from connector pads, vias and panel bushings. Count holes on both faces. Keep dimensions out of the taxonomy. Preserve the PCB colour token and any relay channel count. Put dimensions in breakout_pcb_width and breakout_pcb_height and explain conflicting evidence in geometry_evidence.
 - For photo estimates use a straight-on view with a known outline. Scale X and Y separately. Record the reference span and calculation, confidence and open checks. Never claim an estimate as a measurement. For a top-left point (u, v) on a W by H PCB, store the hole at [u − W/2, H/2 − v] in mm. Leave tolerances, materials, exact part numbers, current limits and unseen traces unresolved without evidence.
 - Use the local electronic catalogue only to identify **component** IDs. Check each proposed ID exists, with compatible pitch and package. A visually similar model is a candidate. Keep unmatched rows. Do not use the catalogue to replace the listing evidence.
 
@@ -59,11 +59,21 @@ Edit `config/part_details/<id>/working.yaml`. No duplicate keys. Never edit popu
 
 **Two equal header rows** follow the [Nano layout](config/part_details/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml). Use header_id, pitch_mm, row_spacing_mm and J1 (top) and J2 (bottom) arrays, each left to right. The generator numbers counterclockwise from upper right.
 
-**One screw terminal row** follows the [motor controller layout](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml). Set kind to screw_terminal, terminal_id to a local OOMP ID, pitch_mm, pad_inset_mm from the lower edge and J1 left to right. Add orientation, numbering, row_order, model_note, a legend per pin and up to four short survey pairs. The connector is centred. A candidate model is unverified. Quote unusual labels. Use T1, T2 and so on for genuinely unknown labels if positions are known.
+**One screw terminal row** follows the [motor controller layout](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/working.yaml). Set kind to screw_terminal, terminal_id to a local OOMP ID, pitch_mm, pad_inset_mm from the lower edge and J1 left to right. Add orientation, numbering, row_order, model_note, a legend per pin and up to four short survey pairs. The connector is centred. A candidate model is unverified. Quote unusual labels. Use T1, T2 and so on for genuinely unknown labels if positions are known.
 
-**Relay banks** use [the relay guide](AGENT_RELAY.md). Complete all supported stages with an explicitly provisional fit study.
+**Relay boards** follow [the relay guide](AGENT_RELAY.md). Preserve accepted contact names. A fresh dual run includes the required generator work for mixed connectors.
 
 **Other layouts or insufficient evidence** get a worksheet. Never force a board into the wrong layout, invent holes or create unsupported pins. Report what prevents a full study. Keep supplier CAD and hand-traced designs separate from the generated interface. Do not infer a full circuit from appearance.
+
+### Connector drawing
+
+Keep board dimensions in geometry fields. Keep known PCB colour and variant in taxonomy. The size of a seller option stays in the evidence.
+
+Add `interface.pin_descriptions` keyed by each connector signal. Describe the observed function in a short phrase. Identify unknown positions by location. Use `pin_names` for silk aliases, `port_label` for a documented port and `pinout_note` for a short verification note. For two parallel headers store J1 and J2 in physical left-to-right order. The generator counts counterclockwise from the upper right, then turns the drawing so pin 1 is at the upper left. Keep unlocated connectors separate.
+
+Review `presentation/images/pinout.pdf` and the PNG and SVG beside it. Compare each leader, pin name, pad and description with `presentation/pinout.csv`. Follow the [OOBB print style](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/presentation/STYLE.md) with one title, a white page, fine teal leaders and yellow at pin 1. Keep the outline and table side by side. Omit slide banners, cards and breadcrumb headings.
+
+Display the board link as `oom.lt/<six lowercase MD5 digits>` and target this repository’s `parts/<id>` folder. Check the four BIP39 words and MD5-6. Link a verified OOBB holder separately. Preserve legacy holder folder names in `config/holder_links.yaml` and flag fit discrepancies. Do not claim a public redirect has been registered.
 
 ## 5. Build and review
 

@@ -49,7 +49,7 @@ A standalone SVG sized in millimetres.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Use Arial Narrow Bold at actual size. Both formats share the same layout. The footer reserves 1.5 mm between the BIP39 phrase and the six hexadecimal digits on the smaller label. Use the same part_id and phrase length as the drawing. Shorten a value if it will not fit. Inspect the printed result after changing the font or using non-ASCII text. See helper/A4_GUIDE.md.
 

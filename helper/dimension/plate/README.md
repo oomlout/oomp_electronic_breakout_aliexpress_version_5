@@ -50,7 +50,7 @@ A standalone SVG by default, or a framed landscape A4 sheet.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Keep the standalone SVG. For the A4 companion, draw the frame and title block around the views. Reserve space for dimensions, then scale geometry equally on both axes. Keep line weights, label sizes and extension gaps fixed on paper. Check the printed 50 mm bar at actual size. See helper/A4_GUIDE.md.
 

@@ -4,15 +4,15 @@ Counts refer to selection rules. A match does not guarantee a generated output. 
 
 | Category | Matched | Unmatched |
 | --- | ---: | ---: |
-| [dimension](dimension/README.md) | 3 | 1 |
-| [label](label/README.md) | 4 | 0 |
-| [three_d](three_d/README.md) | 1 | 3 |
+| [dimension](dimension/README.md) | 5 | 7 |
+| [label](label/README.md) | 12 | 0 |
+| [three_d](three_d/README.md) | 1 | 11 |
 
 ## Unmatched dimension
 
-- part (1)
+- breakout (7)
 
 ## Unmatched three_d
 
+- breakout (9)
 - other (2)
-- part (1)

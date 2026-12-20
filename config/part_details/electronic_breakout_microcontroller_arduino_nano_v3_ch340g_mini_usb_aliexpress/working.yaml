@@ -66,6 +66,37 @@ electronics:
   builtin_led: D13
   unknowns: Verify regulator and power selection, bridge clock, auto-reset circuit, LED polarity, bootloader, ICSP position and underside components.
 interface:
+  pinout_note: Classic Nano functions. Confirm the header labels on your board.
+  port_label: Mini-B USB
+  pin_descriptions:
+    D1: Digital I/O · UART transmit (TX)
+    D0: Digital I/O · UART receive (RX)
+    RESET: Microcontroller reset input
+    GND: Ground reference
+    D2: Digital input or output
+    D3: Digital I/O · PWM output
+    D4: Digital input or output
+    D5: Digital I/O · PWM output
+    D6: Digital I/O · PWM output
+    D7: Digital input or output
+    D8: Digital input or output
+    D9: Digital I/O · PWM output
+    D10: PWM output · SPI chip select (SS)
+    D11: PWM output · SPI data out (COPI)
+    D12: Digital I/O · SPI data in (CIPO)
+    D13: SPI clock (SCK) · onboard LED
+    +3V3: 3.3 V supply rail
+    AREF: Analog converter reference
+    A0: Analog input 0
+    A1: Analog input 1
+    A2: Analog input 2
+    A3: Analog input 3
+    A4: Analog input 4 · I²C data (SDA)
+    A5: Analog input 5 · I²C clock (SCL)
+    A6: Analog input 6 only
+    A7: Analog input 7 only
+    +5V: 5 V supply rail
+    VIN: Input to the onboard regulator
   header_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
   pitch_mm: 2.54
   row_spacing_mm: 15.24

@@ -16,7 +16,8 @@ import yaml
 from helper.dimension.breakout_board.working import action
 from part_details import SOURCE, definition_id
 import breakout_interface
-from relay_study import expand as expand_relay
+import breakout_pinout
+from oomp_labels import link_pdf
 
 ROOT = Path(__file__).resolve().parent
 BASE = Path(os.getenv("KICAD_ROOT", "C:/Program Files/KiCad/10.99"))
@@ -45,13 +46,14 @@ def drawings(b, images):
     holes = [[round(w/2+x,3), round(h/2-y,3)] for x,y in b["mounting_holes"]]
     for paper, name in [("standalone","dimensions"),("a4","dimensions_a4")]:
         diagram = action(b["id"],w,h,b["thickness_mm"],b["corner_radius_mm"],
-                         b["hole_diameter_mm"] if holes else 0,holes,paper)
+                         b["hole_diameter_mm"],holes,paper)
         svg = images / (name+".svg")
         svg.write_text(diagram.replace("AI-generated example. Verify dimensions before drilling.",
                                       "Provisional geometry. Verify against a sample before drilling."),encoding="utf-8")
         export_svg(svg, svg.with_suffix(".png"))
         if paper == "a4":
             export_svg(svg, svg.with_suffix(".pdf"))
+            link_pdf(svg.with_suffix(".pdf"), b, (297,210), {"url":(120,172,149,177)})
 
 
 def render(pcb, output, width, height, side, rotation, args):
@@ -73,27 +75,14 @@ def render(pcb, output, width, height, side, rotation, args):
 def study_gaps(b):
     interface = b.get("interface") or {}
     terminal = interface.get("kind") == "screw_terminal"
-    required = ("terminal_id","pitch_mm","pad_inset_mm","J1") if terminal else ("header_id","pitch_mm","row_spacing_mm","J1","J2")
+    mixed = interface.get("kind") == "mixed"
+    required = ("connectors",) if mixed else (("terminal_id","pitch_mm","pad_inset_mm","J1") if terminal else ("header_id","pitch_mm","row_spacing_mm","J1","J2"))
     missing = [key for key in ("title","breakout_pcb_width","breakout_pcb_height",
                                "thickness_mm","corner_radius_mm","hole_diameter_mm","components")
                if b.get(key) is None or b[key] in ("", [])]
-    if b.get("relay_count"):
-        if interface.get("kind") != "relay_bank":
-            return ["interface.kind (relay_bank, see AGENT_RELAY.md)", *missing]
-        if b.get("mounting_holes") == [] and interface.get("mounting_note"):
-            missing = [key for key in missing if key != "hole_diameter_mm"]
-        elif len(b.get("mounting_holes") or []) not in (2,4):
-            missing.append("mounting_holes (2 or 4, or [] with mounting_note for omitted bores)")
-        missing.extend("interface."+key for key in ("terminal_id","channel_spacing_mm","pad_inset_mm","mask","orientation","model_note","survey")
-                       if not interface.get(key))
-        if not isinstance(interface.get("headers"), list):
-            missing.append("interface.headers")
-        if not (b.get("study_geometry") or {}).get("channel_boxes"):
-            missing.append("study_geometry.channel_boxes")
-        return missing
-    if len(b.get("mounting_holes") or []) not in (2,4):
+    if len(b.get("mounting_holes") or []) not in ((0,2,4) if mixed and interface.get("mounting_note") else (2,4)):
         missing.append("mounting_holes (2 or 4)")
-    if not (terminal or interface.get("header_id") or interface.get("J2")):
+    if not (mixed or terminal or interface.get("header_id") or interface.get("J2")):
         missing.append("interface (dual headers or screw_terminal)")
     else:
         missing.extend("interface."+key for key in required if not interface.get(key))
@@ -104,11 +93,9 @@ def normalized(b, dst, source):
     """Keep received native CAD separate from the generated interface study."""
     oomp = dst/"oomp"
     interface = b.get("interface") or {}
-    terminal = interface.get("kind") == "screw_terminal"
+    terminal = interface.get("kind") in ("screw_terminal", "mixed")
     interface_study = not study_gaps(b)
     if interface_study:
-        b = expand_relay(b)
-        interface = b["interface"]
         print("Building connector model and local libraries", flush=True)
         breakout_interface.build(b, oomp, ROOT.parent/"oomp_electronic_version_5/parts", BASE/"share/kicad")
         licence = ROOT/"references/easyduino/oomp_normalized/oomp/libraries/LICENSE.md"
@@ -134,7 +121,8 @@ def normalized(b, dst, source):
         files = [dict(path=p.name,sha256=sha256(p.read_bytes()).hexdigest()) for p in sorted(original.glob("working.*"))]
     else:
         return
-    manifest = dict(format="kicad", origin="user supplied" if uploaded.exists() and any(uploaded.glob("working.kicad_*")) else ("generated relay interface" if b.get("relay_count") else "generated terminal interface" if terminal else "generated header interface"),
+    generated_origin = "generated mixed connector interface" if interface.get("kind") == "mixed" else ("generated terminal interface" if terminal else "generated header interface")
+    manifest = dict(format="kicad", origin="user supplied" if uploaded.exists() and any(uploaded.glob("working.kicad_*")) else generated_origin,
                     scope="OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.", files=files)
     (original/"source_manifest.yaml").write_text(yaml.safe_dump(manifest),encoding="utf-8")
     if not interface_study:
@@ -147,12 +135,7 @@ def normalized(b, dst, source):
     for name, side, rotation in [("pcb_isometric","top",iso), ("pcb_front","top","0,0,0"), ("pcb_back","bottom","0,0,0")]:
         width, height = ("3200", "1700") if name == "pcb_isometric" else ("1600", "850")
         args = ["--use-board-stackup-colors"] if interface.get("mask") else []
-        if b.get("relay_count"):
-            width, height = ("2100","1480") if name == "pcb_isometric" else ("1600","1200")
-            if name == "pcb_isometric":
-                args += ["--quality","high"]
-                rotation = "325,0,165"
-        elif terminal:
+        if terminal:
             args += ["--quality","high"]
             width, height = ("2400","1550") if name == "pcb_isometric" else ("1600","1960")
         render(pcb, images/(name+".png"), width, height, side, rotation, args)
@@ -166,16 +149,25 @@ def normalized(b, dst, source):
     run(CLI,"pcb","drc","--schematic-parity","-o",oomp/"working.kicad.drc",pcb)
     (oomp/"working.kicad_prl").unlink(missing_ok=True)
     drawings(b, images)
-    presentation = images.parent
+    presentation_files(b, dst)
+
+
+def presentation_files(b, dst):
+    """Build the reference sheets from existing board views and the pin inventory."""
+    presentation = dst/"presentation"
+    images = presentation/"images"
     with (presentation/"bom.csv").open("w",encoding="utf-8",newline="") as f:
         writer = csv.DictWriter(f,fieldnames=["item","quantity","marking","status","oomp"])
         writer.writeheader()
         writer.writerows({key:row.get(key,"") for key in writer.fieldnames} for row in b["components"])
-    with (presentation/"pinout.csv").open("w",encoding="utf-8",newline="") as f:
-        writer = csv.writer(f)
-        writer.writerow(["Board pin","Connector","Local pad","Signal"])
-        for row in breakout_interface.connector_rows(b["interface"]):
-            writer.writerows(row)
+    print("Drawing labelled connector guide and pin table", flush=True)
+    breakout_pinout.write_csv(b, presentation/"pinout.csv")
+    guide = images/"pinout.svg"
+    guide.write_text(breakout_pinout.svg(b),encoding="utf-8",newline="\n")
+    export_svg(guide, guide.with_suffix(".png"), 2520)
+    export_svg(guide, guide.with_suffix(".pdf"))
+    link_pdf(guide.with_suffix(".pdf"), b, (1680,1188),
+             {"url":(77,1078,235,1110), "holder_url":(890,1078,1035,1110)})
     print("Composing print pages and previews", flush=True)
     from breakout_sheet import create
     create(b,presentation)
@@ -242,19 +234,25 @@ def verify(part, values, config):
     pres = norm/"presentation"
     expected = [folder/"README.md", folder/"README_AI.md", pres/"contact_sheet.png", pres/"board_reference.pdf"]
     gaps = study_gaps(values)
-    if values.get("relay_count") and gaps:
-        raise ValueError("Incomplete relay study: " + ", ".join(gaps))
     if not gaps:
-        if values.get("relay_count"):
-            expected.extend([pres/"survey.png",norm/"oomp/libraries/envelopes.step"])
         expected.extend(pres/name for name in ("contact_sheet.pdf","pinout.csv","bom.csv",
                                                "images/dimensions_a4.pdf","images/pcb_front.png",
                                                "images/pcb_back.png","images/pcb_isometric.png","images/schematic.svg"))
         expected.extend(norm/"oomp"/name for name in ("working.kicad_pcb","working.kicad_sch","working.kicad_pro",
                                                       "bare.step","interface.step","matches.json"))
         with (pres/"pinout.csv").open(encoding="utf-8", newline="") as stream:
-            rows = list(csv.reader(stream))[1:]
-        if rows != [list(map(str,pin)) for row in breakout_interface.connector_rows(expand_relay(values)["interface"]) for pin in row]:
+            columns, *rows = csv.reader(stream)
+        guide = pres/"images/pinout.svg"
+        current = dict(values, id=part)
+        if guide.exists() or current["interface"].get("pin_descriptions"):
+            expected.extend([guide, guide.with_suffix(".pdf"), guide.with_suffix(".png"), pres/"previews/pinout.webp"])
+            correct = breakout_pinout.inventory(current)
+            if columns != breakout_pinout.COLUMNS:
+                raise ValueError("Pin table columns have changed. Rebuild this board.")
+        else:
+            # Older unmodified references only have four columns.
+            correct = [pin for row in breakout_interface.connector_rows(current["interface"]) for pin in row]
+        if rows != [list(map(str,pin)) for pin in correct]:
             raise ValueError("Pin CSV disagrees with definition")
         with (pres/"bom.csv").open(encoding="utf-8", newline="") as stream:
             if len(list(csv.DictReader(stream))) != len(values["components"]):
@@ -294,24 +292,19 @@ def main(part, plan=False, check=False):
     if plan:
         print("Definition:", config)
         print("Open this exact item in the visible in-app browser:",values.get("webpage_aliexpress") or "URL MISSING")
-        if values.get("relay_count"):
+        if values.get("listing_selection"):
             selection = values["listing_selection"]
             print("Select Size =", selection["size"], "and Current Range =", selection["current_range"])
-            print("Follow AGENT_RELAY.md. A worksheet alone is incomplete.")
         print("If unavailable or wrong, stop and ask for help. Never look elsewhere.")
         gaps = study_gaps(values)
         if gaps:
-            print("Relay study needs:" if values.get("relay_count") else "Worksheet only. Missing:", ", ".join(gaps))
+            print("Worksheet only. Missing:", ", ".join(gaps))
         else:
-            expand_relay(values)
+            breakout_pinout.inventory(values)
             print("Interface inputs present. Verify evidence and library IDs.")
         return
     if check:
         return verify(part, values, config)
-    if values.get("relay_count"):
-        if study_gaps(values):
-            raise ValueError("Relay study incomplete. See AGENT_RELAY.md and supply: "+", ".join(study_gaps(values)))
-        expand_relay(values)
     sys.path[1:1] = [str(ROOT.parent/s) for s in ("oomlout_oomp_version_5","oomlout_roboclick")]
     import working_oomp_populate, working_oomp
     print("Populating", part, flush=True)

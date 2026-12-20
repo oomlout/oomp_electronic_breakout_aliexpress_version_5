@@ -51,7 +51,7 @@ One landscape A4 SVG with boxed views and a scaled drawing or label comparison.
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 See helper/A4_GUIDE.md and helper/a4_review.pdf. Use jack.py for a multi-view layout, resistor.py for a tiny package and labels.py for actual-size labels. The projects share the print style. These examples reproduce two specific electronics records using local data, three BIP39 words and the six-digit MD5 prefix. The standard plate and labels use four words. Projection paths come from the approved CAD views and carry NTS. The optional projection.py accepts new CadQuery shapes. Review source dimensions and panel clearance before fabricating. Regenerate the PDF with python -m helper.dimension.a4_examples.build.
 

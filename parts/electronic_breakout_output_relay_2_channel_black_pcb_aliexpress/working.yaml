@@ -1,0 +1,892 @@
+bip_39_2_word_array:
+- edge
+- left
+bip_39_2_word_no_space: edgeleft
+bip_39_2_word_space: edge left
+bip_39_2_word_underscore: edge_left
+bip_39_3_word_array:
+- edge
+- left
+- such
+bip_39_3_word_no_space: edgeleftsuch
+bip_39_3_word_space: edge left such
+bip_39_3_word_underscore: edge_left_such
+bip_39_4_word_array:
+- edge
+- left
+- such
+- slogan
+bip_39_4_word_no_space: edgeleftsuchslogan
+bip_39_4_word_space: edge left such slogan
+bip_39_4_word_underscore: edge_left_such_slogan
+bip_39_full_array:
+- edge
+- left
+- such
+- slogan
+- foster
+- average
+- organ
+- rotate
+- domain
+- gorilla
+- bridge
+- excite
+bip_39_full_no_space: edgeleftsuchsloganfosteraverageorganrotatedomaingorillabridgeexcite
+bip_39_full_space: edge left such slogan foster average organ rotate domain gorilla
+    bridge excite
+bip_39_full_underscore: edge_left_such_slogan_foster_average_organ_rotate_domain_gorilla_bridge_excite
+board_revision: null
+breakout_pcb_height: 51
+breakout_pcb_width: 39
+component_review: null
+components:
+-   item: Relay cases
+    marking: "JQC-3FF-S-Z \xB7 5VDC in photo; delivered coil unknown"
+    quantity: 2
+    status: unmatched
+-   item: Output screw blocks
+    marking: "Three positions each \xB7 5 mm assumed"
+    oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    quantity: 2
+    status: candidate
+-   item: Control header
+    marking: "GND IN1 IN2 VCC \xB7 2.54 mm assumed"
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: Jumper header
+    marking: "JD-VCC VCC GND \xB7 2.54 mm assumed"
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    quantity: 1
+    status: candidate
+-   item: Jumper shunt
+    marking: "Blue \xB7 bridges two positions"
+    quantity: 1
+    status: unmatched
+-   item: Four-pin devices
+    marking: "Black packages \xB7 codes unreadable"
+    quantity: 2
+    status: unmatched
+-   item: Driver devices
+    marking: "Q references \xB7 codes unreadable"
+    quantity: 2
+    status: unmatched
+-   item: Diodes
+    marking: "D1 D2 \xB7 codes unreadable"
+    quantity: 2
+    status: unmatched
+-   item: Chip resistors
+    marking: "R1 R2 R3 R4 \xB7 values unreadable"
+    quantity: 4
+    status: unmatched
+-   item: Indicators
+    marking: "IN1 IN2 silk \xB7 colour unknown"
+    quantity: 2
+    status: unmatched
+connections: null
+contact_map:
+    descriptions:
+        COM1: Switches from NC1 at rest to NO1 when energised.
+        COM2: Switches from NC2 at rest to NO2 when energised.
+        NC1: Connected to COM1 at rest. Opens when the coil energises.
+        NC2: Connected to COM2 at rest. Opens when the coil energises.
+        NO1: Open at rest. Connects to COM1 when the coil energises.
+        NO2: Open at rest. Connects to COM2 when the coil energises.
+    evidence: "Seller video at 00:07\u201300:08 on the configured item. Both printed\
+        \ switch symbols show the centre blade resting against the left contact. Order\
+        \ accepted by the user."
+    numbering: Blocks are numbered from the left. Input-to-block mapping is a separate
+        check.
+    order_left_to_right:
+    -   - NC1
+        - COM1
+        - NO1
+    -   - NC2
+        - COM2
+        - NO2
+    orientation: Component side facing you, screw terminals along the top edge.
+    status: accepted
+continuity_review: null
+coordinate_system: Component face with output screws at top; hole coordinates would
+    be centre-origin, +Y up. Connector and envelope coordinates use upper-left origin,
+    +Y down.
+corner_radius_mm: 0
+directory: parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+electronics:
+    function: Seller describes a two-channel relay output with optocouplers and low-level
+        control.
+    matching_notes: Connector footprints are dimension candidates with assumed pitches.
+        Local 12 V JQC-3FF SPST-NO relay is rejected because the seller describes
+        SPDT and the photo says 5VDC.
+    placement_assumption: Connector rows and clearance solids are approximate; no
+        internal circuit or traces are inferred.
+    unknowns: Confirm delivered coil voltage, each input-to-output block mapping,
+        pin pitch, jumper and isolation, electrical limits, markings, mounting centres
+        and reverse artwork.
+geometry_evidence: Seller two-way diagram labels 39 mm along the screw row and 51
+    mm perpendicular. Four apparent bores are visible on the front; reverse not shown.
+    Seller claims diameter 3.1 mm. Perspective does not establish dependable centres,
+    so bores are omitted. Thickness 1.6 mm and square corners are study assumptions.
+    In the near-front diagram the 39 mm edge spans roughly 140 pixels and the 51 mm
+    edge 180 pixels, about 0.279 and 0.283 mm/pixel respectively before perspective
+    correction. Relay centres are about 65 pixels apart along the first edge, roughly
+    18 mm. Envelope and connector positions are low-confidence clearance estimates,
+    not measurements. Check dimensions, bores, pitch and component placements on a
+    sample before manufacturing.
+hole_diameter_mm: 3.1
+id: electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+identity_evidence: On 2026-12-20 the exact item was checked in the in-app browser
+    at EARU AUTO Store. Both 2 Way and 12V were actively selected and read back. The
+    selected option image depicts two relay cases on a black PCB. No sample was examined.
+interface:
+    body_rgb:
+    - 0.08
+    - 0.36
+    - 0.83
+    connectors:
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 15.5
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J1
+        signals:
+        - NC1
+        - COM1
+        - NO1
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 33.5
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J2
+        signals:
+        - NC2
+        - COM2
+        - NO2
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 23
+        - 46
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - GND
+        - IN1
+        - IN2
+        - VCC
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pad1_mm:
+        - 6
+        - 46
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - JD-VCC
+        - VCC_J
+        - GND_J
+    kind: mixed
+    mask: Black
+    model_note: Provisional fit study with accepted contact order. No internal circuitry
+        or continuity test is implied.
+    mounting_note: Bores omitted from study, locations unverified.
+    numbering: Physical positions left to right, outputs then control and jumper headers.
+    orientation: Component side, output screws at top, controls at bottom.
+    pin_descriptions:
+        COM1: Switches from NC1 at rest to NO1 when energised.
+        COM2: Switches from NC2 at rest to NO2 when energised.
+        GND: Control supply ground, according to seller.
+        GND_J: Jumper header GND silk; connection unverified.
+        IN1: Control input. Verify which relay operates.
+        IN2: Control input. Verify which relay operates.
+        JD-VCC: Relay supply label; jumper function unverified.
+        NC1: Connected to COM1 at rest. Opens when the coil energises.
+        NC2: Connected to COM2 at rest. Opens when the coil energises.
+        NO1: Open at rest. Connects to COM1 when the coil energises.
+        NO2: Open at rest. Connects to COM2 when the coil energises.
+        VCC: Control supply positive, according to seller.
+        VCC_J: Jumper header VCC silk; connection unverified.
+    pin_names:
+        GND_J: GND
+        VCC_J: VCC
+    pinout_note: Contact order accepted from seller video. Verify on a sample; check
+        which input controls each block.
+    placement: Candidate terminal blocks on approximately 18 mm centres; all pitch
+        and positions are provisional.
+    row_order: Two three-way output groups followed by the control and jumper headers.
+        Input-to-block mapping is a separate check.
+    survey:
+    -   - Selection
+        - "2 Way \xB7 12V; photo says 5VDC"
+    -   - Seller outline
+        - "39 \xD7 51 mm; verify on a sample"
+    -   - Mounting
+        - Four shown; bores omitted pending check
+    -   - Check
+        - Input mapping, connector pitch and coil voltage
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-20'
+    conflicts:
+    - Selected 12V differs from the 5VDC case marking in the option photo; delivered
+        hardware unknown.
+    - Description says Songle while the photographed relay case says JQC-3FF-S-Z;
+        exact manufacturer and coil are unconfirmed.
+    item: '1005002867727977'
+    observations:
+    - "01 \xB7 Video thumbnail shows the family. Accepted contact map records the\
+        \ two switch symbols at 00:07\u201300:08; input-to-block mapping remains open."
+    - "02 \xB7 Group photo includes multiple relay counts, including a black two-relay\
+        \ board."
+    - "03 \xB7 One-relay board, a different option."
+    - "04 \xB7 Four-relay board, a different option."
+    - "05 \xB7 Eight-relay board, a different option."
+    - "06 \xB7 Two-way diagram depicts four apparent corner bores; 39 mm parallel\
+        \ to six output screws, 51 mm perpendicular. Diagram calls A GND, B control\
+        \ port, C positive supply."
+    - "07 \xB7 Product-character graphic depicts a different single-channel board;\
+        \ its terminal diagram is not transferred here."
+    - "2 Way option \xB7 Two blue cases read 5VDC and JQC-3FF-S-Z. Six screws form\
+        \ two three-position groups. PCB silk reads 2 Relay Module. Four apparent\
+        \ mounting bores on the component face. No reverse view was found."
+    - "2 Way zoom \xB7 Four-pin header silk reads GND, IN1, IN2, VCC. Separate three-pin\
+        \ jumper header reads JD-VCC, VCC, GND; blue shunt covers two pins. References\
+        \ include Q1, D1, D2, R1, R2, R3, R4, IN1, IN2. Four-pin device codes and\
+        \ resistor values remain unreadable."
+    - Expanded description claims four 3.1 mm mounting holes, SPDT contacts, optocoupler
+        isolation, low-level activation and electrical ratings. These are seller claims,
+        not verified limits.
+    - Expanded specifications identify DC electromagnetic relay and list 12V as well
+        as 5V 12V 24V for the family.
+    selected_variant: 2 Way, 12V
+    source: Exact listing in the in-app browser; option image, seller gallery and
+        expanded description and specifications. Manual link recorded only; not reviewed.
+        AI overview and reviews excluded.
+    store: EARU AUTO Store
+    unit_of_record: one board
+listing_selection:
+    current_range: 12V
+    size: 2 Way
+md5: 464fe761e5f5c01fa71de140ec946f27
+md5_10: 464fe761e5
+md5_10_upper: 464FE761E5
+md5_5: 464fe
+md5_5_upper: 464FE
+md5_6: 464fe7
+md5_6_alpha: 2qrjbb
+md5_6_alpha_legacy: 2qrjb
+md5_6_alpha_upper: 2QRJBB
+md5_6_upper: 464FE7
+measurements: null
+mounting_holes: []
+name: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+name_no_class: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+name_no_size: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+name_no_type: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+name_proper: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+name_space: electronic breakout output relay 2 channel black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 2 CHANNEL BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: edge left such slogan
+            bip_39_4_word_underscore: edge_left_such_slogan
+            board_revision: null
+            breakout_pcb_height: 51
+            breakout_pcb_width: 39
+            component_review: null
+            components:
+            -   item: Relay cases
+                marking: "JQC-3FF-S-Z \xB7 5VDC in photo; delivered coil unknown"
+                quantity: 2
+                status: unmatched
+            -   item: Output screw blocks
+                marking: "Three positions each \xB7 5 mm assumed"
+                oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                quantity: 2
+                status: candidate
+            -   item: Control header
+                marking: "GND IN1 IN2 VCC \xB7 2.54 mm assumed"
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: Jumper header
+                marking: "JD-VCC VCC GND \xB7 2.54 mm assumed"
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                quantity: 1
+                status: candidate
+            -   item: Jumper shunt
+                marking: "Blue \xB7 bridges two positions"
+                quantity: 1
+                status: unmatched
+            -   item: Four-pin devices
+                marking: "Black packages \xB7 codes unreadable"
+                quantity: 2
+                status: unmatched
+            -   item: Driver devices
+                marking: "Q references \xB7 codes unreadable"
+                quantity: 2
+                status: unmatched
+            -   item: Diodes
+                marking: "D1 D2 \xB7 codes unreadable"
+                quantity: 2
+                status: unmatched
+            -   item: Chip resistors
+                marking: "R1 R2 R3 R4 \xB7 values unreadable"
+                quantity: 4
+                status: unmatched
+            -   item: Indicators
+                marking: "IN1 IN2 silk \xB7 colour unknown"
+                quantity: 2
+                status: unmatched
+            connections: null
+            contact_map:
+                descriptions:
+                    COM1: Switches from NC1 at rest to NO1 when energised.
+                    COM2: Switches from NC2 at rest to NO2 when energised.
+                    NC1: Connected to COM1 at rest. Opens when the coil energises.
+                    NC2: Connected to COM2 at rest. Opens when the coil energises.
+                    NO1: Open at rest. Connects to COM1 when the coil energises.
+                    NO2: Open at rest. Connects to COM2 when the coil energises.
+                evidence: "Seller video at 00:07\u201300:08 on the configured item.\
+                    \ Both printed switch symbols show the centre blade resting against\
+                    \ the left contact. Order accepted by the user."
+                numbering: Blocks are numbered from the left. Input-to-block mapping
+                    is a separate check.
+                order_left_to_right:
+                -   - NC1
+                    - COM1
+                    - NO1
+                -   - NC2
+                    - COM2
+                    - NO2
+                orientation: Component side facing you, screw terminals along the
+                    top edge.
+                status: accepted
+            continuity_review: null
+            coordinate_system: Component face with output screws at top; hole coordinates
+                would be centre-origin, +Y up. Connector and envelope coordinates
+                use upper-left origin, +Y down.
+            corner_radius_mm: 0
+            directory: parts\electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+            electronics:
+                function: Seller describes a two-channel relay output with optocouplers
+                    and low-level control.
+                matching_notes: Connector footprints are dimension candidates with
+                    assumed pitches. Local 12 V JQC-3FF SPST-NO relay is rejected
+                    because the seller describes SPDT and the photo says 5VDC.
+                placement_assumption: Connector rows and clearance solids are approximate;
+                    no internal circuit or traces are inferred.
+                unknowns: Confirm delivered coil voltage, each input-to-output block
+                    mapping, pin pitch, jumper and isolation, electrical limits, markings,
+                    mounting centres and reverse artwork.
+            geometry_evidence: Seller two-way diagram labels 39 mm along the screw
+                row and 51 mm perpendicular. Four apparent bores are visible on the
+                front; reverse not shown. Seller claims diameter 3.1 mm. Perspective
+                does not establish dependable centres, so bores are omitted. Thickness
+                1.6 mm and square corners are study assumptions. In the near-front
+                diagram the 39 mm edge spans roughly 140 pixels and the 51 mm edge
+                180 pixels, about 0.279 and 0.283 mm/pixel respectively before perspective
+                correction. Relay centres are about 65 pixels apart along the first
+                edge, roughly 18 mm. Envelope and connector positions are low-confidence
+                clearance estimates, not measurements. Check dimensions, bores, pitch
+                and component placements on a sample before manufacturing.
+            hole_diameter_mm: 3.1
+            identity_evidence: On 2026-12-20 the exact item was checked in the in-app
+                browser at EARU AUTO Store. Both 2 Way and 12V were actively selected
+                and read back. The selected option image depicts two relay cases on
+                a black PCB. No sample was examined.
+            interface:
+                body_rgb:
+                - 0.08
+                - 0.36
+                - 0.83
+                connectors:
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 15.5
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J1
+                    signals:
+                    - NC1
+                    - COM1
+                    - NO1
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 33.5
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J2
+                    signals:
+                    - NC2
+                    - COM2
+                    - NO2
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 23
+                    - 46
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - GND
+                    - IN1
+                    - IN2
+                    - VCC
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pad1_mm:
+                    - 6
+                    - 46
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - JD-VCC
+                    - VCC_J
+                    - GND_J
+                kind: mixed
+                mask: Black
+                model_note: Provisional fit study with accepted contact order. No
+                    internal circuitry or continuity test is implied.
+                mounting_note: Bores omitted from study, locations unverified.
+                numbering: Physical positions left to right, outputs then control
+                    and jumper headers.
+                orientation: Component side, output screws at top, controls at bottom.
+                pin_descriptions:
+                    COM1: Switches from NC1 at rest to NO1 when energised.
+                    COM2: Switches from NC2 at rest to NO2 when energised.
+                    GND: Control supply ground, according to seller.
+                    GND_J: Jumper header GND silk; connection unverified.
+                    IN1: Control input. Verify which relay operates.
+                    IN2: Control input. Verify which relay operates.
+                    JD-VCC: Relay supply label; jumper function unverified.
+                    NC1: Connected to COM1 at rest. Opens when the coil energises.
+                    NC2: Connected to COM2 at rest. Opens when the coil energises.
+                    NO1: Open at rest. Connects to COM1 when the coil energises.
+                    NO2: Open at rest. Connects to COM2 when the coil energises.
+                    VCC: Control supply positive, according to seller.
+                    VCC_J: Jumper header VCC silk; connection unverified.
+                pin_names:
+                    GND_J: GND
+                    VCC_J: VCC
+                pinout_note: Contact order accepted from seller video. Verify on a
+                    sample; check which input controls each block.
+                placement: Candidate terminal blocks on approximately 18 mm centres;
+                    all pitch and positions are provisional.
+                row_order: Two three-way output groups followed by the control and
+                    jumper headers. Input-to-block mapping is a separate check.
+                survey:
+                -   - Selection
+                    - "2 Way \xB7 12V; photo says 5VDC"
+                -   - Seller outline
+                    - "39 \xD7 51 mm; verify on a sample"
+                -   - Mounting
+                    - Four shown; bores omitted pending check
+                -   - Check
+                    - Input mapping, connector pitch and coil voltage
+            listing_review:
+                checked: '2026-12-20'
+                conflicts:
+                - Selected 12V differs from the 5VDC case marking in the option photo;
+                    delivered hardware unknown.
+                - Description says Songle while the photographed relay case says JQC-3FF-S-Z;
+                    exact manufacturer and coil are unconfirmed.
+                item: '1005002867727977'
+                observations:
+                - "01 \xB7 Video thumbnail shows the family. Accepted contact map\
+                    \ records the two switch symbols at 00:07\u201300:08; input-to-block\
+                    \ mapping remains open."
+                - "02 \xB7 Group photo includes multiple relay counts, including a\
+                    \ black two-relay board."
+                - "03 \xB7 One-relay board, a different option."
+                - "04 \xB7 Four-relay board, a different option."
+                - "05 \xB7 Eight-relay board, a different option."
+                - "06 \xB7 Two-way diagram depicts four apparent corner bores; 39\
+                    \ mm parallel to six output screws, 51 mm perpendicular. Diagram\
+                    \ calls A GND, B control port, C positive supply."
+                - "07 \xB7 Product-character graphic depicts a different single-channel\
+                    \ board; its terminal diagram is not transferred here."
+                - "2 Way option \xB7 Two blue cases read 5VDC and JQC-3FF-S-Z. Six\
+                    \ screws form two three-position groups. PCB silk reads 2 Relay\
+                    \ Module. Four apparent mounting bores on the component face.\
+                    \ No reverse view was found."
+                - "2 Way zoom \xB7 Four-pin header silk reads GND, IN1, IN2, VCC.\
+                    \ Separate three-pin jumper header reads JD-VCC, VCC, GND; blue\
+                    \ shunt covers two pins. References include Q1, D1, D2, R1, R2,\
+                    \ R3, R4, IN1, IN2. Four-pin device codes and resistor values\
+                    \ remain unreadable."
+                - Expanded description claims four 3.1 mm mounting holes, SPDT contacts,
+                    optocoupler isolation, low-level activation and electrical ratings.
+                    These are seller claims, not verified limits.
+                - Expanded specifications identify DC electromagnetic relay and list
+                    12V as well as 5V 12V 24V for the family.
+                selected_variant: 2 Way, 12V
+                source: Exact listing in the in-app browser; option image, seller
+                    gallery and expanded description and specifications. Manual link
+                    recorded only; not reviewed. AI overview and reviews excluded.
+                store: EARU AUTO Store
+                unit_of_record: one board
+            listing_selection:
+                current_range: 12V
+                size: 2 Way
+            md5: 464fe761e5f5c01fa71de140ec946f27
+            md5_6_alpha: 2qrjbb
+            md5_6_alpha_legacy: 2qrjb
+            md5_6_alpha_upper: 2QRJBB
+            measurements: null
+            mounting_holes: []
+            name: electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Relay 2 Channel Black Pcb Aliexpress
+            name_space: electronic breakout output relay 2 channel black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 2 CHANNEL BLACK PCB ALIEXPRESS
+            part_number_aliexpress: '1005002867727977'
+            pinout_review: null
+            relay_count: 2
+            schematic_review: null
+            shape: breakout_board
+            sources:
+                listing: https://www.aliexpress.com/item/1005002867727977.html
+                manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+            study_geometry:
+                basis: Low-confidence envelopes estimated from the selected option,
+                    for clearance only.
+                boxes:
+                -   - Relay1
+                    - blue
+                    - 10.5
+                    - 18
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Relay2
+                    - blue
+                    - 28.5
+                    - 18
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device1
+                    - charcoal
+                    - 10.5
+                    - 34
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Device2
+                    - charcoal
+                    - 28.5
+                    - 34
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Indicator1
+                    - ivory
+                    - 10.5
+                    - 40
+                    - 0
+                    - 2
+                    - 1.2
+                    - 1
+                -   - Indicator2
+                    - ivory
+                    - 28.5
+                    - 40
+                    - 0
+                    - 2
+                    - 1.2
+                    - 1
+                -   - Shunt
+                    - blue
+                    - 7.27
+                    - 46
+                    - 2.5
+                    - 5
+                    - 2.5
+                    - 3
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: relay
+            taxonomy_5: 2_channel
+            taxonomy_6: black_pcb
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "Two-channel relay module \xB7 black PCB"
+            url_chat: ''
+            variant: 2 Way, 12V selected; one board. The option photo depicts 5VDC
+                cases.
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_relay_2_channel_black_pcb_aliexpress
+part_number_aliexpress: '1005002867727977'
+pinout_review: null
+relay_count: 2
+schematic_review: null
+shape: breakout_board
+sources:
+    listing: https://www.aliexpress.com/item/1005002867727977.html
+    manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+study_geometry:
+    basis: Low-confidence envelopes estimated from the selected option, for clearance
+        only.
+    boxes:
+    -   - Relay1
+        - blue
+        - 10.5
+        - 18
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Relay2
+        - blue
+        - 28.5
+        - 18
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device1
+        - charcoal
+        - 10.5
+        - 34
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Device2
+        - charcoal
+        - 28.5
+        - 34
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Indicator1
+        - ivory
+        - 10.5
+        - 40
+        - 0
+        - 2
+        - 1.2
+        - 1
+    -   - Indicator2
+        - ivory
+        - 28.5
+        - 40
+        - 0
+        - 2
+        - 1.2
+        - 1
+    -   - Shunt
+        - blue
+        - 7.27
+        - 46
+        - 2.5
+        - 5
+        - 2.5
+        - 3
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: relay
+taxonomy_4_capital: Relay
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: re
+taxonomy_4_length_3: rel
+taxonomy_4_length_4: rela
+taxonomy_4_length_5: relay
+taxonomy_4_upper: RELAY
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RE
+taxonomy_4_upper_length_3: REL
+taxonomy_4_upper_length_4: RELA
+taxonomy_4_upper_length_5: RELAY
+taxonomy_5: 2_channel
+taxonomy_5_capital: 2 Channel
+taxonomy_5_first_letter: '2'
+taxonomy_5_first_letter_upper: '2'
+taxonomy_5_length_1: '2'
+taxonomy_5_length_2: '2_'
+taxonomy_5_length_3: 2_c
+taxonomy_5_length_4: 2_ch
+taxonomy_5_length_5: 2_cha
+taxonomy_5_upper: 2_CHANNEL
+taxonomy_5_upper_length_1: '2'
+taxonomy_5_upper_length_2: '2_'
+taxonomy_5_upper_length_3: 2_C
+taxonomy_5_upper_length_4: 2_CH
+taxonomy_5_upper_length_5: 2_CHA
+taxonomy_6: black_pcb
+taxonomy_6_capital: Black Pcb
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bl
+taxonomy_6_length_3: bla
+taxonomy_6_length_4: blac
+taxonomy_6_length_5: black
+taxonomy_6_upper: BLACK_PCB
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BL
+taxonomy_6_upper_length_3: BLA
+taxonomy_6_upper_length_4: BLAC
+taxonomy_6_upper_length_5: BLACK
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "Two-channel relay module \xB7 black PCB"
+url_chat: ''
+variant: 2 Way, 12V selected; one board. The option photo depicts 5VDC cases.
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html

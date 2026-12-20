@@ -5,7 +5,7 @@ from html import escape
 from math import isfinite, hypot
 
 from helper.dimension.a4 import Sheet, fit_scale, ratio
-from oomp_labels import digest_for, printed_codes
+from oomp_labels import board_labels, digest_for, printed_codes
 from .views import plan, sheet_views, number
 
 
@@ -22,10 +22,15 @@ class Board:
         w, h, r, d = self.width, self.height, self.corner_radius, self.hole_diameter
         if 2*r >= min(w, h):
             raise ValueError("Leave straight edges between the corner radii")
-        if not self.holes and d == 0:
-            return
-        if len(self.holes) not in (2, 4):
+        if len(self.holes) not in (0, 2, 4):
             raise ValueError("Provide four grid holes or a pair of holes")
+        if not self.holes:
+            for v in (w, h, r, d, self.thickness):
+                if type(v) not in (int, float) or not isfinite(v) or round(v, 3) != v:
+                    raise ValueError("Use finite dimensions with up to three decimal places")
+            if min(w, h, d, self.thickness) <= 0 or r < 0:
+                raise ValueError("Use positive board dimensions and a nonnegative radius")
+            return
         for point in self.holes:
             if not isinstance(point, (tuple, list)) or len(point) != 2:
                 raise ValueError("Each mounting centre needs an X and a Y coordinate")
@@ -77,7 +82,8 @@ def action(part_id, width, height, thickness, corner_radius, hole_diameter, hole
 """
     sheet_views(s, board)
     return s.finish(
-        brand=f"oom.lt/{code.lower()}", title={0: "PCB outline only", 4: "Four-hole breakout board", 2: "Two-hole breakout board"}[len(holes)],
+        brand_url=board_labels({"id":part_id})["url"] if part_id.startswith("electronic_breakout_") else None,
+        brand=f"oom.lt/{code.lower()}", title={4: "Four-hole breakout board", 2: "Two-hole breakout board", 0: "PCB outline only"}[len(holes)],
         subtitle=f"{number(width)} × {number(height)} × {number(thickness)} mm  ·  Bare PCB  ·  Top view",
         scale=ratio(scale), code=code, phrase=words,
         notes=[

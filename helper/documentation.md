@@ -1,6 +1,6 @@
 # Project Base helpers
 
-6 helpers · 3 categories · 6 verified · 4 records
+6 helpers · 3 categories · 1 verified · 12 records
 
 [Open gallery](documentation.html) · [Agent guide](AGENTS.md) · [Machine index](documentation.json)
 
@@ -12,14 +12,14 @@ Search with `python action_helper.py search keyword` or trace a record with `pyt
 
 ## dimension
 
-- [dimension/a4_examples](dimension/a4_examples/reference.md) · [`helper/dimension/a4_examples/working.py`](dimension/a4_examples/working.py) · Verified · 0 matches · Study a panel-mounted socket, a miniature chip and their actual-size labels.
-- [dimension/breakout_board](dimension/breakout_board/reference.md) · [`helper/dimension/breakout_board/working.py`](dimension/breakout_board/working.py) · Verified · 2 matches · Show a rounded rectangular PCB outline with four corner holes or two diagonally opposite holes.
-- [dimension/plate](dimension/plate/reference.md) · [`helper/dimension/plate/working.py`](dimension/plate/working.py) · Verified · 1 matches · Draw the top view of a rectangular plate in millimetres.
+- [dimension/a4_examples](dimension/a4_examples/reference.md) · [`helper/dimension/a4_examples/working.py`](dimension/a4_examples/working.py) · Changed · 0 matches · Study a panel-mounted socket, a miniature chip and their actual-size labels.
+- [dimension/breakout_board](dimension/breakout_board/reference.md) · [`helper/dimension/breakout_board/working.py`](dimension/breakout_board/working.py) · Changed · 4 matches · Show a rounded rectangular PCB outline with four corner holes or a pair of holes arranged diagonally or along one horizontal edge.
+- [dimension/plate](dimension/plate/reference.md) · [`helper/dimension/plate/working.py`](dimension/plate/working.py) · Changed · 1 matches · Draw the top view of a rectangular plate in millimetres.
 
 ## label
 
-- [label/drawer](label/drawer/reference.md) · [`helper/label/drawer/working.py`](label/drawer/working.py) · Verified · 2 matches · Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.
-- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Verified · 2 matches · Create a one-line identification label.
+- [label/drawer](label/drawer/reference.md) · [`helper/label/drawer/working.py`](label/drawer/working.py) · Changed · 2 matches · Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.
+- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Changed · 10 matches · Create a one-line identification label.
 
 ## three_d
 

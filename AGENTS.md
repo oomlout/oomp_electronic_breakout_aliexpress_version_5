@@ -1,5 +1,9 @@
 # Part definitions
 
+For connector studies, include the signal descriptions and check the labelled outline and adjacent table using the [intake guide](AGENT_INGEST.md#connector-drawing). Follow the OOBB print style. The visible `oom.lt/<code>` links to this board. Keep any holder link separate.
+
+Keep breakout dimensions in `breakout_pcb_width` and `breakout_pcb_height` in millimetres. Omit board sizes from taxonomy fields and folder names. Retain the board colour when known, such as `red_pcb`, and a separate channel count for relay variants.
+
 For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact configured item in the visible in-app browser first. If the listing or its evidence fails to load, pause and ask the user for help. Never look for it elsewhere. Build only the requested IDs, one at a time, with `.\make <oomp_id>`. For a relay, follow [AGENT_RELAY.md](AGENT_RELAY.md) and require the full connector study.
 
 Keep paired `README.md` and `README_AI.md` files in the project root and generated part folders. Put the purpose, main image, AI origin and finished-file links in the short overview. Keep provenance, reproducible commands, assumptions and open checks in the AI guide. Link existing assets in `oomp_normalized/` directly when present. Run `python action_generate_readmes.py` for a documentation-only refresh and keep manual notes outside the generated markers.

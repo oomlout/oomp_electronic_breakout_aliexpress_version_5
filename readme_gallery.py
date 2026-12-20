@@ -111,7 +111,12 @@ def gallery(norm, base=""):
         [("Print A4","presentation/board_reference.pdf")])
     add("Two-page survey","contact_sheet.pdf",thumb("survey","contact_sheet.png"),
         [("Full image","presentation/survey.png")])
-    add("Pin map","pinout.csv",thumb("pinout",""))
+    if present(pres/"images/pinout.png"):
+        add("Pin names and functions","images/pinout.png",thumb("pinout","images/pinout.png"),
+            [("PDF","presentation/images/pinout.pdf"),("SVG","presentation/images/pinout.svg"),
+             ("CSV","presentation/pinout.csv")])
+    else:
+        add("Pin map","pinout.csv",thumb("pinout",""))
     views = [
         ("pcb_studio","Studio view",[]),
         ("pcb_3d_populated","Populated board",[]),

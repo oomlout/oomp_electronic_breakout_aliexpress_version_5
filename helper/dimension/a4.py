@@ -134,7 +134,7 @@ class Sheet:
     def vertical(self, top, bottom, edge, x, label, other=None):
         self._dimension(top, bottom, edge, x, label, True, other)
 
-    def finish(self, *, brand, title, subtitle, scale, code, phrase, notes):
+    def finish(self, *, brand, title, subtitle, scale, code, phrase, notes, brand_url=None):
         """Draw the information block below the usable rectangle (6,6) to (291,170)."""
         if not re.fullmatch("[0-9a-fA-F]{6}", code) or len(phrase.split()) not in (3, 4):
             raise ValueError("Include a six-digit MD5 prefix and the part's BIP39 phrase")
@@ -149,7 +149,11 @@ class Sheet:
         self.caption(10, 176.5, "Drawing notes")
         for i, note in enumerate(notes):
             self.text(10, 182.7+5.4*i, note, 3.05)
-        self.text(121, 175.6, brand.upper(), 3.2, mono=True, bold=True)
+        if brand_url:
+            self.elements.append(f'<a xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="{escape(brand_url)}">')
+        self.text(121, 175.6, brand if brand_url else brand.upper(), 3.2, mono=True, bold=True)
+        if brand_url:
+            self.elements.append("</a>")
         self.symbol(208, 175.5)
         self.text(121, 182.4, title, 5.75, bold=True)
         self.text(121, 187.7, subtitle, 3.25)

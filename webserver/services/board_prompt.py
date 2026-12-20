@@ -17,7 +17,7 @@ DETAILS = {
     "thickness_mm": "Bare PCB thickness in mm.",
     "corner_radius_mm": "Corner radius in mm. Use zero only for confirmed square corners.",
     "hole_diameter_mm": "Finished mounting hole diameter in mm, distinct from screw size.",
-    "mounting_holes": "List of [x, y] centre pairs in mm relative to board centre, +X right, +Y up. Use [] only if confirmed hole-free or to omit unsupported bores in a relay study with an explicit mounting_note.",
+    "mounting_holes": "List of [x, y] centre pairs in mm relative to board centre, +X right, +Y up. Omit unknown centres and document any missing measurements.",
     "coordinate_system": "Top-view orientation, origin, units and axis directions.",
     "geometry_evidence": "Source and confidence for outline, hole pattern and dimensions.",
     "material": "Documented PCB substrate and finish.",
@@ -25,7 +25,7 @@ DETAILS = {
     "clearances_mm": "Documented overhangs, maximum heights and underside clearance in mm as text.",
     "measurements": "YAML mapping of actual sample measurements with method and units. Requires supplied measurements.",
     "electronics": "YAML mapping of documented ICs, supply, logic levels, clocks, functions and interfaces.",
-    "interface": "YAML mapping of orientation, pitch_mm and physical left-to-right labels. Dual headers use J1 (top), J2 (bottom), row_spacing_mm and counterclockwise numbering from upper right. A single screw_terminal uses J1 and pad_inset_mm. Use only known OOMP IDs.",
+    "interface": "YAML mapping of orientation, pitch_mm and physical left-to-right labels. Dual headers use J1 (top), J2 (bottom), row_spacing_mm and counterclockwise numbering from upper right. A single screw_terminal uses J1 and pad_inset_mm. Supply pin_descriptions keyed by signal, optional pin_names for printed aliases, and a brief pinout_note. Mark unverified functions. Use only known OOMP IDs.",
     "components": "List of mappings with item, quantity, marking, status and confirmed OOMP ID (oomp) where known.",
     "component_review": "Describe unmatched components and possible identifications with evidence. Leave physical verification open.",
     "pinout_review": "Compare documented pin names and orientation. Report discrepancies without claiming physical verification.",
@@ -35,7 +35,7 @@ EVIDENCE = {"Top photograph", "Bottom photograph", "Side photograph", "Measureme
 
 
 def research_prompt(part_id, board, groups, files):
-    known = {key: board[key] for key in ("relay_count", "listing_selection") if key in board}
+    known = {key: board[key] for key in ("listing_selection", "contact_map") if key in board}
     requests = []
     for rows in groups.values():
         for key, _, _, filled, _ in rows:
@@ -79,9 +79,8 @@ def research_prompt(part_id, board, groups, files):
         "Saved board context (YAML)",
         yaml.safe_dump(known, sort_keys=False, allow_unicode=True).strip(),
     ]
-    if board.get("relay_count"):
-        requests = [("- interface — Relay bank with terminal blocks and separately counted headers. See AGENT_RELAY.md." if line.startswith("- interface ") else line) for line in requests]
-        lines.insert(1, "Select the saved Size and Current Range before inspecting the option image. Follow AGENT_RELAY.md. Count components on this variant only.")
+    if board.get("listing_selection"):
+        lines.insert(1, "Select the saved Size and Current Range before inspecting the option image. Count components on this variant only.")
     if requests:
         lines.extend(["", "Missing working.yaml fields", *requests])
     if open_items:

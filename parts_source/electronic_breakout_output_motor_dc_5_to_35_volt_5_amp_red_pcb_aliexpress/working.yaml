@@ -1,0 +1,345 @@
+board_revision: null
+breakout_pcb_height: 26.5
+breakout_pcb_width: 30.5
+component_review: null
+components:
+- item: Screw terminal
+  marking: 4 positions · 5 mm study
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_4_pin_screw_terminal_1x04_p5_mm
+  quantity: 1
+  status: candidate
+- item: Switched rotary control
+  marking: 5 joints · resistance unknown
+  quantity: 1
+  status: unmatched
+- item: Q1 power device
+  marking: D4184? · tabbed package
+  quantity: 1
+  status: unmatched
+- item: Bulk electrolytic
+  marking: Chenxing · value obscured
+  quantity: 1
+  status: unmatched
+- item: U1 controller
+  marking: Under capacitor · code obscured
+  quantity: 1
+  status: unmatched
+- item: D3 indicator
+  marking: SMD · colour unknown
+  quantity: 1
+  status: unmatched
+- item: D1 and D2
+  marking: Glass bodies · type unknown
+  quantity: 2
+  status: unmatched
+- item: D4 diode
+  marking: Black SMD · code obscured
+  quantity: 1
+  status: unmatched
+- item: C1 and C2
+  marking: Chip capacitors · values unknown
+  quantity: 2
+  status: unmatched
+- item: R4
+  marking: 222? · 2.2 kΩ if read correctly
+  oomp: electronic_resistor_0603_2200_ohm
+  quantity: 1
+  status: assumed candidate
+- item: Resistor near Q1
+  marking: 100? · 10 Ω if read correctly
+  oomp: electronic_resistor_0603_10_ohm
+  quantity: 1
+  status: assumed candidate
+- item: R1 and R2
+  marking: Designators visible · population unclear
+  status: unresolved
+connections: null
+continuity_review: null
+coordinate_system: Component face, shaft up and terminal edge down. Hole centres in
+  mm from PCB centre with +X right and +Y up. Drawing and envelope coordinates start
+  at upper left with +Y down.
+corner_radius_mm: 0
+electronics:
+  function: Adjustable PWM control of a DC motor. Rotary speed switch and indicator
+    shown.
+  matching_notes: J1 uses an OOMP footprint as a dimensional candidate. Resistor codes
+    suggest values, packages are estimates. No exact component is confirmed. The indicator
+    colour is unknown.
+  placement_assumption: Only J1 has electrical pads. The remaining solids illustrate
+    approximate occupied space. No copper routing, control wiring or device pinout
+    is inferred.
+  unknowns: Check the switching device suffix, U1 marking, capacitor value, switch
+    contacts, passive sizes, terminal spacing, leads and bottom artwork before tracing
+    the circuit.
+geometry_evidence: The model uses an outline of 30.5 × 26.5 mm. The seller image shows
+  approximately 30 × 26 mm. The reverse image spans roughly 320 × 280 pixels. Hole
+  centres sit about 25 pixels in from each side and 31 pixels above the terminal edge.
+  The two visible holes give an estimated 26 mm span with 2.7 mm bores, unlike the
+  legacy four-hole pattern. Check before drilling. Thickness and square corners are
+  study assumptions. The panel bushing and knob overhang are excluded from PCB dimensions.
+hole_diameter_mm: 2.7
+identity_evidence: The configured AliExpress page loaded in the in-app browser on
+  2026-12-20. UMLIFE Store displayed the 3pcs option under AOKIN. The first image
+  shows three modules. The second pairs top and reverse views. No revision or actual
+  manufacturer was legible.
+interface:
+  J1:
+  - M-
+  - M+
+  - V+
+  - V-
+  body_rgb:
+  - 0.08
+  - 0.36
+  - 0.83
+  kind: screw_terminal
+  legend:
+  - Motor return
+  - Motor positive
+  - Supply positive
+  - Supply return
+  mask: Red
+  model_note: Photo-based fit study with approximate component shapes. Check the two
+    mounting holes, pin order and clearances on a sample. No internal circuit is modelled.
+  numbering: J1 counts from left to right on the component side.
+  orientation: Top view with knob up and terminals down.
+  pad_inset_mm: 3.5
+  pitch_mm: 5
+  placement: Four solder centres span about 163 of 320 pixels. The estimated pitch
+    is about 5.2 mm. A centred 5 mm library terminal approximates that spacing. Check
+    5.08 mm and a pair of two-way blocks.
+  row_order: The reverse image reads V-, V+, M+, M- from left to right with knob up.
+    Mirror it once for the top view. Verify on a sample.
+  survey:
+  - - Seller claims
+    - 5–35 V DC · 5 A · 20 kHz PWM
+  - - Voltage discrepancy
+    - Gallery shows 4.5–35 V. Limits untested.
+  - - Mounting estimate
+    - Two Ø2.7 mm holes on 26 mm centres
+  - - Check on a sample
+    - Terminal pitch, polarity and shaft offset
+  terminal_id: electronic_connector_terminal_block_5_mm_pitch_through_hole_4_pin_screw_terminal_1x04_p5_mm
+listing_review:
+  brand_on_listing: AOKIN
+  checked: '2026-12-20'
+  conflicts:
+  - The title and expanded description say 5–35 V. Image 03 and underside say 4.5–35
+    V. Minimum input remains unverified.
+  - The seller labels a specification as dissipation power in amperes and classifies
+    the item as a buck regulator. Neither establishes circuit topology or power.
+  - The seller claims continuous 5 A, 20 kHz PWM and 0–100% adjustment without test
+    conditions. No operating or thermal limits were established.
+  - The description mentions a default open shorting point. Its location and purpose
+    are unclear.
+  item: '1005006501277429'
+  observations:
+  - 01 · Three red modules. The green radial can lies on its side and the blue terminal
+    faces away from the knob.
+  - 02 · Reverse view shows two mounting bores flanking four terminal joints. Five
+    control joints, two capacitor joints and small vias are visible. No large holes
+    at the control end.
+  - 03 · Component view with knob up. Indicator at upper left, motor on left two terminals
+    and power on right two. Q1 appears marked D4184. D4 is adjacent.
+  - 04 · Dimensions shown as 30, 26 and 15 mm. The 7 mm hole arrow points at the control
+    bushing. It is not a PCB drill diameter.
+  - 05 · Battery and motor example has the control facing down. Use the silk in image
+    02 for signs, not lead colours.
+  - 06 · Bare splined shaft shown without knob. The 5 mm arrow follows the thread.
+    Meaning unconfirmed. U1 sits underneath the capacitor. D1 and D3 are close to
+    the control.
+  selected_variant: 3pcs
+  source: Exact item viewed in the in-app browser. Seller gallery and expanded Description.
+    The manual link was recorded only. AI overview excluded.
+  store: UMLIFE Store
+  unit_of_record: one board
+measurements: null
+mounting_holes:
+- - -13
+  - -10.25
+- - 13
+  - -10.25
+part_number_aliexpress: '1005006501277429'
+pinout_review: null
+schematic_review: null
+shape: breakout_board
+sources:
+  listing: https://www.aliexpress.com/item/1005006501277429.html
+  manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S80e04c6699044c67ac16282b1ac37108f.pdf
+study_geometry:
+  basis: Approximate, scaled visually from seller images 02–06. Each solid is a clearance
+    estimate in mm. Excludes electrical leads and small passives without a clear location.
+  boxes:
+  - - control
+    - turquoise
+    - 11.2
+    - 5
+    - 0
+    - 10
+    - 10
+    - 10.5
+  - - plate
+    - silver
+    - 11.2
+    - -0.5
+    - 0
+    - 10
+    - 1
+    - 10.5
+  - - U1
+    - charcoal
+    - 23.5
+    - 8
+    - 0
+    - 4
+    - 5
+    - 1.5
+  - - lead_A
+    - silver
+    - 4.2
+    - 11.8
+    - 0
+    - 2.1
+    - 0.8
+    - 0.5
+  - - lead_B
+    - silver
+    - 4.2
+    - 16.4
+    - 0
+    - 2.1
+    - 0.8
+    - 0.5
+  - - Q1_tab
+    - silver
+    - 8.7
+    - 14.1
+    - 0
+    - 6.3
+    - 6.2
+    - 0.4
+  - - Q1
+    - charcoal
+    - 8.1
+    - 14.1
+    - 0.4
+    - 5.8
+    - 6.4
+    - 2
+  - - D4_pads
+    - silver
+    - 14.6
+    - 14.1
+    - 0
+    - 2.1
+    - 5.4
+    - 0.2
+  - - D4
+    - charcoal
+    - 14.6
+    - 14.1
+    - 0.2
+    - 2.6
+    - 4.2
+    - 1.9
+  - - D3
+    - ivory
+    - 1.8
+    - 2.5
+    - 0
+    - 1.4
+    - 2.4
+    - 0.9
+  - - D1
+    - amber
+    - 4.5
+    - 2.5
+    - 0
+    - 1.2
+    - 3.2
+    - 1.1
+  - - D2
+    - amber
+    - 17.8
+    - 2.5
+    - 0
+    - 1.2
+    - 3.2
+    - 1.1
+  - - R4
+    - charcoal
+    - 1.8
+    - 7
+    - 0
+    - 0.8
+    - 1.6
+    - 0.5
+  - - R
+    - charcoal
+    - 3.4
+    - 14.1
+    - 0
+    - 1.6
+    - 0.8
+    - 0.5
+  ribs:
+    count: 18
+    radius: 0.32
+    shaft: knob
+  shafts:
+  - - bushing
+    - silver
+    - 11.2
+    - -1
+    - 5.5
+    - 3.5
+    - 4
+  - - collar
+    - graphite
+    - 11.2
+    - -5
+    - 5.5
+    - 7.3
+    - 3
+  - - knob
+    - charcoal
+    - 11.2
+    - -8
+    - 5.5
+    - 5.4
+    - 12
+  - - capacitor
+    - green
+    - 24
+    - 16.7
+    - 7
+    - 5
+    - 16.5
+  - - end
+    - silver
+    - 24
+    - 0.2
+    - 7
+    - 4.6
+    - 0.3
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: motor
+taxonomy_5: dc
+taxonomy_6: 5_to_35_volt_5_amp
+taxonomy_7: red_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: DC motor speed controller · PWM
+variant: Red PCB with switched rotary control and a blue four-way terminal. Sold as
+  a pack of three. The inventory describes one board.
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005006501277429.html

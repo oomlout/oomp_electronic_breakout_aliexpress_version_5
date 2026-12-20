@@ -4,9 +4,9 @@ ATmega328P-AU / CH340G / Mini-B / two 15-way headers
 
 AI-generated reference. Check the physical board before using the dimensions or pinout.
 
-| Board reference | Two-page survey | Pin map |
+| Board reference | Two-page survey | Pin names and functions |
 | :---: | :---: | :---: |
-| <a href="presentation/contact_sheet.png"><img src="presentation/previews/contact_sheet.webp" width="245" alt="Board reference"></a><br>[PNG](presentation/contact_sheet.png) · [Print A4](presentation/board_reference.pdf) | <a href="presentation/contact_sheet.pdf"><img src="presentation/previews/survey.webp" width="245" alt="Two-page survey"></a><br>[PDF](presentation/contact_sheet.pdf) | <a href="presentation/pinout.csv"><img src="presentation/previews/pinout.webp" width="245" alt="Pin map"></a><br>[CSV](presentation/pinout.csv) |
+| <a href="presentation/contact_sheet.png"><img src="presentation/previews/contact_sheet.webp" width="245" alt="Board reference"></a><br>[PNG](presentation/contact_sheet.png) · [Print A4](presentation/board_reference.pdf) | <a href="presentation/contact_sheet.pdf"><img src="presentation/previews/survey.webp" width="245" alt="Two-page survey"></a><br>[PDF](presentation/contact_sheet.pdf) · [Full image](presentation/survey.png) | <a href="presentation/images/pinout.png"><img src="presentation/previews/pinout.webp" width="245" alt="Pin names and functions"></a><br>[PNG](presentation/images/pinout.png) · [PDF](presentation/images/pinout.pdf) · [SVG](presentation/images/pinout.svg) · [CSV](presentation/pinout.csv) |
 
 | Assembly | Top view | Underside |
 | :---: | :---: | :---: |
@@ -35,8 +35,8 @@ Secondary manual indexed by listing number. Live seller and exact PCB revision u
 
 Manual figure 4 gives nominal 45 by 18 mm. Centred header and optional hole patterns derived from KiCad module. Thickness and square corners are modelling assumptions. Confirm even the presence of holes.
 
-The [source manifest](original/source_manifest.yaml) identifies user files or a generated snapshot. Native files pass through to original_converted. The separate [OOMP project](oomp/working.kicad_pro) models two header rows only. Do not fabricate from this reference. See [ERC](oomp/working.kicad.erc) and [DRC](oomp/working.kicad.drc).
+The [source manifest](original/source_manifest.yaml) identifies user files or a generated snapshot. Native files pass through to original_converted. The separate [OOMP project](oomp/working.kicad_pro) models the external connectors.  Do not fabricate from this reference. See [ERC](oomp/working.kicad.erc) and [DRC](oomp/working.kicad.drc).
 
-Header footprint and symbol from the OOMP electronic catalogue. Local footprint silkscreen trimmed for edge clearance. The model is from the KiCad 3D library. [Library licence](oomp/libraries/LICENSE.md).
+Connector footprint and symbol from the OOMP electronic catalogue. Local footprint silkscreen trimmed for edge clearance. The connector model is from the KiCad 3D library.  [Library licence](oomp/libraries/LICENSE.md).
 
 [Definition and research sources](../../../config/part_details/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml)

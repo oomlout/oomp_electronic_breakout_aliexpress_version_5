@@ -40,7 +40,7 @@ A standalone SVG with an escaped title, BIP39 words and a six-character MD5 pref
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Pass the same stable part_id to the label and the A4 drawing. Print the first six hexadecimal MD5 characters, including leading zeroes, beside the project's BIP39 phrase. Use short printable titles. Long strings shrink to fit the preview.
 

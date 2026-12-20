@@ -59,6 +59,12 @@ placeholder="{{ 'List of [x, y] pairs' if key=='mounting_holes' else '- item: He
 {% endfor %}
 </section>
 <section id="generated"><h2>03 &nbsp; Generated files</h2>
+{% if has_pinout %}
+<a href="{{ filelink('output','Pin guide PDF') }}">
+  <img src="{{ filelink('output','Pin guide') }}" style="width:100%;height:auto" loading="lazy"
+       alt="Pin names, connector pads and descriptions. Open printable PDF.">
+</a>
+{% endif %}
 <div id="research">
 <h3>Research prompt</h3>
 {% if prompt %}

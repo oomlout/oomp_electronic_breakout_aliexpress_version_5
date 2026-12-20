@@ -1,17 +1,19 @@
 <!-- oomp:readme:start -->
 # Arduino Nano compatible · V3.0 Mini-USB
 
+[oom.lt/3c083d](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress) · BIP39 **despair draft hammer shop** · MD5-6 `3C083D`
+
 AI-generated reference, made primarily for reuse with AI tools. Check the details against the physical part.
 
-[AI notes](README_AI.md) · [Project overview](../../README.md)
+[AI notes](README_AI.md) · [Project overview](../../README.md) · [AliExpress listing](https://www.aliexpress.com/item/1005006783113375.html)
 
 ATmega328P-AU / CH340G / Mini-B / two 15-way headers
 
 This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use.
 
-| Board reference | Two-page survey | Pin map |
+| Board reference | Two-page survey | Pin names and functions |
 | :---: | :---: | :---: |
-| <a href="oomp_normalized/presentation/contact_sheet.png"><img src="oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Board reference"></a><br>[PNG](oomp_normalized/presentation/contact_sheet.png) · [Print A4](oomp_normalized/presentation/board_reference.pdf) | <a href="oomp_normalized/presentation/contact_sheet.pdf"><img src="oomp_normalized/presentation/previews/survey.webp" width="245" alt="Two-page survey"></a><br>[PDF](oomp_normalized/presentation/contact_sheet.pdf) | <a href="oomp_normalized/presentation/pinout.csv"><img src="oomp_normalized/presentation/previews/pinout.webp" width="245" alt="Pin map"></a><br>[CSV](oomp_normalized/presentation/pinout.csv) |
+| <a href="oomp_normalized/presentation/contact_sheet.png"><img src="oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Board reference"></a><br>[PNG](oomp_normalized/presentation/contact_sheet.png) · [Print A4](oomp_normalized/presentation/board_reference.pdf) | <a href="oomp_normalized/presentation/contact_sheet.pdf"><img src="oomp_normalized/presentation/previews/survey.webp" width="245" alt="Two-page survey"></a><br>[PDF](oomp_normalized/presentation/contact_sheet.pdf) · [Full image](oomp_normalized/presentation/survey.png) | <a href="oomp_normalized/presentation/images/pinout.png"><img src="oomp_normalized/presentation/previews/pinout.webp" width="245" alt="Pin names and functions"></a><br>[PNG](oomp_normalized/presentation/images/pinout.png) · [PDF](oomp_normalized/presentation/images/pinout.pdf) · [SVG](oomp_normalized/presentation/images/pinout.svg) · [CSV](oomp_normalized/presentation/pinout.csv) |
 
 | Assembly | Top view | Underside |
 | :---: | :---: | :---: |

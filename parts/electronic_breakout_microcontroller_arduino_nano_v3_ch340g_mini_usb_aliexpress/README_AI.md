@@ -5,6 +5,10 @@ Part ID `electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_ali
 
 [Part overview](README.md) · [Project workflow](../../README_AI.md)
 
+[oom.lt/3c083d](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress) · BIP39 **despair draft hammer shop** · MD5-6 `3C083D`
+
+[Exact item](https://www.aliexpress.com/item/1005006783113375.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
 Edit the [source definition](../../config/part_details/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
 
 [Populated record](../../parts_source/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
@@ -15,7 +19,7 @@ Edit the [source definition](../../config/part_details/electronic_breakout_micro
 
 Source origin — generated header interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
 
-Rebuild from the repository root with `py -3.12 action_generate_breakout.py electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress`.
+Rebuild from the repository root with `.\make electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress`.
 
 ## Evidence and checks
 
@@ -29,7 +33,7 @@ Counterclockwise in top view. J1 spans 1–15 from right to left. J2 spans 16–
 
 Both OOMP header models are drawn on the front for the fit study. Verify actual side, soldering and projection. The ICSP catalogue footprint has two columns of three through-hole pads at 2.54 mm pitch. Confirm header fit and pin 1 orientation on the sample. The red 0603 D13 LED is a user-specified assumption. Check the package, colour and polarity. No exact CH340G catalogue ID found. Do not substitute CH340C or CH340E. MCU is a candidate until markings are read. Verify regulator and power selection, bridge clock, auto-reset circuit, LED polarity, bootloader, ICSP position and underside components.
 
-[Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
 
 Still open in the source record — `board_revision`, `measurements`, `component_review`, `connections`, `continuity_review`, `pinout_review`, `schematic_review`, `verification`.
 <!-- oomp:readme:end -->

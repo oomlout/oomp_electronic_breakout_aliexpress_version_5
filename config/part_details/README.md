@@ -1,5 +1,7 @@
 # Add or update a part
 
+Keep breakout dimensions in `breakout_pcb_width` and `breakout_pcb_height` in millimetres. Omit board sizes from taxonomy fields and folder names. Retain the board colour when known, such as `red_pcb`, and a separate channel count for relay variants.
+
 Each part starts in `config/part_details/<oomp-id>/working.yaml`. Use **Add Item** in the web app or create the folder and file yourself. Make All discovers each file on every run.
 
 For example, save this mapping in `config/part_details/oobb_part_plate_3x3/working.yaml`.

@@ -6,7 +6,7 @@ This repository is largely AI-generated and primarily intended for further AI-as
 
 ## Ingest one AliExpress item
 
-Follow [the single-board agent instructions](AGENT_INGEST.md). For relay counts use the [relay study recipe](AGENT_RELAY.md). Select both saved listing options and confirm the board count before recording observations. Start with `.\make <id> --plan`, then open the exact configured item in the visible in-app browser. If it fails, pause and ask the user for help. Never substitute another source. After recording the evidence use `.\make <id>`, then review the printed contact sheet path. See the [terminal example](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_30_5_mm_width_26_5_mm_height_red_pcb_aliexpress/working.yaml).
+Follow [the single-board agent instructions](AGENT_INGEST.md). For relay counts use the [relay study recipe](AGENT_RELAY.md). Select both saved listing options and confirm the board count before recording observations. Start with `.\make <id> --plan`, then open the exact configured item in the visible in-app browser. If it fails, pause and ask the user for help. Never substitute another source. After recording the evidence use `.\make <id>`, then review the printed contact sheet path. See the [terminal example](config/part_details/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/working.yaml).
 
 ## Read and edit
 
@@ -41,6 +41,8 @@ Each board gets a landscape A4 PDF at `presentation/board_reference.pdf`. Early 
 | `definition.sha256` | Compare with the source YAML before reusing outputs. |
 
 ## Pin numbering and checks
+
+Connector studies produce `presentation/images/pinout.svg`, `.png` and `.pdf` from the same inventory as `presentation/pinout.csv`. See the [connector instructions](AGENT_INGEST.md#connector-drawing) for signal names, descriptions and evidence. Install PyPDF2 3.0.1 for the PDF links. Board labels point to this repository and holder links point to a separate catalogue.
 
 For dual headers use a top view. Keep J1 (upper) and J2 (lower) arrays in physical left-to-right order. [The interface generator](breakout_interface.py) starts at the upper right, counts counterclockwise along J1, then continues along J2. For N contacts per row, board pin N+1 is J2 pad 1. The diagram turns this view 90° counterclockwise, putting pin 1 at the upper left. Use the CSV to translate board pins to local OOMP pads.
 

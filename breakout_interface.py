@@ -27,16 +27,9 @@ def header_rows(spec):
 
 
 def connector_rows(spec):
-    if spec.get("kind") == "relay_bank":
-        rows, start = [], 1
-        for j, connector in enumerate(spec["rows"], 1):
-            labels = connector["labels"]
-            pads = range(1, len(labels)+1)
-            if connector["direction"] < 0:
-                pads = reversed(pads)
-            rows.append([Pin(start+i, f"J{j}", pad, net) for i,(pad,net) in enumerate(zip(pads, labels))])
-            start += len(labels)
-        return rows
+    if spec.get("kind") == "mixed":
+        from breakout_mixed import rows
+        return rows(spec)
     if spec.get("kind") != "screw_terminal":
         return header_rows(spec)
     if not spec.get("J1") or spec.get("J2") or "header_id" in spec:
@@ -46,8 +39,13 @@ def connector_rows(spec):
     return ([Pin(i, "J1", i, net) for i, net in enumerate(spec["J1"], 1)],)
 
 
-def load_connector(spec, part, pitch, target, catalog, share, filename):
-    terminal = part.startswith("electronic_connector_terminal_block_")
+def build(board, target, catalog, share):
+    spec = board["interface"]
+    if spec.get("kind") == "mixed":
+        from breakout_mixed import build as build_mixed
+        return build_mixed(board, target, catalog, share)
+    terminal = spec.get("kind") == "screw_terminal"
+    part = spec["terminal_id" if terminal else "header_id"]
     family = "terminal_block" if terminal else "header"
     if not re.fullmatch(rf"electronic_connector_{family}_[a-z0-9_]+", part):
         raise ValueError("Expected a catalogue connector ID")
@@ -70,52 +68,13 @@ def load_connector(spec, part, pitch, target, catalog, share, filename):
                 return f"COLOUR_RGB('',{r},{g},{b})".encode()
             return m[0]
         model_data = re.sub(rb"COLOUR_RGB\('',([\d.]+),([\d.]+),([\d.]+)\)", tint, model_data)
-    (libs / (filename + ".step")).write_bytes(model_data)
-    mod = mod.replace(model[0], '(model "\u0024{KIPRJMOD}/libraries/' + filename + '.step"')
+    (libs / (family + ".step")).write_bytes(model_data)
+    mod = mod.replace(model[0], '(model "\u0024{KIPRJMOD}/libraries/' + family + '.step"')
     # Edge-mounted rows leave no room for the library's external silkscreen.
     mod = "\n".join(line for line in mod.splitlines()
                     if not ('"F.SilkS"' in line and line.strip().startswith(("(fp_line", "(fp_text"))))
     (pretty / (part + ".kicad_mod")).write_text(mod, encoding="utf-8")
-    pads = re.findall(r'\(pad "(\d+)" thru_hole \w+ \(at ([-\d.]+) ([-\d.]+)\)', mod)
-    pins = re.findall(r'\(pin passive line \(at ([-.\d]+) ([-.\d]+) 0\)', sym)
-    n = len(pads)
-    if not n or len(pins) != n:
-        raise ValueError("Connector pin count disagrees with the OOMP footprint or symbol")
-    for i, (num, px, py) in enumerate(pads):
-        along, across = (px, py) if terminal else (py, px)
-        if int(num) != i+1 or abs(float(along)-pitch*i) > 0.001 or abs(float(across)) > 0.001:
-            raise ValueError("Connector pitch or axis disagrees with the footprint")
-    value = ("Terminal " if terminal else "Header ") + str(n) + "P"
-    return mod, sym, pins, value
-
-
-def build(board, target, catalog, share):
-    spec = board["interface"]
-    bank = spec.get("kind") == "relay_bank"
-    terminal = spec.get("kind") == "screw_terminal"
-    rows = connector_rows(spec)
-    if bank:
-        connectors = spec["rows"]
-    else:
-        part = spec["terminal_id" if terminal else "header_id"]
-        connectors = [dict(part=part, pitch=spec["pitch_mm"])] * len(rows)
-    libraries = {}
-    symbols, embedded = [], []
-    for row, connector in zip(rows, connectors):
-        part, pitch = connector["part"], connector["pitch"]
-        if part not in libraries:
-            filename = f"connector_{len(libraries)+1}" if bank else "terminal_block" if terminal else "header"
-            libraries[part] = load_connector(spec, part, pitch, target, catalog, share, filename)
-            sym = libraries[part][1]
-            symbol = sym[sym.index('(symbol "'):sym.rindex(')')]
-            symbols.append(symbol)
-            embedded.append(symbol.replace(f'(symbol "{part}"', f'(symbol "OOMP:{part}"', 1))
-        if len(row) != len(libraries[part][2]):
-            raise ValueError(f"Pin count disagrees with {part}")
-    libs = target / "libraries"
-    pretty = libs / (FAMILY + ".pretty")
-    lib = "\n".join(embedded)
-    (libs / "OOMP.kicad_sym").write_text(sym[:sym.index('(symbol "')]+"\n".join(symbols)+")\n", encoding="utf-8")
+    (libs / "OOMP.kicad_sym").write_text(sym, encoding="utf-8")
     for kind, name, file in [("fp", FAMILY, pretty.name), ("sym", "OOMP", "OOMP.kicad_sym")]:
         (target / (kind + "-lib-table")).write_text(
             f'({kind}_lib_table (version 7)\n (lib (name "{name}") (type "KiCad") '
@@ -124,6 +83,18 @@ def build(board, target, catalog, share):
         return str(uuid5(NAMESPACE_URL, board["id"] + "/" + key))
 
     w, h = board["breakout_pcb_width"], board["breakout_pcb_height"]
+    pitch = spec["pitch_mm"]
+    rows = connector_rows(spec)
+    pads = re.findall(r'\(pad "(\d+)" thru_hole \w+ \(at ([-\d.]+) ([-\d.]+)\)', mod)
+    pins = re.findall(r'\(pin passive line \(at ([-.\d]+) ([-.\d]+) 0\)', sym)
+    n = len(pads)
+    if not n or len(pins) != n or any(len(row) != n for row in rows):
+        raise ValueError("Connector pin count disagrees with the OOMP footprint or symbol")
+    for i, (num, px, py) in enumerate(pads):
+        along, across = (px, py) if terminal else (py, px)
+        if int(num) != i+1 or abs(float(along)-pitch*i) > 0.001 or abs(float(across)) > 0.001:
+            raise ValueError("Connector pitch or axis disagrees with the footprint")
+    value = ("Terminal " if terminal else "Header ") + str(n) + "P"
     nets = {pin.signal for row in rows for pin in row}
     if not all(re.fullmatch(r"[A-Za-z0-9_+./-]{1,32}", net) for net in nets):
         raise ValueError("Use short pin labels with no spaces")
@@ -155,6 +126,7 @@ def build(board, target, catalog, share):
     for x, y in board["mounting_holes"]:
         pcb.append(f'(gr_circle (center {ox+w/2+x} {oy+h/2-y}) (end {ox+w/2+x+board["hole_diameter_mm"]/2} {oy+h/2-y}) '
                    '(stroke (width 0.05) (type default)) (fill no) (layer "Edge.Cuts"))')
+    lib = sym[sym.index('(symbol "'):sym.rindex(')')].replace(f'(symbol "{part}"',f'(symbol "OOMP:{part}"',1)
     root = uid("sheet")
     sch = [f'(kicad_sch (version 20250114) (generator "oomp") (uuid "{root}") (paper "A4")',
            '(title_block (title "Connector interface only") (comment 1 "Unverified reference | No internal circuit"))',
@@ -162,23 +134,13 @@ def build(board, target, catalog, share):
     matches = []
     for j, row in enumerate(rows):
         ref = "J" + str(j+1)
-        connector = connectors[j]
-        part, pitch = connector["part"], connector["pitch"]
-        mod, _, pins, value = libraries[part]
-        n = len(row)
-        if bank:
-            direction = connector["direction"]
-            angle = 180 if direction < 0 else 90
-            x, y = ox+connector["x"], oy+connector["y"]
-        else:
-            direction = 1 if j or terminal else -1
-            angle = 0 if terminal else 90 * direction
-            x = ox + (w - direction*(n-1)*pitch)/2
-            y = oy + (h - spec["pad_inset_mm"] if terminal else (h + direction*spec["row_spacing_mm"])/2)
-        by_pad = {pin.pad:pin for pin in row}
+        direction = 1 if j or terminal else -1
+        angle = 0 if terminal else 90 * direction
+        x = ox + (w - direction*(n-1)*pitch)/2
+        y = oy + (h - spec["pad_inset_mm"] if terminal else (h + direction*spec["row_spacing_mm"])/2)
         fp = mod[mod.index('(attr '):mod.rindex(')')]
         def pad(m):
-            return m[1] + ' (net "/' + by_pad[int(m[2])].signal + '"))'
+            return m[1] + ' (net "/' + row[int(m[2])-1].signal + '"))'
         fp = re.sub(r'(\(pad "(\d+)" [^\n]+)\)', pad, fp)
         fp = re.sub(r'(\(at 0 [\d.]+)\)',lambda m: f"{m[1]} {angle})",fp)
         pcb.append(f'(footprint "{FAMILY}:{part}" (layer "F.Cu") (uuid "{uid("fp"+ref)}") (at {x} {y} {angle}) '
@@ -186,9 +148,7 @@ def build(board, target, catalog, share):
                    f'(property "Value" "{value}" (at 0 0 0) (layer "F.Fab") (hide yes)) '
                    f'(path "/{uid(ref)}") (sheetname "/") (sheetfile "working.kicad_sch") {fp})')
         sx, sy = (148.59 if terminal else 114.3+76.2*j), 99.06
-        if bank:
-            sx, sy = 101.6+31.75*(j%4), 71.12+30.48*(j//4)
-        dy_value = (n/2+1.5)*2.54 if terminal or bank else 21.59
+        dy_value = (n/2+1.5)*2.54 if terminal else 21.59
         sch.append(f'(symbol (lib_id "OOMP:{part}") (at {sx} {sy} 0) (unit 1) (in_bom yes) (on_board yes) (uuid "{uid(ref)}")')
         for key, val, dy in [('Reference',ref,-dy_value), ('Value',value,dy_value), ('Footprint', FAMILY+":"+part,0)]:
             hide = '(hide yes)' if not dy else ''
@@ -198,25 +158,21 @@ def build(board, target, catalog, share):
         sch.append(f'(instances (project "working" (path "/{root}" (reference "{ref}") (unit 1)))))')
         for i, pin in enumerate(row):
             net = pin.signal
-            px, py = float(pins[pin.pad-1][0])+sx, sy-float(pins[pin.pad-1][1])
+            px, py = float(pins[i][0])+sx, sy-float(pins[i][1])
             sch.append(f'(label "{net}" (at {px:.4f} {py:.4f} 180) (effects (font (size 1.27 1.27)) (justify right bottom)))')
             sch.append(f'(text "Pin {pin.number}" (at {sx+5.08:.4f} {py:.4f} 0) (effects (font (size 1.1 1.1)) (justify left)))')
-            if bank:
-                # Unknown output contact functions stay neutral in both CAD files.
-                continue
             if terminal:
                 pcb.append(f'(gr_text "{net}" (at {x+i*pitch:.4f} {y-2.8:.4f} 0) '
                            '(layer "B.SilkS") (effects (font (size 1 1) (thickness 0.16)) (justify mirror)))')
                 continue
             pcb.append(f'(gr_text "{net}" (at {x+direction*i*pitch:.4f} {y-3.8*direction:.4f} 90) '
                        '(layer "F.SilkS") (effects (font (size 0.8 0.8) (thickness 0.11))))')
-        candidate = terminal or bank
-        matches.append(dict(reference=ref, oomp_id=None if candidate else part, footprint=FAMILY+":"+part,
-                            proposed_oomp_id=part if candidate else None, accepted=not candidate,
-                            status="candidate" if candidate else "interface only",
+        matches.append(dict(reference=ref, oomp_id=None if terminal else part, footprint=FAMILY+":"+part,
+                            proposed_oomp_id=part if terminal else None, accepted=not terminal,
+                            status="candidate" if terminal else "interface only",
                             board_pins=[pin.number for pin in row]))
     sch += ['(sheet_instances (path "/" (page "1")))',' )']
-    if terminal or bank:
+    if terminal:
         pcb.append(f'(gr_text "FIT STUDY" (at {ox+w/2} {oy+h/2}) (layer "B.SilkS") (effects (font (size 1 1) (thickness 0.17)) (justify mirror)))')
     else:
         pcb.append(f'(gr_text "INTERFACE ONLY" (at {ox+w/2} {oy+h/2}) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.17))))')
@@ -227,7 +183,7 @@ def build(board, target, catalog, share):
     for component in board.get("components", []):
         code = component.get("oomp")
         status = component.get("status", "")
-        if not code or code in libraries or status == "interface model":
+        if not code or code == part or status == "interface model":
             continue
         accepted = status in ("matched", "confirmed", "accepted")
         matches.append(dict(item=component["item"], scope="inventory only", status=status,

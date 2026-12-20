@@ -21,12 +21,12 @@ header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{
 </style>
 <main><nav><a class="brand" href="../../documentation.html">Project Base / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
-<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>Breakout board mounting drawing</h1><p>Show a rounded rectangular PCB outline with four corner holes or two diagonally opposite holes.</p><p>Avoid when slots, irregular edges, mixed hole diameters or layouts needing more than two rows or columns.</p>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Changed">Changed</span><small>dimension</small><h1>Breakout board mounting drawing</h1><p>Show a rounded rectangular PCB outline with four corner holes or a pair of holes arranged diagonally or along one horizontal edge.</p><p>Avoid when slots, irregular edges, mixed hole diameters or layouts needing more than two rows or columns.</p>
 <strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/breakout_board/working.py</code></a><a class="location" href="build.py"><code>helper/dimension/breakout_board/build.py</code></a><a class="location" href="projection.py"><code>helper/dimension/breakout_board/projection.py</code></a><a class="location" href="views.py"><code>helper/dimension/breakout_board/views.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/dimension/a4_examples/build.py"><code>helper/dimension/a4_examples/build.py</code></a><a class="location" href="../../../helper/dimension/a4.py"><code>helper/dimension/a4.py</code></a><a class="location" href="../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg"><code>helper/dimension/oomlout-LOGO-unshaded-vector.svg</code></a><a class="location" href="../../../oomp_labels.py"><code>oomp_labels.py</code></a><a class="location" href="../../../bip_39_wordlist.txt"><code>bip_39_wordlist.txt</code></a></details></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/breakout_board
 
-Show a rounded rectangular PCB outline with four corner holes or two diagonally opposite holes.
+Show a rounded rectangular PCB outline with four corner holes or a pair of holes arranged diagonally or along one horizontal edge.
 
 Avoid when slots, irregular edges, mixed hole diameters or layouts needing more than two rows or columns.
 
@@ -80,7 +80,7 @@ A focused dimensioned SVG by default or a companion A4 drawing with a hole table
 
 ## Verification
 
-Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
 Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the intersection of the left and top bounding lines. X increases right and Y increases down. When importing KiCad page coordinates, subtract the board&#x27;s minimum X and minimum Y from each centre. List hole centres in the intended H1 to H4 order. Use two diagonal holes or four holes on a two-column, two-row grid. The outline, hole centre marks and pitch dimensions appear in both outputs. The A4 sheet adds a coordinate table, angled view and a 1:1 print check. Pass the same record to both formats and keep both SVG files. See helper/A4_GUIDE.md. These examples are illustrative. Verify the board revision, hole sizes and tolerances before fabrication.
 
@@ -96,7 +96,7 @@ Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the inter
 <pre>python action_helper.py example dimension/breakout_board
 python action_helper.py test dimension/breakout_board</pre></section>
 <section><h2>Parameters</h2><ul><li>part_id (string, required) Stable board identity for the MD5 prefix and BIP39 words.</li><li>width (number, mm, required, min 10, max 64) Overall X dimension.</li><li>height (number, mm, required, min 8, max 32) Overall Y dimension.</li><li>thickness (number, mm, required, min 0.2, max 3.2) Bare PCB thickness.</li><li>corner_radius (number, mm, required, min 0, max 8) Radius at all four corners.</li><li>hole_diameter (number, mm, required, min 0.5, max 8) Finished diameter of each mounting hole.</li><li>holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H4.</li><li>paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Choose the standalone detail or the full drawing sheet.</li></ul><h2>Verification</h2><p>Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the intersection of the left and top bounding lines. X increases right and Y increases down. When importing KiCad page coordinates, subtract the board&#x27;s minimum X and minimum Y from each centre. List hole centres in the intended H1 to H4 order. Use two diagonal holes or four holes on a two-column, two-row grid. The outline, hole centre marks and pitch dimensions appear in both outputs. The A4 sheet adds a coordinate table, angled view and a 1:1 print check. Pass the same record to both formats and keep both SVG files. See helper/A4_GUIDE.md. These examples are illustrative. Verify the board revision, hole sizes and tolerances before fabrication.</p></section>
-<section id="usage"><h2>Used by</h2><details><summary>2 matches</summary><ul><li>example_breakout_30x20</li><li>example_breakout_offset_38_10x25_40</li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
+<section id="usage"><h2>Used by</h2><details><summary>4 matches</summary><ul><li>electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress</li><li>electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress</li><li>example_breakout_30x20</li><li>example_breakout_offset_38_10x25_40</li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
 const buttons = document.querySelectorAll('[data-mode]');
 let mode = "Helpers";
 function filter(){

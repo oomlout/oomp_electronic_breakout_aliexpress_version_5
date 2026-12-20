@@ -51,8 +51,12 @@ def part_pages(folder, source, data):
     tech = [f"# {title} · AI notes", f"Part ID `{folder.name}`",
             "[Part overview](README.md) · [Project workflow](../../README_AI.md)"]
     identifiers = board_labels({"id": folder.name})
-    line = (f'[oom.lt]({identifiers["url"]}) · BIP39 **{identifiers["bip39"]}** · '
+    line = (f'[{identifiers["short_url"]}]({identifiers["url"]}) · BIP39 **{identifiers["bip39"]}** · '
             f'MD5-6 `{identifiers["md5_6"]}`')
+    if identifiers["holder_url"]:
+        line += f' · [OOBB holder]({identifiers["holder_url"]})'
+        if identifiers["holder_note"]:
+            line += "\n\n" + identifiers["holder_note"]
     human.insert(1, line)
     tech.append(line)
     listing = data.get("webpage_aliexpress") or ""
@@ -75,6 +79,14 @@ def part_pages(folder, source, data):
     if (norm/"oomp/interface.step").is_file():
         human.append(plain((data.get("interface") or {}).get("model_note") or
                            "This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use."))
+    contacts = data.get("contact_map") or {}
+    if contacts.get("status") == "accepted":
+        order = contacts["order_left_to_right"]
+        descriptions = contacts["descriptions"]
+        human.append("**Accepted contact order, left to right:** " +
+                     " · ".join(" / ".join(map(plain, group)) for group in order) +
+                     "\n\n" + "\n".join(f"- **{plain(name)}:** {plain(descriptions[name])}" for group in order for name in group) +
+                     "\n\n" + plain(contacts.get("numbering", "")))
     if norm.is_dir():
         human.append(gallery(norm, prefix))
     else:
@@ -114,7 +126,9 @@ def part_pages(folder, source, data):
         for section, key in (("Seller gallery", "observations"), ("Discrepancies", "conflicts")):
             if review.get(key):
                 tech.append(f"### {section}\n\n" + "\n".join("- " + plain(item) for item in review[key]))
-        tech.append(links(folder, [("Pin numbers and local pads", pres+"pinout.csv"),
+        tech.append(links(folder, [("Pin guide", pres+"images/pinout.pdf"),
+                                   ("Vector drawing", pres+"images/pinout.svg"),
+                                   ("Pin numbers and local pads", pres+"pinout.csv"),
                                    ("Component evidence", pres+"bom.csv"),
                                    ("Board checks", cad+"working.kicad.drc"),
                                    ("Electrical checks", cad+"working.kicad.erc")]))

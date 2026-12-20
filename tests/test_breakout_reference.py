@@ -13,6 +13,38 @@ from breakout_interface import header_rows, connector_rows
 
 
 class ReferenceTests(unittest.TestCase):
+    def test_pin_guides_use_the_same_inventory_and_destinations(self):
+        import yaml
+        from xml.etree import ElementTree as ET
+        from breakout_pinout import svg, inventory
+        from oomp_labels import board_labels
+        root = Path(__file__).resolve().parents[1]/"config/part_details"
+        for part, count in [("electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress", 30),
+                            ("electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress", 4)]:
+            with self.subTest(part=part):
+                source = yaml.safe_load((root/part/"working.yaml").read_bytes())
+                board = dict(source,id=part)
+                pins = inventory(board)
+                self.assertEqual([p[0] for p in pins], list(range(1, count+1)))
+                doc = ET.fromstring(svg(board))
+                texts = [element.text for element in doc.findall(".//{*}text")]
+                for _, _, _, _, name, description in pins:
+                    self.assertGreaterEqual(texts.count(name), 2)
+                    self.assertIn(description, texts)
+                labels = board_labels(board)
+                self.assertIn(labels["short_url"], texts)
+                self.assertIn("oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/"+part,labels["url"])
+                self.assertEqual(len(doc.findall(".//{*}a")), 2 if count==4 else 1)
+                if count == 4:
+                    self.assertIn("/parts/oobb_part_holder_",labels["holder_url"])
+                    self.assertEqual(pins[0][2],1)
+                    self.assertEqual(pins[-1][3:5], ("V-","V-"))
+                else:
+                    del board["interface"]["pin_descriptions"]["D1"]
+                    with self.assertRaisesRegex(ValueError,"D1"):
+                        inventory(board)
+                    self.assertEqual((pins[0][3],pins[-1][3]),("D1","VIN"))
+
     def test_ccw_preserves_signals_at_physical_positions(self):
         top, bottom = header_rows({"J1":["A","B","C"], "J2":["D","E","F"]})
         self.assertEqual([p.signal for p in top+bottom], list("CBADEF"))

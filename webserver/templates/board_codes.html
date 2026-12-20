@@ -1,1 +1,3 @@
-<p><a href="{{ codes.url }}">oom.lt</a> · BIP39 <strong>{{ codes.bip39 }}</strong> · MD5-6 <a href="https://{{ codes.short_url }}"><code>{{ codes.md5_6 }}</code></a></p>
+<p><a href="{{ codes.url }}">{{ codes.short_url }}</a> · BIP39 <strong>{{ codes.bip39 }}</strong> · MD5-6 <code>{{ codes.md5_6 }}</code>
+{% if codes.holder_url %} · <a href="{{ codes.holder_url }}">OOBB holder</a>{% endif %}</p>
+{% if codes.holder_note %}<p>{{ codes.holder_note }}</p>{% endif %}
