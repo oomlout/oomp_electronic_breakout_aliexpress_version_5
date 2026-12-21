@@ -67,8 +67,8 @@ class Page:
         elif name == "schematic":
             # Exclude the A4 frame and trim whitespace around the interface.
             from PIL import ImageChops
-            im = im.crop((int(im.width*(.16 if wide else .29)), int(im.height*.20),
-                          int(im.width*(.80 if wide else .71)), int(im.height*.78)))
+            im = im.crop((int(im.width*(.10 if wide else .29)), int(im.height*(.15 if wide else .20)),
+                          int(im.width*(.95 if wide else .71)), int(im.height*(.90 if wide else .78))))
             flat = Image.new("RGB", im.size, "white")
             flat.paste(im, mask=im.getchannel("A"))
             background = Image.new("RGB", im.size, flat.getpixel((0, 0)))
@@ -170,15 +170,17 @@ def mixed_overview(board, images):
         page.text(x + (190 if i < 2 else 267), 1517, caption, 28, colour=MUTED, anchor="mt")
     page.text(1600, 280, "Connector positions", 48, "title")
     page.text(1600, 360, spec.get("orientation", "Component side"), 26, colour=MUTED, limit=700)
+    row_step = min(130, 510/len(rows))
+    bar_height = min(56, round(row_step*.48))
     for i, row in enumerate(rows):
-        y = 430+i*130
-        page.text(1600, y, row[0].connector, 30, "title", DEEP)
+        y = round(430+i*row_step)
+        page.text(1600, y, row[0].connector, min(30, round(row_step*.4)), "title", DEEP)
         step = 605/len(row)
         for j, pin in enumerate(row):
             x = 1695+step*j
-            page.draw.rectangle((round(x),y,round(x+step-3),y+56),fill=DEEP)
-            page.text(x+step/2,y+28,pin.number,25,"number", "white",anchor="mm")
-            page.text(x+step/2,y+84,pin.signal,24,"number",limit=step-4,anchor="mm")
+            page.draw.rectangle((round(x),y,round(x+step-3),y+bar_height),fill=DEEP)
+            page.text(x+step/2,y+bar_height/2,pin.number,min(25,round(row_step*.28)),"number", "white",anchor="mm")
+            page.text(x+step/2,y+bar_height+min(28,round(row_step*.24)),pin.signal,min(24,round(row_step*.25)),"number",limit=step-4,anchor="mm")
     page.rule(1600, 985, RIGHT, TEAL, 5)
     for i,(label,note) in enumerate(spec.get("survey",[])[:4]):
         page.text(1600, 1000+i*130, label, 32, "title", limit=700)

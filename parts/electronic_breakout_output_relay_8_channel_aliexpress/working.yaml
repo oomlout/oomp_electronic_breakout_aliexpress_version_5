@@ -1,0 +1,1174 @@
+bip_39_2_word_array:
+- raven
+- inch
+bip_39_2_word_no_space: raveninch
+bip_39_2_word_space: raven inch
+bip_39_2_word_underscore: raven_inch
+bip_39_3_word_array:
+- raven
+- inch
+- inner
+bip_39_3_word_no_space: raveninchinner
+bip_39_3_word_space: raven inch inner
+bip_39_3_word_underscore: raven_inch_inner
+bip_39_4_word_array:
+- raven
+- inch
+- inner
+- gaze
+bip_39_4_word_no_space: raveninchinnergaze
+bip_39_4_word_space: raven inch inner gaze
+bip_39_4_word_underscore: raven_inch_inner_gaze
+bip_39_full_array:
+- raven
+- inch
+- inner
+- gaze
+- plunge
+- panel
+- injury
+- knife
+- flash
+- laptop
+- afford
+- spoon
+bip_39_full_no_space: raveninchinnergazeplungepanelinjuryknifeflashlaptopaffordspoon
+bip_39_full_space: raven inch inner gaze plunge panel injury knife flash laptop afford
+    spoon
+bip_39_full_underscore: raven_inch_inner_gaze_plunge_panel_injury_knife_flash_laptop_afford_spoon
+board_revision: null
+breakout_pcb_height: 56
+breakout_pcb_width: 138
+component_review: null
+components:
+-   item: Relay cases
+    marking: Case code and delivered coil voltage unconfirmed
+    quantity: 8
+    status: unmatched
+-   item: Output screw blocks
+    marking: "Three positions each \xB7 5 mm assumed"
+    oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    quantity: 8
+    status: candidate
+-   item: Control header
+    marking: "Ten positions estimated \xB7 2.54 mm assumed"
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    quantity: 1
+    status: candidate
+-   item: Jumper shunt
+    marking: Blue; header count and legends obscured
+    quantity: 1
+    status: unmatched
+-   item: Four-pin devices
+    marking: "Black packages \xB7 codes unreadable"
+    quantity: 8
+    status: unmatched
+-   item: Drivers and diodes
+    marking: Repeated parts, codes and values unknown
+    status: unmatched
+-   item: Chip resistors and indicators
+    marking: Values and LED colours unverified
+    status: unmatched
+connections: null
+continuity_review: null
+coordinate_system: Component side with output screws at top. Hole centres would use
+    board centre origin and +Y up; connector and envelope coordinates use upper-left
+    origin and +Y down.
+corner_radius_mm: 0
+directory: parts/electronic_breakout_output_relay_8_channel_aliexpress
+electronics:
+    function: Seller describes an eight-channel relay output with low-level control
+        and optocouplers.
+    matching_notes: Terminal and control headers use unverified candidate footprints
+        with assumed pitches. The control-header count is a photo estimate; silk and
+        jumper details are unverified.
+    placement_assumption: Only external connectors and approximate clearance shapes
+        modelled; no internal wiring inferred.
+    unknowns: Confirm coil voltage, contact and input mapping, header count and pitch,
+        jumper, hole pattern, isolation, ratings and reverse side.
+geometry_evidence: "The eight-way option image labels 138 mm along the screw row and\
+    \ 56 mm perpendicular. Four apparent component-side corner holes; reverse not\
+    \ shown. Family description claims 3.1 mm bore diameter, but perspective prevents\
+    \ dependable centres so they are omitted. Thickness 1.6 mm and square corners\
+    \ are assumptions. Eight provisional blocks use 17.5 mm centre spacing to fit\
+    \ the labelled width: 7 \xD7 17.5 + 15 = 137.5 mm. This is a low-confidence fit\
+    \ approximation, not a measurement; check actual board outline, pitch, clearances\
+    \ and hole centres on a sample."
+hole_diameter_mm: 3.1
+id: electronic_breakout_output_relay_8_channel_aliexpress
+id_no_class: electronic_breakout_output_relay_8_channel_aliexpress
+id_no_size: electronic_breakout_output_relay_8_channel_aliexpress
+id_no_type: electronic_breakout_output_relay_8_channel_aliexpress
+identity_evidence: On 2026-12-21 exact item 1005002867727977 was reviewed in the in-app
+    browser at EARU AUTO Store. 8 Way and 12V were actively selected and read back.
+    The option photo shows eight relay cases on a blue PCB.
+interface:
+    body_rgb:
+    - 0.08
+    - 0.36
+    - 0.83
+    connectors:
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 12.75
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J1
+        signals:
+        - K1_T1
+        - K1_T2
+        - K1_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 30.25
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J2
+        signals:
+        - K2_T1
+        - K2_T2
+        - K2_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 47.75
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J3
+        signals:
+        - K3_T1
+        - K3_T2
+        - K3_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 65.25
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J4
+        signals:
+        - K4_T1
+        - K4_T2
+        - K4_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 82.75
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J5
+        signals:
+        - K5_T1
+        - K5_T2
+        - K5_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 100.25
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J6
+        signals:
+        - K6_T1
+        - K6_T2
+        - K6_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 117.75
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J7
+        signals:
+        - K7_T1
+        - K7_T2
+        - K7_T3
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 135.25
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J8
+        signals:
+        - K8_T1
+        - K8_T2
+        - K8_T3
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+        pad1_mm:
+        - 57.5
+        - 51
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - H1
+        - H2
+        - H3
+        - H4
+        - H5
+        - H6
+        - H7
+        - H8
+        - H9
+        - H10
+    kind: mixed
+    mask: Blue
+    model_note: Provisional connector and clearance study. No internal circuit or
+        contact functions inferred.
+    mounting_note: Bores omitted from study, locations unverified.
+    numbering: Eight output groups left to right, then control header.
+    orientation: Component side, output screws at top and control edge at bottom.
+    pin_descriptions:
+        H1: Control header position; silk and function unverified.
+        H10: Control header position; silk and function unverified.
+        H2: Control header position; silk and function unverified.
+        H3: Control header position; silk and function unverified.
+        H4: Control header position; silk and function unverified.
+        H5: Control header position; silk and function unverified.
+        H6: Control header position; silk and function unverified.
+        H7: Control header position; silk and function unverified.
+        H8: Control header position; silk and function unverified.
+        H9: Control header position; silk and function unverified.
+        K1_T1: Left terminal of output group 1; function unverified.
+        K1_T2: Middle terminal of output group 1; function unverified.
+        K1_T3: Right terminal of output group 1; function unverified.
+        K2_T1: Left terminal of output group 2; function unverified.
+        K2_T2: Middle terminal of output group 2; function unverified.
+        K2_T3: Right terminal of output group 2; function unverified.
+        K3_T1: Left terminal of output group 3; function unverified.
+        K3_T2: Middle terminal of output group 3; function unverified.
+        K3_T3: Right terminal of output group 3; function unverified.
+        K4_T1: Left terminal of output group 4; function unverified.
+        K4_T2: Middle terminal of output group 4; function unverified.
+        K4_T3: Right terminal of output group 4; function unverified.
+        K5_T1: Left terminal of output group 5; function unverified.
+        K5_T2: Middle terminal of output group 5; function unverified.
+        K5_T3: Right terminal of output group 5; function unverified.
+        K6_T1: Left terminal of output group 6; function unverified.
+        K6_T2: Middle terminal of output group 6; function unverified.
+        K6_T3: Right terminal of output group 6; function unverified.
+        K7_T1: Left terminal of output group 7; function unverified.
+        K7_T2: Middle terminal of output group 7; function unverified.
+        K7_T3: Right terminal of output group 7; function unverified.
+        K8_T1: Left terminal of output group 8; function unverified.
+        K8_T2: Middle terminal of output group 8; function unverified.
+        K8_T3: Right terminal of output group 8; function unverified.
+    pinout_note: Verify all output contacts and control header positions on a sample.
+    placement: Eight candidate blocks on 17.5 mm centres; header and all connector
+        positions are provisional.
+    row_order: Output groups first, then control header. Contact functions and input
+        mapping unverified.
+    survey:
+    -   - Selection
+        - "8 Way \xB7 12V \xB7 eight cases shown"
+    -   - Seller outline
+        - "138 \xD7 56 mm; verify on sample"
+    -   - Mounting
+        - Four apparent; bores omitted
+    -   - Check
+        - Contact order, control header and jumper
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_8_channel_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_8_channel_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_8_channel_aliexpress
+listing_review:
+    checked: '2026-12-21'
+    conflicts:
+    - Selector is 12V; photographed case marking cannot be reliably read, so delivered
+        coil voltage remains unknown.
+    - "Family claims do not establish this variant\u2019s contact order, jumper, ratings\
+        \ or actual footprint."
+    item: '1005002867727977'
+    observations:
+    - "01\u201302 \xB7 Video and group photo show multiple channel variants."
+    - "03\u201304 \xB7 One- and four-way boards have different layouts."
+    - "05 \xB7 Eight-way gallery image depicts eight blue relays and a blue board."
+    - "06\u201307 \xB7 Two-way image and one-way explanatory graphic depict other\
+        \ variants; do not transfer their contact orders."
+    - "8 Way option \xB7 Eight relay cases and twenty-four screw positions. Seller\
+        \ arrows say 138 mm along the output row and 56 mm perpendicular. Four apparent\
+        \ component-side corner bores; reverse not shown."
+    - "8 Way zoom \xB7 Blue relay cases and eight repeated black four-pin devices.\
+        \ Case suffix and coil voltage are not reliably legible; delivered hardware\
+        \ unconfirmed."
+    - "8 Way zoom \xB7 A roughly ten-position control header sits near the control\
+        \ edge; individual silk labels are not reliably legible. Blue shunt at the\
+        \ right end; its header count and legend are obscured."
+    - Expanded family description claims four 3.1 mm bores, SPDT contacts, optocouplers
+        and low-level control. Seller current and load claims are not independently
+        verified.
+    - Expanded specifications list DC electromagnetic relay and family supply options
+        5V, 12V and 24V.
+    selected_variant: 8 Way, 12V
+    source: Exact listing, selected option and gallery, expanded description and specifications
+        in in-app browser. Manual link recorded only. AI overview and reviews excluded.
+    store: EARU AUTO Store
+    unit_of_record: one board
+listing_selection:
+    current_range: 12V
+    size: 8 Way
+md5: b26e49d1b05a6f3f1d0bdd586fa011e9
+md5_10: b26e49d1b0
+md5_10_upper: B26E49D1B0
+md5_5: b26e4
+md5_5_upper: B26E4
+md5_6: b26e49
+md5_6_alpha: 6ymvdb
+md5_6_alpha_legacy: 6ymvd
+md5_6_alpha_upper: 6YMVDB
+md5_6_upper: B26E49
+measurements: null
+mounting_holes: []
+name: Electronic Breakout Output Relay 8 Channel Aliexpress
+name_no_class: Electronic Breakout Output Relay 8 Channel Aliexpress
+name_no_size: Electronic Breakout Output Relay 8 Channel Aliexpress
+name_no_type: Electronic Breakout Output Relay 8 Channel Aliexpress
+name_proper: Electronic Breakout Output Relay 8 Channel Aliexpress
+name_space: electronic breakout output relay 8 channel aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 8 CHANNEL ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: raven inch inner gaze
+            bip_39_4_word_underscore: raven_inch_inner_gaze
+            board_revision: null
+            breakout_pcb_height: 56
+            breakout_pcb_width: 138
+            component_review: null
+            components:
+            -   item: Relay cases
+                marking: Case code and delivered coil voltage unconfirmed
+                quantity: 8
+                status: unmatched
+            -   item: Output screw blocks
+                marking: "Three positions each \xB7 5 mm assumed"
+                oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                quantity: 8
+                status: candidate
+            -   item: Control header
+                marking: "Ten positions estimated \xB7 2.54 mm assumed"
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+                quantity: 1
+                status: candidate
+            -   item: Jumper shunt
+                marking: Blue; header count and legends obscured
+                quantity: 1
+                status: unmatched
+            -   item: Four-pin devices
+                marking: "Black packages \xB7 codes unreadable"
+                quantity: 8
+                status: unmatched
+            -   item: Drivers and diodes
+                marking: Repeated parts, codes and values unknown
+                status: unmatched
+            -   item: Chip resistors and indicators
+                marking: Values and LED colours unverified
+                status: unmatched
+            connections: null
+            continuity_review: null
+            coordinate_system: Component side with output screws at top. Hole centres
+                would use board centre origin and +Y up; connector and envelope coordinates
+                use upper-left origin and +Y down.
+            corner_radius_mm: 0
+            directory: parts\electronic_breakout_output_relay_8_channel_aliexpress
+            electronics:
+                function: Seller describes an eight-channel relay output with low-level
+                    control and optocouplers.
+                matching_notes: Terminal and control headers use unverified candidate
+                    footprints with assumed pitches. The control-header count is a
+                    photo estimate; silk and jumper details are unverified.
+                placement_assumption: Only external connectors and approximate clearance
+                    shapes modelled; no internal wiring inferred.
+                unknowns: Confirm coil voltage, contact and input mapping, header
+                    count and pitch, jumper, hole pattern, isolation, ratings and
+                    reverse side.
+            geometry_evidence: "The eight-way option image labels 138 mm along the\
+                \ screw row and 56 mm perpendicular. Four apparent component-side\
+                \ corner holes; reverse not shown. Family description claims 3.1 mm\
+                \ bore diameter, but perspective prevents dependable centres so they\
+                \ are omitted. Thickness 1.6 mm and square corners are assumptions.\
+                \ Eight provisional blocks use 17.5 mm centre spacing to fit the labelled\
+                \ width: 7 \xD7 17.5 + 15 = 137.5 mm. This is a low-confidence fit\
+                \ approximation, not a measurement; check actual board outline, pitch,\
+                \ clearances and hole centres on a sample."
+            hole_diameter_mm: 3.1
+            identity_evidence: On 2026-12-21 exact item 1005002867727977 was reviewed
+                in the in-app browser at EARU AUTO Store. 8 Way and 12V were actively
+                selected and read back. The option photo shows eight relay cases on
+                a blue PCB.
+            interface:
+                body_rgb:
+                - 0.08
+                - 0.36
+                - 0.83
+                connectors:
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 12.75
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J1
+                    signals:
+                    - K1_T1
+                    - K1_T2
+                    - K1_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 30.25
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J2
+                    signals:
+                    - K2_T1
+                    - K2_T2
+                    - K2_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 47.75
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J3
+                    signals:
+                    - K3_T1
+                    - K3_T2
+                    - K3_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 65.25
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J4
+                    signals:
+                    - K4_T1
+                    - K4_T2
+                    - K4_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 82.75
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J5
+                    signals:
+                    - K5_T1
+                    - K5_T2
+                    - K5_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 100.25
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J6
+                    signals:
+                    - K6_T1
+                    - K6_T2
+                    - K6_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 117.75
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J7
+                    signals:
+                    - K7_T1
+                    - K7_T2
+                    - K7_T3
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 135.25
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J8
+                    signals:
+                    - K8_T1
+                    - K8_T2
+                    - K8_T3
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+                    pad1_mm:
+                    - 57.5
+                    - 51
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - H1
+                    - H2
+                    - H3
+                    - H4
+                    - H5
+                    - H6
+                    - H7
+                    - H8
+                    - H9
+                    - H10
+                kind: mixed
+                mask: Blue
+                model_note: Provisional connector and clearance study. No internal
+                    circuit or contact functions inferred.
+                mounting_note: Bores omitted from study, locations unverified.
+                numbering: Eight output groups left to right, then control header.
+                orientation: Component side, output screws at top and control edge
+                    at bottom.
+                pin_descriptions:
+                    H1: Control header position; silk and function unverified.
+                    H10: Control header position; silk and function unverified.
+                    H2: Control header position; silk and function unverified.
+                    H3: Control header position; silk and function unverified.
+                    H4: Control header position; silk and function unverified.
+                    H5: Control header position; silk and function unverified.
+                    H6: Control header position; silk and function unverified.
+                    H7: Control header position; silk and function unverified.
+                    H8: Control header position; silk and function unverified.
+                    H9: Control header position; silk and function unverified.
+                    K1_T1: Left terminal of output group 1; function unverified.
+                    K1_T2: Middle terminal of output group 1; function unverified.
+                    K1_T3: Right terminal of output group 1; function unverified.
+                    K2_T1: Left terminal of output group 2; function unverified.
+                    K2_T2: Middle terminal of output group 2; function unverified.
+                    K2_T3: Right terminal of output group 2; function unverified.
+                    K3_T1: Left terminal of output group 3; function unverified.
+                    K3_T2: Middle terminal of output group 3; function unverified.
+                    K3_T3: Right terminal of output group 3; function unverified.
+                    K4_T1: Left terminal of output group 4; function unverified.
+                    K4_T2: Middle terminal of output group 4; function unverified.
+                    K4_T3: Right terminal of output group 4; function unverified.
+                    K5_T1: Left terminal of output group 5; function unverified.
+                    K5_T2: Middle terminal of output group 5; function unverified.
+                    K5_T3: Right terminal of output group 5; function unverified.
+                    K6_T1: Left terminal of output group 6; function unverified.
+                    K6_T2: Middle terminal of output group 6; function unverified.
+                    K6_T3: Right terminal of output group 6; function unverified.
+                    K7_T1: Left terminal of output group 7; function unverified.
+                    K7_T2: Middle terminal of output group 7; function unverified.
+                    K7_T3: Right terminal of output group 7; function unverified.
+                    K8_T1: Left terminal of output group 8; function unverified.
+                    K8_T2: Middle terminal of output group 8; function unverified.
+                    K8_T3: Right terminal of output group 8; function unverified.
+                pinout_note: Verify all output contacts and control header positions
+                    on a sample.
+                placement: Eight candidate blocks on 17.5 mm centres; header and all
+                    connector positions are provisional.
+                row_order: Output groups first, then control header. Contact functions
+                    and input mapping unverified.
+                survey:
+                -   - Selection
+                    - "8 Way \xB7 12V \xB7 eight cases shown"
+                -   - Seller outline
+                    - "138 \xD7 56 mm; verify on sample"
+                -   - Mounting
+                    - Four apparent; bores omitted
+                -   - Check
+                    - Contact order, control header and jumper
+            listing_review:
+                checked: '2026-12-21'
+                conflicts:
+                - Selector is 12V; photographed case marking cannot be reliably read,
+                    so delivered coil voltage remains unknown.
+                - "Family claims do not establish this variant\u2019s contact order,\
+                    \ jumper, ratings or actual footprint."
+                item: '1005002867727977'
+                observations:
+                - "01\u201302 \xB7 Video and group photo show multiple channel variants."
+                - "03\u201304 \xB7 One- and four-way boards have different layouts."
+                - "05 \xB7 Eight-way gallery image depicts eight blue relays and a\
+                    \ blue board."
+                - "06\u201307 \xB7 Two-way image and one-way explanatory graphic depict\
+                    \ other variants; do not transfer their contact orders."
+                - "8 Way option \xB7 Eight relay cases and twenty-four screw positions.\
+                    \ Seller arrows say 138 mm along the output row and 56 mm perpendicular.\
+                    \ Four apparent component-side corner bores; reverse not shown."
+                - "8 Way zoom \xB7 Blue relay cases and eight repeated black four-pin\
+                    \ devices. Case suffix and coil voltage are not reliably legible;\
+                    \ delivered hardware unconfirmed."
+                - "8 Way zoom \xB7 A roughly ten-position control header sits near\
+                    \ the control edge; individual silk labels are not reliably legible.\
+                    \ Blue shunt at the right end; its header count and legend are\
+                    \ obscured."
+                - Expanded family description claims four 3.1 mm bores, SPDT contacts,
+                    optocouplers and low-level control. Seller current and load claims
+                    are not independently verified.
+                - Expanded specifications list DC electromagnetic relay and family
+                    supply options 5V, 12V and 24V.
+                selected_variant: 8 Way, 12V
+                source: Exact listing, selected option and gallery, expanded description
+                    and specifications in in-app browser. Manual link recorded only.
+                    AI overview and reviews excluded.
+                store: EARU AUTO Store
+                unit_of_record: one board
+            listing_selection:
+                current_range: 12V
+                size: 8 Way
+            md5: b26e49d1b05a6f3f1d0bdd586fa011e9
+            md5_6_alpha: 6ymvdb
+            md5_6_alpha_legacy: 6ymvd
+            md5_6_alpha_upper: 6YMVDB
+            measurements: null
+            mounting_holes: []
+            name: electronic_breakout_output_relay_8_channel_aliexpress
+            name_proper: Electronic Breakout Output Relay 8 Channel Aliexpress
+            name_space: electronic breakout output relay 8 channel aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 8 CHANNEL ALIEXPRESS
+            part_number_aliexpress: '1005002867727977'
+            pinout_review: null
+            relay_count: 8
+            schematic_review: null
+            shape: breakout_board
+            sources:
+                listing: https://www.aliexpress.com/item/1005002867727977.html
+                manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+            study_geometry:
+                basis: Low-confidence estimated envelopes from the eight-way option
+                    image; clearance only.
+                boxes:
+                -   - Relay1
+                    - blue
+                    - 7.75
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device1
+                    - charcoal
+                    - 7.75
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay2
+                    - blue
+                    - 25.25
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device2
+                    - charcoal
+                    - 25.25
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay3
+                    - blue
+                    - 42.75
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device3
+                    - charcoal
+                    - 42.75
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay4
+                    - blue
+                    - 60.25
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device4
+                    - charcoal
+                    - 60.25
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay5
+                    - blue
+                    - 77.75
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device5
+                    - charcoal
+                    - 77.75
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay6
+                    - blue
+                    - 95.25
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device6
+                    - charcoal
+                    - 95.25
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay7
+                    - blue
+                    - 112.75
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device7
+                    - charcoal
+                    - 112.75
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Relay8
+                    - blue
+                    - 130.25
+                    - 19
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Device8
+                    - charcoal
+                    - 130.25
+                    - 37
+                    - 0
+                    - 4
+                    - 6
+                    - 2.5
+                -   - Shunt
+                    - blue
+                    - 125
+                    - 46
+                    - 0
+                    - 4
+                    - 3
+                    - 4
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: relay
+            taxonomy_5: 8_channel
+            taxonomy_6: ''
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "Eight-channel relay module \xB7 blue PCB"
+            url_chat: ''
+            variant: 8 Way, 12V selected; one board. No physical sample examined.
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_relay_8_channel_aliexpress
+part_number_aliexpress: '1005002867727977'
+pinout_review: null
+relay_count: 8
+schematic_review: null
+shape: breakout_board
+sources:
+    listing: https://www.aliexpress.com/item/1005002867727977.html
+    manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+study_geometry:
+    basis: Low-confidence estimated envelopes from the eight-way option image; clearance
+        only.
+    boxes:
+    -   - Relay1
+        - blue
+        - 7.75
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device1
+        - charcoal
+        - 7.75
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay2
+        - blue
+        - 25.25
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device2
+        - charcoal
+        - 25.25
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay3
+        - blue
+        - 42.75
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device3
+        - charcoal
+        - 42.75
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay4
+        - blue
+        - 60.25
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device4
+        - charcoal
+        - 60.25
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay5
+        - blue
+        - 77.75
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device5
+        - charcoal
+        - 77.75
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay6
+        - blue
+        - 95.25
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device6
+        - charcoal
+        - 95.25
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay7
+        - blue
+        - 112.75
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device7
+        - charcoal
+        - 112.75
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Relay8
+        - blue
+        - 130.25
+        - 19
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Device8
+        - charcoal
+        - 130.25
+        - 37
+        - 0
+        - 4
+        - 6
+        - 2.5
+    -   - Shunt
+        - blue
+        - 125
+        - 46
+        - 0
+        - 4
+        - 3
+        - 4
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: relay
+taxonomy_4_capital: Relay
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: re
+taxonomy_4_length_3: rel
+taxonomy_4_length_4: rela
+taxonomy_4_length_5: relay
+taxonomy_4_upper: RELAY
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RE
+taxonomy_4_upper_length_3: REL
+taxonomy_4_upper_length_4: RELA
+taxonomy_4_upper_length_5: RELAY
+taxonomy_5: 8_channel
+taxonomy_5_capital: 8 Channel
+taxonomy_5_first_letter: '8'
+taxonomy_5_first_letter_upper: '8'
+taxonomy_5_length_1: '8'
+taxonomy_5_length_2: '8_'
+taxonomy_5_length_3: 8_c
+taxonomy_5_length_4: 8_ch
+taxonomy_5_length_5: 8_cha
+taxonomy_5_upper: 8_CHANNEL
+taxonomy_5_upper_length_1: '8'
+taxonomy_5_upper_length_2: '8_'
+taxonomy_5_upper_length_3: 8_C
+taxonomy_5_upper_length_4: 8_CH
+taxonomy_5_upper_length_5: 8_CHA
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "Eight-channel relay module \xB7 blue PCB"
+url_chat: ''
+variant: 8 Way, 12V selected; one board. No physical sample examined.
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html

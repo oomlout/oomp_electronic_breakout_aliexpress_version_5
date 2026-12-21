@@ -1,0 +1,634 @@
+bip_39_2_word_array:
+- purpose
+- stone
+bip_39_2_word_no_space: purposestone
+bip_39_2_word_space: purpose stone
+bip_39_2_word_underscore: purpose_stone
+bip_39_3_word_array:
+- purpose
+- stone
+- write
+bip_39_3_word_no_space: purposestonewrite
+bip_39_3_word_space: purpose stone write
+bip_39_3_word_underscore: purpose_stone_write
+bip_39_4_word_array:
+- purpose
+- stone
+- write
+- love
+bip_39_4_word_no_space: purposestonewritelove
+bip_39_4_word_space: purpose stone write love
+bip_39_4_word_underscore: purpose_stone_write_love
+bip_39_full_array:
+- purpose
+- stone
+- write
+- love
+- poem
+- blast
+- potato
+- swing
+- pipe
+- faint
+- mansion
+- dance
+bip_39_full_no_space: purposestonewritelovepoemblastpotatoswingpipefaintmansiondance
+bip_39_full_space: purpose stone write love poem blast potato swing pipe faint mansion
+    dance
+bip_39_full_underscore: purpose_stone_write_love_poem_blast_potato_swing_pipe_faint_mansion_dance
+board_revision: null
+breakout_pcb_height: 43
+breakout_pcb_width: 17
+component_review: null
+components:
+-   item: Relay
+    marking: HONG WEI JQC3F-24VDC-C in photo; delivered marking unknown
+    quantity: 1
+    status: unmatched
+-   item: Output screw block
+    marking: "Three positions \xB7 5 mm assumed"
+    oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    quantity: 1
+    status: candidate
+-   item: Control header
+    marking: "VCC GND IN \xB7 2.54 mm assumed"
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    quantity: 1
+    status: candidate
+-   item: LEDs
+    marking: Red and green in photo
+    quantity: 2
+    status: unmatched
+-   item: Semiconductor devices and diode
+    marking: Codes unreadable
+    status: unmatched
+-   item: Chip resistors
+    marking: Values and package unverified
+    status: unmatched
+connections: null
+continuity_review: null
+coordinate_system: Component side, screw edge at top. Centre-origin hole coordinates
+    would use +Y up; connector and envelope positions use upper-left origin and +Y
+    down.
+corner_radius_mm: 0
+directory: parts/electronic_breakout_output_relay_1_channel_aliexpress
+electronics:
+    function: Seller describes a one-channel relay output; operating and isolation
+        claims need verification.
+    matching_notes: Three-position terminal and header are catalogue candidates with
+        assumed pitches. The family description is not a reliable source for this
+        option's physical contact order.
+    placement_assumption: Only external connectors and approximate clearance solids
+        modelled. No internal wiring inferred.
+    unknowns: Verify delivered coil, terminal order, control header position, connector
+        pitch, mounting, isolation, ratings and reverse side.
+geometry_evidence: One-way option diagram labels 17 mm parallel to the screw row and
+    43 mm perpendicular. No mounting holes are apparent on the component face; reverse
+    is not shown. The family description claims 3.1 mm holes but it is not established
+    for this variant; no bores are modelled. Thickness 1.6 mm and square corners are
+    assumptions. Connector and envelope placements are rough visual clearance estimates
+    from the angled image, not measurements. Confirm all dimensions and actual mounting
+    provision on a sample.
+hole_diameter_mm: 3.1
+id: electronic_breakout_output_relay_1_channel_aliexpress
+id_no_class: electronic_breakout_output_relay_1_channel_aliexpress
+id_no_size: electronic_breakout_output_relay_1_channel_aliexpress
+id_no_type: electronic_breakout_output_relay_1_channel_aliexpress
+identity_evidence: Exact item 1005002867727977 at EARU AUTO Store viewed 2026-12-20
+    in the in-app browser. 1 Way and 12V were actively selected and read back; option
+    image shows one relay on blue PCB. No physical board was examined.
+interface:
+    body_rgb:
+    - 0.08
+    - 0.36
+    - 0.83
+    connectors:
+    -   angle: 180
+        direction: -1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+        pad1_mm:
+        - 13.5
+        - 4
+        pads:
+        - 3
+        - 2
+        - 1
+        pitch_mm: 5
+        ref: J1
+        signals:
+        - T1
+        - T2
+        - T3
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pad1_mm:
+        - 5.96
+        - 38.5
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VCC
+        - GND
+        - IN
+    kind: mixed
+    mask: Blue
+    model_note: Provisional fit study. Terminal contact identities and internal wiring
+        are unverified.
+    mounting_note: No bores modelled; verify mounting provision on a sample.
+    numbering: Physical output positions from left to right, followed by control header
+        left to right.
+    orientation: Component side, output screws at top and control header at bottom.
+    pin_descriptions:
+        GND: Supply ground per seller graphic; verify on sample.
+        IN: Control input per seller graphic; trigger level unverified.
+        T1: Left output terminal; contact identity unverified.
+        T2: Centre output terminal; contact identity unverified.
+        T3: Right output terminal; contact identity unverified.
+        VCC: Supply positive per seller graphic; verify on sample.
+    pinout_note: Verify output contact order and coil voltage on a physical board.
+    placement: Centre-positioned terminal and header. Connector pitches and positions
+        are estimates.
+    row_order: Output screw row, then control header. Physical contact order is unverified.
+    survey:
+    -   - Selection
+        - "1 Way \xB7 12V; photo says 24VDC"
+    -   - Seller outline
+        - "17 \xD7 43 mm; verify on a sample"
+    -   - Mounting
+        - No holes apparent in option photo
+    -   - Check
+        - Output order, pitch and coil voltage
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_1_channel_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_1_channel_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_relay_1_channel_aliexpress
+listing_review:
+    checked: '2026-12-20'
+    conflicts:
+    - 12V selected; photo case reads 24VDC. Delivered coil voltage is unknown.
+    - Family description claims four mounting holes, but none are apparent on the
+        one-way option photograph.
+    item: '1005002867727977'
+    observations:
+    - "01 \xB7 Video thumbnail depicts the relay family."
+    - "02 \xB7 Family group photo includes several board sizes and channel counts."
+    - "03 \xB7 One-channel blue PCB with one blue relay, three screw positions and\
+        \ three control pins."
+    - "04\u201306 \xB7 Four-way, eight-way and two-way boards are other variants;\
+        \ their layout is not transferred to this record."
+    - "07 \xB7 One-way product-character graphic labels relay contacts NO, COM and\
+        \ NC and shows LEDs and control connection labels. Check their actual order\
+        \ on the delivered board."
+    - "1 Way option \xB7 Outline arrows say 17 mm across the screws and 43 mm front\
+        \ to back. Blue PCB, one blue relay, three output screws, a three-position\
+        \ control header, one red and one green LED. No mounting bore is apparent\
+        \ from the component-side image; reverse not shown."
+    - "1 Way option zoom \xB7 Relay case reads HONG WEI and JQC3F-24VDC-C. Control\
+        \ silk reads VCC, GND, IN, in that left-to-right order with screws at top.\
+        \ Individual semiconductor and resistor codes remain unreadable."
+    - Seller family description claims electromagnetic SPDT relay and low-level pull-in;
+        it also mentions 3.1 mm holes and optocoupler isolation, which cannot be assumed
+        for this different single-channel board. Limits are not verified.
+    selected_variant: 1 Way, 12V
+    source: Exact listing, option image, gallery and expanded seller description and
+        specifications. Manual link not reviewed. AI overview and reviews excluded.
+    store: EARU AUTO Store
+    unit_of_record: one board
+listing_selection:
+    current_range: 12V
+    size: 1 Way
+md5: ae7acbfa423a702eea36e0a54a3e1d1b
+md5_10: ae7acbfa42
+md5_10_upper: AE7ACBFA42
+md5_5: ae7ac
+md5_5_upper: AE7AC
+md5_6: ae7acb
+md5_6_alpha: 6t32jb
+md5_6_alpha_legacy: 6t32j
+md5_6_alpha_upper: 6T32JB
+md5_6_upper: AE7ACB
+measurements: null
+mounting_holes: []
+name: Electronic Breakout Output Relay 1 Channel Aliexpress
+name_no_class: Electronic Breakout Output Relay 1 Channel Aliexpress
+name_no_size: Electronic Breakout Output Relay 1 Channel Aliexpress
+name_no_type: Electronic Breakout Output Relay 1 Channel Aliexpress
+name_proper: Electronic Breakout Output Relay 1 Channel Aliexpress
+name_space: electronic breakout output relay 1 channel aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 1 CHANNEL ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: purpose stone write love
+            bip_39_4_word_underscore: purpose_stone_write_love
+            board_revision: null
+            breakout_pcb_height: 43
+            breakout_pcb_width: 17
+            component_review: null
+            components:
+            -   item: Relay
+                marking: HONG WEI JQC3F-24VDC-C in photo; delivered marking unknown
+                quantity: 1
+                status: unmatched
+            -   item: Output screw block
+                marking: "Three positions \xB7 5 mm assumed"
+                oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                quantity: 1
+                status: candidate
+            -   item: Control header
+                marking: "VCC GND IN \xB7 2.54 mm assumed"
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                quantity: 1
+                status: candidate
+            -   item: LEDs
+                marking: Red and green in photo
+                quantity: 2
+                status: unmatched
+            -   item: Semiconductor devices and diode
+                marking: Codes unreadable
+                status: unmatched
+            -   item: Chip resistors
+                marking: Values and package unverified
+                status: unmatched
+            connections: null
+            continuity_review: null
+            coordinate_system: Component side, screw edge at top. Centre-origin hole
+                coordinates would use +Y up; connector and envelope positions use
+                upper-left origin and +Y down.
+            corner_radius_mm: 0
+            directory: parts\electronic_breakout_output_relay_1_channel_aliexpress
+            electronics:
+                function: Seller describes a one-channel relay output; operating and
+                    isolation claims need verification.
+                matching_notes: Three-position terminal and header are catalogue candidates
+                    with assumed pitches. The family description is not a reliable
+                    source for this option's physical contact order.
+                placement_assumption: Only external connectors and approximate clearance
+                    solids modelled. No internal wiring inferred.
+                unknowns: Verify delivered coil, terminal order, control header position,
+                    connector pitch, mounting, isolation, ratings and reverse side.
+            geometry_evidence: One-way option diagram labels 17 mm parallel to the
+                screw row and 43 mm perpendicular. No mounting holes are apparent
+                on the component face; reverse is not shown. The family description
+                claims 3.1 mm holes but it is not established for this variant; no
+                bores are modelled. Thickness 1.6 mm and square corners are assumptions.
+                Connector and envelope placements are rough visual clearance estimates
+                from the angled image, not measurements. Confirm all dimensions and
+                actual mounting provision on a sample.
+            hole_diameter_mm: 3.1
+            identity_evidence: Exact item 1005002867727977 at EARU AUTO Store viewed
+                2026-12-20 in the in-app browser. 1 Way and 12V were actively selected
+                and read back; option image shows one relay on blue PCB. No physical
+                board was examined.
+            interface:
+                body_rgb:
+                - 0.08
+                - 0.36
+                - 0.83
+                connectors:
+                -   angle: 180
+                    direction: -1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+                    pad1_mm:
+                    - 13.5
+                    - 4
+                    pads:
+                    - 3
+                    - 2
+                    - 1
+                    pitch_mm: 5
+                    ref: J1
+                    signals:
+                    - T1
+                    - T2
+                    - T3
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pad1_mm:
+                    - 5.96
+                    - 38.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VCC
+                    - GND
+                    - IN
+                kind: mixed
+                mask: Blue
+                model_note: Provisional fit study. Terminal contact identities and
+                    internal wiring are unverified.
+                mounting_note: No bores modelled; verify mounting provision on a sample.
+                numbering: Physical output positions from left to right, followed
+                    by control header left to right.
+                orientation: Component side, output screws at top and control header
+                    at bottom.
+                pin_descriptions:
+                    GND: Supply ground per seller graphic; verify on sample.
+                    IN: Control input per seller graphic; trigger level unverified.
+                    T1: Left output terminal; contact identity unverified.
+                    T2: Centre output terminal; contact identity unverified.
+                    T3: Right output terminal; contact identity unverified.
+                    VCC: Supply positive per seller graphic; verify on sample.
+                pinout_note: Verify output contact order and coil voltage on a physical
+                    board.
+                placement: Centre-positioned terminal and header. Connector pitches
+                    and positions are estimates.
+                row_order: Output screw row, then control header. Physical contact
+                    order is unverified.
+                survey:
+                -   - Selection
+                    - "1 Way \xB7 12V; photo says 24VDC"
+                -   - Seller outline
+                    - "17 \xD7 43 mm; verify on a sample"
+                -   - Mounting
+                    - No holes apparent in option photo
+                -   - Check
+                    - Output order, pitch and coil voltage
+            listing_review:
+                checked: '2026-12-20'
+                conflicts:
+                - 12V selected; photo case reads 24VDC. Delivered coil voltage is
+                    unknown.
+                - Family description claims four mounting holes, but none are apparent
+                    on the one-way option photograph.
+                item: '1005002867727977'
+                observations:
+                - "01 \xB7 Video thumbnail depicts the relay family."
+                - "02 \xB7 Family group photo includes several board sizes and channel\
+                    \ counts."
+                - "03 \xB7 One-channel blue PCB with one blue relay, three screw positions\
+                    \ and three control pins."
+                - "04\u201306 \xB7 Four-way, eight-way and two-way boards are other\
+                    \ variants; their layout is not transferred to this record."
+                - "07 \xB7 One-way product-character graphic labels relay contacts\
+                    \ NO, COM and NC and shows LEDs and control connection labels.\
+                    \ Check their actual order on the delivered board."
+                - "1 Way option \xB7 Outline arrows say 17 mm across the screws and\
+                    \ 43 mm front to back. Blue PCB, one blue relay, three output\
+                    \ screws, a three-position control header, one red and one green\
+                    \ LED. No mounting bore is apparent from the component-side image;\
+                    \ reverse not shown."
+                - "1 Way option zoom \xB7 Relay case reads HONG WEI and JQC3F-24VDC-C.\
+                    \ Control silk reads VCC, GND, IN, in that left-to-right order\
+                    \ with screws at top. Individual semiconductor and resistor codes\
+                    \ remain unreadable."
+                - Seller family description claims electromagnetic SPDT relay and
+                    low-level pull-in; it also mentions 3.1 mm holes and optocoupler
+                    isolation, which cannot be assumed for this different single-channel
+                    board. Limits are not verified.
+                selected_variant: 1 Way, 12V
+                source: Exact listing, option image, gallery and expanded seller description
+                    and specifications. Manual link not reviewed. AI overview and
+                    reviews excluded.
+                store: EARU AUTO Store
+                unit_of_record: one board
+            listing_selection:
+                current_range: 12V
+                size: 1 Way
+            md5: ae7acbfa423a702eea36e0a54a3e1d1b
+            md5_6_alpha: 6t32jb
+            md5_6_alpha_legacy: 6t32j
+            md5_6_alpha_upper: 6T32JB
+            measurements: null
+            mounting_holes: []
+            name: electronic_breakout_output_relay_1_channel_aliexpress
+            name_proper: Electronic Breakout Output Relay 1 Channel Aliexpress
+            name_space: electronic breakout output relay 1 channel aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT RELAY 1 CHANNEL ALIEXPRESS
+            part_number_aliexpress: '1005002867727977'
+            pinout_review: null
+            relay_count: 1
+            schematic_review: null
+            shape: breakout_board
+            sources:
+                listing: https://www.aliexpress.com/item/1005002867727977.html
+                manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+            study_geometry:
+                basis: Approximate envelopes from the angled option photo; clearance
+                    only.
+                boxes:
+                -   - Relay
+                    - blue
+                    - 8.5
+                    - 18
+                    - 0
+                    - 15
+                    - 19
+                    - 15
+                -   - Driver
+                    - charcoal
+                    - 8.5
+                    - 31
+                    - 0
+                    - 4
+                    - 5
+                    - 2.5
+                -   - IndicatorA
+                    - green
+                    - 3
+                    - 38
+                    - 0
+                    - 3
+                    - 3
+                    - 3
+                -   - IndicatorB
+                    - red
+                    - 14
+                    - 38
+                    - 0
+                    - 3
+                    - 3
+                    - 3
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: relay
+            taxonomy_5: 1_channel
+            taxonomy_6: ''
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "One-channel relay module \xB7 blue PCB"
+            url_chat: ''
+            variant: 1 Way, 12V selected; one board. Option photo depicts 24VDC case.
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_relay_1_channel_aliexpress
+part_number_aliexpress: '1005002867727977'
+pinout_review: null
+relay_count: 1
+schematic_review: null
+shape: breakout_board
+sources:
+    listing: https://www.aliexpress.com/item/1005002867727977.html
+    manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+study_geometry:
+    basis: Approximate envelopes from the angled option photo; clearance only.
+    boxes:
+    -   - Relay
+        - blue
+        - 8.5
+        - 18
+        - 0
+        - 15
+        - 19
+        - 15
+    -   - Driver
+        - charcoal
+        - 8.5
+        - 31
+        - 0
+        - 4
+        - 5
+        - 2.5
+    -   - IndicatorA
+        - green
+        - 3
+        - 38
+        - 0
+        - 3
+        - 3
+        - 3
+    -   - IndicatorB
+        - red
+        - 14
+        - 38
+        - 0
+        - 3
+        - 3
+        - 3
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: relay
+taxonomy_4_capital: Relay
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: re
+taxonomy_4_length_3: rel
+taxonomy_4_length_4: rela
+taxonomy_4_length_5: relay
+taxonomy_4_upper: RELAY
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RE
+taxonomy_4_upper_length_3: REL
+taxonomy_4_upper_length_4: RELA
+taxonomy_4_upper_length_5: RELAY
+taxonomy_5: 1_channel
+taxonomy_5_capital: 1 Channel
+taxonomy_5_first_letter: '1'
+taxonomy_5_first_letter_upper: '1'
+taxonomy_5_length_1: '1'
+taxonomy_5_length_2: '1_'
+taxonomy_5_length_3: 1_c
+taxonomy_5_length_4: 1_ch
+taxonomy_5_length_5: 1_cha
+taxonomy_5_upper: 1_CHANNEL
+taxonomy_5_upper_length_1: '1'
+taxonomy_5_upper_length_2: '1_'
+taxonomy_5_upper_length_3: 1_C
+taxonomy_5_upper_length_4: 1_CH
+taxonomy_5_upper_length_5: 1_CHA
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "One-channel relay module \xB7 blue PCB"
+url_chat: ''
+variant: 1 Way, 12V selected; one board. Option photo depicts 24VDC case.
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html

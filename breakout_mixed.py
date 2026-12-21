@@ -104,7 +104,11 @@ def build(board, target, catalog, share):
         fp=re.sub(r'(\(pad "(\d+)" [^\n]+)\)',lambda m:m[1]+' (net "/'+by_pad[int(m[2])].signal+'"))',fp)
         fp=re.sub(r'(\(at 0 [\d.]+)\)',lambda m:f'{m[1]} {angle})',fp)
         pcb.append(f'(footprint "{FAMILY}:{part}" (layer "F.Cu") (uuid "{uid("fp"+ref)}") (at {x} {y} {angle}) (property "Reference" "{ref}" (at 0 0 0) (layer "F.SilkS") (hide yes)) (property "Value" "{family}" (at 0 0 0) (layer "F.Fab") (hide yes)) (path "/{uid(ref)}") (sheetname "/") (sheetfile "working.kicad_sch") {fp})')
-        sx,sy=76.2+38.1*j,99.06; n=len(row)
+        if len(prepared) > 5:
+            sx,sy=76.2+38.1*(j%4),80.01+38.1*(j//4)
+        else:
+            sx,sy=76.2+38.1*j,99.06
+        n=len(row)
         sch.append(f'(symbol (lib_id "OOMP:{part}") (at {sx} {sy} 0) (unit 1) (in_bom yes) (on_board yes) (uuid "{uid(ref)}")')
         for key,val,dy in [('Reference',ref,-(n/2+1.5)*2.54),('Value',family,(n/2+1.5)*2.54),('Footprint',FAMILY+':'+part,0)]:
             hide='(hide yes)' if not dy else ''

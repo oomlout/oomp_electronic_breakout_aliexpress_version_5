@@ -19,9 +19,25 @@ A collection of board measurements, pin maps and editable models for identifying
 
 <a href="parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="DC motor speed controller · PWM"></a>
 
+[One-channel relay module · blue PCB](parts/electronic_breakout_output_relay_1_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+
+<a href="parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="One-channel relay module · blue PCB"></a>
+
 [Two-channel relay module · black PCB](parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf)
 
 <a href="parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Two-channel relay module · black PCB"></a>
+
+[Four-channel relay module · blue PCB](parts/electronic_breakout_output_relay_4_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+
+<a href="parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Four-channel relay module · blue PCB"></a>
+
+[Six-channel relay module · blue PCB](parts/electronic_breakout_output_relay_6_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+
+<a href="parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Six-channel relay module · blue PCB"></a>
+
+[Eight-channel relay module · blue PCB](parts/electronic_breakout_output_relay_8_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+
+<a href="parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Eight-channel relay module · blue PCB"></a>
 
 [electronic breakout power dc to dc step down lm2596 blue pcb aliexpress](parts/electronic_breakout_power_dc_to_dc_step_down_lm2596_blue_pcb_aliexpress/README.md)
 <!-- oomp:readme:end -->
