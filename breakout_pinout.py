@@ -353,14 +353,14 @@ def connector_bank(d, b, rows, names):
                 d.label(tx,edge+sign*103+8,names[pin.number],22,INK,True,"middle",step-6)
 
 
-def indexed_frame(width, height, row_count, split_faces=False, key_columns=2, wide_outline=False):
+def indexed_frame(width, height, row_count, split_faces=False, key_columns=2, wide_outline=False, single_table=False):
     # A shorter key frees vertical space for fine-pitch rows.
     extra = max(0, 470-66*((row_count+key_columns-1)//key_columns))
     if split_faces:
         return min(306/width,(234+extra)/height),335+extra/2,extra
     # Fine-pitch rows can use the side margins while retaining a gap
     # to the first table at x=780. Keep the key and title aligned.
-    span = 680 if wide_outline else 640
+    span = 1080 if single_table else (680 if wide_outline else 640)
     return min(span/width,(266+extra)/height),319+extra/2,extra
 
 
@@ -383,9 +383,12 @@ def indexed_rows(d, board, rows, pins, names):
         raise ValueError("Indexed drawing requires 2 to 18 surveyed rows with at most 12 contacts across both key columns")
     w,h=board["breakout_pcb_width"],board["breakout_pcb_height"]
     separate=board["interface"].get("split_faces",False)
+    single_table = board["interface"].get("single_table", False)
+    if single_table and (separate or len(pins) > 41):
+        raise ValueError("Use one face and at most 41 contacts for a single indexed table")
     k,center,extra=indexed_frame(w,h,len(rows),separate,columns,
-                                 board["interface"].get("wide_outline",False))
-    origins={"front":239,"rear":573} if separate else {"front":406}
+                                 board["interface"].get("wide_outline",False),single_table)
+    origins={"front":239,"rear":573} if separate else {"front":(590 if single_table else 406)}
     faces=[g.get("face","front") if separate else "front" for g in groups]
     if set(faces)!=set(origins):
         raise ValueError("Separate outlines require both front and rear positions")
@@ -415,6 +418,8 @@ def indexed_rows(d, board, rows, pins, names):
         if r<6.3 or any(dist(pt,p)<r+radius for p,radius in occupied):
             raise ValueError(f"Indexed position {pin.number} needs more print clearance")
         d.contact(*pt,pin,r,compact=True)
+    if single_table:
+        d.body.append('<g transform="translate(184 0)">')
     d.path([(80,478+extra),(730,478+extra)],RULE)
     d.label(80,507+extra,"Row key",20,INK,True)
     d.label(730,507+extra,"Read across from the left or down from the top",16,GREY,anchor="end",limit=510)
@@ -432,6 +437,11 @@ def indexed_rows(d, board, rows, pins, names):
             d.label(tx,y,pin.number,16,INK,False,"middle")
             d.label(tx,y+30,names[pin.number],16,DARK,True,"middle",step-2)
             d.body.append("</g>")
+    if single_table:
+        d.body.append("</g>")
+        pin_table(d,pins,(1150,1195,1260,1330),1600,(40,62,65,262),
+                  min(48,880/len(pins)),16)
+        return
     # Balance tables on a connector boundary so a physical row stays together.
     split=min((j for j in range(1,len(pins)) if pins[j][1]!=pins[j-1][1]),
               key=lambda j:abs(2*j-len(pins)))

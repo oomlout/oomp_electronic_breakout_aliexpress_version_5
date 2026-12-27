@@ -158,13 +158,36 @@ class TestBreakout(unittest.TestCase):
                 self.assertIn(f"H{i+1}  X {x}  Y {y}", set(focused.itertext()))
                 self.assertEqual(rows[4*i:4*i+4], [f"H{i+1}", f"{x:.2f}", f"{y:.2f}", "2.00"])
 
-    def test_sixth_hole_checked_and_seven_do_not_fit_schedule(self):
+    def test_array_order_and_coordinate_schedule(self):
+        holes = [[x, y] for y in (5, 27) for x in (3, 29, 35, 61, 67, 93, 99, 125)]
+        holes.reverse()
+        data = dict(self.samples[0], width=128, height=32, hole_diameter=3,
+                    corner_radius=0, holes=holes)
+        plans = []
+        for mode in ("standalone", "a4"):
+            svg = ET.fromstring(self.helper.run(**dict(data, paper=mode)))
+            plan = svg.find("{*}g[@id='mounting-plan']")
+            plans.append(ET.tostring(plan))
+            self.assertEqual(len(plan.findall("{*}circle")), 16)
+            labels = [n.text for n in svg.findall("{*}text")]
+            for i,(x,y) in enumerate(holes, 1):
+                start = labels.index(f"H{i}")
+                self.assertEqual(labels[start:start+4], [f"H{i}",f"{x:.2f}",f"{y:.2f}","3.00"])
+        self.assertEqual(*plans)
+
+    def test_sixth_hole_checked_and_oversized_array_rejected(self):
         from helper.dimension.breakout_board.working import action
         holes = [[3, 3], [15, 3], [27, 3], [3, 15], [15, 15]]
         for tail, reason in (([[15, 16]], "Overlapping"), ([[29, 14]], "edge"),
-                             ([[27, 15], [20, 9]], "up to 6")):
+                             ([[27, 15], [15, 9]], "overlapping array columns"),
+                             ([[27, 15]]*12, "up to 16")):
             with self.assertRaisesRegex(ValueError, reason):
                 action("electronic_breakout_test", 30, 18, 1.6, 0, 2, holes+tail)
+
+    def test_diagonal_pair_uses_its_measured_coordinates(self):
+        svg = ET.fromstring(self.helper.run(**dict(self.samples[0], holes=[[10, 9], [20, 11]])))
+        self.assertIn("H1  X 10  Y 9", set(svg.itertext()))
+        self.assertIn("H2  X 20  Y 11", set(svg.itertext()))
 
     def test_invalid_or_unsafe_geometry(self):
         for changes in (
@@ -175,7 +198,6 @@ class TestBreakout(unittest.TestCase):
             {"holes": [[3, 3], [float("nan"), 17]]},
             {"holes": [[3, 3], [True, 17]]},
             {"holes": [[3, 3], [27]]},
-            {"holes": [[10, 9], [20, 11]]},
             {"height": 12, "corner_radius": 6},
             {"hole_diameter": 0},
             {"paper": "letter"},

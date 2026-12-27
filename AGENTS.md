@@ -1,5 +1,7 @@
 # Part definitions
 
+For user-requested replacement of an unavailable listing or correction of a revision, follow [recovery](kicad_agents/RECOVERY.md). Preserve the original registration and verify the new primary separately.
+
 For connector studies, include the signal descriptions and check the labelled outline and adjacent table using the [intake guide](AGENT_INGEST.md#connector-drawing). Follow the OOBB print style. The visible `oom.lt/<code>` links to this board. Keep any holder link separate.
 
 Keep breakout dimensions in `breakout_pcb_width` and `breakout_pcb_height` in millimetres. Omit board sizes from taxonomy fields and folder names. Retain the board colour when known, such as `red_pcb`, and a separate channel count for relay variants.

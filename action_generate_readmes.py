@@ -178,6 +178,12 @@ def part_pages(folder, source, data):
             tech.append("Still open in the source record — " + ", ".join(f"`{k}`" for k in pending) + ".")
     else:
         tech.append("Check dimensions, units and CAD options in the definition. Record measured values and assumptions separately.")
+    specimen = data.get("specimen_requirements", {})
+    if specimen.get("form"):
+        tech.append("### Physical measurements\n\n"
+                    f"[Sample form](../../{specimen['form']}) and "
+                    "[measurement instructions](../../kicad_agents/RECOVERY.md#measuring-a-specimen)\n\n"
+                    + plain(specimen.get("capture","")))
     for previous in data.get("registration_history", []):
         tech.append(f"### Previous registration · {previous['changed']}\n\n"
                     f"[Item {previous['part_number_aliexpress']}]({previous['webpage_aliexpress']}) "

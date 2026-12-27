@@ -159,6 +159,24 @@ recovery_attempts:
   option: checker
 sources:
   listing: https://www.aliexpress.com/item/1005009566745868.html
+specimen_requirements:
+  bores: 2
+  capture: Check the actual checker against gallery and option Sf27fc69ae94a4b958485a43d3fe14f52B.
+    Measure width, height, thickness, two bore centres and diameters, three solder
+    centres, potentiometer and knob envelope above the PCB, rear component depth and
+    bent pin reach. Read each legend before assigning nets. Include an orthogonal
+    photo with in-plane scale. Do not populate from the rejected ring fit.
+  contacts:
+  - J1.1
+  - J1.2
+  - J1.3
+  dimensions:
+  - knob_diameter
+  - above_pcb
+  - below_pcb
+  - pin_reach
+  form: kicad_agents/specimens/pm1b.yaml
+  orientation: Knob up with pins along bottom. Number left to right from knob side.
 study_review:
   checked: '2026-12-27'
   evidence: MI YU KOUNG Store 1005009566745868. Changed resolver to checker and confirmed

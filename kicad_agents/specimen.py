@@ -16,6 +16,9 @@ def number(x):
 
 
 def candidate(board, sample):
+    sample = dict(sample)
+    if type(sample.get("checked")) is date:
+        sample["checked"] = sample["checked"].isoformat()
     text_fields(sample,"checked","part","item","option","instrument","orientation","source","uncertainty")
     date.fromisoformat(sample["checked"])
     if (sample["part"] != definition_id(board) or sample["item"] != board["part_number_aliexpress"]
@@ -37,6 +40,13 @@ def candidate(board, sample):
     points = sample["contacts"]
     if not isinstance(points,dict) or not points:
         raise ValueError("Provide every contact in front coordinates")
+    required = board.get("specimen_requirements", {})
+    for field in required.get("dimensions", []):
+        number(sample.get(field))
+    if "contacts" in required and set(points) != set(required["contacts"]):
+        raise ValueError("Check the required physical contact identifiers")
+    if "bores" in required and len(bores) != required["bores"]:
+        raise ValueError("Check the required mounting bore count")
     seen = []
     for label,(x,y) in points.items():
         if (not isinstance(label,str) or not label.strip() or not e<number(x)<w-e or not e<number(y)<h-e

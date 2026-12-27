@@ -145,6 +145,18 @@ photo_alignment:
       Pot1: [310,526]
       Pot2: [307,582]
       Pot3: [305,637]
+specimen_requirements:
+  dimensions: [knob_diameter, above_pcb, below_pcb, pin_reach]
+  contacts: [J1.1, J1.2, J1.3]
+  bores: 2
+  form: kicad_agents/specimens/pm1b.yaml
+  orientation: Knob up with pins along bottom. Number left to right from knob side.
+  capture: >-
+    Check the actual checker against gallery and option Sf27fc69ae94a4b958485a43d3fe14f52B.
+    Measure width, height, thickness, two bore centres and diameters,
+    three solder centres, potentiometer and knob envelope above the PCB,
+    rear component depth and bent pin reach. Read each legend before assigning nets.
+    Include an orthogonal photo with in-plane scale. Do not populate from the rejected ring fit.
 ```
 </details>
 

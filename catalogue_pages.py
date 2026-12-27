@@ -89,6 +89,9 @@ def maintenance(boards):
         "Only the full command updates the scene. Refresh the book after changes to drawings.",
         "The human and AI pages use generated markers. Keep manual notes outside them. The navigation tree belongs to the generator. "
         "The [OOBB README guidelines](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/README_GUIDELINES.md) govern the public pages.",
+        "For unresolved studies see the [queue report](report/terra_studies.md) and "
+        "[recovery procedure](kicad_agents/RECOVERY.md). Use the measurement form in the relevant row "
+        "when a photograph cannot establish the bare board geometry.",
         "### Board records",
         "A study passes file and layout checks independently of physical measurement. "
         "The [provisional scale procedure](kicad_agents/GEOMETRY.md#provisional-connector-scale) "
@@ -97,6 +100,10 @@ def maintenance(boards):
         "| Source | Status | Technical notes |\n| --- | --- | --- |"]
     for r in boards:
         notes=f"[AI notes](parts/{r.folder.name}/README_AI.md)" if (r.folder/"README_AI.md").is_file() else "Pending"
+        form = r.data.get("specimen_requirements", {}).get("form")
+        if form and (r.folder.parents[1]/form).is_file():
+            link = f"[Measurement form]({form})"
+            notes = link if notes == "Pending" else notes + " / " + link
         status = r.status + (" · " + provisional_label(r.data) if provisional_label(r.data) else "")
         lines[-1]+=f"\n| [{r.title}](config/part_details/{r.folder.name}/working.yaml) | {status} | {notes} |"
     return "\n\n".join(lines)

@@ -1,5 +1,7 @@
 # Ingest one AliExpress breakout
 
+For a blocked board, see [recovery](kicad_agents/RECOVERY.md) for matching shared PCBs, checking measurements or carrying out an explicitly requested registration change.
+
 Give Terra just this instruction, replacing the bracketed ID.
 
 > Read AGENT_INGEST.md and ingest <oomp_id>. Show the contact sheet.
@@ -61,7 +63,7 @@ Edit `config/part_details/<id>/working.yaml`. No duplicate keys. Never edit popu
 | supplementary_reviews | Dated comparison records, direct links, matches, conflicts, permitted uses and open checks. Keep candidate values separate from build inputs. |
 | breakout_pcb_width, breakout_pcb_height, thickness_mm, corner_radius_mm, hole_diameter_mm | Bare PCB in mm as numbers. Any explicit study assumptions go in geometry_evidence |
 | photo_metrology.provisional | When using inferred pitch, record the local connector candidate, conditional pitch, visual basis, limits and any second connector check. Use named observed centres, drawing-only markers and the provisional review procedure. |
-| mounting_holes, coordinate_system, geometry_evidence | Centre-origin pairs, +Y up. Mixed studies support up to six equal bores. Follow the [bore and contact checks](kicad_agents/TERRA_FULL_INGEST.md#dimensioned-views-and-unidentified-holes) before modelling them. |
+| mounting_holes, coordinate_system, geometry_evidence | Centre-origin pairs, +Y up. Mixed studies support up to sixteen equal bores. For seven or more use two separated rows on a wide rectangular carrier. Follow the [bore and contact checks](kicad_agents/TERRA_FULL_INGEST.md#dimensioned-views-and-unidentified-holes) before modelling them. |
 | electronics | Function, placement_assumption, matching_notes and unknowns |
 | components | One mapping per component group with item, quantity if known, marking, status and optional oomp. Use candidate, unmatched or matched with evidence |
 | interface | Choose the supported physical layout below |

@@ -294,3 +294,40 @@ def test_reprint_rejects_worksheet_and_changed_cad(tmp_path, monkeypatch):
     with pytest.raises(ValueError, match="changed file"):
         make.refresh_presentation(part, {"title":"Test"}, source)
     assert (folder/"board.step").read_bytes() == b"changed"
+
+
+def test_indexed_array_with_single_table():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups = []
+    names = {}
+    for i,x in enumerate([1.2,30,33,62,65,94,97,126.5], 1):
+        signals = [f"P{i}_{j}" for j in range(5)]
+        groups.append(dict(ref=f"J{i}",family="contact_row",id="study_contact_row_5",
+            pad1_mm=[x,11],pitch_mm=2.54,angle=0,direction=1,location_only=True,
+            inventory_item="Test",location_basis="Test",marker_mm=1,
+            signals=signals,pads=[1,2,3,4,5]))
+        names.update({s:"Contact "+s for s in signals})
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=128,
+                 breakout_pcb_height=32,interface=dict(kind="mixed",guide_layout="indexed_rows",
+                 single_table=True,orientation="Top",connectors=groups,pin_descriptions=names))
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    pins = inventory(board)
+    check_guide(tree,pins,board)
+    assert len(pins)==40
+    tree.findall('.//{*}text[@x="1330"]')[-1].text = "wrong"
+    with pytest.raises(ValueError):
+        check_guide(tree,pins,board)
+
+
+def test_matrix_windows_fit_their_body():
+    from breakout_envelopes import matrix_windows
+    group = dict(rows=8, columns=8, pitch_mm=4, diameter_mm=3, relief_mm=.1,
+                 bodies=["A"],colour="ivory")
+    spec = dict(boxes=[["A","charcoal",16,16,3,32,32,8]],matrix_windows=[group])
+    windows = list(matrix_windows(spec))
+    assert len(windows)==64 and windows[0][2:5]==(2,2,11)
+    assert windows[-1][2:5]==(30,30,11)
+    group["columns"] = 9
+    with pytest.raises(ValueError, match="outside"):
+        list(matrix_windows(spec))

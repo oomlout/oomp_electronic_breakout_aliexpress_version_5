@@ -415,13 +415,18 @@
     ]
   },
   "electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress": {
-    "status": "blocked",
-    "stage": "metrology",
-    "reason": "DIN side resolved, but other end and intervening contact rows hidden. Repeated photos and conflicting 128 and 132 mm listings cannot establish the bare PCB.",
-    "needed": "Scaled rear photo of this four-tile board with all edges, end rows and inter-tile pads visible. Confirm bore and connector positions.",
-    "rank": "26",
-    "url": "https://www.aliexpress.com/item/1005009517965382.html",
-    "logged_at": "2026-12-27T13:27:27+00:00",
+    "status": "reviewed",
+    "review": "Checked MAX7219 4 in 1-Red with primary exposed tile against CreateLabz rear. Left input, three paired joins and right output, 40 locations including filled sites. Reviewed numbered table, A4 with 16 bores and both survey pages. STEP core, tiles, 256 windows and 40 markers checked. DRC clean. Only 40 isolated label ERC warnings. Verify actual end offsets, bridges, access beneath tiles and clearance at input.",
+    "stamp": [
+      "021e8d50478aecbd010514d512c5ca2240dd24e88bc48df145ba9cd557ff9815",
+      "1ec7403354f80293708978fe7ba457e2bfd85b604781903d745ab2f7a5df4907"
+    ],
+    "contacts": 40,
+    "location_only": 40,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 40
+    },
     "history": [
       {
         "status": "blocked",
@@ -449,6 +454,15 @@
         "rank": "26",
         "url": "https://www.aliexpress.com/item/1005009517965382.html",
         "logged_at": "2026-12-23T14:09:24+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "DIN side resolved, but other end and intervening contact rows hidden. Repeated photos and conflicting 128 and 132 mm listings cannot establish the bare PCB.",
+        "needed": "Scaled rear photo of this four-tile board with all edges, end rows and inter-tile pads visible. Confirm bore and connector positions.",
+        "rank": "26",
+        "url": "https://www.aliexpress.com/item/1005009517965382.html",
+        "logged_at": "2026-12-27T13:27:27+00:00"
       }
     ]
   },
@@ -1397,44 +1411,6 @@
       "isolated_pin_label": 7
     }
   },
-  "electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress": {
-    "status": "blocked",
-    "stage": "listing",
-    "reason": "AliExpress reports item 1005006966187922 unavailable in the current UK location. No blue MQ-2 variant or gallery to verify.",
-    "needed": "Restore access to the original listing or provide scaled photos of the blue MQ-2, including all four joints, board edges and sensor height.",
-    "rank": "61",
-    "url": "https://www.aliexpress.com/item/1005006966187922.html",
-    "logged_at": "2026-12-27T16:05:51+00:00",
-    "history": [
-      {
-        "status": "blocked",
-        "stage": "evidence",
-        "reason": "Seller ships board colour randomly blue or green; selected images do not establish physical header pin order or board and sensor dimensions.",
-        "needed": "A measured blue specimen or clear selected-variant images with pin markings, mounting centres and sensor-can dimensions, plus confirmation of available colour.",
-        "rank": "61",
-        "url": "https://www.aliexpress.com/item/1005006966187922.html",
-        "logged_at": "2026-12-23T03:25:14+00:00"
-      },
-      {
-        "status": "blocked",
-        "stage": "Geometry recovery: colour and scale ambiguity",
-        "reason": "MQ-2 option photo shows the blue Flying Fish board, but seller description says blue or green PCB is shipped randomly. No board dimensions, header pitch or selected sensor-can diameter are documented; the raised can cannot serve as a coplanar scale.",
-        "needed": "Confirm a selectable blue board or supply photos of the actual blue unit, measure its bare PCB, bores and header, and identify pin order and sensor can clearance.",
-        "rank": "61",
-        "url": "https://www.aliexpress.com/item/1005006966187922.html",
-        "logged_at": "2026-12-23T10:18:57+00:00"
-      },
-      {
-        "status": "blocked",
-        "stage": "metrology",
-        "reason": "Blue MQ-2 option has no measured PCB or verified header pitch; seller states blue or green is shipped randomly and raised sensing can is not a coplanar scale.",
-        "needed": "Measured blue PCB, holes and four contacts, sensor envelope and confirmed colour/layout.",
-        "rank": "61",
-        "url": "https://www.aliexpress.com/item/1005006966187922.html",
-        "logged_at": "2026-12-23T14:28:12+00:00"
-      }
-    ]
-  },
   "electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress": {
     "status": "reviewed",
     "review": "MAX9814 amplifier side J1.1 GND to J1.5 AR. Five drawing-only contacts checked against both faces, CSV, schematic and pin guide. STEP and sheets show two estimated bores and simplified rear capsule and IC. Loose strip, passives, copper and contact drills omitted. Five isolated labels expected. Square OOMP pad differs from round photo and left only 0.422 mm at corner in trial. Row near edges within reading error. Check 10.16 mm span, edge webs, hole sizes and microphone clearance on sample.",
@@ -1935,44 +1911,6 @@
         "rank": "77",
         "url": "https://www.aliexpress.com/item/1005013701038947.html",
         "logged_at": "2026-12-23T14:34:37+00:00"
-      }
-    ]
-  },
-  "electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v2_1_blue_pcb_aliexpress": {
-    "status": "blocked",
-    "stage": "variant",
-    "reason": "All readable rear views show XY-MOS V921. Registered V2.1 unconfirmed. The 1pcs photo shows two blocks but assembly sizes conflict and prior output hardware discrepancy remains.",
-    "needed": "Confirm target revision with scaled photos of both faces of the delivered board, terminal construction and bore positions.",
-    "rank": "78",
-    "url": "https://www.aliexpress.com/item/1005009684335384.html",
-    "logged_at": "2026-12-27T17:16:33+00:00",
-    "history": [
-      {
-        "status": "blocked",
-        "stage": "evidence",
-        "reason": "Exact listing selected 1pcs MOSFET Trigger depicts conflicting physical connector arrangements: description image shows one input terminal and output solder holes, while another product image shows two fitted terminals; buyer reports output solder holes. Bare PCB dimensions and terminal polarity/order are not established. Seller 5-36 V and 15 A/400 W ratings remain unverified.",
-        "needed": "Obtain photos and measurements of the actual selected XY-MOS V2.1 specimen, including both faces, terminal and solder-hole mapping, PCB dimensions and mounting-hole centres.",
-        "rank": "78",
-        "url": "https://www.aliexpress.com/item/1005009684335384.html",
-        "logged_at": "2026-12-23T04:22:49+00:00"
-      },
-      {
-        "status": "blocked",
-        "stage": "identity",
-        "reason": "The exact selected option mixes two-terminal photos with a one-terminal/output-hole depiction and a buyer confirms output holes; the delivered assembly cannot be identified confidently or calibrated.",
-        "needed": "Confirm the delivered XY-MOS V2.1 connector population with a sample or seller clarification, then measure PCB and test terminal polarity and ratings.",
-        "rank": "78",
-        "url": "https://www.aliexpress.com/item/1005009684335384.html",
-        "logged_at": "2026-12-23T10:23:59+00:00"
-      },
-      {
-        "status": "blocked",
-        "stage": "metrology",
-        "reason": "Selected two-block images conflict with same-option buyer report of output solder holes; no independently calibrated four power and control contacts or certain delivered assembly.",
-        "needed": "Confirmed selected specimen and measured PCB, all power/control positions and fitted terminal construction.",
-        "rank": "78",
-        "url": "https://www.aliexpress.com/item/1005009684335384.html",
-        "logged_at": "2026-12-23T14:35:31+00:00"
       }
     ]
   },
@@ -2941,8 +2879,18 @@
     ]
   },
   "electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress": {
-    "status": "pending",
-    "retry_action": "Verify current registration before building",
+    "status": "reviewed",
+    "review": "Selected 1PCS MCP2515, HW-184. Verified seven host pins in order INT SCK SI SO CS GND VCC, screw positions, H L and two link posts. Pinout table, A4 and both survey pages reviewed. DRC clean, ERC isolated labels only. STEP core, bodies and all 13 drawing-only contacts checked. Verify polarity, header edge clearance, mounting, oscillator and link on sample.",
+    "stamp": [
+      "17a625c0e13c2ba630d24d5a037d643dccebbfda5e9b2d62256b4e92c610fa04",
+      "86bc215879010c5c7c44856eb83b94ca73c407fb638c58cfee929947d9f23ac2"
+    ],
+    "contacts": 13,
+    "location_only": 13,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 13
+    },
     "history": [
       {
         "status": "blocked",
@@ -2988,6 +2936,110 @@
         "rank": "60",
         "url": "https://www.aliexpress.com/item/1005012221661652.html",
         "logged_at": "2026-12-27T16:05:03+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Realpoy MQ-2. Checked VCC GND DO AO left to right on can side, reverse labels reflected once. STEP core, three bodies and all four rear markers checked. DRC clean, only isolated label ERC warnings. Reviewed pinout table, A4 and both survey pages. Check mounting webs, height split, header reach, voltage levels and calibration on sample.",
+    "stamp": [
+      "38a19a685b2b15493b103bb71277375fc43f06ed2f21e62d9d9bf71932bf4d29",
+      "f6153d0cdc27e35560473c35ef58f3922c1fe2b303339f263624409356fb7d34"
+    ],
+    "contacts": 4,
+    "location_only": 4,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 4
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller ships board colour randomly blue or green; selected images do not establish physical header pin order or board and sensor dimensions.",
+        "needed": "A measured blue specimen or clear selected-variant images with pin markings, mounting centres and sensor-can dimensions, plus confirmation of available colour.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T03:25:14+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: colour and scale ambiguity",
+        "reason": "MQ-2 option photo shows the blue Flying Fish board, but seller description says blue or green PCB is shipped randomly. No board dimensions, header pitch or selected sensor-can diameter are documented; the raised can cannot serve as a coplanar scale.",
+        "needed": "Confirm a selectable blue board or supply photos of the actual blue unit, measure its bare PCB, bores and header, and identify pin order and sensor can clearance.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T10:18:57+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Blue MQ-2 option has no measured PCB or verified header pitch; seller states blue or green is shipped randomly and raised sensing can is not a coplanar scale.",
+        "needed": "Measured blue PCB, holes and four contacts, sensor envelope and confirmed colour/layout.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T14:28:12+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "AliExpress reports item 1005006966187922 unavailable in the current UK location. No blue MQ-2 variant or gallery to verify.",
+        "needed": "Restore access to the original listing or provide scaled photos of the blue MQ-2, including all four joints, board edges and sensor height.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-27T16:05:51+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Verified 1pcs MOSFET Trigger now registered V921. Reflected rear X once. OUT at left and VIN at right, two distinct control patterns with unverified nets. Checked ten STEP markers and bodies, pinout and table, A4 and survey pages. DRC clean, isolated labels only in ERC. Verify very thin webs and fitted screw hardware.",
+    "stamp": [
+      "529ffecdba1915541d5c4f9b6577ff90ca787f4fc49c482b02157141f4a1ea93",
+      "c66c4a4671a810b275798708bfa6a59235588a456e45795997ed48910b6e24b1"
+    ],
+    "contacts": 10,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Exact listing selected 1pcs MOSFET Trigger depicts conflicting physical connector arrangements: description image shows one input terminal and output solder holes, while another product image shows two fitted terminals; buyer reports output solder holes. Bare PCB dimensions and terminal polarity/order are not established. Seller 5-36 V and 15 A/400 W ratings remain unverified.",
+        "needed": "Obtain photos and measurements of the actual selected XY-MOS V2.1 specimen, including both faces, terminal and solder-hole mapping, PCB dimensions and mounting-hole centres.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T04:22:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "identity",
+        "reason": "The exact selected option mixes two-terminal photos with a one-terminal/output-hole depiction and a buyer confirms output holes; the delivered assembly cannot be identified confidently or calibrated.",
+        "needed": "Confirm the delivered XY-MOS V2.1 connector population with a sample or seller clarification, then measure PCB and test terminal polarity and ratings.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T10:23:59+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected two-block images conflict with same-option buyer report of output solder holes; no independently calibrated four power and control contacts or certain delivered assembly.",
+        "needed": "Confirmed selected specimen and measured PCB, all power/control positions and fitted terminal construction.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T14:35:31+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "variant",
+        "reason": "All readable rear views show XY-MOS V921. Registered V2.1 unconfirmed. The 1pcs photo shows two blocks but assembly sizes conflict and prior output hardware discrepancy remains.",
+        "needed": "Confirm target revision with scaled photos of both faces of the delivered board, terminal construction and bore positions.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-27T17:16:33+00:00"
       }
     ]
   }

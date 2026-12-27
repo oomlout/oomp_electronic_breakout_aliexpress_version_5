@@ -59,7 +59,7 @@
     "used_by": []
   },
   {
-    "avoid": "mixed bore diameters, more than six holes or an unverified mounting pattern.",
+    "avoid": "mixed bore diameters, more than sixteen holes or an unverified mounting pattern.",
     "dependencies": [
       "helper/dimension/a4_examples/build.py",
       "helper/dimension/a4.py",
@@ -108,7 +108,7 @@
         "unit": "mm"
       },
       "holes": {
-        "description": "Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H6.",
+        "description": "Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H16.",
         "type": "array"
       },
       "paper": {
@@ -133,7 +133,7 @@
       },
       "width": {
         "description": "Overall X dimension.",
-        "max": 64,
+        "max": 160,
         "min": 10,
         "type": "number",
         "unit": "mm"
@@ -147,14 +147,14 @@
         ]
       }
     },
-    "result": "A focused dimensioned SVG by default or a companion A4 drawing with a hole table and a 1 to 1 outline.",
+    "result": "A focused dimensioned SVG or an A4 drawing with a hole table. Longer schedules replace the extra scaled view.",
     "sources": [
       "helper/dimension/breakout_board/working.py",
       "helper/dimension/breakout_board/build.py",
       "helper/dimension/breakout_board/projection.py",
       "helper/dimension/breakout_board/views.py"
     ],
-    "status": "Changed",
+    "status": "Verified",
     "tags": [
       "PCB",
       "mounting",
@@ -163,7 +163,7 @@
       "outline"
     ],
     "title": "Breakout board mounting drawing",
-    "use": "Show a rectangular PCB with up to six equal-diameter mounting holes. Five or six holes use an ordered coordinate table.",
+    "use": "Show a rectangular PCB with up to sixteen equal-diameter mounting holes. For seven to sixteen use two separated rows on a wide board.",
     "used_by": [
       "electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress",
       "electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress",
@@ -407,7 +407,7 @@
       "electronic_breakout_output_relay_4_channel_aliexpress",
       "electronic_breakout_output_relay_6_channel_aliexpress",
       "electronic_breakout_output_relay_8_channel_aliexpress",
-      "electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v2_1_blue_pcb_aliexpress",
+      "electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress",
       "electronic_breakout_power_battery_charger_lithium_tp4056_usb_c_protected_black_pcb_aliexpress",
       "electronic_breakout_power_breadboard_supply_mb102_hw_131_black_pcb_aliexpress",
       "electronic_breakout_power_dc_to_dc_step_down_lm2596_blue_pcb_aliexpress",

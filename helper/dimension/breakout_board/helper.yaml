@@ -1,7 +1,7 @@
 title: Breakout board mounting drawing
-use: Show a rectangular PCB with up to six equal-diameter mounting holes. Five or six holes use an ordered coordinate table.
-avoid: mixed bore diameters, more than six holes or an unverified mounting pattern.
-result: A focused dimensioned SVG by default or a companion A4 drawing with a hole table and a 1 to 1 outline.
+use: Show a rectangular PCB with up to sixteen equal-diameter mounting holes. For seven to sixteen use two separated rows on a wide board.
+avoid: mixed bore diameters, more than sixteen holes or an unverified mounting pattern.
+result: A focused dimensioned SVG or an A4 drawing with a hole table. Longer schedules replace the extra scaled view.
 inputs:
   part_id:
     type: string
@@ -11,7 +11,7 @@ inputs:
     description: Overall X dimension.
     unit: mm
     min: 10
-    max: 64
+    max: 160
   height:
     type: number
     description: Overall Y dimension.
@@ -38,7 +38,7 @@ inputs:
     max: 8
   holes:
     type: array
-    description: Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H6.
+    description: Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H16.
   paper:
     type: string
     description: Choose the standalone detail or the full drawing sheet.

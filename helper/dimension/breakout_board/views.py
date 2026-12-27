@@ -54,7 +54,57 @@ def outline(s, b, x, y, k, weight):
         s.circle(x+u*k, y+v*k, b.hole_diameter*k/2, weight)
 
 
+def array_plan(s, b, x, y, k):
+    """Route ordered IDs to the nearest long edge of a two-bank carrier."""
+    if b.profile:
+        raise ValueError("Use a separate detail for a profiled array")
+    w, h = b.width*k, b.height*k
+    radius = b.hole_diameter*k/2
+    outline(s, b, x, y, k, OUTLINE)
+    s.horizontal(x, x+w, y, y-20, number(b.width))
+    s.vertical(y, y+h, x, x-14, number(b.height))
+    for upper in (True, False):
+        row = sorted((x+u*k, y+v*k, i) for i, (u, v) in enumerate(b.holes, 1)
+                     if (v < b.height/2) == upper)
+        if any(q[0]-p[0] < max(2*radius+0.6, 3) for p, q in zip(row, row[1:])):
+            raise ValueError("Use a separate detail for overlapping array columns")
+        sign, edge = (-1, y) if upper else (1, y+h)
+        # Spread neighbours symmetrically without changing their numbering.
+        labels = []
+        for cx, cy, n in row:
+            labels.append(max(cx, labels[-1]+9) if labels else cx)
+        offset = max((tx-p[0] for tx,p in zip(labels,row)), default=0)/2
+        labels = [min(max(tx-offset, x+5+9*j), x+w-5-9*(len(row)-1-j))
+                  for j, tx in enumerate(labels)]
+        for (cx, cy, n), tx in zip(row, labels):
+            if not x+5 <= tx <= x+w-5:
+                raise ValueError("Array labels need more space")
+            s.axis(cx-radius,cy,cx+radius,cy)
+            s.axis(cx,cy-radius,cx,cy+radius)
+            s.line(cx,cy+sign*radius,cx,edge+sign*2,DETAIL)
+            s.line(cx,edge+sign*2,tx,edge+sign*7,DETAIL)
+            s.text(tx,edge+sign*10+1.1,f"H{n}",3.4,mono=True,anchor="middle")
+    s.text(x+w/2, y+h+19, f"{len(b.holes)} × Ø{number(b.hole_diameter)} THRU",
+           3.5, mono=True, bold=True, anchor="middle")
+
+
+def hole_table(s, b, x, y):
+    """Use a full-height coordinate table for the longer arrays."""
+    s.caption(x, y, "Absolute hole coordinates")
+    s.text(x+65, y, "mm", 3.35, mono=True, anchor="end")
+    s.text(x, y+6, "(0,0) upper left  ·  +X right  ·  +Y down", 3.05)
+    for i, values in enumerate([("ID", "X", "Y", "Ø")] + [
+            (f"H{n}", coordinate(u), coordinate(v), coordinate(b.hole_diameter))
+            for n, (u, v) in enumerate(b.holes, 1)]):
+        ty = y+13+i*4.7
+        for dx, value in zip((4,23,43,61), values):
+            s.text(x+dx, ty, value, 3.2, bold=i==0, mono=True, anchor="middle")
+        s.line(x-1, ty+1.35, x+66, ty+1.35, AXIS if i else DETAIL)
+
+
 def plan(s, b, x, y, k):
+    if len(b.holes) > 6:
+        return array_plan(s, b, x, y, k)
     w, h = b.width*k, b.height*k
     right, bottom = x+w, y+h
     if b.profile:
@@ -193,13 +243,16 @@ def plan(s, b, x, y, k):
 def sheet_views(s, b):
     s.rule(216, 6, 216, 170)
     s.rule(216, 69, 291, 69)
-    s.rule(216, 123, 291, 123)
+    if len(b.holes) <= 6:
+        s.rule(216, 123, 291, 123)
     s.caption(11, 14, "Mounting outline")
     s.caption(221, 14, "Board profile")
     s.text(286, 14, "NTS", 3.35, mono=True, anchor="end")
     angled(s, b, 253.5, 38, 62, 38)
     s.text(253.5, 64, f"PCB thickness  {number(b.thickness)} mm", 3.5, anchor="middle")
 
+    if len(b.holes) > 6:
+        return hole_table(s, b, 221, 77)
     s.caption(221, 77, "Absolute hole coordinates")
     s.text(286, 77, "mm", 3.35, mono=True, anchor="end")
     s.text(221, 83, "(0,0) upper left  ·  +X right  ·  +Y down", 3.05)

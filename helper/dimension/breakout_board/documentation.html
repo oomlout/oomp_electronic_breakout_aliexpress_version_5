@@ -21,14 +21,14 @@ header h1{margin:.14em 0 .22em}article h2 a,.brand{text-decoration:none}a:hover{
 </style>
 <main><nav><a class="brand" href="../../documentation.html">Project Base / Helpers</a>
 <a href="../../documentation.md">AI index</a> <a href="../../documentation.json">JSON</a>
-<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Changed">Changed</span><small>dimension</small><h1>Breakout board mounting drawing</h1><p>Show a rectangular PCB with up to six equal-diameter mounting holes. Five or six holes use an ordered coordinate table.</p><p>Avoid when mixed bore diameters, more than six holes or an unverified mounting pattern.</p>
+<a href="../../AGENTS.md">Agent guide</a></nav><header><span class="pill Verified">Verified</span><small>dimension</small><h1>Breakout board mounting drawing</h1><p>Show a rectangular PCB with up to sixteen equal-diameter mounting holes. For seven to sixteen use two separated rows on a wide board.</p><p>Avoid when mixed bore diameters, more than sixteen holes or an unverified mounting pattern.</p>
 <strong>Source files relative to the project root</strong><a class="location" href="working.py"><code>helper/dimension/breakout_board/working.py</code></a><a class="location" href="build.py"><code>helper/dimension/breakout_board/build.py</code></a><a class="location" href="projection.py"><code>helper/dimension/breakout_board/projection.py</code></a><a class="location" href="views.py"><code>helper/dimension/breakout_board/views.py</code></a><details><summary>Shared files relative to the project root</summary><a class="location" href="../../../helper/dimension/a4_examples/build.py"><code>helper/dimension/a4_examples/build.py</code></a><a class="location" href="../../../helper/dimension/a4.py"><code>helper/dimension/a4.py</code></a><a class="location" href="../../../helper/dimension/oomlout-LOGO-unshaded-vector.svg"><code>helper/dimension/oomlout-LOGO-unshaded-vector.svg</code></a><a class="location" href="../../../oomp_labels.py"><code>oomp_labels.py</code></a><a class="location" href="../../../bip_39_wordlist.txt"><code>bip_39_wordlist.txt</code></a></details></header>
 <nav class="bar"><a href="working.py">Source</a><a href="test_working.py">Tests</a>
 <a href="helper.yaml">Definition</a><a href="reference.md">Markdown</a><button data-copy>Copy for AI</button><pre hidden># dimension/breakout_board
 
-Show a rectangular PCB with up to six equal-diameter mounting holes. Five or six holes use an ordered coordinate table.
+Show a rectangular PCB with up to sixteen equal-diameter mounting holes. For seven to sixteen use two separated rows on a wide board.
 
-Avoid when mixed bore diameters, more than six holes or an unverified mounting pattern.
+Avoid when mixed bore diameters, more than sixteen holes or an unverified mounting pattern.
 
 ## Source files relative to the project root
 
@@ -59,17 +59,17 @@ holes: [[3, 17], [27, 17], [27, 3], [3, 3]]
 
 ## Expected result
 
-A focused dimensioned SVG by default or a companion A4 drawing with a hole table and a 1 to 1 outline.
+A focused dimensioned SVG or an A4 drawing with a hole table. Longer schedules replace the extra scaled view.
 
 ## Parameters
 
 - part_id (string, required) Stable board identity for the MD5 prefix and BIP39 words.
-- width (number, mm, required, min 10, max 64) Overall X dimension.
+- width (number, mm, required, min 10, max 160) Overall X dimension.
 - height (number, mm, required, min 8, max 32) Overall Y dimension.
 - thickness (number, mm, required, min 0.2, max 3.2) Bare PCB thickness.
 - corner_radius (number, mm, required, min 0, max 8) Radius at all four corners.
 - hole_diameter (number, mm, required, min 0.5, max 8) Finished diameter of each mounting hole.
-- holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H6.
+- holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H16.
 - paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Choose the standalone detail or the full drawing sheet.
 
 ## Selection
@@ -80,11 +80,13 @@ A focused dimensioned SVG by default or a companion A4 drawing with a hole table
 
 ## Verification
 
-Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
+Verified · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Use KiCad top-view axes in millimetres. Subtract the board&#x27;s minimum X and minimum Y from each centre. X increases right and Y increases down from the upper left. Pass the same centres in H1 to H6 order to both formats. Five or six equal bores use individual coordinates, including staggered rows. Inspect each identifier against its row and check the printed scale. See helper/A4_GUIDE.md.
+Use KiCad top-view axes in millimetres. Subtract the board&#x27;s minimum X and minimum Y from each centre. X increases right and Y increases down from the upper left. Pass identical centres in source order to both formats. Five or six equal bores use individual coordinates, including staggered rows. Inspect each identifier against its row and check the printed scale. See helper/A4_GUIDE.md.
 
 Synthetic tests compare the standalone and A4 plans, check coordinate order and reject a sixth bore touching the edge or overlapping another. The rendered six-hole A4 example was checked for readable rows and labels. Verify the board revision, dimensions and tolerances on a sample before drilling.
+
+For seven to sixteen bores use a rectangular board with two well separated horizontal rows. Inspect the leader lines and the full-height coordinate table. A synthetic sixteen-hole sheet was rendered to check both rows. Always measure each bore individually.
 
 ## Local dependencies
 
@@ -94,12 +96,14 @@ Synthetic tests compare the standalone and A4 plans, check coordinate order and 
 - [`oomp_labels.py`](../../../oomp_labels.py)
 - [`bip_39_wordlist.txt`](../../../bip_39_wordlist.txt)
 </pre></nav>
-<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a><a href="examples/02_four_hole_a4/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/02_four_hole_a4/preview.svg">examples/02_four_hole_a4/input.yaml</a><a href="examples/03_offset/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/03_offset/preview.svg">examples/03_offset/input.yaml</a><a href="examples/04_offset_a4/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/04_offset_a4/preview.svg">examples/04_offset_a4/input.yaml</a></div><p>A focused dimensioned SVG by default or a companion A4 drawing with a hole table and a 1 to 1 outline.</p>
+<section><h2>Examples</h2><div class="grid"><a href="examples/01_typical/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/01_typical/preview.svg">examples/01_typical/input.yaml</a><a href="examples/02_four_hole_a4/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/02_four_hole_a4/preview.svg">examples/02_four_hole_a4/input.yaml</a><a href="examples/03_offset/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/03_offset/preview.svg">examples/03_offset/input.yaml</a><a href="examples/04_offset_a4/input.yaml"><img loading="lazy" alt="Breakout board mounting drawing" src="examples/04_offset_a4/preview.svg">examples/04_offset_a4/input.yaml</a></div><p>A focused dimensioned SVG or an A4 drawing with a hole table. Longer schedules replace the extra scaled view.</p>
 <pre>python action_helper.py example dimension/breakout_board
 python action_helper.py test dimension/breakout_board</pre></section>
-<section><h2>Parameters</h2><ul><li>part_id (string, required) Stable board identity for the MD5 prefix and BIP39 words.</li><li>width (number, mm, required, min 10, max 64) Overall X dimension.</li><li>height (number, mm, required, min 8, max 32) Overall Y dimension.</li><li>thickness (number, mm, required, min 0.2, max 3.2) Bare PCB thickness.</li><li>corner_radius (number, mm, required, min 0, max 8) Radius at all four corners.</li><li>hole_diameter (number, mm, required, min 0.5, max 8) Finished diameter of each mounting hole.</li><li>holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H6.</li><li>paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Choose the standalone detail or the full drawing sheet.</li></ul><h2>Verification</h2><p>Use KiCad top-view axes in millimetres. Subtract the board&#x27;s minimum X and minimum Y from each centre. X increases right and Y increases down from the upper left. Pass the same centres in H1 to H6 order to both formats. Five or six equal bores use individual coordinates, including staggered rows. Inspect each identifier against its row and check the printed scale. See helper/A4_GUIDE.md.
+<section><h2>Parameters</h2><ul><li>part_id (string, required) Stable board identity for the MD5 prefix and BIP39 words.</li><li>width (number, mm, required, min 10, max 160) Overall X dimension.</li><li>height (number, mm, required, min 8, max 32) Overall Y dimension.</li><li>thickness (number, mm, required, min 0.2, max 3.2) Bare PCB thickness.</li><li>corner_radius (number, mm, required, min 0, max 8) Radius at all four corners.</li><li>hole_diameter (number, mm, required, min 0.5, max 8) Finished diameter of each mounting hole.</li><li>holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H16.</li><li>paper (string, default standalone, choices [&#x27;standalone&#x27;, &#x27;a4&#x27;]) Choose the standalone detail or the full drawing sheet.</li></ul><h2>Verification</h2><p>Use KiCad top-view axes in millimetres. Subtract the board&#x27;s minimum X and minimum Y from each centre. X increases right and Y increases down from the upper left. Pass identical centres in source order to both formats. Five or six equal bores use individual coordinates, including staggered rows. Inspect each identifier against its row and check the printed scale. See helper/A4_GUIDE.md.
 
-Synthetic tests compare the standalone and A4 plans, check coordinate order and reject a sixth bore touching the edge or overlapping another. The rendered six-hole A4 example was checked for readable rows and labels. Verify the board revision, dimensions and tolerances on a sample before drilling.</p></section>
+Synthetic tests compare the standalone and A4 plans, check coordinate order and reject a sixth bore touching the edge or overlapping another. The rendered six-hole A4 example was checked for readable rows and labels. Verify the board revision, dimensions and tolerances on a sample before drilling.
+
+For seven to sixteen bores use a rectangular board with two well separated horizontal rows. Inspect the leader lines and the full-height coordinate table. A synthetic sixteen-hole sheet was rendered to check both rows. Always measure each bore individually.</p></section>
 <section id="usage"><h2>Used by</h2><details><summary>9 matches</summary><ul><li>electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress</li><li>electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress</li><li>electronic_breakout_output_relay_1_channel_aliexpress</li><li>electronic_breakout_output_relay_2_channel_black_pcb_aliexpress</li><li>electronic_breakout_output_relay_4_channel_aliexpress</li><li>electronic_breakout_output_relay_6_channel_aliexpress</li><li>electronic_breakout_output_relay_8_channel_aliexpress</li><li>example_breakout_30x20</li><li>example_breakout_offset_38_10x25_40</li></ul></details></section></main><script>const cards = Array.from(document.querySelectorAll('article'));
 const buttons = document.querySelectorAll('[data-mode]');
 let mode = "Helpers";

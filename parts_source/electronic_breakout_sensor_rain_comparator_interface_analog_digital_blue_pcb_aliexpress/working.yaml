@@ -130,6 +130,25 @@ recovery_attempts:
 shortlist_rank: 98
 sources:
   listing: https://www.aliexpress.com/item/1005008177136243.html
+specimen_requirements:
+  capture: Measure the controller alone. Distinguish the large aperture from small
+    plated rings. Verify their purpose and diameters before including them as mounting
+    bores.
+  contacts:
+  - J1.1
+  - J1.2
+  - J1.3
+  - J1.4
+  - J2.1
+  - J2.2
+  dimensions:
+  - above_pcb
+  - below_pcb
+  - host_reach
+  - probe_reach
+  form: kicad_agents/specimens/yl38.yaml
+  orientation: Rotate primary panel 6 so the four-position host row is at the bottom.
+    Read both rows left to right on the component side.
 supplementary_reviews:
 - checked: '2026-12-27'
   next_check: Obtain an unobstructed scaled YL38 reverse and check opening positions
@@ -161,6 +180,23 @@ supplementary_reviews:
     status: conflict
     url: https://einstronic.com/product/soil-moisture-level-sensor-module/
     use: Do not mix the two layouts.
+- checked: '2026-12-27'
+  next_check: Obtain a perpendicular underside and ruler for that exact controller.
+    Verify aperture and three small rings, host order and all six joints.
+  option: 1pc rain sensor kit
+  primary: https://www.aliexpress.com/item/1005008177136243.html
+  question: Does a soil kit show the reverse of the exact controller in the earlier
+    primary capture?
+  sources:
+  - finding: Controller front only. The other close-up is the probe. No visible joint
+      centres or reliable scale for the six bent pins.
+    match: Blue YL-38 sold with YL-69. Four host pins, two probe pins, circular opening,
+      central trimmer and paired LEDs. Resistor arrangement and host legend orientation
+      differ from the original image on primary panel 6.
+    status: candidate
+    url: https://maxelectronica.cl/temperatura-y-humedad/42-sensor-de-humedad-de-suelo-modelo-yl-38-y-sonda-yl-69.html
+    use: No transfer. Recheck of the original now returned page not found. Keep earlier
+      images and observations.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

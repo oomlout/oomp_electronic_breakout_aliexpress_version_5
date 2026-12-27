@@ -1,5 +1,5 @@
 """Optional coloured, non-electrical clearance solids. Dimensions come from working.yaml."""
-from math import cos, sin, tau
+from math import cos, sin, tau, isfinite
 from pathlib import Path
 import sys
 
@@ -8,6 +8,30 @@ PALETTE = {
     "turquoise": (.06, .73, .61), "charcoal": (.16, .15, .16), "graphite": (.25, .24, .25),
     "green": (.05, .29, .25), "blue": (.08, .25, .8), "red": (.8, .06, .05), "yellow": (.95, .75, .05),
 }
+
+
+def matrix_windows(spec):
+    """Yield circular lenses on the upper face of identified display bodies."""
+    boxes = {row[0]:row[2:] for row in spec.get("boxes", [])}
+    seen = set()
+    for group in spec.get("matrix_windows", []):
+        rows, cols = group["rows"], group["columns"]
+        pitch, radius, relief = group["pitch_mm"], group["diameter_mm"]/2, group["relief_mm"]
+        if (any(type(n) is not int or not 1 <= n <= 64 for n in (rows, cols))
+                or not all(isfinite(v) and v > 0 for v in (pitch, radius, relief))
+                or 2*radius >= pitch or not group["bodies"]):
+            raise ValueError("Invalid matrix window grid")
+        for name in group["bodies"]:
+            if name not in boxes or name in seen:
+                raise ValueError("Identify each matrix body once")
+            seen.add(name)
+            x,y,z,width,depth,height = boxes[name]
+            if (cols-1)*pitch+2*radius > width or (rows-1)*pitch+2*radius > depth:
+                raise ValueError("Matrix windows outside display body")
+            for i in range(rows):
+                for j in range(cols):
+                    yield (f"{name}_{i}_{j}", group["colour"], x+(j-(cols-1)/2)*pitch,
+                           y+(i-(rows-1)/2)*pitch, z+height, radius, relief)
 
 
 def write_step(spec, path):
@@ -41,7 +65,7 @@ def write_step(spec, path):
 
     for name, colour, x, y, z, width, depth, height in spec.get("boxes", []):
         add(name, colour, BRepPrimAPI_MakeBox(gp_Pnt(x-width/2, -y-depth/2, z), width, depth, height))
-    for name, colour, x, y, z, radius, height in spec.get("cylinders", []):
+    for name, colour, x, y, z, radius, height in [*spec.get("cylinders", []), *matrix_windows(spec)]:
         axis = gp_Ax2(gp_Pnt(x, -y, z), gp_Dir(0, 0, 1))
         add(name, colour, BRepPrimAPI_MakeCylinder(axis, radius, height))
     for display in spec.get("segment_windows", []):

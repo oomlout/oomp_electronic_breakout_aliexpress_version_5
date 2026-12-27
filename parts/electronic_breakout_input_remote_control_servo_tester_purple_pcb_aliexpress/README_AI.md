@@ -18,4 +18,10 @@ Edit the [source definition](../../config/part_details/electronic_breakout_input
 [Taxonomy record](../../navigation/electronic/breakout/input/remote_control/servo_tester/purple_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress)
 
 Check dimensions, units and CAD options in the definition. Record measured values and assumptions separately.
+
+### Physical measurements
+
+[Sample form](../../kicad_agents/specimens/pm1b.yaml) and [measurement instructions](../../kicad_agents/RECOVERY.md#measuring-a-specimen)
+
+Check the actual checker against gallery and option Sf27fc69ae94a4b958485a43d3fe14f52B. Measure width, height, thickness, two bore centres and diameters, three solder centres, potentiometer and knob envelope above the PCB, rear component depth and bent pin reach. Read each legend before assigning nets. Include an orthogonal photo with in-plane scale. Do not populate from the rejected ring fit.
 <!-- oomp:readme:end -->

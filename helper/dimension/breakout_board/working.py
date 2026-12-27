@@ -8,7 +8,9 @@ from helper.dimension.a4 import Sheet, fit_scale, ratio
 from oomp_labels import board_labels, digest_for, printed_codes
 from .views import plan, sheet_views, number, schedule_only
 
-HOLE_COUNTS = ("Zero", "One", "Two", "Three", "Four", "Five", "Six")
+HOLE_COUNTS = ("Zero", "One", "Two", "Three", "Four", "Five", "Six",
+               "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve",
+               "Thirteen", "Fourteen", "Fifteen", "Sixteen")
 MAX_MOUNTING_HOLES = len(HOLE_COUNTS) - 1
 
 
@@ -76,7 +78,10 @@ def action(part_id, width, height, thickness, corner_radius, hole_diameter, hole
     code = digest_for(part_id)[:6].upper()
     words = printed_codes({"id": part_id})[1].replace("_", " ")
     scale = fit_scale(width, height, 158, 104)
-    if schedule_only(board, scale) and width*scale > 110:
+    dense = len(board.holes) > 6
+    if dense:
+        scale = fit_scale(width, height, 158, 86)
+    elif schedule_only(board, scale) and width*scale > 110:
         scale = fit_scale(width, height, 110, 104)
     w, h = width*scale, height*scale
     x, y = 111-w/2, 90-h/2
@@ -90,13 +95,19 @@ def action(part_id, width, height, thickness, corner_radius, hole_diameter, hole
         content_height = max(h, 65 if board.holes else 32) if profile else h
         if extra and board.holes:
             content_height = max(content_height, 14 + 5*len(board.holes))
-        area = f"{x-26:g} {y-22:g} {w+47+extra:g} {content_height+43:g}"
+        if dense:
+            from .views import hole_table
+            hole_table(s, board, x+w+12, y-10)
+            extra, content_height = 72, max(h+10, 90)
+        top = y-30 if dense else y-22
+        page_height = content_height+(51 if dense else 43)
+        area = f"{x-26:g} {top:g} {w+47+extra:g} {page_height:g}"
         if scale_note:
             s.text(x-23, y+content_height+18, scale_note, min(3.2, (w+40)/len(scale_note)), bold=True)
         body = "\n".join(s.elements)
-        return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="{area}" width="{w+47+extra:g}mm" height="{content_height+43:g}mm">
+        return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="{area}" width="{w+47+extra:g}mm" height="{page_height:g}mm">
 <title>{escape(part_id)} · Mounting outline · mm · {code} · {words}</title>
-<rect x="{x-26:g}" y="{y-22:g}" width="{w+47+extra:g}" height="{content_height+43:g}" fill="white"/>
+<rect x="{x-26:g}" y="{top:g}" width="{w+47+extra:g}" height="{page_height:g}" fill="white"/>
 {body}
 </svg>
 """

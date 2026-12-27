@@ -451,6 +451,16 @@ joints. Compare the output spacing after rotating the second image.
 Keep the resistor end and the adjacent selector pad distinct, even
 when a thin link appears to join them.
 
+For wide arrays use `interface.single_table: true` with `guide_layout: indexed_rows`
+on a single projected face and up to 41 contacts. This widens the numbered
+outline and keeps one adjacent table in board pin order. For a rectangular
+carrier with seven to sixteen equal bores use two separated rows. Check
+each leader and the complete A4 schedule. Preserve the individual measurements
+at every tile boundary. The optional `study_geometry.matrix_windows` grid uses
+the named display bodies, rows, columns, pitch, lens diameter and relief
+from the YAML. Lens geometry is illustrative. Never infer circuitry from
+the drawing. See [the display comparison](../config/part_details/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/working.yaml).
+
 When opposing faces have overlapping positions on the indexed outline,
 set `interface.split_faces: true` with `guide_layout: indexed_rows`.
 Each group uses its observed face. Both outlines retain component-side
@@ -539,7 +549,7 @@ visible label. Keep the tab on the observed side and rerun the full
 single-board build after a CAD correction. A pin-guide refresh cannot
 repair a PCB warning.
 
-For a mixed study containing only contact markers, also inspect the
+For a mixed study with drawing-only contacts, also inspect the
 exported solids with `py -3.12 -m kicad_agents.check_marker_step $id`
 when `cadquery-ocp` is installed or available in `build/cadlib`.
 This compares the two exported cores, checks topology and matches every
@@ -549,7 +559,7 @@ Use the stackup to check overall nominal thickness. For custom outlines the
 check also compares the STEP volume divided by core thickness with the
 profile area after cutouts and mounting bores. This catches a missing
 acoustic opening even if both STEP exports omit it. Verify the position of
-each feature separately. Extra component bodies require their own inspection.
+each feature separately. The check also matches boxes, cylinders, simple shafts and matrix lenses by position, size and volume. Inspect ribbed shafts and segment windows separately.
 
 After drawing changes run `.\action_documentation_regenerate.bat` or the
 `_all` variant for a featured board. Check the dimension book, gallery and
@@ -861,6 +871,10 @@ pending reaches zero, even if some attempts remain blocked. Report newly
 reviewed, reblocked and untouched boards separately.
 
 ## Blocked boards
+
+Check [recovery](RECOVERY.md) for shared PCB comparisons and sample forms.
+Use its registration helper only when the user has requested a replacement
+or revision correction. A regular retry preserves the registered item.
 
 In this queue, a problem specific to one board ends only that attempt.
 This applies to a missing listing, ambiguous option, unavailable measurements,

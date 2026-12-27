@@ -106,6 +106,12 @@ def check_guide(guide, pins, board=None):
     elements = list(guide.getroot())
     keys = guide.findall('.//{*}g[@class="index-label"]')
     indexed = bool(keys)
+    single_table = indexed and any(
+        el.text == "Pin" and float(el.get("x")) == 1150 and float(el.get("y")) == 154
+        for el in guide.findall(".//{*}text"))
+    if board is not None and indexed:
+        require(single_table == board["interface"].get("single_table", False),
+                "Incorrect indexed pin table layout")
     if board is not None:
         require(indexed == (board["interface"].get("guide_layout")=="indexed_rows"), "Incorrect key layout")
     if indexed:
@@ -120,12 +126,12 @@ def check_guide(guide, pins, board=None):
             separate=board["interface"].get("split_faces",False)
             k,center,_=indexed_frame(w,h,len(connector_groups(board["interface"])),separate,
                                      board["interface"].get("key_columns",2),
-                                     board["interface"].get("wide_outline",False))
+                                     board["interface"].get("wide_outline",False),single_table)
             if separate:
                 texts={(t.text,float(t.get("x"))) for t in guide.findall(".//{*}text")}
                 require({("Front",239),("Rear viewed through front",573)} <= texts,"Check face captions")
             def origin(g):
-                return (573 if g.get("face")=="rear" else 239) if separate else 406
+                return (573 if g.get("face")=="rear" else 239) if separate else (590 if single_table else 406)
             locations=[(origin(g)+(x-w/2)*k,center+(y-h/2)*k)
                        for g in connector_groups(board["interface"]) for x,y in pad_positions(g)]
     seen = set()
@@ -151,8 +157,8 @@ def check_guide(guide, pins, board=None):
     # Read the table by page position. Swapped labels can pass a word count.
     cells = sorted(((float(t.get("y")), float(t.get("x")), t.text)
                    for t in guide.findall(".//{*}text")
-                   if float(t.get("x")) >= 780 and 167 < float(t.get("y")) < 1068),
-                   key=lambda cell: (indexed and cell[1]>=1200,cell[0],cell[1]))
+                   if float(t.get("x")) >= (1150 if single_table else 780) and 167 < float(t.get("y")) < 1068),
+                   key=lambda cell: (indexed and not single_table and cell[1]>=1200,cell[0],cell[1]))
     require(len(cells) == 4*len(pins), "Check printed pin table length")
     for i, (number, ref, pad, _, name, description) in enumerate(pins):
         row = cells[4*i:4*i+4]

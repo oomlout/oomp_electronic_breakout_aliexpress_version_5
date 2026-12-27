@@ -1,28 +1,260 @@
+breakout_pcb_height: 32
+breakout_pcb_width: 20
+components:
+- item: Bent header
+  marking: Four rear positions
+  quantity: 1
+  status: unmatched
+- item: Sensor
+  marking: MQ-2
+  quantity: 1
+  status: unmatched
+- item: Comparator
+  marking: Eight leads
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Blue
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: Rear LEDs
+  quantity: 2
+  status: unmatched
+- item: Passives
+  marking: Rear chip parts
+  status: unmatched
+coordinate_system: Can up. Header along lower short edge. Millimetres right and down
+  from upper left. Bores right and up from centre.
+corner_radius_mm: 0
 description: Blue MQ-2 gas sensor board with metal sensing can and four-pin header.
-identity_evidence: Selected option is explicitly MQ-2 among multiple MQ sensor variants;
-  selected image shows blue board marked Flying Fish, cylindrical metal sensor and
-  four-pin header.
+electronics:
+  function: Gas sensor carrier with analogue output and adjustable threshold.
+  matching_notes: OOMP right-angle long and short four-position strips both have symbol,
+    model and footprint on 2.54 mm pitch. Fitted length unknown.
+  placement_assumption: Metal mesh on front. Trim control and header body on rear.
+  unknowns: Check comparator type, heater and supply, output levels and calibration.
+geometry_evidence:
+  bores: Front inner rim widths x135 to 183 at y385, 605 to 651 at 404 and 497 to
+    545 at 559 give 3.08 to 3.16 mm. Assume fourth bore same size. Verify thin webs
+    especially near header.
+  check: Gallery 1 far corner estimated by extending [108,393] to [250,233] and [670,395]
+    to [502,319]. Gallery 3 hidden corner estimated along edges through [286,131]
+    [480,332] and [492,655] [519,596]. Reflect rear X once. Allow 0.8 mm for two readings
+    at roughly 0.08 mm per pixel plus hidden corner error. H1 and H4 seen on both
+    faces agree within 0.13 mm. Use H2 from rear only. Do not mix the different via
+    pattern in gallery 2.
+  clearance: Approximate base near [334,360] on gallery 1. Rear trim near [502,418]
+    and IC near [442,493] on gallery 3. Height split uncertain. Do not use product
+    height as bare can height.
+  contacts: Reverse AO DO GND VCC left to right, so VCC at left on can side. Marker
+    positions show solder centres. Allow for bent pins below PCB projecting beyond
+    lower edge and trim access on rear.
+  scale: Interpret product L and W as approximate PCB dimensions in mm. Front header
+    span 7.55 mm vs 7.62 candidate confirms scale. Do not use raised can or free pin
+    ends. Assume square corners, 1.6 mm thickness. Unknown material and tolerances.
+hole_diameter_mm: 3.1
+identity_evidence: Single MQ-2 blue Flying Fish with four contact strip, corner bores
+  and rear trim. Delivery colour remains unverified.
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Bent header
+    label_edge: bottom
+    location_basis: Four joints. Strip fitted on reverse.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 6.36
+    - 30.44
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - DO
+    - AO
+  kind: mixed
+  land_location_note: Solder locations only. Pin reach unverified.
+  mask: Blue
+  model_note: Approximate bodies. Bent pins omitted.
+  mounting_note: Verify thin webs and access to rear adjuster.
+  numbering: Left to right viewed from can side.
+  orientation: Can facing up. Bent pins exit below lower edge.
+  pin_descriptions:
+    AO: Analogue output.
+    DO: Threshold output.
+    GND: Common return.
+    VCC: Supply and heater input.
+  pinout_note: Verify supply and logic levels. Check rear clearance.
+  placement: Read reverse legend then reflect once.
+  row_order: VCC GND DO AO.
+  survey:
+  - - Strip
+    - VCC at left on can side.
+  - - Rear
+    - Check trim clearance.
+  - - Output
+    - Verify levels.
+  - - Height
+    - Check both faces.
 listing_review:
-  checked: '2026-12-22'
+  checked: '2026-12-27'
   conflicts:
-  - Blue PCB is pictured for the MQ-2 selection, but the description says board colour
-    is shipped randomly blue or green.
-  item: '1005006966187922'
+  - Gallery 2 has a different via pattern. No mixing with first and third images.
+  item: '1005008229848760'
   observations:
-  - Photographs show the sensing can on one side and a potentiometer and comparator
-    circuitry on the reverse.
-  - Other MQ-series sensor variants share similar board photographs but have different
-    sensing elements.
-  - Expanded seller description says blue or green PCB is shipped at random and supplies
-    no module dimensions or pin order.
+  - MQ-2 marking on can. Gallery 1 and 3 with four joints, labelled reverse and four
+    corner bores across both views. Description panel gives dimensions.
   selected_variant: MQ-2
-  source: Exact AliExpress listing in visible in-app browser and selected option image.
-  store: Shop1103833384 Store
+  source: Visible AliExpress item and selected option.
+  store: Realpoy Module Wholesale Store
+mounting_holes:
+- - -7.63
+  - 13.56
+- - 7.83
+  - 13.43
+- - -7.71
+  - -13.86
+- - 7.77
+  - -13.97
 open_questions:
-- Obtain measured blue board outline, hole centres and sensor-can clearance, and clear
-  physical header pin labels; verify whether blue can actually be selected.
+- Confirm delivered colour, measured PCB, bores and sensor-can clearance. Check pin
+  order on sample.
 - Confirm sensor marking and electrical characteristics.
-part_number_aliexpress: '1005006966187922'
+part_number_aliexpress: '1005008229848760'
+photo_metrology:
+  views:
+  - bounds_px:
+    - - 108
+      - 393
+    - - 268
+      - 214
+    - - 670
+      - 395
+    - - 534
+      - 598
+    error_px: 4
+    face: front
+    image: Gallery 1 can face 800 square
+    option: MQ-2
+    plane:
+      check_mm:
+      - 2.37
+      - 2.56
+      check_px:
+      - 159
+      - 385
+      max_error_mm: 0.8
+      mm:
+      - - 0
+        - 0
+      - - 20
+        - 0
+      - - 20
+        - 32
+      - - 0
+        - 32
+      px:
+      - - 108
+        - 393
+      - - 268
+        - 214
+      - - 670
+        - 395
+      - - 534
+        - 598
+    points_px:
+      H1:
+      - 159
+      - 385
+      H3:
+      - 521
+      - 559
+      H4:
+      - 629
+      - 404
+      J1.1:
+      - 557
+      - 519
+      J1.2:
+      - 576
+      - 494
+      J1.3:
+      - 595
+      - 467
+      J1.4:
+      - 611
+      - 444
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+    source: Product outline in description panel 1. Check exposed upper left bore
+      from gallery 3.
+  - bounds_px:
+    - - 163
+      - 333
+    - - 286
+      - 131
+    - - 586
+      - 444
+    - - 492
+      - 655
+    error_px: 5
+    face: rear
+    image: Gallery 3 comparator face 800 square
+    option: MQ-2
+    plane:
+      check_mm:
+      - 2.23
+      - 29.97
+      check_px:
+      - 483
+      - 611
+      max_error_mm: 0.8
+      mm:
+      - - 0
+        - 0
+      - - 20
+        - 0
+      - - 20
+        - 32
+      - - 0
+        - 32
+      px:
+      - - 163
+        - 333
+      - - 286
+        - 131
+      - - 586
+        - 444
+      - - 492
+        - 655
+    points_px:
+      H1:
+      - 298
+      - 180
+      H2:
+      - 205
+      - 337
+      H4:
+      - 483
+      - 611
+    source: Same outline. Check lower right front bore from gallery 1 after X reflection.
 recovery_attempts:
 - checked: '2026-12-23'
   images: Exact configured listing selected option and seller description.
@@ -45,9 +277,84 @@ recovery_attempts:
   observations: AliExpress reports item 1005006966187922 unavailable in the current
     UK location. No blue MQ-2 variant or gallery to verify.
   option: MQ-2 (requested, unavailable)
+registration_history:
+- changed: '2026-12-27'
+  comparison: Single MQ-2 blue Flying Fish with four contact strip, corner bores and
+    rear trim. Delivery colour remains unverified.
+  description: Blue MQ-2 gas sensor board with metal sensing can and four-pin header.
+  id: electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress
+  identity_evidence: Selected option is explicitly MQ-2 among multiple MQ sensor variants;
+    selected image shows blue board marked Flying Fish, cylindrical metal sensor and
+    four-pin header.
+  listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Blue PCB is pictured for the MQ-2 selection, but the description says board
+      colour is shipped randomly blue or green.
+    item: '1005006966187922'
+    observations:
+    - Photographs show the sensing can on one side and a potentiometer and comparator
+      circuitry on the reverse.
+    - Other MQ-series sensor variants share similar board photographs but have different
+      sensing elements.
+    - Expanded seller description says blue or green PCB is shipped at random and
+      supplies no module dimensions or pin order.
+    selected_variant: MQ-2
+    source: Exact AliExpress listing in visible in-app browser and selected option
+      image.
+    store: Shop1103833384 Store
+  part_number_aliexpress: '1005006966187922'
+  reason: Original unavailable in UK. Previous listing also warned of random board
+    colour.
+  sources:
+    listing: https://www.aliexpress.com/item/1005006966187922.html
+  title: MQ-2 gas sensor module
+  variant: MQ-2 option, Flying Fish blue PCB
+  webpage_aliexpress: https://www.aliexpress.com/item/1005006966187922.html
 shortlist_rank: 61
 sources:
-  listing: https://www.aliexpress.com/item/1005006966187922.html
+  listing: https://www.aliexpress.com/item/1005008229848760.html
+study_geometry:
+  basis: Estimated body envelopes. Heights assumed. Illustrative marker relief.
+  boxes:
+  - - Trim
+    - blue
+    - 4.5
+    - 24
+    - -8.1
+    - 7.5
+    - 7
+    - 6.5
+  - - Comparator
+    - charcoal
+    - 13
+    - 23.1
+    - -3.1
+    - 4
+    - 5
+    - 1.5
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Sensor
+    - silver
+    - 10.2
+    - 11.4
+    - 0
+    - 9.5
+    - 14
+study_review:
+  checked: '2026-12-27'
+  evidence:
+  - Realpoy Module Wholesale Store 1005008229848760. Single model. Gallery 1 shows
+    MQ-2 and Flying Fish, blue carrier and solder joints. Gallery 2 shows a cleaner
+    but different via pattern. Gallery 3 shows reverse pin order, bent strip and trim
+    control.
+  - Description panel 1 gives 32 L by 20 W by 22 H, four holes, 5 V and 150 mA, AO
+    and active-low DO. Model field MQ-2. Generic regulator fields. Manual Sef0d57355284403fa8af49ba7e90f7d4m.pdf
+    is generic compliance information.
+  option: MQ-2
+  uncertainty: Confirm actual delivered colour, comparator marking, clearance both
+    sides, heater current and output levels. No calibration or safety rating established.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -63,6 +370,7 @@ taxonomy_6: flying_fish
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: MQ-2 gas sensor module
-variant: MQ-2 option, Flying Fish blue PCB
-webpage_aliexpress: https://www.aliexpress.com/item/1005006966187922.html
+variant: MQ-2
+webpage_aliexpress: https://www.aliexpress.com/item/1005008229848760.html

@@ -2,6 +2,7 @@
 import argparse
 from contextlib import ExitStack
 import csv
+from datetime import date
 import io
 import json
 import re
@@ -20,8 +21,15 @@ def replace_file(path, data):
 
 
 def recover(root, request, apply=False):
+    request = dict(request)
+    if type(request.get("checked")) is date:
+        request["checked"] = request["checked"].isoformat()
     text_fields(request, "old_id", "original", "reason", "url", "option", "seller",
                 "checked", "comparison", "evidence")
+    date.fromisoformat(request["checked"])
+    if not isinstance(request.get("conflicts"), list) or any(
+            not isinstance(c, str) or not c.strip() for c in request["conflicts"]):
+        raise ValueError("List the conflicts, or use [] if none")
     old = request["old_id"]
     url = request["url"]
     if not re.fullmatch(r"https://www\.aliexpress\.com/item/[0-9]+\.html", url):
@@ -110,7 +118,7 @@ def recover(root, request, apply=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("request", type=argparse.FileType("r", encoding="utf8"))
+    parser.add_argument("request", type=argparse.FileType("r", encoding="utf-8-sig"))
     parser.add_argument("--apply", action="store_true")
     args = parser.parse_args()
     print("Pending" if args.apply else "Preview", recover(queue.ROOT,

@@ -1,0 +1,1253 @@
+bip_39_2_word_array:
+- talk
+- topic
+bip_39_2_word_no_space: talktopic
+bip_39_2_word_space: talk topic
+bip_39_2_word_underscore: talk_topic
+bip_39_3_word_array:
+- talk
+- topic
+- illness
+bip_39_3_word_no_space: talktopicillness
+bip_39_3_word_space: talk topic illness
+bip_39_3_word_underscore: talk_topic_illness
+bip_39_4_word_array:
+- talk
+- topic
+- illness
+- dad
+bip_39_4_word_no_space: talktopicillnessdad
+bip_39_4_word_space: talk topic illness dad
+bip_39_4_word_underscore: talk_topic_illness_dad
+bip_39_full_array:
+- talk
+- topic
+- illness
+- dad
+- attract
+- bonus
+- rapid
+- march
+- oven
+- call
+- cook
+- box
+bip_39_full_no_space: talktopicillnessdadattractbonusrapidmarchovencallcookbox
+bip_39_full_space: talk topic illness dad attract bonus rapid march oven call cook
+    box
+bip_39_full_underscore: talk_topic_illness_dad_attract_bonus_rapid_march_oven_call_cook_box
+breakout_pcb_height: 40
+breakout_pcb_width: 28
+components:
+-   item: Host strip
+    marking: Seven fitted vertical posts
+    quantity: 1
+    status: unmatched
+-   item: Strip candidate
+    marking: Seven vertical posts
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    quantity: 1
+    status: candidate
+-   item: Terminal
+    marking: Blue two-way
+    quantity: 1
+    status: unmatched
+-   item: Bus pair
+    marking: H L
+    quantity: 1
+    status: unmatched
+-   item: Link pair
+    marking: Beside R2
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: MCP2515
+    quantity: 1
+    status: unmatched
+-   item: Transceiver
+    marking: TJA1050
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Check frequency
+    quantity: 1
+    status: unmatched
+-   item: Other devices
+    marking: D1 and passives
+    status: unmatched
+coordinate_system: Terminal up on front. Millimetres right and down from upper left.
+    Bores right and up from centre.
+corner_radius_mm: 0
+description: Blue SPI CAN interface board with two-way screw terminal and jumper positions.
+directory: parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+electronics:
+    function: SPI to CAN controller and bus transceiver.
+    matching_notes: Straight seven-pin OOMP candidate has symbol, footprint and model.
+        Check fit.
+    placement_assumption: Screw access on front and host row at bottom.
+    unknowns: Verify logic levels, oscillator and termination link.
+geometry_evidence:
+    check: Asymmetric via next to C5. Reflect X once. Allow 0.75 mm for two 3 pixel
+        readings at about 0.12 mm per pixel. Residual 0.077 mm. Front bores [273,262]
+        [560,273] [213,550] [561,567] agree within 0.29 mm. Rear bore rim widths x229
+        to 261 at y202, 453 to 483 at 184, 303 to 338 at 501 and 542 to 575 at 475
+        give 3.14 to 3.28 mm. Recheck edge clearances.
+    contacts: Use rear joint centres. Raised pins unreliable in oblique front views.
+        Terminal spacing estimated 5.26 mm, check actual pitch. Two other joints [423,310]
+        and [472,305] align with crystal near [330,371]. No external contacts there.
+        Component bodies approximate. Allow room for terminal wires, screw access
+        and vertical jumpers.
+    front_reference:
+        corners_mm:
+        -   - 0
+            - 0
+        -   - 28
+            - 0
+        -   - 28
+            - 40
+        -   - 0
+            - 40
+        corners_px:
+        -   - 249
+            - 247
+        -   - 589
+            - 259
+        -   - 596
+            - 592
+        -   - 174
+            - 571
+        error_px: 3
+        image: Gallery 6 front 800 square
+        via_mm:
+        - 20.225
+        - 23.143
+        via_px:
+        - 485
+        - 429
+    scale: Assume 28 by 40 mm. Also reported on AliExpress item 1005003301996289 for
+        a seven-position module with green terminal. HW-184 family comparison https://www.destecmex.com/shop/modulo-can-bus-spi-mcp2515-hw-184-aa204-2107
+        reports 40 by 28 by 11 mm. https://chip-center.ru/product/mcp2515-hw-184-adapter-can-shiny-tja1050-spi-interfeys/
+        gives 28.5 instead. Different products, no coordinates transferred. Check
+        on selected board using span 15.32 vs 15.24 mm, side pair 2.49 and centre
+        pair 2.57 vs 2.54 mm. Assume square corners and 1.6 mm thickness. Material
+        and tolerances unknown.
+hole_diameter_mm: 3.2
+id: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+identity_evidence: Blue MCP2515 and TJA1050 with crystal, screw terminal and two auxiliary
+    pairs. HW-184 has seven host pins. No interchangeability claim.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_7
+        inventory_item: Host strip
+        label_edge: bottom
+        location_basis: Seven solder joints.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 6.3
+        - 38.83
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - INT
+        - SCK
+        - SI
+        - SO
+        - CS
+        - GND
+        - VCC
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal
+        label_edge: top
+        location_basis: Two screw terminal joints.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 11.35
+        - 3.48
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.25
+        ref: J2
+        signals:
+        - T1
+        - T2
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Bus pair
+        label_edge: top
+        location_basis: Two joints below terminal.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 12.63
+        - 10.31
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - H
+        - L
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Link pair
+        label_edge: right
+        location_basis: Two joints near R2.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 25.69
+        - 8.74
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - P1
+        - P2
+    kind: mixed
+    land_location_note: Markers only. Check holes and pitches.
+    mask: Blue
+    model_note: Approximate bodies. Posts omitted.
+    mounting_note: Check hole centres and thin webs before mounting.
+    numbering: Host left to right then terminal and two pairs.
+    orientation: Component side up. Screw terminal at top.
+    pin_descriptions:
+        CS: SPI chip select.
+        GND: Supply and signal return.
+        H: CAN high marking.
+        INT: Controller interrupt output.
+        L: CAN low marking.
+        P1: Upper link post by R2.
+        P2: Lower link post by R2.
+        SCK: SPI clock input.
+        SI: SPI data from host.
+        SO: SPI data to host.
+        T1: Left screw. Check polarity.
+        T2: Right screw. Check polarity.
+        VCC: Supply. Check logic level.
+    pinout_note: Check screw order and link wiring before use.
+    placement: Project rear joints onto front. H at left on centre pair.
+    row_order: INT through VCC, terminal, bus pair, link.
+    survey:
+    -   - Host
+        - INT at left.
+    -   - Terminal
+        - Check bus order.
+    -   - Link
+        - Verify termination.
+    -   - Crystal
+        - Check frequency.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-27'
+    conflicts:
+    - Previous report of eight host pins does not apply to this replacement.
+    item: '1005010305862869'
+    observations:
+    - Selected 1PCS MCP2515. Rear solder row has seven joints. Front shows HW-184,
+        TJA1050, blue terminal, two pairs of posts and four corner bores.
+    selected_variant: 1PCS MCP2515
+    source: Visible AliExpress item and selected option.
+    store: Shop1105166501 Store
+md5: dd9ca1c49b70ec32ec7c3e9dc40cbe8d
+md5_10: dd9ca1c49b
+md5_10_upper: DD9CA1C49B
+md5_5: dd9ca
+md5_5_upper: DD9CA
+md5_6: dd9ca1
+md5_6_alpha: 8nag1d
+md5_6_alpha_legacy: 8nag1
+md5_6_alpha_upper: 8NAG1D
+md5_6_upper: DD9CA1
+mounting_holes:
+-   - -11.63
+    - 17.84
+-   - 11.76
+    - 17.72
+-   - -11.78
+    - -17.61
+-   - 11.45
+    - -17.8
+name: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050 Blue Pcb Aliexpress
+name_space: electronic breakout interface can bus spi mcp2515 tja1050 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS SPI MCP2515 TJA1050 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: talk topic illness dad
+            bip_39_4_word_underscore: talk_topic_illness_dad
+            breakout_pcb_height: 40
+            breakout_pcb_width: 28
+            components:
+            -   item: Host strip
+                marking: Seven fitted vertical posts
+                quantity: 1
+                status: unmatched
+            -   item: Strip candidate
+                marking: Seven vertical posts
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                quantity: 1
+                status: candidate
+            -   item: Terminal
+                marking: Blue two-way
+                quantity: 1
+                status: unmatched
+            -   item: Bus pair
+                marking: H L
+                quantity: 1
+                status: unmatched
+            -   item: Link pair
+                marking: Beside R2
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: MCP2515
+                quantity: 1
+                status: unmatched
+            -   item: Transceiver
+                marking: TJA1050
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Check frequency
+                quantity: 1
+                status: unmatched
+            -   item: Other devices
+                marking: D1 and passives
+                status: unmatched
+            coordinate_system: Terminal up on front. Millimetres right and down from
+                upper left. Bores right and up from centre.
+            corner_radius_mm: 0
+            description: Blue SPI CAN interface board with two-way screw terminal
+                and jumper positions.
+            directory: parts\electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+            electronics:
+                function: SPI to CAN controller and bus transceiver.
+                matching_notes: Straight seven-pin OOMP candidate has symbol, footprint
+                    and model. Check fit.
+                placement_assumption: Screw access on front and host row at bottom.
+                unknowns: Verify logic levels, oscillator and termination link.
+            geometry_evidence:
+                check: Asymmetric via next to C5. Reflect X once. Allow 0.75 mm for
+                    two 3 pixel readings at about 0.12 mm per pixel. Residual 0.077
+                    mm. Front bores [273,262] [560,273] [213,550] [561,567] agree
+                    within 0.29 mm. Rear bore rim widths x229 to 261 at y202, 453
+                    to 483 at 184, 303 to 338 at 501 and 542 to 575 at 475 give 3.14
+                    to 3.28 mm. Recheck edge clearances.
+                contacts: Use rear joint centres. Raised pins unreliable in oblique
+                    front views. Terminal spacing estimated 5.26 mm, check actual
+                    pitch. Two other joints [423,310] and [472,305] align with crystal
+                    near [330,371]. No external contacts there. Component bodies approximate.
+                    Allow room for terminal wires, screw access and vertical jumpers.
+                front_reference:
+                    corners_mm:
+                    -   - 0
+                        - 0
+                    -   - 28
+                        - 0
+                    -   - 28
+                        - 40
+                    -   - 0
+                        - 40
+                    corners_px:
+                    -   - 249
+                        - 247
+                    -   - 589
+                        - 259
+                    -   - 596
+                        - 592
+                    -   - 174
+                        - 571
+                    error_px: 3
+                    image: Gallery 6 front 800 square
+                    via_mm:
+                    - 20.225
+                    - 23.143
+                    via_px:
+                    - 485
+                    - 429
+                scale: Assume 28 by 40 mm. Also reported on AliExpress item 1005003301996289
+                    for a seven-position module with green terminal. HW-184 family
+                    comparison https://www.destecmex.com/shop/modulo-can-bus-spi-mcp2515-hw-184-aa204-2107
+                    reports 40 by 28 by 11 mm. https://chip-center.ru/product/mcp2515-hw-184-adapter-can-shiny-tja1050-spi-interfeys/
+                    gives 28.5 instead. Different products, no coordinates transferred.
+                    Check on selected board using span 15.32 vs 15.24 mm, side pair
+                    2.49 and centre pair 2.57 vs 2.54 mm. Assume square corners and
+                    1.6 mm thickness. Material and tolerances unknown.
+            hole_diameter_mm: 3.2
+            identity_evidence: Blue MCP2515 and TJA1050 with crystal, screw terminal
+                and two auxiliary pairs. HW-184 has seven host pins. No interchangeability
+                claim.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_7
+                    inventory_item: Host strip
+                    label_edge: bottom
+                    location_basis: Seven solder joints.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 6.3
+                    - 38.83
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - INT
+                    - SCK
+                    - SI
+                    - SO
+                    - CS
+                    - GND
+                    - VCC
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal
+                    label_edge: top
+                    location_basis: Two screw terminal joints.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 11.35
+                    - 3.48
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.25
+                    ref: J2
+                    signals:
+                    - T1
+                    - T2
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Bus pair
+                    label_edge: top
+                    location_basis: Two joints below terminal.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 12.63
+                    - 10.31
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - H
+                    - L
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Link pair
+                    label_edge: right
+                    location_basis: Two joints near R2.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 25.69
+                    - 8.74
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - P1
+                    - P2
+                kind: mixed
+                land_location_note: Markers only. Check holes and pitches.
+                mask: Blue
+                model_note: Approximate bodies. Posts omitted.
+                mounting_note: Check hole centres and thin webs before mounting.
+                numbering: Host left to right then terminal and two pairs.
+                orientation: Component side up. Screw terminal at top.
+                pin_descriptions:
+                    CS: SPI chip select.
+                    GND: Supply and signal return.
+                    H: CAN high marking.
+                    INT: Controller interrupt output.
+                    L: CAN low marking.
+                    P1: Upper link post by R2.
+                    P2: Lower link post by R2.
+                    SCK: SPI clock input.
+                    SI: SPI data from host.
+                    SO: SPI data to host.
+                    T1: Left screw. Check polarity.
+                    T2: Right screw. Check polarity.
+                    VCC: Supply. Check logic level.
+                pinout_note: Check screw order and link wiring before use.
+                placement: Project rear joints onto front. H at left on centre pair.
+                row_order: INT through VCC, terminal, bus pair, link.
+                survey:
+                -   - Host
+                    - INT at left.
+                -   - Terminal
+                    - Check bus order.
+                -   - Link
+                    - Verify termination.
+                -   - Crystal
+                    - Check frequency.
+            listing_review:
+                checked: '2026-12-27'
+                conflicts:
+                - Previous report of eight host pins does not apply to this replacement.
+                item: '1005010305862869'
+                observations:
+                - Selected 1PCS MCP2515. Rear solder row has seven joints. Front shows
+                    HW-184, TJA1050, blue terminal, two pairs of posts and four corner
+                    bores.
+                selected_variant: 1PCS MCP2515
+                source: Visible AliExpress item and selected option.
+                store: Shop1105166501 Store
+            md5: dd9ca1c49b70ec32ec7c3e9dc40cbe8d
+            md5_6_alpha: 8nag1d
+            md5_6_alpha_legacy: 8nag1
+            md5_6_alpha_upper: 8NAG1D
+            mounting_holes:
+            -   - -11.63
+                - 17.84
+            -   - 11.76
+                - 17.72
+            -   - -11.78
+                - -17.61
+            -   - 11.45
+                - -17.8
+            name: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Can Bus Spi Mcp2515 Tja1050
+                Blue Pcb Aliexpress
+            name_space: electronic breakout interface can bus spi mcp2515 tja1050
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS SPI MCP2515 TJA1050
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Confirm screw terminal polarity and physical header pitch. Measure PCB
+                and hole centres.
+            - Verify oscillator frequency from its marking and termination-jumper
+                circuit and default state.
+            part_number_aliexpress: '1005010305862869'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    -   - 219
+                        - 186
+                    -   - 485
+                        - 166
+                    -   - 588
+                        - 494
+                    -   - 299
+                        - 524
+                    error_px: 3
+                    face: rear
+                    image: Gallery 5 rear 800 square
+                    option: 1PCS MCP2515
+                    plane:
+                        check_mm:
+                        - 7.775
+                        - 23.143
+                        check_px:
+                        - 343
+                        - 367
+                        max_error_mm: 0.75
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 28
+                            - 0
+                        -   - 28
+                            - 40
+                        -   - 0
+                            - 40
+                        px:
+                        -   - 219
+                            - 186
+                        -   - 485
+                            - 166
+                        -   - 588
+                            - 494
+                        -   - 299
+                            - 524
+                    points_px:
+                        H1:
+                        - 468
+                        - 184
+                        H2:
+                        - 245
+                        - 202
+                        H3:
+                        - 559
+                        - 475
+                        H4:
+                        - 321
+                        - 501
+                        J1.1:
+                        - 521
+                        - 489
+                        J1.2:
+                        - 496
+                        - 492
+                        J1.3:
+                        - 470
+                        - 495
+                        J1.4:
+                        - 443
+                        - 498
+                        J1.5:
+                        - 416
+                        - 501
+                        J1.6:
+                        - 390
+                        - 504
+                        J1.7:
+                        - 364
+                        - 508
+                        J2.1:
+                        - 386
+                        - 200
+                        J2.2:
+                        - 336
+                        - 205
+                        J3.1:
+                        - 389
+                        - 255
+                        J3.2:
+                        - 364
+                        - 257
+                        J4.1:
+                        - 258
+                        - 253
+                        J4.2:
+                        - 263
+                        - 273
+                        via:
+                        - 343
+                        - 367
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                        J4:
+                            axis: y
+                            points:
+                            - J4.1
+                            - J4.2
+                    source: HW-184 nominal exterior checked against host pitch and
+                        gallery 6 via. Reflect X.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured AliExpress item opened in visible in-app
+                    browser.
+                limits: Previously recorded host row, CAN terminal order, oscillator
+                    marking and bare PCB geometry cannot be rechecked.
+                needed: Restore the exact listing or obtain an approved measured specimen
+                    with both-face and contact evidence.
+                observations: The item page reports the requested page cannot be found;
+                    its selected option and photographs are unavailable for this retry.
+                option: MCP2515, 1 pcs
+            -   checked: '2026-12-26'
+                images: No selected option or gallery in the signed-in in-app browser.
+                limits: Unable to check bare board dimensions, header, terminal order
+                    or jumper positions.
+                needed: Restore this item or supply scaled front and rear photographs
+                    of the exact option with all contacts visible.
+                observations: AliExpress kept item 1005012221661652 in the URL but
+                    reported the requested page could not be found.
+                option: MCP2515, 1 pcs (requested, unavailable)
+            -   checked: '2026-12-27'
+                images: Configured item in the visible in-app browser. No selectable
+                    variant or gallery.
+                limits: Item 1005012221661652 still reports page not found. No MCP2515
+                    option or gallery to check the SPI header, link positions or terminal
+                    order.
+                needed: Restore the exact listing or provide scaled photos of both
+                    faces of the same board showing the host row, CAN terminal and
+                    jumpers.
+                observations: AliExpress retained the original item number and displayed
+                    the page not found message again.
+                option: MCP2515, 1 pcs (requested, unavailable)
+            registration_history:
+            -   changed: '2026-12-27'
+                comparison: Blue MCP2515 and TJA1050 with crystal, screw terminal
+                    and two auxiliary pairs. HW-184 has seven host pins. No interchangeability
+                    claim.
+                description: Blue SPI CAN interface board with two-way screw terminal
+                    and jumper positions.
+                id: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+                identity_evidence: Seller title identifies MCP2515 controller and
+                    TJA1050 transceiver; image shows blue board with two ICs, crystal,
+                    screw terminal and jumper positions.
+                listing_review:
+                    checked: '2026-12-22'
+                    conflicts: []
+                    item: '1005012221661652'
+                    observations:
+                    - Board has an SPI header along one short edge and a two-way CAN
+                        terminal at the opposite end.
+                    - Yellow jumper positions and a metal crystal are visible; their
+                        function and oscillator marking are not legible in the image.
+                    - Expanded seller description identifies MCP2515 plus TJA1050
+                        with SPI interface but gives no PCB measurements.
+                    - Close-up shows fitted eight-way header and two-way screw terminal,
+                        but terminal polarity/order is obscured and crystal marking
+                        is not readable.
+                    selected_variant: MCP2515, 1 pcs
+                    source: Exact AliExpress listing in visible in-app browser and
+                        selected option photographs.
+                    store: Shop1105002259 Store
+                part_number_aliexpress: '1005012221661652'
+                reason: Original exact item still reports page not found. Use a new
+                    primary for the same function.
+                sources:
+                    listing: https://www.aliexpress.com/item/1005012221661652.html
+                title: MCP2515 and TJA1050 CAN bus interface
+                variant: MCP2515, 1 pcs option
+                webpage_aliexpress: https://www.aliexpress.com/item/1005012221661652.html
+            shortlist_rank: 60
+            sources:
+                listing: https://www.aliexpress.com/item/1005010305862869.html
+            study_geometry:
+                basis: Approximate envelopes from front body bases. Heights assumed.
+                    Illustrative marker relief.
+                boxes:
+                -   - Controller
+                    - charcoal
+                    - 11.2
+                    - 25.2
+                    - 0
+                    - 12.5
+                    - 7.5
+                    - 2
+                -   - Transceiver
+                    - charcoal
+                    - 19.55
+                    - 15.93
+                    - 0
+                    - 5
+                    - 4
+                    - 1.5
+                -   - Crystal
+                    - silver
+                    - 8.3
+                    - 17
+                    - 0
+                    - 10.5
+                    - 4.5
+                    - 3.5
+                -   - LED
+                    - ivory
+                    - 25.86
+                    - 25.88
+                    - 0
+                    - 1.5
+                    - 3
+                    - 1
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-27'
+                evidence:
+                - Shop1105166501 Store 1005010305862869. Selected one board. Gallery
+                    1 and 2 pair front and rear. Gallery 3 through 7 and six description
+                    panels confirm HW-184, seven host contacts, H and L on central
+                    pair, four holes and blue terminal.
+                - Gallery 4 and 7 show INT SCK SI SO CS GND VCC. Gallery 6 shows MCP2515
+                    and TJA1050. Description claims 5 V SPI, CAN 2.0B to 1 Mb/s and
+                    120 ohm termination. Generic regulator fields. No manual or size
+                    found here.
+                option: 1PCS MCP2515
+                uncertainty: Confirm terminal order, link wiring, oscillator, voltage
+                    levels and tolerances on a sample.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: can_bus
+            taxonomy_5: spi
+            taxonomy_6: mcp2515
+            taxonomy_7: tja1050
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MCP2515 and TJA1050 CAN bus interface
+            url_chat: ''
+            variant: 1PCS MCP2515
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010305862869.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+open_questions:
+- Confirm screw terminal polarity and physical header pitch. Measure PCB and hole
+    centres.
+- Verify oscillator frequency from its marking and termination-jumper circuit and
+    default state.
+part_number_aliexpress: '1005010305862869'
+photo_metrology:
+    views:
+    -   bounds_px:
+        -   - 219
+            - 186
+        -   - 485
+            - 166
+        -   - 588
+            - 494
+        -   - 299
+            - 524
+        error_px: 3
+        face: rear
+        image: Gallery 5 rear 800 square
+        option: 1PCS MCP2515
+        plane:
+            check_mm:
+            - 7.775
+            - 23.143
+            check_px:
+            - 343
+            - 367
+            max_error_mm: 0.75
+            mm:
+            -   - 0
+                - 0
+            -   - 28
+                - 0
+            -   - 28
+                - 40
+            -   - 0
+                - 40
+            px:
+            -   - 219
+                - 186
+            -   - 485
+                - 166
+            -   - 588
+                - 494
+            -   - 299
+                - 524
+        points_px:
+            H1:
+            - 468
+            - 184
+            H2:
+            - 245
+            - 202
+            H3:
+            - 559
+            - 475
+            H4:
+            - 321
+            - 501
+            J1.1:
+            - 521
+            - 489
+            J1.2:
+            - 496
+            - 492
+            J1.3:
+            - 470
+            - 495
+            J1.4:
+            - 443
+            - 498
+            J1.5:
+            - 416
+            - 501
+            J1.6:
+            - 390
+            - 504
+            J1.7:
+            - 364
+            - 508
+            J2.1:
+            - 386
+            - 200
+            J2.2:
+            - 336
+            - 205
+            J3.1:
+            - 389
+            - 255
+            J3.2:
+            - 364
+            - 257
+            J4.1:
+            - 258
+            - 253
+            J4.2:
+            - 263
+            - 273
+            via:
+            - 343
+            - 367
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+            J4:
+                axis: y
+                points:
+                - J4.1
+                - J4.2
+        source: HW-184 nominal exterior checked against host pitch and gallery 6 via.
+            Reflect X.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured AliExpress item opened in visible in-app browser.
+    limits: Previously recorded host row, CAN terminal order, oscillator marking and
+        bare PCB geometry cannot be rechecked.
+    needed: Restore the exact listing or obtain an approved measured specimen with
+        both-face and contact evidence.
+    observations: The item page reports the requested page cannot be found; its selected
+        option and photographs are unavailable for this retry.
+    option: MCP2515, 1 pcs
+-   checked: '2026-12-26'
+    images: No selected option or gallery in the signed-in in-app browser.
+    limits: Unable to check bare board dimensions, header, terminal order or jumper
+        positions.
+    needed: Restore this item or supply scaled front and rear photographs of the exact
+        option with all contacts visible.
+    observations: AliExpress kept item 1005012221661652 in the URL but reported the
+        requested page could not be found.
+    option: MCP2515, 1 pcs (requested, unavailable)
+-   checked: '2026-12-27'
+    images: Configured item in the visible in-app browser. No selectable variant or
+        gallery.
+    limits: Item 1005012221661652 still reports page not found. No MCP2515 option
+        or gallery to check the SPI header, link positions or terminal order.
+    needed: Restore the exact listing or provide scaled photos of both faces of the
+        same board showing the host row, CAN terminal and jumpers.
+    observations: AliExpress retained the original item number and displayed the page
+        not found message again.
+    option: MCP2515, 1 pcs (requested, unavailable)
+registration_history:
+-   changed: '2026-12-27'
+    comparison: Blue MCP2515 and TJA1050 with crystal, screw terminal and two auxiliary
+        pairs. HW-184 has seven host pins. No interchangeability claim.
+    description: Blue SPI CAN interface board with two-way screw terminal and jumper
+        positions.
+    id: electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress
+    identity_evidence: Seller title identifies MCP2515 controller and TJA1050 transceiver;
+        image shows blue board with two ICs, crystal, screw terminal and jumper positions.
+    listing_review:
+        checked: '2026-12-22'
+        conflicts: []
+        item: '1005012221661652'
+        observations:
+        - Board has an SPI header along one short edge and a two-way CAN terminal
+            at the opposite end.
+        - Yellow jumper positions and a metal crystal are visible; their function
+            and oscillator marking are not legible in the image.
+        - Expanded seller description identifies MCP2515 plus TJA1050 with SPI interface
+            but gives no PCB measurements.
+        - Close-up shows fitted eight-way header and two-way screw terminal, but terminal
+            polarity/order is obscured and crystal marking is not readable.
+        selected_variant: MCP2515, 1 pcs
+        source: Exact AliExpress listing in visible in-app browser and selected option
+            photographs.
+        store: Shop1105002259 Store
+    part_number_aliexpress: '1005012221661652'
+    reason: Original exact item still reports page not found. Use a new primary for
+        the same function.
+    sources:
+        listing: https://www.aliexpress.com/item/1005012221661652.html
+    title: MCP2515 and TJA1050 CAN bus interface
+    variant: MCP2515, 1 pcs option
+    webpage_aliexpress: https://www.aliexpress.com/item/1005012221661652.html
+shortlist_rank: 60
+sources:
+    listing: https://www.aliexpress.com/item/1005010305862869.html
+study_geometry:
+    basis: Approximate envelopes from front body bases. Heights assumed. Illustrative
+        marker relief.
+    boxes:
+    -   - Controller
+        - charcoal
+        - 11.2
+        - 25.2
+        - 0
+        - 12.5
+        - 7.5
+        - 2
+    -   - Transceiver
+        - charcoal
+        - 19.55
+        - 15.93
+        - 0
+        - 5
+        - 4
+        - 1.5
+    -   - Crystal
+        - silver
+        - 8.3
+        - 17
+        - 0
+        - 10.5
+        - 4.5
+        - 3.5
+    -   - LED
+        - ivory
+        - 25.86
+        - 25.88
+        - 0
+        - 1.5
+        - 3
+        - 1
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-27'
+    evidence:
+    - Shop1105166501 Store 1005010305862869. Selected one board. Gallery 1 and 2 pair
+        front and rear. Gallery 3 through 7 and six description panels confirm HW-184,
+        seven host contacts, H and L on central pair, four holes and blue terminal.
+    - Gallery 4 and 7 show INT SCK SI SO CS GND VCC. Gallery 6 shows MCP2515 and TJA1050.
+        Description claims 5 V SPI, CAN 2.0B to 1 Mb/s and 120 ohm termination. Generic
+        regulator fields. No manual or size found here.
+    option: 1PCS MCP2515
+    uncertainty: Confirm terminal order, link wiring, oscillator, voltage levels and
+        tolerances on a sample.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: can_bus
+taxonomy_4_capital: Can Bus
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: ca
+taxonomy_4_length_3: can
+taxonomy_4_length_4: can_
+taxonomy_4_length_5: can_b
+taxonomy_4_upper: CAN_BUS
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CA
+taxonomy_4_upper_length_3: CAN
+taxonomy_4_upper_length_4: CAN_
+taxonomy_4_upper_length_5: CAN_B
+taxonomy_5: spi
+taxonomy_5_capital: Spi
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sp
+taxonomy_5_length_3: spi
+taxonomy_5_length_4: spi
+taxonomy_5_length_5: spi
+taxonomy_5_upper: SPI
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SP
+taxonomy_5_upper_length_3: SPI
+taxonomy_5_upper_length_4: SPI
+taxonomy_5_upper_length_5: SPI
+taxonomy_6: mcp2515
+taxonomy_6_capital: Mcp2515
+taxonomy_6_first_letter: m
+taxonomy_6_first_letter_upper: M
+taxonomy_6_length_1: m
+taxonomy_6_length_2: mc
+taxonomy_6_length_3: mcp
+taxonomy_6_length_4: mcp2
+taxonomy_6_length_5: mcp25
+taxonomy_6_upper: MCP2515
+taxonomy_6_upper_length_1: M
+taxonomy_6_upper_length_2: MC
+taxonomy_6_upper_length_3: MCP
+taxonomy_6_upper_length_4: MCP2
+taxonomy_6_upper_length_5: MCP25
+taxonomy_7: tja1050
+taxonomy_7_capital: Tja1050
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: tj
+taxonomy_7_length_3: tja
+taxonomy_7_length_4: tja1
+taxonomy_7_length_5: tja10
+taxonomy_7_upper: TJA1050
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TJ
+taxonomy_7_upper_length_3: TJA
+taxonomy_7_upper_length_4: TJA1
+taxonomy_7_upper_length_5: TJA10
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MCP2515 and TJA1050 CAN bus interface
+url_chat: ''
+variant: 1PCS MCP2515
+webpage_aliexpress: https://www.aliexpress.com/item/1005010305862869.html

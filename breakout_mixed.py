@@ -338,7 +338,7 @@ def build(board, target, catalog, share):
         pcb[2] = pcb[2][:-1]+' (33 "B.Fab" user) (29 "B.CrtYd" user))'
     if profile:
         pcb[-1:] = profile.kicad(ox, oy)
-    if any(geometry.get(k) for k in ("boxes","cylinders","segment_windows","ribs","shafts")):
+    if any(geometry.get(k) for k in ("boxes","cylinders","segment_windows","matrix_windows","ribs","shafts")):
         from breakout_envelopes import write_step
         write_step(geometry,libs/'envelopes.step')
         pcb.append(f'(footprint "Clearance" (layer "F.Cu") (at {ox} {oy}) (property "Reference" "G1" (at 0 0) (layer "F.Fab") (hide yes)) (attr board_only exclude_from_pos_files exclude_from_bom) (model "${{KIPRJMOD}}/libraries/envelopes.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))')

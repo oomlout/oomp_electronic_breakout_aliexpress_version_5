@@ -1,5 +1,7 @@
 # Supplementary research for registered boards
 
+See [recovery](RECOVERY.md) for shared layouts and physical samples. An explicitly requested listing replacement or revision correction uses that separate procedure.
+
 Open the exact configured AliExpress URL first in the visible in-app browser.
 Read the live item number and selected option. Follow the [primary checks](../AGENT_INGEST.md#2-open-the-configured-listing-first)
 for intake. Keep the original ID, URL, option, seller observations and capture

@@ -62,8 +62,12 @@ def check(board, bare, assembly):
         # arc sag and STEP rounding over the full routed perimeter.
         if z1 <= z0 or abs(volume/(z1-z0) - (region.area-drills)) > .002*region.length:
             raise ValueError("STEP core area differs from the routed outline, cutouts and bores")
-    if any(geometry.get(k) for k in ("boxes","cylinders","ribs","segment_windows","shafts")):
-        raise ValueError("This check covers contact markers without other clearance bodies")
+    elif board.get("mounting_holes"):
+        area = (x1-x0)*(y1-y0)-len(board["mounting_holes"])*pi*(board["hole_diameter_mm"]/2)**2
+        if z1 <= z0 or abs(volume/(z1-z0)-area) > .004*((x1-x0)+(y1-y0)):
+            raise ValueError("STEP core area differs from rectangular board with bores")
+    if geometry.get("ribs") or geometry.get("segment_windows"):
+        raise ValueError("Inspect shaft ribs and segment windows separately")
     remaining = list(assembly)
     def take(name, rule):
         for i, (box, mass) in enumerate(remaining):
@@ -72,6 +76,23 @@ def check(board, bare, assembly):
                 return
         raise ValueError(f"STEP geometry mismatch at {name}")
     take("core", lambda box, mass: dist(bounds,box)<.002 and abs(volume-mass)<.005)
+    from breakout_envelopes import matrix_windows
+
+    def body(name, x, y, z, width, depth, height, volume):
+        xy = (x0+x-width/2, y1-y-depth/2, x0+x+width/2, y1-y+depth/2)
+        def matches(box, mass):
+            u, v, start, p, q, end = box
+            return (dist((u,v,p,q),xy)<.002 and abs(end-start-height)<.002
+                    and -.002 <= start-z1-z <= allowance+.002 and abs(mass-volume)<.005)
+        take(name, matches)
+
+    for name, _, x, y, z, w, d, h in geometry.get("boxes", []):
+        body(name, x, y, z, w, d, h, w*d*h)
+    for name, _, x, y, z, r, h in [*geometry.get("cylinders", []), *matrix_windows(geometry)]:
+        body(name, x, y, z, 2*r, 2*r, h, pi*r*r*h)
+    for name, _, x, y, z, r, length in geometry.get("shafts", []):
+        body(name, x, y-length/2, z-r, 2*r, length, 2*r, pi*r*r*length)
+    markers = len(remaining)
     relief = geometry["contact_relief_mm"]
     for group in connector_groups(board["interface"]):
         if not group.get("location_only"):
@@ -91,7 +112,7 @@ def check(board, bare, assembly):
             take(f"{group['ref']}.{pad}", matches)
     if remaining:
         raise ValueError("Unexpected solids in the interface export")
-    return len(assembly)-1, z1-z0
+    return markers, z1-z0
 
 
 def main():

@@ -50,7 +50,7 @@ class MixedConnectorTests(unittest.TestCase):
             self.assertEqual(len(bores), 6)
             for line, (x, y) in zip(bores, centres):
                 self.assertIn(f"(center {115.0+x} {89.0-y})", line)
-        self.assertTrue(study_gaps(dict(board, mounting_holes=centres+[[0, 0]])))
+        self.assertTrue(study_gaps(dict(board, mounting_holes=centres*3)))
         self.assertTrue(study_gaps(dict(board, hole_diameter_mm=None)))
 
     def test_rejects_duplicate_pads(self):
