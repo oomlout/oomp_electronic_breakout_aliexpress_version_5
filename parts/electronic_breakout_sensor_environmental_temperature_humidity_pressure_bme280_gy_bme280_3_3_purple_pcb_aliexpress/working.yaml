@@ -1,0 +1,1366 @@
+bip_39_2_word_array:
+- cupboard
+- engage
+bip_39_2_word_no_space: cupboardengage
+bip_39_2_word_space: cupboard engage
+bip_39_2_word_underscore: cupboard_engage
+bip_39_3_word_array:
+- cupboard
+- engage
+- suggest
+bip_39_3_word_no_space: cupboardengagesuggest
+bip_39_3_word_space: cupboard engage suggest
+bip_39_3_word_underscore: cupboard_engage_suggest
+bip_39_4_word_array:
+- cupboard
+- engage
+- suggest
+- opinion
+bip_39_4_word_no_space: cupboardengagesuggestopinion
+bip_39_4_word_space: cupboard engage suggest opinion
+bip_39_4_word_underscore: cupboard_engage_suggest_opinion
+bip_39_full_array:
+- cupboard
+- engage
+- suggest
+- opinion
+- street
+- video
+- where
+- sentence
+- dial
+- assume
+- dinner
+- mixture
+bip_39_full_no_space: cupboardengagesuggestopinionstreetvideowheresentencedialassumedinnermixture
+bip_39_full_space: cupboard engage suggest opinion street video where sentence dial
+    assume dinner mixture
+bip_39_full_underscore: cupboard_engage_suggest_opinion_street_video_where_sentence_dial_assume_dinner_mixture
+breakout_pcb_height: 11.5
+breakout_pcb_width: 15.0
+components:
+-   item: Signal row
+    marking: Six open positions
+    quantity: 1
+    status: unmatched
+-   item: Loose header
+    marking: Six straight posts
+    quantity: 1
+    status: unmatched
+-   item: Sensor
+    marking: Vented metal lid with unreadable code
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: Apparent 103 markings
+    quantity: 4
+    status: unmatched
+-   item: Capacitors
+    marking: Unmarked ceramic appearance
+    quantity: 2
+    status: unmatched
+-   item: Pitch candidate
+    marking: Grid comparison only
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    status: candidate
+coordinate_system: Sensor face with row up. Millimetres from top left for contacts,
+    centred with Y up for bores.
+corner_radius_mm: 0
+description: Purple BME280 environmental sensor breakout for temperature, humidity
+    and pressure.
+directory: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+electronics:
+    function: Seller describes pressure, temperature and humidity over a serial interface.
+    matching_notes: Local straight 1x06 has six pads and the assumed pitch. Photographed
+        kit has a loose straight strip. Bent candidates lack support and pin length,
+        hole size and copper are unmeasured. Leave all six as locations only.
+    placement_assumption: Sensor face, six holes at top, large openings below.
+    unknowns: Verify chip, humidity response, address straps, supply, pull-ups and
+        mounting clearances.
+geometry_evidence:
+    connectors: Rear legends run from VCC to SDO, with GY-BM, E/P and 280 markings.
+        Front starts at SDO, with a capacitor at the VCC end. The common artwork cannot
+        distinguish the sensor die. No verified electrical ratings or address.
+    inner_rims_px:
+        convention: Left, top, right and bottom on each original image before rectification.
+        gallery_05:
+            H1:
+            -   - 434
+                - 608
+            -   - 471
+                - 579
+            -   - 508
+                - 608
+            -   - 471
+                - 639
+            H2:
+            -   - 620
+                - 485
+            -   - 656
+                - 457
+            -   - 691
+                - 485
+            -   - 656
+                - 515
+        gallery_06:
+            H1:
+            -   - 634
+                - 392
+            -   - 667
+                - 366
+            -   - 699
+                - 392
+            -   - 667
+                - 420
+            H2:
+            -   - 521
+                - 551
+            -   - 555
+                - 523
+            -   - 589
+                - 551
+            -   - 555
+                - 580
+    openings: Two large plated openings opposite the header appear to be mounting
+        holes. Read the near inner rim in the board plane, excluding the bright far
+        opening and copper annulus. Project each endpoint below with the same four-edge
+        transform. Orthogonal image chords give H1 3.07 and 3.04 mm, H2 3.04 and 3.10
+        mm on front. Rear H1 3.16 and 3.05 mm, H2 3.16 and 3.01 mm. Use estimated
+        3.1 mm openings. Rear centres (2.31,9.01) and (12.54,8.92) mm from front top
+        left. Approximate minimum remaining web 0.75 mm is below reading uncertainty.
+        Verify webs, plating connections, mounting use and fastener clearance on sample.
+    registration: Header at top. Gallery 5 component side and gallery 6 reverse. V1
+        is a small via between the first two positions toward the board interior.
+        Reflect rear X once. V1 agrees within 0.15 mm, all six pads and two bore centres
+        within 0.24 mm. Check rim H2 is round to within the nominated reading error
+        on both faces. Alignment supports carrier correspondence, not an independent
+        metric scale.
+    scale: Provisional 2.54 mm row spacing between successive pins. Header is loose.
+        Use 12.70 mm over five intervals on each photographed PCB, never the loose
+        strip. Fit four edges on the visible surface and estimate height relative
+        to width from the presumed circular outer rim at H1. H2 and an asymmetric
+        via are held out. Front 14.76 by 11.31 mm, rear 15.01 by 11.52 mm. Use the
+        clearer labelled rear rounded to 15.0 by 11.5 mm. A 2 mm strip would scale
+        estimates by 2/2.54. Rear reading allowances approximately 1.05 by 4.04 mm
+        exclude pitch error. Thickness 1.6 mm and square corners for display. Actual
+        thickness, slight corner rounding, substrate and tolerances unmeasured. Purple
+        solder mask.
+hole_diameter_mm: 3.1
+id: electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+identity_evidence: Selected BME280-3.3v option is distinct from BMP280 options; seller
+    describes BME280 as measuring pressure, humidity and temperature. Chip marking
+    on photographed module is not independently legible.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Signal row
+        label_edge: top
+        location_basis: Six open positions on both faces. Copper and contact drills
+            unknown.
+        location_only: true
+        marker_mm: 1.1
+        pad1_mm:
+        - 1.0
+        - 1.25
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SDO
+        - CSB
+        - SDA
+        - SCL
+        - GND
+        - VCC
+    kind: mixed
+    mask: Purple
+    model_note: Six markers only. Loose header, bodies, contact copper and drills
+        omitted.
+    mounting_note: Two estimated openings. Verify webs and fastener clearance.
+    numbering: Left to right from SDO to VCC.
+    orientation: Sensor face. Six contacts at top and two openings below.
+    pin_descriptions:
+        CSB: Chip select. Check mode.
+        GND: Ground marking.
+        SCL: Serial clock.
+        SDA: Serial data or SPI input.
+        SDO: Data out or address select.
+        VCC: Supply. Verify limits.
+    pinout_note: Confirm chip, supply and serial mode on a physical board.
+    placement: Supplied strip shown loose. No fitted header assumed.
+    row_order: Single upper row. Check physical order against the rear silk.
+    survey:
+    -   - Header
+        - Loose six-way strip.
+    -   - Order
+        - SDO at left and VCC at right.
+    -   - Sensor
+        - Verify humidity response.
+    -   - Openings
+        - Check both plated bores.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Reviews include reports of incorrect models; seller selection alone does not
+        verify the delivered chip.
+    item: '1005008728942141'
+    observations:
+    - Purple board with mounting holes and loose header shown.
+    - Seller distinguishes BME280 humidity-capable option from BMP280 options.
+    selected_variant: BME280-3.3v
+    source: Exact AliExpress listing in visible in-app browser, option image and expanded
+        seller description.
+    store: AEAK Store
+md5: 35c94b63cdbd6fe7be961f3d01bcf947
+md5_10: 35c94b63cd
+md5_10_upper: 35C94B63CD
+md5_5: 35c94
+md5_5_upper: 35C94
+md5_6: 35c94b
+md5_6_alpha: 23juzf
+md5_6_alpha_legacy: 23juz
+md5_6_alpha_upper: 23JUZF
+md5_6_upper: 35C94B
+mounting_holes:
+-   - -5.2
+    - -3.25
+-   - 5.0
+    - -3.15
+name: Electronic Breakout Sensor Environmental Temperature Humidity Pressure Bme280
+    Gy Bme280 3 3 Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Bme280 Gy Bme280 3 3 Purple Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Bme280 Gy Bme280 3 3 Purple Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Bme280 Gy Bme280 3 3 Purple Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Bme280 Gy Bme280 3 3 Purple Pcb Aliexpress
+name_space: electronic breakout sensor environmental temperature humidity pressure
+    bme280 gy bme280 3 3 purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY PRESSURE
+    BME280 GY BME280 3 3 PURPLE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: cupboard engage suggest opinion
+            bip_39_4_word_underscore: cupboard_engage_suggest_opinion
+            breakout_pcb_height: 11.5
+            breakout_pcb_width: 15.0
+            components:
+            -   item: Signal row
+                marking: Six open positions
+                quantity: 1
+                status: unmatched
+            -   item: Loose header
+                marking: Six straight posts
+                quantity: 1
+                status: unmatched
+            -   item: Sensor
+                marking: Vented metal lid with unreadable code
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: Apparent 103 markings
+                quantity: 4
+                status: unmatched
+            -   item: Capacitors
+                marking: Unmarked ceramic appearance
+                quantity: 2
+                status: unmatched
+            -   item: Pitch candidate
+                marking: Grid comparison only
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                status: candidate
+            coordinate_system: Sensor face with row up. Millimetres from top left
+                for contacts, centred with Y up for bores.
+            corner_radius_mm: 0
+            description: Purple BME280 environmental sensor breakout for temperature,
+                humidity and pressure.
+            directory: parts\electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+            electronics:
+                function: Seller describes pressure, temperature and humidity over
+                    a serial interface.
+                matching_notes: Local straight 1x06 has six pads and the assumed pitch.
+                    Photographed kit has a loose straight strip. Bent candidates lack
+                    support and pin length, hole size and copper are unmeasured. Leave
+                    all six as locations only.
+                placement_assumption: Sensor face, six holes at top, large openings
+                    below.
+                unknowns: Verify chip, humidity response, address straps, supply,
+                    pull-ups and mounting clearances.
+            geometry_evidence:
+                connectors: Rear legends run from VCC to SDO, with GY-BM, E/P and
+                    280 markings. Front starts at SDO, with a capacitor at the VCC
+                    end. The common artwork cannot distinguish the sensor die. No
+                    verified electrical ratings or address.
+                inner_rims_px:
+                    convention: Left, top, right and bottom on each original image
+                        before rectification.
+                    gallery_05:
+                        H1:
+                        -   - 434
+                            - 608
+                        -   - 471
+                            - 579
+                        -   - 508
+                            - 608
+                        -   - 471
+                            - 639
+                        H2:
+                        -   - 620
+                            - 485
+                        -   - 656
+                            - 457
+                        -   - 691
+                            - 485
+                        -   - 656
+                            - 515
+                    gallery_06:
+                        H1:
+                        -   - 634
+                            - 392
+                        -   - 667
+                            - 366
+                        -   - 699
+                            - 392
+                        -   - 667
+                            - 420
+                        H2:
+                        -   - 521
+                            - 551
+                        -   - 555
+                            - 523
+                        -   - 589
+                            - 551
+                        -   - 555
+                            - 580
+                openings: Two large plated openings opposite the header appear to
+                    be mounting holes. Read the near inner rim in the board plane,
+                    excluding the bright far opening and copper annulus. Project each
+                    endpoint below with the same four-edge transform. Orthogonal image
+                    chords give H1 3.07 and 3.04 mm, H2 3.04 and 3.10 mm on front.
+                    Rear H1 3.16 and 3.05 mm, H2 3.16 and 3.01 mm. Use estimated 3.1
+                    mm openings. Rear centres (2.31,9.01) and (12.54,8.92) mm from
+                    front top left. Approximate minimum remaining web 0.75 mm is below
+                    reading uncertainty. Verify webs, plating connections, mounting
+                    use and fastener clearance on sample.
+                registration: Header at top. Gallery 5 component side and gallery
+                    6 reverse. V1 is a small via between the first two positions toward
+                    the board interior. Reflect rear X once. V1 agrees within 0.15
+                    mm, all six pads and two bore centres within 0.24 mm. Check rim
+                    H2 is round to within the nominated reading error on both faces.
+                    Alignment supports carrier correspondence, not an independent
+                    metric scale.
+                scale: Provisional 2.54 mm row spacing between successive pins. Header
+                    is loose. Use 12.70 mm over five intervals on each photographed
+                    PCB, never the loose strip. Fit four edges on the visible surface
+                    and estimate height relative to width from the presumed circular
+                    outer rim at H1. H2 and an asymmetric via are held out. Front
+                    14.76 by 11.31 mm, rear 15.01 by 11.52 mm. Use the clearer labelled
+                    rear rounded to 15.0 by 11.5 mm. A 2 mm strip would scale estimates
+                    by 2/2.54. Rear reading allowances approximately 1.05 by 4.04
+                    mm exclude pitch error. Thickness 1.6 mm and square corners for
+                    display. Actual thickness, slight corner rounding, substrate and
+                    tolerances unmeasured. Purple solder mask.
+            hole_diameter_mm: 3.1
+            identity_evidence: Selected BME280-3.3v option is distinct from BMP280
+                options; seller describes BME280 as measuring pressure, humidity and
+                temperature. Chip marking on photographed module is not independently
+                legible.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Signal row
+                    label_edge: top
+                    location_basis: Six open positions on both faces. Copper and contact
+                        drills unknown.
+                    location_only: true
+                    marker_mm: 1.1
+                    pad1_mm:
+                    - 1.0
+                    - 1.25
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SDO
+                    - CSB
+                    - SDA
+                    - SCL
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Purple
+                model_note: Six markers only. Loose header, bodies, contact copper
+                    and drills omitted.
+                mounting_note: Two estimated openings. Verify webs and fastener clearance.
+                numbering: Left to right from SDO to VCC.
+                orientation: Sensor face. Six contacts at top and two openings below.
+                pin_descriptions:
+                    CSB: Chip select. Check mode.
+                    GND: Ground marking.
+                    SCL: Serial clock.
+                    SDA: Serial data or SPI input.
+                    SDO: Data out or address select.
+                    VCC: Supply. Verify limits.
+                pinout_note: Confirm chip, supply and serial mode on a physical board.
+                placement: Supplied strip shown loose. No fitted header assumed.
+                row_order: Single upper row. Check physical order against the rear
+                    silk.
+                survey:
+                -   - Header
+                    - Loose six-way strip.
+                -   - Order
+                    - SDO at left and VCC at right.
+                -   - Sensor
+                    - Verify humidity response.
+                -   - Openings
+                    - Check both plated bores.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Reviews include reports of incorrect models; seller selection alone
+                    does not verify the delivered chip.
+                item: '1005008728942141'
+                observations:
+                - Purple board with mounting holes and loose header shown.
+                - Seller distinguishes BME280 humidity-capable option from BMP280
+                    options.
+                selected_variant: BME280-3.3v
+                source: Exact AliExpress listing in visible in-app browser, option
+                    image and expanded seller description.
+                store: AEAK Store
+            md5: 35c94b63cdbd6fe7be961f3d01bcf947
+            md5_6_alpha: 23juzf
+            md5_6_alpha_legacy: 23juz
+            md5_6_alpha_upper: 23JUZF
+            mounting_holes:
+            -   - -5.2
+                - -3.25
+            -   - 5.0
+                - -3.15
+            name: electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Temperature Humidity
+                Pressure Bme280 Gy Bme280 3 3 Purple Pcb Aliexpress
+            name_space: electronic breakout sensor environmental temperature humidity
+                pressure bme280 gy bme280 3 3 purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY
+                PRESSURE BME280 GY BME280 3 3 PURPLE PCB ALIEXPRESS
+            open_questions:
+            - Confirm fitted chip identity and humidity response on a physical sample;
+                verify dimensions, mounting holes, pin labels, pitch and supply limits.
+            part_number_aliexpress: '1005008728942141'
+            photo_metrology:
+                provisional:
+                    basis: Six-hole row with loose six-way header and separate fitted
+                        example. Test all five intervals independently on each face.
+                    limits: Absolute scale unknown. A 2 mm strip would scale linear
+                        estimates by 2/2.54. Measure before use.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    edge_samples_px:
+                        bottom:
+                        -   - 475
+                            - 669
+                        -   - 594
+                            - 589
+                        -   - 722
+                            - 503
+                        left:
+                        -   - 306
+                            - 506
+                        -   - 375
+                            - 579
+                        -   - 461
+                            - 664
+                        right:
+                        -   - 573
+                            - 341
+                        -   - 646
+                            - 410
+                        -   - 722
+                            - 481
+                        top:
+                        -   - 307
+                            - 494
+                        -   - 422
+                            - 421
+                        -   - 553
+                            - 339
+                    error_px: 3
+                    face: front
+                    image: Gallery 5 front 800 px
+                    option: BME280-3.3v
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    points_px:
+                        H1:
+                        - 471
+                        - 608
+                        H2:
+                        - 656
+                        - 486
+                        J1.1:
+                        - 336
+                        - 506
+                        J1.2:
+                        - 382
+                        - 477
+                        J1.3:
+                        - 429
+                        - 447
+                        J1.4:
+                        - 474
+                        - 418
+                        J1.5:
+                        - 520
+                        - 389
+                        J1.6:
+                        - 564
+                        - 361
+                        V1:
+                        - 378
+                        - 508
+                    ring_aspect:
+                        check: H2
+                        fit: H1
+                        rims_px:
+                            H1:
+                            -   - 424
+                                - 608
+                            -   - 437
+                                - 580
+                            -   - 471
+                                - 569
+                            -   - 504
+                                - 581
+                            -   - 518
+                                - 608
+                            -   - 504
+                                - 636
+                            -   - 472
+                                - 647
+                            -   - 438
+                                - 636
+                            H2:
+                            -   - 611
+                                - 485
+                            -   - 624
+                                - 460
+                            -   - 655
+                                - 449
+                            -   - 687
+                                - 460
+                            -   - 701
+                                - 485
+                            -   - 689
+                                - 512
+                            -   - 657
+                                - 522
+                            -   - 625
+                                - 511
+                        via: V1
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    source: Exposed laminate edges and holes. Front loose header image.
+                        SDO end at lower left.
+                -   axis: x
+                    edge_samples_px:
+                        bottom:
+                        -   - 583
+                            - 605
+                        -   - 656
+                            - 501
+                        -   - 729
+                            - 392
+                        left:
+                        -   - 379
+                            - 510
+                        -   - 471
+                            - 561
+                        -   - 554
+                            - 606
+                        right:
+                        -   - 542
+                            - 279
+                        -   - 636
+                            - 329
+                        -   - 730
+                            - 379
+                        top:
+                        -   - 374
+                            - 488
+                        -   - 450
+                            - 388
+                        -   - 530
+                            - 281
+                    error_px: 3
+                    face: rear
+                    image: Gallery 6 rear 800 px
+                    option: BME280-3.3v
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    points_px:
+                        H1:
+                        - 668
+                        - 393
+                        H2:
+                        - 555
+                        - 551
+                        J1.1:
+                        - 546
+                        - 301
+                        J1.2:
+                        - 518
+                        - 338
+                        J1.3:
+                        - 490
+                        - 376
+                        J1.4:
+                        - 461
+                        - 414
+                        J1.5:
+                        - 432
+                        - 453
+                        J1.6:
+                        - 402
+                        - 493
+                        V1:
+                        - 555
+                        - 332
+                    ring_aspect:
+                        check: H2
+                        fit: H1
+                        rims_px:
+                            H1:
+                            -   - 628
+                                - 392
+                            -   - 639
+                                - 368
+                            -   - 667
+                                - 358
+                            -   - 695
+                                - 369
+                            -   - 708
+                                - 392
+                            -   - 696
+                                - 417
+                            -   - 668
+                                - 427
+                            -   - 640
+                                - 417
+                            H2:
+                            -   - 513
+                                - 551
+                            -   - 525
+                                - 525
+                            -   - 555
+                                - 513
+                            -   - 586
+                                - 525
+                            -   - 597
+                                - 551
+                            -   - 585
+                                - 578
+                            -   - 555
+                                - 589
+                            -   - 525
+                                - 577
+                        via: V1
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    source: Exposed laminate edges and holes. Rear VCC at lower left
+                        before reflection.
+            previous_study_review:
+                blocker: Measure the selected bare board and hole/position centers,
+                    copper and drills; obtain its physical six-contact pin order and
+                    confirm actual BME280 identity and supply limits.
+                checked: '2026-12-23'
+                evidence:
+                - Selected option is distinct from GY-BMP280-3.3v and 5 V options.
+                    Gallery shows purple board with six exposed positions and two
+                    mounting bores; header pictured loose.
+                - No readable pin labels, pin-function mapping or PCB dimensions appear
+                    in selected photographs or product description. Sensor marking
+                    is not legible, and reviews include mixed reports of incorrect
+                    model.
+                - Listing-linked user manual PDF is a generic conformity notice rather
+                    than a board-specific pinout or dimensions. Seller describes BME280
+                    pressure, humidity and temperature, but a physical chip identity
+                    test remains open.
+                option: BME280-3.3v
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing and selected option gallery.
+                limits: No variant-specific board dimensions, hole span or independently
+                    verified pitch, legible complete pin order, or readable chip marking
+                    was found. Metric geometry cannot be derived from appearance alone.
+                needed: Measured board dimensions and hole/pad centres, physical six-position
+                    labels, and a confirmed BME280 chip identity.
+                observations: The purple six-position PCB and two mounting bores are
+                    visible; another oblique gallery view shows the six contacts populated.
+                    The loose header and round holes carry no stated dimensions or
+                    labelled pitch.
+                option: BME280-3.3v
+            shortlist_rank: 39
+            sources:
+                listing: https://www.aliexpress.com/item/1005008728942141.html
+            study_geometry:
+                basis: Six 1.1 mm contact markers with display relief only. Header
+                    is loose.
+                contact_relief_mm: 0.05
+            study_review:
+                cache: web_aliexpress/20261227T141830917192Z
+                checked: '2026-12-27'
+                evidence:
+                - AEAK Store item 1005008728942141. Changed GY-BMP280-3.3v to BME280-3.3v
+                    and confirmed before and after inspection.
+                - Video cover 1 repeats still 2. Gallery 3 and 4 show fitted posts,
+                    5 loose strip beside purple face, 6 and 7 matching reverse views.
+                - Expanded description has 11 pictures. Panels 1 and 2 cover and bare
+                    front, 3 and 4 fitted, 5 loose, 6 reverse, 7 and 8 fitted, 9 reverse,
+                    10 and 11 loose. No board size.
+                - Seller differentiates BME and BMP. The 2.5 by 2.5 by 0.93 mm text
+                    concerns the chip package. Generic Hall and vacuum specification
+                    fields are inconsistent.
+                - Enlarged reverse resolves the pin order. This supersedes the previous
+                    unreadable-label finding. Both faces support a provisional study
+                    only.
+                option: BME280-3.3v
+                uncertainty: Confirm fitted sensor, voltage, pitch, plated openings,
+                    edge webs and assembly height.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Obtain a readable rear photo with the selected chip and
+                    both bores. Verify the chip identity and humidity response on
+                    a sample.
+                option: BME280-3.3v
+                primary: '1005008728942141'
+                question: What six-pin sequence and pitch should be checked on the
+                    purple board?
+                sources:
+                -   finding: With the labelled back facing the reader and the row
+                        at top, left to right VCC, GND, SCL, SDA, CSB, SDO. Header
+                        pitch 2.54 mm. Reversing X for the component side with row
+                        still at top would put SDO on the left. The chip package size
+                        is not the board size.
+                    match: OKYSTAR GY-BME280 page 1 shows two large holes, six pads,
+                        four parallel resistors, two capacitors and a loose header
+                        on a purple PCB. AliExpress opened on GY-BMP280-3.3v. Selected
+                        and read back BME280-3.3v. Shared imagery and illegible chip
+                        do not prove a revision.
+                    status: candidate
+                    url: https://agelectronica.lat/pdfs/textos/O/OKY3259-2.PDF
+                    use: Candidate order only. Check the actual rear lettering and
+                        the physical pin 1 before mapping.
+                -   finding: Same six names and 2.54 mm pitch. Approximately 15.5
+                        x 11.5 mm from seller descriptions.
+                    match: Six-pin GY-BME280 simulation reference describes a board
+                        also used for BMP280.
+                    status: candidate
+                    url: https://jumperly.dev/parts/bme280/
+                    use: Family-level comparison only. No independent measurement
+                        of this option.
+            -   checked: '2026-12-27'
+                next_check: Verify BME280 identity, humidity response, header pitch
+                    and bare dimensions on the actual variant.
+                option: BME280-3.3v
+                primary: https://www.aliexpress.com/item/1005008728942141.html
+                question: Are the previously proposed labels visible on this carrier?
+                sources:
+                -   finding: Rear photos 6 and 7 and panels 6 and 9 show VCC GND SCL
+                        SDA CSB SDO with the row up.
+                    match: Six positions, two plated openings, four parallel resistors
+                        and asymmetric via between the SDO and CSB ends on both sides
+                        of the selected gallery.
+                    status: matched
+                    url: https://www.aliexpress.com/item/1005008728942141.html
+                    use: Mirror once for front. This resolves previous label uncertainty
+                        only. The silk is shared by BM variants.
+                -   finding: Conformity, storage, soldering and disposal information
+                        only.
+                    match: Listing manual. Three generic pages without a carrier identifier.
+                    status: candidate
+                    url: https://ae-pic-a1.aliexpress-media.com/kf/S659ecf05e0ca44b68810dc7ff125644a8.pdf
+                    use: No pin or dimension evidence.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: temperature_humidity_pressure
+            taxonomy_6: bme280
+            taxonomy_7: gy_bme280_3_3
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GY-BME280-3.3 environmental sensor breakout
+            url_chat: ''
+            variant: BME280-3.3V option, purple PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008728942141.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress
+open_questions:
+- Confirm fitted chip identity and humidity response on a physical sample; verify
+    dimensions, mounting holes, pin labels, pitch and supply limits.
+part_number_aliexpress: '1005008728942141'
+photo_metrology:
+    provisional:
+        basis: Six-hole row with loose six-way header and separate fitted example.
+            Test all five intervals independently on each face.
+        limits: Absolute scale unknown. A 2 mm strip would scale linear estimates
+            by 2/2.54. Measure before use.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        edge_samples_px:
+            bottom:
+            -   - 475
+                - 669
+            -   - 594
+                - 589
+            -   - 722
+                - 503
+            left:
+            -   - 306
+                - 506
+            -   - 375
+                - 579
+            -   - 461
+                - 664
+            right:
+            -   - 573
+                - 341
+            -   - 646
+                - 410
+            -   - 722
+                - 481
+            top:
+            -   - 307
+                - 494
+            -   - 422
+                - 421
+            -   - 553
+                - 339
+        error_px: 3
+        face: front
+        image: Gallery 5 front 800 px
+        option: BME280-3.3v
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        points_px:
+            H1:
+            - 471
+            - 608
+            H2:
+            - 656
+            - 486
+            J1.1:
+            - 336
+            - 506
+            J1.2:
+            - 382
+            - 477
+            J1.3:
+            - 429
+            - 447
+            J1.4:
+            - 474
+            - 418
+            J1.5:
+            - 520
+            - 389
+            J1.6:
+            - 564
+            - 361
+            V1:
+            - 378
+            - 508
+        ring_aspect:
+            check: H2
+            fit: H1
+            rims_px:
+                H1:
+                -   - 424
+                    - 608
+                -   - 437
+                    - 580
+                -   - 471
+                    - 569
+                -   - 504
+                    - 581
+                -   - 518
+                    - 608
+                -   - 504
+                    - 636
+                -   - 472
+                    - 647
+                -   - 438
+                    - 636
+                H2:
+                -   - 611
+                    - 485
+                -   - 624
+                    - 460
+                -   - 655
+                    - 449
+                -   - 687
+                    - 460
+                -   - 701
+                    - 485
+                -   - 689
+                    - 512
+                -   - 657
+                    - 522
+                -   - 625
+                    - 511
+            via: V1
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        source: Exposed laminate edges and holes. Front loose header image. SDO end
+            at lower left.
+    -   axis: x
+        edge_samples_px:
+            bottom:
+            -   - 583
+                - 605
+            -   - 656
+                - 501
+            -   - 729
+                - 392
+            left:
+            -   - 379
+                - 510
+            -   - 471
+                - 561
+            -   - 554
+                - 606
+            right:
+            -   - 542
+                - 279
+            -   - 636
+                - 329
+            -   - 730
+                - 379
+            top:
+            -   - 374
+                - 488
+            -   - 450
+                - 388
+            -   - 530
+                - 281
+        error_px: 3
+        face: rear
+        image: Gallery 6 rear 800 px
+        option: BME280-3.3v
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        points_px:
+            H1:
+            - 668
+            - 393
+            H2:
+            - 555
+            - 551
+            J1.1:
+            - 546
+            - 301
+            J1.2:
+            - 518
+            - 338
+            J1.3:
+            - 490
+            - 376
+            J1.4:
+            - 461
+            - 414
+            J1.5:
+            - 432
+            - 453
+            J1.6:
+            - 402
+            - 493
+            V1:
+            - 555
+            - 332
+        ring_aspect:
+            check: H2
+            fit: H1
+            rims_px:
+                H1:
+                -   - 628
+                    - 392
+                -   - 639
+                    - 368
+                -   - 667
+                    - 358
+                -   - 695
+                    - 369
+                -   - 708
+                    - 392
+                -   - 696
+                    - 417
+                -   - 668
+                    - 427
+                -   - 640
+                    - 417
+                H2:
+                -   - 513
+                    - 551
+                -   - 525
+                    - 525
+                -   - 555
+                    - 513
+                -   - 586
+                    - 525
+                -   - 597
+                    - 551
+                -   - 585
+                    - 578
+                -   - 555
+                    - 589
+                -   - 525
+                    - 577
+            via: V1
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        source: Exposed laminate edges and holes. Rear VCC at lower left before reflection.
+previous_study_review:
+    blocker: Measure the selected bare board and hole/position centers, copper and
+        drills; obtain its physical six-contact pin order and confirm actual BME280
+        identity and supply limits.
+    checked: '2026-12-23'
+    evidence:
+    - Selected option is distinct from GY-BMP280-3.3v and 5 V options. Gallery shows
+        purple board with six exposed positions and two mounting bores; header pictured
+        loose.
+    - No readable pin labels, pin-function mapping or PCB dimensions appear in selected
+        photographs or product description. Sensor marking is not legible, and reviews
+        include mixed reports of incorrect model.
+    - Listing-linked user manual PDF is a generic conformity notice rather than a
+        board-specific pinout or dimensions. Seller describes BME280 pressure, humidity
+        and temperature, but a physical chip identity test remains open.
+    option: BME280-3.3v
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing and selected option gallery.
+    limits: No variant-specific board dimensions, hole span or independently verified
+        pitch, legible complete pin order, or readable chip marking was found. Metric
+        geometry cannot be derived from appearance alone.
+    needed: Measured board dimensions and hole/pad centres, physical six-position
+        labels, and a confirmed BME280 chip identity.
+    observations: The purple six-position PCB and two mounting bores are visible;
+        another oblique gallery view shows the six contacts populated. The loose header
+        and round holes carry no stated dimensions or labelled pitch.
+    option: BME280-3.3v
+shortlist_rank: 39
+sources:
+    listing: https://www.aliexpress.com/item/1005008728942141.html
+study_geometry:
+    basis: Six 1.1 mm contact markers with display relief only. Header is loose.
+    contact_relief_mm: 0.05
+study_review:
+    cache: web_aliexpress/20261227T141830917192Z
+    checked: '2026-12-27'
+    evidence:
+    - AEAK Store item 1005008728942141. Changed GY-BMP280-3.3v to BME280-3.3v and
+        confirmed before and after inspection.
+    - Video cover 1 repeats still 2. Gallery 3 and 4 show fitted posts, 5 loose strip
+        beside purple face, 6 and 7 matching reverse views.
+    - Expanded description has 11 pictures. Panels 1 and 2 cover and bare front, 3
+        and 4 fitted, 5 loose, 6 reverse, 7 and 8 fitted, 9 reverse, 10 and 11 loose.
+        No board size.
+    - Seller differentiates BME and BMP. The 2.5 by 2.5 by 0.93 mm text concerns the
+        chip package. Generic Hall and vacuum specification fields are inconsistent.
+    - Enlarged reverse resolves the pin order. This supersedes the previous unreadable-label
+        finding. Both faces support a provisional study only.
+    option: BME280-3.3v
+    uncertainty: Confirm fitted sensor, voltage, pitch, plated openings, edge webs
+        and assembly height.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Obtain a readable rear photo with the selected chip and both bores.
+        Verify the chip identity and humidity response on a sample.
+    option: BME280-3.3v
+    primary: '1005008728942141'
+    question: What six-pin sequence and pitch should be checked on the purple board?
+    sources:
+    -   finding: With the labelled back facing the reader and the row at top, left
+            to right VCC, GND, SCL, SDA, CSB, SDO. Header pitch 2.54 mm. Reversing
+            X for the component side with row still at top would put SDO on the left.
+            The chip package size is not the board size.
+        match: OKYSTAR GY-BME280 page 1 shows two large holes, six pads, four parallel
+            resistors, two capacitors and a loose header on a purple PCB. AliExpress
+            opened on GY-BMP280-3.3v. Selected and read back BME280-3.3v. Shared imagery
+            and illegible chip do not prove a revision.
+        status: candidate
+        url: https://agelectronica.lat/pdfs/textos/O/OKY3259-2.PDF
+        use: Candidate order only. Check the actual rear lettering and the physical
+            pin 1 before mapping.
+    -   finding: Same six names and 2.54 mm pitch. Approximately 15.5 x 11.5 mm from
+            seller descriptions.
+        match: Six-pin GY-BME280 simulation reference describes a board also used
+            for BMP280.
+        status: candidate
+        url: https://jumperly.dev/parts/bme280/
+        use: Family-level comparison only. No independent measurement of this option.
+-   checked: '2026-12-27'
+    next_check: Verify BME280 identity, humidity response, header pitch and bare dimensions
+        on the actual variant.
+    option: BME280-3.3v
+    primary: https://www.aliexpress.com/item/1005008728942141.html
+    question: Are the previously proposed labels visible on this carrier?
+    sources:
+    -   finding: Rear photos 6 and 7 and panels 6 and 9 show VCC GND SCL SDA CSB SDO
+            with the row up.
+        match: Six positions, two plated openings, four parallel resistors and asymmetric
+            via between the SDO and CSB ends on both sides of the selected gallery.
+        status: matched
+        url: https://www.aliexpress.com/item/1005008728942141.html
+        use: Mirror once for front. This resolves previous label uncertainty only.
+            The silk is shared by BM variants.
+    -   finding: Conformity, storage, soldering and disposal information only.
+        match: Listing manual. Three generic pages without a carrier identifier.
+        status: candidate
+        url: https://ae-pic-a1.aliexpress-media.com/kf/S659ecf05e0ca44b68810dc7ff125644a8.pdf
+        use: No pin or dimension evidence.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: temperature_humidity_pressure
+taxonomy_5_capital: Temperature Humidity Pressure
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: te
+taxonomy_5_length_3: tem
+taxonomy_5_length_4: temp
+taxonomy_5_length_5: tempe
+taxonomy_5_upper: TEMPERATURE_HUMIDITY_PRESSURE
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TE
+taxonomy_5_upper_length_3: TEM
+taxonomy_5_upper_length_4: TEMP
+taxonomy_5_upper_length_5: TEMPE
+taxonomy_6: bme280
+taxonomy_6_capital: Bme280
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bm
+taxonomy_6_length_3: bme
+taxonomy_6_length_4: bme2
+taxonomy_6_length_5: bme28
+taxonomy_6_upper: BME280
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BM
+taxonomy_6_upper_length_3: BME
+taxonomy_6_upper_length_4: BME2
+taxonomy_6_upper_length_5: BME28
+taxonomy_7: gy_bme280_3_3
+taxonomy_7_capital: Gy Bme280 3.3
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gy
+taxonomy_7_length_3: gy_
+taxonomy_7_length_4: gy_b
+taxonomy_7_length_5: gy_bm
+taxonomy_7_upper: GY_BME280_3_3
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GY
+taxonomy_7_upper_length_3: GY_
+taxonomy_7_upper_length_4: GY_B
+taxonomy_7_upper_length_5: GY_BM
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-BME280-3.3 environmental sensor breakout
+url_chat: ''
+variant: BME280-3.3V option, purple PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005008728942141.html

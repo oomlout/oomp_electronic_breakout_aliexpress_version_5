@@ -1,0 +1,296 @@
+from itertools import combinations, pairwise
+from pathlib import Path
+from xml.etree import ElementTree as ET
+
+import pytest
+from breakout_leaders import route_bank
+
+
+def check_path(path):
+    for a,b in pairwise(path):
+        x,y = abs(a[0]-b[0]), abs(a[1]-b[1])
+        assert x+y > 0
+        if x and y:
+            assert x == pytest.approx(y)
+            assert x <= 10.00001
+
+
+@pytest.mark.parametrize("sign", [-1,1])
+@pytest.mark.parametrize("xs", [[60,75,90,105,120,135], [12,20,28,36,44,52],
+                                [160,172,184,196,208,220]])
+def test_fanout_is_ordered_and_separates_overlapping_runs(sign,xs):
+    pads = [(x, -sign*25) for x in xs]
+    targets = [0,40,80,120,160,200]
+    paths = route_bank(pads, targets, 0, sign)
+    for p,pt,end in zip(paths,pads,targets):
+        assert p[0] == pt and p[-1] == (end, sign*82)
+        check_path(p)
+    def side(a,b,c):
+        return (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])
+    for p,q in combinations(paths,2):
+        for a,b in pairwise(p):
+            for c,d in pairwise(q):
+                assert not (side(a,b,c)*side(a,b,d)<0 and side(c,d,a)*side(c,d,b)<0)
+
+
+def test_aligned_and_short_shifts():
+    straight, small = route_bank([(1,20),(7,20)],[1,9],10,-1)
+    assert straight == [(1,20),(1,-72)]
+    check_path(small)
+    assert len(small) == 5
+    with pytest.raises(ValueError):
+        route_bank([(2,0),(5,0)],[9,7],10,1)
+
+
+def test_catalogue_guides_preserve_labels_and_only_use_short_bevels():
+    import yaml
+    from breakout_pinout import inventory, svg, TEAL
+    from kicad_agents.check_breakout_study import check_guide
+    root = Path(__file__).resolve().parents[1]
+    count = 0
+    for source in sorted((root/"config/part_details").glob("*/working.yaml")):
+        if b"interface:" not in source.read_bytes():
+            continue
+        board = dict(yaml.safe_load(source.read_bytes()), id=source.parent.name)
+        if not board.get("interface", {}).get("pin_descriptions"):
+            continue
+        tree = ET.ElementTree(ET.fromstring(svg(board)))
+        check_guide(tree, inventory(board))
+        for node in tree.findall(".//{*}polyline"):
+            if node.get("stroke") == TEAL:
+                check_path([tuple(map(float,pt.split(","))) for pt in node.get("points").split()])
+        count += 1
+    assert count >= 5
+
+
+@pytest.mark.parametrize("side", ["left","right"])
+def test_long_row_reference_clears_vertical_outline(side):
+    from breakout_pinout import svg
+    signals = [f"S{i}" for i in range(7)]
+    group = dict(ref="J1",family="contact_row",id="study_contact_row_7",
+                 location_only=True, inventory_item="Header",location_basis="Test",
+                 angle=90,direction=1,pads=list(range(1,8)),signals=signals,
+                 pad1_mm=[1.5,2],pitch_mm=2.5,marker_mm=.7,ref_side=side)
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=18,
+                 breakout_pcb_height=45,mounting_holes=[],interface=dict(
+                     kind="mixed",orientation="Top",connectors=[group],
+                     pin_descriptions={s:"Unverified" for s in signals}))
+    root = ET.fromstring(svg(board))
+    outline = root.find('.//{*}rect[@stroke-width="3"]')
+    ref = next(t for t in root.findall(".//{*}text") if t.text=="J1")
+    left = float(outline.get("x"))
+    right = left+float(outline.get("width"))
+    x = float(ref.get("x"))
+    assert (x < left and ref.get("text-anchor")=="end") if side=="left" else (
+        x > right and ref.get("text-anchor")=="start")
+
+
+def test_tall_board_keeps_rotated_top_labels_below_orientation():
+    from breakout_pinout import svg
+    signals = [f"S{i}" for i in range(8)]
+    group = dict(ref="J1",family="contact_row",id="study_contact_row_8",
+                 location_only=True, inventory_item="Header",location_basis="Test",
+                 angle=90,direction=1,pads=list(range(1,9)),signals=signals,
+                 pad1_mm=[4,2],pitch_mm=2.5,marker_mm=.7,label_edge="top")
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=26,
+                 breakout_pcb_height=45,mounting_holes=[],interface=dict(
+                     kind="mixed",orientation="Test orientation",connectors=[group],
+                     pin_descriptions={s:"Unverified" for s in signals}))
+    root = ET.fromstring(svg(board))
+    labels = root.findall(".//{*}text")
+    caption = next(t for t in labels if t.text == "Test orientation")
+    rotated = [t for t in labels if t.get("transform", "").startswith("rotate(-90")]
+    assert len(rotated) == 8
+    assert min(float(t.get("y")) for t in rotated) - 104 >= float(caption.get("y")) + 20
+    frame = root.find('.//{*}rect[@stroke-width="3"]')
+    assert float(frame.get("y")) + float(frame.get("height")) < 1040
+
+
+def test_inline_reference_clears_bore_and_neighbour_names():
+    from breakout_pinout import svg
+    groups=[]
+    descriptions={}
+    for i,(x,y) in enumerate([(5,11),(11.5,19)],1):
+        names=[f"A{i}",f"B{i}"]
+        descriptions.update(dict.fromkeys(names,"Unknown"))
+        groups.append(dict(ref=f"J{i}",family="contact_row",id="study_contact_row_2",
+                     location_only=True,inventory_item="Test",location_basis="Test",angle=90,
+                     direction=1,pads=[1,2],signals=names,pad1_mm=[x,y],pitch_mm=2.5,
+                     marker_mm=.7,label_edge="inline"))
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=44,
+                 breakout_pcb_height=24,mounting_holes=[[-20.5,0]],hole_diameter_mm=2,
+                 interface=dict(kind="mixed",orientation="Top",connectors=groups,
+                                pin_descriptions=descriptions))
+    root=ET.fromstring(svg(board))
+    refs={t.text:(float(t.get("x")),float(t.get("y"))) for t in root.findall(".//{*}text")
+          if t.text in ("J1","J2")}
+    assert refs["J1"][1] < 570
+    assert refs["J2"][0] > 406+(14-22)*608/44
+
+
+def test_indexed_key_shares_space_with_fine_pitch_tails_and_tabs():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups=[dict(ref="J1",family="contact_row",id="study_contact_row_4",
+                 pad1_mm=[22,9],pitch_mm=1,angle=0,direction=1,face="rear",
+                 location_only=True,inventory_item="Test",location_basis="Test",marker_mm=.6,
+                 signals=["T1","T2","T3","T4"],pads=[1,2,3,4]),
+            dict(ref="J2",family="solder_land",id="study_solder_land",pad1_mm=[3,3],
+                 pitch_mm=2,angle=0,direction=1,face="rear",location_only=True,
+                 size_mm=[3,2],outline="rect",signals=["SH"],pads=[1])]
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=25,
+               breakout_pcb_height=23,interface=dict(kind="mixed",guide_layout="indexed_rows",
+               orientation="Top",connectors=groups))
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,inventory(board),board)
+    circles=tree.findall(".//{*}circle")
+    assert len(circles)==5
+    assert float(circles[1].get("cy"))-float(circles[0].get("cy")) > 2*float(circles[0].get("r"))
+    groups[-1]["location_only"]=False
+    with pytest.raises(ValueError,match="surveyed rows"):
+        svg(board)
+
+
+@pytest.mark.parametrize("counts",[(8,4),(4,8),(8,5),(7,6)])
+def test_indexed_key_uses_shallow_column_for_spare_width(counts):
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups=[dict(ref=f"J{i+1}", family="contact_row", id=f"study_contact_row_{n}",
+                 pad1_mm=[2,3+6*i], pitch_mm=2, angle=90, direction=1, location_only=True,
+                 inventory_item="Test", location_basis="Test", marker_mm=.7,
+                 signals=[f"T{i}{j}" for j in range(n)], pads=list(range(1,n+1)))
+            for i,n in enumerate(counts)]
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=20,
+               breakout_pcb_height=13,interface=dict(kind="mixed",guide_layout="indexed_rows",
+               orientation="Top",connectors=groups))
+    if sum(counts)>12:
+        with pytest.raises(ValueError, match="across both key columns"):
+            svg(board)
+        board["interface"]["key_columns"]=1
+        tree=ET.ElementTree(ET.fromstring(svg(board)))
+        check_guide(tree,inventory(board),board)
+        keys=tree.findall('.//{*}g[@class="index-label"]')
+        assert float(keys[0][0].get("y")) < float(keys[-1][0].get("y"))
+        assert max(float(key[1].get("x")) for key in keys)<732
+        return
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,inventory(board),board)
+    keys=tree.findall('.//{*}g[@class="index-label"]')
+    xs=[float(key[1].get("x")) for key in keys]
+    assert 125 < xs[0] and xs[-1] < 732
+    assert min(b-a for a,b in zip(xs,xs[1:]))>=45
+
+
+def test_indexed_faces_keep_coincident_contacts_on_separate_outlines():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups=[dict(ref=f"J{i}",family="contact_row",id="study_contact_row_2",
+                 face=face,pad1_mm=[2,3],pitch_mm=2.54,angle=90,direction=1,
+                 location_only=True,inventory_item="Test",location_basis="Test",marker_mm=.7,
+                 signals=[f"T{i}1",f"T{i}2"],pads=[1,2])
+            for i,face in enumerate(("front","rear"),1)]
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=15,
+               breakout_pcb_height=28,interface=dict(kind="mixed",guide_layout="indexed_rows",
+               orientation="Top",connectors=groups,split_faces=True))
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,inventory(board),board)
+    circles=tree.findall('.//{*}circle')
+    assert float(circles[2].get("cx"))-float(circles[0].get("cx"))==pytest.approx(334)
+    circles[2].set("cx",circles[0].get("cx"))
+    with pytest.raises(ValueError,match="outline position"):
+        check_guide(tree,inventory(board),board)
+    groups[1]["face"]="front"
+    with pytest.raises(ValueError,match="both front and rear"):
+        svg(board)
+
+
+def test_wide_indexed_outline_preserves_fine_pitch_and_table_clearance():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups = [dict(ref=f"J{i+1}", family="contact_row", id="study_contact_row_2",
+                   location_only=True, inventory_item="Test", location_basis="Test",
+                   pad1_mm=[2+1.8*i, 3], pitch_mm=.5, angle=0, direction=1,
+                   marker_mm=.3, signals=[f"T{i}A", f"T{i}B"], pads=[1,2])
+              for i in range(11)]
+    board = dict(id="electronic_breakout_test", title="Test", breakout_pcb_width=23,
+                 breakout_pcb_height=11.5, interface=dict(kind="mixed", guide_layout="indexed_rows",
+                 orientation="Top", connectors=groups))
+    with pytest.raises(ValueError, match="needs more print clearance"):
+        svg(board)
+    board["interface"]["wide_outline"] = True
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree, inventory(board), board)
+    outline = tree.findall(".//{*}rect")[1]
+    assert float(outline.get("x"))+float(outline.get("width")) < 760
+    assert all(float(c.get("r")) >= 6.3 for c in tree.findall(".//{*}circle"))
+
+
+def test_indexed_rows_match_geometry_names_and_both_columns():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups,descriptions=[],{}
+    for i in range(16):
+        signals=[f"S{i}_{j}" for j in range(4)]
+        groups.append(dict(ref=f"J{i+1}",family="contact_row",id="study_contact_row_4",
+                     pad1_mm=[4+13*(i%4),4+4*(i//4)],pitch_mm=2.5,angle=90,direction=1,
+                     location_only=True,inventory_item="Test",location_basis="Test",marker_mm=.6,
+                     signals=signals,pads=[1,2,3,4]))
+        descriptions.update({s:"Channel "+s for s in signals})
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=54,
+               breakout_pcb_height=20,interface=dict(kind="mixed",guide_layout="indexed_rows",
+               orientation="Top",connectors=groups,pin_descriptions=descriptions))
+    pins=inventory(board)
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,pins,board)
+    key=tree.findall('.//{*}g[@class="index-label"]')[-1]
+    for cell in [key[1],tree.findall('.//{*}text[@x="1377"]')[-1]]:
+        saved=cell.text
+        cell.text="wrong"
+        with pytest.raises(ValueError):
+            check_guide(tree,pins,board)
+        cell.text=saved
+    tree.find('.//{*}circle').set("cx","300")
+    with pytest.raises(ValueError, match="outline position"):
+        check_guide(tree,pins,board)
+    groups[-1]["pad1_mm"]=groups[0]["pad1_mm"]
+    with pytest.raises(ValueError,match="clearance"):
+        svg(board)
+
+
+def test_verified_reprint_permits_only_moved_bore_identifiers(tmp_path,monkeypatch):
+    import action_generate_breakout as make
+    before='<svg xmlns="http://www.w3.org/2000/svg"><circle cx="4" cy="1" r="1"/><text x="3" y="2" transform="rotate(0 3 2)">H1</text><text x="2">H1 X 4 Y 1</text></svg>'
+    after=before.replace('x="3"','x="7"').replace('rotate(0 3 2)','rotate(0 7 2)')
+    (tmp_path/"dimensions.svg").write_text(before)
+    exports=[]
+    monkeypatch.setattr(make,"drawings",lambda b,p,changes:exports.extend(changes))
+    monkeypatch.setattr(make,"dimension_diagrams",lambda b:[("standalone","dimensions",b)])
+    make.reprint_moved_labels(after,tmp_path)
+    assert exports==[("standalone","dimensions",after)]
+    for bad in (after.replace('r="1"','r="2"'),after.replace('cx="4"','cx="5"'),
+                after.replace('H1 X 4','H1 X 5'),after.replace('>H1<','>H2<'),
+                after.replace('rotate(0','rotate(5')):
+        with pytest.raises(ValueError,match="full single-board"):
+            make.reprint_moved_labels(bad,tmp_path)
+    assert len(exports)==1
+
+
+def test_reprint_rejects_worksheet_and_changed_cad(tmp_path, monkeypatch):
+    import json
+    import action_generate_breakout as make
+    monkeypatch.setattr(make, "ROOT", tmp_path)
+    part = "electronic_breakout_test"
+    source = tmp_path/"working.yaml"
+    source.write_bytes(b"title: Test\n")
+    with pytest.raises(ValueError, match="complete interface"):
+        make.refresh_presentation(part, {}, source)
+    folder = tmp_path/"parts"/part/"oomp_normalized"
+    folder.mkdir(parents=True)
+    (folder/"generated.json").write_text(json.dumps({"files":{"board.step":"old"}}))
+    (folder/"board.step").write_bytes(b"changed")
+    (folder.parent/"working.yaml").write_bytes(source.read_bytes())
+    monkeypatch.setattr(make, "study_gaps", lambda _: [])
+    monkeypatch.setattr(make, "verify", lambda *args: None)
+    with pytest.raises(ValueError, match="changed file"):
+        make.refresh_presentation(part, {"title":"Test"}, source)
+    assert (folder/"board.step").read_bytes() == b"changed"

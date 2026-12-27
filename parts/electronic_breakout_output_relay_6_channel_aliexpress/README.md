@@ -1,15 +1,437 @@
 <!-- oomp:readme:start -->
 # Six-channel relay module · blue PCB
 
-[oom.lt/0b59af](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_output_relay_6_channel_aliexpress) · BIP39 **area sniff stay hen** · MD5-6 `0B59AF`
+AI-generated CAD images and instructions. Errors possible.
 
-AI-generated reference, made primarily for reuse with AI tools. Check the details against the physical part.
-
-[AI notes](README_AI.md) · [Project overview](../../README.md) · [AliExpress listing](https://www.aliexpress.com/item/1005002867727977.html)
+## Summary
 
 6 Way, 12V selected; one board. No physical sample examined.
 
 Provisional connector and clearance study. No internal circuit or inferred contact order.
+
+[AI notes](README_AI.md) · [Project overview](../../README.md) · [Navigation](../../navigation/electronic/breakout/output/relay/6_channel/aliexpress/) · [AliExpress listing](https://www.aliexpress.com/item/1005002867727977.html)
+
+## Details
+
+[oom.lt/0b59af](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_output_relay_6_channel_aliexpress) · BIP39 **area sniff stay hen** · MD5-6 `0B59AF`
+
+PCB outline · 106 × 56 mm<br>
+[Part folder](./) · `electronic_breakout_output_relay_6_channel_aliexpress`
+
+<details>
+<summary>Source record</summary>
+
+```yaml
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: relay
+taxonomy_5: 6_channel
+taxonomy_14: aliexpress
+webpage_aliexpress: https://www.aliexpress.com/item/1005002867727977.html
+part_number_aliexpress: '1005002867727977'
+relay_count: 6
+listing_selection:
+  size: 6 Way
+  current_range: 12V
+title: Six-channel relay module · blue PCB
+variant: 6 Way, 12V selected; one board. No physical sample examined.
+identity_evidence: On 2026-12-21 the exact item was reviewed in the in-app browser
+  at EARU AUTO Store. 6 Way and 12V were actively selected and read back. The option
+  image shows six relay cases on a blue PCB.
+sources:
+  listing: https://www.aliexpress.com/item/1005002867727977.html
+  manual_link_only: https://ae-pic-a1.aliexpress-media.com/kf/S1378371f18d74d5daed236d7d13f439bW.pdf
+listing_review:
+  checked: '2026-12-21'
+  item: '1005002867727977'
+  store: EARU AUTO Store
+  selected_variant: 6 Way, 12V
+  unit_of_record: one board
+  source: Exact listing, selected option and gallery, expanded description and specifications
+    in in-app browser. Manual link recorded only. AI overview and reviews excluded.
+  observations:
+  - 01–02 · Video and family overview show multiple variants.
+  - 03–07 · Gallery contains one-, four-, eight- and two-way views, and a single-way
+    explanatory graphic; do not transfer contact order.
+  - 6 Way option · Six relay cases and eighteen output screws on blue PCB. Seller
+    labels 106 mm along the screw row and 56 mm perpendicular. Four apparent corner
+    mounting bores; reverse not shown.
+  - 6 Way zoom · The relay cases appear marked SONGLE SRD-12VDC-SL-C. The control
+    header has eight positions with silk appearing GND, IN1 through IN6, VCC; exact
+    delivered markings and spacing require confirmation.
+  - 6 Way zoom · Yellow shunt near control edge; underlying header count and labels
+    are obscured. Six black four-pin devices and repeated small drivers, diodes, resistors
+    and indicator positions; most codes unreadable.
+  - Expanded family description claims SPDT contacts, optocouplers, low-level control
+    and four 3.1 mm holes; no electrical rating or isolation was physically verified.
+  - Expanded specifications list DC electromagnetic relay and a family range of 5V,
+    12V, 24V.
+  conflicts:
+  - Earlier visual count of eight was an error; on reinspection the selected option
+    image shows six cases.
+  - Family descriptions apply across variants and do not establish the delivered hardware,
+    exact contact order or electrical limits.
+shape: breakout_board
+breakout_pcb_width: 106
+breakout_pcb_height: 56
+thickness_mm: 1.6
+corner_radius_mm: 0
+hole_diameter_mm: 3.1
+mounting_holes: []
+coordinate_system: Component side, output screws at top. Hole centres would use board
+  centre origin and +Y up; connector and envelope coordinates use upper-left origin
+  and +Y down.
+geometry_evidence: 'The six-way option image labels 106 mm parallel to the screw row
+  and 56 mm perpendicular. Four apparent front-side bores; reverse not shown. Seller
+  family description claims 3.1 mm bores, but perspective prevents dependable centres,
+  so the model omits them. Thickness 1.6 mm and square corners are assumptions. Six
+  provisional terminal blocks on 18 mm centres nearly span the 106 mm board: 5 × 18
+  + 15 = 105 mm; actual centre spacing, margins and pitch are unmeasured. Component
+  positions are low-confidence approximations, not measurements.'
+interface:
+  kind: mixed
+  mask: Blue
+  body_rgb:
+  - 0.08
+  - 0.36
+  - 0.83
+  orientation: Component side, output screws at top and control edge at bottom.
+  numbering: Six output groups left to right, then control header.
+  row_order: Output groups first, then control header. Contact functions and input
+    mapping unverified.
+  placement: Six candidate blocks on 18 mm centres. Header positions and connector
+    pitches are approximate.
+  model_note: Provisional connector and clearance study. No internal circuit or inferred
+    contact order.
+  mounting_note: Bores omitted from study, locations unverified.
+  pinout_note: Confirm physical output contact order, header markings and channel
+    mapping on a sample.
+  connectors:
+  - ref: J1
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 13
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K1_T1
+    - K1_T2
+    - K1_T3
+  - ref: J2
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 31
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K2_T1
+    - K2_T2
+    - K2_T3
+  - ref: J3
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 49
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K3_T1
+    - K3_T2
+    - K3_T3
+  - ref: J4
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 67
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K4_T1
+    - K4_T2
+    - K4_T3
+  - ref: J5
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 85
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K5_T1
+    - K5_T2
+    - K5_T3
+  - ref: J6
+    family: terminal_block
+    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+    pitch_mm: 5
+    angle: 180
+    direction: -1
+    pad1_mm:
+    - 103
+    - 4
+    pads:
+    - 3
+    - 2
+    - 1
+    signals:
+    - K6_T1
+    - K6_T2
+    - K6_T3
+  - ref: J7
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    pitch_mm: 2.54
+    angle: 90
+    direction: 1
+    pad1_mm:
+    - 43
+    - 51
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    signals:
+    - GND
+    - IN1
+    - IN2
+    - IN3
+    - IN4
+    - IN5
+    - IN6
+    - VCC
+  pin_descriptions:
+    K1_T1: Left terminal of output group 1; function unverified.
+    K1_T2: Middle terminal of output group 1; function unverified.
+    K1_T3: Right terminal of output group 1; function unverified.
+    K2_T1: Left terminal of output group 2; function unverified.
+    K2_T2: Middle terminal of output group 2; function unverified.
+    K2_T3: Right terminal of output group 2; function unverified.
+    K3_T1: Left terminal of output group 3; function unverified.
+    K3_T2: Middle terminal of output group 3; function unverified.
+    K3_T3: Right terminal of output group 3; function unverified.
+    K4_T1: Left terminal of output group 4; function unverified.
+    K4_T2: Middle terminal of output group 4; function unverified.
+    K4_T3: Right terminal of output group 4; function unverified.
+    K5_T1: Left terminal of output group 5; function unverified.
+    K5_T2: Middle terminal of output group 5; function unverified.
+    K5_T3: Right terminal of output group 5; function unverified.
+    K6_T1: Left terminal of output group 6; function unverified.
+    K6_T2: Middle terminal of output group 6; function unverified.
+    K6_T3: Right terminal of output group 6; function unverified.
+    GND: Control header silk; verify on a sample.
+    IN1: Control input; output block mapping unverified.
+    IN2: Control input; output block mapping unverified.
+    IN3: Control input; output block mapping unverified.
+    IN4: Control input; output block mapping unverified.
+    IN5: Control input; output block mapping unverified.
+    IN6: Control input; output block mapping unverified.
+    VCC: Control header silk; verify on a sample.
+  survey:
+  - - Selection
+    - 6 Way · 12V · six cases shown
+  - - Seller outline
+    - 106 × 56 mm; verify on sample
+  - - Mounting
+    - Four apparent; bores omitted
+  - - Check
+    - Contact order, input mapping and jumper
+electronics:
+  function: Seller describes a six-channel relay output with low-level control and
+    optocouplers.
+  placement_assumption: Only external connectors and approximate clearance shapes
+    modelled; no wiring or internal traces inferred.
+  matching_notes: Output blocks and control header use unverified candidate footprints
+    with assumed pitches. Yellow shunt is shown as an envelope only; its header count
+    and labels are not established.
+  unknowns: Confirm relay coil, every terminal and input mapping, connector pitch,
+    jumper, isolation, ratings, hole positions and reverse side.
+components:
+- item: Relay cases
+  quantity: 6
+  marking: SONGLE SRD-12VDC-SL-C appears in photo; delivered component unconfirmed
+  status: unmatched
+- item: Output screw blocks
+  quantity: 6
+  marking: Three positions each · 5 mm assumed
+  status: candidate
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p5_mm
+- item: Control header
+  quantity: 1
+  marking: Eight positions · 2.54 mm assumed
+  status: candidate
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+- item: Jumper shunt
+  quantity: 1
+  marking: Yellow; header count and labels obscured
+  status: unmatched
+- item: Four-pin devices
+  quantity: 6
+  marking: Black packages · codes unreadable
+  status: unmatched
+- item: Drivers and diodes
+  marking: Repeated parts, exact codes and values unknown
+  status: unmatched
+- item: Chip resistors and indicators
+  marking: Values and LED colours unverified
+  status: unmatched
+study_geometry:
+  basis: Low-confidence estimated envelopes from the six-way option image; clearance
+    only.
+  boxes:
+  - - Relay1
+    - blue
+    - 8
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device1
+    - charcoal
+    - 8
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Relay2
+    - blue
+    - 26
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device2
+    - charcoal
+    - 26
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Relay3
+    - blue
+    - 44
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device3
+    - charcoal
+    - 44
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Relay4
+    - blue
+    - 62
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device4
+    - charcoal
+    - 62
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Relay5
+    - blue
+    - 80
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device5
+    - charcoal
+    - 80
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Relay6
+    - blue
+    - 98
+    - 19
+    - 0
+    - 15
+    - 19
+    - 15
+  - - Device6
+    - charcoal
+    - 98
+    - 37
+    - 0
+    - 4
+    - 6
+    - 2.5
+  - - Shunt
+    - yellow
+    - 88
+    - 46
+    - 0
+    - 4
+    - 3
+    - 4
+board_revision: null
+measurements: null
+component_review: null
+connections: null
+continuity_review: null
+pinout_review: null
+schematic_review: null
+verification: null
+```
+</details>
+
+## Parts
 
 | Board reference | Two-page survey | Pin names and functions |
 | :---: | :---: | :---: |
@@ -36,4 +458,8 @@ Provisional connector and clearance study. No internal circuit or inferred conta
 | Chip resistors and indicators · Values and LED colours unverified | unmatched |
 
 [Package notes](oomp_normalized/README.md)
+
+## Assembly
+
+Check the board revision, connectors and clearances on a sample before fitting. The CAD describes the external interface. Internal wiring remains unverified.
 <!-- oomp:readme:end -->

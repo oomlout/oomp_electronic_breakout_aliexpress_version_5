@@ -1,0 +1,551 @@
+breakout_pcb_height: 19.8
+breakout_pcb_width: 15.0
+components:
+- item: Control strip
+  marking: EN through DIR
+  quantity: 1
+  status: unmatched
+- item: Motor strip
+  marking: VMOT through GND
+  quantity: 1
+  status: unmatched
+- item: Driver
+  marking: A4988 claim and HR4988 variant photo
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Between DIR and GND
+  quantity: 1
+  status: unmatched
+- item: Passives
+  marking: Paired R100 and large capacitor
+  status: unmatched
+- item: Heatsink
+  marking: Separate silver fins
+  quantity: 1
+  status: unmatched
+- item: Grid comparison
+  marking: Pitch candidate only
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  status: candidate
+coordinate_system: Component face, trimmer down. Millimetres from upper left, +X right
+  and +Y down.
+corner_radius_mm: 0
+description: Red A4988 stepper motor driver carrier with two parallel eight-pin rows
+  and separate heatsink.
+electronics:
+  function: Step and direction carrier for a bipolar stepper motor.
+  matching_notes: Local straight eight-position symbol, machine solder pads at 0 to
+    17.78 mm and upright model support testing 2.54 mm spacing. Neither 1.7 mm pads
+    nor 1 mm drills verified. Long post version possible. Elbow versions disagree
+    with photos.
+  placement_assumption: Trimmer at bottom. Large capacitor at upper right. Pins behind.
+  unknowns: Confirm actual silicon and pin functions, current limit, sense values,
+    ground continuity, supply ranges and cooling.
+geometry_evidence:
+  check: Independent of the bare edge fit, map four end joints in panel 6 to the assumed
+    17.78 by 12.91 mm header rectangle. Projected intermediate centres deviate under
+    0.2 mm. Approximate outer corners in local clockwise order [[344,644],[211,514],[409,347],[546,470]]
+    give widths around 15.16 and 14.89 mm, sides 19.6 to 20.0 mm. Shares assumed grid.
+    No fit claim.
+  limits: Thickness 1.6 mm and square corners illustrative. Check material, radius,
+    laminate edge, drills, pin length, socket clearance, heat flow and all component
+    heights. No confirmed mounting holes. Do not use thermal vias as mechanical holes.
+  reference: NZ top photo displayed in the 655 by 720 browser crop with EN at top
+    left. At seven assumed 2.54 mm steps in 363 px, 306 by 404 px implies 14.99 by
+    19.79 mm. Other row also spans 363 px. Row separation about 264 px or 12.9 mm.
+    Archived 144 px copy has about 104 px between first and last joints, and 88 by
+    116 px outline. These observations are not independent.
+  transfer: Panel 6 in original 1000 by 1000 coordinates. Map four bare edge fits
+    onto unrounded provisional rectangle. Reserve all sixteen observed joints. Limit
+    0.50 mm from +/-4 px at 0.049 mm/px plus +/-3 px near 0.08 mm/px and edge reading.
+    Largest difference about 0.48 mm at EN. Upper left solder centre projected at
+    [1.38,0.82], lower left [1.26,18.67], upper right [14.01,0.92], lower right [14.09,18.80].
+    Use rounded primary row positions, not reference board offsets. No sample or tolerance
+    data. The 1.91 mm horizontal reading error exceeds the edge distance on both rows.
+    The 2.02 mm vertical error also exceeds the end margins at positions 1 and 8 on
+    each side. Verify all sixteen centres.
+identity_evidence: Seller offers red and green variants; selected A4988 Red option
+  shows red plug-in carriers and separate silver heatsinks.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Control strip
+    location_basis: Eight control joints with unknown copper.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 1.3
+    - 0.95
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - EN
+    - MS1
+    - MS2
+    - MS3
+    - RST
+    - SLP
+    - STEP
+    - DIR
+  - angle: 0
+    direction: 1
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Motor strip
+    location_basis: Eight supply and coil joints with unknown drills.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 14.1
+    - 0.95
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - VMOT
+    - GM
+    - M2B
+    - M2A
+    - M1A
+    - M1B
+    - VDD
+    - GL
+  guide_layout: indexed_rows
+  key_columns: 1
+  kind: mixed
+  mask: Red
+  model_note: Sixteen location markers. No bodies, copper, drills or sink.
+  mounting_note: No mounting holes identified. Check socket clearance.
+  numbering: Down the left side from EN, then down the right from VMOT.
+  orientation: Chip face. Trimmer down, large capacitor upper right.
+  pin_descriptions:
+    DIR: Direction input.
+    EN: Enable input.
+    GL: Ground by VDD.
+    GM: Ground by VMOT.
+    M1A: Coil 1 end A.
+    M1B: Coil 1 end B.
+    M2A: Coil 2 end A.
+    M2B: Coil 2 end B.
+    MS1: Step mode bit 1.
+    MS2: Step mode bit 2.
+    MS3: Step mode bit 3.
+    RST: Reset input.
+    SLP: Sleep input.
+    STEP: Step pulse input.
+    VDD: Logic supply.
+    VMOT: Motor supply.
+  pin_names:
+    GL: GND
+    GM: GND
+    M1A: 1A
+    M1B: 1B
+    M2A: 2A
+    M2B: 2B
+  pinout_note: Verify chip and current setting. Pin locations only.
+  placement: Solder joints above rear strips.
+  row_order: J1 control and J2 motor side.
+  survey:
+  - - Left
+    - EN down to DIR.
+  - - Right
+    - VMOT down to GND.
+  - - Heatsink
+    - Separate in red pack.
+  - - Check
+    - Driver marking and pitch.
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005003985501966'
+  observations:
+  - Selected offer is a five-piece pack with separate heatsinks.
+  - Similar dual-row plug-in form to rank 041 TMC2209 V2.0, but component and pin
+    compatibility remain unverified.
+  selected_variant: A4988 Red
+  source: Exact AliExpress listing in visible in-app browser and selected red option
+    photographs.
+  store: Power Adapter Specialty Store
+mounting_holes: []
+open_questions:
+- Compare both eight-pin rows and pin functions against the existing breakout and
+  confirm chip marking, dimensions, heatsink, pitch and current settings on a sample.
+part_number_aliexpress: '1005003985501966'
+photo_metrology:
+  provisional:
+    basis: Both eight-way strips fitted. Check every joint in seller panel 6 against
+      the straight reference.
+    limits: Red StepStick physical interface only. Different IC and thermal vias.
+      Check pitch on sample. A 2 mm grid scales lengths by 2/2.54.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    pitch_mm: 2.54
+  views:
+  - axis: y
+    bounds_px:
+    - 209
+    - 236
+    - 515
+    - 640
+    error_px: 4
+    face: front
+    image: NZ Electronics A4988-DRV-HS top, browser crop 655 by 720
+    option: A4988 Red
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    - J1.6
+    - J1.7
+    - J1.8
+    points_px:
+      J1.1:
+      - 228
+      - 256
+      J1.2:
+      - 229
+      - 307
+      J1.3:
+      - 229
+      - 359
+      J1.4:
+      - 228
+      - 410
+      J1.5:
+      - 228
+      - 462
+      J1.6:
+      - 228
+      - 514
+      J1.7:
+      - 229
+      - 566
+      J1.8:
+      - 228
+      - 619
+      J2.1:
+      - 491
+      - 256
+      J2.2:
+      - 491
+      - 308
+      J2.3:
+      - 492
+      - 359
+      J2.4:
+      - 492
+      - 411
+      J2.5:
+      - 492
+      - 462
+      J2.6:
+      - 492
+      - 515
+      J2.7:
+      - 493
+      - 566
+      J2.8:
+      - 493
+      - 619
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+      J2:
+        axis: y
+        points:
+        - J2.1
+        - J2.2
+        - J2.3
+        - J2.4
+        - J2.5
+        - J2.6
+        - J2.7
+        - J2.8
+    source: Straight comparison view. Trimmer below and EN upper left. Top left of
+      browser is origin. Archive thumbnail at 144 px separately.
+    straight_on: true
+  - edge_samples_px:
+      bottom:
+      - - 425
+        - 362
+      - - 453
+        - 386
+      - - 488
+        - 419
+      - - 523
+        - 451
+      - - 531
+        - 459
+      left:
+      - - 523
+        - 492
+      - - 482
+        - 526
+      - - 430
+        - 572
+      - - 377
+        - 617
+      - - 365
+        - 627
+      right:
+      - - 234
+        - 493
+      - - 274
+        - 460
+      - - 325
+        - 416
+      - - 377
+        - 373
+      - - 389
+        - 363
+      top:
+      - - 329
+        - 627
+      - - 302
+        - 602
+      - - 268
+        - 567
+      - - 224
+        - 528
+    error_px: 3
+    face: front
+    image: Power Adapter Specialty Store description panel 6, 1000 square
+    option: A4988 Red
+    paired_bounds:
+      checks:
+      - J1.1
+      - J1.2
+      - J1.3
+      - J1.4
+      - J1.5
+      - J1.6
+      - J1.7
+      - J1.8
+      - J2.1
+      - J2.2
+      - J2.3
+      - J2.4
+      - J2.5
+      - J2.6
+      - J2.7
+      - J2.8
+      image: NZ Electronics A4988-DRV-HS top, browser crop 655 by 720
+      max_error_mm: 0.5
+      same_face: true
+    points_px:
+      J1.1:
+      - 342
+      - 624
+      J1.2:
+      - 369
+      - 601
+      J1.3:
+      - 395
+      - 580
+      J1.4:
+      - 421
+      - 559
+      J1.5:
+      - 445
+      - 537
+      J1.6:
+      - 473
+      - 514
+      J1.7:
+      - 498
+      - 492
+      J1.8:
+      - 523
+      - 471
+      J2.1:
+      - 228
+      - 514
+      J2.2:
+      - 254
+      - 492
+      J2.3:
+      - 281
+      - 470
+      J2.4:
+      - 305
+      - 448
+      J2.5:
+      - 329
+      - 426
+      J2.6:
+      - 356
+      - 405
+      J2.7:
+      - 380
+      - 383
+      J2.8:
+      - 407
+      - 362
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+      J2:
+        axis: y
+        points:
+        - J2.1
+        - J2.2
+        - J2.3
+        - J2.4
+        - J2.5
+        - J2.6
+        - J2.7
+        - J2.8
+    source: Trimmer at upper right in raw pixels. EN at lower corner. Use bare edge
+      intersections, not header tips.
+previous_study_review:
+  blocker: Obtain straight-on selected-board front and reverse images, verify both
+    eight-pin rows and all functions, measure bare board, fitted pad centers and clearances,
+    and confirm driver marking and heatsink fit.
+  checked: '2026-12-23'
+  evidence:
+  - Selected five-piece option shows red carrier boards with two fitted rows and separate
+    silver heatsinks.
+  - Seller describes A4988 step/direction motor control and an adjustable current-setting
+    potentiometer, but selected photos and description do not map individual connector
+    positions or provide carrier dimensions.
+  - TMC2209 V2.0 has a similar dual-row form but a different listing and device; its
+    pinout cannot be transferred without evidence.
+  option: A4988 Red
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected red pack and expanded description photographs
+    and text.
+  limits: The shape of the insulators and similarity to another stepper carrier do
+    not establish metric pitch, board edges or signal mapping for this exact board.
+  needed: Measured bare red carrier, both row centres and pitch, legible physical
+    pin legends and heatsink clearance.
+  observations: The five red boards have fitted rows and the silver heatsinks are
+    separate. The seller gives operating features but no explicit row pitch, row spacing
+    or bare PCB size; the oblique images do not show an unambiguous full pin legend.
+  option: A4988 Red
+shortlist_rank: 44
+sources:
+  listing: https://www.aliexpress.com/item/1005003985501966.html
+study_geometry:
+  basis: Thin 1.2 mm illustrative markers over the chip face. Relief for display only.
+  contact_relief_mm: 0.05
+study_review:
+  cache: web_aliexpress/20261227T150551762650Z
+  checked: '2026-12-27'
+  evidence:
+  - Power Adapter Specialty Store 1005003985501966. Changed green default to A4988
+    Red. Seven gallery positions including repeated video cover and nine description
+    panels. Linked PDF describes heat shrink tubing and is unrelated.
+  - Gallery 1 and 2 show five red boards with separate sinks. Gallery 5 and 6 show
+    before and after sink fitting. Gallery 7 and panel 5 show the underside with DIRECTION
+    and GND at top. Rotate 180 degrees and reflect X once to align EN and VMOT at
+    top on chip side.
+  - Left row ENABLE MS1 MS2 MS3 RESET SLEEP STEP DIRECTION. Right VMOT GND 2B 2A 1A
+    1B VDD GND. MW or MH text near central vias unclear. No additional connector there.
+  - Panel 6 shows HR4988 series marking despite A4988 title. Treat as mechanical comparison
+    within red listing. Exclude green gallery 3 and 4 and panels 7 to 9.
+  option: A4988 Red
+  uncertainty: Assumed pitch and marker positions only. Edge margins comparable to
+    reading uncertainty. Verify silicon, orientation, power and actual fit.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Measure red board pitch, offset and row separation on a sample. Check
+    actual chip, sense parts and sink.
+  option: A4988 Red
+  primary: https://www.aliexpress.com/item/1005003985501966.html
+  question: Can a straight-on view check the two red carrier rows, board proportions
+    and trimmer end?
+  sources:
+  - finding: Live dimension panel arrows indicate 15.2 x 20.5 mm, height with pins
+      about 11.5 mm and loose sink 9 x 9.5 x 5 mm. Older indexed caption differs on
+      width. Top photo and dimension panel use the same artwork. Thumbnail archived
+      in web_aliexpress/20261227_supplementary/A4988-DRV-HS-top.png at 144 by 144.
+    image: https://www.nznelectronics.co.nz/cdn/shop/files/A4988-DRV-HS-top.png?v=1793252885&width=600
+    match: Physical interface only. Red board with two soldered eight-way headers,
+      trimmer between DIR and GND, large capacitor at VMOT, paired R100 positions
+      by motor outputs and matching sixteen rear legends. NZ top shows SA4988. NZ
+      rear has four central vias versus nine on the seller rear. Not an identical
+      circuit revision.
+    status: matched
+    url: https://www.nznelectronics.co.nz/products/a4988-stepper-motor-driver-module-with-heatsink-2a-bipolar-microstepping-stepstick-3d-printer-cnc-compatible-red
+    use: Provisional row reference only, cross-checked at every solder joint on panel
+      6. Do not transfer dimensions, heatsink or silicon.
+  - finding: Lists 2.54 mm and 15.2 x 20.3 mm.
+    match: Red StepStick form, two rows of eight. Exact revision uncertain.
+    status: candidate
+    url: https://pi-electronic.com/products/a4988-stepper-motor-driver-module-red
+    use: Pitch hypothesis only. Not a measurement of this option.
+  - finding: Claims 15 x 20 mm and similar legends.
+    match: Green carrier in photo despite HR4988 title. Two eight-way rows.
+    status: conflict
+    url: https://hobbyrobotics.am/en/products/a4988-stepper-motor-driver/
+    use: Exclude geometry and ratings.
+  - finding: 0.1 inch pitch on original carrier.
+    match: Green PCB with loose header rather than selected red assembly.
+    status: conflict
+    url: https://www.pololu.com/product/1182
+    use: No size or package transfer.
+  - finding: Could not confirm either face.
+    match: Red HR4988 search lead only. No usable page.
+    status: candidate
+    url: https://www.avmarket.eu/moduly-do-maszyn-cnc-drukarek-3d/3785-modul-driver-silnika-krokowego-hr4988-a4988-czerwony-5903772301267.html
+    use: None.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: motor
+taxonomy_5: stepper
+taxonomy_6: driver
+taxonomy_7: a4988
+taxonomy_8: stepstick
+taxonomy_9: red_pcb
+thickness_mm: 1.6
+title: A4988 StepStick stepper driver carrier
+variant: A4988 Red option
+webpage_aliexpress: https://www.aliexpress.com/item/1005003985501966.html

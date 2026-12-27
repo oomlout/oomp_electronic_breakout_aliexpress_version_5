@@ -1,0 +1,808 @@
+bip_39_2_word_array:
+- office
+- print
+bip_39_2_word_no_space: officeprint
+bip_39_2_word_space: office print
+bip_39_2_word_underscore: office_print
+bip_39_3_word_array:
+- office
+- print
+- cigar
+bip_39_3_word_no_space: officeprintcigar
+bip_39_3_word_space: office print cigar
+bip_39_3_word_underscore: office_print_cigar
+bip_39_4_word_array:
+- office
+- print
+- cigar
+- fame
+bip_39_4_word_no_space: officeprintcigarfame
+bip_39_4_word_space: office print cigar fame
+bip_39_4_word_underscore: office_print_cigar_fame
+bip_39_full_array:
+- office
+- print
+- cigar
+- fame
+- agent
+- clerk
+- action
+- upset
+- rice
+- cup
+- someone
+- people
+bip_39_full_no_space: officeprintcigarfameagentclerkactionupsetricecupsomeonepeople
+bip_39_full_space: office print cigar fame agent clerk action upset rice cup someone
+    people
+bip_39_full_underscore: office_print_cigar_fame_agent_clerk_action_upset_rice_cup_someone_people
+breakout_pcb_height: 23.1
+breakout_pcb_width: 23.5
+components:
+-   item: Solder lands
+    marking: VCC OUT GND; DIR SCL SDA GPO
+    quantity: 7
+    status: unmatched
+-   item: Loose seven-pin header strip
+    marking: Pitch assumed 2.54 mm
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    quantity: 1
+    status: candidate
+-   item: Magnetic angle sensor
+    marking: AS5600 per seller
+    quantity: 1
+    status: unmatched
+-   item: Magnet accessory
+    marking: Dimensions and polarity unverified
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    status: unmatched
+coordinate_system: Component face up, VCC OUT GND at left, DIR SCL SDA GPO at right.
+    Contacts from upper left (+Y down); holes from centre (+Y up), mm.
+corner_radius_mm: 0
+description: White magnetic angle sensor board with four corner mounting holes and
+    two signal pad groups.
+directory: parts/electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+electronics:
+    function: Magnetic angle sensor carrier with analog/PWM and I2C contacts.
+    matching_notes: Loose header is an accessory; individual contact locations only,
+        no assumed copper or installed header.
+    placement_assumption: Component face up, three-contact row left, four-contact
+        row right.
+    unknowns: GPO function, supply range, magnetic alignment, copper geometry and
+        fitted components require verification.
+geometry_evidence:
+    estimate: Straight-on seller image shows right contact centres y421,467,512,557
+        px, span 136 px over three intervals. Assuming 2.54 mm pitch gives 17.85 px/mm.
+        Image outline approximately x112..531 and y298..710 px gives 23.5 x 23.1 mm;
+        four bore centres about (176,359), (465,359), (176,648), (465,648), corresponding
+        to x3.6/19.8 and y3.4/19.6 mm. Left row x201 y454,500,547; right x441 y421,467,512,557;
+        rounded positions listed.
+    limits: Pitch, outline and bore diameter 3.6 mm are image-derived estimates, not
+        measured. Rounded corners approximated square; 1.6 mm thickness assumed. Contact
+        marker diameter 1.2 mm is illustrative, not a drill or copper specification.
+hole_diameter_mm: 3.6
+id: electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+identity_evidence: Seller title identifies AS5600 12-bit magnetic encoder; selected
+    images show white square board with centrally mounted sensor and four corner holes.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 5.0
+        - 8.75
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 5.0
+        - 11.29
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - OUT
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 5.0
+        - 13.83
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - GND
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 18.45
+        - 6.9
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - DIR
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 18.45
+        - 9.44
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - SCL
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 18.45
+        - 11.98
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - SDA
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 18.45
+        - 14.52
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - GPO
+        size_mm:
+        - 1.2
+        - 1.2
+    kind: mixed
+    land_location_note: Seven drawing-only contact locations; copper extents and drill
+        dimensions are unverified, header is loose.
+    mask: White
+    model_note: Seven thin markers show locations, not copper or drills. Sensor body
+        approximate; magnet and passives omitted.
+    mounting_note: Four mounting holes estimated from photo; verify their location
+        relative to sensor centre.
+    numbering: Each displayed contact is independent; physical pad numbering unverified.
+    orientation: Component face up; VCC OUT GND left, DIR SCL SDA GPO right, top to
+        bottom.
+    pin_descriptions:
+        DIR: Direction select; seller describes ground or VCC selection.
+        GND: Power return.
+        GPO: Board label GPO; function and direction unverified.
+        OUT: Analog or PWM output per seller.
+        SCL: I2C clock.
+        SDA: I2C data.
+        VCC: Power supply; description says 3.3 V, specification field says 5 V.
+    pinout_note: Verify supply, physical positions, sensor alignment, GPO and magnet
+        spacing on sample.
+    placement: Outline and positions estimated by scaling image against assumed 2.54
+        mm pitch.
+    row_order: Left VCC OUT GND; right DIR SCL SDA GPO.
+    survey:
+    -   - Contacts
+        - Seven drawing-only locations
+    -   - Mounting
+        - Four estimated corner bores
+    -   - Outline
+        - Photo estimate; assumed pitch
+    -   - Supply
+        - 3.3 V / 5 V claims conflict
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller title states 3.3 V while specification field says 5 V; confirm board
+        supply and logic limits.
+    item: '1005009599844485'
+    observations:
+    - Image labels VCC, OUT and GND on one side and DIR, SCL, SDA and GPO on the other.
+    - The sensor lies near the board centre; the centre-to-hole geometry is not dimensioned.
+    selected_variant: 1PCS
+    source: Exact AliExpress listing in visible in-app browser, selected option and
+        front and back images.
+    store: SAILBOT Choice Store
+md5: 999558a3a9304e54c0a779b926b73c51
+md5_10: 999558a3a9
+md5_10_upper: 999558A3A9
+md5_5: '99955'
+md5_5_upper: '99955'
+md5_6: '999558'
+md5_6_alpha: 5zqe0l
+md5_6_alpha_legacy: 5zqe0
+md5_6_alpha_upper: 5ZQE0L
+md5_6_upper: '999558'
+mounting_holes:
+-   - -8.05
+    - 8.13
+-   - 8.15
+    - 8.13
+-   - -8.05
+    - -8.07
+-   - 8.15
+    - -8.07
+name: Electronic Breakout Sensor Rotary Position Magnetic Encoder As5600 White Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Sensor Rotary Position Magnetic Encoder As5600
+    White Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Rotary Position Magnetic Encoder As5600 White
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Rotary Position Magnetic Encoder As5600 White
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Rotary Position Magnetic Encoder As5600 White
+    Pcb Aliexpress
+name_space: electronic breakout sensor rotary position magnetic encoder as5600 white
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ROTARY POSITION MAGNETIC ENCODER AS5600 WHITE
+    PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: office print cigar fame
+            bip_39_4_word_underscore: office_print_cigar_fame
+            breakout_pcb_height: 23.1
+            breakout_pcb_width: 23.5
+            components:
+            -   item: Solder lands
+                marking: VCC OUT GND; DIR SCL SDA GPO
+                quantity: 7
+                status: unmatched
+            -   item: Loose seven-pin header strip
+                marking: Pitch assumed 2.54 mm
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                quantity: 1
+                status: candidate
+            -   item: Magnetic angle sensor
+                marking: AS5600 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Magnet accessory
+                marking: Dimensions and polarity unverified
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                status: unmatched
+            coordinate_system: Component face up, VCC OUT GND at left, DIR SCL SDA
+                GPO at right. Contacts from upper left (+Y down); holes from centre
+                (+Y up), mm.
+            corner_radius_mm: 0
+            description: White magnetic angle sensor board with four corner mounting
+                holes and two signal pad groups.
+            directory: parts\electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+            electronics:
+                function: Magnetic angle sensor carrier with analog/PWM and I2C contacts.
+                matching_notes: Loose header is an accessory; individual contact locations
+                    only, no assumed copper or installed header.
+                placement_assumption: Component face up, three-contact row left, four-contact
+                    row right.
+                unknowns: GPO function, supply range, magnetic alignment, copper geometry
+                    and fitted components require verification.
+            geometry_evidence:
+                estimate: Straight-on seller image shows right contact centres y421,467,512,557
+                    px, span 136 px over three intervals. Assuming 2.54 mm pitch gives
+                    17.85 px/mm. Image outline approximately x112..531 and y298..710
+                    px gives 23.5 x 23.1 mm; four bore centres about (176,359), (465,359),
+                    (176,648), (465,648), corresponding to x3.6/19.8 and y3.4/19.6
+                    mm. Left row x201 y454,500,547; right x441 y421,467,512,557; rounded
+                    positions listed.
+                limits: Pitch, outline and bore diameter 3.6 mm are image-derived
+                    estimates, not measured. Rounded corners approximated square;
+                    1.6 mm thickness assumed. Contact marker diameter 1.2 mm is illustrative,
+                    not a drill or copper specification.
+            hole_diameter_mm: 3.6
+            identity_evidence: Seller title identifies AS5600 12-bit magnetic encoder;
+                selected images show white square board with centrally mounted sensor
+                and four corner holes.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 5.0
+                    - 8.75
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 5.0
+                    - 11.29
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - OUT
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 5.0
+                    - 13.83
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 18.45
+                    - 6.9
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - DIR
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 18.45
+                    - 9.44
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - SCL
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 18.45
+                    - 11.98
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - SDA
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 18.45
+                    - 14.52
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - GPO
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                kind: mixed
+                land_location_note: Seven drawing-only contact locations; copper extents
+                    and drill dimensions are unverified, header is loose.
+                mask: White
+                model_note: Seven thin markers show locations, not copper or drills.
+                    Sensor body approximate; magnet and passives omitted.
+                mounting_note: Four mounting holes estimated from photo; verify their
+                    location relative to sensor centre.
+                numbering: Each displayed contact is independent; physical pad numbering
+                    unverified.
+                orientation: Component face up; VCC OUT GND left, DIR SCL SDA GPO
+                    right, top to bottom.
+                pin_descriptions:
+                    DIR: Direction select; seller describes ground or VCC selection.
+                    GND: Power return.
+                    GPO: Board label GPO; function and direction unverified.
+                    OUT: Analog or PWM output per seller.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    VCC: Power supply; description says 3.3 V, specification field
+                        says 5 V.
+                pinout_note: Verify supply, physical positions, sensor alignment,
+                    GPO and magnet spacing on sample.
+                placement: Outline and positions estimated by scaling image against
+                    assumed 2.54 mm pitch.
+                row_order: Left VCC OUT GND; right DIR SCL SDA GPO.
+                survey:
+                -   - Contacts
+                    - Seven drawing-only locations
+                -   - Mounting
+                    - Four estimated corner bores
+                -   - Outline
+                    - Photo estimate; assumed pitch
+                -   - Supply
+                    - 3.3 V / 5 V claims conflict
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller title states 3.3 V while specification field says 5 V; confirm
+                    board supply and logic limits.
+                item: '1005009599844485'
+                observations:
+                - Image labels VCC, OUT and GND on one side and DIR, SCL, SDA and
+                    GPO on the other.
+                - The sensor lies near the board centre; the centre-to-hole geometry
+                    is not dimensioned.
+                selected_variant: 1PCS
+                source: Exact AliExpress listing in visible in-app browser, selected
+                    option and front and back images.
+                store: SAILBOT Choice Store
+            md5: 999558a3a9304e54c0a779b926b73c51
+            md5_6_alpha: 5zqe0l
+            md5_6_alpha_legacy: 5zqe0
+            md5_6_alpha_upper: 5ZQE0L
+            mounting_holes:
+            -   - -8.05
+                - 8.13
+            -   - 8.15
+                - 8.13
+            -   - -8.05
+                - -8.07
+            -   - 8.15
+                - -8.07
+            name: electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Rotary Position Magnetic Encoder
+                As5600 White Pcb Aliexpress
+            name_space: electronic breakout sensor rotary position magnetic encoder
+                as5600 white pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ROTARY POSITION MAGNETIC ENCODER
+                AS5600 WHITE PCB ALIEXPRESS
+            open_questions:
+            - Measure sensor centre relative to all mounting holes, board outline,
+                header pitch and magnet spacing; verify fitted device and safe supply
+                voltage.
+            - Verify seller's 3.3 V and 5 V conflict, GPO function, hole centres relative
+                to sensor, board outline and magnet stand-off.
+            part_number_aliexpress: '1005009599844485'
+            shortlist_rank: 58
+            sources:
+                listing: https://www.aliexpress.com/item/1005009599844485.html
+            study_geometry:
+                basis: Estimated central sensor clearance box; seven contact relief
+                    markers are illustrative, not copper. Magnet, passives and loose
+                    header omitted.
+                boxes:
+                -   - Sensor
+                    - charcoal
+                    - 11.75
+                    - 11.55
+                    - 0
+                    - 4
+                    - 4
+                    - 1.5
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Straight-on gallery and expanded description picture show four corner
+                    holes, central sensor, loose header and small magnet. Left row
+                    reads VCC OUT GND; right row DIR SCL SDA GPO top to bottom.
+                - Seller describes 3.3 V VCC, OUT as PWM/analog, DIR as direction
+                    selection, SCL and SDA as I2C; listing specification field says
+                    5 V.
+                - Board size and hole locations are derived solely from photo assuming
+                    2.54 mm contact pitch.
+                option: 1PCS white board
+                uncertainty: Measure board and all hole centres relative to sensor,
+                    contact and drill geometry, actual IC marking, magnet spacing,
+                    and resolve operating voltage.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: rotary_position
+            taxonomy_5: magnetic_encoder
+            taxonomy_6: as5600
+            taxonomy_7: white_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: AS5600 magnetic angle encoder breakout
+            url_chat: ''
+            variant: 1PCS option, white PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009599844485.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress
+open_questions:
+- Measure sensor centre relative to all mounting holes, board outline, header pitch
+    and magnet spacing; verify fitted device and safe supply voltage.
+- Verify seller's 3.3 V and 5 V conflict, GPO function, hole centres relative to sensor,
+    board outline and magnet stand-off.
+part_number_aliexpress: '1005009599844485'
+shortlist_rank: 58
+sources:
+    listing: https://www.aliexpress.com/item/1005009599844485.html
+study_geometry:
+    basis: Estimated central sensor clearance box; seven contact relief markers are
+        illustrative, not copper. Magnet, passives and loose header omitted.
+    boxes:
+    -   - Sensor
+        - charcoal
+        - 11.75
+        - 11.55
+        - 0
+        - 4
+        - 4
+        - 1.5
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Straight-on gallery and expanded description picture show four corner holes,
+        central sensor, loose header and small magnet. Left row reads VCC OUT GND;
+        right row DIR SCL SDA GPO top to bottom.
+    - Seller describes 3.3 V VCC, OUT as PWM/analog, DIR as direction selection, SCL
+        and SDA as I2C; listing specification field says 5 V.
+    - Board size and hole locations are derived solely from photo assuming 2.54 mm
+        contact pitch.
+    option: 1PCS white board
+    uncertainty: Measure board and all hole centres relative to sensor, contact and
+        drill geometry, actual IC marking, magnet spacing, and resolve operating voltage.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: rotary_position
+taxonomy_4_capital: Rotary Position
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: ro
+taxonomy_4_length_3: rot
+taxonomy_4_length_4: rota
+taxonomy_4_length_5: rotar
+taxonomy_4_upper: ROTARY_POSITION
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RO
+taxonomy_4_upper_length_3: ROT
+taxonomy_4_upper_length_4: ROTA
+taxonomy_4_upper_length_5: ROTAR
+taxonomy_5: magnetic_encoder
+taxonomy_5_capital: Magnetic Encoder
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: ma
+taxonomy_5_length_3: mag
+taxonomy_5_length_4: magn
+taxonomy_5_length_5: magne
+taxonomy_5_upper: MAGNETIC_ENCODER
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MA
+taxonomy_5_upper_length_3: MAG
+taxonomy_5_upper_length_4: MAGN
+taxonomy_5_upper_length_5: MAGNE
+taxonomy_6: as5600
+taxonomy_6_capital: As5600
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: as
+taxonomy_6_length_3: as5
+taxonomy_6_length_4: as56
+taxonomy_6_length_5: as560
+taxonomy_6_upper: AS5600
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AS
+taxonomy_6_upper_length_3: AS5
+taxonomy_6_upper_length_4: AS56
+taxonomy_6_upper_length_5: AS560
+taxonomy_7: white_pcb
+taxonomy_7_capital: White Pcb
+taxonomy_7_first_letter: w
+taxonomy_7_first_letter_upper: W
+taxonomy_7_length_1: w
+taxonomy_7_length_2: wh
+taxonomy_7_length_3: whi
+taxonomy_7_length_4: whit
+taxonomy_7_length_5: white
+taxonomy_7_upper: WHITE_PCB
+taxonomy_7_upper_length_1: W
+taxonomy_7_upper_length_2: WH
+taxonomy_7_upper_length_3: WHI
+taxonomy_7_upper_length_4: WHIT
+taxonomy_7_upper_length_5: WHITE
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: AS5600 magnetic angle encoder breakout
+url_chat: ''
+variant: 1PCS option, white PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005009599844485.html

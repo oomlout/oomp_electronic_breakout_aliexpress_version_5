@@ -1,0 +1,1217 @@
+bip_39_2_word_array:
+- merit
+- buddy
+bip_39_2_word_no_space: meritbuddy
+bip_39_2_word_space: merit buddy
+bip_39_2_word_underscore: merit_buddy
+bip_39_3_word_array:
+- merit
+- buddy
+- upper
+bip_39_3_word_no_space: meritbuddyupper
+bip_39_3_word_space: merit buddy upper
+bip_39_3_word_underscore: merit_buddy_upper
+bip_39_4_word_array:
+- merit
+- buddy
+- upper
+- office
+bip_39_4_word_no_space: meritbuddyupperoffice
+bip_39_4_word_space: merit buddy upper office
+bip_39_4_word_underscore: merit_buddy_upper_office
+bip_39_full_array:
+- merit
+- buddy
+- upper
+- office
+- link
+- spy
+- copper
+- hammer
+- lobster
+- tobacco
+- volcano
+- enemy
+bip_39_full_no_space: meritbuddyupperofficelinkspycopperhammerlobstertobaccovolcanoenemy
+bip_39_full_space: merit buddy upper office link spy copper hammer lobster tobacco
+    volcano enemy
+bip_39_full_underscore: merit_buddy_upper_office_link_spy_copper_hammer_lobster_tobacco_volcano_enemy
+breakout_outline:
+    outer:
+    -   - 2
+        - 0
+    -   - 18
+        - 0
+    -   to:
+        - 20
+        - 2
+        via:
+        - 19.414
+        - 0.586
+    -   - 20
+        - 14.05
+    -   to:
+        - 15.3
+        - 14.05
+        via:
+        - 17.65
+        - 16.4
+    -   to:
+        - 14
+        - 14.05
+        via:
+        - 14.65
+        - 13.4
+    -   - 14
+        - 15.2
+    -   to:
+        - 13
+        - 16.2
+        via:
+        - 13.707
+        - 15.907
+    -   - 7
+        - 16.2
+    -   to:
+        - 6
+        - 15.2
+        via:
+        - 6.293
+        - 15.907
+    -   - 6
+        - 14.05
+    -   to:
+        - 4.7
+        - 14.05
+        via:
+        - 5.35
+        - 13.4
+    -   to:
+        - 0
+        - 14.05
+        via:
+        - 2.35
+        - 16.4
+    -   - 0
+        - 2
+    -   to:
+        - 2
+        - 0
+        via:
+        - 0.586
+        - 0.586
+breakout_pcb_height: 16.4
+breakout_pcb_width: 20
+components:
+-   item: Solder lands
+    marking: Four host and two power locations
+    quantity: 6
+    status: unmatched
+-   item: Side sockets
+    marking: White four-way, outward openings
+    quantity: 2
+    status: unmatched
+-   item: Loose pin header
+    marking: Four-way
+    quantity: 1
+    status: unmatched
+-   item: Monitor IC
+    marking: A219 marking, INA219 on rear
+    quantity: 1
+    status: unmatched
+-   item: Shunt
+    marking: R100
+    quantity: 1
+    status: unmatched
+-   item: Configuration and passives
+    marking: A0 A1 and pullup markings
+    status: unmatched
+coordinate_system: Component face, four host positions above R100, ears below. Origin
+    upper left, mm, X right, Y down. Bore offsets from centre, Y up.
+corner_radius_mm: 0
+description: Red INA219 I2C power monitor with two side connectors and unpopulated
+    two-pin terminal position.
+directory: parts/electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+electronics:
+    function: INA219 current and voltage monitor breakout per seller.
+    matching_notes: OOMP four-way 2.54 mm through header has unsupported copper and
+        is loose. JST SH SM04B-SRSS-TB candidate has 1 mm pads, symbol and model,
+        but neither shell nor anchoring pattern verified. Keep solder tails only.
+    placement_assumption: Component face, four host positions above R100, ears below.
+    unknowns: Check outline, bore diameter and web, socket retention pads, plug keying,
+        power polarity, A0/A1 state, pullups and shunt rating on specimen.
+geometry_evidence:
+    estimate: Gallery 6 X 0.087 and Y 0.086 mm per pixel. About 0.3 to 0.4 mm reading
+        uncertainty excluding distortion. Front top corners about 2 mm radius. Lower
+        ear radii about 2.35 mm from 54 px. White bore openings about 33 px. Notches
+        about 14 px wide with tops at Y348. Centre tongue spans X261 to 353 and ends
+        at Y380. Front host pitch about 2.55 mm, terminal span 2.6 mm, tail gaps 0.95
+        to 1.04 mm.
+    initial: Seller dimension image gives 20 by 16 mm; description gives 20 by 16.4
+        mm. Verify physical board before modelling.
+    limits: Check outline, bore diameter and web, socket retention pads, plug keying,
+        power polarity, A0/A1 state, pullups and shunt rating on specimen. Material,
+        stack and tolerances unknown.
+    profile: Illustrative symmetric circular fits through photographed tangencies.
+        Ear radii 2.35 mm, notch return radius 0.65 mm and tongue fillets about 1
+        mm. Estimated 0.9 mm radial bore web. Verify before drilling.
+hole_diameter_mm: 2.9
+id: electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+identity_evidence: Seller title identifies INA219; image shows red PCB, central R100
+    shunt, dual side sockets and two terminal holes. Description spells chip INA19,
+    likely a typo, but chip marking is not independently legible.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Solder lands
+        label_edge: top
+        location_basis: Exposed host holes, rear silk and loose header.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 6.17
+        - 1.15
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.55
+        ref: J1
+        signals:
+        - J1_1
+        - J1_2
+        - J1_3
+        - J1_4
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Solder lands
+        label_edge: bottom
+        location_basis: Two exposed holes below shunt, terminal excluded.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 8.7
+        - 13.35
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.6
+        ref: J2
+        signals:
+        - J2_1
+        - J2_2
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Side sockets
+        location_basis: Four PCB tails visible in gallery 1 and 6. Mating order unknown.
+        location_only: true
+        marker_mm: 0.48
+        pad1_mm:
+        - 4.96
+        - 4.75
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1.01
+        ref: J3
+        signals:
+        - J3_1
+        - J3_2
+        - J3_3
+        - J3_4
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Side sockets
+        location_basis: Four PCB tails visible in gallery 1 and 6. Mating order unknown.
+        location_only: true
+        marker_mm: 0.48
+        pad1_mm:
+        - 15.04
+        - 4.75
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1.01
+        ref: J4
+        signals:
+        - J4_1
+        - J4_2
+        - J4_3
+        - J4_4
+    kind: mixed
+    mask: Red
+    model_note: 14 drawing-only positions. Copper, drills, fitted bodies and internal
+        contacts omitted.
+    mounting_note: Two estimated 2.9 mm bores. Check both ears and notches.
+    numbering: Horizontal rows left to right, vertical rows top to bottom.
+    orientation: Component face, four host positions above R100, ears below.
+    pin_descriptions:
+        J1_1: Supply marking. Verify voltage.
+        J1_2: Ground marking. Check continuity.
+        J1_3: I2C clock marking.
+        J1_4: I2C data marking.
+        J2_1: Power contact. Polarity unknown.
+        J2_2: Power contact. Polarity unknown.
+        J3_1: Left socket tail 1. Function unknown.
+        J3_2: Left socket tail 2. Function unknown.
+        J3_3: Left socket tail 3. Function unknown.
+        J3_4: Left socket tail 4. Function unknown.
+        J4_1: Right socket tail 1. Function unknown.
+        J4_2: Right socket tail 2. Function unknown.
+        J4_3: Right socket tail 3. Function unknown.
+        J4_4: Right socket tail 4. Function unknown.
+    pin_names:
+        J1_1: VCC
+        J1_2: GND
+        J1_3: SCL
+        J1_4: SDA
+        J2_1: P1
+        J2_2: P2
+        J3_1: L1
+        J3_2: L2
+        J3_3: L3
+        J3_4: L4
+        J4_1: R1
+        J4_2: R2
+        J4_3: R3
+        J4_4: R4
+    pinout_note: J2 polarity unknown. J3 and J4 show tails only. Verify plug order.
+    placement: Gallery 6 X 0.087 and Y 0.086 mm per pixel. About 0.3 to 0.4 mm reading
+        uncertainty excluding distortion. Front top corners about 2 mm radius. Lower
+        ear radii about 2.35 mm from 54 px. White bore openings about 33 px. Notches
+        about 14 px wide with tops at Y348. Centre tongue spans X261 to 353 and ends
+        at Y380. Front host pitch about 2.55 mm, terminal span 2.6 mm, tail gaps 0.95
+        to 1.04 mm.
+    row_order: J2 polarity unknown. J3 and J4 show tails only. Verify plug order.
+    survey:
+    -   - Host
+        - VCC GND SCL SDA on rear
+    -   - Power
+        - Two contacts, polarity unknown
+    -   - Sockets
+        - Four tails each, bodies omitted
+    -   - Outline
+        - Check ears and 16.4 mm height
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Height is 16 mm in image versus 16.4 mm in description; description says INA19
+        while title says INA219.
+    item: '1005007039602344'
+    observations:
+    - Image places the R100 shunt centrally between the side connectors and above
+        the two terminal holes.
+    - Seller says terminal block is not included and specifies a 0.1 ohm shunt.
+    selected_variant: Sole pictured red board
+    source: Exact AliExpress listing in visible in-app browser, image gallery and
+        expanded seller description.
+    store: HZWDONE Store
+md5: 8b83afbc4cc821a68bfb44833c67d6a4
+md5_10: 8b83afbc4c
+md5_10_upper: 8B83AFBC4C
+md5_5: 8b83a
+md5_5_upper: 8B83A
+md5_6: 8b83af
+md5_6_alpha: 5fyy7s
+md5_6_alpha_legacy: 5fyy7
+md5_6_alpha_upper: 5FYY7S
+md5_6_upper: 8B83AF
+mounting_holes:
+-   - -7.65
+    - -5.85
+-   - 7.65
+    - -5.85
+name: Electronic Breakout Sensor Power Monitor Current Voltage Ina219 Dual Side Connector
+    Red Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Power Monitor Current Voltage Ina219 Dual
+    Side Connector Red Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Power Monitor Current Voltage Ina219 Dual
+    Side Connector Red Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Power Monitor Current Voltage Ina219 Dual
+    Side Connector Red Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Power Monitor Current Voltage Ina219 Dual
+    Side Connector Red Pcb Aliexpress
+name_space: electronic breakout sensor power monitor current voltage ina219 dual side
+    connector red pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR POWER MONITOR CURRENT VOLTAGE INA219 DUAL SIDE
+    CONNECTOR RED PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: merit buddy upper office
+            bip_39_4_word_underscore: merit_buddy_upper_office
+            breakout_outline:
+                outer:
+                -   - 2
+                    - 0
+                -   - 18
+                    - 0
+                -   to:
+                    - 20
+                    - 2
+                    via:
+                    - 19.414
+                    - 0.586
+                -   - 20
+                    - 14.05
+                -   to:
+                    - 15.3
+                    - 14.05
+                    via:
+                    - 17.65
+                    - 16.4
+                -   to:
+                    - 14
+                    - 14.05
+                    via:
+                    - 14.65
+                    - 13.4
+                -   - 14
+                    - 15.2
+                -   to:
+                    - 13
+                    - 16.2
+                    via:
+                    - 13.707
+                    - 15.907
+                -   - 7
+                    - 16.2
+                -   to:
+                    - 6
+                    - 15.2
+                    via:
+                    - 6.293
+                    - 15.907
+                -   - 6
+                    - 14.05
+                -   to:
+                    - 4.7
+                    - 14.05
+                    via:
+                    - 5.35
+                    - 13.4
+                -   to:
+                    - 0
+                    - 14.05
+                    via:
+                    - 2.35
+                    - 16.4
+                -   - 0
+                    - 2
+                -   to:
+                    - 2
+                    - 0
+                    via:
+                    - 0.586
+                    - 0.586
+            breakout_pcb_height: 16.4
+            breakout_pcb_width: 20
+            components:
+            -   item: Solder lands
+                marking: Four host and two power locations
+                quantity: 6
+                status: unmatched
+            -   item: Side sockets
+                marking: White four-way, outward openings
+                quantity: 2
+                status: unmatched
+            -   item: Loose pin header
+                marking: Four-way
+                quantity: 1
+                status: unmatched
+            -   item: Monitor IC
+                marking: A219 marking, INA219 on rear
+                quantity: 1
+                status: unmatched
+            -   item: Shunt
+                marking: R100
+                quantity: 1
+                status: unmatched
+            -   item: Configuration and passives
+                marking: A0 A1 and pullup markings
+                status: unmatched
+            coordinate_system: Component face, four host positions above R100, ears
+                below. Origin upper left, mm, X right, Y down. Bore offsets from centre,
+                Y up.
+            corner_radius_mm: 0
+            description: Red INA219 I2C power monitor with two side connectors and
+                unpopulated two-pin terminal position.
+            directory: parts\electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+            electronics:
+                function: INA219 current and voltage monitor breakout per seller.
+                matching_notes: OOMP four-way 2.54 mm through header has unsupported
+                    copper and is loose. JST SH SM04B-SRSS-TB candidate has 1 mm pads,
+                    symbol and model, but neither shell nor anchoring pattern verified.
+                    Keep solder tails only.
+                placement_assumption: Component face, four host positions above R100,
+                    ears below.
+                unknowns: Check outline, bore diameter and web, socket retention pads,
+                    plug keying, power polarity, A0/A1 state, pullups and shunt rating
+                    on specimen.
+            geometry_evidence:
+                estimate: Gallery 6 X 0.087 and Y 0.086 mm per pixel. About 0.3 to
+                    0.4 mm reading uncertainty excluding distortion. Front top corners
+                    about 2 mm radius. Lower ear radii about 2.35 mm from 54 px. White
+                    bore openings about 33 px. Notches about 14 px wide with tops
+                    at Y348. Centre tongue spans X261 to 353 and ends at Y380. Front
+                    host pitch about 2.55 mm, terminal span 2.6 mm, tail gaps 0.95
+                    to 1.04 mm.
+                initial: Seller dimension image gives 20 by 16 mm; description gives
+                    20 by 16.4 mm. Verify physical board before modelling.
+                limits: Check outline, bore diameter and web, socket retention pads,
+                    plug keying, power polarity, A0/A1 state, pullups and shunt rating
+                    on specimen. Material, stack and tolerances unknown.
+                profile: Illustrative symmetric circular fits through photographed
+                    tangencies. Ear radii 2.35 mm, notch return radius 0.65 mm and
+                    tongue fillets about 1 mm. Estimated 0.9 mm radial bore web. Verify
+                    before drilling.
+            hole_diameter_mm: 2.9
+            identity_evidence: Seller title identifies INA219; image shows red PCB,
+                central R100 shunt, dual side sockets and two terminal holes. Description
+                spells chip INA19, likely a typo, but chip marking is not independently
+                legible.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Solder lands
+                    label_edge: top
+                    location_basis: Exposed host holes, rear silk and loose header.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 6.17
+                    - 1.15
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.55
+                    ref: J1
+                    signals:
+                    - J1_1
+                    - J1_2
+                    - J1_3
+                    - J1_4
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Solder lands
+                    label_edge: bottom
+                    location_basis: Two exposed holes below shunt, terminal excluded.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 8.7
+                    - 13.35
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.6
+                    ref: J2
+                    signals:
+                    - J2_1
+                    - J2_2
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Side sockets
+                    location_basis: Four PCB tails visible in gallery 1 and 6. Mating
+                        order unknown.
+                    location_only: true
+                    marker_mm: 0.48
+                    pad1_mm:
+                    - 4.96
+                    - 4.75
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1.01
+                    ref: J3
+                    signals:
+                    - J3_1
+                    - J3_2
+                    - J3_3
+                    - J3_4
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Side sockets
+                    location_basis: Four PCB tails visible in gallery 1 and 6. Mating
+                        order unknown.
+                    location_only: true
+                    marker_mm: 0.48
+                    pad1_mm:
+                    - 15.04
+                    - 4.75
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1.01
+                    ref: J4
+                    signals:
+                    - J4_1
+                    - J4_2
+                    - J4_3
+                    - J4_4
+                kind: mixed
+                mask: Red
+                model_note: 14 drawing-only positions. Copper, drills, fitted bodies
+                    and internal contacts omitted.
+                mounting_note: Two estimated 2.9 mm bores. Check both ears and notches.
+                numbering: Horizontal rows left to right, vertical rows top to bottom.
+                orientation: Component face, four host positions above R100, ears
+                    below.
+                pin_descriptions:
+                    J1_1: Supply marking. Verify voltage.
+                    J1_2: Ground marking. Check continuity.
+                    J1_3: I2C clock marking.
+                    J1_4: I2C data marking.
+                    J2_1: Power contact. Polarity unknown.
+                    J2_2: Power contact. Polarity unknown.
+                    J3_1: Left socket tail 1. Function unknown.
+                    J3_2: Left socket tail 2. Function unknown.
+                    J3_3: Left socket tail 3. Function unknown.
+                    J3_4: Left socket tail 4. Function unknown.
+                    J4_1: Right socket tail 1. Function unknown.
+                    J4_2: Right socket tail 2. Function unknown.
+                    J4_3: Right socket tail 3. Function unknown.
+                    J4_4: Right socket tail 4. Function unknown.
+                pin_names:
+                    J1_1: VCC
+                    J1_2: GND
+                    J1_3: SCL
+                    J1_4: SDA
+                    J2_1: P1
+                    J2_2: P2
+                    J3_1: L1
+                    J3_2: L2
+                    J3_3: L3
+                    J3_4: L4
+                    J4_1: R1
+                    J4_2: R2
+                    J4_3: R3
+                    J4_4: R4
+                pinout_note: J2 polarity unknown. J3 and J4 show tails only. Verify
+                    plug order.
+                placement: Gallery 6 X 0.087 and Y 0.086 mm per pixel. About 0.3 to
+                    0.4 mm reading uncertainty excluding distortion. Front top corners
+                    about 2 mm radius. Lower ear radii about 2.35 mm from 54 px. White
+                    bore openings about 33 px. Notches about 14 px wide with tops
+                    at Y348. Centre tongue spans X261 to 353 and ends at Y380. Front
+                    host pitch about 2.55 mm, terminal span 2.6 mm, tail gaps 0.95
+                    to 1.04 mm.
+                row_order: J2 polarity unknown. J3 and J4 show tails only. Verify
+                    plug order.
+                survey:
+                -   - Host
+                    - VCC GND SCL SDA on rear
+                -   - Power
+                    - Two contacts, polarity unknown
+                -   - Sockets
+                    - Four tails each, bodies omitted
+                -   - Outline
+                    - Check ears and 16.4 mm height
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Height is 16 mm in image versus 16.4 mm in description; description
+                    says INA19 while title says INA219.
+                item: '1005007039602344'
+                observations:
+                - Image places the R100 shunt centrally between the side connectors
+                    and above the two terminal holes.
+                - Seller says terminal block is not included and specifies a 0.1 ohm
+                    shunt.
+                selected_variant: Sole pictured red board
+                source: Exact AliExpress listing in visible in-app browser, image
+                    gallery and expanded seller description.
+                store: HZWDONE Store
+            md5: 8b83afbc4cc821a68bfb44833c67d6a4
+            md5_6_alpha: 5fyy7s
+            md5_6_alpha_legacy: 5fyy7
+            md5_6_alpha_upper: 5FYY7S
+            mounting_holes:
+            -   - -7.65
+                - -5.85
+            -   - 7.65
+                - -5.85
+            name: electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Power Monitor Current Voltage
+                Ina219 Dual Side Connector Red Pcb Aliexpress
+            name_space: electronic breakout sensor power monitor current voltage ina219
+                dual side connector red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR POWER MONITOR CURRENT VOLTAGE INA219
+                DUAL SIDE CONNECTOR RED PCB ALIEXPRESS
+            open_questions:
+            - Verify chip marking, terminal orientation, connector families and pitches,
+                shunt, dimensions and ratings on a sample.
+            - Check outline, bore diameter and web, socket retention pads, plug keying,
+                power polarity, A0/A1 state, pullups and shunt rating on specimen.
+            part_number_aliexpress: '1005007039602344'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 192
+                    - 192
+                    - 422
+                    - 382
+                    error_px: 1.5
+                    face: front
+                    image: Gallery 6 front, 514 x 497 viewport
+                    option: Sole pictured red board
+                    points_px:
+                        H1:
+                        - 219
+                        - 355
+                        H2:
+                        - 395
+                        - 355
+                        J1.1:
+                        - 263
+                        - 205
+                        J1.2:
+                        - 292
+                        - 205
+                        J1.3:
+                        - 322
+                        - 205
+                        J1.4:
+                        - 351
+                        - 205
+                        J2.1:
+                        - 292
+                        - 347
+                        J2.2:
+                        - 322
+                        - 347
+                        J3.1:
+                        - 249
+                        - 247
+                        J3.2:
+                        - 249
+                        - 259
+                        J3.3:
+                        - 249
+                        - 270
+                        J3.4:
+                        - 249
+                        - 282
+                        J4.1:
+                        - 365
+                        - 247
+                        J4.2:
+                        - 365
+                        - 259
+                        J4.3:
+                        - 365
+                        - 270
+                        J4.4:
+                        - 365
+                        - 282
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                        J4:
+                            axis: y
+                            points:
+                            - J4.1
+                            - J4.2
+                            - J4.3
+                            - J4.4
+                    size_mm:
+                    - 20
+                    - 16.4
+                    source: 20 mm arrow, 16.4 mm description. Use outer extremities
+                        including ears.
+                    straight_on: true
+                -   bounds_px:
+                    - 92
+                    - 114
+                    - 322
+                    - 305
+                    error_px: 2
+                    face: rear
+                    image: Gallery 5 rear, 514 x 497 viewport rotated 180 degrees
+                    option: Sole pictured red board
+                    points_px:
+                        H1:
+                        - 295
+                        - 277
+                        H2:
+                        - 119
+                        - 277
+                        J1.1:
+                        - 251
+                        - 128
+                        J1.2:
+                        - 222
+                        - 128
+                        J1.3:
+                        - 192
+                        - 128
+                        J1.4:
+                        - 163
+                        - 128
+                        J2.1:
+                        - 222
+                        - 269
+                        J2.2:
+                        - 192
+                        - 269
+                    size_mm:
+                    - 20
+                    - 16.4
+                    source: Seller size 20 x 16.4 mm. Rotate by 180 using (514-x,497-y)
+                        before rear mirror.
+                    straight_on: true
+            previous_study_review:
+                blocker: Measure notched PCB and bore/contact coordinates; identify
+                    each socket and physical pin order, terminal polarity and A0/A1
+                    contact construction; implement/test nonrectangular outline and
+                    socket support before study.
+                checked: '2026-12-23'
+                evidence:
+                - Seller diagram shows 20 x 16 mm outline while description says 20
+                    x 16.4 mm; board has two mounting bores with deep adjacent outline
+                    cut-ins, two four-position side sockets, an R100 shunt, four exposed
+                    host contacts and two exposed power-terminal contacts.
+                - Rear image labels four host positions VCC GND SCL SDA in one viewing
+                    direction; seller says terminal block not included. A0/A1 address
+                    solder positions appear on reverse.
+                - Photo does not establish side-socket family, internal contact order
+                    or continuity; the detailed notch, bore and power contact dimensions
+                    are not provided. Existing study outline generator is rectangular.
+                option: Sole pictured red board
+            shortlist_rank: 40
+            sources:
+                listing: https://www.aliexpress.com/item/1005007039602344.html
+            study_geometry:
+                basis: Marker diameter and 0.04 mm relief are illustrative. Assume
+                    1.6 mm thickness. 14 drawing-only positions. Copper, drills, fitted
+                    bodies and internal contacts omitted.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - HZWDONE Store single board, gallery 1-6, expanded specifications
+                    and description. Front zoom reads A219 and R100. Rear reads INA219
+                    Current Sensor v1.1. Seller text INA19 conflicts with title. Terminal
+                    block explicitly excluded. White sockets fitted, four-way strip
+                    loose.
+                - Gallery 5 with ears up reads VCC GND SCL SDA across lower edge.
+                    Rotate 180 degrees then mirror X once. Rear A0/A1 link pairs and
+                    I2C pullup area are configuration features. No evidence of power
+                    polarity or mating pin order.
+                - Front 6 and rear 5 give 230 px width and 190 or 191 px height. At
+                    20 mm width this gives 16.52 or 16.61 mm. Prefer 16.4 mm description
+                    over 16 mm graphic. Shorter alternative shifts bores about 0.34
+                    mm.
+                option: Sole pictured red board
+                uncertainty: Check outline, bore diameter and web, socket retention
+                    pads, plug keying, power polarity, A0/A1 state, pullups and shunt
+                    rating on specimen.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: power_monitor
+            taxonomy_5: current_voltage
+            taxonomy_6: ina219
+            taxonomy_7: dual_side_connector
+            taxonomy_8: red_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: INA219 current and voltage monitor breakout
+            url_chat: ''
+            variant: Red PCB with dual side connectors and R100 shunt
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007039602344.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress
+open_questions:
+- Verify chip marking, terminal orientation, connector families and pitches, shunt,
+    dimensions and ratings on a sample.
+- Check outline, bore diameter and web, socket retention pads, plug keying, power
+    polarity, A0/A1 state, pullups and shunt rating on specimen.
+part_number_aliexpress: '1005007039602344'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 192
+        - 192
+        - 422
+        - 382
+        error_px: 1.5
+        face: front
+        image: Gallery 6 front, 514 x 497 viewport
+        option: Sole pictured red board
+        points_px:
+            H1:
+            - 219
+            - 355
+            H2:
+            - 395
+            - 355
+            J1.1:
+            - 263
+            - 205
+            J1.2:
+            - 292
+            - 205
+            J1.3:
+            - 322
+            - 205
+            J1.4:
+            - 351
+            - 205
+            J2.1:
+            - 292
+            - 347
+            J2.2:
+            - 322
+            - 347
+            J3.1:
+            - 249
+            - 247
+            J3.2:
+            - 249
+            - 259
+            J3.3:
+            - 249
+            - 270
+            J3.4:
+            - 249
+            - 282
+            J4.1:
+            - 365
+            - 247
+            J4.2:
+            - 365
+            - 259
+            J4.3:
+            - 365
+            - 270
+            J4.4:
+            - 365
+            - 282
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+            J4:
+                axis: y
+                points:
+                - J4.1
+                - J4.2
+                - J4.3
+                - J4.4
+        size_mm:
+        - 20
+        - 16.4
+        source: 20 mm arrow, 16.4 mm description. Use outer extremities including
+            ears.
+        straight_on: true
+    -   bounds_px:
+        - 92
+        - 114
+        - 322
+        - 305
+        error_px: 2
+        face: rear
+        image: Gallery 5 rear, 514 x 497 viewport rotated 180 degrees
+        option: Sole pictured red board
+        points_px:
+            H1:
+            - 295
+            - 277
+            H2:
+            - 119
+            - 277
+            J1.1:
+            - 251
+            - 128
+            J1.2:
+            - 222
+            - 128
+            J1.3:
+            - 192
+            - 128
+            J1.4:
+            - 163
+            - 128
+            J2.1:
+            - 222
+            - 269
+            J2.2:
+            - 192
+            - 269
+        size_mm:
+        - 20
+        - 16.4
+        source: Seller size 20 x 16.4 mm. Rotate by 180 using (514-x,497-y) before
+            rear mirror.
+        straight_on: true
+previous_study_review:
+    blocker: Measure notched PCB and bore/contact coordinates; identify each socket
+        and physical pin order, terminal polarity and A0/A1 contact construction;
+        implement/test nonrectangular outline and socket support before study.
+    checked: '2026-12-23'
+    evidence:
+    - Seller diagram shows 20 x 16 mm outline while description says 20 x 16.4 mm;
+        board has two mounting bores with deep adjacent outline cut-ins, two four-position
+        side sockets, an R100 shunt, four exposed host contacts and two exposed power-terminal
+        contacts.
+    - Rear image labels four host positions VCC GND SCL SDA in one viewing direction;
+        seller says terminal block not included. A0/A1 address solder positions appear
+        on reverse.
+    - Photo does not establish side-socket family, internal contact order or continuity;
+        the detailed notch, bore and power contact dimensions are not provided. Existing
+        study outline generator is rectangular.
+    option: Sole pictured red board
+shortlist_rank: 40
+sources:
+    listing: https://www.aliexpress.com/item/1005007039602344.html
+study_geometry:
+    basis: Marker diameter and 0.04 mm relief are illustrative. Assume 1.6 mm thickness.
+        14 drawing-only positions. Copper, drills, fitted bodies and internal contacts
+        omitted.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - HZWDONE Store single board, gallery 1-6, expanded specifications and description.
+        Front zoom reads A219 and R100. Rear reads INA219 Current Sensor v1.1. Seller
+        text INA19 conflicts with title. Terminal block explicitly excluded. White
+        sockets fitted, four-way strip loose.
+    - Gallery 5 with ears up reads VCC GND SCL SDA across lower edge. Rotate 180 degrees
+        then mirror X once. Rear A0/A1 link pairs and I2C pullup area are configuration
+        features. No evidence of power polarity or mating pin order.
+    - Front 6 and rear 5 give 230 px width and 190 or 191 px height. At 20 mm width
+        this gives 16.52 or 16.61 mm. Prefer 16.4 mm description over 16 mm graphic.
+        Shorter alternative shifts bores about 0.34 mm.
+    option: Sole pictured red board
+    uncertainty: Check outline, bore diameter and web, socket retention pads, plug
+        keying, power polarity, A0/A1 state, pullups and shunt rating on specimen.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: power_monitor
+taxonomy_4_capital: Power Monitor
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: po
+taxonomy_4_length_3: pow
+taxonomy_4_length_4: powe
+taxonomy_4_length_5: power
+taxonomy_4_upper: POWER_MONITOR
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PO
+taxonomy_4_upper_length_3: POW
+taxonomy_4_upper_length_4: POWE
+taxonomy_4_upper_length_5: POWER
+taxonomy_5: current_voltage
+taxonomy_5_capital: Current Voltage
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: cu
+taxonomy_5_length_3: cur
+taxonomy_5_length_4: curr
+taxonomy_5_length_5: curre
+taxonomy_5_upper: CURRENT_VOLTAGE
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CU
+taxonomy_5_upper_length_3: CUR
+taxonomy_5_upper_length_4: CURR
+taxonomy_5_upper_length_5: CURRE
+taxonomy_6: ina219
+taxonomy_6_capital: Ina219
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: in
+taxonomy_6_length_3: ina
+taxonomy_6_length_4: ina2
+taxonomy_6_length_5: ina21
+taxonomy_6_upper: INA219
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: IN
+taxonomy_6_upper_length_3: INA
+taxonomy_6_upper_length_4: INA2
+taxonomy_6_upper_length_5: INA21
+taxonomy_7: dual_side_connector
+taxonomy_7_capital: Dual Side Connector
+taxonomy_7_first_letter: d
+taxonomy_7_first_letter_upper: D
+taxonomy_7_length_1: d
+taxonomy_7_length_2: du
+taxonomy_7_length_3: dua
+taxonomy_7_length_4: dual
+taxonomy_7_length_5: dual_
+taxonomy_7_upper: DUAL_SIDE_CONNECTOR
+taxonomy_7_upper_length_1: D
+taxonomy_7_upper_length_2: DU
+taxonomy_7_upper_length_3: DUA
+taxonomy_7_upper_length_4: DUAL
+taxonomy_7_upper_length_5: DUAL_
+taxonomy_8: red_pcb
+taxonomy_8_capital: Red Pcb
+taxonomy_8_first_letter: r
+taxonomy_8_first_letter_upper: R
+taxonomy_8_length_1: r
+taxonomy_8_length_2: re
+taxonomy_8_length_3: red
+taxonomy_8_length_4: red_
+taxonomy_8_length_5: red_p
+taxonomy_8_upper: RED_PCB
+taxonomy_8_upper_length_1: R
+taxonomy_8_upper_length_2: RE
+taxonomy_8_upper_length_3: RED
+taxonomy_8_upper_length_4: RED_
+taxonomy_8_upper_length_5: RED_P
+taxonomy_9: ''
+thickness_mm: 1.6
+title: INA219 current and voltage monitor breakout
+url_chat: ''
+variant: Red PCB with dual side connectors and R100 shunt
+webpage_aliexpress: https://www.aliexpress.com/item/1005007039602344.html

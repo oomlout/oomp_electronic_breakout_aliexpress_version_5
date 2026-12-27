@@ -1,0 +1,203 @@
+breakout_pcb_height: 60
+breakout_pcb_width: 40
+components:
+- item: Eight-position header footprint
+  marking: SDA square pad
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  quantity: 1
+  status: candidate
+- item: Reader controller
+  marking: unreadable; seller says MFRC522
+  quantity: 1
+  status: unmatched
+- item: Metal resonator
+  marking: OSC silkscreen; value unverified
+  quantity: 1
+  status: unmatched
+- item: Chip passives
+  marking: multiple R and C references; values unverified
+  status: unmatched
+- item: PCB loop antenna
+  marking: RFID-RC522
+  quantity: 1
+  status: unmatched
+coordinate_system: Component face up, connector along top. Mounting hole coordinates
+  from board centre with +Y up; connector and clearance coordinates from upper left
+  with +Y down, in mm.
+corner_radius_mm: 0
+description: Contactless RFID reader module with PCB antenna and SPI host interface.
+  The board is the item of interest within the kit.
+electronics:
+  function: SPI host interface to contactless reader; antenna is on the board.
+  matching_notes: Local 1x08 straight header has eight numbered 2.54 mm through-hole
+    pads and symbol; model and orientation are candidates only, so only pads are represented.
+    No IC, resonator or passive is identified by an exact supported package.
+  placement_assumption: Photo component face with header at top; pad 1 assigned to
+    square SDA pad.
+  unknowns: Actual IC marking, fitted header direction, reverse side, component heights,
+    conductor continuity and mounting dimensions require verification.
+geometry_evidence:
+  estimate: 'Gallery 2 near-normal component face: PCB spans approximately x=95..249
+    and y=165..401 pixels. Applying seller 40/154 and 60/236 mm per pixel separately,
+    estimated hole centres at (107,227), (237,227), (122,373), (223,373) correspond
+    to roughly (3.1,15.8), (36.9,15.8), (7.0,52.9), (33.2,52.9) mm from upper left.
+    Bores about 12 pixels suggest approximately 3 mm; all estimates are low confidence.
+    Header spans roughly 68 pixels between outer pad centres, consistent with assumed
+    7 x 2.54 mm.'
+  limits: Seller gives module size, not a dimensioned bare PCB drawing; thickness
+    1.6 mm and square corners are study assumptions. Photo estimates are not measured,
+    and backside is not shown.
+  note: Seller description claims 40 x 60 mm for standard RC522. Width is assigned
+    parallel to the short header edge and height along the long board edge based on
+    the selected image; verify on the actual PCB.
+hole_diameter_mm: 3.0
+identity_evidence: Selected RC522 option shows a blue rectangular RFID-RC522 board
+  marked HW-126, an eight-position header row and PCB antenna, alongside a card and
+  key fob.
+interface:
+  connectors:
+  - angle: 270
+    direction: -1
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    pad1_mm:
+    - 30
+    - 2.3
+    pads:
+    - 8
+    - 7
+    - 6
+    - 5
+    - 4
+    - 3
+    - 2
+    - 1
+    pads_only: true
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - 3V3
+    - RST
+    - GND
+    - IRQ
+    - MISO
+    - MOSI
+    - SCK
+    - SDA
+  kind: mixed
+  mask: Blue
+  model_note: Photographic estimate of bare board and component envelopes, not a mechanical
+    measurement.
+  numbering: Board positions left to right; square SDA pad is local pad 1 at right.
+  orientation: Component side up; host row at top; antenna below.
+  pin_descriptions:
+    3V3: Supply connection; verify required voltage.
+    GND: Ground return.
+    IRQ: Interrupt output connection.
+    MISO: Peripheral to host serial data.
+    MOSI: Host to peripheral serial data.
+    RST: Reset control connection.
+    SCK: Serial clock connection.
+    SDA: Select or data label on the board; verify SPI function.
+  pin_names:
+    3V3: 3.3V
+  pinout_note: Square pad SDA at right; check actual labels and electrical function.
+  placement: Assume 2.54 mm pitch and estimate square pad centre at [30, 2.3] mm.
+    Header provided loose.
+  row_order: 3.3V RST GND IRQ MISO MOSI SCK SDA, left to right.
+  survey:
+  - - Board
+    - Blue HW-126 reader; loose headers
+  - - Host row
+    - Eight pads; SDA square pad at right
+  - - Mounting
+    - Four apparent bores; positions estimated
+  - - Outline
+    - Seller 40 x 60 mm; verify physically
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005006144976719'
+  observations:
+  - The selected RC522 image shows the blue HW-126 reader board, PCB antenna, header
+    pads, separate card and fob; the listing also offers a distinct MINI RC522.
+  - The seller description identifies SPI host communication and 13.56 MHz operation
+    for the standard reader, and claims dimensions 40 x 60 mm.
+  - The blue standard reader image has mounting holes near the middle of the long
+    sides; exact centres and all visible circular features need confirmation.
+  selected_variant: 'Color: RC522'
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and seller description.
+  store: AITEXM ROBOT Choice Store
+mounting_holes:
+- - -16.9
+  - 14.2
+- - 16.9
+  - 14.2
+- - -13.0
+  - -22.9
+- - 13.2
+  - -22.9
+open_questions:
+- Measure the antenna board outline, mounting-hole centres and header position and
+  check actual pin labels and orientation.
+- Verify the fitted controller and electrical interface on the supplied revision.
+part_number_aliexpress: '1005006144976719'
+shortlist_rank: 7
+sources:
+  listing: https://www.aliexpress.com/item/1005006144976719.html
+study_geometry:
+  basis: Component face envelopes estimated from gallery 2 proportions. Heights are
+    provisional; no supplied component model is claimed.
+  boxes:
+  - - Controller
+    - charcoal
+    - 20
+    - 10
+    - 0
+    - 6
+    - 6
+    - 1.2
+  - - Resonator
+    - silver
+    - 37
+    - 8
+    - 0
+    - 3
+    - 9
+    - 3
+study_review:
+  checked: '2026-12-22'
+  evidence:
+  - Gallery 1 and 5 show the separate black MINI variant, excluded. Gallery 2 and
+    selected option show blue HW-126 with antenna, four apparent bores, straight and
+    bent loose headers, separate card and fob.
+  - Gallery 3 shows component face; gallery 4 shows it obliquely. No clear reverse
+    face is provided.
+  - 'Zoomed gallery 2, left to right on component side: 3.3V, RST, GND, IRQ, MISO,
+    MOSI, SCK, SDA; SDA pad is square. PCB has HW-126 and RFID-RC522 markings.'
+  - Seller description claims 40 x 60 mm and SPI; dimensions and electrical characteristics
+    not physically verified.
+  option: 'Color: RC522'
+  uncertainty: Header is loose; no fitted orientation is established. IC top marking
+    and rear routing are unreadable. Confirm hole count, diameters, centres and pin
+    identities on a sample.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: rfid
+taxonomy_5: reader
+taxonomy_6: mfrc522
+taxonomy_7: spi
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+thickness_mm: 1.6
+title: RC522 SPI RFID reader module
+variant: RC522 standard blue reader board; not MINI RC522
+webpage_aliexpress: https://www.aliexpress.com/item/1005006144976719.html

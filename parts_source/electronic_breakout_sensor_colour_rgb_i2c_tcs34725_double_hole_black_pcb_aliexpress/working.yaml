@@ -1,0 +1,516 @@
+breakout_outline:
+  outer:
+  - - 5.36
+    - 0
+  - - 25.25
+    - 0
+  - - 25.25
+    - 2.02
+  - to:
+    - 25.7
+    - 2.47
+    via:
+    - 25.382
+    - 2.338
+  - - 27.8
+    - 2.47
+  - to:
+    - 27.8
+    - 8.17
+    via:
+    - 30.65
+    - 5.32
+  - - 25.7
+    - 8.17
+  - to:
+    - 25.25
+    - 8.62
+    via:
+    - 25.382
+    - 8.302
+  - - 25.25
+    - 10.56
+  - - 5.36
+    - 10.56
+  - - 5.36
+    - 8.62
+  - to:
+    - 4.91
+    - 8.17
+    via:
+    - 5.228
+    - 8.302
+  - - 2.85
+    - 8.17
+  - to:
+    - 2.85
+    - 2.47
+    via:
+    - 0
+    - 5.32
+  - - 4.91
+    - 2.47
+  - to:
+    - 5.36
+    - 2.02
+    via:
+    - 5.228
+    - 2.338
+breakout_pcb_height: 10.56
+breakout_pcb_width: 30.65
+components:
+- item: Header holes
+  marking: VIN through LED
+  quantity: 7
+  status: unmatched
+- item: Loose strips
+  marking: Seven yellow positions each
+  quantity: 2
+  status: unmatched
+- item: Straight candidate
+  marking: Check pitch
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  status: candidate
+- item: Long candidate
+  marking: Check reach
+  oomp: electronic_connector_header_long_2_54_mm_pitch_through_hole_7_pin
+  status: candidate
+- item: Colour sensor
+  marking: TCS3472 board text
+  quantity: 1
+  status: unmatched
+- item: Illumination LEDs
+  marking: Either side of sensor
+  quantity: 2
+  status: unmatched
+- item: Rear devices
+  marking: One multi-lead and three smaller packages
+  quantity: 4
+  status: unmatched
+- item: Rear passives
+  marking: About ten unidentified parts
+  status: unmatched
+coordinate_system: Sensor up and lettering readable. Millimetres right and down from
+  top left of bounds, mounting centres right and up from centre.
+corner_radius_mm: 0
+description: Black rectangular colour sensor module with two mounting ears and illumination
+  LEDs.
+electronics:
+  function: RGB sensor with two illuminators. Confirm fitted IC and I2C wiring.
+  matching_notes: OOMP straight seven-way standard and long candidates have 2.54 mm
+    symbols, footprints and models. Check pitch and tail length. Loose strips do not
+    establish fit or bend. No local TCS3472 match.
+  placement_assumption: Sensor up, row below. Rear components below laminate.
+  unknowns: Exact sensor suffix, ratings, direction of 3V3, LED control and reverse
+    circuit.
+geometry_evidence:
+  check: Shoulder width 19.89 versus 20.4 mm on drawing. Below bore line 5.25 versus
+    apparent 5.6 mm. Retain photo estimates for the complete contour, including roughly
+    10 px shoulder blends and 125.5 px ear diameters. Rear rotated and reflected,
+    scaled to estimated bounds, confirms all nine centres within 0.06 mm but cannot
+    prove scale.
+  clearance: Lights about 50 by 65 px and central sensor about 50 px square including
+    leads. Reverse has four dark packages and about ten passives. Keep both faces
+    and the sensor light path clear.
+  contacts: Gallery 9 row span 15.01 mm versus nominal header 15.24 mm. Rear span
+    about 14.96. Model seven positions at 2.50 mm pitch. No fitted connector, land
+    geometry or contact drill claimed.
+  holes: Both inner widths about 67 px. Outer side webs about 1.27 and 1.34 mm. Check
+    ear radius, plating and screw head clearance.
+  scale: Description 1 right-hand two-ear drawing in 1253 by 706 viewport. 25.0 mm
+    arrow on hole centres from x382 to 621 at y334. Overall label appears 3.13MM and
+    is inconsistent. Bore callout unclear. Exclude left square dimensions. Scale selected
+    front by 25 mm across 550.5 px. Three pixel reading allowance gives about 0.62
+    and 0.40 mm size uncertainty excluding optical and seller errors. Stack assumed
+    1.6 mm. Material and tolerances unknown.
+hole_diameter_mm: 3.04
+identity_evidence: Seller title identifies TCS34725; selected Black Double Hole image
+  shows rectangular LED-equipped board marked TCS3472.
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_7
+    inventory_item: Header holes
+    label_edge: bottom
+    location_basis: Gallery 9 unpopulated row.
+    location_only: true
+    marker_mm: 1.1
+    pad1_mm:
+    - 7.79
+    - 9.26
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    pitch_mm: 2.5
+    ref: J1
+    signals:
+    - VIN
+    - GND
+    - 3V3
+    - SCL
+    - SDA
+    - INT
+    - LED
+  kind: mixed
+  mask: Black
+  model_note: Seven markers and approximate bodies. Loose strips omitted.
+  mounting_note: Two estimated bores on projecting ears. Check screw clearance.
+  numbering: Left to right on the unpopulated row.
+  orientation: Sensor facing up with lettering readable and holes below.
+  pin_descriptions:
+    3V3: 3.3 V rail. Check direction.
+    GND: Supply and signal return.
+    INT: Interrupt output.
+    LED: Light control. Check level.
+    SCL: I2C clock input.
+    SDA: I2C data line.
+    VIN: Supply input. Verify voltage.
+  pinout_note: Check 3V3 and LED before use. Leave both lights clear.
+  placement: Front rings checked against rear solder openings.
+  row_order: VIN GND 3V3 SCL SDA INT LED.
+  survey:
+  - - Sensor
+    - Between two lights.
+  - - Row
+    - VIN left and LED right.
+  - - Rear
+    - Check parts below PCB.
+  - - Check
+    - Pitch and bore size.
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005007729008989'
+  observations:
+  - Black rectangular board has two mounting ears, two LEDs flanking sensor and a
+    seven-position connection row.
+  - Board silkscreen says TCS3472 Colour Sensor; seller title specifies TCS34725.
+  - Selected Black Double Hole photo labels seven loose-header positions VIN GND 3V3
+    SCL SDA INT LED; the outline has two protruding round mounting ears.
+  selected_variant: Black Double Hole
+  source: Exact AliExpress listing in visible in-app browser and selected option image.
+  store: Shenzhen BaoXin Electronic Store Store
+mounting_holes:
+- - -12.535
+  - -0.03
+- - 12.465
+  - -0.03
+open_questions:
+- Verify exact IC marking, sensor and LED height, hole spacing, PCB dimensions and
+  pin signals.
+- Verify the estimated ear profiles and hole centres against the delivered PCB.
+part_number_aliexpress: '1005007729008989'
+photo_metrology:
+  views:
+  - axis: x
+    bounds_px:
+    - 67
+    - 274
+    - 742
+    - 506.5
+    error_px: 3
+    face: front
+    image: Gallery 9 at 800 square
+    option: Black Double Hole
+    points_px:
+      EarLB:
+      - 128.5
+      - 454
+      EarLT:
+      - 128.5
+      - 328.5
+      EarRB:
+      - 679
+      - 454
+      EarRT:
+      - 679
+      - 328.5
+      H1:
+      - 128.5
+      - 391
+      H1a:
+      - 95
+      - 391
+      H1b:
+      - 162
+      - 391
+      H2:
+      - 679
+      - 391
+      H2a:
+      - 645.5
+      - 391
+      H2b:
+      - 712.5
+      - 391
+      J1.1:
+      - 238.5
+      - 478
+      J1.2:
+      - 293.5
+      - 478
+      J1.3:
+      - 348.5
+      - 478
+      J1.4:
+      - 403.5
+      - 478
+      J1.5:
+      - 458.5
+      - 478
+      J1.6:
+      - 513.5
+      - 478
+      J1.7:
+      - 569
+      - 478
+      LightL:
+      - 321
+      - 381
+      LightR:
+      - 486
+      - 381
+      Sensor:
+      - 404
+      - 382
+      ShoulderL:
+      - 185
+      - 274
+      ShoulderR:
+      - 623
+      - 274
+    reference_px:
+    - - 128.5
+      - 391
+    - - 679
+      - 391
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+    source: Seller two-ear arrow between hole centres. Exclude both loose headers.
+    span_mm: 25
+    straight_on: true
+  - bounds_px:
+    - 16.5
+    - 74.5
+    - 206.5
+    - 140
+    error_px: 2
+    face: rear
+    image: Gallery 5 reverse at 220 square
+    option: Black Double Hole
+    points_px:
+      H1:
+      - 33.5
+      - 107
+      H2:
+      - 189
+      - 107
+      IC:
+      - 67
+      - 116
+      J1.1:
+      - 64.75
+      - 82.5
+      J1.2:
+      - 80.25
+      - 82.5
+      J1.3:
+      - 95.75
+      - 82.5
+      J1.4:
+      - 111.25
+      - 82.5
+      J1.5:
+      - 126.75
+      - 82.5
+      J1.6:
+      - 142
+      - 82.5
+      J1.7:
+      - 157.5
+      - 82.5
+      Q1:
+      - 108
+      - 122
+      Q2:
+      - 132
+      - 106
+      Q3:
+      - 157
+      - 106
+    rotate_cw: 180
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+    size_mm:
+    - 30.65
+    - 10.56
+    source: Scale to selected view to check row registration. Rotate then mirror X.
+    straight_on: true
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected option image.
+  limits: The drawing does not specify a metric ear-to-ear span, body size, bore diameter
+    or contact pitch, and the loose headers are not an independently stated reference.
+  needed: Measured central PCB and both ear profiles, bore centres and diameters,
+    seven contact centres and sensor/LED envelope.
+  observations: Central black sensor body has two projecting round mounting ears and
+    a seven-position row labelled VIN GND 3V3 SCL SDA INT LED; two loose yellow headers
+    are pictured separately. Two LEDs flank the sensor.
+  option: Black Double Hole
+shortlist_rank: 100
+sources:
+  listing: https://www.aliexpress.com/item/1005007729008989.html
+study_geometry:
+  basis: Gallery 9 light and sensor envelopes. Gallery 5 reverse packages with guessed
+    heights. Passive groups omitted. No loose strips fitted.
+  boxes:
+  - - LeftLED
+    - ivory
+    - 11.53
+    - 4.86
+    - 0
+    - 2.25
+    - 2.95
+    - 1.1
+  - - RightLED
+    - ivory
+    - 19.03
+    - 4.86
+    - 0
+    - 2.25
+    - 2.95
+    - 1.1
+  - - Sensor
+    - charcoal
+    - 15.3
+    - 4.9
+    - 0
+    - 2.25
+    - 2.25
+    - 1
+  - - Window
+    - amber
+    - 15.3
+    - 4.9
+    - 1
+    - 1
+    - 1.5
+    - 0.05
+  - - RearIC
+    - graphite
+    - 8.15
+    - 3.87
+    - -2.7
+    - 1.55
+    - 2.9
+    - 1.1
+  - - Rear1
+    - charcoal
+    - 14.76
+    - 2.9
+    - -2.6
+    - 2.9
+    - 1.5
+    - 1
+  - - Rear2
+    - charcoal
+    - 18.63
+    - 5.48
+    - -2.6
+    - 2.9
+    - 1.5
+    - 1
+  - - Rear3
+    - charcoal
+    - 22.66
+    - 5.48
+    - -2.6
+    - 1.5
+    - 2.9
+    - 1
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-27'
+  evidence: Shenzhen BaoXin Electronic Store Store 1005007729008989. Changed Purple
+    Square to Black Double Hole and confirmed selection. Gallery 1 and 2 compare three
+    fronts and backs. Gallery 3 compares both black versions. Gallery 4 and 8 black
+    square, 6 and 7 purple square excluded. Gallery 5 shows rear components. Selected
+    gallery 9 has VIN through LED at bottom, two lights, TCS3472 Colour Sensor lettering
+    and two loose yellow seven-way strips. Seller title and model say TCS34725. Description
+    1 compares black versions and describes TCS3472XFN, 3.3 V or 5 V VIN, I2C 0x29,
+    UNO A5 clock and A4 data, STM32 example and FAQ. Seller shows a square schematic
+    and describes an extra parallel LED for the two-hole board. Purple description
+    separate. Both description panels inspected live but unavailable in asset export.
+    No manual seen. Ignore conflicting analog, temperature sensor, voltage regulator
+    and placeholder 1 specifications.
+  option: Black Double Hole
+  uncertainty: Verify IC, bus levels, address, supply, LED control, 3V3 direction,
+    pin pitch and drill sizes, height on both faces and screw clearance.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Measure the selected carrier across both ears and compare hole spacing
+    and thickness.
+  option: Black Double Hole
+  primary: https://www.aliexpress.com/item/1005007729008989.html
+  question: Does another drawing resolve the unclear full span of the two ears?
+  sources:
+  - finding: Double-hole size 30.3 by 11.2 mm with no endpoints.
+    match: Black ears, VIN through LED and two lights flanking the sensor.
+    status: candidate
+    url: https://www.adeept.com/3xtcs34725-color-sensor_p0393.html
+    use: Comparison only.
+  - finding: 31.3 by 11 mm differs from Adeept. No dimension endpoints.
+    match: Same family and two-hole description. Exact revision unclear.
+    status: conflict
+    url: https://www.daraz.com.bd/products/2x-tcs34725-color-sensor-tcs3472-rgb-sensor-recognition-module-rgb-development-board-iic-for-stm32double-hole-i528065597.html
+    use: Do not correct the primary dimension by moving a decimal.
+  - finding: Perspective view shows a similar outline without a scale.
+    match: Same front lettering, seven labels, lights, ears and sensor.
+    status: candidate
+    url: https://www.beemong.com/product/tcs34725-color-recognition-sensor-bright-light-sensing-module-rgb-iic-supports-uno-stm32-double-hole-version
+    use: Visual comparison only.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: colour
+taxonomy_5: rgb
+taxonomy_6: i2c
+taxonomy_7: tcs34725
+taxonomy_8: double_hole
+taxonomy_9: black_pcb
+thickness_mm: 1.6
+title: TCS34725 colour sensor double-hole module
+variant: Black Double Hole
+webpage_aliexpress: https://www.aliexpress.com/item/1005007729008989.html

@@ -1,3 +1,601 @@
+breakout_pcb_height: 21.2
+breakout_pcb_width: 43.3
+components:
+- item: Solder lands
+  marking: Four power and seven rear positions
+  quantity: 11
+  status: unmatched
+- item: Regulator
+  marking: Apparent LM2596S
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: '470'
+  quantity: 1
+  status: unmatched
+- item: Input capacitor
+  marking: 100 50V
+  quantity: 1
+  status: unmatched
+- item: Output capacitor
+  marking: 220 35V
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Blue with brass screw
+  quantity: 1
+  status: unmatched
+- item: Diode
+  marking: Dark body by lower edge
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: By OUT positive
+  quantity: 1
+  status: unmatched
+- item: Passives
+  marking: Includes 102 by LED
+  status: unmatched
+coordinate_system: Component side, input left and positives up. Millimetres right
+  and down from upper left. Mounting offsets right and up from centre.
+corner_radius_mm: 0
+description: Blue LM2596 adjustable buck module with direct input and output solder
+  contacts.
+electronics:
+  function: Adjustable DC step-down module with four direct solder points.
+  matching_notes: No fitted headers. No LM2596 or 3296 local match. OOMP SS34 has
+    a two-pad 4 mm footprint, symbol and model but diode code and package not verified.
+    Do not substitute based on function alone.
+  placement_assumption: Component side up. Input at left, adjuster toward upper edge.
+  unknowns: Chip identity, diode type, ratings, feedback circuit, rear connections
+    and thermal limits.
+geometry_evidence:
+  check: Mirror rear X only. Held-out H1 residual 0.071 mm. Front H2 [541,564] maps
+    to [37.13,18.93], 0.53 mm from reverse. Front input minus [167,413], output plus
+    [679,431] and minus [591,593] give [1.43,19.56], [41.85,1.52], [42.18,19.64],
+    within 0.36 mm of rear. Input plus obscured on front in 3 but named in 5. Use
+    all rear centres. Both views use the same scale. Reproduce with kicad_agents.photo_measure
+    and --via-reflection x.
+  clearance: Approximate centres from solder bases. Capacitors over rear pairs, trimmer
+    over three rear joints, IC and inductor near front printed boxes. Inductor frame
+    from about [371,506] to [499,566] on lower edge and [560,460] at right in gallery
+    3. Check component heights, underside solder, brass screw access and thermal clearance.
+  contacts: Four light corner patches about 30 px wide or 3 mm. Centres measured on
+    bright openings. Illustrate with inset 2.6 mm squares, actual edge gaps unresolved.
+    Rear open pairs by cans about 15 px across and three filled joints about 17 px.
+    Use 1.5 and 1.6 mm discs. Trimmer joints span 5.09 mm. Keep nets and drills unknown.
+    Tiny regular via arrays excluded. No connector pitch assumed.
+  front_reference:
+    corners_mm:
+    - - 0
+      - 0
+    - - 43.3
+      - 0
+    - - 43.3
+      - 21.2
+    - - 0
+      - 21.2
+    corners_px:
+    - - 252
+      - 239
+    - - 702
+      - 424
+    - - 595
+      - 612
+    - - 144
+      - 421
+    error_px: 4
+    image: Gallery 3 at 800 square. Use input-side bore for registration.
+    via_mm:
+    - 6.49
+    - 2.2
+    via_px:
+    - 307
+    - 285
+  holes: Rear near-plane widths 35 and 36 px give 3.30 and 3.32 mm. Front at y285
+    x288 to 326 and y564 x522 to 561 give 3.33 and 3.32 mm. Estimated upper and lower
+    webs 0.57 and 0.85 mm within uncertainty. Verify both and screw head clearance
+    by capacitors.
+  scale: Gallery 3 arrows run parallel to the two outside laminate edges below and
+    at right. The light grey corner lands end at board edges. Exclude laminate thickness.
+    Four pixels on front and three on rear. Allow 0.55 mm for registration, about
+    one diagonal reading in the less clear front view. Rear reading uncertainty about
+    1.03 mm excludes seller tolerance and lens errors. Stack assumed 1.6 mm, square
+    corners. Material and actual tolerances unknown.
+hole_diameter_mm: 3.3
+identity_evidence: Selected LM2596 option is described as an adjustable buck module
+  and photographed as a blue PCB with a trimmer and input/output contacts.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.49
+    - 1.58
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J1
+    ref_side: left
+    signals:
+    - IN_POS
+    size_mm:
+    - 2.6
+    - 2.6
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.51
+    - 19.61
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J2
+    ref_side: left
+    signals:
+    - IN_NEG
+    size_mm:
+    - 2.6
+    - 2.6
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 41.88
+    - 1.46
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J3
+    ref_side: right
+    signals:
+    - OUT_POS
+    size_mm:
+    - 2.6
+    - 2.6
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 41.83
+    - 19.55
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J4
+    ref_side: right
+    signals:
+    - OUT_NEG
+    size_mm:
+    - 2.6
+    - 2.6
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 4.17
+    - 9.02
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J5
+    signals:
+    - A1
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 4.32
+    - 12.64
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J6
+    signals:
+    - A2
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 38.88
+    - 8.96
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J7
+    signals:
+    - B1
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 38.94
+    - 12.65
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J8
+    signals:
+    - B2
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 25.99
+    - 3.71
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J9
+    ref_side: left
+    signals:
+    - T1
+    size_mm:
+    - 1.6
+    - 1.6
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 28.55
+    - 3.72
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J10
+    signals:
+    - T2
+    size_mm:
+    - 1.6
+    - 1.6
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 31.07
+    - 3.63
+    pads:
+    - 1
+    pitch_mm: 2
+    ref: J11
+    ref_side: right
+    signals:
+    - T3
+    size_mm:
+    - 1.6
+    - 1.6
+  kind: mixed
+  land_location_note: Corner marks and rear discs show locations only. Copper and
+    drill sizes unknown.
+  mask: Blue
+  model_note: Estimated bodies with eleven markers. No copper, contact drills or routing.
+  mounting_note: Thin edge webs at both bores. Check fastener clearance.
+  numbering: Input and output pairs then rear pairs top down and rear triplet left
+    to right.
+  orientation: Input left, output right. Both positives up. Rear shown through PCB.
+  pin_descriptions:
+    A1: Rear upper hole by input.
+    A2: Rear lower hole by input.
+    B1: Rear upper hole by output.
+    B2: Rear lower hole by output.
+    IN_NEG: Input return mark.
+    IN_POS: Positive input mark.
+    OUT_NEG: Output return mark.
+    OUT_POS: Positive output mark.
+    T1: Rear trimmer joint at left.
+    T2: Rear centre trimmer joint.
+    T3: Rear trimmer joint at right.
+  pin_names:
+    IN_NEG: IN-
+    IN_POS: IN+
+    OUT_NEG: OUT-
+    OUT_POS: OUT+
+  pinout_note: Locations only. Check polarity and bore webs. Rear marks are not verified
+    terminals.
+  placement: All centres from underside reflected to component view.
+  row_order: IN pair, OUT pair, A pair, B pair, T triplet.
+  survey:
+  - - Power
+    - Four corner locations.
+  - - Rear
+    - Two pairs and a triplet.
+  - - Check
+    - Polarity and thin webs.
+  - - Markers
+    - No copper or drills.
+listing_review:
+  checked: '2026-12-23'
+  conflicts:
+  - Title and description give different voltage endpoints and instructions; confirm
+    device and actual operating limits.
+  item: '1005010001439374'
+  observations:
+  - Seller describes IN+, IN−, OUT+, OUT− direct-solder contacts and an adjustable
+    trimmer.
+  - Seller claims 3–40 V input, 1.5–35 V output and recommends up to 2.5 A continuous
+    with cooling above about 10 W; electrical limits are not verified.
+  selected_variant: 1PCS LM2596
+  source: Exact AliExpress listing in visible in-app browser.
+  store: Shenzhen Yuxinxin Electronic Technology Co., Ltd Store
+mounting_holes:
+- - -15.23
+  - 8.38
+- - 15
+  - -8.1
+open_questions:
+- Measure board outline and four contact locations and dimensions; verify polarity,
+  component marking, mounting and safe current.
+part_number_aliexpress: '1005010001439374'
+photo_metrology:
+  views:
+  - bounds_px:
+    - - 146
+      - 372
+    - - 584
+      - 257
+    - - 658
+      - 442
+    - - 212
+      - 561
+    error_px: 3
+    face: rear
+    image: Gallery 6 rear at 800 square
+    option: 1PCS LM2596
+    plane:
+      check_mm:
+      - 36.81
+      - 2.2
+      check_px:
+      - 527
+      - 293
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 43.3
+        - 0
+      - - 43.3
+        - 21.2
+      - - 0
+        - 21.2
+      px:
+      - - 146
+        - 372
+      - - 584
+        - 257
+      - - 658
+        - 442
+      - - 212
+        - 561
+    points_px:
+      H1:
+      - 527
+      - 293
+      H1a:
+      - 509.5
+      - 293
+      H1b:
+      - 544.5
+      - 293
+      H2:
+      - 273
+      - 520
+      H2a:
+      - 255
+      - 520
+      H2b:
+      - 291
+      - 520
+      J1.1:
+      - 574.5
+      - 274.5
+      J10.1:
+      - 308
+      - 365
+      J11.1:
+      - 282
+      - 371
+      J2.1:
+      - 637
+      - 432
+      J3.1:
+      - 165
+      - 381
+      J4.1:
+      - 222
+      - 542
+      J5.1:
+      - 573
+      - 346
+      J6.1:
+      - 584
+      - 378
+      J7.1:
+      - 219
+      - 439
+      J8.1:
+      - 230
+      - 472
+      J9.1:
+      - 334
+      - 358
+    source: Gallery 3 edge arrows. Hold out input-side bore. IN at right on rear,
+      reflect X once.
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected option, polarity diagram and rear gallery
+    photograph.
+  limits: Listing does not supply an independently verified PCB size, land dimensions,
+    centres or mounting-hole measurements; polarity labels alone do not establish
+    metric copper geometry.
+  needed: Measured selected PCB, four land centres and copper/drills, mounting holes
+    and component envelope; verify chip marking and electrical ratings.
+  observations: Blue converter shows four direct-solder power lands labelled IN+,
+    IN-, OUT+, OUT- and two larger mounting holes; additional small holes are visible
+    on the reverse. The adjustment trimmer and tall components are on the other face.
+  option: 1PCS LM2596
+sources:
+  listing: https://www.aliexpress.com/item/1005010001439374.html
+study_geometry:
+  basis: Marker relief 0.04 mm for display only. Body footprints estimated from visible
+    bases and rear registration. All heights assumed. Small passives, leads and underside
+    solder relief omitted.
+  boxes:
+  - - Regulator
+    - charcoal
+    - 13.9
+    - 4.9
+    - 0
+    - 9.6
+    - 8
+    - 4.5
+  - - Tab
+    - silver
+    - 13.9
+    - 0.65
+    - 0
+    - 8.8
+    - 1.2
+    - 0.5
+  - - Inductor
+    - graphite
+    - 27.8
+    - 14.4
+    - 0
+    - 11.5
+    - 11.4
+    - 6.2
+  - - Trimmer
+    - blue
+    - 28.55
+    - 3.72
+    - 0
+    - 9.2
+    - 4.7
+    - 9
+  - - Diode
+    - charcoal
+    - 12.27
+    - 18.77
+    - 0
+    - 5.2
+    - 2.7
+    - 2.1
+  - - LED
+    - ivory
+    - 38.35
+    - 1.58
+    - 0
+    - 1.5
+    - 2.5
+    - 0.8
+  contact_relief_mm: 0.04
+  cylinders:
+  - - InputCap
+    - silver
+    - 4.25
+    - 10.83
+    - 0
+    - 4
+    - 10
+  - - OutputCap
+    - silver
+    - 38.91
+    - 10.8
+    - 0
+    - 4
+    - 10
+  - - Screw
+    - yellow
+    - 25.4
+    - 3.72
+    - 9
+    - 1
+    - 1
+study_review:
+  checked: '2026-12-27'
+  evidence: Shenzhen Yuxinxin Electronic Technology Co., Ltd Store 1005010001439374.
+    Read back Color 1PCS and Model Number LM2596. Gallery 1 shows two faces. Gallery
+    2, 3 and 4 show the component side with input at left. Gallery 3 and description
+    2 have 43.3 by 21.2 mm PCB arrows and 11.20 g, resolving the earlier scale gap.
+    Gallery 5 has input at right with polarity, light and screw labels. Gallery 6
+    reverse has LM2596 DC-DC text, arrow, four corner lands, two large bores, two
+    smaller pairs near the ends, trimmer joints and via arrays. Expanded Description
+    1 shows the front, 2 to 4 repeat gallery 3, 4 and 6. Panel 5 shows the 100 50V
+    and 220 35V cans, 470 inductor, five-lead IC with apparent LM2596S, trimmer, indicator
+    and 102. Panel 6 repeats gallery 5. No manual seen.
+  option: 1PCS LM2596
+  uncertainty: Title and description say 3 to 40 V, 1.5 to 35 V, description claims
+    2.5 A continuous, 3 A peak and no short protection. Adjustment guide says 4 to
+    35 V. Specification fields give 3.2 to 40 V, 1.25 to 35 V and 2 A continuous.
+    Graphics claim 96 percent versus 92 in text. Verify all ratings, polarity, isolation,
+    thermal design, trimmer direction and IC before use. Check land sizes, drill and
+    fit.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -13,4 +611,7 @@ taxonomy_6: lm2596
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
+title: LM2596 adjustable step-down converter
+variant: 1PCS LM2596
 webpage_aliexpress: https://www.aliexpress.com/item/1005010001439374.html

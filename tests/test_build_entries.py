@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 PROJECT = Path(__file__).resolve().parents[1]
 BACKENDS = (
@@ -26,8 +26,16 @@ def run_entry(filename, **kwargs):
         return SimpleNamespace(main=lambda **options: calls.append((name, options)))
     modules = {name: record(name) for name in BACKENDS}
     modules["working"] = load("working.py")
+    # Routing tests must not rewrite every board's documentation.
+    docs = Mock()
+    modules["helper._framework.discovery"] = SimpleNamespace(ROOT=PROJECT)
+    modules["helper._framework.documentation"] = SimpleNamespace(generate_documentation=docs.catalogue)
+    modules["action_generate_readmes"] = SimpleNamespace(generate=docs.readmes)
     with patch.dict(sys.modules, modules):
         load(filename).main(**kwargs)
+    if filename == "action_make_all.py":
+        docs.catalogue.assert_called_once_with(PROJECT)
+        docs.readmes.assert_called_once_with(PROJECT)
     return calls
 
 

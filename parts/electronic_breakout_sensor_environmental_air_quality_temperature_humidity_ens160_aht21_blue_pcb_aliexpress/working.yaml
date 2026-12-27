@@ -1,0 +1,1364 @@
+bip_39_2_word_array:
+- thumb
+- harvest
+bip_39_2_word_no_space: thumbharvest
+bip_39_2_word_space: thumb harvest
+bip_39_2_word_underscore: thumb_harvest
+bip_39_3_word_array:
+- thumb
+- harvest
+- near
+bip_39_3_word_no_space: thumbharvestnear
+bip_39_3_word_space: thumb harvest near
+bip_39_3_word_underscore: thumb_harvest_near
+bip_39_4_word_array:
+- thumb
+- harvest
+- near
+- cry
+bip_39_4_word_no_space: thumbharvestnearcry
+bip_39_4_word_space: thumb harvest near cry
+bip_39_4_word_underscore: thumb_harvest_near_cry
+bip_39_full_array:
+- thumb
+- harvest
+- near
+- cry
+- burden
+- tooth
+- table
+- sell
+- social
+- antique
+- subway
+- silly
+bip_39_full_no_space: thumbharvestnearcryburdentoothtablesellsocialantiquesubwaysilly
+bip_39_full_space: thumb harvest near cry burden tooth table sell social antique subway
+    silly
+bip_39_full_underscore: thumb_harvest_near_cry_burden_tooth_table_sell_social_antique_subway_silly
+breakout_outline:
+    cutouts:
+    -   -   - 14.15
+            - 7.35
+        -   - 14.15
+            - 3.65
+        -   to:
+            - 16.5
+            - 1.33
+            via:
+            - 14.84
+            - 1.99
+        -   - 19.35
+            - 1.33
+        -   to:
+            - 21.7
+            - 3.65
+            via:
+            - 21.01
+            - 1.99
+        -   - 21.7
+            - 7.35
+        -   to:
+            - 20.72
+            - 8.95
+            via:
+            - 21.48
+            - 8.32
+        -   to:
+            - 19.95
+            - 8.02
+            via:
+            - 19.87
+            - 8.78
+        -   to:
+            - 20.34
+            - 7.25
+            via:
+            - 20.25
+            - 7.68
+        -   - 20.34
+            - 3.65
+        -   to:
+            - 19.27
+            - 2.58
+            via:
+            - 20.03
+            - 2.89
+        -   - 16.56
+            - 2.58
+        -   to:
+            - 15.48
+            - 3.65
+            via:
+            - 15.81
+            - 2.89
+        -   - 15.48
+            - 7.25
+        -   to:
+            - 15.88
+            - 8.02
+            via:
+            - 15.58
+            - 7.68
+        -   to:
+            - 15.11
+            - 8.95
+            via:
+            - 15.96
+            - 8.78
+        -   to:
+            - 14.15
+            - 7.35
+            via:
+            - 14.37
+            - 8.32
+    outer:
+    -   - 0
+        - 0
+    -   - 23.64
+        - 0
+    -   - 23.64
+        - 18.65
+    -   - 0
+        - 18.65
+breakout_pcb_height: 18.65
+breakout_pcb_width: 23.64
+components:
+-   item: Interface bank
+    marking: VIN through INT
+    quantity: 1
+    status: unmatched
+-   item: Loose strip
+    marking: Eight straight posts
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    quantity: 1
+    status: candidate
+-   item: Gas sensor
+    marking: 160 visible
+    quantity: 1
+    status: unmatched
+-   item: Humidity sensor
+    marking: AHT30 pictured vs AHT21 title
+    quantity: 1
+    status: unmatched
+-   item: Three-terminal packages
+    marking: Functions unknown
+    quantity: 3
+    status: unmatched
+-   item: Six-terminal devices
+    marking: Unreadable
+    quantity: 2
+    status: unmatched
+-   item: Resistor arrays
+    marking: '822'
+    quantity: 2
+    status: unmatched
+-   item: Chip resistor
+    marking: '103'
+    quantity: 1
+    status: unmatched
+-   item: Chip capacitors
+    marking: Values unknown
+    quantity: 6
+    status: unmatched
+coordinate_system: Sensor face, square VIN bottom left. Millimetres right and down
+    from top left. Hole offset right and up from centre.
+corner_radius_mm: 0
+description: Blue combined air quality, temperature and humidity breakout with estimated
+    CO2 output. Advertised as ENS160+AHT21. The pictured humidity sensor reads AHT30.
+directory: parts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+electronics:
+    function: Gas and humidity module with estimated equivalent CO2. Humidity IC pictured
+        as AHT30.
+    matching_notes: OOMP straight eight-pin symbol, machine-solder grid and STEP available.
+        Compare the unsoldered bank with 1 x 8 grid and loose straight strip. Bent
+        variant differs. At Y 17.61 a 1.7 mm land would leave about 0.19 mm to edge.
+        Actual pitch, annuli, drills and installation unknown. Eight position markers
+        only.
+    placement_assumption: Component face with gas package left of slotted tongue.
+        Bare interface bank at bottom.
+    unknowns: Sensor revision, power routing, VIN range, 3V3 direction, interface
+        selection, address and heater bias.
+geometry_evidence:
+    opening: Front horizontal inner rim X 255 to 320 at Y 140. Rear X 638 to 703 at
+        Y 546. Allow roughly 66 px or 3.2 mm. Metal ring excluded. Top and left webs
+        1.06 and 0.92 mm estimated. Check head clearance, fastener and edge web on
+        sample. No mechanical rating.
+    outline: Gallery 5 front and rear surfaces each 488 x 385 px. Ratio 1.268 versus
+        1.263 from comparison. Assume square corners and nominal 1.6 mm stock. Material
+        and tolerances unknown. Relative scale only. Seven gaps span 367 px on each
+        face. Front steps 52 52 53 53 52 53 52, rear in VIN order 52 52 53 52 53 53
+        52. Drift under two pixels. Reflected rear centres agree within 0.11 mm. At
+        the assumed pitch both views predict 23.64 x 18.65 mm, about 0.36 and 0.35
+        below comparison. Reading errors 0.46 and 0.40 exclude pitch uncertainty.
+    slot: White aperture measured on gallery 5 upper at Y 206, edges X 528, 556, 656
+        and 684. Rear at Y 612 X 276, 305, 405 and 432. Upper run Y 113 to 139 vs
+        520 to 545 on rear. Front outer turn starts about [528,161] and ends near
+        [577,113]. Outer right turn near [636,113] to [684,161]. Inner turn Y 139
+        to 161. At Y 252 front spans X 531 to 567 and 645 to 679, at 261 X 537 to
+        570 and 644 to 673, rounded ends near [558,274] and [656,272]. Smooth symmetric
+        arc estimates. About 1.3 mm top web and slot, 1.94 mm right web, 4.85 mm tongue,
+        3.6 mm neck between rounded ends. Inspect actual cutter radii and neck before
+        mounting.
+hole_diameter_mm: 3.2
+id: electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+identity_evidence: Seller title identifies ENS160 and AHT21; product photo shows blue
+    board with two sensor packages and a sensor on a U-shaped isolated PCB tongue.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Interface bank
+        label_edge: bottom
+        location_basis: Unfitted row. Hole centres visible on both faces. Copper and
+            drills unknown.
+        location_only: true
+        marker_mm: 1.15
+        pad1_mm:
+        - 2.98
+        - 17.61
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VIN
+        - 3V3
+        - GND
+        - SCL
+        - SDA
+        - ADD
+        - CS
+        - INT
+    kind: mixed
+    mask: Blue
+    model_note: Eight markers and package envelopes. No contact drills, copper, vents
+        or small passives.
+    mounting_note: Check estimated 3.2 mm bore, slot, neck and screw clearance.
+    numbering: Left to right starting at square VIN. Reverse reads INT to VIN.
+    orientation: Sensors up. Bore upper left. Eight contacts along bottom.
+    pin_descriptions:
+        3V3: 3.3 V rail. Check direction.
+        ADD: Address select or SPI MISO.
+        CS: SPI chip select.
+        GND: Supply return.
+        INT: Interrupt. Check polarity.
+        SCL: I2C clock or SPI SCLK.
+        SDA: I2C data or SPI MOSI.
+        VIN: Board supply. Verify range.
+    pinout_note: AHT30 pictured, AHT21 advertised. Verify power and mode.
+    placement: One unsoldered bank. Loose header omitted.
+    row_order: VIN 3V3 GND SCL SDA ADD CS INT.
+    survey:
+    -   - Sensor
+        - AHT30 shown vs AHT21 title.
+    -   - Bank
+        - Eight positions only.
+    -   - Slot
+        - Keep sensor tongue clear.
+    -   - Power
+        - Check both rails.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Platform AI overview claims direct CCS811 replacement; electrical and software
+        compatibility are unverified.
+    item: '1005007487109675'
+    observations:
+    - Reverse image labels INT, CS, ADD/MISO, SDA/MOSI, SCL/SCK, GND, 3V3 and VIN.
+    - The reported eCO2 is estimated CO2 equivalent, not a direct CO2 concentration
+        measurement.
+    - Selected listing photo shows a substantial U-shaped through-board slot around
+        one sensor; the existing rectangular study generator cannot represent this
+        cutout.
+    - Seller text describes I2C/SPI and eCO2 output; a buyer reports sensor self-heating
+        can bias temperature.
+    selected_variant: Sole pictured ENS160+AHT21 board
+    source: Exact AliExpress listing in visible in-app browser and product images.
+    store: HZWDONE Store
+md5: e16d2e4e1a91e9c9b73e1bcde13f60e4
+md5_10: e16d2e4e1a
+md5_10_upper: E16D2E4E1A
+md5_5: e16d2
+md5_5_upper: E16D2
+md5_6: e16d2e
+md5_6_alpha: 8sncec
+md5_6_alpha_legacy: 8snce
+md5_6_alpha_upper: 8SNCEC
+md5_6_upper: E16D2E
+mounting_holes:
+-   - -9.3
+    - 6.665
+name: Electronic Breakout Sensor Environmental Air Quality Temperature Humidity Ens160
+    Aht21 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Air Quality Temperature Humidity
+    Ens160 Aht21 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Air Quality Temperature Humidity
+    Ens160 Aht21 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Air Quality Temperature Humidity
+    Ens160 Aht21 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Air Quality Temperature Humidity
+    Ens160 Aht21 Blue Pcb Aliexpress
+name_space: electronic breakout sensor environmental air quality temperature humidity
+    ens160 aht21 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL AIR QUALITY TEMPERATURE HUMIDITY
+    ENS160 AHT21 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: thumb harvest near cry
+            bip_39_4_word_underscore: thumb_harvest_near_cry
+            breakout_outline:
+                cutouts:
+                -   -   - 14.15
+                        - 7.35
+                    -   - 14.15
+                        - 3.65
+                    -   to:
+                        - 16.5
+                        - 1.33
+                        via:
+                        - 14.84
+                        - 1.99
+                    -   - 19.35
+                        - 1.33
+                    -   to:
+                        - 21.7
+                        - 3.65
+                        via:
+                        - 21.01
+                        - 1.99
+                    -   - 21.7
+                        - 7.35
+                    -   to:
+                        - 20.72
+                        - 8.95
+                        via:
+                        - 21.48
+                        - 8.32
+                    -   to:
+                        - 19.95
+                        - 8.02
+                        via:
+                        - 19.87
+                        - 8.78
+                    -   to:
+                        - 20.34
+                        - 7.25
+                        via:
+                        - 20.25
+                        - 7.68
+                    -   - 20.34
+                        - 3.65
+                    -   to:
+                        - 19.27
+                        - 2.58
+                        via:
+                        - 20.03
+                        - 2.89
+                    -   - 16.56
+                        - 2.58
+                    -   to:
+                        - 15.48
+                        - 3.65
+                        via:
+                        - 15.81
+                        - 2.89
+                    -   - 15.48
+                        - 7.25
+                    -   to:
+                        - 15.88
+                        - 8.02
+                        via:
+                        - 15.58
+                        - 7.68
+                    -   to:
+                        - 15.11
+                        - 8.95
+                        via:
+                        - 15.96
+                        - 8.78
+                    -   to:
+                        - 14.15
+                        - 7.35
+                        via:
+                        - 14.37
+                        - 8.32
+                outer:
+                -   - 0
+                    - 0
+                -   - 23.64
+                    - 0
+                -   - 23.64
+                    - 18.65
+                -   - 0
+                    - 18.65
+            breakout_pcb_height: 18.65
+            breakout_pcb_width: 23.64
+            components:
+            -   item: Interface bank
+                marking: VIN through INT
+                quantity: 1
+                status: unmatched
+            -   item: Loose strip
+                marking: Eight straight posts
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+                quantity: 1
+                status: candidate
+            -   item: Gas sensor
+                marking: 160 visible
+                quantity: 1
+                status: unmatched
+            -   item: Humidity sensor
+                marking: AHT30 pictured vs AHT21 title
+                quantity: 1
+                status: unmatched
+            -   item: Three-terminal packages
+                marking: Functions unknown
+                quantity: 3
+                status: unmatched
+            -   item: Six-terminal devices
+                marking: Unreadable
+                quantity: 2
+                status: unmatched
+            -   item: Resistor arrays
+                marking: '822'
+                quantity: 2
+                status: unmatched
+            -   item: Chip resistor
+                marking: '103'
+                quantity: 1
+                status: unmatched
+            -   item: Chip capacitors
+                marking: Values unknown
+                quantity: 6
+                status: unmatched
+            coordinate_system: Sensor face, square VIN bottom left. Millimetres right
+                and down from top left. Hole offset right and up from centre.
+            corner_radius_mm: 0
+            description: Blue combined air quality, temperature and humidity breakout
+                with estimated CO2 output. Advertised as ENS160+AHT21. The pictured
+                humidity sensor reads AHT30.
+            directory: parts\electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+            electronics:
+                function: Gas and humidity module with estimated equivalent CO2. Humidity
+                    IC pictured as AHT30.
+                matching_notes: OOMP straight eight-pin symbol, machine-solder grid
+                    and STEP available. Compare the unsoldered bank with 1 x 8 grid
+                    and loose straight strip. Bent variant differs. At Y 17.61 a 1.7
+                    mm land would leave about 0.19 mm to edge. Actual pitch, annuli,
+                    drills and installation unknown. Eight position markers only.
+                placement_assumption: Component face with gas package left of slotted
+                    tongue. Bare interface bank at bottom.
+                unknowns: Sensor revision, power routing, VIN range, 3V3 direction,
+                    interface selection, address and heater bias.
+            geometry_evidence:
+                opening: Front horizontal inner rim X 255 to 320 at Y 140. Rear X
+                    638 to 703 at Y 546. Allow roughly 66 px or 3.2 mm. Metal ring
+                    excluded. Top and left webs 1.06 and 0.92 mm estimated. Check
+                    head clearance, fastener and edge web on sample. No mechanical
+                    rating.
+                outline: Gallery 5 front and rear surfaces each 488 x 385 px. Ratio
+                    1.268 versus 1.263 from comparison. Assume square corners and
+                    nominal 1.6 mm stock. Material and tolerances unknown. Relative
+                    scale only. Seven gaps span 367 px on each face. Front steps 52
+                    52 53 53 52 53 52, rear in VIN order 52 52 53 52 53 53 52. Drift
+                    under two pixels. Reflected rear centres agree within 0.11 mm.
+                    At the assumed pitch both views predict 23.64 x 18.65 mm, about
+                    0.36 and 0.35 below comparison. Reading errors 0.46 and 0.40 exclude
+                    pitch uncertainty.
+                slot: White aperture measured on gallery 5 upper at Y 206, edges X
+                    528, 556, 656 and 684. Rear at Y 612 X 276, 305, 405 and 432.
+                    Upper run Y 113 to 139 vs 520 to 545 on rear. Front outer turn
+                    starts about [528,161] and ends near [577,113]. Outer right turn
+                    near [636,113] to [684,161]. Inner turn Y 139 to 161. At Y 252
+                    front spans X 531 to 567 and 645 to 679, at 261 X 537 to 570 and
+                    644 to 673, rounded ends near [558,274] and [656,272]. Smooth
+                    symmetric arc estimates. About 1.3 mm top web and slot, 1.94 mm
+                    right web, 4.85 mm tongue, 3.6 mm neck between rounded ends. Inspect
+                    actual cutter radii and neck before mounting.
+            hole_diameter_mm: 3.2
+            identity_evidence: Seller title identifies ENS160 and AHT21; product photo
+                shows blue board with two sensor packages and a sensor on a U-shaped
+                isolated PCB tongue.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Interface bank
+                    label_edge: bottom
+                    location_basis: Unfitted row. Hole centres visible on both faces.
+                        Copper and drills unknown.
+                    location_only: true
+                    marker_mm: 1.15
+                    pad1_mm:
+                    - 2.98
+                    - 17.61
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VIN
+                    - 3V3
+                    - GND
+                    - SCL
+                    - SDA
+                    - ADD
+                    - CS
+                    - INT
+                kind: mixed
+                mask: Blue
+                model_note: Eight markers and package envelopes. No contact drills,
+                    copper, vents or small passives.
+                mounting_note: Check estimated 3.2 mm bore, slot, neck and screw clearance.
+                numbering: Left to right starting at square VIN. Reverse reads INT
+                    to VIN.
+                orientation: Sensors up. Bore upper left. Eight contacts along bottom.
+                pin_descriptions:
+                    3V3: 3.3 V rail. Check direction.
+                    ADD: Address select or SPI MISO.
+                    CS: SPI chip select.
+                    GND: Supply return.
+                    INT: Interrupt. Check polarity.
+                    SCL: I2C clock or SPI SCLK.
+                    SDA: I2C data or SPI MOSI.
+                    VIN: Board supply. Verify range.
+                pinout_note: AHT30 pictured, AHT21 advertised. Verify power and mode.
+                placement: One unsoldered bank. Loose header omitted.
+                row_order: VIN 3V3 GND SCL SDA ADD CS INT.
+                survey:
+                -   - Sensor
+                    - AHT30 shown vs AHT21 title.
+                -   - Bank
+                    - Eight positions only.
+                -   - Slot
+                    - Keep sensor tongue clear.
+                -   - Power
+                    - Check both rails.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Platform AI overview claims direct CCS811 replacement; electrical
+                    and software compatibility are unverified.
+                item: '1005007487109675'
+                observations:
+                - Reverse image labels INT, CS, ADD/MISO, SDA/MOSI, SCL/SCK, GND,
+                    3V3 and VIN.
+                - The reported eCO2 is estimated CO2 equivalent, not a direct CO2
+                    concentration measurement.
+                - Selected listing photo shows a substantial U-shaped through-board
+                    slot around one sensor; the existing rectangular study generator
+                    cannot represent this cutout.
+                - Seller text describes I2C/SPI and eCO2 output; a buyer reports sensor
+                    self-heating can bias temperature.
+                selected_variant: Sole pictured ENS160+AHT21 board
+                source: Exact AliExpress listing in visible in-app browser and product
+                    images.
+                store: HZWDONE Store
+            md5: e16d2e4e1a91e9c9b73e1bcde13f60e4
+            md5_6_alpha: 8sncec
+            md5_6_alpha_legacy: 8snce
+            md5_6_alpha_upper: 8SNCEC
+            mounting_holes:
+            -   - -9.3
+                - 6.665
+            name: electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Air Quality Temperature
+                Humidity Ens160 Aht21 Blue Pcb Aliexpress
+            name_space: electronic breakout sensor environmental air quality temperature
+                humidity ens160 aht21 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL AIR QUALITY TEMPERATURE
+                HUMIDITY ENS160 AHT21 BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure board and U-shaped slot, mounting hole and sensor positions;
+                implement slot-capable board geometry.
+            - Verify sensor markings, interface mode and board input voltage; assess
+                temperature bias.
+            part_number_aliexpress: '1005007487109675'
+            photo_metrology:
+                corroboration:
+                -   error_mm: 0.5
+                    independent: false
+                    mm: 24
+                    option: Sole pictured ENS160+AHT21 board
+                    source: MSalamon nominal module length rounded to whole mm
+                    span: width
+                -   error_mm: 0.5
+                    independent: false
+                    mm: 19
+                    option: Sole pictured ENS160+AHT21 board
+                    source: MSalamon nominal module depth rounded to whole mm
+                    span: height
+                provisional:
+                    basis: One eight-hole header bank, square VIN, seven round contacts
+                        and separate straight eight-pin strip. Estimate on PCB only.
+                        Ratio supported by comparison carrier dimensions.
+                    limits: A 2 mm grid would imply a 18.6 mm long board versus approximately
+                        24 mm comparison. Multiply estimates by measured pitch divided
+                        by 2.54. Verify on a sample.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    bounds_px:
+                    - 236
+                    - 86
+                    - 724
+                    - 471
+                    error_px: 2
+                    face: front
+                    image: Gallery 5 upper face in 960 x 960
+                    option: Sole pictured ENS160+AHT21 board
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    points_px:
+                        BEGIN:
+                        - 558
+                        - 262
+                        END:
+                        - 656
+                        - 261
+                        ENS:
+                        - 414
+                        - 176
+                        H1:
+                        - 288
+                        - 141
+                        HUM:
+                        - 606
+                        - 209
+                        INNER:
+                        - 606
+                        - 139
+                        J1.1:
+                        - 298
+                        - 450
+                        J1.2:
+                        - 350
+                        - 450
+                        J1.3:
+                        - 402
+                        - 450
+                        J1.4:
+                        - 455
+                        - 450
+                        J1.5:
+                        - 508
+                        - 450
+                        J1.6:
+                        - 560
+                        - 450
+                        J1.7:
+                        - 613
+                        - 450
+                        J1.8:
+                        - 665
+                        - 450
+                        OUTER:
+                        - 606
+                        - 113
+                        SLOT_IL:
+                        - 556
+                        - 206
+                        SLOT_IR:
+                        - 656
+                        - 206
+                        SLOT_L:
+                        - 528
+                        - 206
+                        SLOT_R:
+                        - 684
+                        - 206
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                    source: Bare blue edges with eight holes at bottom. Exclude strip.
+                    straight_on: true
+                -   axis: x
+                    bounds_px:
+                    - 236
+                    - 492
+                    - 724
+                    - 877
+                    error_px: 2
+                    face: rear
+                    image: Gallery 5 lower face in 960 x 960
+                    option: Sole pictured ENS160+AHT21 board
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    points_px:
+                        BEGIN:
+                        - 403
+                        - 668
+                        END:
+                        - 305
+                        - 666
+                        H1:
+                        - 672
+                        - 547
+                        INNER:
+                        - 354
+                        - 545
+                        J1.1:
+                        - 663
+                        - 855
+                        J1.2:
+                        - 611
+                        - 855
+                        J1.3:
+                        - 559
+                        - 855
+                        J1.4:
+                        - 506
+                        - 855
+                        J1.5:
+                        - 454
+                        - 855
+                        J1.6:
+                        - 401
+                        - 855
+                        J1.7:
+                        - 348
+                        - 855
+                        J1.8:
+                        - 296
+                        - 855
+                        OUTER:
+                        - 354
+                        - 520
+                        SLOT_IL:
+                        - 405
+                        - 612
+                        SLOT_IR:
+                        - 305
+                        - 612
+                        SLOT_L:
+                        - 432
+                        - 612
+                        SLOT_R:
+                        - 276
+                        - 612
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                    source: Same top. Reverse has VIN at right. Mirror X once.
+                    straight_on: true
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing front and reverse product images.
+                limits: No verified board dimension, pad pitch or independent metric
+                    reference is stated to scale the slot and remaining web. The loose
+                    header supplies no documented calibration.
+                needed: Measured outer PCB, U-slot inner and outer edges and web,
+                    bore and eight contact centres, with verified sensor identity.
+                observations: Front and reverse artwork expose the U-shaped through-slot
+                    and its inner tongue, one mounting bore and eight interface pads.
+                    Reverse labels are INT, CS, ADD/MISO, SDA/MOSI, SCL/SCK, GND,
+                    3V3 and VIN; separate header is shown.
+                option: Sole pictured ENS160+AHT21 board
+            shortlist_rank: 67
+            sources:
+                listing: https://www.aliexpress.com/item/1005007487109675.html
+            study_geometry:
+                basis: Gallery 5 lid edges about 62 px square. Approximate 3 mm envelopes
+                    with illustrative heights, no ports or leads. Two left packages
+                    approximately 50 x 60 px. Omit smaller devices, header and passives.
+                    Verify airflow, heating and height. Markers and relief are display
+                    only.
+                boxes:
+                -   - Gas
+                    - silver
+                    - 8.62
+                    - 4.36
+                    - 0
+                    - 3
+                    - 3
+                    - 1
+                -   - Humidity
+                    - silver
+                    - 17.93
+                    - 5.96
+                    - 0
+                    - 3
+                    - 3
+                    - 0.9
+                -   - Device1
+                    - charcoal
+                    - 2.3
+                    - 7.5
+                    - 0
+                    - 2.4
+                    - 3
+                    - 1.2
+                -   - Device2
+                    - charcoal
+                    - 2.3
+                    - 11.3
+                    - 0
+                    - 2.4
+                    - 3
+                    - 1.2
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-27'
+                evidence: HZWDONE Store item 1005007487109675. Sole blue board, no
+                    selector. Gallery 1 paired faces and loose eight-way strip. 2
+                    and 3 angled front show 160 and AHT30. 4 includes a loose strip
+                    and less distinct markings. 5 front and reverse show one row from
+                    opposite sides. 6 rotated rear. Same hole, U-slot, square VIN
+                    and eight positions. Important conflict. Title advertises AHT21
+                    but photographed can in 2, 3 and 5 reads AHT30. This study documents
+                    the pictured interface only. Neither installed IC confirmed. Expanded
+                    Specifications say analog output while Description and silk indicate
+                    digital I2C and SPI. Seller VDD 1.71 to 1.98 V is not a verified
+                    VIN rating. Three broken seller-local image references after the
+                    text, zero usable description panels. All six gallery images captured.
+                    No manual shown.
+                option: Sole pictured ENS160+AHT21 board
+                uncertainty: Provisional 2.54 mm pitch. Check actual sensor revision,
+                    slot and neck, temperature bias, bore and plating, VIN and 3V3
+                    directions and limits, mode straps, interrupt and pull-ups. No
+                    verified CCS811 compatibility.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Verify 17.78 mm end span, exact metal lids and bare outline
+                    on delivery.
+                option: Sole pictured ENS160+AHT21 board
+                primary: https://www.aliexpress.com/item/1005007487109675.html
+                question: Can the blue single-bore board size and slot be cross-checked?
+                sources:
+                -   finding: Module stated as 24 x 19 mm. No edge arrows or tolerance.
+                    match: MOD_1 and MOD_14 face photos agree after rotation on eight
+                        labels, square VIN, two 822 networks, regulator pair, single
+                        bore, asymmetric rear tracks and rounded inverted U. Sensor
+                        lid differs from AHT30.
+                    status: candidate
+                    url: https://sklep.msalamon.pl/produkt/ens160-aht21-czujnik-jakosci-powietrza-wilgotnosci-i-temperatury/
+                    use: Compare nominal envelope to provisional estimate. Whole millimetre
+                        rounding allowance 0.5. No independent revision, dimensions
+                        or component transfer.
+                -   finding: Different geometry and count.
+                    match: Same chip pair advertised but four connections and two
+                        mounting holes described.
+                    status: conflict
+                    url: https://ifuturetech.org/product/ens160aht21-air-quality-environmental-measurement-sensor-module/
+                    use: Reject bore and pitch transfer.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: air_quality_temperature_humidity
+            taxonomy_6: ens160_aht21
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ENS160 air quality sensor sold as AHT21 pair
+            url_chat: ''
+            variant: ENS160+AHT21 blue PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007487109675.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress
+open_questions:
+- Measure board and U-shaped slot, mounting hole and sensor positions; implement slot-capable
+    board geometry.
+- Verify sensor markings, interface mode and board input voltage; assess temperature
+    bias.
+part_number_aliexpress: '1005007487109675'
+photo_metrology:
+    corroboration:
+    -   error_mm: 0.5
+        independent: false
+        mm: 24
+        option: Sole pictured ENS160+AHT21 board
+        source: MSalamon nominal module length rounded to whole mm
+        span: width
+    -   error_mm: 0.5
+        independent: false
+        mm: 19
+        option: Sole pictured ENS160+AHT21 board
+        source: MSalamon nominal module depth rounded to whole mm
+        span: height
+    provisional:
+        basis: One eight-hole header bank, square VIN, seven round contacts and separate
+            straight eight-pin strip. Estimate on PCB only. Ratio supported by comparison
+            carrier dimensions.
+        limits: A 2 mm grid would imply a 18.6 mm long board versus approximately
+            24 mm comparison. Multiply estimates by measured pitch divided by 2.54.
+            Verify on a sample.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        bounds_px:
+        - 236
+        - 86
+        - 724
+        - 471
+        error_px: 2
+        face: front
+        image: Gallery 5 upper face in 960 x 960
+        option: Sole pictured ENS160+AHT21 board
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        points_px:
+            BEGIN:
+            - 558
+            - 262
+            END:
+            - 656
+            - 261
+            ENS:
+            - 414
+            - 176
+            H1:
+            - 288
+            - 141
+            HUM:
+            - 606
+            - 209
+            INNER:
+            - 606
+            - 139
+            J1.1:
+            - 298
+            - 450
+            J1.2:
+            - 350
+            - 450
+            J1.3:
+            - 402
+            - 450
+            J1.4:
+            - 455
+            - 450
+            J1.5:
+            - 508
+            - 450
+            J1.6:
+            - 560
+            - 450
+            J1.7:
+            - 613
+            - 450
+            J1.8:
+            - 665
+            - 450
+            OUTER:
+            - 606
+            - 113
+            SLOT_IL:
+            - 556
+            - 206
+            SLOT_IR:
+            - 656
+            - 206
+            SLOT_L:
+            - 528
+            - 206
+            SLOT_R:
+            - 684
+            - 206
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+        source: Bare blue edges with eight holes at bottom. Exclude strip.
+        straight_on: true
+    -   axis: x
+        bounds_px:
+        - 236
+        - 492
+        - 724
+        - 877
+        error_px: 2
+        face: rear
+        image: Gallery 5 lower face in 960 x 960
+        option: Sole pictured ENS160+AHT21 board
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        points_px:
+            BEGIN:
+            - 403
+            - 668
+            END:
+            - 305
+            - 666
+            H1:
+            - 672
+            - 547
+            INNER:
+            - 354
+            - 545
+            J1.1:
+            - 663
+            - 855
+            J1.2:
+            - 611
+            - 855
+            J1.3:
+            - 559
+            - 855
+            J1.4:
+            - 506
+            - 855
+            J1.5:
+            - 454
+            - 855
+            J1.6:
+            - 401
+            - 855
+            J1.7:
+            - 348
+            - 855
+            J1.8:
+            - 296
+            - 855
+            OUTER:
+            - 354
+            - 520
+            SLOT_IL:
+            - 405
+            - 612
+            SLOT_IR:
+            - 305
+            - 612
+            SLOT_L:
+            - 432
+            - 612
+            SLOT_R:
+            - 276
+            - 612
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+        source: Same top. Reverse has VIN at right. Mirror X once.
+        straight_on: true
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing front and reverse product images.
+    limits: No verified board dimension, pad pitch or independent metric reference
+        is stated to scale the slot and remaining web. The loose header supplies no
+        documented calibration.
+    needed: Measured outer PCB, U-slot inner and outer edges and web, bore and eight
+        contact centres, with verified sensor identity.
+    observations: Front and reverse artwork expose the U-shaped through-slot and its
+        inner tongue, one mounting bore and eight interface pads. Reverse labels are
+        INT, CS, ADD/MISO, SDA/MOSI, SCL/SCK, GND, 3V3 and VIN; separate header is
+        shown.
+    option: Sole pictured ENS160+AHT21 board
+shortlist_rank: 67
+sources:
+    listing: https://www.aliexpress.com/item/1005007487109675.html
+study_geometry:
+    basis: Gallery 5 lid edges about 62 px square. Approximate 3 mm envelopes with
+        illustrative heights, no ports or leads. Two left packages approximately 50
+        x 60 px. Omit smaller devices, header and passives. Verify airflow, heating
+        and height. Markers and relief are display only.
+    boxes:
+    -   - Gas
+        - silver
+        - 8.62
+        - 4.36
+        - 0
+        - 3
+        - 3
+        - 1
+    -   - Humidity
+        - silver
+        - 17.93
+        - 5.96
+        - 0
+        - 3
+        - 3
+        - 0.9
+    -   - Device1
+        - charcoal
+        - 2.3
+        - 7.5
+        - 0
+        - 2.4
+        - 3
+        - 1.2
+    -   - Device2
+        - charcoal
+        - 2.3
+        - 11.3
+        - 0
+        - 2.4
+        - 3
+        - 1.2
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-27'
+    evidence: HZWDONE Store item 1005007487109675. Sole blue board, no selector. Gallery
+        1 paired faces and loose eight-way strip. 2 and 3 angled front show 160 and
+        AHT30. 4 includes a loose strip and less distinct markings. 5 front and reverse
+        show one row from opposite sides. 6 rotated rear. Same hole, U-slot, square
+        VIN and eight positions. Important conflict. Title advertises AHT21 but photographed
+        can in 2, 3 and 5 reads AHT30. This study documents the pictured interface
+        only. Neither installed IC confirmed. Expanded Specifications say analog output
+        while Description and silk indicate digital I2C and SPI. Seller VDD 1.71 to
+        1.98 V is not a verified VIN rating. Three broken seller-local image references
+        after the text, zero usable description panels. All six gallery images captured.
+        No manual shown.
+    option: Sole pictured ENS160+AHT21 board
+    uncertainty: Provisional 2.54 mm pitch. Check actual sensor revision, slot and
+        neck, temperature bias, bore and plating, VIN and 3V3 directions and limits,
+        mode straps, interrupt and pull-ups. No verified CCS811 compatibility.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Verify 17.78 mm end span, exact metal lids and bare outline on delivery.
+    option: Sole pictured ENS160+AHT21 board
+    primary: https://www.aliexpress.com/item/1005007487109675.html
+    question: Can the blue single-bore board size and slot be cross-checked?
+    sources:
+    -   finding: Module stated as 24 x 19 mm. No edge arrows or tolerance.
+        match: MOD_1 and MOD_14 face photos agree after rotation on eight labels,
+            square VIN, two 822 networks, regulator pair, single bore, asymmetric
+            rear tracks and rounded inverted U. Sensor lid differs from AHT30.
+        status: candidate
+        url: https://sklep.msalamon.pl/produkt/ens160-aht21-czujnik-jakosci-powietrza-wilgotnosci-i-temperatury/
+        use: Compare nominal envelope to provisional estimate. Whole millimetre rounding
+            allowance 0.5. No independent revision, dimensions or component transfer.
+    -   finding: Different geometry and count.
+        match: Same chip pair advertised but four connections and two mounting holes
+            described.
+        status: conflict
+        url: https://ifuturetech.org/product/ens160aht21-air-quality-environmental-measurement-sensor-module/
+        use: Reject bore and pitch transfer.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: air_quality_temperature_humidity
+taxonomy_5_capital: Air Quality Temperature Humidity
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: ai
+taxonomy_5_length_3: air
+taxonomy_5_length_4: air_
+taxonomy_5_length_5: air_q
+taxonomy_5_upper: AIR_QUALITY_TEMPERATURE_HUMIDITY
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AI
+taxonomy_5_upper_length_3: AIR
+taxonomy_5_upper_length_4: AIR_
+taxonomy_5_upper_length_5: AIR_Q
+taxonomy_6: ens160_aht21
+taxonomy_6_capital: Ens160 Aht21
+taxonomy_6_first_letter: e
+taxonomy_6_first_letter_upper: E
+taxonomy_6_length_1: e
+taxonomy_6_length_2: en
+taxonomy_6_length_3: ens
+taxonomy_6_length_4: ens1
+taxonomy_6_length_5: ens16
+taxonomy_6_upper: ENS160_AHT21
+taxonomy_6_upper_length_1: E
+taxonomy_6_upper_length_2: EN
+taxonomy_6_upper_length_3: ENS
+taxonomy_6_upper_length_4: ENS1
+taxonomy_6_upper_length_5: ENS16
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ENS160 air quality sensor sold as AHT21 pair
+url_chat: ''
+variant: ENS160+AHT21 blue PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005007487109675.html

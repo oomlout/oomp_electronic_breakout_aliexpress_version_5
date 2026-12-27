@@ -40,10 +40,14 @@ def connector_rows(spec):
 
 
 def build(board, target, catalog, share):
+    from kicad_agents.photo_measure import check_board
+    check_board(board)
     spec = board["interface"]
     if spec.get("kind") == "mixed":
         from breakout_mixed import build as build_mixed
         return build_mixed(board, target, catalog, share)
+    if "breakout_outline" in board or board.get("corner_radius_mm"):
+        raise ValueError("Use explicit mixed connector positions with a custom outline")
     terminal = spec.get("kind") == "screw_terminal"
     part = spec["terminal_id" if terminal else "header_id"]
     family = "terminal_block" if terminal else "header"

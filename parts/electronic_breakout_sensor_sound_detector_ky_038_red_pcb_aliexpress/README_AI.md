@@ -1,0 +1,884 @@
+<!-- oomp:readme:start -->
+# KY-038 microphone sound detector · AI notes
+
+Part ID `electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/15a3f2](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress) · BIP39 **between buzz outside replace** · MD5-6 `15A3F2`
+
+[Exact item](https://www.aliexpress.com/item/1005007037346128.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 35.5 × 15 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/sound/detector/ky_038/red_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller offers distinct KY-038 and KY-037 options; selected KY-038 image shows a red board with small microphone, trimmer and four-pin header.
+
+**Dimensions** · Panel 2 arrows stop at the laminate short edges excluding posts and across the fork tips. Use the stated 35.5 x 15 as a provisional box. Compare independently in 800 px square originals. Gallery 5 4 px allowance at about 17 px/mm supports a 0.6 mm limit between picked joints including solder blur. Rear four contacts span 7.93 vs 7.62 mm. Trimmer joints span 5.15 vs 5.08 in the other direction. Registration checked on the asymmetric top land J4. Rear reflected X gives &#91;28.57,0.99&#93; vs &#91;28.47,0.97&#93; on front. H1 differs by about 0.1. Reading estimates 1.36 mm rear and 0.94 front, excluding reference uncertainty. Material and tolerances unknown. Assume 1.6 mm stock.
+
+**Fork** · Reject printed 8.5 mm as a calibration check. Rear inner tips &#91;98,225&#93; and &#91;43,372&#93; project to a 9.32 mm mouth, off by 0.82. Front &#91;751,529&#93; and &#91;672,665&#93; give 9.39, off by 0.89. Both exceed 0.6. Both agree on a wider opening. Use rear traced outline only, Y 3.1 to 12.4, inset to X 30.8. AT BT AB BB mark transitions, model about R1 internal corners and square tips. Check before fit. Capsule hides the upper return on front. No rectangular substitute.
+
+**Opening** · Bright aperture inside metal rim, opposite edges on each near surface. Rear spans about 4.03 and 4.19, front about 4.12 mm. Estimate 4.1 at &#91;8.8,7.7&#93;. Check ring plating, actual drill, screw purpose, nut and head near strip. Least straight web about 5.25 mm. No hardware assumed.
+
+**Contacts** · Rear row projects X 2.45 to 2.53 and Y 3.78 to 11.71 at intervals 2.65, 2.63, 2.65. Use 2.65 for observed centres. At the fork S and G flank the opening, plus lies inward on top edge. Keep isolated from header nets. Additional rear circle by mic joints, bright junction above trimmer and two small openings in oblong lands near capsule retained as unknowns. Upper oblong partly hidden on front. J4 and J6 close to top, J3 close to bottom within rear reading error. Verify all edge clearances. No traces or hidden contacts inferred.
+
+Trimmer face. Pins exit left, fork right. Top left in mm, right and down. Bore offset from centre right and up.
+
+### Connector study · 2026-12-27 · KY-038
+
+- R
+- e
+- a
+- l
+- p
+- o
+- y
+- 
+- E
+- l
+- e
+- c
+- t
+- r
+- o
+- n
+- i
+- c
+- 
+- C
+- o
+- m
+- p
+- o
+- n
+- e
+- n
+- t
+- s
+- 
+- W
+- h
+- o
+- l
+- e
+- s
+- a
+- l
+- e
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- i
+- t
+- e
+- m
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 7
+- 0
+- 3
+- 7
+- 3
+- 4
+- 6
+- 1
+- 2
+- 8
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- K
+- Y
+- -
+- 0
+- 3
+- 8
+- .
+- 
+- S
+- e
+- v
+- e
+- n
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+- s
+- .
+- 
+- 1
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- s
+- 
+- t
+- w
+- o
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- s
+- ,
+- 
+- 2
+- ,
+- 
+- 3
+- 
+- a
+- n
+- d
+- 
+- 7
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- e
+- 
+- l
+- a
+- r
+- g
+- e
+- r
+- 
+- e
+- n
+- d
+- -
+- f
+- a
+- c
+- i
+- n
+- g
+- 
+- K
+- Y
+- -
+- 0
+- 3
+- 7
+- 
+- w
+- i
+- t
+- h
+- 
+- H
+- W
+- -
+- 4
+- 8
+- 4
+- 
+- r
+- e
+- a
+- r
+- .
+- 
+- 4
+- 
+- a
+- n
+- d
+- 
+- 6
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- s
+- m
+- a
+- l
+- l
+- 
+- t
+- o
+- p
+- -
+- f
+- a
+- c
+- i
+- n
+- g
+- 
+- c
+- a
+- p
+- s
+- u
+- l
+- e
+- ,
+- 
+- W
+- 
+- 1
+- 0
+- 4
+- 
+- t
+- r
+- i
+- m
+- m
+- e
+- r
+- ,
+- 
+- e
+- i
+- g
+- h
+- t
+- -
+- p
+- i
+- n
+- 
+- p
+- a
+- c
+- k
+- a
+- g
+- e
+- 
+- a
+- n
+- d
+- 
+- A
+- O
+- 
+- G
+- 
+- +
+- 
+- D
+- O
+- 
+- b
+- y
+- 
+- a
+- 
+- b
+- e
+- n
+- t
+- 
+- s
+- t
+- r
+- i
+- p
+- .
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- m
+- a
+- t
+- c
+- h
+- i
+- n
+- g
+- 
+- u
+- n
+- d
+- e
+- r
+- s
+- i
+- d
+- e
+- 
+- w
+- i
+- t
+- h
+- 
+- f
+- o
+- r
+- k
+- ,
+- 
+- m
+- e
+- t
+- a
+- l
+- 
+- r
+- i
+- m
+- ,
+- 
+- f
+- o
+- u
+- r
+- 
+- s
+- o
+- l
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- ,
+- 
+- w
+- h
+- i
+- t
+- e
+- 
+- s
+- t
+- i
+- c
+- k
+- e
+- r
+- 
+- a
+- n
+- d
+- 
+- t
+- r
+- i
+- m
+- m
+- e
+- r
+- 
+- t
+- r
+- i
+- o
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- g
+- e
+- n
+- e
+- r
+- i
+- c
+- 
+- K
+- Y
+- 
+- S
+- e
+- n
+- s
+- o
+- r
+- 
+- M
+- o
+- d
+- u
+- l
+- e
+- 
+- a
+- n
+- d
+- 
+- V
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- R
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- .
+- 
+- M
+- a
+- n
+- u
+- a
+- l
+- 
+- h
+- a
+- s
+- 
+- n
+- o
+- 
+- m
+- o
+- d
+- e
+- l
+- .
+- 
+- R
+- e
+- a
+- d
+- 
+- b
+- o
+- t
+- h
+- 
+- e
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- s
+- e
+- l
+- l
+- e
+- r
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- 
+- a
+- t
+- 
+- f
+- u
+- l
+- l
+- 
+- r
+- e
+- s
+- o
+- l
+- u
+- t
+- i
+- o
+- n
+- .
+- 
+- C
+- o
+- r
+- r
+- e
+- c
+- t
+- i
+- o
+- n
+- 
+- t
+- o
+- 
+- t
+- h
+- e
+- 
+- D
+- e
+- c
+- e
+- m
+- b
+- e
+- r
+- 
+- r
+- e
+- v
+- i
+- e
+- w
+- s
+- 
+- a
+- b
+- o
+- v
+- e
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 1
+- 
+- a
+- n
+- d
+- 
+- i
+- t
+- s
+- 
+- 3
+- 
+- m
+- m
+- 
+- b
+- o
+- r
+- e
+- ,
+- 
+- 3
+- 4
+- .
+- 6
+- 
+- m
+- m
+- 
+- l
+- e
+- n
+- g
+- t
+- h
+- 
+- a
+- n
+- d
+- 
+- 5
+- 
+- V
+- 
+- c
+- l
+- a
+- i
+- m
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- b
+- e
+- 
+- K
+- Y
+- -
+- 0
+- 3
+- 7
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 2
+- 
+- l
+- a
+- b
+- e
+- l
+- s
+- 
+- K
+- Y
+- -
+- 0
+- 3
+- 8
+- 
+- a
+- n
+- d
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- 3
+- 5
+- .
+- 5
+- 
+- x
+- 
+- 1
+- 5
+- 
+- m
+- m
+- 
+- P
+- C
+- B
+- 
+- w
+- i
+- t
+- h
+- 
+- 8
+- .
+- 5
+- 
+- m
+- m
+- 
+- o
+- p
+- e
+- n
+- i
+- n
+- g
+- 
+- a
+- n
+- d
+- 
+- L
+- M
+- 3
+- 9
+- 3
+- 
+- c
+- l
+- a
+- i
+- m
+- .
+- 
+- T
+- h
+- e
+- 
+- 4
+- 
+- t
+- o
+- 
+- 6
+- 
+- V
+- 
+- a
+- n
+- d
+- 
+- 3
+- 
+- t
+- o
+- 
+- 2
+- 4
+- 
+- V
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- c
+- o
+- n
+- f
+- l
+- i
+- c
+- t
+- .
+- 
+- N
+- e
+- i
+- t
+- h
+- e
+- r
+- 
+- v
+- e
+- r
+- i
+- f
+- i
+- e
+- d
+- .
+
+Study only. Eleven drawing positions. Verify fork width and radius, bore size and purpose, header pitch and reach, extra land functions, microphone height, actual marking, output behaviour and supply before use.
+
+### Physical checks
+
+- Measure forked outline, mounting-hole centre and microphone height; add verified non-rectangular board support before building.
+- Confirm actual supply range and delivered comparator marking.
+
+J1 top to bottom. Separate positions J2 through J8. Trimmer up. Pins left, microphone right. AO G + DO. Auxiliary positions independent. Estimated from both faces. Rear positions shown through board.
+
+Blue adjuster up. Bent four-pin strip exits left. Small capsule at right. OOMP four-way short and long right-angle headers have symbols and 1 x 4 grids, 2.54 mm pitch, 1.7 mm lands and 1 mm drill. Both use the same horizontal STEP projecting 10.04 mm from the axis. Rear photo suggests roughly 8 to 9 mm from joints to post ends. Pin length, bend, pitch and drill uncertain. Candidate left clearance 1.6 to 1.68 mm across observed centres. Straight header is upright. Retain surveyed row and independent display bodies. No verified land pattern. Auxiliary functions, LED states, pin levels, comparator identity, voltage and fit.
+
+### Seller gallery
+
+- The selected image is explicitly captioned KY-038 and shows a forked microphone end and a central mounting hole.
+- Header labels include analog and digital outputs; actual order and comparator operation need verification.
+- The seller KY-038 description image labels physical header order AO, G, +, DO and identifies an LM393 and a 3 mm positioning hole.
+- The selected board has a forked microphone end; the existing mixed-study outline generator represents rectangles only.
+
+### Discrepancies
+
+- Seller image claims 4-6 V working voltage in one place and VCC input 3-24 V elsewhere; actual supported supply is unresolved.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

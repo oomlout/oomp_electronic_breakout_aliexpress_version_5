@@ -1,0 +1,1987 @@
+bip_39_2_word_array:
+- model
+- ask
+bip_39_2_word_no_space: modelask
+bip_39_2_word_space: model ask
+bip_39_2_word_underscore: model_ask
+bip_39_3_word_array:
+- model
+- ask
+- nuclear
+bip_39_3_word_no_space: modelasknuclear
+bip_39_3_word_space: model ask nuclear
+bip_39_3_word_underscore: model_ask_nuclear
+bip_39_4_word_array:
+- model
+- ask
+- nuclear
+- awesome
+bip_39_4_word_no_space: modelasknuclearawesome
+bip_39_4_word_space: model ask nuclear awesome
+bip_39_4_word_underscore: model_ask_nuclear_awesome
+bip_39_full_array:
+- model
+- ask
+- nuclear
+- awesome
+- stool
+- shop
+- imitate
+- tuna
+- thought
+- pull
+- vessel
+- basket
+bip_39_full_no_space: modelasknuclearawesomestoolshopimitatetunathoughtpullvesselbasket
+bip_39_full_space: model ask nuclear awesome stool shop imitate tuna thought pull
+    vessel basket
+bip_39_full_underscore: model_ask_nuclear_awesome_stool_shop_imitate_tuna_thought_pull_vessel_basket
+breakout_pcb_height: 35.4
+breakout_pcb_width: 17.5
+components:
+-   item: Left holes
+    marking: Nine exposed positions
+    quantity: 1
+    status: unmatched
+-   item: Right holes
+    marking: Nine exposed positions
+    quantity: 1
+    status: unmatched
+-   item: Programming strip
+    marking: Six bent posts
+    quantity: 1
+    status: unmatched
+-   item: Selector
+    marking: Three posts and one link
+    quantity: 1
+    status: unmatched
+-   item: USB socket
+    marking: Type-C
+    quantity: 1
+    status: unmatched
+-   item: Bridge chip
+    marking: Apparent FT232RL
+    quantity: 1
+    status: unmatched
+-   item: Pitch comparison
+    marking: Assumed grid only
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+    status: candidate
+coordinate_system: Component face, USB up. Millimetres from top left, positive right
+    and down.
+corner_radius_mm: 0
+description: USB-to-TTL serial adapter with a six-pin programming header, additional
+    signal pads and voltage-selection jumper.
+directory: parts/electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+electronics:
+    function: USB serial adapter with two side rows, programming header and selector.
+    matching_notes: Nine-pin OOMP header used only as a pitch comparison for bare
+        side holes. The six-pin right-angle short and long candidates both have compatible
+        count and assumed grid. Pin length, drill, land and bend offsets unknown.
+        A three-pin upright candidate cannot establish jumper fit. No accepted bodies.
+    placement_assumption: Chip side with Type-C socket up and male header down.
+    unknowns: Chip identity, USB routing, link wiring, signal order, voltage limits
+        and clearances.
+geometry_evidence:
+    connectors: Front J3 projects about 5.7 mm beyond the bottom edge. DTR and GND
+        at the two ends appear plausible. Middle legends obscured, so use local H1
+        to H6 throughout. Selector left and middle appear linked. Left 5V and right
+        3.3V markings do not establish continuity or logic voltage. J1 first two legends
+        run together. Keep RSD literally as seen. Check every assignment and the actual
+        chip.
+    registration: USB up. Project the four rear edges of the review photo and reflect
+        horizontally. Left and right side holes withheld from the fit agree to within
+        0.36 mm on the assumed scale. J3 span 12.41 mm and J4 span 4.83 mm against
+        assumed 12.70 and 5.08. Regularise about the observed row midpoints at nominal
+        pitch. Use front centres for J1 and J2. Reading allowances about 0.63 x 0.92
+        mm front, 1.90 x 2.20 mm rear exceed some edge margins including J3 at 1.3
+        mm from the lower edge. No known drill diameter, copper, mounting holes or
+        safe clearance.
+    scale: Gallery 7, 750 px. 247 px between the first and last left holes at an assumed
+        8 x 2.54 mm gives 0.08227 mm/px. Bare edges 213 x 430 px give 17.52 x 35.37
+        mm. Use 17.5 by 35.4 mm. Right span 248 px gives 20.40 mm. Seller 43 by 17
+        mm lacks endpoints and disagrees with bare aspect. No independent metric standard.
+        If actual pitch is 2 mm, rescale by 2/2.54. Material and tolerances unknown.
+        Red mask. Square corners estimated. Thickness 1.6 mm for display.
+    usb:
+        limits: Check lip, insertion space, tab geometry, shell height and mating
+            clearance. Four support joints separate from fine solder tails. Internal
+            USB mating positions and routing unknown. No USB footprint or fit solid.
+        projected_bounds_ltrb_mm:
+        - 4.3
+        - -0.5
+        - 13.2
+        - 6.7
+        source: Gallery 7 front shell projection only. USB enters from top edge towards
+            positive Y.
+id: electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+id_no_class: electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+id_no_size: electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+id_no_type: electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+identity_evidence: Selected Type-C option shows red board with USB-C socket, six-pin
+    header and voltage jumper; seller identifies FT232RL.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_9
+        inventory_item: Left holes
+        location_basis: All nine visible on both faces. Upper pair unclear. Copper
+            and drills unknown.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 0.9
+        - 12
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - L1
+        - L2
+        - SLEEP
+        - CTS
+        - 3V3
+        - 5V
+        - RXL
+        - TXL
+        - LG
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_9
+        inventory_item: Right holes
+        location_basis: All nine visible on both faces. Check RSD legend. Copper and
+            drills unknown.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 16.5
+        - 12
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - DCD
+        - RSD
+        - RG
+        - RI
+        - RXD
+        - VCC
+        - RTS
+        - DTR
+        - TXD
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Programming strip
+        location_basis: Six joints on Type-C review underside. Check right-angle pin
+            length. Copper and drills unknown.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 2.35
+        - 34.1
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - H1
+        - H2
+        - H3
+        - H4
+        - H5
+        - H6
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Selector
+        location_basis: Three rear solder centres under the voltage markings. Link
+            wiring unknown. Copper and drills unknown.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 6.2
+        - 30.9
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - S1
+        - S2
+        - S3
+    guide_layout: indexed_rows
+    key_columns: 1
+    kind: mixed
+    mask: Red
+    model_note: 27 markers only. Bodies, copper and drills omitted.
+    mounting_note: No mounting holes identified. Check socket and edge gaps.
+    numbering: Read down each side then across the header and selector.
+    orientation: Chip side. USB up, six male posts down.
+    pin_descriptions:
+        3V3: Marked 3.3 V. Verify.
+        5V: Marked 5 V. Verify.
+        CTS: Clear to send.
+        DCD: Carrier detect marking.
+        DTR: Data terminal ready.
+        H1: Left end. Possible DTR.
+        H2: Post 2. Signal unknown.
+        H3: Post 3. Signal unknown.
+        H4: Post 4. Signal unknown.
+        H5: Post 5. Signal unknown.
+        H6: Right end. Possible GND.
+        L1: Top left. Legend unclear.
+        L2: Second left. Check label.
+        LG: Left ground marking.
+        RG: Right ground marking.
+        RI: Ring indicator.
+        RSD: Reads RSD. Check label.
+        RTS: Request to send.
+        RXD: Receive data marking.
+        RXL: Receive light marking.
+        S1: Left near 5 V label.
+        S2: Middle link post.
+        S3: Right near 3.3 V label.
+        SLEEP: Sleep status marking.
+        TXD: Transmit data marking.
+        TXL: Transmit light marking.
+        VCC: Supply. Check voltage.
+    pin_names:
+        LG: GND
+        RG: GND
+    pinout_note: Estimated positions. Confirm signals and voltage before use.
+    placement: J3 and J4 use rear joints viewed through the front.
+    row_order: Left holes, right holes, end header, selector.
+    survey:
+    -   - Sides
+        - Nine open holes per side.
+    -   - Header
+        - Six bent posts below chip.
+    -   - Link
+        - Check all three positions.
+    -   - USB
+        - Check shell and overhang.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005007395673301'
+    observations:
+    - Selected image shows red PCB, USB-C connector, six-pin end header, side pads
+        and a jumper marked for voltage selection.
+    - Zoomed image shows DTR among signal labels; seller says it is used for auto-reset.
+    - Seller description claims 43 by 17 mm but does not clearly distinguish USB-C
+        and Mini USB geometries; dimensions left unassigned.
+    - Seller identifies FT232RL and claims selectable 3.3 V or 5 V; verify actual
+        device and jumper behavior.
+    selected_variant: Type-C
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and expanded seller description.
+    store: HZWDONE Store
+md5: 8e81aa5d084d678d5c5f53e0f5abcc09
+md5_10: 8e81aa5d08
+md5_10_upper: 8E81AA5D08
+md5_5: 8e81a
+md5_5_upper: 8E81A
+md5_6: 8e81aa
+md5_6_alpha: 5k696d
+md5_6_alpha_legacy: 5k696
+md5_6_alpha_upper: 5K696D
+md5_6_upper: 8E81AA
+mounting_holes: []
+name: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red Pcb Aliexpress
+name_proper: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red Pcb Aliexpress
+name_space: electronic breakout interface usb serial ft232rl usb c red pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE USB SERIAL FT232RL USB C RED PCB ALIEXPRESS
+observed_interface:
+    cache: web_aliexpress/20261226T231540724267Z
+    front:
+        bare_bounds_ltrb_px:
+        - 268
+        - 125
+        - 481
+        - 555
+        end_header:
+            note: Exposed shafts only. DTR and GND appear at opposite ends. Middle
+                legends partly hidden. No inferred hole centres or electrical mapping.
+            post_x_at_y_580_px:
+            - 294
+            - 325
+            - 356
+            - 388
+            - 419
+            - 451
+        file: gallery-07.avif
+        frame: 750 x 750 px, USB up, origin at upper left, x right and y down. Approximate
+            visual readings to a few pixels.
+        left_top_to_bottom:
+            centres_px:
+            -   - 279
+                - 271
+            -   - 279
+                - 302
+            -   - 279
+                - 333
+            -   - 279
+                - 364
+            -   - 279
+                - 395
+            -   - 279
+                - 426
+            -   - 279
+                - 457
+            -   - 279
+                - 487
+            -   - 279
+                - 518
+            legends:
+            - null
+            - null
+            - SLEEP
+            - CTS
+            - 3.3V
+            - 5V
+            - RXL
+            - TXL
+            - GND
+            note: Upper pair has a continuous rotated legend resembling PWREN/TEN.
+                Division unclear.
+        marking: FTDI and apparent FT232RL on the package. Authenticity unverified.
+        right_top_to_bottom:
+            centres_px:
+            -   - 469
+                - 270
+            -   - 469
+                - 301
+            -   - 469
+                - 332
+            -   - 469
+                - 363
+            -   - 469
+                - 394
+            -   - 469
+                - 425
+            -   - 469
+                - 456
+            -   - 469
+                - 487
+            -   - 469
+                - 518
+            legends:
+            - DCD
+            - RSD
+            - GND
+            - RI
+            - RXD
+            - VCC
+            - RTS
+            - DTR
+            - TXD
+            note: Upper two appear to read DCD and RSD when rotated. Retain RSD as
+                seen pending verification.
+        selector:
+            apparent_post_centres_px:
+            -   - 341
+                - 501
+            -   - 370
+                - 501
+            -   - 403
+                - 501
+            note: Shunt appears over left and middle positions. 5V at left, 3.3V at
+                right. Verify shunt continuity and actual I/O levels. Title mentions
+                5.5V while seller text says 5V.
+        sha256: 01ff66c32b5c543de62c554c104092ea3b4c1ed610fa1b79b0fdf224d0d4440d
+        socket_note: Projected shell only. No independent height or fit clearance.
+            Mating contacts and PCB tails are distinct.
+        socket_shell_ltrb_px:
+        - 320
+        - 119
+        - 428
+        - 207
+    rear_candidate:
+        bare_bounds_ltrb_px:
+        - 268
+        - 125
+        - 481
+        - 555
+        dark_features_px:
+        -   - 350
+            - 185
+        -   - 403
+            - 185
+        end_joints_px:
+        -   - 300
+            - 541
+        -   - 330
+            - 541
+        -   - 361
+            - 541
+        -   - 392
+            - 541
+        -   - 423
+            - 541
+        -   - 454
+            - 541
+        file: gallery-05.avif
+        frame: 750 x 750 px, USB up, unreflected rear. Variant unconfirmed.
+        selector_joints_px:
+        -   - 347
+            - 501
+        -   - 377
+            - 501
+        -   - 407
+            - 501
+        sha256: 556d0104f95a8eeef78c16378da5a5205229d1bf421dee8e78ce3b9073a81ab9
+    scale_check:
+        comparison: Bare front 430/213 = 2.02. Assembly from shell to post tips about
+            505/213 = 2.37. Seller 43/17 = 2.53. No endpoints, explicit pitch or variant-specific
+            width. Gallery 01 repeats the same views.
+        decision: Leave PCB dimensions, drill sizes, tolerances and clearances unset.
+            No visible separate mounting pattern. Do not assume a standard pitch.
+        seller_size_mm:
+        - 43
+        - 17
+    status: Unscaled observations only
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: model ask nuclear awesome
+            bip_39_4_word_underscore: model_ask_nuclear_awesome
+            breakout_pcb_height: 35.4
+            breakout_pcb_width: 17.5
+            components:
+            -   item: Left holes
+                marking: Nine exposed positions
+                quantity: 1
+                status: unmatched
+            -   item: Right holes
+                marking: Nine exposed positions
+                quantity: 1
+                status: unmatched
+            -   item: Programming strip
+                marking: Six bent posts
+                quantity: 1
+                status: unmatched
+            -   item: Selector
+                marking: Three posts and one link
+                quantity: 1
+                status: unmatched
+            -   item: USB socket
+                marking: Type-C
+                quantity: 1
+                status: unmatched
+            -   item: Bridge chip
+                marking: Apparent FT232RL
+                quantity: 1
+                status: unmatched
+            -   item: Pitch comparison
+                marking: Assumed grid only
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+                status: candidate
+            coordinate_system: Component face, USB up. Millimetres from top left,
+                positive right and down.
+            corner_radius_mm: 0
+            description: USB-to-TTL serial adapter with a six-pin programming header,
+                additional signal pads and voltage-selection jumper.
+            directory: parts\electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+            electronics:
+                function: USB serial adapter with two side rows, programming header
+                    and selector.
+                matching_notes: Nine-pin OOMP header used only as a pitch comparison
+                    for bare side holes. The six-pin right-angle short and long candidates
+                    both have compatible count and assumed grid. Pin length, drill,
+                    land and bend offsets unknown. A three-pin upright candidate cannot
+                    establish jumper fit. No accepted bodies.
+                placement_assumption: Chip side with Type-C socket up and male header
+                    down.
+                unknowns: Chip identity, USB routing, link wiring, signal order, voltage
+                    limits and clearances.
+            geometry_evidence:
+                connectors: Front J3 projects about 5.7 mm beyond the bottom edge.
+                    DTR and GND at the two ends appear plausible. Middle legends obscured,
+                    so use local H1 to H6 throughout. Selector left and middle appear
+                    linked. Left 5V and right 3.3V markings do not establish continuity
+                    or logic voltage. J1 first two legends run together. Keep RSD
+                    literally as seen. Check every assignment and the actual chip.
+                registration: USB up. Project the four rear edges of the review photo
+                    and reflect horizontally. Left and right side holes withheld from
+                    the fit agree to within 0.36 mm on the assumed scale. J3 span
+                    12.41 mm and J4 span 4.83 mm against assumed 12.70 and 5.08. Regularise
+                    about the observed row midpoints at nominal pitch. Use front centres
+                    for J1 and J2. Reading allowances about 0.63 x 0.92 mm front,
+                    1.90 x 2.20 mm rear exceed some edge margins including J3 at 1.3
+                    mm from the lower edge. No known drill diameter, copper, mounting
+                    holes or safe clearance.
+                scale: Gallery 7, 750 px. 247 px between the first and last left holes
+                    at an assumed 8 x 2.54 mm gives 0.08227 mm/px. Bare edges 213
+                    x 430 px give 17.52 x 35.37 mm. Use 17.5 by 35.4 mm. Right span
+                    248 px gives 20.40 mm. Seller 43 by 17 mm lacks endpoints and
+                    disagrees with bare aspect. No independent metric standard. If
+                    actual pitch is 2 mm, rescale by 2/2.54. Material and tolerances
+                    unknown. Red mask. Square corners estimated. Thickness 1.6 mm
+                    for display.
+                usb:
+                    limits: Check lip, insertion space, tab geometry, shell height
+                        and mating clearance. Four support joints separate from fine
+                        solder tails. Internal USB mating positions and routing unknown.
+                        No USB footprint or fit solid.
+                    projected_bounds_ltrb_mm:
+                    - 4.3
+                    - -0.5
+                    - 13.2
+                    - 6.7
+                    source: Gallery 7 front shell projection only. USB enters from
+                        top edge towards positive Y.
+            identity_evidence: Selected Type-C option shows red board with USB-C socket,
+                six-pin header and voltage jumper; seller identifies FT232RL.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_9
+                    inventory_item: Left holes
+                    location_basis: All nine visible on both faces. Upper pair unclear.
+                        Copper and drills unknown.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 0.9
+                    - 12
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - L1
+                    - L2
+                    - SLEEP
+                    - CTS
+                    - 3V3
+                    - 5V
+                    - RXL
+                    - TXL
+                    - LG
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_9
+                    inventory_item: Right holes
+                    location_basis: All nine visible on both faces. Check RSD legend.
+                        Copper and drills unknown.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 16.5
+                    - 12
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - DCD
+                    - RSD
+                    - RG
+                    - RI
+                    - RXD
+                    - VCC
+                    - RTS
+                    - DTR
+                    - TXD
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Programming strip
+                    location_basis: Six joints on Type-C review underside. Check right-angle
+                        pin length. Copper and drills unknown.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 2.35
+                    - 34.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - H1
+                    - H2
+                    - H3
+                    - H4
+                    - H5
+                    - H6
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Selector
+                    location_basis: Three rear solder centres under the voltage markings.
+                        Link wiring unknown. Copper and drills unknown.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 6.2
+                    - 30.9
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - S1
+                    - S2
+                    - S3
+                guide_layout: indexed_rows
+                key_columns: 1
+                kind: mixed
+                mask: Red
+                model_note: 27 markers only. Bodies, copper and drills omitted.
+                mounting_note: No mounting holes identified. Check socket and edge
+                    gaps.
+                numbering: Read down each side then across the header and selector.
+                orientation: Chip side. USB up, six male posts down.
+                pin_descriptions:
+                    3V3: Marked 3.3 V. Verify.
+                    5V: Marked 5 V. Verify.
+                    CTS: Clear to send.
+                    DCD: Carrier detect marking.
+                    DTR: Data terminal ready.
+                    H1: Left end. Possible DTR.
+                    H2: Post 2. Signal unknown.
+                    H3: Post 3. Signal unknown.
+                    H4: Post 4. Signal unknown.
+                    H5: Post 5. Signal unknown.
+                    H6: Right end. Possible GND.
+                    L1: Top left. Legend unclear.
+                    L2: Second left. Check label.
+                    LG: Left ground marking.
+                    RG: Right ground marking.
+                    RI: Ring indicator.
+                    RSD: Reads RSD. Check label.
+                    RTS: Request to send.
+                    RXD: Receive data marking.
+                    RXL: Receive light marking.
+                    S1: Left near 5 V label.
+                    S2: Middle link post.
+                    S3: Right near 3.3 V label.
+                    SLEEP: Sleep status marking.
+                    TXD: Transmit data marking.
+                    TXL: Transmit light marking.
+                    VCC: Supply. Check voltage.
+                pin_names:
+                    LG: GND
+                    RG: GND
+                pinout_note: Estimated positions. Confirm signals and voltage before
+                    use.
+                placement: J3 and J4 use rear joints viewed through the front.
+                row_order: Left holes, right holes, end header, selector.
+                survey:
+                -   - Sides
+                    - Nine open holes per side.
+                -   - Header
+                    - Six bent posts below chip.
+                -   - Link
+                    - Check all three positions.
+                -   - USB
+                    - Check shell and overhang.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005007395673301'
+                observations:
+                - Selected image shows red PCB, USB-C connector, six-pin end header,
+                    side pads and a jumper marked for voltage selection.
+                - Zoomed image shows DTR among signal labels; seller says it is used
+                    for auto-reset.
+                - Seller description claims 43 by 17 mm but does not clearly distinguish
+                    USB-C and Mini USB geometries; dimensions left unassigned.
+                - Seller identifies FT232RL and claims selectable 3.3 V or 5 V; verify
+                    actual device and jumper behavior.
+                selected_variant: Type-C
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and expanded seller description.
+                store: HZWDONE Store
+            md5: 8e81aa5d084d678d5c5f53e0f5abcc09
+            md5_6_alpha: 5k696d
+            md5_6_alpha_legacy: 5k696
+            md5_6_alpha_upper: 5K696D
+            mounting_holes: []
+            name: electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Usb Serial Ft232Rl Usb C Red
+                Pcb Aliexpress
+            name_space: electronic breakout interface usb serial ft232rl usb c red
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE USB SERIAL FT232RL USB C RED
+                PCB ALIEXPRESS
+            observed_interface:
+                cache: web_aliexpress/20261226T231540724267Z
+                front:
+                    bare_bounds_ltrb_px:
+                    - 268
+                    - 125
+                    - 481
+                    - 555
+                    end_header:
+                        note: Exposed shafts only. DTR and GND appear at opposite
+                            ends. Middle legends partly hidden. No inferred hole centres
+                            or electrical mapping.
+                        post_x_at_y_580_px:
+                        - 294
+                        - 325
+                        - 356
+                        - 388
+                        - 419
+                        - 451
+                    file: gallery-07.avif
+                    frame: 750 x 750 px, USB up, origin at upper left, x right and
+                        y down. Approximate visual readings to a few pixels.
+                    left_top_to_bottom:
+                        centres_px:
+                        -   - 279
+                            - 271
+                        -   - 279
+                            - 302
+                        -   - 279
+                            - 333
+                        -   - 279
+                            - 364
+                        -   - 279
+                            - 395
+                        -   - 279
+                            - 426
+                        -   - 279
+                            - 457
+                        -   - 279
+                            - 487
+                        -   - 279
+                            - 518
+                        legends:
+                        - null
+                        - null
+                        - SLEEP
+                        - CTS
+                        - 3.3V
+                        - 5V
+                        - RXL
+                        - TXL
+                        - GND
+                        note: Upper pair has a continuous rotated legend resembling
+                            PWREN/TEN. Division unclear.
+                    marking: FTDI and apparent FT232RL on the package. Authenticity
+                        unverified.
+                    right_top_to_bottom:
+                        centres_px:
+                        -   - 469
+                            - 270
+                        -   - 469
+                            - 301
+                        -   - 469
+                            - 332
+                        -   - 469
+                            - 363
+                        -   - 469
+                            - 394
+                        -   - 469
+                            - 425
+                        -   - 469
+                            - 456
+                        -   - 469
+                            - 487
+                        -   - 469
+                            - 518
+                        legends:
+                        - DCD
+                        - RSD
+                        - GND
+                        - RI
+                        - RXD
+                        - VCC
+                        - RTS
+                        - DTR
+                        - TXD
+                        note: Upper two appear to read DCD and RSD when rotated. Retain
+                            RSD as seen pending verification.
+                    selector:
+                        apparent_post_centres_px:
+                        -   - 341
+                            - 501
+                        -   - 370
+                            - 501
+                        -   - 403
+                            - 501
+                        note: Shunt appears over left and middle positions. 5V at
+                            left, 3.3V at right. Verify shunt continuity and actual
+                            I/O levels. Title mentions 5.5V while seller text says
+                            5V.
+                    sha256: 01ff66c32b5c543de62c554c104092ea3b4c1ed610fa1b79b0fdf224d0d4440d
+                    socket_note: Projected shell only. No independent height or fit
+                        clearance. Mating contacts and PCB tails are distinct.
+                    socket_shell_ltrb_px:
+                    - 320
+                    - 119
+                    - 428
+                    - 207
+                rear_candidate:
+                    bare_bounds_ltrb_px:
+                    - 268
+                    - 125
+                    - 481
+                    - 555
+                    dark_features_px:
+                    -   - 350
+                        - 185
+                    -   - 403
+                        - 185
+                    end_joints_px:
+                    -   - 300
+                        - 541
+                    -   - 330
+                        - 541
+                    -   - 361
+                        - 541
+                    -   - 392
+                        - 541
+                    -   - 423
+                        - 541
+                    -   - 454
+                        - 541
+                    file: gallery-05.avif
+                    frame: 750 x 750 px, USB up, unreflected rear. Variant unconfirmed.
+                    selector_joints_px:
+                    -   - 347
+                        - 501
+                    -   - 377
+                        - 501
+                    -   - 407
+                        - 501
+                    sha256: 556d0104f95a8eeef78c16378da5a5205229d1bf421dee8e78ce3b9073a81ab9
+                scale_check:
+                    comparison: Bare front 430/213 = 2.02. Assembly from shell to
+                        post tips about 505/213 = 2.37. Seller 43/17 = 2.53. No endpoints,
+                        explicit pitch or variant-specific width. Gallery 01 repeats
+                        the same views.
+                    decision: Leave PCB dimensions, drill sizes, tolerances and clearances
+                        unset. No visible separate mounting pattern. Do not assume
+                        a standard pitch.
+                    seller_size_mm:
+                    - 43
+                    - 17
+                status: Unscaled observations only
+            open_questions:
+            - Measure selected PCB, USB connector overhang, header pitch and jumper
+                clearance.
+            - Verify chip marking and identity, six-pin physical order, DTR function
+                and voltage-selection circuitry.
+            - Confirm supply and logic levels for the actual selected adapter.
+            part_number_aliexpress: '1005007395673301'
+            photo_metrology:
+                corroboration:
+                -   error_mm: 0.4
+                    independent: false
+                    mm: 20.32
+                    option: Type-C
+                    source: Right side row on front
+                    span:
+                    - J2.1
+                    - J2.9
+                -   error_mm: 0.7
+                    independent: false
+                    mm: 12.7
+                    option: Type-C
+                    source: Rear six pin header
+                    span:
+                    - J3.1
+                    - J3.6
+                -   error_mm: 0.7
+                    independent: false
+                    mm: 5.08
+                    option: Type-C
+                    source: Rear selector
+                    span:
+                    - J4.1
+                    - J4.3
+                provisional:
+                    basis: Left nine holes scaled as eight 2.54 mm intervals. Test
+                        right row, end header and selector separately.
+                    limits: Candidate spacing only. A 2 mm grid would scale linear
+                        estimates by 2/2.54. Verify all spans on a sample.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: y
+                    bounds_px:
+                    - 268
+                    - 125
+                    - 481
+                    - 555
+                    error_px: 2
+                    face: front
+                    image: Gallery 7 front 750 px
+                    option: Type-C
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    - J1.9
+                    points_px:
+                        J1.1:
+                        - 279
+                        - 271
+                        J1.2:
+                        - 279
+                        - 302
+                        J1.3:
+                        - 279
+                        - 333
+                        J1.4:
+                        - 279
+                        - 364
+                        J1.5:
+                        - 279
+                        - 395
+                        J1.6:
+                        - 279
+                        - 426
+                        J1.7:
+                        - 279
+                        - 457
+                        J1.8:
+                        - 279
+                        - 487
+                        J1.9:
+                        - 279
+                        - 518
+                        J2.1:
+                        - 469
+                        - 270
+                        J2.2:
+                        - 469
+                        - 301
+                        J2.3:
+                        - 469
+                        - 332
+                        J2.4:
+                        - 469
+                        - 363
+                        J2.5:
+                        - 469
+                        - 394
+                        J2.6:
+                        - 469
+                        - 425
+                        J2.7:
+                        - 469
+                        - 456
+                        J2.8:
+                        - 469
+                        - 487
+                        J2.9:
+                        - 469
+                        - 518
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                            - J1.9
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                            - J2.9
+                    source: Straight bare edges on selected Type-C photo. Exclude
+                        socket lip and projecting pins.
+                    straight_on: true
+                -   edge_samples_px:
+                        bottom:
+                        -   - 120
+                            - 513
+                        -   - 175
+                            - 513
+                        -   - 223
+                            - 512
+                        left:
+                        -   - 117
+                            - 281
+                        -   - 115
+                            - 349
+                        -   - 112
+                            - 493
+                        right:
+                        -   - 231
+                            - 280
+                        -   - 234
+                            - 338
+                        -   - 240
+                            - 499
+                        top:
+                        -   - 125
+                            - 268
+                        -   - 168
+                            - 267
+                        -   - 222
+                            - 267
+                    error_px: 2
+                    face: rear
+                    image: Type-C buyer rear 360 by 640 px
+                    option: Type-C
+                    paired_bounds:
+                        checks:
+                        - J1.1
+                        - J1.2
+                        - J1.3
+                        - J1.4
+                        - J1.5
+                        - J1.6
+                        - J1.7
+                        - J1.8
+                        - J1.9
+                        - J2.1
+                        - J2.2
+                        - J2.3
+                        - J2.4
+                        - J2.5
+                        - J2.6
+                        - J2.7
+                        - J2.8
+                        - J2.9
+                        image: Gallery 7 front 750 px
+                        max_error_mm: 0.65
+                    points_px:
+                        J1.1:
+                        - 227
+                        - 344
+                        J1.2:
+                        - 228
+                        - 361
+                        J1.3:
+                        - 228
+                        - 378
+                        J1.4:
+                        - 229
+                        - 396
+                        J1.5:
+                        - 230
+                        - 413
+                        J1.6:
+                        - 230
+                        - 431
+                        J1.7:
+                        - 231
+                        - 450
+                        J1.8:
+                        - 232
+                        - 469
+                        J1.9:
+                        - 232
+                        - 488
+                        J2.1:
+                        - 124
+                        - 345
+                        J2.2:
+                        - 123
+                        - 362
+                        J2.3:
+                        - 123
+                        - 379
+                        J2.4:
+                        - 123
+                        - 396
+                        J2.5:
+                        - 123
+                        - 414
+                        J2.6:
+                        - 122
+                        - 432
+                        J2.7:
+                        - 122
+                        - 451
+                        J2.8:
+                        - 122
+                        - 469
+                        J2.9:
+                        - 121
+                        - 488
+                        J3.1:
+                        - 222
+                        - 502
+                        J3.2:
+                        - 204
+                        - 502
+                        J3.3:
+                        - 186
+                        - 502
+                        J3.4:
+                        - 167
+                        - 503
+                        J3.5:
+                        - 149
+                        - 503
+                        J3.6:
+                        - 131
+                        - 503
+                        J4.1:
+                        - 193
+                        - 478
+                        J4.2:
+                        - 176
+                        - 478
+                        J4.3:
+                        - 158
+                        - 478
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                            - J1.9
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                            - J2.9
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                            - J3.5
+                            - J3.6
+                        J4:
+                            axis: x
+                            points:
+                            - J4.1
+                            - J4.2
+                            - J4.3
+                    source: Type-C photo review dated 9 June 2026. Four edges of solder
+                        face. USB up. Reflect X once.
+            previous_study_review:
+                blocker: Need a dimensioned, straight-on image of both faces of the
+                    Type-C board, unambiguous six-pin and side-pad mapping, exposed
+                    contact centers and construction, USB housing placement and selector
+                    connections. Verify actual supply and logic behavior.
+                checked: '2026-12-23'
+                evidence:
+                - Selected red USB-C option shows a fitted six-pin end header, two
+                    rows of exposed side contacts, USB-C receptacle and 3.3 V/5 V
+                    selector jumper.
+                - Enlarged photo shows side legends including SLEEP, CTS, 3.3V, 5V,
+                    RXL, TXL, GND on one side and GND, RI, RXD, VCC, RTS, DTR, TXD
+                    on the other. Uppermost labels and six-pin header legends are
+                    partly obscured; none should be assumed electrically connected
+                    from similar names alone.
+                - Seller description says 43 x 17 mm for a listing with both Mini
+                    USB and Type-C options; it does not attribute that size to the
+                    selected PCB. It claims DTR auto-reset and 3.3/5 V selection.
+                option: Type-C
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing, enlarged selected front image and
+                    rear gallery image.
+                limits: No Type-C-specific independent dimensional scale or completely
+                    resolved selector and end-header mapping is supplied; the USB
+                    receptacle mating pins are distinct from board interface contacts.
+                needed: Variant-specific PCB dimensions or a stated verified pitch,
+                    plus physical end-header and selector mapping and USB housing
+                    position.
+                observations: The selected front image shows side contacts and a six-pin
+                    end header; the rear shows side holes and end joints. The selector
+                    and front end-header legends remain partly covered. The visible
+                    bare PCB in the 1280 x 720 front screenshot spans approximately
+                    188 x 378 pixels, about 2.0:1; the unqualified 43 x 17 mm description
+                    is about 2.53:1 and is not a defensible calibration for this image.
+                option: Type-C
+            -   checked: '2026-12-26'
+                images: Exact item in visible in-app browser. Gallery 07 selected
+                    front, 05 shared rear and 01 comparison of both options. Expanded
+                    specifications and description checked.
+                limits: The shared rear has two dark features under the socket with
+                    no visible correspondence to the four lateral Type-C tabs. Neither
+                    the rear nor the text size is assigned to this variant. Do not
+                    transfer underside centres to the Type-C footprint.
+                needed: One measured bare edge or a verified in-plane pitch for this
+                    Type-C revision and a matching square-on underside identifying
+                    the socket, selector and end-header joints.
+                observations: The selected thumbnail failed but its enlargement loaded.
+                    The 750 px front resolves both rows of nine open holes, six projecting
+                    posts and the selector. Three description images were broken seller-local
+                    references. No manual or dimension arrows were visible.
+                option: Type-C
+            shortlist_rank: 35
+            sources:
+                listing: https://www.aliexpress.com/item/1005007395673301.html
+            study_geometry:
+                basis: Display only. All 27 positions use 1 mm markers with thin relief.
+                contact_relief_mm: 0.05
+            study_review:
+                cache: web_aliexpress/20261227T134624903492Z
+                checked: '2026-12-27'
+                evidence:
+                - HZWDONE Store item 1005007395673301. Type-C selected before and
+                    after checking all eight pictures.
+                - Gallery 1 composite, 2 and 3 Mini USB, 4 and 6 oblique Type-C, 7
+                    Type-C front, 8 Mini USB front.
+                - Gallery 5 rear lip and via pattern look closer to Mini USB. Use
+                    the Type-C review pair instead.
+                - Expanded specifications say standard supply. Description lists 3.3
+                    V or 5 V, DTR reset, 500 mA fuse and 43 by 17 mm. Title mentions
+                    5.5 V. Three broken local image references.
+                - Front side holes and review solder joints support a provisional
+                    27-position drawing. This supersedes the earlier unscaled decision
+                    below.
+                option: Type-C
+                uncertainty: Confirm actual pitch, dimensions, all labels, shunt and
+                    USB details physically.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Measure the bare edges, hole centres, shunt links and
+                    clearances on the selected revision.
+                option: Type-C
+                primary: https://www.aliexpress.com/item/1005007395673301.html
+                question: Which rear solder centres belong to the USB-C option, and
+                    is there a bare size?
+                sources:
+                -   cache: web_aliexpress/20261227_supplementary
+                    finding: Six header and three link joints visible. No dimension
+                        reference.
+                    images:
+                    -   asset: A504fb9657f13466e9e2b78562d41170aG.jpg
+                        file: front.avif
+                        sha256: 6bcab5bb8ee419110e03107f952994592ad9c426b56e3610df10e36f904af372
+                    -   asset: A21b502121c564f878a7400bb438f999bR.jpg
+                        file: rear.avif
+                        sha256: 7e557f9ef303487615e17614ac946cadd92c48c7d04141f688bd6937f5721504
+                    match: Type-C review of 9 June 2026, paired photographs. Red solder
+                        mask, wide socket, two stacks of three parts under it, six
+                        projecting pins, two nine-hole rows and selector. Four underside
+                        shell joints and two locating features. All 18 holes match
+                        after reflection.
+                    status: matched
+                    url: https://www.aliexpress.com/item/1005007395673301.html#nav-review
+                    use: Project the solder face for J3 and J4 only. No electrical
+                        assignments from photos.
+                -   finding: 2.54 mm pitch and module 36 by 19 mm. Lists DTR RX TX
+                        VCC CTS GND.
+                    match: Type-C with six end pins and 18 additional positions. Side
+                        names and order differ.
+                    status: candidate
+                    url: https://makerselectronics.com/product/ftdi-ft232rl-3-3-or-5v-type-c/
+                    use: Pitch hypothesis only. Do not transfer signal map or size.
+                -   finding: Similar 36 by 19 mm claim with no bare endpoints.
+                    match: Same nominal Type-C family and repeated description.
+                    status: candidate
+                    url: https://circuit-electronics.com/product/ftdi-module-usb-to-ttl-ft232rl-type-c-usb/
+                    use: Duplicate text gives no independent support.
+                -   finding: 2.54 mm and 36 by 18 by 11 mm. Lists DTR RXD TXD VCC
+                        CTS GND.
+                    match: Six positions and USB-C, revision uncertain.
+                    status: candidate
+                    url: https://parts4laptops.eu/en/communication-modules/3575-communication-module-usb-to-ttl-uart-rs232-serial-port-with-type-c-usb-connector.html
+                    use: Compare header count and plausible pitch only. Envelope and
+                        pin order unconfirmed.
+                -   finding: 17 by 32.5 mm gives a different aspect.
+                    match: Related six-pin board without a verified matching USB-C
+                        variant.
+                    status: conflict
+                    url: https://store.dremc.com.au/en-us/products/ftdi-ft232rl-usb-to-ttl-serial-converter
+                    use: Exclude from geometry.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: usb_serial
+            taxonomy_5: ft232rl
+            taxonomy_6: usb_c
+            taxonomy_7: red_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: FT232RL USB-C serial adapter, red PCB
+            url_chat: ''
+            variant: Red Type-C option with six-pin output header; Mini USB is a separate
+                option.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007395673301.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress
+open_questions:
+- Measure selected PCB, USB connector overhang, header pitch and jumper clearance.
+- Verify chip marking and identity, six-pin physical order, DTR function and voltage-selection
+    circuitry.
+- Confirm supply and logic levels for the actual selected adapter.
+part_number_aliexpress: '1005007395673301'
+photo_metrology:
+    corroboration:
+    -   error_mm: 0.4
+        independent: false
+        mm: 20.32
+        option: Type-C
+        source: Right side row on front
+        span:
+        - J2.1
+        - J2.9
+    -   error_mm: 0.7
+        independent: false
+        mm: 12.7
+        option: Type-C
+        source: Rear six pin header
+        span:
+        - J3.1
+        - J3.6
+    -   error_mm: 0.7
+        independent: false
+        mm: 5.08
+        option: Type-C
+        source: Rear selector
+        span:
+        - J4.1
+        - J4.3
+    provisional:
+        basis: Left nine holes scaled as eight 2.54 mm intervals. Test right row,
+            end header and selector separately.
+        limits: Candidate spacing only. A 2 mm grid would scale linear estimates by
+            2/2.54. Verify all spans on a sample.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: y
+        bounds_px:
+        - 268
+        - 125
+        - 481
+        - 555
+        error_px: 2
+        face: front
+        image: Gallery 7 front 750 px
+        option: Type-C
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        - J1.9
+        points_px:
+            J1.1:
+            - 279
+            - 271
+            J1.2:
+            - 279
+            - 302
+            J1.3:
+            - 279
+            - 333
+            J1.4:
+            - 279
+            - 364
+            J1.5:
+            - 279
+            - 395
+            J1.6:
+            - 279
+            - 426
+            J1.7:
+            - 279
+            - 457
+            J1.8:
+            - 279
+            - 487
+            J1.9:
+            - 279
+            - 518
+            J2.1:
+            - 469
+            - 270
+            J2.2:
+            - 469
+            - 301
+            J2.3:
+            - 469
+            - 332
+            J2.4:
+            - 469
+            - 363
+            J2.5:
+            - 469
+            - 394
+            J2.6:
+            - 469
+            - 425
+            J2.7:
+            - 469
+            - 456
+            J2.8:
+            - 469
+            - 487
+            J2.9:
+            - 469
+            - 518
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+                - J1.9
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+                - J2.9
+        source: Straight bare edges on selected Type-C photo. Exclude socket lip and
+            projecting pins.
+        straight_on: true
+    -   edge_samples_px:
+            bottom:
+            -   - 120
+                - 513
+            -   - 175
+                - 513
+            -   - 223
+                - 512
+            left:
+            -   - 117
+                - 281
+            -   - 115
+                - 349
+            -   - 112
+                - 493
+            right:
+            -   - 231
+                - 280
+            -   - 234
+                - 338
+            -   - 240
+                - 499
+            top:
+            -   - 125
+                - 268
+            -   - 168
+                - 267
+            -   - 222
+                - 267
+        error_px: 2
+        face: rear
+        image: Type-C buyer rear 360 by 640 px
+        option: Type-C
+        paired_bounds:
+            checks:
+            - J1.1
+            - J1.2
+            - J1.3
+            - J1.4
+            - J1.5
+            - J1.6
+            - J1.7
+            - J1.8
+            - J1.9
+            - J2.1
+            - J2.2
+            - J2.3
+            - J2.4
+            - J2.5
+            - J2.6
+            - J2.7
+            - J2.8
+            - J2.9
+            image: Gallery 7 front 750 px
+            max_error_mm: 0.65
+        points_px:
+            J1.1:
+            - 227
+            - 344
+            J1.2:
+            - 228
+            - 361
+            J1.3:
+            - 228
+            - 378
+            J1.4:
+            - 229
+            - 396
+            J1.5:
+            - 230
+            - 413
+            J1.6:
+            - 230
+            - 431
+            J1.7:
+            - 231
+            - 450
+            J1.8:
+            - 232
+            - 469
+            J1.9:
+            - 232
+            - 488
+            J2.1:
+            - 124
+            - 345
+            J2.2:
+            - 123
+            - 362
+            J2.3:
+            - 123
+            - 379
+            J2.4:
+            - 123
+            - 396
+            J2.5:
+            - 123
+            - 414
+            J2.6:
+            - 122
+            - 432
+            J2.7:
+            - 122
+            - 451
+            J2.8:
+            - 122
+            - 469
+            J2.9:
+            - 121
+            - 488
+            J3.1:
+            - 222
+            - 502
+            J3.2:
+            - 204
+            - 502
+            J3.3:
+            - 186
+            - 502
+            J3.4:
+            - 167
+            - 503
+            J3.5:
+            - 149
+            - 503
+            J3.6:
+            - 131
+            - 503
+            J4.1:
+            - 193
+            - 478
+            J4.2:
+            - 176
+            - 478
+            J4.3:
+            - 158
+            - 478
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+                - J1.9
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+                - J2.9
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+                - J3.5
+                - J3.6
+            J4:
+                axis: x
+                points:
+                - J4.1
+                - J4.2
+                - J4.3
+        source: Type-C photo review dated 9 June 2026. Four edges of solder face.
+            USB up. Reflect X once.
+previous_study_review:
+    blocker: Need a dimensioned, straight-on image of both faces of the Type-C board,
+        unambiguous six-pin and side-pad mapping, exposed contact centers and construction,
+        USB housing placement and selector connections. Verify actual supply and logic
+        behavior.
+    checked: '2026-12-23'
+    evidence:
+    - Selected red USB-C option shows a fitted six-pin end header, two rows of exposed
+        side contacts, USB-C receptacle and 3.3 V/5 V selector jumper.
+    - Enlarged photo shows side legends including SLEEP, CTS, 3.3V, 5V, RXL, TXL,
+        GND on one side and GND, RI, RXD, VCC, RTS, DTR, TXD on the other. Uppermost
+        labels and six-pin header legends are partly obscured; none should be assumed
+        electrically connected from similar names alone.
+    - Seller description says 43 x 17 mm for a listing with both Mini USB and Type-C
+        options; it does not attribute that size to the selected PCB. It claims DTR
+        auto-reset and 3.3/5 V selection.
+    option: Type-C
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing, enlarged selected front image and rear gallery
+        image.
+    limits: No Type-C-specific independent dimensional scale or completely resolved
+        selector and end-header mapping is supplied; the USB receptacle mating pins
+        are distinct from board interface contacts.
+    needed: Variant-specific PCB dimensions or a stated verified pitch, plus physical
+        end-header and selector mapping and USB housing position.
+    observations: The selected front image shows side contacts and a six-pin end header;
+        the rear shows side holes and end joints. The selector and front end-header
+        legends remain partly covered. The visible bare PCB in the 1280 x 720 front
+        screenshot spans approximately 188 x 378 pixels, about 2.0:1; the unqualified
+        43 x 17 mm description is about 2.53:1 and is not a defensible calibration
+        for this image.
+    option: Type-C
+-   checked: '2026-12-26'
+    images: Exact item in visible in-app browser. Gallery 07 selected front, 05 shared
+        rear and 01 comparison of both options. Expanded specifications and description
+        checked.
+    limits: The shared rear has two dark features under the socket with no visible
+        correspondence to the four lateral Type-C tabs. Neither the rear nor the text
+        size is assigned to this variant. Do not transfer underside centres to the
+        Type-C footprint.
+    needed: One measured bare edge or a verified in-plane pitch for this Type-C revision
+        and a matching square-on underside identifying the socket, selector and end-header
+        joints.
+    observations: The selected thumbnail failed but its enlargement loaded. The 750
+        px front resolves both rows of nine open holes, six projecting posts and the
+        selector. Three description images were broken seller-local references. No
+        manual or dimension arrows were visible.
+    option: Type-C
+shortlist_rank: 35
+sources:
+    listing: https://www.aliexpress.com/item/1005007395673301.html
+study_geometry:
+    basis: Display only. All 27 positions use 1 mm markers with thin relief.
+    contact_relief_mm: 0.05
+study_review:
+    cache: web_aliexpress/20261227T134624903492Z
+    checked: '2026-12-27'
+    evidence:
+    - HZWDONE Store item 1005007395673301. Type-C selected before and after checking
+        all eight pictures.
+    - Gallery 1 composite, 2 and 3 Mini USB, 4 and 6 oblique Type-C, 7 Type-C front,
+        8 Mini USB front.
+    - Gallery 5 rear lip and via pattern look closer to Mini USB. Use the Type-C review
+        pair instead.
+    - Expanded specifications say standard supply. Description lists 3.3 V or 5 V,
+        DTR reset, 500 mA fuse and 43 by 17 mm. Title mentions 5.5 V. Three broken
+        local image references.
+    - Front side holes and review solder joints support a provisional 27-position
+        drawing. This supersedes the earlier unscaled decision below.
+    option: Type-C
+    uncertainty: Confirm actual pitch, dimensions, all labels, shunt and USB details
+        physically.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Measure the bare edges, hole centres, shunt links and clearances on
+        the selected revision.
+    option: Type-C
+    primary: https://www.aliexpress.com/item/1005007395673301.html
+    question: Which rear solder centres belong to the USB-C option, and is there a
+        bare size?
+    sources:
+    -   cache: web_aliexpress/20261227_supplementary
+        finding: Six header and three link joints visible. No dimension reference.
+        images:
+        -   asset: A504fb9657f13466e9e2b78562d41170aG.jpg
+            file: front.avif
+            sha256: 6bcab5bb8ee419110e03107f952994592ad9c426b56e3610df10e36f904af372
+        -   asset: A21b502121c564f878a7400bb438f999bR.jpg
+            file: rear.avif
+            sha256: 7e557f9ef303487615e17614ac946cadd92c48c7d04141f688bd6937f5721504
+        match: Type-C review of 9 June 2026, paired photographs. Red solder mask,
+            wide socket, two stacks of three parts under it, six projecting pins,
+            two nine-hole rows and selector. Four underside shell joints and two locating
+            features. All 18 holes match after reflection.
+        status: matched
+        url: https://www.aliexpress.com/item/1005007395673301.html#nav-review
+        use: Project the solder face for J3 and J4 only. No electrical assignments
+            from photos.
+    -   finding: 2.54 mm pitch and module 36 by 19 mm. Lists DTR RX TX VCC CTS GND.
+        match: Type-C with six end pins and 18 additional positions. Side names and
+            order differ.
+        status: candidate
+        url: https://makerselectronics.com/product/ftdi-ft232rl-3-3-or-5v-type-c/
+        use: Pitch hypothesis only. Do not transfer signal map or size.
+    -   finding: Similar 36 by 19 mm claim with no bare endpoints.
+        match: Same nominal Type-C family and repeated description.
+        status: candidate
+        url: https://circuit-electronics.com/product/ftdi-module-usb-to-ttl-ft232rl-type-c-usb/
+        use: Duplicate text gives no independent support.
+    -   finding: 2.54 mm and 36 by 18 by 11 mm. Lists DTR RXD TXD VCC CTS GND.
+        match: Six positions and USB-C, revision uncertain.
+        status: candidate
+        url: https://parts4laptops.eu/en/communication-modules/3575-communication-module-usb-to-ttl-uart-rs232-serial-port-with-type-c-usb-connector.html
+        use: Compare header count and plausible pitch only. Envelope and pin order
+            unconfirmed.
+    -   finding: 17 by 32.5 mm gives a different aspect.
+        match: Related six-pin board without a verified matching USB-C variant.
+        status: conflict
+        url: https://store.dremc.com.au/en-us/products/ftdi-ft232rl-usb-to-ttl-serial-converter
+        use: Exclude from geometry.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: usb_serial
+taxonomy_4_capital: Usb Serial
+taxonomy_4_first_letter: u
+taxonomy_4_first_letter_upper: U
+taxonomy_4_length_1: u
+taxonomy_4_length_2: us
+taxonomy_4_length_3: usb
+taxonomy_4_length_4: usb_
+taxonomy_4_length_5: usb_s
+taxonomy_4_upper: USB_SERIAL
+taxonomy_4_upper_length_1: U
+taxonomy_4_upper_length_2: US
+taxonomy_4_upper_length_3: USB
+taxonomy_4_upper_length_4: USB_
+taxonomy_4_upper_length_5: USB_S
+taxonomy_5: ft232rl
+taxonomy_5_capital: Ft232Rl
+taxonomy_5_first_letter: f
+taxonomy_5_first_letter_upper: F
+taxonomy_5_length_1: f
+taxonomy_5_length_2: ft
+taxonomy_5_length_3: ft2
+taxonomy_5_length_4: ft23
+taxonomy_5_length_5: ft232
+taxonomy_5_upper: FT232RL
+taxonomy_5_upper_length_1: F
+taxonomy_5_upper_length_2: FT
+taxonomy_5_upper_length_3: FT2
+taxonomy_5_upper_length_4: FT23
+taxonomy_5_upper_length_5: FT232
+taxonomy_6: usb_c
+taxonomy_6_capital: Usb C
+taxonomy_6_first_letter: u
+taxonomy_6_first_letter_upper: U
+taxonomy_6_length_1: u
+taxonomy_6_length_2: us
+taxonomy_6_length_3: usb
+taxonomy_6_length_4: usb_
+taxonomy_6_length_5: usb_c
+taxonomy_6_upper: USB_C
+taxonomy_6_upper_length_1: U
+taxonomy_6_upper_length_2: US
+taxonomy_6_upper_length_3: USB
+taxonomy_6_upper_length_4: USB_
+taxonomy_6_upper_length_5: USB_C
+taxonomy_7: red_pcb
+taxonomy_7_capital: Red Pcb
+taxonomy_7_first_letter: r
+taxonomy_7_first_letter_upper: R
+taxonomy_7_length_1: r
+taxonomy_7_length_2: re
+taxonomy_7_length_3: red
+taxonomy_7_length_4: red_
+taxonomy_7_length_5: red_p
+taxonomy_7_upper: RED_PCB
+taxonomy_7_upper_length_1: R
+taxonomy_7_upper_length_2: RE
+taxonomy_7_upper_length_3: RED
+taxonomy_7_upper_length_4: RED_
+taxonomy_7_upper_length_5: RED_P
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: FT232RL USB-C serial adapter, red PCB
+url_chat: ''
+variant: Red Type-C option with six-pin output header; Mini USB is a separate option.
+webpage_aliexpress: https://www.aliexpress.com/item/1005007395673301.html

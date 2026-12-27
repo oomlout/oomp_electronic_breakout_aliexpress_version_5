@@ -1,0 +1,866 @@
+<!-- oomp:readme:start -->
+# ENS160 air quality sensor sold as AHT21 pair · AI notes
+
+Part ID `electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/e16d2e](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress) · BIP39 **thumb harvest near cry** · MD5-6 `E16D2E`
+
+[Exact item](https://www.aliexpress.com/item/1005007487109675.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 23.64 × 18.65 mm · Provisional scale · 2.54 mm pitch assumed
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/environmental/air_quality_temperature_humidity/ens160_aht21/blue_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller title identifies ENS160 and AHT21; product photo shows blue board with two sensor packages and a sensor on a U-shaped isolated PCB tongue.
+
+**Outline** · Gallery 5 front and rear surfaces each 488 x 385 px. Ratio 1.268 versus 1.263 from comparison. Assume square corners and nominal 1.6 mm stock. Material and tolerances unknown. Relative scale only. Seven gaps span 367 px on each face. Front steps 52 52 53 53 52 53 52, rear in VIN order 52 52 53 52 53 53 52. Drift under two pixels. Reflected rear centres agree within 0.11 mm. At the assumed pitch both views predict 23.64 x 18.65 mm, about 0.36 and 0.35 below comparison. Reading errors 0.46 and 0.40 exclude pitch uncertainty.
+
+**Slot** · White aperture measured on gallery 5 upper at Y 206, edges X 528, 556, 656 and 684. Rear at Y 612 X 276, 305, 405 and 432. Upper run Y 113 to 139 vs 520 to 545 on rear. Front outer turn starts about &#91;528,161&#93; and ends near &#91;577,113&#93;. Outer right turn near &#91;636,113&#93; to &#91;684,161&#93;. Inner turn Y 139 to 161. At Y 252 front spans X 531 to 567 and 645 to 679, at 261 X 537 to 570 and 644 to 673, rounded ends near &#91;558,274&#93; and &#91;656,272&#93;. Smooth symmetric arc estimates. About 1.3 mm top web and slot, 1.94 mm right web, 4.85 mm tongue, 3.6 mm neck between rounded ends. Inspect actual cutter radii and neck before mounting.
+
+**Opening** · Front horizontal inner rim X 255 to 320 at Y 140. Rear X 638 to 703 at Y 546. Allow roughly 66 px or 3.2 mm. Metal ring excluded. Top and left webs 1.06 and 0.92 mm estimated. Check head clearance, fastener and edge web on sample. No mechanical rating.
+
+Sensor face, square VIN bottom left. Millimetres right and down from top left. Hole offset right and up from centre.
+
+### Connector study · 2026-12-27 · Sole pictured ENS160+AHT21 board
+
+- H
+- Z
+- W
+- D
+- O
+- N
+- E
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- i
+- t
+- e
+- m
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 7
+- 4
+- 8
+- 7
+- 1
+- 0
+- 9
+- 6
+- 7
+- 5
+- .
+- 
+- S
+- o
+- l
+- e
+- 
+- b
+- l
+- u
+- e
+- 
+- b
+- o
+- a
+- r
+- d
+- ,
+- 
+- n
+- o
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- o
+- r
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- p
+- a
+- i
+- r
+- e
+- d
+- 
+- f
+- a
+- c
+- e
+- s
+- 
+- a
+- n
+- d
+- 
+- l
+- o
+- o
+- s
+- e
+- 
+- e
+- i
+- g
+- h
+- t
+- -
+- w
+- a
+- y
+- 
+- s
+- t
+- r
+- i
+- p
+- .
+- 
+- 2
+- 
+- a
+- n
+- d
+- 
+- 3
+- 
+- a
+- n
+- g
+- l
+- e
+- d
+- 
+- f
+- r
+- o
+- n
+- t
+- 
+- s
+- h
+- o
+- w
+- 
+- 1
+- 6
+- 0
+- 
+- a
+- n
+- d
+- 
+- A
+- H
+- T
+- 3
+- 0
+- .
+- 
+- 4
+- 
+- i
+- n
+- c
+- l
+- u
+- d
+- e
+- s
+- 
+- a
+- 
+- l
+- o
+- o
+- s
+- e
+- 
+- s
+- t
+- r
+- i
+- p
+- 
+- a
+- n
+- d
+- 
+- l
+- e
+- s
+- s
+- 
+- d
+- i
+- s
+- t
+- i
+- n
+- c
+- t
+- 
+- m
+- a
+- r
+- k
+- i
+- n
+- g
+- s
+- .
+- 
+- 5
+- 
+- f
+- r
+- o
+- n
+- t
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- v
+- e
+- r
+- s
+- e
+- 
+- s
+- h
+- o
+- w
+- 
+- o
+- n
+- e
+- 
+- r
+- o
+- w
+- 
+- f
+- r
+- o
+- m
+- 
+- o
+- p
+- p
+- o
+- s
+- i
+- t
+- e
+- 
+- s
+- i
+- d
+- e
+- s
+- .
+- 
+- 6
+- 
+- r
+- o
+- t
+- a
+- t
+- e
+- d
+- 
+- r
+- e
+- a
+- r
+- .
+- 
+- S
+- a
+- m
+- e
+- 
+- h
+- o
+- l
+- e
+- ,
+- 
+- U
+- -
+- s
+- l
+- o
+- t
+- ,
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- V
+- I
+- N
+- 
+- a
+- n
+- d
+- 
+- e
+- i
+- g
+- h
+- t
+- 
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+- s
+- .
+- 
+- I
+- m
+- p
+- o
+- r
+- t
+- a
+- n
+- t
+- 
+- c
+- o
+- n
+- f
+- l
+- i
+- c
+- t
+- .
+- 
+- T
+- i
+- t
+- l
+- e
+- 
+- a
+- d
+- v
+- e
+- r
+- t
+- i
+- s
+- e
+- s
+- 
+- A
+- H
+- T
+- 2
+- 1
+- 
+- b
+- u
+- t
+- 
+- p
+- h
+- o
+- t
+- o
+- g
+- r
+- a
+- p
+- h
+- e
+- d
+- 
+- c
+- a
+- n
+- 
+- i
+- n
+- 
+- 2
+- ,
+- 
+- 3
+- 
+- a
+- n
+- d
+- 
+- 5
+- 
+- r
+- e
+- a
+- d
+- s
+- 
+- A
+- H
+- T
+- 3
+- 0
+- .
+- 
+- T
+- h
+- i
+- s
+- 
+- s
+- t
+- u
+- d
+- y
+- 
+- d
+- o
+- c
+- u
+- m
+- e
+- n
+- t
+- s
+- 
+- t
+- h
+- e
+- 
+- p
+- i
+- c
+- t
+- u
+- r
+- e
+- d
+- 
+- i
+- n
+- t
+- e
+- r
+- f
+- a
+- c
+- e
+- 
+- o
+- n
+- l
+- y
+- .
+- 
+- N
+- e
+- i
+- t
+- h
+- e
+- r
+- 
+- i
+- n
+- s
+- t
+- a
+- l
+- l
+- e
+- d
+- 
+- I
+- C
+- 
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- e
+- d
+- .
+- 
+- E
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- s
+- a
+- y
+- 
+- a
+- n
+- a
+- l
+- o
+- g
+- 
+- o
+- u
+- t
+- p
+- u
+- t
+- 
+- w
+- h
+- i
+- l
+- e
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- a
+- n
+- d
+- 
+- s
+- i
+- l
+- k
+- 
+- i
+- n
+- d
+- i
+- c
+- a
+- t
+- e
+- 
+- d
+- i
+- g
+- i
+- t
+- a
+- l
+- 
+- I
+- 2
+- C
+- 
+- a
+- n
+- d
+- 
+- S
+- P
+- I
+- .
+- 
+- S
+- e
+- l
+- l
+- e
+- r
+- 
+- V
+- D
+- D
+- 
+- 1
+- .
+- 7
+- 1
+- 
+- t
+- o
+- 
+- 1
+- .
+- 9
+- 8
+- 
+- V
+- 
+- i
+- s
+- 
+- n
+- o
+- t
+- 
+- a
+- 
+- v
+- e
+- r
+- i
+- f
+- i
+- e
+- d
+- 
+- V
+- I
+- N
+- 
+- r
+- a
+- t
+- i
+- n
+- g
+- .
+- 
+- T
+- h
+- r
+- e
+- e
+- 
+- b
+- r
+- o
+- k
+- e
+- n
+- 
+- s
+- e
+- l
+- l
+- e
+- r
+- -
+- l
+- o
+- c
+- a
+- l
+- 
+- i
+- m
+- a
+- g
+- e
+- 
+- r
+- e
+- f
+- e
+- r
+- e
+- n
+- c
+- e
+- s
+- 
+- a
+- f
+- t
+- e
+- r
+- 
+- t
+- h
+- e
+- 
+- t
+- e
+- x
+- t
+- ,
+- 
+- z
+- e
+- r
+- o
+- 
+- u
+- s
+- a
+- b
+- l
+- e
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- .
+- 
+- A
+- l
+- l
+- 
+- s
+- i
+- x
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- i
+- m
+- a
+- g
+- e
+- s
+- 
+- c
+- a
+- p
+- t
+- u
+- r
+- e
+- d
+- .
+- 
+- N
+- o
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- s
+- h
+- o
+- w
+- n
+- .
+
+Provisional 2.54 mm pitch. Check actual sensor revision, slot and neck, temperature bias, bore and plating, VIN and 3V3 directions and limits, mode straps, interrupt and pull-ups. No verified CCS811 compatibility.
+
+### Physical checks
+
+- Measure board and U-shaped slot, mounting hole and sensor positions; implement slot-capable board geometry.
+- Verify sensor markings, interface mode and board input voltage; assess temperature bias.
+
+Left to right starting at square VIN. Reverse reads INT to VIN. Sensors up. Bore upper left. Eight contacts along bottom. VIN 3V3 GND SCL SDA ADD CS INT. One unsoldered bank. Loose header omitted.
+
+Component face with gas package left of slotted tongue. Bare interface bank at bottom. OOMP straight eight-pin symbol, machine-solder grid and STEP available. Compare the unsoldered bank with 1 x 8 grid and loose straight strip. Bent variant differs. At Y 17.61 a 1.7 mm land would leave about 0.19 mm to edge. Actual pitch, annuli, drills and installation unknown. Eight position markers only. Sensor revision, power routing, VIN range, 3V3 direction, interface selection, address and heater bias.
+
+### Seller gallery
+
+- Reverse image labels INT, CS, ADD/MISO, SDA/MOSI, SCL/SCK, GND, 3V3 and VIN.
+- The reported eCO2 is estimated CO2 equivalent, not a direct CO2 concentration measurement.
+- Selected listing photo shows a substantial U-shaped through-board slot around one sensor; the existing rectangular study generator cannot represent this cutout.
+- Seller text describes I2C/SPI and eCO2 output; a buyer reports sensor self-heating can bias temperature.
+
+### Discrepancies
+
+- Platform AI overview claims direct CCS811 replacement; electrical and software compatibility are unverified.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

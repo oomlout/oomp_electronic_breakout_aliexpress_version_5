@@ -1,0 +1,1984 @@
+bip_39_2_word_array:
+- venture
+- hen
+bip_39_2_word_no_space: venturehen
+bip_39_2_word_space: venture hen
+bip_39_2_word_underscore: venture_hen
+bip_39_3_word_array:
+- venture
+- hen
+- hire
+bip_39_3_word_no_space: venturehenhire
+bip_39_3_word_space: venture hen hire
+bip_39_3_word_underscore: venture_hen_hire
+bip_39_4_word_array:
+- venture
+- hen
+- hire
+- fossil
+bip_39_4_word_no_space: venturehenhirefossil
+bip_39_4_word_space: venture hen hire fossil
+bip_39_4_word_underscore: venture_hen_hire_fossil
+bip_39_full_array:
+- venture
+- hen
+- hire
+- fossil
+- crunch
+- section
+- dinosaur
+- drift
+- save
+- lucky
+- clarify
+- immune
+bip_39_full_no_space: venturehenhirefossilcrunchsectiondinosaurdriftsaveluckyclarifyimmune
+bip_39_full_space: venture hen hire fossil crunch section dinosaur drift save lucky
+    clarify immune
+bip_39_full_underscore: venture_hen_hire_fossil_crunch_section_dinosaur_drift_save_lucky_clarify_immune
+breakout_pcb_height: 19
+breakout_pcb_width: 42
+components:
+-   item: LCD strip
+    marking: Sixteen pins underneath
+    quantity: 1
+    status: unmatched
+-   item: Host strip
+    marking: J1 bent
+    quantity: 1
+    status: unmatched
+-   item: Link and shunt
+    marking: LED
+    quantity: 1
+    status: unmatched
+-   item: LCD candidate
+    marking: Check length
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    status: candidate
+-   item: Host candidate
+    marking: Check bend
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+    status: candidate
+-   item: Link candidate
+    marking: Check pitch
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_2_pin
+    status: candidate
+-   item: Expander
+    marking: PCF8574T
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: P103
+    quantity: 1
+    status: unmatched
+-   item: Transistor
+    marking: 8050 nearby
+    quantity: 1
+    status: unmatched
+-   item: Passives and LED
+    marking: 102 / 472 / POWER
+    status: unmatched
+-   item: Address links
+    marking: A2 A1 A0
+    quantity: 3
+    status: unmatched
+coordinate_system: Component face, LCD row at bottom and host left. Millimetres right
+    and down from upper left. Reflect rear X once.
+corner_radius_mm: 0
+description: Black character LCD adapter with long display solder row, contrast trimmer
+    and four-pin header.
+directory: parts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+electronics:
+    function: Advertised serial adapter for 1602 and 2004 displays. Verify exact IC
+        and protocol.
+    matching_notes: OOMP standard straight sixteen and long-pin right-angle four and
+        two have matching counts, 2.54 mm grids, symbols and models. Straight host
+        and bent LCD would conflict. Lengths, spacing and attachment unverified. No
+        local 8574 search hit. Retain position markers.
+    placement_assumption: Display posts underneath, side host and removable link on
+        top.
+    unknowns: Address links, display data order, pull-ups, supply range, shunt circuit
+        and trim wiring.
+geometry_evidence:
+    address_links:
+        A0:
+        -   - 11.55
+            - 2.07
+        -   - 11.57
+            - 3.49
+        A1:
+        -   - 9.11
+            - 1.94
+        -   - 8.97
+            - 3.54
+        A2:
+        -   - 6.64
+            - 2.02
+        -   - 6.63
+            - 3.56
+        basis: Panel 1 open-looking configuration pairs, estimated pad centres in
+            mm. Confirm fitted state and address logic.
+    clearance: Rear trim triangle under blue adjuster. Keep screwdriver access clear.
+        Reserve space below for display pins, left for host socket and right for fitted
+        shunt. Check standoff and shunt removal travel.
+    contacts: Panel 4 LCD gaps about 2.47 to 2.64, cross spread 0.23 mm. Show 2.592
+        mm average on a straight line at Y 17.52. Panel 1 end positions differ by
+        up to 0.44 mm. J1 follows the printed host reference. J2 and J3 are local
+        names. Power and display nets unknown. L1 at host end is local numbering only.
+    rear: Panel 3 uses three visible corners and via near T1 in panel 4. Allow 4 px
+        on rear and 5 on front, 0.8 mm combined for shared holes. Check two vias next
+        to display, one near POWER and one near MH. Held-out differences 0.05 to 0.29
+        mm. Host and link spans 7.92 and 2.66 versus nominal 7.62 and 2.54 mm. Link
+        just beyond control polygon but between the two end-edge segments. Reading
+        estimates 2.60 front and 3.60 rear include accumulated residuals, larger than
+        the margins and some gaps. Do not drill or assume a standard grid. Verify
+        with calipers and continuity.
+    scale: Correction to previous attempt. Panel 4 arrows 42 mm (1.65 in) parallel
+        to LCD row and 19 mm (0.75 in) across the ends. Offset arrows follow the board
+        edges, excluding the host and shunt. Estimate a rectangular laminate with
+        square corners. Front readings allow 5 px at obscured solder bases and edges,
+        roughly 0.4 mm per end plus 0.2 mm for rounding over a long span. Limit 1.0
+        mm. Panels 1 and 4 each give 38.88 against 38.10 mm for fifteen nominal intervals.
+        Both exceed nominal by 2 percent. Keep the seller outline and pictured spacings
+        as estimates. A nominal display connector cannot establish the exact scale.
+        Assume 1.6 mm laminate. Material and tolerances unknown.
+id: electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+id_no_class: electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+id_no_size: electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+id_no_type: electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+identity_evidence: Seller title identifies PCF8574 LCD adapter and pictures the black
+    backpack layout.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Host strip
+        label_edge: left
+        location_basis: Panel 3 host joints. Printed J1.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 1.74
+        - 5.51
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.64
+        ref: J1
+        signals:
+        - SCL
+        - SDA
+        - H3
+        - GND
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_16
+        inventory_item: LCD strip
+        label_edge: bottom
+        location_basis: Panel 4 solder bases. Check span.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 1.62
+        - 17.52
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        pitch_mm: 2.592
+        ref: J2
+        signals:
+        - L1
+        - L2
+        - L3
+        - L4
+        - L5
+        - L6
+        - L7
+        - L8
+        - L9
+        - L10
+        - L11
+        - L12
+        - L13
+        - L14
+        - L15
+        - L16
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Link and shunt
+        label_edge: right
+        location_basis: Panel 3 link joints. Check shunt.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 40.46
+        - 9.25
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.66
+        ref: J3
+        signals:
+        - LK1
+        - LK2
+    kind: mixed
+    mask: Black
+    model_note: Drawing positions and estimated envelopes only. No copper, contact
+        drills or wiring.
+    mounting_note: No mounting holes seen. Check display clearance.
+    numbering: Host down, LCD left to right, then link down.
+    orientation: Chip up, host left, LCD along bottom.
+    pin_descriptions:
+        GND: Return mark. Verify.
+        H3: Partial VC. Check supply.
+        L1: LCD by host. Net unknown.
+        L10: LCD position 10. Net unknown.
+        L11: LCD position 11. Net unknown.
+        L12: LCD position 12. Net unknown.
+        L13: LCD position 13. Net unknown.
+        L14: LCD position 14. Net unknown.
+        L15: LCD position 15. Net unknown.
+        L16: LCD by link. Net unknown.
+        L2: LCD position 2. Net unknown.
+        L3: LCD position 3. Net unknown.
+        L4: LCD position 4. Net unknown.
+        L5: LCD position 5. Net unknown.
+        L6: LCD position 6. Net unknown.
+        L7: LCD position 7. Net unknown.
+        L8: LCD position 8. Net unknown.
+        L9: LCD position 9. Net unknown.
+        LK1: Upper shunt post.
+        LK2: Lower post near LED.
+        SCL: Clock marking. Verify.
+        SDA: Data marking. Verify.
+    pinout_note: Local numbers only. Verify display order. Check all nets before use.
+    placement: Display tails below board. Host and shunt on top.
+    row_order: Four host pins then L1 to L16 and two link posts.
+    survey:
+    -   - LCD
+        - Sixteen pins below.
+    -   - Host
+        - Left edge marked J1.
+    -   - Link
+        - Shunt near LED.
+    -   - Check
+        - Verify address pads.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller title also says SPI; confirm actual supported interface and chip marking.
+    item: '1005006087330824'
+    observations:
+    - Black narrow PCB has long LCD solder row, blue contrast trimmer, jumper and
+        four-pin header.
+    - Existing blue PCF8574 GPIO expander is a different board layout.
+    selected_variant: 1PCS
+    source: Exact AliExpress listing in visible in-app browser.
+    store: Shenzhen BaoXin Electronic Store Store
+md5: f24d65b02df34f854f9a16bfd094a7b8
+md5_10: f24d65b02d
+md5_10_upper: F24D65B02D
+md5_5: f24d6
+md5_5_upper: F24D6
+md5_6: f24d65
+md5_6_alpha: 9gcpxw
+md5_6_alpha_legacy: 9gcpx
+md5_6_alpha_upper: 9GCPXW
+md5_6_upper: F24D65
+mounting_holes: []
+name: Electronic Breakout Interface Display Adapter I2C Pcf8574 Lcd Backpack Black
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Display Adapter I2C Pcf8574 Lcd Backpack
+    Black Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Display Adapter I2C Pcf8574 Lcd Backpack
+    Black Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Display Adapter I2C Pcf8574 Lcd Backpack
+    Black Pcb Aliexpress
+name_proper: Electronic Breakout Interface Display Adapter I2C Pcf8574 Lcd Backpack
+    Black Pcb Aliexpress
+name_space: electronic breakout interface display adapter i2c pcf8574 lcd backpack
+    black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE DISPLAY ADAPTER I2C PCF8574 LCD BACKPACK
+    BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: venture hen hire fossil
+            bip_39_4_word_underscore: venture_hen_hire_fossil
+            breakout_pcb_height: 19
+            breakout_pcb_width: 42
+            components:
+            -   item: LCD strip
+                marking: Sixteen pins underneath
+                quantity: 1
+                status: unmatched
+            -   item: Host strip
+                marking: J1 bent
+                quantity: 1
+                status: unmatched
+            -   item: Link and shunt
+                marking: LED
+                quantity: 1
+                status: unmatched
+            -   item: LCD candidate
+                marking: Check length
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+                status: candidate
+            -   item: Host candidate
+                marking: Check bend
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+                status: candidate
+            -   item: Link candidate
+                marking: Check pitch
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_2_pin
+                status: candidate
+            -   item: Expander
+                marking: PCF8574T
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: P103
+                quantity: 1
+                status: unmatched
+            -   item: Transistor
+                marking: 8050 nearby
+                quantity: 1
+                status: unmatched
+            -   item: Passives and LED
+                marking: 102 / 472 / POWER
+                status: unmatched
+            -   item: Address links
+                marking: A2 A1 A0
+                quantity: 3
+                status: unmatched
+            coordinate_system: Component face, LCD row at bottom and host left. Millimetres
+                right and down from upper left. Reflect rear X once.
+            corner_radius_mm: 0
+            description: Black character LCD adapter with long display solder row,
+                contrast trimmer and four-pin header.
+            directory: parts\electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+            electronics:
+                function: Advertised serial adapter for 1602 and 2004 displays. Verify
+                    exact IC and protocol.
+                matching_notes: OOMP standard straight sixteen and long-pin right-angle
+                    four and two have matching counts, 2.54 mm grids, symbols and
+                    models. Straight host and bent LCD would conflict. Lengths, spacing
+                    and attachment unverified. No local 8574 search hit. Retain position
+                    markers.
+                placement_assumption: Display posts underneath, side host and removable
+                    link on top.
+                unknowns: Address links, display data order, pull-ups, supply range,
+                    shunt circuit and trim wiring.
+            geometry_evidence:
+                address_links:
+                    A0:
+                    -   - 11.55
+                        - 2.07
+                    -   - 11.57
+                        - 3.49
+                    A1:
+                    -   - 9.11
+                        - 1.94
+                    -   - 8.97
+                        - 3.54
+                    A2:
+                    -   - 6.64
+                        - 2.02
+                    -   - 6.63
+                        - 3.56
+                    basis: Panel 1 open-looking configuration pairs, estimated pad
+                        centres in mm. Confirm fitted state and address logic.
+                clearance: Rear trim triangle under blue adjuster. Keep screwdriver
+                    access clear. Reserve space below for display pins, left for host
+                    socket and right for fitted shunt. Check standoff and shunt removal
+                    travel.
+                contacts: Panel 4 LCD gaps about 2.47 to 2.64, cross spread 0.23 mm.
+                    Show 2.592 mm average on a straight line at Y 17.52. Panel 1 end
+                    positions differ by up to 0.44 mm. J1 follows the printed host
+                    reference. J2 and J3 are local names. Power and display nets unknown.
+                    L1 at host end is local numbering only.
+                rear: Panel 3 uses three visible corners and via near T1 in panel
+                    4. Allow 4 px on rear and 5 on front, 0.8 mm combined for shared
+                    holes. Check two vias next to display, one near POWER and one
+                    near MH. Held-out differences 0.05 to 0.29 mm. Host and link spans
+                    7.92 and 2.66 versus nominal 7.62 and 2.54 mm. Link just beyond
+                    control polygon but between the two end-edge segments. Reading
+                    estimates 2.60 front and 3.60 rear include accumulated residuals,
+                    larger than the margins and some gaps. Do not drill or assume
+                    a standard grid. Verify with calipers and continuity.
+                scale: Correction to previous attempt. Panel 4 arrows 42 mm (1.65
+                    in) parallel to LCD row and 19 mm (0.75 in) across the ends. Offset
+                    arrows follow the board edges, excluding the host and shunt. Estimate
+                    a rectangular laminate with square corners. Front readings allow
+                    5 px at obscured solder bases and edges, roughly 0.4 mm per end
+                    plus 0.2 mm for rounding over a long span. Limit 1.0 mm. Panels
+                    1 and 4 each give 38.88 against 38.10 mm for fifteen nominal intervals.
+                    Both exceed nominal by 2 percent. Keep the seller outline and
+                    pictured spacings as estimates. A nominal display connector cannot
+                    establish the exact scale. Assume 1.6 mm laminate. Material and
+                    tolerances unknown.
+            identity_evidence: Seller title identifies PCF8574 LCD adapter and pictures
+                the black backpack layout.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Host strip
+                    label_edge: left
+                    location_basis: Panel 3 host joints. Printed J1.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 1.74
+                    - 5.51
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.64
+                    ref: J1
+                    signals:
+                    - SCL
+                    - SDA
+                    - H3
+                    - GND
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_16
+                    inventory_item: LCD strip
+                    label_edge: bottom
+                    location_basis: Panel 4 solder bases. Check span.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 1.62
+                    - 17.52
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    - 16
+                    pitch_mm: 2.592
+                    ref: J2
+                    signals:
+                    - L1
+                    - L2
+                    - L3
+                    - L4
+                    - L5
+                    - L6
+                    - L7
+                    - L8
+                    - L9
+                    - L10
+                    - L11
+                    - L12
+                    - L13
+                    - L14
+                    - L15
+                    - L16
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Link and shunt
+                    label_edge: right
+                    location_basis: Panel 3 link joints. Check shunt.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 40.46
+                    - 9.25
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.66
+                    ref: J3
+                    signals:
+                    - LK1
+                    - LK2
+                kind: mixed
+                mask: Black
+                model_note: Drawing positions and estimated envelopes only. No copper,
+                    contact drills or wiring.
+                mounting_note: No mounting holes seen. Check display clearance.
+                numbering: Host down, LCD left to right, then link down.
+                orientation: Chip up, host left, LCD along bottom.
+                pin_descriptions:
+                    GND: Return mark. Verify.
+                    H3: Partial VC. Check supply.
+                    L1: LCD by host. Net unknown.
+                    L10: LCD position 10. Net unknown.
+                    L11: LCD position 11. Net unknown.
+                    L12: LCD position 12. Net unknown.
+                    L13: LCD position 13. Net unknown.
+                    L14: LCD position 14. Net unknown.
+                    L15: LCD position 15. Net unknown.
+                    L16: LCD by link. Net unknown.
+                    L2: LCD position 2. Net unknown.
+                    L3: LCD position 3. Net unknown.
+                    L4: LCD position 4. Net unknown.
+                    L5: LCD position 5. Net unknown.
+                    L6: LCD position 6. Net unknown.
+                    L7: LCD position 7. Net unknown.
+                    L8: LCD position 8. Net unknown.
+                    L9: LCD position 9. Net unknown.
+                    LK1: Upper shunt post.
+                    LK2: Lower post near LED.
+                    SCL: Clock marking. Verify.
+                    SDA: Data marking. Verify.
+                pinout_note: Local numbers only. Verify display order. Check all nets
+                    before use.
+                placement: Display tails below board. Host and shunt on top.
+                row_order: Four host pins then L1 to L16 and two link posts.
+                survey:
+                -   - LCD
+                    - Sixteen pins below.
+                -   - Host
+                    - Left edge marked J1.
+                -   - Link
+                    - Shunt near LED.
+                -   - Check
+                    - Verify address pads.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller title also says SPI; confirm actual supported interface and
+                    chip marking.
+                item: '1005006087330824'
+                observations:
+                - Black narrow PCB has long LCD solder row, blue contrast trimmer,
+                    jumper and four-pin header.
+                - Existing blue PCF8574 GPIO expander is a different board layout.
+                selected_variant: 1PCS
+                source: Exact AliExpress listing in visible in-app browser.
+                store: Shenzhen BaoXin Electronic Store Store
+            md5: f24d65b02df34f854f9a16bfd094a7b8
+            md5_6_alpha: 9gcpxw
+            md5_6_alpha_legacy: 9gcpx
+            md5_6_alpha_upper: 9GCPXW
+            mounting_holes: []
+            name: electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Display Adapter I2C Pcf8574
+                Lcd Backpack Black Pcb Aliexpress
+            name_space: electronic breakout interface display adapter i2c pcf8574
+                lcd backpack black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE DISPLAY ADAPTER I2C PCF8574
+                LCD BACKPACK BLACK PCB ALIEXPRESS
+            open_questions:
+            - Verify PCB dimensions, LCD row pitch and signal mapping, header orientation
+                and trimmer position.
+            part_number_aliexpress: '1005006087330824'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    -   - 51
+                        - 582
+                    -   - 688
+                        - 127
+                    -   - 965
+                        - 329
+                    -   - 332
+                        - 811
+                    error_px: 5
+                    face: front
+                    image: Description 1 at 1000 square
+                    option: 1PCS
+                    plane:
+                        check_span_mm: 38.1
+                        check_span_px:
+                        -   - 333
+                            - 779
+                        -   - 918
+                            - 333
+                        max_error_mm: 1.0
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 42
+                            - 0
+                        -   - 42
+                            - 19
+                        -   - 0
+                            - 19
+                        px:
+                        -   - 51
+                            - 582
+                        -   - 688
+                            - 127
+                        -   - 965
+                            - 329
+                        -   - 332
+                            - 811
+                    points_px:
+                        A0a:
+                        - 265
+                        - 474
+                        A0b:
+                        - 286
+                        - 490
+                        A1a:
+                        - 225
+                        - 500
+                        A1b:
+                        - 246
+                        - 520
+                        A2a:
+                        - 187
+                        - 529
+                        A2b:
+                        - 209
+                        - 547
+                        J2.1:
+                        - 333
+                        - 779
+                        J2.16:
+                        - 918
+                        - 333
+                    source: Same MH front from opposite end. Independent view of LCD
+                        ends and address bridge pairs.
+                -   bounds_px:
+                    -   - 246
+                        - 176
+                    -   - 873
+                        - 466
+                    -   - 714
+                        - 687
+                    -   - 70
+                        - 377
+                    error_px: 5
+                    face: front
+                    image: Description 4 at 1000 square
+                    option: 1PCS
+                    plane:
+                        check_span_mm: 38.1
+                        check_span_px:
+                        -   - 109
+                            - 371
+                        -   - 702
+                            - 659
+                        max_error_mm: 1.0
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 42
+                            - 0
+                        -   - 42
+                            - 19
+                        -   - 0
+                            - 19
+                        px:
+                        -   - 246
+                            - 176
+                        -   - 873
+                            - 466
+                        -   - 714
+                            - 687
+                        -   - 70
+                            - 377
+                    points_px:
+                        AddrVia:
+                        - 425
+                        - 286
+                        BL:
+                        - 70
+                        - 377
+                        IC:
+                        - 465
+                        - 408
+                        J2.1:
+                        - 109
+                        - 371
+                        J2.10:
+                        - 457
+                        - 540
+                        J2.11:
+                        - 497
+                        - 560
+                        J2.12:
+                        - 538
+                        - 579
+                        J2.13:
+                        - 578
+                        - 599
+                        J2.14:
+                        - 619
+                        - 619
+                        J2.15:
+                        - 660
+                        - 639
+                        J2.16:
+                        - 702
+                        - 659
+                        J2.2:
+                        - 147
+                        - 390
+                        J2.3:
+                        - 184
+                        - 407
+                        J2.4:
+                        - 223
+                        - 426
+                        J2.5:
+                        - 261
+                        - 445
+                        J2.6:
+                        - 300
+                        - 464
+                        J2.7:
+                        - 338
+                        - 482
+                        J2.8:
+                        - 378
+                        - 501
+                        J2.9:
+                        - 417
+                        - 521
+                        LCDvia1:
+                        - 556
+                        - 555
+                        LCDvia2:
+                        - 581
+                        - 552
+                        Light:
+                        - 748
+                        - 507
+                        LinkVia:
+                        - 712
+                        - 588
+                        PowerVia:
+                        - 835
+                        - 468
+                        Q:
+                        - 683
+                        - 548
+                        TL:
+                        - 246
+                        - 176
+                        TR:
+                        - 873
+                        - 466
+                    rows:
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                            - J2.9
+                            - J2.10
+                            - J2.11
+                            - J2.12
+                            - J2.13
+                            - J2.14
+                            - J2.15
+                            - J2.16
+                    source: Seller 42 by 19 mm, compare to sixteen display positions
+                        at ME033 spacing. Read solder bases.
+                -   error_px: 4
+                    face: rear
+                    image: Description 3 at 1000 square
+                    option: 1PCS
+                    points_px:
+                        AddrVia:
+                        - 524
+                        - 633
+                        BL:
+                        - 58
+                        - 564
+                        J1.1:
+                        - 275
+                        - 716
+                        J1.2:
+                        - 238
+                        - 681
+                        J1.3:
+                        - 201
+                        - 648
+                        J1.4:
+                        - 164
+                        - 615
+                        J3.1:
+                        - 823
+                        - 284
+                        J3.2:
+                        - 784
+                        - 256
+                        LCDvia1:
+                        - 584
+                        - 311
+                        LCDvia2:
+                        - 613
+                        - 312
+                        LinkVia:
+                        - 744
+                        - 262
+                        PowerVia:
+                        - 934
+                        - 374
+                        TL:
+                        - 326
+                        - 807
+                        TR:
+                        - 976
+                        - 374
+                        Trim1:
+                        - 294
+                        - 538
+                        Trim2:
+                        - 288
+                        - 598
+                        Trim3:
+                        - 372
+                        - 543
+                    registration:
+                        checks:
+                        - LCDvia1
+                        - LCDvia2
+                        - PowerVia
+                        - AddrVia
+                        controls:
+                        - TR
+                        - TL
+                        - BL
+                        - LinkVia
+                        front: Description 4 at 1000 square
+                        max_error_mm: 0.8
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                    source: Keep bare long edge up and reflect X once. Three exposed
+                        corners and via between link and transistor. Check four other
+                        vias.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing selected black backpack front and
+                    reverse photographs.
+                limits: No PCB dimensions or explicitly documented pitch calibrate
+                    both rows. Contact-to-signal mapping and address/jumper wiring
+                    cannot be transferred from a different PCF8574 board.
+                needed: Measured PCB and both row centres, physical signal map, jumper
+                    positions and confirmed fitted controller.
+                observations: A long fitted LCD row runs along one edge, a four-pin
+                    host header projects at the end and a separate two-pin jumper
+                    is pictured fitted. Back view shows the long header body; front
+                    shows contrast trimmer and PCF8574 package.
+                option: 1PCS
+            shortlist_rank: 97
+            sources:
+                listing: https://www.aliexpress.com/item/1005006087330824.html
+            study_geometry:
+                basis: Estimated clearance only. Assume 2.5 mm housings, 6 mm exposed
+                    display pins, 7 mm host projection, 9 mm shunt and 5 mm trimmer
+                    plus adjuster. Side pins simplified. Include major packages, omit
+                    small passives, solder, configuration bridges and attached LCD.
+                boxes:
+                -   - Display
+                    - charcoal
+                    - 21.06
+                    - 17.52
+                    - -4.1
+                    - 41.38
+                    - 2.5
+                    - 2.5
+                -   - Post1
+                    - silver
+                    - 1.62
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post2
+                    - silver
+                    - 4.212
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post3
+                    - silver
+                    - 6.804
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post4
+                    - silver
+                    - 9.396
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post5
+                    - silver
+                    - 11.988
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post6
+                    - silver
+                    - 14.58
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post7
+                    - silver
+                    - 17.172
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post8
+                    - silver
+                    - 19.764
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post9
+                    - silver
+                    - 22.356
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post10
+                    - silver
+                    - 24.948
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post11
+                    - silver
+                    - 27.54
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post12
+                    - silver
+                    - 30.132
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post13
+                    - silver
+                    - 32.724
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post14
+                    - silver
+                    - 35.316
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post15
+                    - silver
+                    - 37.908
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Post16
+                    - silver
+                    - 40.5
+                    - 17.52
+                    - -10.1
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Host
+                    - charcoal
+                    - 1.74
+                    - 9.47
+                    - 0
+                    - 2.5
+                    - 10.42
+                    - 2.5
+                -   - Host1
+                    - silver
+                    - -3.255
+                    - 5.51
+                    - 1.1
+                    - 7.49
+                    - 0.64
+                    - 0.64
+                -   - Host2
+                    - silver
+                    - -3.255
+                    - 8.15
+                    - 1.1
+                    - 7.49
+                    - 0.64
+                    - 0.64
+                -   - Host3
+                    - silver
+                    - -3.255
+                    - 10.79
+                    - 1.1
+                    - 7.49
+                    - 0.64
+                    - 0.64
+                -   - Host4
+                    - silver
+                    - -3.255
+                    - 13.43
+                    - 1.1
+                    - 7.49
+                    - 0.64
+                    - 0.64
+                -   - Link
+                    - charcoal
+                    - 40.46
+                    - 10.58
+                    - 0
+                    - 2.5
+                    - 5.16
+                    - 2.5
+                -   - Shunt
+                    - graphite
+                    - 46.21
+                    - 10.58
+                    - 0.3
+                    - 9
+                    - 5.16
+                    - 2.5
+                -   - Trim
+                    - blue
+                    - 9.4
+                    - 10.5
+                    - 0
+                    - 7
+                    - 7
+                    - 5
+                -   - Expander
+                    - charcoal
+                    - 20.21
+                    - 8.8
+                    - 0
+                    - 10.2
+                    - 7.5
+                    - 2.5
+                -   - Indicator
+                    - ivory
+                    - 37.43
+                    - 6.57
+                    - 0
+                    - 1.6
+                    - 3.2
+                    - 1.1
+                -   - Transistor
+                    - charcoal
+                    - 35.78
+                    - 11.2
+                    - 0
+                    - 3
+                    - 1.6
+                    - 1.2
+                contact_relief_mm: 0.05
+                cylinders:
+                -   - Adjuster
+                    - silver
+                    - 9.4
+                    - 10.5
+                    - 5
+                    - 1.6
+                    - 0.3
+            study_review:
+                checked: '2026-12-27'
+                evidence: Shenzhen BaoXin Electronic Store Store, item 1005006087330824.
+                    Selected Color 1PCS and read back. Gallery 1 is the selected front,
+                    repeated by expanded Description 2. Gallery 2 matches panel 3
+                    rear. Gallery 3 repeats panel 4 with bare dimensions. Gallery
+                    4 and panel 5 show an LCD and a separate red board, no readable
+                    backpack. Panel 1 is another angle on the black MH board. PCF8574T,
+                    3362 and P103 visible. Three 102 resistors, 472 markings, R10,
+                    8050, C1, POWER + and LED visible across the front views. Panel
+                    4 shows T1 near the transistor. Do not assume identical passive
+                    populations. Sixteen solder joints along lower edge with header
+                    fitted on rear. No complete display legend. Host at left, silk
+                    J1, SCL, SDA, partial VC and GND across panels 1, 2 and 4. Right
+                    angled pair near LED with a fitted shunt. No mounting holes seen.
+                    A2, A1 and A0 appear open. No manual seen. Specifications say
+                    Voltage Regulator, supply 2.5-6V and dissipation 5v. These fields
+                    and title SPI are suspect.
+                option: 1PCS
+                uncertainty: Verify supply, address, display order, jumper function,
+                    actual pitches, trim range, fitted parts and all electrical connections
+                    on a sample.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Measure the MH laminate and all three connector spans
+                    before making a socket or cutting a holder.
+                option: 1PCS
+                primary: https://www.aliexpress.com/item/1005006087330824.html
+                question: Which spans can check the dimensions in Description 4?
+                sources:
+                -   finding: Specifies 42 by 19 by 14 mm and 2.54 mm for both strips.
+                    match: ME033 PCF8574T with sixteen straight LCD pins, four bent
+                        host pins, trimmer and opposite link. Extra I2C positions,
+                        111330 and round address pads differ. Reverse also has additional
+                        markings.
+                    status: candidate
+                    url: https://www.gotronic.fr/art-backpack-i2c-pour-lcd-me033-37949.htm
+                    use: Compare the two spans only. No transfer of layout, height
+                        or wiring.
+                -   finding: Seller reports 40 by 18 mm. Different from primary arrows.
+                    match: Similar black carrier with sixteen joints, host, blue trim
+                        and opposite link. Square address pads and different silkscreen.
+                    status: conflict
+                    url: https://core-electronics.com.au/i2c-lcd-backpack-for-1602-to-2004-lcds.html
+                    use: Reject dimensions and pin assignments for this study.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: display_adapter
+            taxonomy_5: i2c
+            taxonomy_6: pcf8574
+            taxonomy_7: lcd_backpack
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: PCF8574 I2C character LCD backpack
+            url_chat: ''
+            variant: 1PCS 1602 and 2004 LCD backpack
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006087330824.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress
+open_questions:
+- Verify PCB dimensions, LCD row pitch and signal mapping, header orientation and
+    trimmer position.
+part_number_aliexpress: '1005006087330824'
+photo_metrology:
+    views:
+    -   bounds_px:
+        -   - 51
+            - 582
+        -   - 688
+            - 127
+        -   - 965
+            - 329
+        -   - 332
+            - 811
+        error_px: 5
+        face: front
+        image: Description 1 at 1000 square
+        option: 1PCS
+        plane:
+            check_span_mm: 38.1
+            check_span_px:
+            -   - 333
+                - 779
+            -   - 918
+                - 333
+            max_error_mm: 1.0
+            mm:
+            -   - 0
+                - 0
+            -   - 42
+                - 0
+            -   - 42
+                - 19
+            -   - 0
+                - 19
+            px:
+            -   - 51
+                - 582
+            -   - 688
+                - 127
+            -   - 965
+                - 329
+            -   - 332
+                - 811
+        points_px:
+            A0a:
+            - 265
+            - 474
+            A0b:
+            - 286
+            - 490
+            A1a:
+            - 225
+            - 500
+            A1b:
+            - 246
+            - 520
+            A2a:
+            - 187
+            - 529
+            A2b:
+            - 209
+            - 547
+            J2.1:
+            - 333
+            - 779
+            J2.16:
+            - 918
+            - 333
+        source: Same MH front from opposite end. Independent view of LCD ends and
+            address bridge pairs.
+    -   bounds_px:
+        -   - 246
+            - 176
+        -   - 873
+            - 466
+        -   - 714
+            - 687
+        -   - 70
+            - 377
+        error_px: 5
+        face: front
+        image: Description 4 at 1000 square
+        option: 1PCS
+        plane:
+            check_span_mm: 38.1
+            check_span_px:
+            -   - 109
+                - 371
+            -   - 702
+                - 659
+            max_error_mm: 1.0
+            mm:
+            -   - 0
+                - 0
+            -   - 42
+                - 0
+            -   - 42
+                - 19
+            -   - 0
+                - 19
+            px:
+            -   - 246
+                - 176
+            -   - 873
+                - 466
+            -   - 714
+                - 687
+            -   - 70
+                - 377
+        points_px:
+            AddrVia:
+            - 425
+            - 286
+            BL:
+            - 70
+            - 377
+            IC:
+            - 465
+            - 408
+            J2.1:
+            - 109
+            - 371
+            J2.10:
+            - 457
+            - 540
+            J2.11:
+            - 497
+            - 560
+            J2.12:
+            - 538
+            - 579
+            J2.13:
+            - 578
+            - 599
+            J2.14:
+            - 619
+            - 619
+            J2.15:
+            - 660
+            - 639
+            J2.16:
+            - 702
+            - 659
+            J2.2:
+            - 147
+            - 390
+            J2.3:
+            - 184
+            - 407
+            J2.4:
+            - 223
+            - 426
+            J2.5:
+            - 261
+            - 445
+            J2.6:
+            - 300
+            - 464
+            J2.7:
+            - 338
+            - 482
+            J2.8:
+            - 378
+            - 501
+            J2.9:
+            - 417
+            - 521
+            LCDvia1:
+            - 556
+            - 555
+            LCDvia2:
+            - 581
+            - 552
+            Light:
+            - 748
+            - 507
+            LinkVia:
+            - 712
+            - 588
+            PowerVia:
+            - 835
+            - 468
+            Q:
+            - 683
+            - 548
+            TL:
+            - 246
+            - 176
+            TR:
+            - 873
+            - 466
+        rows:
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+                - J2.9
+                - J2.10
+                - J2.11
+                - J2.12
+                - J2.13
+                - J2.14
+                - J2.15
+                - J2.16
+        source: Seller 42 by 19 mm, compare to sixteen display positions at ME033
+            spacing. Read solder bases.
+    -   error_px: 4
+        face: rear
+        image: Description 3 at 1000 square
+        option: 1PCS
+        points_px:
+            AddrVia:
+            - 524
+            - 633
+            BL:
+            - 58
+            - 564
+            J1.1:
+            - 275
+            - 716
+            J1.2:
+            - 238
+            - 681
+            J1.3:
+            - 201
+            - 648
+            J1.4:
+            - 164
+            - 615
+            J3.1:
+            - 823
+            - 284
+            J3.2:
+            - 784
+            - 256
+            LCDvia1:
+            - 584
+            - 311
+            LCDvia2:
+            - 613
+            - 312
+            LinkVia:
+            - 744
+            - 262
+            PowerVia:
+            - 934
+            - 374
+            TL:
+            - 326
+            - 807
+            TR:
+            - 976
+            - 374
+            Trim1:
+            - 294
+            - 538
+            Trim2:
+            - 288
+            - 598
+            Trim3:
+            - 372
+            - 543
+        registration:
+            checks:
+            - LCDvia1
+            - LCDvia2
+            - PowerVia
+            - AddrVia
+            controls:
+            - TR
+            - TL
+            - BL
+            - LinkVia
+            front: Description 4 at 1000 square
+            max_error_mm: 0.8
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+        source: Keep bare long edge up and reflect X once. Three exposed corners and
+            via between link and transistor. Check four other vias.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing selected black backpack front and reverse photographs.
+    limits: No PCB dimensions or explicitly documented pitch calibrate both rows.
+        Contact-to-signal mapping and address/jumper wiring cannot be transferred
+        from a different PCF8574 board.
+    needed: Measured PCB and both row centres, physical signal map, jumper positions
+        and confirmed fitted controller.
+    observations: A long fitted LCD row runs along one edge, a four-pin host header
+        projects at the end and a separate two-pin jumper is pictured fitted. Back
+        view shows the long header body; front shows contrast trimmer and PCF8574
+        package.
+    option: 1PCS
+shortlist_rank: 97
+sources:
+    listing: https://www.aliexpress.com/item/1005006087330824.html
+study_geometry:
+    basis: Estimated clearance only. Assume 2.5 mm housings, 6 mm exposed display
+        pins, 7 mm host projection, 9 mm shunt and 5 mm trimmer plus adjuster. Side
+        pins simplified. Include major packages, omit small passives, solder, configuration
+        bridges and attached LCD.
+    boxes:
+    -   - Display
+        - charcoal
+        - 21.06
+        - 17.52
+        - -4.1
+        - 41.38
+        - 2.5
+        - 2.5
+    -   - Post1
+        - silver
+        - 1.62
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post2
+        - silver
+        - 4.212
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post3
+        - silver
+        - 6.804
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post4
+        - silver
+        - 9.396
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post5
+        - silver
+        - 11.988
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post6
+        - silver
+        - 14.58
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post7
+        - silver
+        - 17.172
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post8
+        - silver
+        - 19.764
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post9
+        - silver
+        - 22.356
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post10
+        - silver
+        - 24.948
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post11
+        - silver
+        - 27.54
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post12
+        - silver
+        - 30.132
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post13
+        - silver
+        - 32.724
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post14
+        - silver
+        - 35.316
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post15
+        - silver
+        - 37.908
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Post16
+        - silver
+        - 40.5
+        - 17.52
+        - -10.1
+        - 0.64
+        - 0.64
+        - 6
+    -   - Host
+        - charcoal
+        - 1.74
+        - 9.47
+        - 0
+        - 2.5
+        - 10.42
+        - 2.5
+    -   - Host1
+        - silver
+        - -3.255
+        - 5.51
+        - 1.1
+        - 7.49
+        - 0.64
+        - 0.64
+    -   - Host2
+        - silver
+        - -3.255
+        - 8.15
+        - 1.1
+        - 7.49
+        - 0.64
+        - 0.64
+    -   - Host3
+        - silver
+        - -3.255
+        - 10.79
+        - 1.1
+        - 7.49
+        - 0.64
+        - 0.64
+    -   - Host4
+        - silver
+        - -3.255
+        - 13.43
+        - 1.1
+        - 7.49
+        - 0.64
+        - 0.64
+    -   - Link
+        - charcoal
+        - 40.46
+        - 10.58
+        - 0
+        - 2.5
+        - 5.16
+        - 2.5
+    -   - Shunt
+        - graphite
+        - 46.21
+        - 10.58
+        - 0.3
+        - 9
+        - 5.16
+        - 2.5
+    -   - Trim
+        - blue
+        - 9.4
+        - 10.5
+        - 0
+        - 7
+        - 7
+        - 5
+    -   - Expander
+        - charcoal
+        - 20.21
+        - 8.8
+        - 0
+        - 10.2
+        - 7.5
+        - 2.5
+    -   - Indicator
+        - ivory
+        - 37.43
+        - 6.57
+        - 0
+        - 1.6
+        - 3.2
+        - 1.1
+    -   - Transistor
+        - charcoal
+        - 35.78
+        - 11.2
+        - 0
+        - 3
+        - 1.6
+        - 1.2
+    contact_relief_mm: 0.05
+    cylinders:
+    -   - Adjuster
+        - silver
+        - 9.4
+        - 10.5
+        - 5
+        - 1.6
+        - 0.3
+study_review:
+    checked: '2026-12-27'
+    evidence: Shenzhen BaoXin Electronic Store Store, item 1005006087330824. Selected
+        Color 1PCS and read back. Gallery 1 is the selected front, repeated by expanded
+        Description 2. Gallery 2 matches panel 3 rear. Gallery 3 repeats panel 4 with
+        bare dimensions. Gallery 4 and panel 5 show an LCD and a separate red board,
+        no readable backpack. Panel 1 is another angle on the black MH board. PCF8574T,
+        3362 and P103 visible. Three 102 resistors, 472 markings, R10, 8050, C1, POWER
+        + and LED visible across the front views. Panel 4 shows T1 near the transistor.
+        Do not assume identical passive populations. Sixteen solder joints along lower
+        edge with header fitted on rear. No complete display legend. Host at left,
+        silk J1, SCL, SDA, partial VC and GND across panels 1, 2 and 4. Right angled
+        pair near LED with a fitted shunt. No mounting holes seen. A2, A1 and A0 appear
+        open. No manual seen. Specifications say Voltage Regulator, supply 2.5-6V
+        and dissipation 5v. These fields and title SPI are suspect.
+    option: 1PCS
+    uncertainty: Verify supply, address, display order, jumper function, actual pitches,
+        trim range, fitted parts and all electrical connections on a sample.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Measure the MH laminate and all three connector spans before making
+        a socket or cutting a holder.
+    option: 1PCS
+    primary: https://www.aliexpress.com/item/1005006087330824.html
+    question: Which spans can check the dimensions in Description 4?
+    sources:
+    -   finding: Specifies 42 by 19 by 14 mm and 2.54 mm for both strips.
+        match: ME033 PCF8574T with sixteen straight LCD pins, four bent host pins,
+            trimmer and opposite link. Extra I2C positions, 111330 and round address
+            pads differ. Reverse also has additional markings.
+        status: candidate
+        url: https://www.gotronic.fr/art-backpack-i2c-pour-lcd-me033-37949.htm
+        use: Compare the two spans only. No transfer of layout, height or wiring.
+    -   finding: Seller reports 40 by 18 mm. Different from primary arrows.
+        match: Similar black carrier with sixteen joints, host, blue trim and opposite
+            link. Square address pads and different silkscreen.
+        status: conflict
+        url: https://core-electronics.com.au/i2c-lcd-backpack-for-1602-to-2004-lcds.html
+        use: Reject dimensions and pin assignments for this study.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: display_adapter
+taxonomy_4_capital: Display Adapter
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY_ADAPTER
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: pcf8574
+taxonomy_6_capital: Pcf8574
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pc
+taxonomy_6_length_3: pcf
+taxonomy_6_length_4: pcf8
+taxonomy_6_length_5: pcf85
+taxonomy_6_upper: PCF8574
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PC
+taxonomy_6_upper_length_3: PCF
+taxonomy_6_upper_length_4: PCF8
+taxonomy_6_upper_length_5: PCF85
+taxonomy_7: lcd_backpack
+taxonomy_7_capital: Lcd Backpack
+taxonomy_7_first_letter: l
+taxonomy_7_first_letter_upper: L
+taxonomy_7_length_1: l
+taxonomy_7_length_2: lc
+taxonomy_7_length_3: lcd
+taxonomy_7_length_4: lcd_
+taxonomy_7_length_5: lcd_b
+taxonomy_7_upper: LCD_BACKPACK
+taxonomy_7_upper_length_1: L
+taxonomy_7_upper_length_2: LC
+taxonomy_7_upper_length_3: LCD
+taxonomy_7_upper_length_4: LCD_
+taxonomy_7_upper_length_5: LCD_B
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: PCF8574 I2C character LCD backpack
+url_chat: ''
+variant: 1PCS 1602 and 2004 LCD backpack
+webpage_aliexpress: https://www.aliexpress.com/item/1005006087330824.html

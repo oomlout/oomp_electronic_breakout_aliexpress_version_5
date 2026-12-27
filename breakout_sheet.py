@@ -67,8 +67,9 @@ class Page:
         elif name == "schematic":
             # Exclude the A4 frame and trim whitespace around the interface.
             from PIL import ImageChops
+            bottom = (.78 if wide > 8 else .72) if wide else .78
             im = im.crop((int(im.width*(.10 if wide else .29)), int(im.height*(.15 if wide else .20)),
-                          int(im.width*(.95 if wide else .71)), int(im.height*(.90 if wide else .78))))
+                          int(im.width*(.95 if wide else .71)), int(im.height*bottom)))
             flat = Image.new("RGB", im.size, "white")
             flat.paste(im, mask=im.getchannel("A"))
             background = Image.new("RGB", im.size, flat.getpixel((0, 0)))
@@ -89,7 +90,7 @@ def terminal_overview(board, images):
     page = Page(images, board["title"], f'Estimated board size {size} with {summary}.', 1, board)
     page.figure("pcb_isometric", 142, 309, 1316, 782)
     page.text(LEFT, 1148, "Fit study with estimated component sizes and positions", 34, "title", limit=1400)
-    for i, (name, caption) in enumerate([("pcb_front", "Component side"), ("pcb_back", "Reverse"), ("dimensions", "Provisional mounting plan")]):
+    for i, (name, caption) in enumerate([("pcb_front", spec.get("front_view_caption", "Component side")), ("pcb_back", spec.get("back_view_caption", "Reverse")), ("dimensions", "Provisional mounting plan")]):
         x = LEFT + i * 432
         page.figure(name, x, 1218, 380 if i < 2 else 535, 266)
         page.text(x + (190 if i < 2 else 267), 1517, caption, 28, colour=MUTED, anchor="mt")
@@ -159,18 +160,40 @@ def overview(board, images):
 
 def mixed_overview(board, images):
     spec = board["interface"]
+    names = spec.get("pin_names", {})
     rows = connector_rows(spec)
     size = f'{board["breakout_pcb_width"]} × {board["breakout_pcb_height"]} mm'
-    page = Page(images, board["title"], f'Provisional connector fit study · {size}', 1, board)
+    markers = bool(rows) and all(c.get("location_only") for c in spec["connectors"])
+    heading = "Estimated contact positions" if markers else "Provisional connector fit study"
+    from breakout_checks import provisional_label
+    page = Page(images, board["title"], f'{provisional_label(board) or heading} · {size}', 1, board)
     page.figure("pcb_isometric", 142, 309, 1316, 782)
-    page.text(LEFT, 1148, "Fit study with estimated component sizes and positions", 34, "title", limit=1400)
-    for i, (name, caption) in enumerate([("pcb_front", "Component side"), ("pcb_back", "Reverse"), ("dimensions", "Provisional mounting plan")]):
+    caption = ("Markers show estimated centres. Copper and drills are unknown." if markers
+               else "Fit study with estimated component sizes and positions")
+    page.text(LEFT, 1148, caption, 34, "title", limit=1400)
+    for i, (name, caption) in enumerate([("pcb_front", spec.get("front_view_caption", "Component side")), ("pcb_back", spec.get("back_view_caption", "Reverse")), ("dimensions", "Provisional mounting plan")]):
         x = LEFT + i * 432
         page.figure(name, x, 1218, 380 if i < 2 else 535, 266)
         page.text(x + (190 if i < 2 else 267), 1517, caption, 28, colour=MUTED, anchor="mt")
     page.text(1600, 280, "Connector positions", 48, "title")
     page.text(1600, 360, spec.get("orientation", "Component side"), 26, colour=MUTED, limit=700)
-    row_step = min(130, 510/len(rows))
+    if spec.get("guide_layout")=="indexed_rows":
+        split=(len(rows)+1)//2
+        for i,row in enumerate(rows):
+            x=1600+362*(i//split)
+            y=round(425+(i%split)*540/split)
+            page.text(x,y,row[0].connector,24,"title",DEEP)
+            span = str(row[0].number) if len(row)==1 else f"{row[0].number}–{row[-1].number}"
+            page.text(x+68,y,span,23,"number")
+            first,last=(names.get(p.signal,p.signal) for p in (row[0],row[-1]))
+            label=first if all(names.get(p.signal,p.signal)==first for p in row) else f"{first} … {last}"
+            page.text(x+166,y,label,23,limit=180)
+        rows=[]
+    if len(rows) > 8 and all(len(row) == 1 for row in rows):
+        page.text(1600, 435, f'{len(rows)} individual contact locations', 32, 'title', DEEP)
+        page.text(1600, 490, 'See the pinout guide for positions and descriptions.', 26, colour=MUTED, limit=700)
+        rows = []
+    row_step = min(130, 510/len(rows)) if rows else 0
     bar_height = min(56, round(row_step*.48))
     for i, row in enumerate(rows):
         y = round(430+i*row_step)
@@ -180,7 +203,13 @@ def mixed_overview(board, images):
             x = 1695+step*j
             page.draw.rectangle((round(x),y,round(x+step-3),y+bar_height),fill=DEEP)
             page.text(x+step/2,y+bar_height/2,pin.number,min(25,round(row_step*.28)),"number", "white",anchor="mm")
-            page.text(x+step/2,y+bar_height+min(28,round(row_step*.24)),pin.signal,min(24,round(row_step*.25)),"number",limit=step-4,anchor="mm")
+            page.text(x+step/2,y+bar_height+min(28,round(row_step*.24)),names.get(pin.signal, pin.signal),
+                      min(24,round(row_step*.25)),"number",limit=step-4,anchor="mm")
+    if len(rows) == 1 and len(rows[0]) <= 5:
+        for i, pin in enumerate(rows[0]):
+            y = 600 + i*72
+            page.text(1600, y, names.get(pin.signal, pin.signal), 25, "number", DEEP, limit=140)
+            page.text(1750, y, spec["pin_descriptions"][pin.signal], 24, limit=560)
     page.rule(1600, 985, RIGHT, TEAL, 5)
     for i,(label,note) in enumerate(spec.get("survey",[])[:4]):
         page.text(1600, 1000+i*130, label, 32, "title", limit=700)
@@ -193,10 +222,12 @@ def details(board, images):
                 f'{board["title"]}. Confirm the hole pattern and component markings on a sample.', 2, board)
     page.figure("dimensions", LEFT, 260, 1160, 630)
     page.text(LEFT, 902, board["interface"].get("mounting_note") or "Provisional mounting dimensions in mm", 32, "title", limit=1160)
-    page.figure("schematic", LEFT, 1000, 670, 440, wide=board["interface"].get("kind") == "mixed")
+    spec = board["interface"]
+    page.figure("schematic", LEFT, 1000, 670, 440,
+                wide=len(connector_rows(spec)) if spec.get("kind") == "mixed" else 0)
     page.figure("pcb_back", 810, 1000, 450, 440)
     page.text(LEFT, 1470, "External connections only", 32, "title")
-    page.text(810, 1470, "Underside", 32, "title")
+    page.text(810, 1470, spec.get("back_view_caption", "Underside"), 32, "title")
     page.text(1370, 280, "Component survey", 48, "title")
     page.text(1370, 365, "Candidate parts include unconfirmed packages.", 31, colour=MUTED, limit=930)
     page.rule(1370, 430, RIGHT, DEEP, 5)

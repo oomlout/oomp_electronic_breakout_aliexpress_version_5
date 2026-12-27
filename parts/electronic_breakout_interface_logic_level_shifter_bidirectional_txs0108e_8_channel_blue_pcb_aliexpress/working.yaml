@@ -1,0 +1,1333 @@
+bip_39_2_word_array:
+- invite
+- polar
+bip_39_2_word_no_space: invitepolar
+bip_39_2_word_space: invite polar
+bip_39_2_word_underscore: invite_polar
+bip_39_3_word_array:
+- invite
+- polar
+- then
+bip_39_3_word_no_space: invitepolarthen
+bip_39_3_word_space: invite polar then
+bip_39_3_word_underscore: invite_polar_then
+bip_39_4_word_array:
+- invite
+- polar
+- then
+- hover
+bip_39_4_word_no_space: invitepolarthenhover
+bip_39_4_word_space: invite polar then hover
+bip_39_4_word_underscore: invite_polar_then_hover
+bip_39_full_array:
+- invite
+- polar
+- then
+- hover
+- thought
+- axis
+- bundle
+- bonus
+- tank
+- come
+- evolve
+- borrow
+bip_39_full_no_space: invitepolarthenhoverthoughtaxisbundlebonustankcomeevolveborrow
+bip_39_full_space: invite polar then hover thought axis bundle bonus tank come evolve
+    borrow
+bip_39_full_underscore: invite_polar_then_hover_thought_axis_bundle_bonus_tank_come_evolve_borrow
+breakout_pcb_height: 26.3
+breakout_pcb_width: 15.8
+components:
+-   item: Solder lands
+    marking: Two rows of ten; UA to OE and UB to GND
+    quantity: 20
+    status: unmatched
+-   item: Loose ten-pin header strips
+    marking: Straight headers shown separately
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    quantity: 2
+    status: candidate
+-   item: Logic level converter IC
+    marking: TXS0108E per seller
+    quantity: 1
+    status: unmatched
+-   item: Small passives
+    status: unmatched
+coordinate_system: 'Component face up, photograph rotated clockwise: UA row left,
+    UB row right, UA and UB uppermost. Contact coordinates from upper left (+Y down),
+    holes from centre (+Y up), mm.'
+corner_radius_mm: 0
+description: Blue eight-channel bidirectional logic level converter with two parallel
+    pad rows.
+directory: parts/electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+electronics:
+    function: Eight-channel bidirectional logic-level converter with A- and B-side
+        supply and I/O contacts.
+    matching_notes: Two loose ten-pin 2.54 mm header strips are candidate accessories;
+        contact copper and drill details are not measured.
+    placement_assumption: Component side up, image rotated clockwise, UA row left
+        and UB row right.
+    unknowns: Fitted chip identity, OE behaviour, correct A/B supply ranges and actual
+        contact and bore geometry require specimen verification.
+geometry_evidence:
+    estimate: Rotate front photo clockwise. Its outline corners approximately (577,211),
+        (888,428), (756,614), (445,397) px; bore centres near (541,326) and (794,503).
+        Affine interpolation against this outline gives long-axis offsets about 2.6
+        and 24.0 mm and short-axis centre about 7.9 mm. Contact rows estimated at
+        x 1.3 and 14.5 mm, y 1.72 through 24.58 on assumed 2.54 mm pitch.
+    limits: Bore diameter 3.2 mm estimated; board thickness 1.6 mm and square corners
+        assumed. Markers 1.2 mm diameter show contact locations, not measured copper
+        or drills.
+    seller: Dimensioned gallery image labels 26.3 x 15.8 mm. Expanded text instead
+        claims 21 x 15 mm; 21 mm is shorter than nine 2.54 mm intervals (22.86 mm)
+        in the pictured ten-contact rows, so the dimensioned image is provisional.
+hole_diameter_mm: 3.2
+id: electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+identity_evidence: Seller title identifies TXS0108E eight-channel converter; image
+    shows blue board marked MRC008A with two rows of pads and loose headers.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 1.72
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - UA
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 4.26
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - A1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 6.8
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - A2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 9.34
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - A3
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 11.88
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - A4
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 14.42
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - A5
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 16.96
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - A6
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 19.5
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J8
+        signals:
+        - A7
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 22.04
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - A8
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.3
+        - 24.58
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J10
+        signals:
+        - OE
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 1.72
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J11
+        signals:
+        - UB
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 4.26
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J12
+        signals:
+        - B1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 6.8
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J13
+        signals:
+        - B2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 9.34
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J14
+        signals:
+        - B3
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 11.88
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J15
+        signals:
+        - B4
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 14.42
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J16
+        signals:
+        - B5
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 16.96
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J17
+        signals:
+        - B6
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 19.5
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J18
+        signals:
+        - B7
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 22.04
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J19
+        signals:
+        - B8
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.5
+        - 24.58
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J20
+        signals:
+        - GND
+        size_mm:
+        - 1.2
+        - 1.2
+    kind: mixed
+    land_location_note: 'Twenty drawing-only contact locations: exact copper extent
+        and drill sizes are not established; headers shown loose.'
+    mask: Blue
+    model_note: Twenty contact markers are illustrations, not copper or drills; loose
+        headers and passives omitted. Chip is a rough clearance box.
+    mounting_note: Two mounting bores estimated from dimensioned image; verify centres
+        and diameter.
+    numbering: Each displayed contact is independent; actual pad numbering unverified.
+    orientation: Component side up, image rotated clockwise; UA row left and UB row
+        right.
+    pin_descriptions:
+        A1: A-side bidirectional logic channel 1.
+        A2: A-side bidirectional logic channel 2.
+        A3: A-side bidirectional logic channel 3.
+        A4: A-side bidirectional logic channel 4.
+        A5: A-side bidirectional logic channel 5.
+        A6: A-side bidirectional logic channel 6.
+        A7: A-side bidirectional logic channel 7.
+        A8: A-side bidirectional logic channel 8.
+        B1: B-side bidirectional logic channel 1.
+        B2: B-side bidirectional logic channel 2.
+        B3: B-side bidirectional logic channel 3.
+        B4: B-side bidirectional logic channel 4.
+        B5: B-side bidirectional logic channel 5.
+        B6: B-side bidirectional logic channel 6.
+        B7: B-side bidirectional logic channel 7.
+        B8: B-side bidirectional logic channel 8.
+        GND: Supply return per board legend.
+        OE: Output-enable control; verify polarity and default.
+        UA: A-side supply, marked UA; seller describes VCCA.
+        UB: B-side supply, marked UB; seller describes VCCB.
+    pinout_note: Confirm sample pin order, OE, supply limits, hole positions and contact
+        geometry.
+    placement: 26.3 x 15.8 mm dimensioned photo; centres estimated, pitch assumed
+        2.54 mm.
+    row_order: Left UA A1 through A8 OE; right UB B1 through B8 GND, top to bottom.
+    survey:
+    -   - Contacts
+        - Twenty drawing-only locations
+    -   - Headers
+        - Two loose 10-pin strips
+    -   - Outline
+        - Image 26.3 x 15.8 mm
+    -   - Size conflict
+        - Text says 21 x 15 mm
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Dimensioned image 26.3 x 15.8 mm conflicts with expanded text 21 x 15 mm; the
+        latter is shorter than the span of ten contacts at assumed 2.54 mm pitch.
+    item: '1005006825517960'
+    observations:
+    - Board image shows labelled A and B signal rows, supply connections and an OE
+        output-enable connection.
+    - Seller offers multiple pack counts; the selected option is one board.
+    selected_variant: 1pcs
+    source: Exact AliExpress listing in visible in-app browser and product image.
+    store: Good Luck Electronic Products Store
+md5: 7614ef80b73e0e21c790cbdda5c1388d
+md5_10: 7614ef80b7
+md5_10_upper: 7614EF80B7
+md5_5: 7614e
+md5_5_upper: 7614E
+md5_6: 7614ef
+md5_6_alpha: 4lv5bd
+md5_6_alpha_legacy: 4lv5b
+md5_6_alpha_upper: 4LV5BD
+md5_6_upper: 7614EF
+mounting_holes:
+-   - 0
+    - 10.55
+-   - 0
+    - -10.85
+name: Electronic Breakout Interface Logic Level Shifter Bidirectional Txs0108E 8 Channel
+    Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Logic Level Shifter Bidirectional Txs0108E
+    8 Channel Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Logic Level Shifter Bidirectional Txs0108E
+    8 Channel Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Logic Level Shifter Bidirectional Txs0108E
+    8 Channel Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Logic Level Shifter Bidirectional Txs0108E
+    8 Channel Blue Pcb Aliexpress
+name_space: electronic breakout interface logic level shifter bidirectional txs0108e
+    8 channel blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE LOGIC LEVEL SHIFTER BIDIRECTIONAL TXS0108E
+    8 CHANNEL BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: invite polar then hover
+            bip_39_4_word_underscore: invite_polar_then_hover
+            breakout_pcb_height: 26.3
+            breakout_pcb_width: 15.8
+            components:
+            -   item: Solder lands
+                marking: Two rows of ten; UA to OE and UB to GND
+                quantity: 20
+                status: unmatched
+            -   item: Loose ten-pin header strips
+                marking: Straight headers shown separately
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+                quantity: 2
+                status: candidate
+            -   item: Logic level converter IC
+                marking: TXS0108E per seller
+                quantity: 1
+                status: unmatched
+            -   item: Small passives
+                status: unmatched
+            coordinate_system: 'Component face up, photograph rotated clockwise: UA
+                row left, UB row right, UA and UB uppermost. Contact coordinates from
+                upper left (+Y down), holes from centre (+Y up), mm.'
+            corner_radius_mm: 0
+            description: Blue eight-channel bidirectional logic level converter with
+                two parallel pad rows.
+            directory: parts\electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+            electronics:
+                function: Eight-channel bidirectional logic-level converter with A-
+                    and B-side supply and I/O contacts.
+                matching_notes: Two loose ten-pin 2.54 mm header strips are candidate
+                    accessories; contact copper and drill details are not measured.
+                placement_assumption: Component side up, image rotated clockwise,
+                    UA row left and UB row right.
+                unknowns: Fitted chip identity, OE behaviour, correct A/B supply ranges
+                    and actual contact and bore geometry require specimen verification.
+            geometry_evidence:
+                estimate: Rotate front photo clockwise. Its outline corners approximately
+                    (577,211), (888,428), (756,614), (445,397) px; bore centres near
+                    (541,326) and (794,503). Affine interpolation against this outline
+                    gives long-axis offsets about 2.6 and 24.0 mm and short-axis centre
+                    about 7.9 mm. Contact rows estimated at x 1.3 and 14.5 mm, y 1.72
+                    through 24.58 on assumed 2.54 mm pitch.
+                limits: Bore diameter 3.2 mm estimated; board thickness 1.6 mm and
+                    square corners assumed. Markers 1.2 mm diameter show contact locations,
+                    not measured copper or drills.
+                seller: Dimensioned gallery image labels 26.3 x 15.8 mm. Expanded
+                    text instead claims 21 x 15 mm; 21 mm is shorter than nine 2.54
+                    mm intervals (22.86 mm) in the pictured ten-contact rows, so the
+                    dimensioned image is provisional.
+            hole_diameter_mm: 3.2
+            identity_evidence: Seller title identifies TXS0108E eight-channel converter;
+                image shows blue board marked MRC008A with two rows of pads and loose
+                headers.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 1.72
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - UA
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 4.26
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - A1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 6.8
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - A2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 9.34
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - A3
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 11.88
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - A4
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 14.42
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - A5
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 16.96
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - A6
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 19.5
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J8
+                    signals:
+                    - A7
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 22.04
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - A8
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.3
+                    - 24.58
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J10
+                    signals:
+                    - OE
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 1.72
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J11
+                    signals:
+                    - UB
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 4.26
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J12
+                    signals:
+                    - B1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 6.8
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J13
+                    signals:
+                    - B2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 9.34
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J14
+                    signals:
+                    - B3
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 11.88
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J15
+                    signals:
+                    - B4
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 14.42
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J16
+                    signals:
+                    - B5
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 16.96
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J17
+                    signals:
+                    - B6
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 19.5
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J18
+                    signals:
+                    - B7
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 22.04
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J19
+                    signals:
+                    - B8
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.5
+                    - 24.58
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J20
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                kind: mixed
+                land_location_note: 'Twenty drawing-only contact locations: exact
+                    copper extent and drill sizes are not established; headers shown
+                    loose.'
+                mask: Blue
+                model_note: Twenty contact markers are illustrations, not copper or
+                    drills; loose headers and passives omitted. Chip is a rough clearance
+                    box.
+                mounting_note: Two mounting bores estimated from dimensioned image;
+                    verify centres and diameter.
+                numbering: Each displayed contact is independent; actual pad numbering
+                    unverified.
+                orientation: Component side up, image rotated clockwise; UA row left
+                    and UB row right.
+                pin_descriptions:
+                    A1: A-side bidirectional logic channel 1.
+                    A2: A-side bidirectional logic channel 2.
+                    A3: A-side bidirectional logic channel 3.
+                    A4: A-side bidirectional logic channel 4.
+                    A5: A-side bidirectional logic channel 5.
+                    A6: A-side bidirectional logic channel 6.
+                    A7: A-side bidirectional logic channel 7.
+                    A8: A-side bidirectional logic channel 8.
+                    B1: B-side bidirectional logic channel 1.
+                    B2: B-side bidirectional logic channel 2.
+                    B3: B-side bidirectional logic channel 3.
+                    B4: B-side bidirectional logic channel 4.
+                    B5: B-side bidirectional logic channel 5.
+                    B6: B-side bidirectional logic channel 6.
+                    B7: B-side bidirectional logic channel 7.
+                    B8: B-side bidirectional logic channel 8.
+                    GND: Supply return per board legend.
+                    OE: Output-enable control; verify polarity and default.
+                    UA: A-side supply, marked UA; seller describes VCCA.
+                    UB: B-side supply, marked UB; seller describes VCCB.
+                pinout_note: Confirm sample pin order, OE, supply limits, hole positions
+                    and contact geometry.
+                placement: 26.3 x 15.8 mm dimensioned photo; centres estimated, pitch
+                    assumed 2.54 mm.
+                row_order: Left UA A1 through A8 OE; right UB B1 through B8 GND, top
+                    to bottom.
+                survey:
+                -   - Contacts
+                    - Twenty drawing-only locations
+                -   - Headers
+                    - Two loose 10-pin strips
+                -   - Outline
+                    - Image 26.3 x 15.8 mm
+                -   - Size conflict
+                    - Text says 21 x 15 mm
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Dimensioned image 26.3 x 15.8 mm conflicts with expanded text 21
+                    x 15 mm; the latter is shorter than the span of ten contacts at
+                    assumed 2.54 mm pitch.
+                item: '1005006825517960'
+                observations:
+                - Board image shows labelled A and B signal rows, supply connections
+                    and an OE output-enable connection.
+                - Seller offers multiple pack counts; the selected option is one board.
+                selected_variant: 1pcs
+                source: Exact AliExpress listing in visible in-app browser and product
+                    image.
+                store: Good Luck Electronic Products Store
+            md5: 7614ef80b73e0e21c790cbdda5c1388d
+            md5_6_alpha: 4lv5bd
+            md5_6_alpha_legacy: 4lv5b
+            md5_6_alpha_upper: 4LV5BD
+            mounting_holes:
+            -   - 0
+                - 10.55
+            -   - 0
+                - -10.85
+            name: electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Logic Level Shifter Bidirectional
+                Txs0108E 8 Channel Blue Pcb Aliexpress
+            name_space: electronic breakout interface logic level shifter bidirectional
+                txs0108e 8 channel blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE LOGIC LEVEL SHIFTER BIDIRECTIONAL
+                TXS0108E 8 CHANNEL BLUE PCB ALIEXPRESS
+            open_questions:
+            - Verify OE pad position and polarity, header pin order, chip marking,
+                PCB outline and voltage limits on a sample.
+            - Verify the width conflict, hole sizes and positions, OE polarity and
+                side A/B operating voltages on a sample.
+            part_number_aliexpress: '1005006825517960'
+            shortlist_rank: 55
+            sources:
+                listing: https://www.aliexpress.com/item/1005006825517960.html
+            study_geometry:
+                basis: Estimated chip clearance box; 20 contact relief markers are
+                    illustrative and not physical copper. Loose headers and passives
+                    omitted.
+                boxes:
+                -   - Converter
+                    - charcoal
+                    - 7.9
+                    - 13.15
+                    - 0
+                    - 5
+                    - 6
+                    - 1.5
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Dimensioned gallery labels 26.3 x 15.8 mm and shows two mounting
+                    holes and two ten-contact rows; loose header strips shown separately.
+                - With the front photo rotated clockwise, left row UA A1 A2 A3 A4
+                    A5 A6 A7 A8 OE, right row UB B1 B2 B3 B4 B5 B6 B7 B8 GND, each
+                    top to bottom.
+                - Seller description claims 21 x 15 mm and VCCA 3.3 V / VCCB 5 V example;
+                    buyer comment asserts an opposing ordering, so supply conditions
+                    remain unverified.
+                option: 1pcs blue MRC008A
+                uncertainty: Measure bare PCB, hole diameter and centres, contact
+                    construction and row pitch. Confirm chip, label orientation, OE
+                    and voltage limits.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: logic_level_shifter
+            taxonomy_5: bidirectional
+            taxonomy_6: txs0108e
+            taxonomy_7: 8_channel
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TXS0108E eight-channel logic level shifter
+            url_chat: ''
+            variant: 1pcs option, blue MRC008A board
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006825517960.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress
+open_questions:
+- Verify OE pad position and polarity, header pin order, chip marking, PCB outline
+    and voltage limits on a sample.
+- Verify the width conflict, hole sizes and positions, OE polarity and side A/B operating
+    voltages on a sample.
+part_number_aliexpress: '1005006825517960'
+shortlist_rank: 55
+sources:
+    listing: https://www.aliexpress.com/item/1005006825517960.html
+study_geometry:
+    basis: Estimated chip clearance box; 20 contact relief markers are illustrative
+        and not physical copper. Loose headers and passives omitted.
+    boxes:
+    -   - Converter
+        - charcoal
+        - 7.9
+        - 13.15
+        - 0
+        - 5
+        - 6
+        - 1.5
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Dimensioned gallery labels 26.3 x 15.8 mm and shows two mounting holes and two
+        ten-contact rows; loose header strips shown separately.
+    - With the front photo rotated clockwise, left row UA A1 A2 A3 A4 A5 A6 A7 A8
+        OE, right row UB B1 B2 B3 B4 B5 B6 B7 B8 GND, each top to bottom.
+    - Seller description claims 21 x 15 mm and VCCA 3.3 V / VCCB 5 V example; buyer
+        comment asserts an opposing ordering, so supply conditions remain unverified.
+    option: 1pcs blue MRC008A
+    uncertainty: Measure bare PCB, hole diameter and centres, contact construction
+        and row pitch. Confirm chip, label orientation, OE and voltage limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: logic_level_shifter
+taxonomy_4_capital: Logic Level Shifter
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: lo
+taxonomy_4_length_3: log
+taxonomy_4_length_4: logi
+taxonomy_4_length_5: logic
+taxonomy_4_upper: LOGIC_LEVEL_SHIFTER
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LO
+taxonomy_4_upper_length_3: LOG
+taxonomy_4_upper_length_4: LOGI
+taxonomy_4_upper_length_5: LOGIC
+taxonomy_5: bidirectional
+taxonomy_5_capital: Bidirectional
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: bi
+taxonomy_5_length_3: bid
+taxonomy_5_length_4: bidi
+taxonomy_5_length_5: bidir
+taxonomy_5_upper: BIDIRECTIONAL
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BI
+taxonomy_5_upper_length_3: BID
+taxonomy_5_upper_length_4: BIDI
+taxonomy_5_upper_length_5: BIDIR
+taxonomy_6: txs0108e
+taxonomy_6_capital: Txs0108E
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tx
+taxonomy_6_length_3: txs
+taxonomy_6_length_4: txs0
+taxonomy_6_length_5: txs01
+taxonomy_6_upper: TXS0108E
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TX
+taxonomy_6_upper_length_3: TXS
+taxonomy_6_upper_length_4: TXS0
+taxonomy_6_upper_length_5: TXS01
+taxonomy_7: 8_channel
+taxonomy_7_capital: 8 Channel
+taxonomy_7_first_letter: '8'
+taxonomy_7_first_letter_upper: '8'
+taxonomy_7_length_1: '8'
+taxonomy_7_length_2: '8_'
+taxonomy_7_length_3: 8_c
+taxonomy_7_length_4: 8_ch
+taxonomy_7_length_5: 8_cha
+taxonomy_7_upper: 8_CHANNEL
+taxonomy_7_upper_length_1: '8'
+taxonomy_7_upper_length_2: '8_'
+taxonomy_7_upper_length_3: 8_C
+taxonomy_7_upper_length_4: 8_CH
+taxonomy_7_upper_length_5: 8_CHA
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TXS0108E eight-channel logic level shifter
+url_chat: ''
+variant: 1pcs option, blue MRC008A board
+webpage_aliexpress: https://www.aliexpress.com/item/1005006825517960.html

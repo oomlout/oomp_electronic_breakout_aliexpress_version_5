@@ -1,0 +1,499 @@
+breakout_outline:
+  outer:
+  - - 0.9
+    - 0
+  - - 34.1
+    - 0
+  - - 35
+    - 0.9
+  - - 35
+    - 54.7
+  - - 34.1
+    - 55.6
+  - - 0.9
+    - 55.6
+  - - 0
+    - 54.7
+  - - 0
+    - 0.9
+breakout_pcb_height: 55.6
+breakout_pcb_width: 35
+components:
+- item: Display bank
+  marking: GND through BL
+  quantity: 1
+  status: unmatched
+- item: Loose header
+  marking: Straight eight positions
+  quantity: 1
+  status: unmatched
+- item: Header candidate
+  marking: Pitch only
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  status: candidate
+- item: Display
+  marking: RGB TFT LCD
+  quantity: 1
+  status: unmatched
+- item: Controller
+  marking: ST7735 silk vs ST7735S title
+  quantity: 1
+  status: unmatched
+- item: Rear device
+  marking: U4
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: R1 R5 R6
+  quantity: 3
+  status: unmatched
+- item: Capacitor
+  marking: C2
+  quantity: 1
+  status: unmatched
+coordinate_system: Display up, pads at top with GND left. Positions right and down
+  from upper left in mm. Bores right and up from centre.
+corner_radius_mm: 0
+description: Blue SPI colour TFT display module with four corner mounting holes and
+  a header along one short edge.
+electronics:
+  function: SPI colour display. Verify controller variant, supply, backlight and active
+    area.
+  matching_notes: OOMP straight eight-pin 2.54 candidate has symbol, footprint and
+    STEP. No exact pitch or drill specification. Candidate 1.7 lands leave about 0.38
+    to 0.62 mm at top, less than reading allowance. Do not assume fitted header, post
+    length or verified copper.
+  placement_assumption: Loose straight header in 1pcs picture. Gallery shows rear
+    installation as alternative.
+  unknowns: Controller suffix, panel technology, logic limits, pull-ups, resistors,
+    backlight circuit and stack height.
+geometry_evidence:
+  display: Frame x218 to 781 in raw front spans y4.67 to 50.8 on study. Dark glass
+    bounds and inner dark area tracked separately. Window [1.88,6.39] to [33.18,44.33]
+    about 31.3 x 37.94. Optical border estimate only. No active pixel rectangle established.
+    Flex near raw y171 to 400 at x218 to 255. Rear component positions reflected.
+  holes: Bright opening about 27 px at x176 to 203 on upper photo y87. Exclude metal
+    ring. Use front centres and nominal 2.2 mm. Front H1 to H2 29.99 and rear 29.90
+    vs drawing 31.00. H1 to H3 50.80 front and 50.72 rear vs 50.93. Top webs near
+    1.19, side webs near 1.35 mm. Top, bottom and pad edge distances near or within
+    reading error. Verify all holes, edge clearances and fastener heads before fit.
+  outline: Upper photo corners clipped about 10 to 12 px. Left edge starts at y68
+    vs y57 extremum and top at x170 vs x160. Right edge similarly clipped to x828.
+    Use 0.9 mm chamfers. Check screw seating on sample.
+  scale: Panel 2 at 1000 square, seven intervals of 31 px in each face give 217 px.
+    Front straight row, rear 3 px total drift. Inferred front 34.99 x 55.55, rear
+    34.99 x 55.63. Reading allowances 0.99 and 1.38 mm exclude pitch, lens and artwork
+    error. Repeated images share scale. Ignore advertised diagonal. No independent
+    measurement. Stock 1.6 assumed, unknown material and tolerances.
+hole_diameter_mm: 2.2
+identity_evidence: Seller title identifies ST7735S 128x160 SPI TFT; selected image
+  shows blue PCB, rectangular display window, four corner holes and a pad row on one
+  short edge.
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Display bank
+    label_edge: top
+    location_basis: Unfilled row. Both faces visible. No drill data.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 8.52
+    - 1.39
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    - VCC
+    - SCL
+    - SDA
+    - RES
+    - DC
+    - CS
+    - BL
+  kind: mixed
+  mask: Blue
+  model_note: Eight markers, frame, window, flex and U4. No copper, contact drills
+    or loose header.
+  mounting_note: Four estimated openings. Verify spacing and webs near clips.
+  numbering: Left to right from square GND. Rear reads BL to GND.
+  orientation: Display up. GND upper left, flex below.
+  pin_descriptions:
+    BL: Backlight. Verify circuit.
+    CS: Display chip select.
+    DC: Data or command select.
+    GND: Ground reference.
+    RES: Display reset.
+    SCL: SPI serial clock.
+    SDA: SPI data input.
+    VCC: Supply. Verify range.
+  pinout_note: Check controller suffix, voltage and backlight. Window estimate only.
+  placement: Eight unpopulated positions. Rear header optional.
+  row_order: GND VCC SCL SDA RES DC CS BL.
+  survey:
+  - - Panel
+    - TFT silk vs OLED field.
+  - - Driver
+    - ST7735 vs ST7735S title.
+  - - Row
+    - Verify pitch and power.
+  - - Fit
+    - Check holes and window.
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Display technology is inconsistently labelled TFT LCD and OLED; verify actual
+    panel.
+  item: '1005008974306385'
+  observations:
+  - Display window occupies most of the board; header pads run along the short edge
+    opposite the display flex region.
+  - Seller title describes TFT LCD but specification field labels the display OLED.
+  - Seller description photograph shows four mounting holes, clipped PCB corners and
+    eight loose-header positions labelled GND VCC SCL SDA RES DC CS BL.
+  - The seller does not give PCB and display-window dimensions or their relative positions
+    in the inspected description.
+  selected_variant: 1pcs
+  source: Exact AliExpress listing in visible in-app browser and selected option photographs.
+  store: Wealth Prosperity Store
+mounting_holes:
+- - -15.04
+  - 25.51
+- - 14.95
+  - 25.51
+- - -15.04
+  - -25.29
+- - 15.03
+  - -25.38
+open_questions:
+- Measure active window, board dimensions and display offset; confirm controller,
+  supply, pin labels and orientation.
+part_number_aliexpress: '1005008974306385'
+photo_metrology:
+  corroboration:
+  - error_mm: 0.1
+    independent: false
+    mm: 34.7
+    option: 1pcs
+    source: Funduino page 2 outer width
+    span: width
+  - error_mm: 0.1
+    independent: false
+    mm: 55
+    option: 1pcs
+    source: Funduino page 2 outer height
+    span: height
+  - error_mm: 0.1
+    independent: false
+    mm: 50.93
+    option: 1pcs
+    source: Funduino page 2 vertical hole spacing
+    span:
+    - H1
+    - H3
+  provisional:
+    basis: Eight visible holes with a square GND. Straight loose strip in selected
+      option and fitted rear strip in gallery 5. Use PCB holes only.
+    limits: A 2 mm grid would imply about 27.5 x 44 mm and conflict with the similar
+      eight-way carrier. Multiply by true pitch divided by 2.54. Check GND to BL physically.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    pitch_mm: 2.54
+  views:
+  - axis: x
+    corners_px:
+    - - 838
+      - 57
+    - - 838
+      - 484
+    - - 160
+      - 484
+    - - 160
+      - 57
+    error_px: 2
+    face: front
+    image: Description panel 2 upper front, 1000 x 1000
+    option: 1pcs
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    - J1.6
+    - J1.7
+    - J1.8
+    points_px:
+      GLASS_A:
+      - 766
+      - 71
+      GLASS_B:
+      - 250
+      - 471
+      H1:
+      - 810
+      - 87
+      H2:
+      - 810
+      - 453
+      H3:
+      - 190
+      - 87
+      H4:
+      - 189
+      - 454
+      J1.1:
+      - 821
+      - 161
+      J1.2:
+      - 821
+      - 192
+      J1.3:
+      - 821
+      - 223
+      J1.4:
+      - 821
+      - 254
+      J1.5:
+      - 821
+      - 285
+      J1.6:
+      - 821
+      - 316
+      J1.7:
+      - 821
+      - 347
+      J1.8:
+      - 821
+      - 378
+      WINDOW_A:
+      - 760
+      - 80
+      WINDOW_B:
+      - 297
+      - 462
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+    source: Rotate counterclockwise to place GND at left. Virtual corners at straight
+      edge intersections.
+    straight_on: true
+  - axis: x
+    corners_px:
+    - - 839
+      - 517
+    - - 839
+      - 944
+    - - 160
+      - 944
+    - - 160
+      - 517
+    error_px: 2
+    face: rear
+    image: Description panel 2 lower reverse, 1000 x 1000
+    option: 1pcs
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    - J1.6
+    - J1.7
+    - J1.8
+    points_px:
+      C2:
+      - 411
+      - 779
+      H1:
+      - 809
+      - 915
+      H2:
+      - 811
+      - 550
+      H3:
+      - 190
+      - 915
+      H4:
+      - 189
+      - 548
+      J1.1:
+      - 821
+      - 841
+      J1.2:
+      - 822
+      - 810
+      J1.3:
+      - 822
+      - 779
+      J1.4:
+      - 823
+      - 748
+      J1.5:
+      - 824
+      - 717
+      J1.6:
+      - 824
+      - 686
+      J1.7:
+      - 824
+      - 655
+      J1.8:
+      - 824
+      - 624
+      U4:
+      - 482
+      - 627
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+    source: Same rotation, rear GND at right. Reflect X. Shared artwork scale.
+    straight_on: true
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected front and rear gallery images.
+  limits: The 1.8-inch display descriptor does not identify a measurable PCB diagonal
+    or screen-window boundary, and no bare board dimension or verified pitch scales
+    its clipped outline and contacts.
+  needed: Measured bare carrier, four bores and eight pads, display window and offset,
+    and confirmed panel technology.
+  observations: Blue carrier has four corner holes, clipped corners and eight edge
+    positions with loose header. Seller title describes 1.8-inch ST7735S TFT while
+    another field calls the technology OLED.
+  option: 1pcs
+shortlist_rank: 79
+sources:
+  listing: https://www.aliexpress.com/item/1005008974306385.html
+study_geometry:
+  basis: Front panel 2 estimates. Approximate three-layer rectangular display envelope
+    with an amber flex patch. Inner dark area is illustrative. U4 located on rear.
+    All heights assumed. Omit pin strip and passives. Check installed thickness, usable
+    aperture and connector clearance. Relief and marker dimensions for display only.
+  boxes:
+  - - Frame
+    - silver
+    - 17.5
+    - 27.75
+    - 0
+    - 34.5
+    - 46.1
+    - 1.8
+  - - Glass
+    - graphite
+    - 17.53
+    - 27.04
+    - 1.8
+    - 32.77
+    - 42.28
+    - 0.6
+  - - Window
+    - charcoal
+    - 17.53
+    - 25.36
+    - 2.4
+    - 31.3
+    - 37.94
+    - 0.08
+  - - Flex
+    - amber
+    - 18.32
+    - 49.49
+    - 1.8
+    - 18.75
+    - 2.6
+    - 0.2
+  - - U4
+    - charcoal
+    - 25.97
+    - 29.25
+    - -2.7
+    - 1.55
+    - 2.9
+    - 1.1
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-27'
+  evidence: Wealth Prosperity Store 1005008974306385. Selected Color 1pcs and confirmed
+    position 7. Gallery 1 paired front and rear, 2 and 3 loose header, 4 loose rear,
+    5 and 6 installed rear header, 7 to 9 reuse image 2. Expanded seller panels 1
+    and 8 show installed header, 2 both faces, 3 and 4 loose rear, 5 to 7 and 9 loose
+    front. Front RGB TFT LCD, eight positions GND VCC SCL SDA RES DC CS BL. Reverse
+    DRIVER IC:ST7735 and NOMEN_TEC V2.0 with U4 R1 R5 R6 C2. Title ST7735S 3.3V and
+    TFT. Conflicting OLED, 18 inches and a-TFT entries in Specifications. Use visible
+    board only. No manual linked.
+  option: 1pcs
+  uncertainty: Assume 2.54 mm for eight drawing positions only. Check revision, technology,
+    power, logic levels, backlight control, physical pitch, mounting holes and display
+    window on a sample.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Measure outer contact span, both bore spacings and aperture offsets.
+    Check panel ID before selecting a driver.
+  option: 1pcs
+  primary: https://www.aliexpress.com/item/1005008974306385.html
+  question: Can the blue eight-way carrier be checked against a dimensioned drawing?
+  sources:
+  - finding: Page 1 gives 35 by 56 mm. Page 2 shows 34.70 by 55.00 mm bare and 31.00
+      by 50.93 hole pattern. J1 diagram gives DC and CS in positions 6 and 7. Prose
+      pin list inconsistent. U4 R1 R5 R6 C2 designators agree with the photographed
+      board.
+    match: Similar blue eight-position ST7735 carrier with four holes and flex opposite
+      J1. RST and BLK vs RES and BL. No confirmation of NOMEN_TEC V2.0.
+    status: candidate
+    url: https://funduinoshop.com/media/pdf/7c/25/56/F23109098.pdf
+    use: Compare outline and vertical spacing only. Reject horizontal transfer. Do
+      not assign backlight circuit, pin voltage or chip suffix from this sheet.
+  - finding: Nominal 56 by 35 mm.
+    match: 1.8 inch TFT module, manufacturer and revision differ.
+    status: candidate
+    url: https://github.com/WeActStudio/WeAct-ST7735
+    use: Size comparison only.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: tft_lcd
+taxonomy_6: spi
+taxonomy_7: st7735s
+taxonomy_8: 128x160
+taxonomy_9: blue_pcb
+thickness_mm: 1.6
+title: ST7735S 128 by 160 TFT display module
+variant: 1pcs blue PCB, seller described 1.8 inch display
+webpage_aliexpress: https://www.aliexpress.com/item/1005008974306385.html

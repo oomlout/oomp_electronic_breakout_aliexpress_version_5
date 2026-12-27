@@ -13,6 +13,32 @@ from breakout_interface import header_rows, connector_rows
 
 
 class ReferenceTests(unittest.TestCase):
+    def test_diagonal_pair_with_narrow_web_uses_coordinate_schedule(self):
+        from helper.dimension.breakout_board.working import action
+        for paper in ("standalone", "a4"):
+            page = action("diagonal", 44, 21, 1.6, 0, 3, [(6,2), (37,18.6)], paper)
+            self.assertIn("H1  X 6  Y 2", page)
+            self.assertIn("H2  X 37  Y 18.6", page)
+            with self.assertRaisesRegex(ValueError, "reaches the board edge"):
+                action("diagonal", 44, 21, 1.6, 0, 3, [(6,1.5), (37,18.6)], paper)
+
+    def test_explicit_outline_only_does_not_need_an_invented_diameter(self):
+        from helper.dimension.breakout_board.working import action
+        spec = dict(kind="mixed", connectors=[{"ref": "J1"}], mounting_note="Bores unlocated")
+        board = dict(interface=spec, title="Test", breakout_pcb_width=15, breakout_pcb_height=18,
+                     thickness_mm=1.6, corner_radius_mm=0, mounting_holes=[], components=[dict(item="J1")])
+        self.assertEqual(study_gaps(board), [])
+        self.assertTrue(study_gaps(dict(board, mounting_holes=None)))
+        self.assertTrue(study_gaps(dict(board, interface=dict(spec, mounting_note=""))))
+        self.assertIn("hole_diameter_mm", study_gaps(dict(board, mounting_holes=[[2,3],[-2,-3]])))
+        for paper in ("standalone", "a4"):
+            page = action("outline_test", 15, 18, 1.6, 0, None, [], paper)
+            self.assertNotIn("THRU", page)
+            if paper == "a4":
+                self.assertIn("Bores omitted", page)
+        with self.assertRaisesRegex(ValueError, "diameter"):
+            action("outline_test", 15, 18, 1.6, 0, None, [(2,3),(13,15)])
+
     def test_pin_guides_use_the_same_inventory_and_destinations(self):
         import yaml
         from xml.etree import ElementTree as ET

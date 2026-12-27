@@ -1,0 +1,474 @@
+breakout_pcb_height: 20
+breakout_pcb_width: 30
+components:
+- item: Solder lands
+  marking: E0-E11; GND ADD SDA SCL IRQ 3.3V
+  quantity: 18
+  status: unmatched
+- item: Loose 12-pin header
+  marking: 2.54 mm pitch assumed
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  quantity: 1
+  status: candidate
+- item: Loose 6-pin header
+  marking: 2.54 mm pitch assumed
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  quantity: 1
+  status: candidate
+- item: Capacitive touch controller
+  marking: MPR121 per seller
+  quantity: 1
+  status: unmatched
+- item: Passive components and jumper traces
+  status: unmatched
+coordinate_system: Labelled face up; interface row above, electrode row below. Contacts
+  from upper left (+Y down); holes from board centre (+Y up), mm.
+corner_radius_mm: 0
+description: Black I2C capacitive touch controller with twelve electrode connections.
+electronics:
+  function: Twelve-electrode capacitive touch controller with I2C interface.
+  matching_notes: Headers shown loose; all 18 contact locations drawn individually
+    without copper or drill assumptions.
+  placement_assumption: Labelled face up, electrodes along lower edge ascending left
+    to right; interface along upper edge GND to 3.3V left to right.
+  unknowns: Check chip identity, voltage, jumper wiring and contact dimensions on
+    sample.
+geometry_evidence:
+  estimate: Seller photo shows twelve contacts along one long edge, six opposite,
+    no mounting holes and loose headers. Assuming 2.54 mm pitch, centre the 12-contact
+    row on the 30 mm edge (x1.03..28.97) and estimate its y at 18.8 mm. Six-contact
+    row is image-estimated x8.65..21.35, y1.4 mm.
+  limits: No image is exactly normal to the PCB; all contact positions and pitch are
+    provisional image-based estimates. PCB thickness 1.6 mm is assumed; 1 mm location
+    markers are illustrative, not copper or drill measurements.
+  seller_dimensions: Seller description states 3 cm x 2 cm for the module.
+identity_evidence: Seller title identifies MPR121 Breakout V12; image shows black
+  board with electrode pads numbered 0 through 11 along one edge and a separate interface
+  row.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 8.65
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 11.19
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - ADD
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 13.73
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - SDA
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 16.27
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - SCL
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 18.81
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J5
+    signals:
+    - IRQ
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 21.35
+    - 1.4
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J6
+    signals:
+    - 3V3
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.03
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J7
+    signals:
+    - E0
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 3.57
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J8
+    signals:
+    - E1
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 6.11
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J9
+    signals:
+    - E2
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 8.65
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J10
+    signals:
+    - E3
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 11.19
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J11
+    signals:
+    - E4
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 13.73
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J12
+    signals:
+    - E5
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 16.27
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J13
+    signals:
+    - E6
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 18.81
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J14
+    signals:
+    - E7
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 21.35
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J15
+    signals:
+    - E8
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 23.89
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J16
+    signals:
+    - E9
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 26.43
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J17
+    signals:
+    - E10
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 28.97
+    - 18.8
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J18
+    signals:
+    - E11
+    size_mm:
+    - 1.0
+    - 1.0
+  kind: mixed
+  land_location_note: Eighteen drawing-only locations; copper and drills unverified
+    and headers loose.
+  mask: Black
+  model_note: Markers illustrative; chip, loose headers and passive components omitted.
+  mounting_note: No dedicated mounting holes visible in seller photos.
+  numbering: Independent locations, numbering used only by this guide.
+  orientation: Labelled face up; interface row above, electrode row below.
+  pin_descriptions:
+    3V3: Supply input; seller says 2.5-3.6 V unregulated, verify on sample.
+    ADD: I2C address selection; seller says default tied to ground.
+    E0: Capacitive electrode 0; selected image label 0.
+    E1: Capacitive electrode 1; selected image label 1.
+    E10: Capacitive electrode 10; selected image label 10.
+    E11: Capacitive electrode 11; selected image label 11.
+    E2: Capacitive electrode 2; selected image label 2.
+    E3: Capacitive electrode 3; selected image label 3.
+    E4: Capacitive electrode 4; selected image label 4.
+    E5: Capacitive electrode 5; selected image label 5.
+    E6: Capacitive electrode 6; selected image label 6.
+    E7: Capacitive electrode 7; selected image label 7.
+    E8: Capacitive electrode 8; selected image label 8.
+    E9: Capacitive electrode 9; selected image label 9.
+    GND: Power and logic return.
+    IRQ: Interrupt output.
+    SCL: I2C clock.
+    SDA: I2C data.
+  pinout_note: Check supply range, jumpers and actual contact positions on sample.
+  placement: Seller dimensions, assumed pitch and image-estimated rows.
+  row_order: Upper GND ADD SDA SCL IRQ 3V3; lower E0 through E11, left to right.
+  survey:
+  - - Contacts
+    - 18 drawing-only locations
+  - - Mounting
+    - No mounting holes visible
+  - - Outline
+    - Seller 30 x 20 mm
+  - - Supply
+    - 2.5-3.6 V per description
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Listing specification and AI overview say 1.71-2.75 V; expanded description states
+    unmodified board requires 2.5-3.6 V and cannot use the lower-voltage mode. Confirm
+    actual circuit on specimen.
+  item: '32821362153'
+  observations:
+  - Twelve electrode connections form a long row, while power and I2C interface pads
+    are grouped on the opposite side.
+  - Loose header strips are shown; sensor chip and board supply need physical confirmation.
+  - Expanded description gives 30 x 20 mm, unregulated 2.5-3.6 V board supply, default
+    address 0x5A and default-closed jumpers.
+  - Gallery photo labels the long edge electrodes 0 through 11 and the other edge
+    GND ADD SDA SCL IRQ 3.3V; headers are shown loose, and no dedicated mounting holes
+    are visible.
+  selected_variant: Sole pictured black board
+  source: Exact AliExpress listing in visible in-app browser and product image.
+  store: WAVGAT Official Store
+mounting_holes: []
+open_questions:
+- Verify board supply range and conflict between specification and expanded description,
+  chip marking and jumper wiring.
+- Measure PCB and two contact rows, pitch and drills; verify absence of mounting holes
+  on a sample.
+part_number_aliexpress: '32821362153'
+shortlist_rank: 68
+sources:
+  listing: https://www.aliexpress.com/item/32821362153.html
+study_geometry:
+  basis: Eighteen illustrative contact relief markers; IC, passives and loose headers
+    omitted.
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Seller states 30 x 20 mm and labels twelve electrode contacts and six interface
+    contacts in photo.
+  - Seller says no regulator, 2.5-3.6 V, default address 0x5A, and four closed jumpers;
+    specification field conflicts.
+  option: MPR121 V12 black PCB
+  uncertainty: Verify footprint geometry, two row positions, supply, jumper wiring
+    and IC marking on specimen.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: input
+taxonomy_4: touch
+taxonomy_5: capacitive
+taxonomy_6: controller
+taxonomy_7: mpr121
+taxonomy_8: v12
+taxonomy_9: black_pcb
+thickness_mm: 1.6
+title: MPR121 V12 capacitive touch controller
+variant: MPR121 Breakout V12 black PCB
+webpage_aliexpress: https://www.aliexpress.com/item/32821362153.html

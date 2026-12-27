@@ -26,6 +26,18 @@ class TestBreakout(unittest.TestCase):
             self.assertAlmostEqual((float(circle.get("cy"))-top)/scale, v)
             self.assertAlmostEqual(2*float(circle.get("r"))/scale, data["hole_diameter"])
 
+    def test_large_profile_fits_above_title_block(self):
+        # The board generator calls action directly, including for sizes beyond the example UI.
+        from helper.dimension.breakout_board.working import action
+        data = dict(self.samples[1], width=138, height=56, holes=[])
+        sheet = ET.fromstring(action(**data))
+        outline = sheet.find("{*}rect[@rx]")
+        for axis, size, lo, hi in (("x","width",221,286), ("y","height",134,166)):
+            start = float(outline.get(axis))
+            self.assertGreaterEqual(start, lo)
+            self.assertLessEqual(start + float(outline.get(size)), hi)
+        self.assertIn("SCALED PROFILE", set(sheet.itertext()))
+
     def test_same_plan_and_physical_check(self):
         self.assertEqual(len(self.samples), 4)
         for i, k in ((0, 5), (2, 4)):
@@ -68,13 +80,98 @@ class TestBreakout(unittest.TestCase):
         cells = [n.text for n in svg.findall("{*}text") if 92 < float(n.get("y")) < 122]
         self.assertEqual(cells, ["H1", "3.81", "20.32", "2.70", "H2", "33.02", "3.81", "2.70"])
 
+    def test_staggered_four_holes_have_coordinates_not_grid_pitch(self):
+        from helper.dimension.breakout_board.working import action
+        data = dict(part_id="electronic_breakout_test", width=40, height=60,
+                    thickness=1.6, corner_radius=0, hole_diameter=3,
+                    holes=[[3.1, 15.8], [36.9, 15.8], [7, 52.9], [33.2, 52.9]])
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action(**data, paper=paper))
+            texts = set(svg.itertext())
+            for label in ("H1  X 3.1  Y 15.8", "H2  X 36.9  Y 15.8",
+                          "H3  X 7  Y 52.9", "H4  X 33.2  Y 52.9"):
+                self.assertIn(label, texts)
+            self.assertNotIn("33.8", texts)  # no misleading grid pitch
+
+    def test_small_board_pair_uses_coordinate_schedule(self):
+        from helper.dimension.breakout_board.working import action
+        svg = ET.fromstring(action("electronic_breakout_test", 15, 15, 1.6, 0, 2.8,
+                                   [[1.8, 7.15], [13.2, 7.15]], paper="a4"))
+        texts = set(svg.itertext())
+        self.assertIn("H1  X 1.8  Y 7.15", texts)
+        self.assertIn("H2  X 13.2  Y 7.15", texts)
+        self.assertIn("2 × Ø2.8 THRU", texts)
+
+    def test_narrow_four_hole_grid_uses_coordinate_schedule(self):
+        from helper.dimension.breakout_board.working import action
+        holes = [[2, 2], [22.2, 2], [2, 40], [22.2, 40]]
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 24.2, 42, 1.6, 0, 2.2, holes, paper=paper))
+            texts = set(svg.itertext())
+            for index, (x, y) in enumerate(holes, 1):
+                self.assertIn(f"H{index}  X {x}  Y {y}", texts)
+            self.assertIn("4 × Ø2.2 THRU", texts)
+
+    def test_single_hole_shows_position_in_both_outputs(self):
+        from helper.dimension.breakout_board.working import action
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 13, 33, 1.6, 0, 3.3, [[6.5, 10.5]], paper=paper))
+            texts = set(svg.itertext())
+            self.assertIn("H1  X 6.5  Y 10.5", texts)
+            self.assertIn("1 × Ø3.3 THRU", texts)
+
+    def test_vertical_hole_pair_uses_coordinate_schedule(self):
+        from helper.dimension.breakout_board.working import action
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 18.4, 21, 1.6, 0, 2.7,
+                                       [[2.6, 3.1], [2.6, 16.8]], paper=paper))
+            texts = set(svg.itertext())
+            self.assertIn("H1  X 2.6  Y 3.1", texts)
+            self.assertIn("H2  X 2.6  Y 16.8", texts)
+
+    def test_three_hole_pattern_uses_coordinates_in_both_views(self):
+        from helper.dimension.breakout_board.working import action
+        holes = [[4, 2], [34, 2], [34, 20]]
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 38, 22, 1.6, 0, 2.5, holes, paper=paper))
+            texts = set(svg.itertext())
+            for index, (x, y) in enumerate(holes, 1):
+                self.assertIn(f"H{index}  X {x}  Y {y}", texts)
+            self.assertIn("3 × Ø2.5 THRU", texts)
+            self.assertEqual(len(svg.find("{*}g[@id='mounting-plan']").findall("{*}circle")), 3)
+
+    def test_five_and_six_bores_preserve_order_and_fit_both_schedules(self):
+        # Deliberately stagger the two groups. The drawing must not snap a grid.
+        points = [[2, 2], [16, 2], [34, 2], [2, 16], [17, 16], [34, 15.5]]
+        for count in (5, 6):
+            data = dict(self.samples[0], width=36, height=18, hole_diameter=2,
+                        corner_radius=0, holes=points[:count])
+            focused, sheet = [ET.fromstring(self.helper.run(**dict(data, paper=mode)))
+                              for mode in ("standalone", "a4")]
+            plan = "{*}g[@id='mounting-plan']"
+            self.assertEqual(ET.tostring(focused.find(plan)), ET.tostring(sheet.find(plan)))
+            self.assertEqual(len(focused.find(plan).findall("{*}circle")), count)
+            self.assertIn(f"{count} × Ø2 THRU", set(sheet.itertext()))
+            self.check_geometry(sheet, data, 1)
+            rows = [n.text for n in sheet.findall("{*}text") if 92 < float(n.get("y")) < 122]
+            for i, (x, y) in enumerate(points[:count]):
+                self.assertIn(f"H{i+1}  X {x}  Y {y}", set(focused.itertext()))
+                self.assertEqual(rows[4*i:4*i+4], [f"H{i+1}", f"{x:.2f}", f"{y:.2f}", "2.00"])
+
+    def test_sixth_hole_checked_and_seven_do_not_fit_schedule(self):
+        from helper.dimension.breakout_board.working import action
+        holes = [[3, 3], [15, 3], [27, 3], [3, 15], [15, 15]]
+        for tail, reason in (([[15, 16]], "Overlapping"), ([[29, 14]], "edge"),
+                             ([[27, 15], [20, 9]], "up to 6")):
+            with self.assertRaisesRegex(ValueError, reason):
+                action("electronic_breakout_test", 30, 18, 1.6, 0, 2, holes+tail)
+
     def test_invalid_or_unsafe_geometry(self):
         for changes in (
             {"holes": [[1.65, 1.65], [27, 17]]},  # clears straight edges but clips the corner
             {"holes": [[3, 3], [3, 3]]},
             {"holes": [[3, 3], [4, 4]]},
-            {"holes": [[3, 3], [3, 17]]},
-            {"holes": [[3, 3], [27, 17], [3, 17]]},
+            {"holes": [[3, 3], [27, 17], [3, 3]]},
             {"holes": [[3, 3], [float("nan"), 17]]},
             {"holes": [[3, 3], [True, 17]]},
             {"holes": [[3, 3], [27]]},

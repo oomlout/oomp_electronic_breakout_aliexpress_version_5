@@ -1,0 +1,641 @@
+bip_39_2_word_array:
+- position
+- whip
+bip_39_2_word_no_space: positionwhip
+bip_39_2_word_space: position whip
+bip_39_2_word_underscore: position_whip
+bip_39_3_word_array:
+- position
+- whip
+- try
+bip_39_3_word_no_space: positionwhiptry
+bip_39_3_word_space: position whip try
+bip_39_3_word_underscore: position_whip_try
+bip_39_4_word_array:
+- position
+- whip
+- try
+- vacant
+bip_39_4_word_no_space: positionwhiptryvacant
+bip_39_4_word_space: position whip try vacant
+bip_39_4_word_underscore: position_whip_try_vacant
+bip_39_full_array:
+- position
+- whip
+- try
+- vacant
+- else
+- potato
+- speak
+- damp
+- snow
+- pluck
+- cattle
+- rice
+bip_39_full_no_space: positionwhiptryvacantelsepotatospeakdampsnowpluckcattlerice
+bip_39_full_space: position whip try vacant else potato speak damp snow pluck cattle
+    rice
+bip_39_full_underscore: position_whip_try_vacant_else_potato_speak_damp_snow_pluck_cattle_rice
+breakout_pcb_height: 26.5
+breakout_pcb_width: 15.6
+components:
+-   item: Five-pin header
+    marking: 5V GND RXD TXD 3V3
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    quantity: 1
+    status: candidate
+-   item: USB-A male plug
+    marking: USB 2.0 per seller
+    quantity: 1
+    status: unmatched
+-   item: USB serial controller
+    marking: CP2102 per seller
+    quantity: 1
+    status: unmatched
+-   item: Indicators and passives
+    status: unmatched
+coordinate_system: Component face up, USB-A plug at top, UART header bottom; positions
+    from upper left, +X right and +Y down, mm.
+corner_radius_mm: 0
+description: Red USB-A plug to five-pin UART serial adapter.
+directory: parts/electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+electronics:
+    function: USB-A to UART serial adapter with five-pin external header.
+    matching_notes: Local five-pin 2.54 mm header is a candidate; pads-only due to
+        pictured bent projecting tails. USB-A body is an unmatched rough envelope;
+        internal USB pin assignments omitted.
+    placement_assumption: Component face up, USB-A plug top, five-pin header bottom.
+    unknowns: Actual device identity, logic voltage, USB mating geometry and current
+        limits need specimen verification.
+geometry_evidence:
+    estimate: Photograph shows five fitted pins at board end. Header row center at
+        [7.8,25.0] and 2.54 mm pitch assumed; USB-A plug extends beyond opposite edge
+        and is a rough clearance envelope.
+    limits: Measure PCB outline, pin pitch, row center and copper, USB plug location,
+        projection and actual pin order. Thickness 1.6 mm and square corners assumed.
+    seller: Seller description specifically lists red CP2102 5PIN PCB 26.5 x 15.6
+        mm; other generic sections mention 31 x 18 mm and overall 45 x 14 x 8 mm.
+        Treat 26.5 x 15.6 as provisional PCB dimensions.
+id: electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+id_no_class: electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+id_no_size: electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+id_no_type: electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+identity_evidence: Seller selected CP2102 Red option distinguishes CP9102 and black
+    variants; image shows red PCB with USB-A plug and five-pin header.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+        pad1_mm:
+        - 2.72
+        - 25.0
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - 5V
+        - GND
+        - RXD
+        - TXD
+        - 3V3
+    kind: mixed
+    mask: Red
+    model_note: Header uses candidate pads only; projecting tails and USB-A plug are
+        approximate clearance bodies. USB contacts and small components omitted.
+    mounting_note: No separate mounting bores visible.
+    numbering: 5V GND RXD TXD 3V3 left to right based on rotated selected image.
+    orientation: Component face up, USB-A plug top, header bottom.
+    pin_descriptions:
+        3V3: 3.3 V output per seller.
+        5V: 5 V output per seller.
+        GND: Common return.
+        RXD: Serial receive input per board legend.
+        TXD: Serial transmit output per board legend.
+    pinout_note: Verify chip, PCB, pin order, USB plug geometry and logic levels on
+        a sample.
+    placement: Seller 15.6 x 26.5 mm red PCB claim; row position photo-estimated,
+        2.54 mm pitch assumed.
+    row_order: 5V GND RXD TXD 3V3
+    survey:
+    -   - Header
+        - 5V GND RXD TXD 3V3
+    -   - USB
+        - Male plug envelope only
+    -   - PCB
+        - Seller 15.6 x 26.5 mm
+    -   - Fit
+        - Logic levels unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005008880984585'
+    observations:
+    - USB-A male plug and five-pin row distinguish it from rank 035 USB-C FT232RL
+        adapter.
+    - Reverse photo is marked CP2102 module; chip marking and pin labels need closer
+        inspection.
+    selected_variant: CP2102 Red
+    source: Exact AliExpress listing in visible in-app browser and selected option
+        image.
+    store: Keshy Store
+md5: a87f4fa7f8348351b431b9cd94d4915c
+md5_10: a87f4fa7f8
+md5_10_upper: A87F4FA7F8
+md5_5: a87f4
+md5_5_upper: A87F4
+md5_6: a87f4f
+md5_6_alpha: 6kojzi
+md5_6_alpha_legacy: 6kojz
+md5_6_alpha_upper: 6KOJZI
+md5_6_upper: A87F4F
+mounting_holes: []
+name: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five Pin Red Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five Pin Red
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five Pin Red Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five Pin Red Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five Pin Red Pcb
+    Aliexpress
+name_space: electronic breakout interface usb serial cp2102 usb a five pin red pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE USB SERIAL CP2102 USB A FIVE PIN RED PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: position whip try vacant
+            bip_39_4_word_underscore: position_whip_try_vacant
+            breakout_pcb_height: 26.5
+            breakout_pcb_width: 15.6
+            components:
+            -   item: Five-pin header
+                marking: 5V GND RXD TXD 3V3
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+                quantity: 1
+                status: candidate
+            -   item: USB-A male plug
+                marking: USB 2.0 per seller
+                quantity: 1
+                status: unmatched
+            -   item: USB serial controller
+                marking: CP2102 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Indicators and passives
+                status: unmatched
+            coordinate_system: Component face up, USB-A plug at top, UART header bottom;
+                positions from upper left, +X right and +Y down, mm.
+            corner_radius_mm: 0
+            description: Red USB-A plug to five-pin UART serial adapter.
+            directory: parts\electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+            electronics:
+                function: USB-A to UART serial adapter with five-pin external header.
+                matching_notes: Local five-pin 2.54 mm header is a candidate; pads-only
+                    due to pictured bent projecting tails. USB-A body is an unmatched
+                    rough envelope; internal USB pin assignments omitted.
+                placement_assumption: Component face up, USB-A plug top, five-pin
+                    header bottom.
+                unknowns: Actual device identity, logic voltage, USB mating geometry
+                    and current limits need specimen verification.
+            geometry_evidence:
+                estimate: Photograph shows five fitted pins at board end. Header row
+                    center at [7.8,25.0] and 2.54 mm pitch assumed; USB-A plug extends
+                    beyond opposite edge and is a rough clearance envelope.
+                limits: Measure PCB outline, pin pitch, row center and copper, USB
+                    plug location, projection and actual pin order. Thickness 1.6
+                    mm and square corners assumed.
+                seller: Seller description specifically lists red CP2102 5PIN PCB
+                    26.5 x 15.6 mm; other generic sections mention 31 x 18 mm and
+                    overall 45 x 14 x 8 mm. Treat 26.5 x 15.6 as provisional PCB dimensions.
+            identity_evidence: Seller selected CP2102 Red option distinguishes CP9102
+                and black variants; image shows red PCB with USB-A plug and five-pin
+                header.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+                    pad1_mm:
+                    - 2.72
+                    - 25.0
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - 5V
+                    - GND
+                    - RXD
+                    - TXD
+                    - 3V3
+                kind: mixed
+                mask: Red
+                model_note: Header uses candidate pads only; projecting tails and
+                    USB-A plug are approximate clearance bodies. USB contacts and
+                    small components omitted.
+                mounting_note: No separate mounting bores visible.
+                numbering: 5V GND RXD TXD 3V3 left to right based on rotated selected
+                    image.
+                orientation: Component face up, USB-A plug top, header bottom.
+                pin_descriptions:
+                    3V3: 3.3 V output per seller.
+                    5V: 5 V output per seller.
+                    GND: Common return.
+                    RXD: Serial receive input per board legend.
+                    TXD: Serial transmit output per board legend.
+                pinout_note: Verify chip, PCB, pin order, USB plug geometry and logic
+                    levels on a sample.
+                placement: Seller 15.6 x 26.5 mm red PCB claim; row position photo-estimated,
+                    2.54 mm pitch assumed.
+                row_order: 5V GND RXD TXD 3V3
+                survey:
+                -   - Header
+                    - 5V GND RXD TXD 3V3
+                -   - USB
+                    - Male plug envelope only
+                -   - PCB
+                    - Seller 15.6 x 26.5 mm
+                -   - Fit
+                    - Logic levels unverified
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005008880984585'
+                observations:
+                - USB-A male plug and five-pin row distinguish it from rank 035 USB-C
+                    FT232RL adapter.
+                - Reverse photo is marked CP2102 module; chip marking and pin labels
+                    need closer inspection.
+                selected_variant: CP2102 Red
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    option image.
+                store: Keshy Store
+            md5: a87f4fa7f8348351b431b9cd94d4915c
+            md5_6_alpha: 6kojzi
+            md5_6_alpha_legacy: 6kojz
+            md5_6_alpha_upper: 6KOJZI
+            mounting_holes: []
+            name: electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Usb Serial Cp2102 Usb A Five
+                Pin Red Pcb Aliexpress
+            name_space: electronic breakout interface usb serial cp2102 usb a five
+                pin red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE USB SERIAL CP2102 USB A FIVE
+                PIN RED PCB ALIEXPRESS
+            open_questions:
+            - Verify chip identity, pin order, logic voltage, header pitch and overall
+                dimensions against a physical sample.
+            part_number_aliexpress: '1005008880984585'
+            shortlist_rank: 47
+            sources:
+                listing: https://www.aliexpress.com/item/1005008880984585.html
+            study_geometry:
+                basis: USB-A plug and bent header are estimated clearance boxes; shell
+                    opening, mating contacts, controller and small parts omitted.
+                boxes:
+                -   - USBPlug
+                    - silver
+                    - 7.8
+                    - 0
+                    - 0
+                    - 12
+                    - 14
+                    - 4
+                -   - HeaderBody
+                    - charcoal
+                    - 7.8
+                    - 25
+                    - 0
+                    - 12.7
+                    - 2.54
+                    - 2.54
+                -   - Pin1
+                    - silver
+                    - 2.72
+                    - 29
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin2
+                    - silver
+                    - 5.26
+                    - 29
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin3
+                    - silver
+                    - 7.8
+                    - 29
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin4
+                    - silver
+                    - 10.34
+                    - 29
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin5
+                    - silver
+                    - 12.88
+                    - 29
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected red option shows USB-A male plug and five fitted header
+                    pins. Enlarged image labels 3V3 TXD RXD GND +5V along the end,
+                    which rotate to +5V GND RXD TXD 3V3 left-to-right when USB is
+                    at top.
+                - Seller lists red PCB 26.5 x 15.6 mm and 3.3 V and 5 V outputs; description
+                    mixes unrelated serial interfaces and other dimensions.
+                - USB-A mating internals and serial logic levels are not established
+                    by these views.
+                option: CP2102 Red
+                uncertainty: Check actual chip, connector pitch, copper clearances,
+                    USB shell envelope, physical order and logic/output voltage behavior.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: usb_serial
+            taxonomy_5: cp2102
+            taxonomy_6: usb_a
+            taxonomy_7: five_pin
+            taxonomy_8: red_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: CP2102 five-pin USB serial adapter
+            url_chat: ''
+            variant: CP2102 Red option
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008880984585.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress
+open_questions:
+- Verify chip identity, pin order, logic voltage, header pitch and overall dimensions
+    against a physical sample.
+part_number_aliexpress: '1005008880984585'
+shortlist_rank: 47
+sources:
+    listing: https://www.aliexpress.com/item/1005008880984585.html
+study_geometry:
+    basis: USB-A plug and bent header are estimated clearance boxes; shell opening,
+        mating contacts, controller and small parts omitted.
+    boxes:
+    -   - USBPlug
+        - silver
+        - 7.8
+        - 0
+        - 0
+        - 12
+        - 14
+        - 4
+    -   - HeaderBody
+        - charcoal
+        - 7.8
+        - 25
+        - 0
+        - 12.7
+        - 2.54
+        - 2.54
+    -   - Pin1
+        - silver
+        - 2.72
+        - 29
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin2
+        - silver
+        - 5.26
+        - 29
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin3
+        - silver
+        - 7.8
+        - 29
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin4
+        - silver
+        - 10.34
+        - 29
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin5
+        - silver
+        - 12.88
+        - 29
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected red option shows USB-A male plug and five fitted header pins. Enlarged
+        image labels 3V3 TXD RXD GND +5V along the end, which rotate to +5V GND RXD
+        TXD 3V3 left-to-right when USB is at top.
+    - Seller lists red PCB 26.5 x 15.6 mm and 3.3 V and 5 V outputs; description mixes
+        unrelated serial interfaces and other dimensions.
+    - USB-A mating internals and serial logic levels are not established by these
+        views.
+    option: CP2102 Red
+    uncertainty: Check actual chip, connector pitch, copper clearances, USB shell
+        envelope, physical order and logic/output voltage behavior.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: usb_serial
+taxonomy_4_capital: Usb Serial
+taxonomy_4_first_letter: u
+taxonomy_4_first_letter_upper: U
+taxonomy_4_length_1: u
+taxonomy_4_length_2: us
+taxonomy_4_length_3: usb
+taxonomy_4_length_4: usb_
+taxonomy_4_length_5: usb_s
+taxonomy_4_upper: USB_SERIAL
+taxonomy_4_upper_length_1: U
+taxonomy_4_upper_length_2: US
+taxonomy_4_upper_length_3: USB
+taxonomy_4_upper_length_4: USB_
+taxonomy_4_upper_length_5: USB_S
+taxonomy_5: cp2102
+taxonomy_5_capital: Cp2102
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: cp
+taxonomy_5_length_3: cp2
+taxonomy_5_length_4: cp21
+taxonomy_5_length_5: cp210
+taxonomy_5_upper: CP2102
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CP
+taxonomy_5_upper_length_3: CP2
+taxonomy_5_upper_length_4: CP21
+taxonomy_5_upper_length_5: CP210
+taxonomy_6: usb_a
+taxonomy_6_capital: Usb A
+taxonomy_6_first_letter: u
+taxonomy_6_first_letter_upper: U
+taxonomy_6_length_1: u
+taxonomy_6_length_2: us
+taxonomy_6_length_3: usb
+taxonomy_6_length_4: usb_
+taxonomy_6_length_5: usb_a
+taxonomy_6_upper: USB_A
+taxonomy_6_upper_length_1: U
+taxonomy_6_upper_length_2: US
+taxonomy_6_upper_length_3: USB
+taxonomy_6_upper_length_4: USB_
+taxonomy_6_upper_length_5: USB_A
+taxonomy_7: five_pin
+taxonomy_7_capital: Five Pin
+taxonomy_7_first_letter: f
+taxonomy_7_first_letter_upper: F
+taxonomy_7_length_1: f
+taxonomy_7_length_2: fi
+taxonomy_7_length_3: fiv
+taxonomy_7_length_4: five
+taxonomy_7_length_5: five_
+taxonomy_7_upper: FIVE_PIN
+taxonomy_7_upper_length_1: F
+taxonomy_7_upper_length_2: FI
+taxonomy_7_upper_length_3: FIV
+taxonomy_7_upper_length_4: FIVE
+taxonomy_7_upper_length_5: FIVE_
+taxonomy_8: red_pcb
+taxonomy_8_capital: Red Pcb
+taxonomy_8_first_letter: r
+taxonomy_8_first_letter_upper: R
+taxonomy_8_length_1: r
+taxonomy_8_length_2: re
+taxonomy_8_length_3: red
+taxonomy_8_length_4: red_
+taxonomy_8_length_5: red_p
+taxonomy_8_upper: RED_PCB
+taxonomy_8_upper_length_1: R
+taxonomy_8_upper_length_2: RE
+taxonomy_8_upper_length_3: RED
+taxonomy_8_upper_length_4: RED_
+taxonomy_8_upper_length_5: RED_P
+taxonomy_9: ''
+thickness_mm: 1.6
+title: CP2102 five-pin USB serial adapter
+url_chat: ''
+variant: CP2102 Red option
+webpage_aliexpress: https://www.aliexpress.com/item/1005008880984585.html

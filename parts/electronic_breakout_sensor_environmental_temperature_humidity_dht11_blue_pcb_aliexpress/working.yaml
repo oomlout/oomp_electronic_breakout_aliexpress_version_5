@@ -1,0 +1,563 @@
+bip_39_2_word_array:
+- hero
+- youth
+bip_39_2_word_no_space: heroyouth
+bip_39_2_word_space: hero youth
+bip_39_2_word_underscore: hero_youth
+bip_39_3_word_array:
+- hero
+- youth
+- item
+bip_39_3_word_no_space: heroyouthitem
+bip_39_3_word_space: hero youth item
+bip_39_3_word_underscore: hero_youth_item
+bip_39_4_word_array:
+- hero
+- youth
+- item
+- plug
+bip_39_4_word_no_space: heroyouthitemplug
+bip_39_4_word_space: hero youth item plug
+bip_39_4_word_underscore: hero_youth_item_plug
+bip_39_full_array:
+- hero
+- youth
+- item
+- plug
+- vocal
+- hotel
+- bag
+- chronic
+- vehicle
+- media
+- derive
+- size
+bip_39_full_no_space: heroyouthitemplugvocalhotelbagchronicvehiclemediaderivesize
+bip_39_full_space: hero youth item plug vocal hotel bag chronic vehicle media derive
+    size
+bip_39_full_underscore: hero_youth_item_plug_vocal_hotel_bag_chronic_vehicle_media_derive_size
+breakout_pcb_height: 34
+breakout_pcb_width: 13.2
+components:
+-   item: Three-pin header
+    marking: VCC DATA GND
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    quantity: 1
+    status: candidate
+-   item: Vented sensor
+    marking: seller identifies DHT11
+    quantity: 1
+    status: unmatched
+-   item: Red LED
+    marking: value and function unverified
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors
+    marking: values unverified
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face up, three-pin header at top and vented sensor below.
+    Mounting bore coordinates relative to centre with +Y up; connector and solids
+    from upper left with +Y down, mm.
+corner_radius_mm: 0
+description: Three-pin digital temperature and humidity sensor on a small carrier
+    with an indicator LED.
+directory: parts/electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+electronics:
+    function: Digital temperature and relative humidity sensor, identified by seller
+        as DHT11.
+    matching_notes: Local three-pin 2.54 mm header is a candidate for the fitted strip.
+        Its square pad is assigned to VCC but actual copper shape is hidden; no matching
+        DHT11 package established.
+    placement_assumption: Sensor face towards viewer and header at top; VCC DATA GND
+        left to right.
+    unknowns: Verify physical dimensions, header and bore, sensor identity, pull-up
+        and electrical limits.
+geometry_evidence:
+    estimate: 'Gallery image of both faces: front PCB corners roughly (271,170), (338,199),
+        (246,367), (181,334) pixels; apparent header first-to-last centre span roughly
+        28 pixels. Assume 2.54 mm pitch, so 5.08/28 is about 0.181 mm per pixel. Projecting
+        onto the rotated board edges gives approximately 73 by 187 pixels, or 13.2
+        by 34 mm. Hole centre near (275,239) projects to approximately [5.6,10.6]
+        mm from the upper left; hole opening about 19 pixels suggests 3.5 mm. Header
+        estimated at x 5.16, 7.7, 10.24 and y 1.5 mm.'
+    limits: These are approximate screen-image proportions with perspective and low-resolution
+        uncertainty, not measurements. Header pitch, PCB dimensions, bore centre and
+        diameter, 1.6 mm thickness, square corners and sensor envelope require a sample.
+    note: No bare-board dimensions or bore diameter stated in the selected listing.
+        Dimensions below are photo estimates only.
+hole_diameter_mm: 3.5
+id: electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+identity_evidence: Selected DHT11 Module image shows a blue vented sensor, red LED,
+    three-pin header and central mounting hole on a blue carrier.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pad1_mm:
+        - 5.16
+        - 1.5
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - DATA
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: Sensor and LED are clearance envelopes. Vents, leads and board traces
+        are omitted; all dimensions require verification.
+    numbering: Board positions left to right; local pad 1 assigned to VCC, physical
+        pad shape unverified.
+    orientation: Component face up, header at top and sensor below.
+    pin_descriptions:
+        DATA: Digital single-bus signal to the host.
+        GND: Module ground return.
+        VCC: Module positive supply input; verify safe voltage.
+    pinout_note: Row reads VCC DATA GND on the component face. Square pad location
+        and voltage limits unverified.
+    placement: Candidate 2.54 mm pitch and photo-estimated location; verify on sample.
+    row_order: VCC DATA GND left to right.
+    survey:
+    -   - Header
+        - VCC DATA GND left to right
+    -   - Mounting
+        - One photo-estimated bore
+    -   - Outline
+        - Estimated from assumed header pitch
+    -   - Sensor
+        - Vents and leads omitted from envelope
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005008511434804'
+    observations:
+    - Selected module and gallery show a blue carrier, blue vented sensor, red LED,
+        three-pin header and a single mounting hole; the No-LED option is separate.
+    - Seller describes a single-bus digital output and labels the connections VCC,
+        GND and DATA; actual order must be checked on the unit.
+    - Seller identifies the carrier as HW-036 and claims 3.3-5.5 V supply.
+    selected_variant: 'Color: DHT11 Module'
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: HONGWEIWEI Factory Store
+md5: 6b5feddb536f54dc446143f1f14cede4
+md5_10: 6b5feddb53
+md5_10_upper: 6B5FEDDB53
+md5_5: 6b5fe
+md5_5_upper: 6B5FE
+md5_6: 6b5fed
+md5_6_alpha: 46tppi
+md5_6_alpha_legacy: 46tpp
+md5_6_alpha_upper: 46TPPI
+md5_6_upper: 6B5FED
+mounting_holes:
+-   - -1
+    - 6.4
+name: Electronic Breakout Sensor Environmental Temperature Humidity Dht11 Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Temperature Humidity Dht11
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Temperature Humidity Dht11
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Temperature Humidity Dht11
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Temperature Humidity Dht11 Blue
+    Pcb Aliexpress
+name_space: electronic breakout sensor environmental temperature humidity dht11 blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY DHT11 BLUE
+    PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: hero youth item plug
+            bip_39_4_word_underscore: hero_youth_item_plug
+            breakout_pcb_height: 34
+            breakout_pcb_width: 13.2
+            components:
+            -   item: Three-pin header
+                marking: VCC DATA GND
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                quantity: 1
+                status: candidate
+            -   item: Vented sensor
+                marking: seller identifies DHT11
+                quantity: 1
+                status: unmatched
+            -   item: Red LED
+                marking: value and function unverified
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors
+                marking: values unverified
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face up, three-pin header at top and vented
+                sensor below. Mounting bore coordinates relative to centre with +Y
+                up; connector and solids from upper left with +Y down, mm.
+            corner_radius_mm: 0
+            description: Three-pin digital temperature and humidity sensor on a small
+                carrier with an indicator LED.
+            directory: parts\electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+            electronics:
+                function: Digital temperature and relative humidity sensor, identified
+                    by seller as DHT11.
+                matching_notes: Local three-pin 2.54 mm header is a candidate for
+                    the fitted strip. Its square pad is assigned to VCC but actual
+                    copper shape is hidden; no matching DHT11 package established.
+                placement_assumption: Sensor face towards viewer and header at top;
+                    VCC DATA GND left to right.
+                unknowns: Verify physical dimensions, header and bore, sensor identity,
+                    pull-up and electrical limits.
+            geometry_evidence:
+                estimate: 'Gallery image of both faces: front PCB corners roughly
+                    (271,170), (338,199), (246,367), (181,334) pixels; apparent header
+                    first-to-last centre span roughly 28 pixels. Assume 2.54 mm pitch,
+                    so 5.08/28 is about 0.181 mm per pixel. Projecting onto the rotated
+                    board edges gives approximately 73 by 187 pixels, or 13.2 by 34
+                    mm. Hole centre near (275,239) projects to approximately [5.6,10.6]
+                    mm from the upper left; hole opening about 19 pixels suggests
+                    3.5 mm. Header estimated at x 5.16, 7.7, 10.24 and y 1.5 mm.'
+                limits: These are approximate screen-image proportions with perspective
+                    and low-resolution uncertainty, not measurements. Header pitch,
+                    PCB dimensions, bore centre and diameter, 1.6 mm thickness, square
+                    corners and sensor envelope require a sample.
+                note: No bare-board dimensions or bore diameter stated in the selected
+                    listing. Dimensions below are photo estimates only.
+            hole_diameter_mm: 3.5
+            identity_evidence: Selected DHT11 Module image shows a blue vented sensor,
+                red LED, three-pin header and central mounting hole on a blue carrier.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pad1_mm:
+                    - 5.16
+                    - 1.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - DATA
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: Sensor and LED are clearance envelopes. Vents, leads and
+                    board traces are omitted; all dimensions require verification.
+                numbering: Board positions left to right; local pad 1 assigned to
+                    VCC, physical pad shape unverified.
+                orientation: Component face up, header at top and sensor below.
+                pin_descriptions:
+                    DATA: Digital single-bus signal to the host.
+                    GND: Module ground return.
+                    VCC: Module positive supply input; verify safe voltage.
+                pinout_note: Row reads VCC DATA GND on the component face. Square
+                    pad location and voltage limits unverified.
+                placement: Candidate 2.54 mm pitch and photo-estimated location; verify
+                    on sample.
+                row_order: VCC DATA GND left to right.
+                survey:
+                -   - Header
+                    - VCC DATA GND left to right
+                -   - Mounting
+                    - One photo-estimated bore
+                -   - Outline
+                    - Estimated from assumed header pitch
+                -   - Sensor
+                    - Vents and leads omitted from envelope
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005008511434804'
+                observations:
+                - Selected module and gallery show a blue carrier, blue vented sensor,
+                    red LED, three-pin header and a single mounting hole; the No-LED
+                    option is separate.
+                - Seller describes a single-bus digital output and labels the connections
+                    VCC, GND and DATA; actual order must be checked on the unit.
+                - Seller identifies the carrier as HW-036 and claims 3.3-5.5 V supply.
+                selected_variant: 'Color: DHT11 Module'
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: HONGWEIWEI Factory Store
+            md5: 6b5feddb536f54dc446143f1f14cede4
+            md5_6_alpha: 46tppi
+            md5_6_alpha_legacy: 46tpp
+            md5_6_alpha_upper: 46TPPI
+            mounting_holes:
+            -   - -1
+                - 6.4
+            name: electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Temperature Humidity
+                Dht11 Blue Pcb Aliexpress
+            name_space: electronic breakout sensor environmental temperature humidity
+                dht11 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY
+                DHT11 BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure carrier outline and mounting hole and confirm header pin order
+                on the selected module.
+            - Verify pull-up value and safe supply and signal levels on the supplied
+                unit.
+            part_number_aliexpress: '1005008511434804'
+            shortlist_rank: 11
+            sources:
+                listing: https://www.aliexpress.com/item/1005008511434804.html
+            study_geometry:
+                basis: Blue sensor and red LED envelopes estimated from gallery proportions;
+                    sensor vents, leads, solder and passives omitted.
+                boxes:
+                -   - Sensor
+                    - blue
+                    - 6.6
+                    - 24
+                    - 0
+                    - 11.5
+                    - 13
+                    - 6
+                cylinders:
+                -   - LED
+                    - red
+                    - 10.8
+                    - 9.2
+                    - 0
+                    - 1.4
+                    - 4.5
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected option and gallery show the LED-equipped blue vented sensor,
+                    three fitted pins, one mounting hole, red LED and two chip passives.
+                    Reverse image shows the same bore and four sensor solder joints.
+                - With the sensor facing viewer and header above it, the component-side
+                    legends read VCC DATA GND from left to right. Seller description
+                    calls the module HW-036 and claims 3.3 to 5.5 V and single-bus
+                    output.
+                option: 'Color: DHT11 Module'
+                uncertainty: Confirm photo-estimated outline, pin pitch, hole centre
+                    and diameter, sensor and LED heights, pull-up and safe operating
+                    limits. Sensor vents, internal components, leads and traces omitted
+                    from model.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: temperature_humidity
+            taxonomy_6: dht11
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: DHT11 temperature and humidity module
+            url_chat: ''
+            variant: DHT11 Module option with LED on blue PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008511434804.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress
+open_questions:
+- Measure carrier outline and mounting hole and confirm header pin order on the selected
+    module.
+- Verify pull-up value and safe supply and signal levels on the supplied unit.
+part_number_aliexpress: '1005008511434804'
+shortlist_rank: 11
+sources:
+    listing: https://www.aliexpress.com/item/1005008511434804.html
+study_geometry:
+    basis: Blue sensor and red LED envelopes estimated from gallery proportions; sensor
+        vents, leads, solder and passives omitted.
+    boxes:
+    -   - Sensor
+        - blue
+        - 6.6
+        - 24
+        - 0
+        - 11.5
+        - 13
+        - 6
+    cylinders:
+    -   - LED
+        - red
+        - 10.8
+        - 9.2
+        - 0
+        - 1.4
+        - 4.5
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected option and gallery show the LED-equipped blue vented sensor, three
+        fitted pins, one mounting hole, red LED and two chip passives. Reverse image
+        shows the same bore and four sensor solder joints.
+    - With the sensor facing viewer and header above it, the component-side legends
+        read VCC DATA GND from left to right. Seller description calls the module
+        HW-036 and claims 3.3 to 5.5 V and single-bus output.
+    option: 'Color: DHT11 Module'
+    uncertainty: Confirm photo-estimated outline, pin pitch, hole centre and diameter,
+        sensor and LED heights, pull-up and safe operating limits. Sensor vents, internal
+        components, leads and traces omitted from model.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: temperature_humidity
+taxonomy_5_capital: Temperature Humidity
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: te
+taxonomy_5_length_3: tem
+taxonomy_5_length_4: temp
+taxonomy_5_length_5: tempe
+taxonomy_5_upper: TEMPERATURE_HUMIDITY
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TE
+taxonomy_5_upper_length_3: TEM
+taxonomy_5_upper_length_4: TEMP
+taxonomy_5_upper_length_5: TEMPE
+taxonomy_6: dht11
+taxonomy_6_capital: Dht11
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dh
+taxonomy_6_length_3: dht
+taxonomy_6_length_4: dht1
+taxonomy_6_length_5: dht11
+taxonomy_6_upper: DHT11
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DH
+taxonomy_6_upper_length_3: DHT
+taxonomy_6_upper_length_4: DHT1
+taxonomy_6_upper_length_5: DHT11
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: DHT11 temperature and humidity module
+url_chat: ''
+variant: DHT11 Module option with LED on blue PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005008511434804.html

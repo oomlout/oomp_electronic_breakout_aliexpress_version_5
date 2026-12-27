@@ -1,5 +1,5 @@
 <!-- oomp:readme:start -->
-# Electronic breakout input remote control servo tester purple pcb aliexpress · AI notes
+# PM1B purple servo tester · AI notes
 
 Part ID `electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress`
 
@@ -12,6 +12,10 @@ Part ID `electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexp
 Edit the [source definition](../../config/part_details/electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
 
 [Populated record](../../parts_source/electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress/working.yaml) · [Generated record](working.yaml)
+
+**Catalogue status** · Listing only · Size unknown
+
+[Taxonomy record](../../navigation/electronic/breakout/input/remote_control/servo_tester/purple_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress)
 
 Check dimensions, units and CAD options in the definition. Record measured values and assumptions separately.
 <!-- oomp:readme:end -->

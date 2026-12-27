@@ -1,0 +1,155 @@
+description: Four 8-by-8 red LED matrix tiles on a long cascaded display board with
+  five-pin interconnects.
+identity_evidence: Selected MAX7219 4 in 1-Red option shows four matrix tiles on a
+  long blue PCB and separate five-wire cable.
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Seller description gives 12.8 by 12.8 cm, inconsistent with the long four-tile
+    photograph; dimensions left unset.
+  - Generic specification gives supply voltage 1, while the seller description says
+    5 V; verify on hardware.
+  item: '1005009517965382'
+  observations:
+  - Gallery shows four 8-by-8 tiles, blue PCB, end connector and a tile removed to
+    expose a driver and sockets.
+  - Seller description claims 5 V operation and input and output interfaces for cascading.
+  - Seller images show a five-wire cable and loose header; installed state needs confirmation.
+  selected_variant: MAX7219 4 in 1-Red
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and expanded seller description.
+  store: KaiHang Electron Store
+open_questions:
+- Measure PCB outline, mounting centres, tile height and end connector overhangs.
+- Confirm physical input and output connector orientations, pitch, pin order and component
+  markings.
+- Verify supply range and which headers are supplied fitted or loose.
+part_number_aliexpress: '1005009517965382'
+previous_study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Gallery 1 shows a corner with a five-pin header, cable and a separate header strip.
+    Gallery 2 shows the four-tile front, gallery 3 and 4 show one tile removed exposing
+    a driver and socket rows. Gallery 5 is the distinct single-tile option and gallery
+    6 the selected four-tile kit.
+  - Description states input and output cascade interfaces, 5 V operation, and VCC
+    GND DIN CS CLK in a wiring list, but does not show reliable physical end-to-end
+    pin order. Generic specification says supply voltage 1.
+  - Description claims 12.8 x 12.8 x 1.3 cm, inconsistent with the photographed long
+    board, and mentions 64 fixing holes. Angled gallery images do not show the bare
+    perimeter, all mounting bores or both external connector pads clearly.
+  investigation: Description images repeat oblique photographs; removing the tile
+    reveals socket rows but the opposite end and complete bare-board boundaries remain
+    obscured. No valid scale or pin assignment is provided for the selected long board.
+  option: 'Color: MAX7219 4 in 1-Red, selected from single-tile default'
+  uncertainty: Measure the selected bare PCB, mounting hole positions, tile and socket
+    heights, both end connector centres and overhangs. Obtain clear both-face images
+    identifying the input and output pin order and verify the actual supply range.
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Selected four-tile option, gallery 1-6 and expanded product photos.
+  limits: Square 12.8 x 12.8 cm is inconsistent with the elongated four-tile assembly
+    and cannot be assigned to the board or a tile; neither full bare outline nor both
+    end contacts are visible in a calibrated frame. Seller 64 fixing holes statement
+    is not established by the images.
+  needed: Measure actual four-tile bare PCB, hole positions, both five-position end
+    rows and tile clearance; supply scaled front and reverse images.
+  observations: Long board has four LED tiles, one removable in gallery, exposing
+    a driver and two socket rows. Five-wire lead and separate header are pictured.
+    Text claims 12.8 x 12.8 x 1.3 cm without relating the dimensions to a tile or
+    long carrier.
+  option: MAX7219 4 in 1-Red
+- checked: '2026-12-27'
+  images: Primary receipt 20261227T132348300962Z. All eight gallery entries, selected
+    picture and five expanded description images.
+  limits: Seller allows up to 2 cm manual error. No reliable plane registration or
+    independent far-end data.
+  needed: Full rear with scale and legible output end, including inter-tile holes
+    and solder pads.
+  observations: Description panel 4 shows CLK CS DIN GND VCC from top to bottom with
+    LED side facing us and fitted angled header to the right. Driver appears MAX7219EWG.
+    Two eight-position tile sockets. Panel 5 shows 1088AS and two five-pad rows at
+    the exposed tile boundary, plus large outlined openings beside the connector and
+    smaller corner dots. Contacts and holes under the other tiles are obscured. No
+    full rear view. Do not extend the exposed tile pattern under all four.
+  option: MAX7219 4 in 1-Red
+shortlist_rank: 26
+sources:
+  listing: https://www.aliexpress.com/item/1005009517965382.html
+study_review:
+  checked: '2026-12-27'
+  evidence:
+  - KaiHang Electron Store, item 1005009517965382. Changed from 1 bit-Red and read
+    back the four-tile option.
+  - Gallery 1 mixed comparison, 2 and 8 selected kit, 3 fitted angled pins and loose
+    strip, 4 tiled face, 5 and 6 removed tile, 7 single variant excluded.
+  - Panels 1 to 5 repeat the kit, five pins, assembled and removed tile views. Panel
+    4 resolves the DIN sequence. Earlier gallery numbering differs.
+  - Seller specifies 1 in supply field and 5 V in description. Describes left input
+    without orientation. Square dimensions and 64 screw holes are inconsistent with
+    four inline tiles.
+  option: MAX7219 4 in 1-Red
+  uncertainty: Verify supply, board perimeter, output and intermediate lands, hole
+    count, diameters, post pitch and tile height on the selected board.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Obtain a calibrated underside of the selected board. Check full perimeter,
+    exposed intermediate connections, end centres and bores against description panel
+    4 with the DIN end on the right.
+  option: MAX7219 4 in 1-Red
+  primary: https://www.aliexpress.com/item/1005009517965382.html
+  question: Can the bare carrier size, end rows and mounting pattern be established?
+  sources:
+  - finding: Claims 128 by 32 by 13 mm and sixteen 3 mm mounting holes.
+    match: Same four photographs including the angled header, jumper lead and tile
+      removed.
+    status: candidate
+    url: https://www.robofactory.co.za/display-modules/997-max7219-led-dot-matrix-module-4-in-1-display.html
+    use: Plausible module size only. Reused views give no new PCB endpoints.
+  - finding: Lists 128 by 32 by 13 mm, 16 holes at 3 mm and a separate 2.54 mm strip.
+      Diagram places DOUT opposite DIN.
+    match: Four red tiles, five-pin bent header and lead. Pin diagram has DIN at right
+      as seen on panel 4.
+    status: candidate
+    url: https://storage.freshwork.dev/pinout-datasheets/elec-527-manual-ingles.pdf
+    use: Compare labels only. The extracted diagram cannot establish hidden land positions.
+  - finding: About 128 by 32 mm for four panels.
+    match: Mixed one and four tile product photos in multiple colours. Rear views
+      show single modules.
+    status: candidate
+    url: https://keszoox.com/products/max7219-4-in-1-dot-matrix-display-module-with-5-pin-interface-for-arduino-microcontroller-projects
+    use: No transfer from separate single tile artwork.
+  - finding: 128 by 33 by 15 mm assembly and M3 mounting.
+    match: Four modules, same chip family but unverified carrier.
+    status: conflict
+    url: https://www.handsontec.com/dataspecs/module/MAX7219-4-In-1.pdf
+    use: Different envelope. No bare dimensions.
+  - finding: PCB reported as 132 by 32 mm.
+    match: Author measured an FC-16 type with straight headers at both ends.
+    status: conflict
+    url: https://opengizmo.dev/blog/max7219-fc16-esp32-wiring-orientation
+    use: Different header fit and conflicting length. Do not average.
+  - finding: 128 by 32 mm model with sixteen 3.2 mm holes.
+    match: FC-16 four-tile model, but the cited source is a single tile.
+    status: candidate
+    url: https://pcbkit.io/parts/max7219_32x8
+    use: No measured match to selected carrier. Reject inferred repetition.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: led_matrix
+taxonomy_6: max7219
+taxonomy_7: four_module
+taxonomy_8: red_led
+taxonomy_9: blue_pcb
+title: MAX7219 four-module red LED matrix, blue PCB
+variant: MAX7219 4 in 1-Red option; one long four-tile PCB, with cable and loose header
+  pictured separately.
+webpage_aliexpress: https://www.aliexpress.com/item/1005009517965382.html

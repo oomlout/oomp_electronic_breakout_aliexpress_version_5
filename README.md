@@ -1,45 +1,37 @@
+<!-- oomp:readme:start -->
 # AliExpress breakout boards
 
-A collection of board measurements, pin maps and editable models for identifying and fitting breakout boards.
+AI-generated CAD images and instructions. Errors possible.
 
-**Made largely by AI, primarily for people working with AI tools.** Check the exact board revision before relying on a drawing or pinout.
+## Summary
 
-[AI guide](README_AI.md) · [Local checklists](http://127.0.0.1:5703/breakouts/) · [Add a board](http://127.0.0.1:5703/add?family=breakout)
+Compare PCB outlines, find a connector pin and check whether a board will fit an enclosure. Each study pairs printable drawings with a KiCad interface model and STEP geometry.
 
-## Board references
+Based on the AliExpress listings linked from each board, with connector models from [OOMP Electronics](https://github.com/oomlout/oomp_electronic_version_5) and the [KiCad libraries](https://www.kicad.org/libraries/).
 
-<!-- oomp:readme:start -->
-[electronic breakout input remote control servo tester purple pcb aliexpress](parts/electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress/README.md)
+**[Browse all boards](navigation/)** · [Drawing gallery](presentation/) · [AI guide](README_AI.md)
 
-[Arduino Nano compatible · V3.0 Mini-USB](parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/README.md) · [Print A4](parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+[![Four board models on their dimension drawings](presentation/catalogue.png)](presentation/catalogue.png)
 
-<a href="parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Arduino Nano compatible · V3.0 Mini-USB"></a>
+*Clockwise from top left in the Blender scene* — [Dual relay](parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/), [Motor controller](parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/), [Single relay](parts/electronic_breakout_output_relay_1_channel_aliexpress/), [Nano compatible](parts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/).
 
-[DC motor speed controller · PWM](parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-<a href="parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_motor_dc_5_to_35_volt_5_amp_red_pcb_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="DC motor speed controller · PWM"></a>
+## Details
 
-[One-channel relay module · blue PCB](parts/electronic_breakout_output_relay_1_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+**100 records** · 94 interface studies · 6 listings awaiting study
 
-<a href="parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_1_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="One-channel relay module · blue PCB"></a>
+Dimensions are in millimetres. The outlines show the PCB. Knobs, terminals and other parts can extend beyond its edges. Check the actual board revision, mounting holes and terminal order before making a holder.
 
-[Two-channel relay module · black PCB](parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+**Assumed connector pitch in 16 of 94 studies.** Look for “Provisional scale” on their drawings. Measure the actual board before cutting or drilling.
 
-<a href="parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_2_channel_black_pcb_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Two-channel relay module · black PCB"></a>
+[Print the A4 dimension book](presentation/dimensions.pdf) · [Regenerate the catalogue](README_AI.md#catalogue-maintenance)
 
-[Four-channel relay module · blue PCB](parts/electronic_breakout_output_relay_4_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+## Parts
 
-<a href="parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_4_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Four-channel relay module · blue PCB"></a>
+Open a board folder for its pin guide, bill of materials and editable files. The inventory distinguishes confirmed catalogue matches from candidates and unidentified parts.
 
-[Six-channel relay module · blue PCB](parts/electronic_breakout_output_relay_6_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
+## Assembly
 
-<a href="parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_6_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Six-channel relay module · blue PCB"></a>
-
-[Eight-channel relay module · blue PCB](parts/electronic_breakout_output_relay_8_channel_aliexpress/README.md) · [Print A4](parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/board_reference.pdf)
-
-<a href="parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/contact_sheet.png"><img src="parts/electronic_breakout_output_relay_8_channel_aliexpress/oomp_normalized/presentation/previews/contact_sheet.webp" width="245" alt="Eight-channel relay module · blue PCB"></a>
-
-[electronic breakout power dc to dc step down lm2596 blue pcb aliexpress](parts/electronic_breakout_power_dc_to_dc_step_down_lm2596_blue_pcb_aliexpress/README.md)
+The models show connector placement and estimated component clearances. Internal circuits and assembly procedures are outside the scope of these studies. See the [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5) for mounting options.
 <!-- oomp:readme:end -->
-
-The [Easyduino Nano](references/easyduino/README.md) is a separate USB-C comparison. The Mini-USB study covers the headers and mounting geometry only.

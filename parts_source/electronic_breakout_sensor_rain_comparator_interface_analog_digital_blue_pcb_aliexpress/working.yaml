@@ -1,0 +1,181 @@
+description: Blue interface board from a two-piece rain sensing kit, with connections
+  for a separate sensing plate.
+identity_evidence: Seller selected 1pc rain kit image shows blue comparator interface,
+  separate plate and two-wire lead.
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005008177136243'
+  observations:
+  - Blue interface PCB has adjustment trimmer, four-pin control connection and two-pin
+    connection to separate rain plate.
+  - Selected 1pc kit was sold out when reviewed; listing evidence remained visible.
+  - Seller states the separate rain sensing plate is 55 x 40 mm, describes an LM393
+    comparator and AO/DO outputs with 3.3–5 V supply; these are seller claims and
+    are not dimensions for the interface PCB.
+  selected_variant: 1pc kit
+  source: Exact AliExpress listing in visible in-app browser and selected option image.
+  store: EXinko Electronics Store
+open_questions:
+- Verify comparator IC, connector types and polarity, PCB dimensions and signals;
+  model sensing plate separately if required.
+part_number_aliexpress: '1005008177136243'
+photo_alignment:
+  front:
+    corners_px:
+    - - 293
+      - 389
+    - - 751
+      - 515
+    - - 691
+      - 716
+    - - 220
+      - 582
+    error_px: 5
+    image: Description 6, YL38 at 1000 square
+    option: 1pc
+    points_px:
+      H1:
+      - 391
+      - 522
+      HostLowerRing:
+      - 247
+      - 566
+      HostUpperRing:
+      - 300
+      - 414
+      LEDsideRing:
+      - 459
+      - 453
+      SensorLowerRing:
+      - 678
+      - 670
+  rear:
+    corners_px:
+    - - 490.5
+      - 672
+    - - 746
+      - 530
+    - - 829
+      - 642
+    - - 575
+      - 791
+    error_px: 4
+    image: Description 5 at 1000 square, disputed Flying Fish
+    option: 1pc
+    points_px:
+      AO:
+      - 571
+      - 755
+      DO:
+      - 557
+      - 732
+      GND:
+      - 540
+      - 710
+      H1:
+      - 590
+      - 697
+      OtherRing:
+      - 801
+      - 637
+      SensorA:
+      - 762
+      - 584
+      SensorB:
+      - 778
+      - 606
+      SensorLowerRing:
+      - 737
+      - 553
+      VCC:
+      - 523
+      - 688
+  rear_reflection: y
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected option and separate comparator photograph.
+  limits: No independently documented comparator PCB size or pitch is given and its
+    physical six-position mapping is not fully established. The plate dimensions cannot
+    scale the separately photographed interface.
+  needed: Measured comparator PCB, bore and four host and two sensor-contact centres,
+    physical mapping and connector construction.
+  observations: The selected kit depicts the separate rain plate, cable and small
+    blue comparator. Comparator has four host pins, two sensor-side pins, a trimmer
+    and mounting hole; seller 55 x 40 mm describes the separate rain plate.
+  option: 1pc kit
+- checked: '2026-12-27'
+  images: EXinko Electronics Store item 1005008177136243. Changed 10pcs to Color 1pc
+    and read back. Sold out. Gallery 3 and 8 selected, gallery 2 and 9 repeat five
+    kits. Gallery 1 comparison, 7 ten kits, 4 second angle. Expanded Description 1
+    to 4 duplicate gallery 1 to 4. Gallery 5 and panel 6 YL38 front. Gallery 6 and
+    panel 5 show MH-Sensor-Series Flying Fish rear. User manual https://ae-pic-a1.aliexpress-media.com/kf/S57d5ff214b0942959f8cd672bb8edfeaj.pdf
+    failed to load in browser. All six panels captured.
+  limits: Header plastic hides all six joints in YL38 front pictures. Keeping host
+    left and reflecting Y once puts rear AO opposite apparent VCC. Central opening
+    X differs by 0.073 of length and sensor side ring Y by 0.075 of height. Front
+    includes rings beside host strip missing on reverse. Reject pairing. Projecting
+    header tips cannot substitute for solder positions.
+  needed: Scaled rear of the selected YL38 with all six solder bases, small rings
+    and bore visible. Verify pin order.
+  observations: Selected photo and close-up have YL38 near lower left with host left.
+    Partial CBX, LM393 family marking, blue trim by bottom edge, two LEDs, 102 103
+    103 102 parts at sensor end. Chinese indicator labels. Four angled host pins with
+    VCC partly hidden, GND, DO and AO apparent top to bottom. Two angled sensor pins
+    right with no clear legend. Silver rimmed central opening toward host and several
+    smaller rings. Purpose of small holes unknown. Seller says bolt hole, 3.3 to 5
+    V, LM393, high when dry and low when wet. Optical theory field suspect. Nickel
+    plated 55 by 40 mm area belongs to the separate sensing plate.
+  option: 1pc kit
+shortlist_rank: 98
+sources:
+  listing: https://www.aliexpress.com/item/1005008177136243.html
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Obtain an unobstructed scaled YL38 reverse and check opening positions
+    against this front before estimating offsets.
+  option: 1pc
+  primary: https://www.aliexpress.com/item/1005008177136243.html
+  question: Is a matching YL38 underside available to locate the hidden solder rows?
+  sources:
+  - finding: Board 30 by 15 mm, rain sensor 50 by 40 mm. Front views only. Host legends
+      differ in placement.
+    match: Blue YL-38, two angled headers, trim beside comparator and two indicator
+      positions. Different resistor arrangement and sensor markings.
+    status: candidate
+    url: https://www.bastelgarage.ch/components/sensors/rain-sensor-module-with-analog-digital-output
+    use: Separation of board and plate only. No solder centre or dimension transfer.
+  - finding: Approximate 30 by 15 mm connection board.
+    match: Similar board and trimmer in a soil kit. Different grouped passives and
+      silk. Only front shown.
+    status: candidate
+    url: https://www.jf-elektronik.de/produkt/yl-69-feuchtigkeitssensor-hygrometer/
+    use: Insufficient to identify revision or establish hole positions.
+  - finding: Lists 32 by 14 mm and implausible 5 by 4 mm plate.
+    match: YL-38 designation with different dimensions. No verified rear match.
+    status: conflict
+    url: https://tienda.tettsa.gt/producto/modulo-de-deteccion-de-lluvia-p-arduino/
+    use: Reject scale.
+  - finding: Distinct controller also sold with moisture probe.
+    match: MH layout with PWR-LED and DO-LED, different aperture and components.
+    status: conflict
+    url: https://einstronic.com/product/soil-moisture-level-sensor-module/
+    use: Do not mix the two layouts.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: rain
+taxonomy_5: comparator_interface
+taxonomy_6: analog_digital
+taxonomy_7: blue_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: Rain sensing plate comparator interface
+variant: Interface board from 1pc rain sensor kit
+webpage_aliexpress: https://www.aliexpress.com/item/1005008177136243.html

@@ -41,6 +41,24 @@ def write_step(spec, path):
 
     for name, colour, x, y, z, width, depth, height in spec.get("boxes", []):
         add(name, colour, BRepPrimAPI_MakeBox(gp_Pnt(x-width/2, -y-depth/2, z), width, depth, height))
+    for name, colour, x, y, z, radius, height in spec.get("cylinders", []):
+        axis = gp_Ax2(gp_Pnt(x, -y, z), gp_Dir(0, 0, 1))
+        add(name, colour, BRepPrimAPI_MakeCylinder(axis, radius, height))
+    for display in spec.get("segment_windows", []):
+        w, h, t = display["width"], display["height"], display["stroke"]
+        y, z = display["y"], display["z"]
+        if not 0 < 3*t < min(w, h):
+            raise ValueError("Check the segment window dimensions")
+        for i, x in enumerate(display["centres"]):
+            def segment(name, cx, cy, width, depth):
+                base = gp_Pnt(cx - width/2, -cy - depth/2, z)
+                add(f'{display["name"]}{i}_{name}', display["colour"],
+                    BRepPrimAPI_MakeBox(base, width, depth, display["relief"]))
+            for j in (-1, 0, 1):
+                segment(f"bar{j}", x, y+j*(h-t)/2, w-2*t, t)
+            for side in (-1, 1):
+                for half in (-1, 1):
+                    segment(f"leg{side}_{half}", x+side*(w-t)/2, y+half*(h-t)/4, t, (h-3*t)/2)
     ribs = spec.get("ribs", {})
     for name, colour, x, y, z, radius, length in spec.get("shafts", []):
         shaft(name, colour, x, y, z, radius, length)

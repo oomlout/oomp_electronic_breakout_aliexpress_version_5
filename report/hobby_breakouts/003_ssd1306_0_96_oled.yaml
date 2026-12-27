@@ -1,0 +1,24 @@
+rank: 3
+board_name: SSD1306 · 0.96″ OLED
+category: Displays & LEDs
+interface: I²C
+description: Target the four-pin 128×64 panel for instrument readouts. Confirm VCC and GND order.
+marketplace:
+  aliexpress: https://www.aliexpress.com/item/1005006141235306.html
+  sold_as_displayed: 20K+
+  amazon_uk: https://www.amazon.co.uk/dp/B0HFC38GLV
+compare_with: https://github.com/oomlout/oomp_electronic_project_version_5/blob/c6bc7f00b0b194807f95944786f437b91c352e3a/parts/oomp_project_github_adafruit_adafruit_128x64_monochrome_oled_pcb_0_96in_128x64_oled_stemma_qt_current/README.md
+references:
+  Arduino guides: https://randomnerdtutorials.com/arduino-free-guides-sensors-modules/
+  Wokwi: https://docs.wokwi.com/getting-started/supported-hardware
+status: needs_ingestion
+source_lead:
+  kind: footprint_only
+  url: https://github.com/V01Ddev/kicad-ssd1306-oled-library/blob/7e30eac3e177be1d3f3285d1f083f16d2083cd4e/SSD1306.pretty/128x64OLED.kicad_mod
+  sha256: b674656a3ee934ead81dea9b2e1d916c93ff904b8a93153efa32edb86e18f568
+  note: Four-pin OLED module footprint only; compare pin order, outline and mounting holes with the selected
+    listing, and locate the actual PCB.
+comparison_note: The existing Adafruit 0.96-inch 128x64 OLED board has STEMMA QT connectors; check its layout and connector arrangement against the four-pin target.
+open_questions:
+  - Confirm the seller's exact variant, VCC and GND order, dimensions and mounting holes.
+  - Find a matching module PCB and verify its revision and licensing before ingestion.

@@ -1,0 +1,1420 @@
+bip_39_2_word_array:
+- dilemma
+- loyal
+bip_39_2_word_no_space: dilemmaloyal
+bip_39_2_word_space: dilemma loyal
+bip_39_2_word_underscore: dilemma_loyal
+bip_39_3_word_array:
+- dilemma
+- loyal
+- world
+bip_39_3_word_no_space: dilemmaloyalworld
+bip_39_3_word_space: dilemma loyal world
+bip_39_3_word_underscore: dilemma_loyal_world
+bip_39_4_word_array:
+- dilemma
+- loyal
+- world
+- banner
+bip_39_4_word_no_space: dilemmaloyalworldbanner
+bip_39_4_word_space: dilemma loyal world banner
+bip_39_4_word_underscore: dilemma_loyal_world_banner
+bip_39_full_array:
+- dilemma
+- loyal
+- world
+- banner
+- unfold
+- stamp
+- hundred
+- coil
+- insane
+- menu
+- uncle
+- banana
+bip_39_full_no_space: dilemmaloyalworldbannerunfoldstamphundredcoilinsanemenuunclebanana
+bip_39_full_space: dilemma loyal world banner unfold stamp hundred coil insane menu
+    uncle banana
+bip_39_full_underscore: dilemma_loyal_world_banner_unfold_stamp_hundred_coil_insane_menu_uncle_banana
+breakout_pcb_height: 26.7
+breakout_pcb_width: 31.1
+components:
+-   item: TTL header
+    marking: VCC RXD TXD GND
+    quantity: 1
+    status: unmatched
+-   item: Female D-sub
+    marking: 9P
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Shell retention joints
+    quantity: 2
+    status: unmatched
+-   item: Converter
+    marking: U1 MAX3232 family
+    quantity: 1
+    status: unmatched
+-   item: Capacitors
+    marking: C1 to C5
+    quantity: 5
+    status: unmatched
+-   item: Diode and resistor
+    marking: D1 and R1
+    status: unmatched
+-   item: Pitch comparison
+    marking: Grid only
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    status: candidate
+coordinate_system: Chip face, TTL above, socket below. Millimetres right and down
+    from upper left except bore offsets right and up from centre.
+corner_radius_mm: 0
+description: Blue RS232 to TTL serial converter with female right-angle DB9 connector.
+directory: parts/electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+electronics:
+    function: Level conversion between a TTL serial header and a female RS232 port.
+    matching_notes: Local OOMP straight four-way header has symbol, four pads, 2.54
+        mm grid and model. Right angle alternatives disagree with upright strip. No
+        matching OOMP D-sub found. No transfer of footprint, drill, or tail numbers.
+    placement_assumption: TTL row along top, female connector opening out of bottom
+        edge. View solder side through PCB.
+    unknowns: Trace both serial directions, socket contacts, shell grounding, D1 function
+        and logic levels. Verify actual IC.
+geometry_evidence:
+    bores: White apertures at both upper corners in gallery 5, bright cores equivalent
+        to 26.2 and 25.5 px above 218 on all RGB channels, approximately 2.36 and
+        2.30 mm. Gallery 6 right aperture 19.4 px or about 2.5 mm. Estimate 2.4 mm
+        for display, excluding silver surrounds. Verify plating and use. Projected
+        centres rounded to [1.7,1.9] and [28.8,1.6] from upper left. Minimum nominal
+        web 0.4 mm. All X and Y webs, host and lug edge margins are within photo uncertainty.
+        No screw, drill or clearance recommendation.
+    prior: Seller image labels 31.3 by 28.0 mm. Arrows detached on assembly photo.
+        Supersede old unconfirmed PCB values.
+    projection: In gallery 5, shell lip endpoints near [495,596] and [604,506] project
+        near Y 35 to 36 mm in the PCB frame, posts by [414,638] and [656,431] near
+        Y 33 to 34 mm. Allow roughly 9 mm beyond bottom in this view. Gallery 6 suggests
+        less, about 7 mm. Off-plane parallax and height unknown. Socket faces outward
+        parallel to board. Plug approaches from +Y. Verify complete envelope, jackscrews,
+        TTL post length and cable clearance on a specimen.
+    scale: Rotate gallery 5 rear to TTL up and mirror X once. At three assumed 2.54
+        mm steps in 84.4 px, laminate estimates 31.05 x 26.71 mm. Reading allowances
+        2.96 and 2.63 mm. Gallery 6 gives 31.19 x 27.26 mm with 3.56 and 3.20 mm uncertainty.
+        Use larger gallery 5 and retain the other as a consistency check. Both may
+        share artwork. Material unknown, square corners and 1.6 mm thickness assumed.
+    serial: Five-tail span 11.06 and 11.11 mm, four-tail span 8.45 and 8.47 mm. Estimate
+        3.05 mm between row axes. Two distinct retention joints about 48 by 23 px
+        in gallery 5, 25.08 mm between centres. No grounding assumed. Front header
+        legends viewed directly. A and B indices describe solder positions left to
+        right, not numbered sockets or signal assignments.
+hole_diameter_mm: 2.4
+id: electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+identity_evidence: Seller title identifies MAX3232 and option identifies female RS232;
+    image shows blue PCB with right-angle D-sub connector facing outward and a header
+    on the opposite edge.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: TTL header
+        location_basis: Four TTL solder joints. Pad geometry unknown.
+        location_only: true
+        marker_mm: 1.3
+        pad1_mm:
+        - 11.55
+        - 1.05
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - RXD
+        - TXD
+        - GND
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Female D-sub
+        location_basis: Inner five solder joints of the socket.
+        location_only: true
+        marker_mm: 1.5
+        pad1_mm:
+        - 10
+        - 16.45
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.76
+        ref: J2
+        signals:
+        - A1
+        - A2
+        - A3
+        - A4
+        - A5
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Female D-sub
+        location_basis: Outer four solder joints on same socket.
+        location_only: true
+        marker_mm: 1.5
+        pad1_mm:
+        - 11.25
+        - 19.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.81
+        ref: J3
+        signals:
+        - B1
+        - B2
+        - B3
+        - B4
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 3
+        - 18.3
+        pads:
+        - 1
+        pitch_mm: 2.1
+        ref: J4
+        signals:
+        - LUGL
+        size_mm:
+        - 4.3
+        - 2.1
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 28.1
+        - 18.1
+        pads:
+        - 1
+        pitch_mm: 2.1
+        ref: J5
+        signals:
+        - LUGR
+        size_mm:
+        - 4.3
+        - 2.1
+    guide_layout: indexed_rows
+    key_columns: 1
+    kind: mixed
+    land_location_note: Two oblong retention joints. Construction and grounding unknown.
+    mask: Blue
+    model_note: 15 rear markers only. Bodies, copper and drills omitted. Check DB9
+        overhang.
+    mounting_note: Two estimated holes. Verify webs, shell and fasteners.
+    numbering: Left to right by row, then left and right shell joints.
+    orientation: Chip face. TTL above, socket below.
+    pin_descriptions:
+        A1: Inner tail 1. Untraced.
+        A2: Inner tail 2. Untraced.
+        A3: Inner tail 3. Untraced.
+        A4: Inner tail 4. Untraced.
+        A5: Inner tail 5. Untraced.
+        B1: Outer tail 1. Untraced.
+        B2: Outer tail 2. Untraced.
+        B3: Outer tail 3. Untraced.
+        B4: Outer tail 4. Untraced.
+        GND: Ground marking.
+        LUGL: Left shell anchor.
+        LUGR: Right shell anchor.
+        RXD: RXD silk. Check flow.
+        TXD: TXD silk. Check flow.
+        VCC: Supply. Check voltage.
+    pinout_note: Rear joints only. Tail IDs are local. Verify RXD and TXD direction.
+    placement: J2 and J3 share one DB9 socket. Rear joints through front.
+    row_order: TTL, five tails, four tails, then lugs.
+    survey:
+    -   - Host
+        - VCC RXD TXD GND.
+    -   - Socket
+        - Five plus four tails.
+    -   - Lugs
+        - Two separate anchors.
+    -   - Check
+        - Host direction and shell fit.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Title also mentions MAX232; verify the fitted chip marking.
+    - Physical header signal order and DB9 contact mapping are not legible in the
+        selected listing photos; TX/RX direction is disputed by a buyer.
+    item: '1005008264187706'
+    observations:
+    - DB9 is on one edge, projects outward parallel to the board, and the opposite
+        edge carries the logic header.
+    - Seller specifies 3.3 to 5 V supply.
+    - Expanded seller description lists TTL signals TX RX VCC GND but does not establish
+        their physical order; reverse image shows four header solder joints and nine
+        D-sub solder joints.
+    - A buyer review reports TX/RX labels may describe what to connect rather than
+        signal direction; this is an unverified report.
+    selected_variant: RS232 Female
+    source: Exact AliExpress listing in visible in-app browser, selected option image
+        and seller specifications.
+    store: HONGWEIWEI Factory Store
+md5: 3e3093f6892ed3a8dbc96a74f167b209
+md5_10: 3e3093f689
+md5_10_upper: 3E3093F689
+md5_5: 3e309
+md5_5_upper: 3E309
+md5_6: 3e3093
+md5_6_alpha: 2fcszt
+md5_6_alpha_legacy: 2fcsz
+md5_6_alpha_upper: 2FCSZT
+md5_6_upper: 3E3093
+metrology_retry_2026_12_23:
+    limits: Seller 31.3 by 28.0 mm arrows in the oblique image do not definitively
+        terminate at both bare PCB edges; DB9 body and retaining hardware obscure
+        the boundary. No independent reference span establishes that plane.
+    needed: Bare PCB dimensions and perpendicular rear view or measured tail positions;
+        verify socket mating order and TX/RX direction.
+    observations:
+    - Enlarged component-side image with header above chip reads VCC, RXD, TXD, GND
+        along the fitted four-pin row from left to right; RX/TX direction remains
+        unverified.
+    - Rear view distinguishes nine D-sub solder tails in two staggered rows from the
+        four header tails; mating contacts and tail-to-socket numbering remain unverified.
+    source: Exact RS232 Female listing, expanded seller description, front and reverse
+        images.
+mounting_holes:
+-   - -13.85
+    - 11.45
+-   - 13.25
+    - 11.75
+name: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9 Female Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9 Female Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9 Female Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9 Female Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9 Female Blue
+    Pcb Aliexpress
+name_space: electronic breakout interface serial rs232 ttl max3232 db9 female blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE SERIAL RS232 TTL MAX3232 DB9 FEMALE BLUE
+    PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: dilemma loyal world banner
+            bip_39_4_word_underscore: dilemma_loyal_world_banner
+            breakout_pcb_height: 26.7
+            breakout_pcb_width: 31.1
+            components:
+            -   item: TTL header
+                marking: VCC RXD TXD GND
+                quantity: 1
+                status: unmatched
+            -   item: Female D-sub
+                marking: 9P
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Shell retention joints
+                quantity: 2
+                status: unmatched
+            -   item: Converter
+                marking: U1 MAX3232 family
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors
+                marking: C1 to C5
+                quantity: 5
+                status: unmatched
+            -   item: Diode and resistor
+                marking: D1 and R1
+                status: unmatched
+            -   item: Pitch comparison
+                marking: Grid only
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                status: candidate
+            coordinate_system: Chip face, TTL above, socket below. Millimetres right
+                and down from upper left except bore offsets right and up from centre.
+            corner_radius_mm: 0
+            description: Blue RS232 to TTL serial converter with female right-angle
+                DB9 connector.
+            directory: parts\electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+            electronics:
+                function: Level conversion between a TTL serial header and a female
+                    RS232 port.
+                matching_notes: Local OOMP straight four-way header has symbol, four
+                    pads, 2.54 mm grid and model. Right angle alternatives disagree
+                    with upright strip. No matching OOMP D-sub found. No transfer
+                    of footprint, drill, or tail numbers.
+                placement_assumption: TTL row along top, female connector opening
+                    out of bottom edge. View solder side through PCB.
+                unknowns: Trace both serial directions, socket contacts, shell grounding,
+                    D1 function and logic levels. Verify actual IC.
+            geometry_evidence:
+                bores: White apertures at both upper corners in gallery 5, bright
+                    cores equivalent to 26.2 and 25.5 px above 218 on all RGB channels,
+                    approximately 2.36 and 2.30 mm. Gallery 6 right aperture 19.4
+                    px or about 2.5 mm. Estimate 2.4 mm for display, excluding silver
+                    surrounds. Verify plating and use. Projected centres rounded to
+                    [1.7,1.9] and [28.8,1.6] from upper left. Minimum nominal web
+                    0.4 mm. All X and Y webs, host and lug edge margins are within
+                    photo uncertainty. No screw, drill or clearance recommendation.
+                prior: Seller image labels 31.3 by 28.0 mm. Arrows detached on assembly
+                    photo. Supersede old unconfirmed PCB values.
+                projection: In gallery 5, shell lip endpoints near [495,596] and [604,506]
+                    project near Y 35 to 36 mm in the PCB frame, posts by [414,638]
+                    and [656,431] near Y 33 to 34 mm. Allow roughly 9 mm beyond bottom
+                    in this view. Gallery 6 suggests less, about 7 mm. Off-plane parallax
+                    and height unknown. Socket faces outward parallel to board. Plug
+                    approaches from +Y. Verify complete envelope, jackscrews, TTL
+                    post length and cable clearance on a specimen.
+                scale: Rotate gallery 5 rear to TTL up and mirror X once. At three
+                    assumed 2.54 mm steps in 84.4 px, laminate estimates 31.05 x 26.71
+                    mm. Reading allowances 2.96 and 2.63 mm. Gallery 6 gives 31.19
+                    x 27.26 mm with 3.56 and 3.20 mm uncertainty. Use larger gallery
+                    5 and retain the other as a consistency check. Both may share
+                    artwork. Material unknown, square corners and 1.6 mm thickness
+                    assumed.
+                serial: Five-tail span 11.06 and 11.11 mm, four-tail span 8.45 and
+                    8.47 mm. Estimate 3.05 mm between row axes. Two distinct retention
+                    joints about 48 by 23 px in gallery 5, 25.08 mm between centres.
+                    No grounding assumed. Front header legends viewed directly. A
+                    and B indices describe solder positions left to right, not numbered
+                    sockets or signal assignments.
+            hole_diameter_mm: 2.4
+            identity_evidence: Seller title identifies MAX3232 and option identifies
+                female RS232; image shows blue PCB with right-angle D-sub connector
+                facing outward and a header on the opposite edge.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: TTL header
+                    location_basis: Four TTL solder joints. Pad geometry unknown.
+                    location_only: true
+                    marker_mm: 1.3
+                    pad1_mm:
+                    - 11.55
+                    - 1.05
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - RXD
+                    - TXD
+                    - GND
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Female D-sub
+                    location_basis: Inner five solder joints of the socket.
+                    location_only: true
+                    marker_mm: 1.5
+                    pad1_mm:
+                    - 10
+                    - 16.45
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.76
+                    ref: J2
+                    signals:
+                    - A1
+                    - A2
+                    - A3
+                    - A4
+                    - A5
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Female D-sub
+                    location_basis: Outer four solder joints on same socket.
+                    location_only: true
+                    marker_mm: 1.5
+                    pad1_mm:
+                    - 11.25
+                    - 19.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.81
+                    ref: J3
+                    signals:
+                    - B1
+                    - B2
+                    - B3
+                    - B4
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 3
+                    - 18.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.1
+                    ref: J4
+                    signals:
+                    - LUGL
+                    size_mm:
+                    - 4.3
+                    - 2.1
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 28.1
+                    - 18.1
+                    pads:
+                    - 1
+                    pitch_mm: 2.1
+                    ref: J5
+                    signals:
+                    - LUGR
+                    size_mm:
+                    - 4.3
+                    - 2.1
+                guide_layout: indexed_rows
+                key_columns: 1
+                kind: mixed
+                land_location_note: Two oblong retention joints. Construction and
+                    grounding unknown.
+                mask: Blue
+                model_note: 15 rear markers only. Bodies, copper and drills omitted.
+                    Check DB9 overhang.
+                mounting_note: Two estimated holes. Verify webs, shell and fasteners.
+                numbering: Left to right by row, then left and right shell joints.
+                orientation: Chip face. TTL above, socket below.
+                pin_descriptions:
+                    A1: Inner tail 1. Untraced.
+                    A2: Inner tail 2. Untraced.
+                    A3: Inner tail 3. Untraced.
+                    A4: Inner tail 4. Untraced.
+                    A5: Inner tail 5. Untraced.
+                    B1: Outer tail 1. Untraced.
+                    B2: Outer tail 2. Untraced.
+                    B3: Outer tail 3. Untraced.
+                    B4: Outer tail 4. Untraced.
+                    GND: Ground marking.
+                    LUGL: Left shell anchor.
+                    LUGR: Right shell anchor.
+                    RXD: RXD silk. Check flow.
+                    TXD: TXD silk. Check flow.
+                    VCC: Supply. Check voltage.
+                pinout_note: Rear joints only. Tail IDs are local. Verify RXD and
+                    TXD direction.
+                placement: J2 and J3 share one DB9 socket. Rear joints through front.
+                row_order: TTL, five tails, four tails, then lugs.
+                survey:
+                -   - Host
+                    - VCC RXD TXD GND.
+                -   - Socket
+                    - Five plus four tails.
+                -   - Lugs
+                    - Two separate anchors.
+                -   - Check
+                    - Host direction and shell fit.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Title also mentions MAX232; verify the fitted chip marking.
+                - Physical header signal order and DB9 contact mapping are not legible
+                    in the selected listing photos; TX/RX direction is disputed by
+                    a buyer.
+                item: '1005008264187706'
+                observations:
+                - DB9 is on one edge, projects outward parallel to the board, and
+                    the opposite edge carries the logic header.
+                - Seller specifies 3.3 to 5 V supply.
+                - Expanded seller description lists TTL signals TX RX VCC GND but
+                    does not establish their physical order; reverse image shows four
+                    header solder joints and nine D-sub solder joints.
+                - A buyer review reports TX/RX labels may describe what to connect
+                    rather than signal direction; this is an unverified report.
+                selected_variant: RS232 Female
+                source: Exact AliExpress listing in visible in-app browser, selected
+                    option image and seller specifications.
+                store: HONGWEIWEI Factory Store
+            md5: 3e3093f6892ed3a8dbc96a74f167b209
+            md5_6_alpha: 2fcszt
+            md5_6_alpha_legacy: 2fcsz
+            md5_6_alpha_upper: 2FCSZT
+            metrology_retry_2026_12_23:
+                limits: Seller 31.3 by 28.0 mm arrows in the oblique image do not
+                    definitively terminate at both bare PCB edges; DB9 body and retaining
+                    hardware obscure the boundary. No independent reference span establishes
+                    that plane.
+                needed: Bare PCB dimensions and perpendicular rear view or measured
+                    tail positions; verify socket mating order and TX/RX direction.
+                observations:
+                - Enlarged component-side image with header above chip reads VCC,
+                    RXD, TXD, GND along the fitted four-pin row from left to right;
+                    RX/TX direction remains unverified.
+                - Rear view distinguishes nine D-sub solder tails in two staggered
+                    rows from the four header tails; mating contacts and tail-to-socket
+                    numbering remain unverified.
+                source: Exact RS232 Female listing, expanded seller description, front
+                    and reverse images.
+            mounting_holes:
+            -   - -13.85
+                - 11.45
+            -   - 13.25
+                - 11.75
+            name: electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Serial Rs232 Ttl Max3232 Db9
+                Female Blue Pcb Aliexpress
+            name_space: electronic breakout interface serial rs232 ttl max3232 db9
+                female blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE SERIAL RS232 TTL MAX3232 DB9
+                FEMALE BLUE PCB ALIEXPRESS
+            open_questions:
+            - Confirm DB9 socket contacts and pin numbering, connector dimensions,
+                hole centres, header signals and exact PCB dimensions on a physical
+                sample.
+            - Obtain a clear selected-board pin map or physically trace all four TTL
+                pins and the nine D-sub contacts; resolve the buyer-reported TX/RX
+                direction ambiguity.
+            part_number_aliexpress: '1005008264187706'
+            photo_metrology:
+                corroboration:
+                -   error_mm: 0.3
+                    independent: false
+                    mm: 11.08
+                    option: RS232 Female
+                    source: Compare DMR-09SGG four intervals only. No revision match.
+                    span:
+                    - J2.1
+                    - J2.5
+                -   error_mm: 0.3
+                    independent: false
+                    mm: 8.31
+                    option: RS232 Female
+                    source: Compare DMR-09SGG three intervals only.
+                    span:
+                    - J3.1
+                    - J3.4
+                -   error_mm: 0.25
+                    independent: false
+                    mm: 24.99
+                    option: RS232 Female
+                    source: Compare DMR-09SGG front fastener spacing with observed
+                        rear lug spacing.
+                    span:
+                    - J4.1
+                    - J5.1
+                provisional:
+                    basis: Fitted straight four-pin TTL header. Compare with the staggered
+                        serial tails.
+                    limits: Assumed pitch only. If 2 mm, scale all lengths by 2/2.54.
+                        Measure the actual carrier.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    corners_px:
+                    -   - 166
+                        - 372
+                    -   - 420
+                        - 146
+                    -   - 619
+                        - 364
+                    -   - 360
+                        - 596
+                    error_px: 3
+                    face: rear
+                    image: Gallery 5, 800 x 800 rear
+                    option: RS232 Female
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    points_px:
+                        H1:
+                        - 422
+                        - 173
+                        H2:
+                        - 195
+                        - 370
+                        J1.1:
+                        - 334
+                        - 239
+                        J1.2:
+                        - 312
+                        - 257
+                        J1.3:
+                        - 291
+                        - 276
+                        J1.4:
+                        - 270
+                        - 294
+                        J2.1:
+                        - 460
+                        - 354
+                        J2.2:
+                        - 437
+                        - 375
+                        J2.3:
+                        - 414
+                        - 395
+                        J2.4:
+                        - 392
+                        - 415
+                        J2.5:
+                        - 369
+                        - 436
+                        J3.1:
+                        - 472
+                        - 389
+                        J3.2:
+                        - 449
+                        - 410
+                        J3.3:
+                        - 425
+                        - 430
+                        J3.4:
+                        - 401
+                        - 450
+                        J4.1:
+                        - 531
+                        - 318
+                        J5.1:
+                        - 322
+                        - 501
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                    source: HONGWEIWEI solder side. Host row uppermost, reflect X
+                        once.
+                    straight_on: true
+                -   axis: x
+                    corners_px:
+                    -   - 315
+                        - 441
+                    -   - 544
+                        - 365
+                    -   - 611
+                        - 567
+                    -   - 378
+                        - 644
+                    error_px: 2.5
+                    face: rear
+                    image: Gallery 6, 800 x 800 rear in lower half
+                    option: RS232 Female
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    points_px:
+                        H1:
+                        - 538
+                        - 384
+                        H2:
+                        - 335
+                        - 448
+                        J1.1:
+                        - 461
+                        - 400
+                        J1.2:
+                        - 442
+                        - 407
+                        J1.3:
+                        - 423
+                        - 413
+                        J1.4:
+                        - 405
+                        - 420
+                        J2.1:
+                        - 510
+                        - 514
+                        J2.2:
+                        - 490
+                        - 521
+                        J2.3:
+                        - 470
+                        - 527
+                        J2.4:
+                        - 450
+                        - 534
+                        J2.5:
+                        - 428
+                        - 542
+                        J3.1:
+                        - 509
+                        - 541
+                        J3.2:
+                        - 488
+                        - 547
+                        J3.3:
+                        - 467
+                        - 554
+                        J3.4:
+                        - 446
+                        - 561
+                        J4.1:
+                        - 569
+                        - 510
+                        J5.1:
+                        - 381
+                        - 570
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                    source: HONGWEIWEI solder side. Host row uppermost, reflect X
+                        once.
+                    straight_on: true
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing and enlarged dimensioned option photograph.
+                limits: Neither arrow clearly defines an unobscured bare-board plane
+                    and there is no independent coplanar check; socket mating order
+                    and host RX/TX direction remain separate questions.
+                needed: Measured bare PCB and unoccluded reverse joint coordinates,
+                    with socket-to-tail mapping and verified host signal direction.
+                observations: The 31.3 mm arrows run parallel to the rear PCB edge
+                    but are detached from it; the 28.0 mm arrow extends toward the
+                    DB9 shell and mounting hardware without witness lines isolating
+                    bare PCB edges. Rear image shows four host joints and nine staggered
+                    D-sub tails; front legends read VCC RXD TXD GND in the documented
+                    orientation.
+                option: RS232 Female
+            -   checked: '2026-12-27'
+                images: Gallery 1 and 7 dimension art, 2 to 4 chip face, 5 full rear,
+                    6 both faces. Description repeats 1 to 6.
+                limits: Front arrows have no witness lines. Provisional scale only.
+                    Unknown socket mating correspondence.
+                needed: Measure the board alone, pitch, plated hole openings, shell
+                    projection and host direction.
+                observations: TTL row and two staggered rows plus separate shell attachments
+                    are measurable from below.
+                option: RS232 Female
+            shortlist_rank: 48
+            sources:
+                listing: https://www.aliexpress.com/item/1005008264187706.html
+            study_geometry:
+                basis: Illustrative contacts and approximate bounding boxes of shell
+                    solder. No physical pad sizes. Relief for display only.
+                contact_relief_mm: 0.05
+            study_review:
+                cache: web_aliexpress/20261227T152039954363Z
+                checked: '2026-12-27'
+                evidence:
+                - Re-selected HONGWEIWEI Factory Store item 1005008264187706. Seven
+                    gallery positions and six description images, no further face
+                    views or manual.
+                - Gallery 1 shows MAX3232 on U1, VCC RXD TXD GND with header above
+                    chip. Seller title also mentions MAX232. Verify fitted part and
+                    suffix.
+                - The seller lists TX RX VCC GND as functions. Use physical silk order
+                    and keep RXD and TXD direction unresolved. Seller supply and output
+                    wording differs.
+                - Images 5 and 6 show the four host joints, nine socket tails and
+                    two separate elongated shell fixings. All rear markers shown through
+                    the component side.
+                option: RS232 Female
+                uncertainty: Assumed scale. Verify both corner holes, header edge,
+                    lugs, mating contact mapping, voltage and signal direction on
+                    hardware.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Confirm socket vendor, projection and tail map. Confirm
+                    the host pitch and bare board with a specimen.
+                option: RS232 Female
+                primary: https://www.aliexpress.com/item/1005008264187706.html
+                question: Can socket spacing independently check the host grid and
+                    assembly depth?
+                sources:
+                -   finding: Akizuki C-00645 drawing DMR-09SGG shows 2.77 mm pitch,
+                        2.84 mm between rows, 24.99 +/-0.25 mm screw span, shell width
+                        30.80 +/-0.38 mm and 8.08 mm to PCB edge from four-way row.
+                        Compare the observed 7.2 mm edge distance in gallery 5. Screw
+                        positions do not define rear lug dimensions.
+                    match: Right angle nine-way female staggered five and four tails
+                        with side screws. No exact vendor or tab match.
+                    status: candidate
+                    url: https://akizukidenshi.com/goodsaffix/DMR-09SGG.pdf
+                    use: Plausibility check only. No socket pin, hole, body, or fastener
+                        transfer.
+                -   finding: Approximate 31.3 x 28 mm repeated, without clear bare-board
+                        endpoints.
+                    match: MAX3232 DB9 female module. Same bare edges and variant
+                        unconfirmed.
+                    status: candidate
+                    url: https://www.cybertice.com/product/548/max3232-rs232-to-ttl-serial-converter-module-%E0%B9%82%E0%B8%A1%E0%B8%94%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-rs232-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99-ttl-uart-3-3v-5-5v-%E0%B8%AB%E0%B8%B1%E0%B8%A7-db9-f
+                    use: No independent calibration.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: serial
+            taxonomy_5: rs232_ttl
+            taxonomy_6: max3232
+            taxonomy_7: db9_female
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MAX3232 RS232 to TTL female DB9 adapter
+            url_chat: ''
+            variant: RS232 Female option
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008264187706.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress
+open_questions:
+- Confirm DB9 socket contacts and pin numbering, connector dimensions, hole centres,
+    header signals and exact PCB dimensions on a physical sample.
+- Obtain a clear selected-board pin map or physically trace all four TTL pins and
+    the nine D-sub contacts; resolve the buyer-reported TX/RX direction ambiguity.
+part_number_aliexpress: '1005008264187706'
+photo_metrology:
+    corroboration:
+    -   error_mm: 0.3
+        independent: false
+        mm: 11.08
+        option: RS232 Female
+        source: Compare DMR-09SGG four intervals only. No revision match.
+        span:
+        - J2.1
+        - J2.5
+    -   error_mm: 0.3
+        independent: false
+        mm: 8.31
+        option: RS232 Female
+        source: Compare DMR-09SGG three intervals only.
+        span:
+        - J3.1
+        - J3.4
+    -   error_mm: 0.25
+        independent: false
+        mm: 24.99
+        option: RS232 Female
+        source: Compare DMR-09SGG front fastener spacing with observed rear lug spacing.
+        span:
+        - J4.1
+        - J5.1
+    provisional:
+        basis: Fitted straight four-pin TTL header. Compare with the staggered serial
+            tails.
+        limits: Assumed pitch only. If 2 mm, scale all lengths by 2/2.54. Measure
+            the actual carrier.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        corners_px:
+        -   - 166
+            - 372
+        -   - 420
+            - 146
+        -   - 619
+            - 364
+        -   - 360
+            - 596
+        error_px: 3
+        face: rear
+        image: Gallery 5, 800 x 800 rear
+        option: RS232 Female
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        points_px:
+            H1:
+            - 422
+            - 173
+            H2:
+            - 195
+            - 370
+            J1.1:
+            - 334
+            - 239
+            J1.2:
+            - 312
+            - 257
+            J1.3:
+            - 291
+            - 276
+            J1.4:
+            - 270
+            - 294
+            J2.1:
+            - 460
+            - 354
+            J2.2:
+            - 437
+            - 375
+            J2.3:
+            - 414
+            - 395
+            J2.4:
+            - 392
+            - 415
+            J2.5:
+            - 369
+            - 436
+            J3.1:
+            - 472
+            - 389
+            J3.2:
+            - 449
+            - 410
+            J3.3:
+            - 425
+            - 430
+            J3.4:
+            - 401
+            - 450
+            J4.1:
+            - 531
+            - 318
+            J5.1:
+            - 322
+            - 501
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+        source: HONGWEIWEI solder side. Host row uppermost, reflect X once.
+        straight_on: true
+    -   axis: x
+        corners_px:
+        -   - 315
+            - 441
+        -   - 544
+            - 365
+        -   - 611
+            - 567
+        -   - 378
+            - 644
+        error_px: 2.5
+        face: rear
+        image: Gallery 6, 800 x 800 rear in lower half
+        option: RS232 Female
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        points_px:
+            H1:
+            - 538
+            - 384
+            H2:
+            - 335
+            - 448
+            J1.1:
+            - 461
+            - 400
+            J1.2:
+            - 442
+            - 407
+            J1.3:
+            - 423
+            - 413
+            J1.4:
+            - 405
+            - 420
+            J2.1:
+            - 510
+            - 514
+            J2.2:
+            - 490
+            - 521
+            J2.3:
+            - 470
+            - 527
+            J2.4:
+            - 450
+            - 534
+            J2.5:
+            - 428
+            - 542
+            J3.1:
+            - 509
+            - 541
+            J3.2:
+            - 488
+            - 547
+            J3.3:
+            - 467
+            - 554
+            J3.4:
+            - 446
+            - 561
+            J4.1:
+            - 569
+            - 510
+            J5.1:
+            - 381
+            - 570
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+        source: HONGWEIWEI solder side. Host row uppermost, reflect X once.
+        straight_on: true
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing and enlarged dimensioned option photograph.
+    limits: Neither arrow clearly defines an unobscured bare-board plane and there
+        is no independent coplanar check; socket mating order and host RX/TX direction
+        remain separate questions.
+    needed: Measured bare PCB and unoccluded reverse joint coordinates, with socket-to-tail
+        mapping and verified host signal direction.
+    observations: The 31.3 mm arrows run parallel to the rear PCB edge but are detached
+        from it; the 28.0 mm arrow extends toward the DB9 shell and mounting hardware
+        without witness lines isolating bare PCB edges. Rear image shows four host
+        joints and nine staggered D-sub tails; front legends read VCC RXD TXD GND
+        in the documented orientation.
+    option: RS232 Female
+-   checked: '2026-12-27'
+    images: Gallery 1 and 7 dimension art, 2 to 4 chip face, 5 full rear, 6 both faces.
+        Description repeats 1 to 6.
+    limits: Front arrows have no witness lines. Provisional scale only. Unknown socket
+        mating correspondence.
+    needed: Measure the board alone, pitch, plated hole openings, shell projection
+        and host direction.
+    observations: TTL row and two staggered rows plus separate shell attachments are
+        measurable from below.
+    option: RS232 Female
+shortlist_rank: 48
+sources:
+    listing: https://www.aliexpress.com/item/1005008264187706.html
+study_geometry:
+    basis: Illustrative contacts and approximate bounding boxes of shell solder. No
+        physical pad sizes. Relief for display only.
+    contact_relief_mm: 0.05
+study_review:
+    cache: web_aliexpress/20261227T152039954363Z
+    checked: '2026-12-27'
+    evidence:
+    - Re-selected HONGWEIWEI Factory Store item 1005008264187706. Seven gallery positions
+        and six description images, no further face views or manual.
+    - Gallery 1 shows MAX3232 on U1, VCC RXD TXD GND with header above chip. Seller
+        title also mentions MAX232. Verify fitted part and suffix.
+    - The seller lists TX RX VCC GND as functions. Use physical silk order and keep
+        RXD and TXD direction unresolved. Seller supply and output wording differs.
+    - Images 5 and 6 show the four host joints, nine socket tails and two separate
+        elongated shell fixings. All rear markers shown through the component side.
+    option: RS232 Female
+    uncertainty: Assumed scale. Verify both corner holes, header edge, lugs, mating
+        contact mapping, voltage and signal direction on hardware.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Confirm socket vendor, projection and tail map. Confirm the host pitch
+        and bare board with a specimen.
+    option: RS232 Female
+    primary: https://www.aliexpress.com/item/1005008264187706.html
+    question: Can socket spacing independently check the host grid and assembly depth?
+    sources:
+    -   finding: Akizuki C-00645 drawing DMR-09SGG shows 2.77 mm pitch, 2.84 mm between
+            rows, 24.99 +/-0.25 mm screw span, shell width 30.80 +/-0.38 mm and 8.08
+            mm to PCB edge from four-way row. Compare the observed 7.2 mm edge distance
+            in gallery 5. Screw positions do not define rear lug dimensions.
+        match: Right angle nine-way female staggered five and four tails with side
+            screws. No exact vendor or tab match.
+        status: candidate
+        url: https://akizukidenshi.com/goodsaffix/DMR-09SGG.pdf
+        use: Plausibility check only. No socket pin, hole, body, or fastener transfer.
+    -   finding: Approximate 31.3 x 28 mm repeated, without clear bare-board endpoints.
+        match: MAX3232 DB9 female module. Same bare edges and variant unconfirmed.
+        status: candidate
+        url: https://www.cybertice.com/product/548/max3232-rs232-to-ttl-serial-converter-module-%E0%B9%82%E0%B8%A1%E0%B8%94%E0%B8%B9%E0%B8%A5%E0%B9%81%E0%B8%9B%E0%B8%A5%E0%B8%87%E0%B8%AA%E0%B8%B1%E0%B8%8D%E0%B8%8D%E0%B8%B2%E0%B8%93-rs232-%E0%B9%80%E0%B8%9B%E0%B9%87%E0%B8%99-ttl-uart-3-3v-5-5v-%E0%B8%AB%E0%B8%B1%E0%B8%A7-db9-f
+        use: No independent calibration.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: serial
+taxonomy_4_capital: Serial
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: se
+taxonomy_4_length_3: ser
+taxonomy_4_length_4: seri
+taxonomy_4_length_5: seria
+taxonomy_4_upper: SERIAL
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SE
+taxonomy_4_upper_length_3: SER
+taxonomy_4_upper_length_4: SERI
+taxonomy_4_upper_length_5: SERIA
+taxonomy_5: rs232_ttl
+taxonomy_5_capital: Rs232 Ttl
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rs
+taxonomy_5_length_3: rs2
+taxonomy_5_length_4: rs23
+taxonomy_5_length_5: rs232
+taxonomy_5_upper: RS232_TTL
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RS
+taxonomy_5_upper_length_3: RS2
+taxonomy_5_upper_length_4: RS23
+taxonomy_5_upper_length_5: RS232
+taxonomy_6: max3232
+taxonomy_6_capital: Max3232
+taxonomy_6_first_letter: m
+taxonomy_6_first_letter_upper: M
+taxonomy_6_length_1: m
+taxonomy_6_length_2: ma
+taxonomy_6_length_3: max
+taxonomy_6_length_4: max3
+taxonomy_6_length_5: max32
+taxonomy_6_upper: MAX3232
+taxonomy_6_upper_length_1: M
+taxonomy_6_upper_length_2: MA
+taxonomy_6_upper_length_3: MAX
+taxonomy_6_upper_length_4: MAX3
+taxonomy_6_upper_length_5: MAX32
+taxonomy_7: db9_female
+taxonomy_7_capital: Db9 Female
+taxonomy_7_first_letter: d
+taxonomy_7_first_letter_upper: D
+taxonomy_7_length_1: d
+taxonomy_7_length_2: db
+taxonomy_7_length_3: db9
+taxonomy_7_length_4: db9_
+taxonomy_7_length_5: db9_f
+taxonomy_7_upper: DB9_FEMALE
+taxonomy_7_upper_length_1: D
+taxonomy_7_upper_length_2: DB
+taxonomy_7_upper_length_3: DB9
+taxonomy_7_upper_length_4: DB9_
+taxonomy_7_upper_length_5: DB9_F
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MAX3232 RS232 to TTL female DB9 adapter
+url_chat: ''
+variant: RS232 Female option
+webpage_aliexpress: https://www.aliexpress.com/item/1005008264187706.html

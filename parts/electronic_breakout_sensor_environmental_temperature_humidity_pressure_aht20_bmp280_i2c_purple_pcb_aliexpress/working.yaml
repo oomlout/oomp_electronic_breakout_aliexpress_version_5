@@ -1,0 +1,626 @@
+bip_39_2_word_array:
+- poem
+- leave
+bip_39_2_word_no_space: poemleave
+bip_39_2_word_space: poem leave
+bip_39_2_word_underscore: poem_leave
+bip_39_3_word_array:
+- poem
+- leave
+- spider
+bip_39_3_word_no_space: poemleavespider
+bip_39_3_word_space: poem leave spider
+bip_39_3_word_underscore: poem_leave_spider
+bip_39_4_word_array:
+- poem
+- leave
+- spider
+- post
+bip_39_4_word_no_space: poemleavespiderpost
+bip_39_4_word_space: poem leave spider post
+bip_39_4_word_underscore: poem_leave_spider_post
+bip_39_full_array:
+- poem
+- leave
+- spider
+- post
+- amazing
+- business
+- idle
+- night
+- oyster
+- remind
+- bonus
+- feel
+bip_39_full_no_space: poemleavespiderpostamazingbusinessidlenightoysterremindbonusfeel
+bip_39_full_space: poem leave spider post amazing business idle night oyster remind
+    bonus feel
+bip_39_full_underscore: poem_leave_spider_post_amazing_business_idle_night_oyster_remind_bonus_feel
+breakout_pcb_height: 15
+breakout_pcb_width: 15
+components:
+-   item: Four-position host header
+    marking: Square VDD pad
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: Larger vented sensor package
+    marking: unreadable; AHT20 and BMP280 claimed on board
+    quantity: 1
+    status: unmatched
+-   item: Smaller vented sensor package
+    marking: unreadable; AHT20 and BMP280 claimed on board
+    quantity: 1
+    status: unmatched
+-   item: Surface-mount passive devices
+    marking: values unverified
+    quantity: 3
+    status: unmatched
+coordinate_system: Component face up with sensor packages above and header row along
+    bottom. Hole pairs relative to centre, +Y up; connector and clearance coordinates
+    from upper left, +Y down, mm.
+corner_radius_mm: 0
+description: Compact I2C board advertised for temperature, humidity and air-pressure
+    sensing using AHT20 and BMP280 devices.
+directory: parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+electronics:
+    function: Seller identifies combined temperature, humidity and pressure sensors
+        with I2C interface.
+    matching_notes: 'Local four-pin straight header provides candidate 2.54 mm land
+        pattern and symbol only. Both metal sensor packages are unmatched: labels
+        on reverse establish board designation, not chip markings or package assignment.'
+    placement_assumption: Use gallery 2 orientation, component face up and host row
+        along bottom. Header shown loose, so no fitted body is asserted.
+    unknowns: Actual sensor part codes, electrical limits, component heights, mounting
+        geometry and any rear routing require a physical sample.
+geometry_evidence:
+    estimate: Gallery 2 straight-on component face spans x=238..363 and y=163..289
+        pixels. Scaling X and Y separately by 15/125 and 15/126, apparent hole centres
+        (253,223) and (348,223) are approximately (1.8,7.14) and (13.2,7.14) mm from
+        upper left. Hole bores appear about 23 px across, approximately 2.8 mm. Pad
+        centres span about 66 px, consistent with three assumed 2.54 mm intervals.
+        Square first pad is approximately [3.7,13.2]. All dimensions and photo estimates
+        need physical verification.
+    limits: Seller outline is unverified; board thickness 1.6 mm, square corners and
+        sensor clearance heights are assumptions. No tolerance or material is established.
+    note: Seller gallery 1 explicitly labels both board edges 15 mm; description says
+        1.5 x 1.5 mm. Use the dimensioned image provisionally, not a silent unit conversion.
+hole_diameter_mm: 2.8
+id: electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+identity_evidence: Selected Module image shows two metal sensor packages and two mounting
+    holes on a purple PCB; reverse gallery photograph is marked AHT20+BMP280.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 3.7
+        - 13.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VDD
+        - SDA
+        - GND
+        - SCL
+    kind: mixed
+    mask: Purple
+    model_note: Provisional outline and clearance shapes from listing images. Sensor
+        identities and fitted header orientation are not confirmed.
+    numbering: Board positions left to right; local pad 1 is square VDD at left.
+    orientation: Component face up, sensors above and header at bottom.
+    pin_descriptions:
+        GND: Ground return.
+        SCL: I2C clock line.
+        SDA: I2C bidirectional data line.
+        VDD: Supply input; verify operating voltage.
+    pinout_note: Silkscreen order VDD SDA GND SCL; seller voltage claims conflict
+        and need verification.
+    placement: Four pads at assumed 2.54 mm pitch, first pad estimated at [3.7,13.2]
+        mm. Header is supplied separately.
+    row_order: VDD SDA GND SCL left to right.
+    survey:
+    -   - Outline
+        - 15 mm square per gallery; text disagrees
+    -   - Contacts
+        - VDD SDA GND SCL, square VDD pad
+    -   - Mounting
+        - Two opposite bores; positions estimated
+    -   - Devices
+        - Two packages; exact codes unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller description states both 2.8-5 V and 2.0-5 V; a generic specification
+        calls the output analog despite the I2C description.
+    - Gallery 1 labels 15 mm by 15 mm whereas seller text states 1.5 x 1.5 mm; dimensions
+        require measurement.
+    item: '1005007702473893'
+    observations:
+    - Selected image depicts two sensor packages, two mounting holes and four header
+        pads on a purple board; reverse image says AHT20+BMP280.
+    - Front gallery view labels the four positions VDD SDA GND SCL; seller description
+        identifies I2C output.
+    - Seller text gives size as 1.5 x 1.5 mm, which is implausible for the pictured
+        board and requires clarification.
+    selected_variant: 'Color: Module'
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: HZWDONE Store
+md5: a70fdf46d4507c3e1c2cac9e76b865aa
+md5_10: a70fdf46d4
+md5_10_upper: A70FDF46D4
+md5_5: a70fd
+md5_5_upper: A70FD
+md5_6: a70fdf
+md5_6_alpha: 6inz3m
+md5_6_alpha_legacy: 6inz3
+md5_6_alpha_upper: 6INZ3M
+md5_6_upper: A70FDF
+mounting_holes:
+-   - -5.7
+    - 0.35
+-   - 5.7
+    - 0.35
+name: Electronic Breakout Sensor Environmental Temperature Humidity Pressure Aht20
+    Bmp280 I2C Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Aht20 Bmp280 I2C Purple Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Aht20 Bmp280 I2C Purple Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Aht20 Bmp280 I2C Purple Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Temperature Humidity Pressure
+    Aht20 Bmp280 I2C Purple Pcb Aliexpress
+name_space: electronic breakout sensor environmental temperature humidity pressure
+    aht20 bmp280 i2c purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY PRESSURE
+    AHT20 BMP280 I2C PURPLE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: poem leave spider post
+            bip_39_4_word_underscore: poem_leave_spider_post
+            breakout_pcb_height: 15
+            breakout_pcb_width: 15
+            components:
+            -   item: Four-position host header
+                marking: Square VDD pad
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: Larger vented sensor package
+                marking: unreadable; AHT20 and BMP280 claimed on board
+                quantity: 1
+                status: unmatched
+            -   item: Smaller vented sensor package
+                marking: unreadable; AHT20 and BMP280 claimed on board
+                quantity: 1
+                status: unmatched
+            -   item: Surface-mount passive devices
+                marking: values unverified
+                quantity: 3
+                status: unmatched
+            coordinate_system: Component face up with sensor packages above and header
+                row along bottom. Hole pairs relative to centre, +Y up; connector
+                and clearance coordinates from upper left, +Y down, mm.
+            corner_radius_mm: 0
+            description: Compact I2C board advertised for temperature, humidity and
+                air-pressure sensing using AHT20 and BMP280 devices.
+            directory: parts\electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+            electronics:
+                function: Seller identifies combined temperature, humidity and pressure
+                    sensors with I2C interface.
+                matching_notes: 'Local four-pin straight header provides candidate
+                    2.54 mm land pattern and symbol only. Both metal sensor packages
+                    are unmatched: labels on reverse establish board designation,
+                    not chip markings or package assignment.'
+                placement_assumption: Use gallery 2 orientation, component face up
+                    and host row along bottom. Header shown loose, so no fitted body
+                    is asserted.
+                unknowns: Actual sensor part codes, electrical limits, component heights,
+                    mounting geometry and any rear routing require a physical sample.
+            geometry_evidence:
+                estimate: Gallery 2 straight-on component face spans x=238..363 and
+                    y=163..289 pixels. Scaling X and Y separately by 15/125 and 15/126,
+                    apparent hole centres (253,223) and (348,223) are approximately
+                    (1.8,7.14) and (13.2,7.14) mm from upper left. Hole bores appear
+                    about 23 px across, approximately 2.8 mm. Pad centres span about
+                    66 px, consistent with three assumed 2.54 mm intervals. Square
+                    first pad is approximately [3.7,13.2]. All dimensions and photo
+                    estimates need physical verification.
+                limits: Seller outline is unverified; board thickness 1.6 mm, square
+                    corners and sensor clearance heights are assumptions. No tolerance
+                    or material is established.
+                note: Seller gallery 1 explicitly labels both board edges 15 mm; description
+                    says 1.5 x 1.5 mm. Use the dimensioned image provisionally, not
+                    a silent unit conversion.
+            hole_diameter_mm: 2.8
+            identity_evidence: Selected Module image shows two metal sensor packages
+                and two mounting holes on a purple PCB; reverse gallery photograph
+                is marked AHT20+BMP280.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 3.7
+                    - 13.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VDD
+                    - SDA
+                    - GND
+                    - SCL
+                kind: mixed
+                mask: Purple
+                model_note: Provisional outline and clearance shapes from listing
+                    images. Sensor identities and fitted header orientation are not
+                    confirmed.
+                numbering: Board positions left to right; local pad 1 is square VDD
+                    at left.
+                orientation: Component face up, sensors above and header at bottom.
+                pin_descriptions:
+                    GND: Ground return.
+                    SCL: I2C clock line.
+                    SDA: I2C bidirectional data line.
+                    VDD: Supply input; verify operating voltage.
+                pinout_note: Silkscreen order VDD SDA GND SCL; seller voltage claims
+                    conflict and need verification.
+                placement: Four pads at assumed 2.54 mm pitch, first pad estimated
+                    at [3.7,13.2] mm. Header is supplied separately.
+                row_order: VDD SDA GND SCL left to right.
+                survey:
+                -   - Outline
+                    - 15 mm square per gallery; text disagrees
+                -   - Contacts
+                    - VDD SDA GND SCL, square VDD pad
+                -   - Mounting
+                    - Two opposite bores; positions estimated
+                -   - Devices
+                    - Two packages; exact codes unverified
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller description states both 2.8-5 V and 2.0-5 V; a generic specification
+                    calls the output analog despite the I2C description.
+                - Gallery 1 labels 15 mm by 15 mm whereas seller text states 1.5 x
+                    1.5 mm; dimensions require measurement.
+                item: '1005007702473893'
+                observations:
+                - Selected image depicts two sensor packages, two mounting holes and
+                    four header pads on a purple board; reverse image says AHT20+BMP280.
+                - Front gallery view labels the four positions VDD SDA GND SCL; seller
+                    description identifies I2C output.
+                - Seller text gives size as 1.5 x 1.5 mm, which is implausible for
+                    the pictured board and requires clarification.
+                selected_variant: 'Color: Module'
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: HZWDONE Store
+            md5: a70fdf46d4507c3e1c2cac9e76b865aa
+            md5_6_alpha: 6inz3m
+            md5_6_alpha_legacy: 6inz3
+            md5_6_alpha_upper: 6INZ3M
+            mounting_holes:
+            -   - -5.7
+                - 0.35
+            -   - 5.7
+                - 0.35
+            name: electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Temperature Humidity
+                Pressure Aht20 Bmp280 I2C Purple Pcb Aliexpress
+            name_space: electronic breakout sensor environmental temperature humidity
+                pressure aht20 bmp280 i2c purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY
+                PRESSURE AHT20 BMP280 I2C PURPLE PCB ALIEXPRESS
+            open_questions:
+            - Confirm actual sensor identities, board and hole dimensions and header
+                order on the supplied board.
+            - Verify the voltage range and electrical interface independently on the
+                physical unit.
+            part_number_aliexpress: '1005007702473893'
+            shortlist_rank: 9
+            sources:
+                listing: https://www.aliexpress.com/item/1005007702473893.html
+            study_geometry:
+                basis: Two package outlines estimated from component-face gallery
+                    image; heights are assumed for clearance only.
+                boxes:
+                -   - SensorA
+                    - silver
+                    - 5.6
+                    - 2.7
+                    - 0
+                    - 2.2
+                    - 2.2
+                    - 1
+                -   - SensorB
+                    - silver
+                    - 10.3
+                    - 2.7
+                    - 0
+                    - 3
+                    - 3
+                    - 1.2
+            study_review:
+                checked: '2026-12-22'
+                evidence:
+                - Gallery 1 dimensioned component face shows 15 mm by 15 mm, two bores
+                    and four pads labeled VDD SDA GND SCL.
+                - Gallery 2 shows component face with header along bottom, sensor
+                    packages at top and a separate straight four-pin strip. Square
+                    pad at VDD on the left.
+                - Gallery 3 oblique view and gallery 5 selected option show two metal
+                    packages, three small devices and unsoldered pads.
+                - Gallery 4 reverse is marked AHT20+BMP280. Its header edge is at
+                    the top in the image; front and reverse must be mirrored with
+                    the same physical edge held fixed.
+                - "Seller text states 1.5*1.5mm, says I2C and 4P GROVE cable, and\
+                    \ separately gives 2.8\u20135 V and 2.0\u20135 V; generic specification\
+                    \ says analog."
+                option: 'Color: Module'
+                uncertainty: 15 mm image and 1.5 mm text conflict; 15 mm is a provisional
+                    seller graphic, not a measurement. Actual sensor markings, fitted
+                    header, routing and voltage limits are unverified.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: temperature_humidity_pressure
+            taxonomy_6: aht20
+            taxonomy_7: bmp280
+            taxonomy_8: i2c
+            taxonomy_9: purple_pcb
+            thickness_mm: 1.6
+            title: AHT20 and BMP280 environmental sensor module
+            url_chat: ''
+            variant: Module, purple two-sensor PCB with four-position header
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007702473893.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_temperature_humidity_pressure_aht20_bmp280_i2c_purple_pcb_aliexpress
+open_questions:
+- Confirm actual sensor identities, board and hole dimensions and header order on
+    the supplied board.
+- Verify the voltage range and electrical interface independently on the physical
+    unit.
+part_number_aliexpress: '1005007702473893'
+shortlist_rank: 9
+sources:
+    listing: https://www.aliexpress.com/item/1005007702473893.html
+study_geometry:
+    basis: Two package outlines estimated from component-face gallery image; heights
+        are assumed for clearance only.
+    boxes:
+    -   - SensorA
+        - silver
+        - 5.6
+        - 2.7
+        - 0
+        - 2.2
+        - 2.2
+        - 1
+    -   - SensorB
+        - silver
+        - 10.3
+        - 2.7
+        - 0
+        - 3
+        - 3
+        - 1.2
+study_review:
+    checked: '2026-12-22'
+    evidence:
+    - Gallery 1 dimensioned component face shows 15 mm by 15 mm, two bores and four
+        pads labeled VDD SDA GND SCL.
+    - Gallery 2 shows component face with header along bottom, sensor packages at
+        top and a separate straight four-pin strip. Square pad at VDD on the left.
+    - Gallery 3 oblique view and gallery 5 selected option show two metal packages,
+        three small devices and unsoldered pads.
+    - Gallery 4 reverse is marked AHT20+BMP280. Its header edge is at the top in the
+        image; front and reverse must be mirrored with the same physical edge held
+        fixed.
+    - "Seller text states 1.5*1.5mm, says I2C and 4P GROVE cable, and separately gives\
+        \ 2.8\u20135 V and 2.0\u20135 V; generic specification says analog."
+    option: 'Color: Module'
+    uncertainty: 15 mm image and 1.5 mm text conflict; 15 mm is a provisional seller
+        graphic, not a measurement. Actual sensor markings, fitted header, routing
+        and voltage limits are unverified.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: temperature_humidity_pressure
+taxonomy_5_capital: Temperature Humidity Pressure
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: te
+taxonomy_5_length_3: tem
+taxonomy_5_length_4: temp
+taxonomy_5_length_5: tempe
+taxonomy_5_upper: TEMPERATURE_HUMIDITY_PRESSURE
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TE
+taxonomy_5_upper_length_3: TEM
+taxonomy_5_upper_length_4: TEMP
+taxonomy_5_upper_length_5: TEMPE
+taxonomy_6: aht20
+taxonomy_6_capital: Aht20
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: ah
+taxonomy_6_length_3: aht
+taxonomy_6_length_4: aht2
+taxonomy_6_length_5: aht20
+taxonomy_6_upper: AHT20
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AH
+taxonomy_6_upper_length_3: AHT
+taxonomy_6_upper_length_4: AHT2
+taxonomy_6_upper_length_5: AHT20
+taxonomy_7: bmp280
+taxonomy_7_capital: Bmp280
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bm
+taxonomy_7_length_3: bmp
+taxonomy_7_length_4: bmp2
+taxonomy_7_length_5: bmp28
+taxonomy_7_upper: BMP280
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BM
+taxonomy_7_upper_length_3: BMP
+taxonomy_7_upper_length_4: BMP2
+taxonomy_7_upper_length_5: BMP28
+taxonomy_8: i2c
+taxonomy_8_capital: I2C
+taxonomy_8_first_letter: i
+taxonomy_8_first_letter_upper: I
+taxonomy_8_length_1: i
+taxonomy_8_length_2: i2
+taxonomy_8_length_3: i2c
+taxonomy_8_length_4: i2c
+taxonomy_8_length_5: i2c
+taxonomy_8_upper: I2C
+taxonomy_8_upper_length_1: I
+taxonomy_8_upper_length_2: I2
+taxonomy_8_upper_length_3: I2C
+taxonomy_8_upper_length_4: I2C
+taxonomy_8_upper_length_5: I2C
+taxonomy_9: purple_pcb
+taxonomy_9_capital: Purple Pcb
+taxonomy_9_first_letter: p
+taxonomy_9_first_letter_upper: P
+taxonomy_9_length_1: p
+taxonomy_9_length_2: pu
+taxonomy_9_length_3: pur
+taxonomy_9_length_4: purp
+taxonomy_9_length_5: purpl
+taxonomy_9_upper: PURPLE_PCB
+taxonomy_9_upper_length_1: P
+taxonomy_9_upper_length_2: PU
+taxonomy_9_upper_length_3: PUR
+taxonomy_9_upper_length_4: PURP
+taxonomy_9_upper_length_5: PURPL
+thickness_mm: 1.6
+title: AHT20 and BMP280 environmental sensor module
+url_chat: ''
+variant: Module, purple two-sensor PCB with four-position header
+webpage_aliexpress: https://www.aliexpress.com/item/1005007702473893.html

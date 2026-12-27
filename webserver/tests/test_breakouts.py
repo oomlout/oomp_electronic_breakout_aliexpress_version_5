@@ -43,7 +43,10 @@ class BoardTests(unittest.TestCase):
         self.assertIn(self.part, prompt)
         self.assertIn("visible in-app browser", prompt)
         self.assertIn("pause and ask the user", prompt)
-        self.assertIn("Never search elsewhere", prompt)
+        self.assertIn("Never substitute another listing", prompt)
+        self.assertIn("supplementary_reviews", prompt)
+        self.assertIn("revision, mounting holes", prompt)
+        self.assertNotIn("Use only that listing", prompt)
         self.assertIn("- breakout_pcb_width —", prompt)
         self.assertIn("- Top photograph", prompt)
         for forbidden in ("KiCad", "kicad_", "schematic_review", "continuity_review", "connections",

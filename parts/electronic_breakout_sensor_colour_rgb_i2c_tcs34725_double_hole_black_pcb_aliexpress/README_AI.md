@@ -1,0 +1,991 @@
+<!-- oomp:readme:start -->
+# TCS34725 colour sensor double-hole module · AI notes
+
+Part ID `electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/5fb681](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress) · BIP39 **garden reduce lawn trigger** · MD5-6 `5FB681`
+
+[Exact item](https://www.aliexpress.com/item/1005007729008989.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 30.65 × 10.56 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/colour/rgb/i2c/tcs34725/double_hole/black_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller title identifies TCS34725; selected Black Double Hole image shows rectangular LED-equipped board marked TCS3472.
+
+**Scale** · Description 1 right-hand two-ear drawing in 1253 by 706 viewport. 25.0 mm arrow on hole centres from x382 to 621 at y334. Overall label appears 3.13MM and is inconsistent. Bore callout unclear. Exclude left square dimensions. Scale selected front by 25 mm across 550.5 px. Three pixel reading allowance gives about 0.62 and 0.40 mm size uncertainty excluding optical and seller errors. Stack assumed 1.6 mm. Material and tolerances unknown.
+
+**Check** · Shoulder width 19.89 versus 20.4 mm on drawing. Below bore line 5.25 versus apparent 5.6 mm. Retain photo estimates for the complete contour, including roughly 10 px shoulder blends and 125.5 px ear diameters. Rear rotated and reflected, scaled to estimated bounds, confirms all nine centres within 0.06 mm but cannot prove scale.
+
+**Contacts** · Gallery 9 row span 15.01 mm versus nominal header 15.24 mm. Rear span about 14.96. Model seven positions at 2.50 mm pitch. No fitted connector, land geometry or contact drill claimed.
+
+**Holes** · Both inner widths about 67 px. Outer side webs about 1.27 and 1.34 mm. Check ear radius, plating and screw head clearance.
+
+**Clearance** · Lights about 50 by 65 px and central sensor about 50 px square including leads. Reverse has four dark packages and about ten passives. Keep both faces and the sensor light path clear.
+
+Sensor up and lettering readable. Millimetres right and down from top left of bounds, mounting centres right and up from centre.
+
+### Connector study · 2026-12-27 · Black Double Hole
+
+- S
+- h
+- e
+- n
+- z
+- h
+- e
+- n
+- 
+- B
+- a
+- o
+- X
+- i
+- n
+- 
+- E
+- l
+- e
+- c
+- t
+- r
+- o
+- n
+- i
+- c
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 7
+- 7
+- 2
+- 9
+- 0
+- 0
+- 8
+- 9
+- 8
+- 9
+- .
+- 
+- C
+- h
+- a
+- n
+- g
+- e
+- d
+- 
+- P
+- u
+- r
+- p
+- l
+- e
+- 
+- S
+- q
+- u
+- a
+- r
+- e
+- 
+- t
+- o
+- 
+- B
+- l
+- a
+- c
+- k
+- 
+- D
+- o
+- u
+- b
+- l
+- e
+- 
+- H
+- o
+- l
+- e
+- 
+- a
+- n
+- d
+- 
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- e
+- d
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- i
+- o
+- n
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- a
+- n
+- d
+- 
+- 2
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- f
+- r
+- o
+- n
+- t
+- s
+- 
+- a
+- n
+- d
+- 
+- b
+- a
+- c
+- k
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- s
+- 
+- b
+- o
+- t
+- h
+- 
+- b
+- l
+- a
+- c
+- k
+- 
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 4
+- 
+- a
+- n
+- d
+- 
+- 8
+- 
+- b
+- l
+- a
+- c
+- k
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- ,
+- 
+- 6
+- 
+- a
+- n
+- d
+- 
+- 7
+- 
+- p
+- u
+- r
+- p
+- l
+- e
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- e
+- x
+- c
+- l
+- u
+- d
+- e
+- d
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- r
+- e
+- a
+- r
+- 
+- c
+- o
+- m
+- p
+- o
+- n
+- e
+- n
+- t
+- s
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 9
+- 
+- h
+- a
+- s
+- 
+- V
+- I
+- N
+- 
+- t
+- h
+- r
+- o
+- u
+- g
+- h
+- 
+- L
+- E
+- D
+- 
+- a
+- t
+- 
+- b
+- o
+- t
+- t
+- o
+- m
+- ,
+- 
+- t
+- w
+- o
+- 
+- l
+- i
+- g
+- h
+- t
+- s
+- ,
+- 
+- T
+- C
+- S
+- 3
+- 4
+- 7
+- 2
+- 
+- C
+- o
+- l
+- o
+- u
+- r
+- 
+- S
+- e
+- n
+- s
+- o
+- r
+- 
+- l
+- e
+- t
+- t
+- e
+- r
+- i
+- n
+- g
+- 
+- a
+- n
+- d
+- 
+- t
+- w
+- o
+- 
+- l
+- o
+- o
+- s
+- e
+- 
+- y
+- e
+- l
+- l
+- o
+- w
+- 
+- s
+- e
+- v
+- e
+- n
+- -
+- w
+- a
+- y
+- 
+- s
+- t
+- r
+- i
+- p
+- s
+- .
+- 
+- S
+- e
+- l
+- l
+- e
+- r
+- 
+- t
+- i
+- t
+- l
+- e
+- 
+- a
+- n
+- d
+- 
+- m
+- o
+- d
+- e
+- l
+- 
+- s
+- a
+- y
+- 
+- T
+- C
+- S
+- 3
+- 4
+- 7
+- 2
+- 5
+- .
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- 1
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- s
+- 
+- b
+- l
+- a
+- c
+- k
+- 
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+- s
+- 
+- a
+- n
+- d
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- b
+- e
+- s
+- 
+- T
+- C
+- S
+- 3
+- 4
+- 7
+- 2
+- X
+- F
+- N
+- ,
+- 
+- 3
+- .
+- 3
+- 
+- V
+- 
+- o
+- r
+- 
+- 5
+- 
+- V
+- 
+- V
+- I
+- N
+- ,
+- 
+- I
+- 2
+- C
+- 
+- 0
+- x
+- 2
+- 9
+- ,
+- 
+- U
+- N
+- O
+- 
+- A
+- 5
+- 
+- c
+- l
+- o
+- c
+- k
+- 
+- a
+- n
+- d
+- 
+- A
+- 4
+- 
+- d
+- a
+- t
+- a
+- ,
+- 
+- S
+- T
+- M
+- 3
+- 2
+- 
+- e
+- x
+- a
+- m
+- p
+- l
+- e
+- 
+- a
+- n
+- d
+- 
+- F
+- A
+- Q
+- .
+- 
+- S
+- e
+- l
+- l
+- e
+- r
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- a
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- s
+- c
+- h
+- e
+- m
+- a
+- t
+- i
+- c
+- 
+- a
+- n
+- d
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- b
+- e
+- s
+- 
+- a
+- n
+- 
+- e
+- x
+- t
+- r
+- a
+- 
+- p
+- a
+- r
+- a
+- l
+- l
+- e
+- l
+- 
+- L
+- E
+- D
+- 
+- f
+- o
+- r
+- 
+- t
+- h
+- e
+- 
+- t
+- w
+- o
+- -
+- h
+- o
+- l
+- e
+- 
+- b
+- o
+- a
+- r
+- d
+- .
+- 
+- P
+- u
+- r
+- p
+- l
+- e
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- s
+- e
+- p
+- a
+- r
+- a
+- t
+- e
+- .
+- 
+- B
+- o
+- t
+- h
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- 
+- i
+- n
+- s
+- p
+- e
+- c
+- t
+- e
+- d
+- 
+- l
+- i
+- v
+- e
+- 
+- b
+- u
+- t
+- 
+- u
+- n
+- a
+- v
+- a
+- i
+- l
+- a
+- b
+- l
+- e
+- 
+- i
+- n
+- 
+- a
+- s
+- s
+- e
+- t
+- 
+- e
+- x
+- p
+- o
+- r
+- t
+- .
+- 
+- N
+- o
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- s
+- e
+- e
+- n
+- .
+- 
+- I
+- g
+- n
+- o
+- r
+- e
+- 
+- c
+- o
+- n
+- f
+- l
+- i
+- c
+- t
+- i
+- n
+- g
+- 
+- a
+- n
+- a
+- l
+- o
+- g
+- ,
+- 
+- t
+- e
+- m
+- p
+- e
+- r
+- a
+- t
+- u
+- r
+- e
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- ,
+- 
+- v
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- r
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- 
+- a
+- n
+- d
+- 
+- p
+- l
+- a
+- c
+- e
+- h
+- o
+- l
+- d
+- e
+- r
+- 
+- 1
+- 
+- s
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- .
+
+Verify IC, bus levels, address, supply, LED control, 3V3 direction, pin pitch and drill sizes, height on both faces and screw clearance.
+
+### Physical checks
+
+- Verify exact IC marking, sensor and LED height, hole spacing, PCB dimensions and pin signals.
+- Verify the estimated ear profiles and hole centres against the delivered PCB.
+
+Left to right on the unpopulated row. Sensor facing up with lettering readable and holes below. VIN GND 3V3 SCL SDA INT LED. Front rings checked against rear solder openings.
+
+Sensor up, row below. Rear components below laminate. OOMP straight seven-way standard and long candidates have 2.54 mm symbols, footprints and models. Check pitch and tail length. Loose strips do not establish fit or bend. No local TCS3472 match. Exact sensor suffix, ratings, direction of 3V3, LED control and reverse circuit.
+
+### Seller gallery
+
+- Black rectangular board has two mounting ears, two LEDs flanking sensor and a seven-position connection row.
+- Board silkscreen says TCS3472 Colour Sensor; seller title specifies TCS34725.
+- Selected Black Double Hole photo labels seven loose-header positions VIN GND 3V3 SCL SDA INT LED; the outline has two protruding round mounting ears.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

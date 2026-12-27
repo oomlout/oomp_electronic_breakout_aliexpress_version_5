@@ -1,0 +1,916 @@
+bip_39_2_word_array:
+- enroll
+- citizen
+bip_39_2_word_no_space: enrollcitizen
+bip_39_2_word_space: enroll citizen
+bip_39_2_word_underscore: enroll_citizen
+bip_39_3_word_array:
+- enroll
+- citizen
+- stool
+bip_39_3_word_no_space: enrollcitizenstool
+bip_39_3_word_space: enroll citizen stool
+bip_39_3_word_underscore: enroll_citizen_stool
+bip_39_4_word_array:
+- enroll
+- citizen
+- stool
+- photo
+bip_39_4_word_no_space: enrollcitizenstoolphoto
+bip_39_4_word_space: enroll citizen stool photo
+bip_39_4_word_underscore: enroll_citizen_stool_photo
+bip_39_full_array:
+- enroll
+- citizen
+- stool
+- photo
+- ill
+- evil
+- holiday
+- pony
+- ignore
+- teach
+- monkey
+- recipe
+bip_39_full_no_space: enrollcitizenstoolphotoillevilholidayponyignoreteachmonkeyrecipe
+bip_39_full_space: enroll citizen stool photo ill evil holiday pony ignore teach monkey
+    recipe
+bip_39_full_underscore: enroll_citizen_stool_photo_ill_evil_holiday_pony_ignore_teach_monkey_recipe
+breakout_pcb_height: 28.2
+breakout_pcb_width: 17.9
+components:
+-   item: Solder lands
+    marking: VDD GND SCL SDA ADDR ALRT A0 A1 A2 A3
+    quantity: 10
+    status: unmatched
+-   item: Loose ten-pin header accessory
+    marking: Straight male header
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    quantity: 1
+    status: candidate
+-   item: ADC
+    marking: ADS1115 per seller
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    status: unmatched
+coordinate_system: Component face up, row at left, VDD uppermost. Hole coordinates
+    from board centre (+Y up); contacts and bodies from upper left (+Y down), millimetres.
+corner_radius_mm: 0
+description: Four-channel ADC breakout with a single straight header row and two mounting
+    holes.
+directory: parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+electronics:
+    function: I2C four-channel analog-to-digital converter breakout.
+    matching_notes: Loose ten-pin 2.54 mm header is a candidate accessory, not a fitted
+        connector. Contact copper and drill sizes cannot be established from the photo.
+    placement_assumption: Blue component face up, VDD contact upper left, mounting
+        holes at right.
+    unknowns: Actual chip marking, individual solder land and drill geometry, and
+        all operating limits require verification.
+geometry_evidence:
+    assumptions: Board 1.6 mm thick and corners square assumed. Contact circles 1.5
+        mm diameter are graphical location markers, not measured copper or drill sizes.
+    estimate: Dimensioned photograph shows ten equally spaced contacts along the left
+        and two right-side mounting holes. Using the stated outline, estimate contacts
+        x=2.6, y=2.67 through 25.53 on an assumed 2.54 mm pitch; right hole centers
+        x=15.1, y=3.0 and 25.2; hole diameter about 3.0 mm. Actual edge locations
+        and drilling need measurement.
+    seller: Selected option image claims 17.9 mm wide by 28.2 mm tall.
+hole_diameter_mm: 3.0
+id: electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+identity_evidence: Selected ADS1115 module option shows the blue HW-198 carrier, single
+    row of labelled pins and separate straight header.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 2.67
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VDD
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 5.21
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 7.75
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SCL
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 10.29
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - SDA
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 12.83
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - ADDR
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 15.37
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - ALRT
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 17.91
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - A0
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 20.45
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J8
+        signals:
+        - A1
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 22.99
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - A2
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 2.6
+        - 25.53
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J10
+        signals:
+        - A3
+        size_mm:
+        - 1.5
+        - 1.5
+    kind: mixed
+    land_location_note: 'Ten drawing-only locations: contact centers estimated from
+        seller photo; copper extents and drills unverified. Loose header is not installed.'
+    mask: Blue
+    model_note: Ten illustrated contact locations are not copper or drill geometry;
+        loose header and small passive parts omitted.
+    numbering: Ten independent contact drawings numbered from top to bottom; physical
+        pad numbers not established.
+    orientation: Component face up; contact row at left, VDD uppermost.
+    pin_descriptions:
+        A0: Analog input 0.
+        A1: Analog input 1.
+        A2: Analog input 2.
+        A3: Analog input 3.
+        ADDR: Address select input.
+        ALRT: Alert/comparator output, per marking.
+        GND: Power return.
+        SCL: I2C clock.
+        SDA: I2C data.
+        VDD: Power input; seller claims 2.0 to 5.5 V.
+    pinout_note: Confirm physical locations, contact construction, pitch and signal
+        legends on specimen.
+    placement: Seller outline with approximate photo-estimated contacts and hole centers;
+        2.54 mm pitch assumed.
+    row_order: VDD GND SCL SDA ADDR ALRT A0 A1 A2 A3
+    survey:
+    -   - Contacts
+        - Ten drawing-only locations
+    -   - Header
+        - Loose accessory, not fitted
+    -   - Mounting
+        - Two holes, estimated
+    -   - Outline
+        - Seller 17.9 x 28.2 mm
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005007729494779'
+    observations:
+    - Blue carrier has two mounting holes and a single row of ten labelled pads with
+        a loose straight header.
+    - Seller selected image labels HW-198 and dimensions 28.2 by 17.9 mm.
+    - Gallery legends show VDD, GND, SCL, SDA, ADDR, ALRT and A0 through A3; seller
+        claims ADS1115 and I2C operation.
+    - Purple carrier is a different listing option and is excluded.
+    selected_variant: ADS1115 module
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and expanded seller description.
+    store: HONGWEIWEI Factory Store
+md5: 4b252b59d1d70e9bdb353f70dbd23cd9
+md5_10: 4b252b59d1
+md5_10_upper: 4B252B59D1
+md5_5: 4b252
+md5_5_upper: 4B252
+md5_6: 4b252b
+md5_6_alpha: 2xjxnb
+md5_6_alpha_legacy: 2xjxn
+md5_6_alpha_upper: 2XJXNB
+md5_6_upper: 4B252B
+mounting_holes:
+-   - 6.15
+    - 11.1
+-   - 6.15
+    - -11.1
+name: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue Pcb Aliexpress
+name_space: electronic breakout interface adc i2c ads1115 hw 198 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE ADC I2C ADS1115 HW 198 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: enroll citizen stool photo
+            bip_39_4_word_underscore: enroll_citizen_stool_photo
+            breakout_pcb_height: 28.2
+            breakout_pcb_width: 17.9
+            components:
+            -   item: Solder lands
+                marking: VDD GND SCL SDA ADDR ALRT A0 A1 A2 A3
+                quantity: 10
+                status: unmatched
+            -   item: Loose ten-pin header accessory
+                marking: Straight male header
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+                quantity: 1
+                status: candidate
+            -   item: ADC
+                marking: ADS1115 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                status: unmatched
+            coordinate_system: Component face up, row at left, VDD uppermost. Hole
+                coordinates from board centre (+Y up); contacts and bodies from upper
+                left (+Y down), millimetres.
+            corner_radius_mm: 0
+            description: Four-channel ADC breakout with a single straight header row
+                and two mounting holes.
+            directory: parts\electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+            electronics:
+                function: I2C four-channel analog-to-digital converter breakout.
+                matching_notes: Loose ten-pin 2.54 mm header is a candidate accessory,
+                    not a fitted connector. Contact copper and drill sizes cannot
+                    be established from the photo.
+                placement_assumption: Blue component face up, VDD contact upper left,
+                    mounting holes at right.
+                unknowns: Actual chip marking, individual solder land and drill geometry,
+                    and all operating limits require verification.
+            geometry_evidence:
+                assumptions: Board 1.6 mm thick and corners square assumed. Contact
+                    circles 1.5 mm diameter are graphical location markers, not measured
+                    copper or drill sizes.
+                estimate: Dimensioned photograph shows ten equally spaced contacts
+                    along the left and two right-side mounting holes. Using the stated
+                    outline, estimate contacts x=2.6, y=2.67 through 25.53 on an assumed
+                    2.54 mm pitch; right hole centers x=15.1, y=3.0 and 25.2; hole
+                    diameter about 3.0 mm. Actual edge locations and drilling need
+                    measurement.
+                seller: Selected option image claims 17.9 mm wide by 28.2 mm tall.
+            hole_diameter_mm: 3.0
+            identity_evidence: Selected ADS1115 module option shows the blue HW-198
+                carrier, single row of labelled pins and separate straight header.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 2.67
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VDD
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 5.21
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 7.75
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SCL
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 10.29
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - SDA
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 12.83
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - ADDR
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 15.37
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - ALRT
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 17.91
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - A0
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 20.45
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J8
+                    signals:
+                    - A1
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 22.99
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - A2
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 2.6
+                    - 25.53
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J10
+                    signals:
+                    - A3
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                kind: mixed
+                land_location_note: 'Ten drawing-only locations: contact centers estimated
+                    from seller photo; copper extents and drills unverified. Loose
+                    header is not installed.'
+                mask: Blue
+                model_note: Ten illustrated contact locations are not copper or drill
+                    geometry; loose header and small passive parts omitted.
+                numbering: Ten independent contact drawings numbered from top to bottom;
+                    physical pad numbers not established.
+                orientation: Component face up; contact row at left, VDD uppermost.
+                pin_descriptions:
+                    A0: Analog input 0.
+                    A1: Analog input 1.
+                    A2: Analog input 2.
+                    A3: Analog input 3.
+                    ADDR: Address select input.
+                    ALRT: Alert/comparator output, per marking.
+                    GND: Power return.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    VDD: Power input; seller claims 2.0 to 5.5 V.
+                pinout_note: Confirm physical locations, contact construction, pitch
+                    and signal legends on specimen.
+                placement: Seller outline with approximate photo-estimated contacts
+                    and hole centers; 2.54 mm pitch assumed.
+                row_order: VDD GND SCL SDA ADDR ALRT A0 A1 A2 A3
+                survey:
+                -   - Contacts
+                    - Ten drawing-only locations
+                -   - Header
+                    - Loose accessory, not fitted
+                -   - Mounting
+                    - Two holes, estimated
+                -   - Outline
+                    - Seller 17.9 x 28.2 mm
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005007729494779'
+                observations:
+                - Blue carrier has two mounting holes and a single row of ten labelled
+                    pads with a loose straight header.
+                - Seller selected image labels HW-198 and dimensions 28.2 by 17.9
+                    mm.
+                - Gallery legends show VDD, GND, SCL, SDA, ADDR, ALRT and A0 through
+                    A3; seller claims ADS1115 and I2C operation.
+                - Purple carrier is a different listing option and is excluded.
+                selected_variant: ADS1115 module
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and expanded seller description.
+                store: HONGWEIWEI Factory Store
+            md5: 4b252b59d1d70e9bdb353f70dbd23cd9
+            md5_6_alpha: 2xjxnb
+            md5_6_alpha_legacy: 2xjxn
+            md5_6_alpha_upper: 2XJXNB
+            mounting_holes:
+            -   - 6.15
+                - 11.1
+            -   - 6.15
+                - -11.1
+            name: electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Adc I2C Ads1115 Hw 198 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout interface adc i2c ads1115 hw 198 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE ADC I2C ADS1115 HW 198 BLUE
+                PCB ALIEXPRESS
+            open_questions:
+            - Verify board dimensions, mounting-hole centres, header pitch and installed
+                height.
+            - Confirm actual converter marking and pin order and electrical limits
+                on the physical selected carrier.
+            - Confirm whether header arrives loose and clearances for wired analog
+                inputs.
+            part_number_aliexpress: '1005007729494779'
+            shortlist_rank: 29
+            sources:
+                listing: https://www.aliexpress.com/item/1005007729494779.html
+            study_geometry:
+                basis: ADC body simplified to a photo-estimated clearance box; loose
+                    header and small passives omitted. Contact reliefs are illustrative
+                    markers, not physical copper.
+                boxes:
+                -   - ADC
+                    - charcoal
+                    - 10
+                    - 21
+                    - 0
+                    - 3.5
+                    - 3.5
+                    - 1.2
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected blue HW-198 option image states 28.2 x 17.9 mm and shows
+                    loose header.
+                - Component-side image labels the ten left-hand contacts top to bottom
+                    VDD GND SCL SDA ADDR ALRT A0 A1 A2 A3; two mounting holes are
+                    on the right.
+                - Seller claims 16-bit ADS1115, four analog inputs and I2C. The chip
+                    marking and electrical limits require verification.
+                option: ADS1115 module
+                uncertainty: Check the outline, mounting holes, exact positions and
+                    dimensions of each contact, header pitch, fitted part marking
+                    and analog voltage limits on the actual board.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: adc
+            taxonomy_5: i2c
+            taxonomy_6: ads1115
+            taxonomy_7: hw_198
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ADS1115 HW-198 I2C ADC carrier, blue PCB
+            url_chat: ''
+            variant: Blue HW-198 board from ADS1115 module option with a loose straight
+                header.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007729494779.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress
+open_questions:
+- Verify board dimensions, mounting-hole centres, header pitch and installed height.
+- Confirm actual converter marking and pin order and electrical limits on the physical
+    selected carrier.
+- Confirm whether header arrives loose and clearances for wired analog inputs.
+part_number_aliexpress: '1005007729494779'
+shortlist_rank: 29
+sources:
+    listing: https://www.aliexpress.com/item/1005007729494779.html
+study_geometry:
+    basis: ADC body simplified to a photo-estimated clearance box; loose header and
+        small passives omitted. Contact reliefs are illustrative markers, not physical
+        copper.
+    boxes:
+    -   - ADC
+        - charcoal
+        - 10
+        - 21
+        - 0
+        - 3.5
+        - 3.5
+        - 1.2
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected blue HW-198 option image states 28.2 x 17.9 mm and shows loose header.
+    - Component-side image labels the ten left-hand contacts top to bottom VDD GND
+        SCL SDA ADDR ALRT A0 A1 A2 A3; two mounting holes are on the right.
+    - Seller claims 16-bit ADS1115, four analog inputs and I2C. The chip marking and
+        electrical limits require verification.
+    option: ADS1115 module
+    uncertainty: Check the outline, mounting holes, exact positions and dimensions
+        of each contact, header pitch, fitted part marking and analog voltage limits
+        on the actual board.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: adc
+taxonomy_4_capital: Adc
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: ad
+taxonomy_4_length_3: adc
+taxonomy_4_length_4: adc
+taxonomy_4_length_5: adc
+taxonomy_4_upper: ADC
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AD
+taxonomy_4_upper_length_3: ADC
+taxonomy_4_upper_length_4: ADC
+taxonomy_4_upper_length_5: ADC
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: ads1115
+taxonomy_6_capital: Ads1115
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: ad
+taxonomy_6_length_3: ads
+taxonomy_6_length_4: ads1
+taxonomy_6_length_5: ads11
+taxonomy_6_upper: ADS1115
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AD
+taxonomy_6_upper_length_3: ADS
+taxonomy_6_upper_length_4: ADS1
+taxonomy_6_upper_length_5: ADS11
+taxonomy_7: hw_198
+taxonomy_7_capital: Hw 198
+taxonomy_7_first_letter: h
+taxonomy_7_first_letter_upper: H
+taxonomy_7_length_1: h
+taxonomy_7_length_2: hw
+taxonomy_7_length_3: hw_
+taxonomy_7_length_4: hw_1
+taxonomy_7_length_5: hw_19
+taxonomy_7_upper: HW_198
+taxonomy_7_upper_length_1: H
+taxonomy_7_upper_length_2: HW
+taxonomy_7_upper_length_3: HW_
+taxonomy_7_upper_length_4: HW_1
+taxonomy_7_upper_length_5: HW_19
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ADS1115 HW-198 I2C ADC carrier, blue PCB
+url_chat: ''
+variant: Blue HW-198 board from ADS1115 module option with a loose straight header.
+webpage_aliexpress: https://www.aliexpress.com/item/1005007729494779.html

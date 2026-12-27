@@ -1,0 +1,172 @@
+breakout_pcb_height: 12.33
+breakout_pcb_width: 8.6
+components:
+- item: Three-pin header
+  marking: VIN OUT GND
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  quantity: 1
+  status: candidate
+- item: Linear regulator
+  marking: AMS1117-3.3 per option
+  quantity: 1
+  status: unmatched
+- item: Capacitors and indicator
+  status: unmatched
+coordinate_system: Component face up, header at bottom; connector and bodies from
+  upper left, +X right +Y down, mm.
+corner_radius_mm: 0
+description: Blue three-pin 3.3 V regulator breakout module.
+electronics:
+  function: Linear regulator module for nominal 3.3 V output.
+  matching_notes: Local 2.54 mm three-pin header is a candidate; bent projecting tails
+    represented by clearance solids, not the straight 3D model.
+  placement_assumption: Component face up, pin header at bottom, VIN at left.
+  unknowns: Confirm exact dimensions, input/output characteristics and thermal capacity
+    on a physical specimen.
+geometry_evidence:
+  estimate: Selected image shows a three-position fitted header on the short end;
+    center at y=10.3 mm and x=4.3 mm assumed from photo, with 2.54 mm pitch candidate.
+  limits: Measure board and header positions, pitch, orientation, copper and projection.
+    Thickness 1.6 mm and square corners assumed. Seller current and input limits are
+    unverified and thermal performance must be tested.
+  seller: Expanded description lists 3.3 V module size 8.6 x 12.33 mm; treat as provisional
+    PCB dimensions. Its 5 V paragraph describes a different 25 x 11 mm board and two-pin
+    connectors.
+identity_evidence: Seller title identifies AMS1117 and selected option image explicitly
+  labels AMS1117-3.3V; blue PCB with three-pin header is shown.
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    pad1_mm:
+    - 1.76
+    - 10.3
+    pads:
+    - 1
+    - 2
+    - 3
+    pads_only: true
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VIN
+    - OUT
+    - GND
+  kind: mixed
+  mask: Blue
+  model_note: Header uses candidate pads only; bent header and rear regulator are
+    estimated envelopes. Small parts omitted.
+  mounting_note: No separate mounting bores visible.
+  numbering: VIN OUT GND left to right based on rotated seller image; physical pad
+    number unverified.
+  orientation: Component face up, pins at bottom, VIN at left.
+  pin_descriptions:
+    GND: Common supply return.
+    OUT: Nominal 3.3 V output per selected option.
+    VIN: Unregulated input; seller claims 4.5–7 V.
+  pinout_note: Verify selected module geometry, pin order, output voltage and thermal
+    behavior.
+  placement: Seller 8.6 x 12.33 mm module claim; connector center photo-estimated
+    with 2.54 mm pitch assumed.
+  row_order: VIN OUT GND
+  survey:
+  - - Header
+    - VIN OUT GND
+  - - PCB
+    - Seller 8.6 x 12.33 mm
+  - - Regulator
+    - Linear; thermal limits unverified
+  - - Mounting
+    - No separate bores visible
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Seller uses buck terminology for the AMS1117 regulator; verify fitted device and
+    circuit.
+  item: '1005008499370031'
+  observations:
+  - Seller lists separate 3.3 V and 5 V options and the selected option is the 3.3
+    V version.
+  - Seller calls the product a buck module; AMS1117 is a linear regulator, and output
+    capability depends on heat dissipation.
+  selected_variant: 5Pcs 4.5-7V to 3.3V
+  source: Exact AliExpress listing in visible in-app browser and selected option image.
+  store: Cityking Store
+mounting_holes: []
+open_questions:
+- Confirm device marking, pin order and pitch, physical dimensions, thermal performance
+  and safe input and output limits on a sample.
+part_number_aliexpress: '1005008499370031'
+shortlist_rank: 46
+sources:
+  listing: https://www.aliexpress.com/item/1005008499370031.html
+study_geometry:
+  basis: Header body and projecting bent tails approximated as clearance boxes. Regulator
+    sits on rear and is omitted until its offset and envelope are measured.
+  boxes:
+  - - HeaderBody
+    - charcoal
+    - 4.3
+    - 10.3
+    - 0
+    - 7.62
+    - 2.54
+    - 2.54
+  - - Pin1
+    - silver
+    - 1.76
+    - 14
+    - 1.1
+    - 0.64
+    - 7
+    - 0.64
+  - - Pin2
+    - silver
+    - 4.3
+    - 14
+    - 1.1
+    - 0.64
+    - 7
+    - 0.64
+  - - Pin3
+    - silver
+    - 6.84
+    - 14
+    - 1.1
+    - 0.64
+    - 7
+    - 0.64
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Selected option shows AMS1117-3.3V modules, three fitted bent pins and legends
+    GND OUT VIN. Rotating the front photo with pins downward gives VIN OUT GND left
+    to right.
+  - Expanded seller description gives 8.6 x 12.33 mm for 3.3 V module, versus unrelated
+    25 x 11 mm and two-pin interface described for 5 V version.
+  - Seller calls module buck but AMS1117 is a linear regulator; its 800 mA claim is
+    unverified and thermal limitations matter.
+  option: 5Pcs 4.5-7V to 3.3V
+  uncertainty: Confirm exact board size, header position, pin order, device marking
+    and safe thermal and voltage limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: voltage_regulator
+taxonomy_5: linear
+taxonomy_6: ams1117_3_3
+taxonomy_7: three_pin
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+thickness_mm: 1.6
+title: AMS1117-3.3 three-pin regulator module
+variant: 5Pcs 4.5-7V to 3.3V option
+webpage_aliexpress: https://www.aliexpress.com/item/1005008499370031.html

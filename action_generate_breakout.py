@@ -1,5 +1,8 @@
 """Populate one definition, build its interface and publish the normalized package."""
 import argparse
+from collections import Counter
+from contextlib import contextmanager
+from contextvars import ContextVar
 import csv
 from hashlib import sha256
 import json
@@ -10,18 +13,40 @@ import shutil
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from time import monotonic
 
 import yaml
 
-from helper.dimension.breakout_board.working import action
+from helper.dimension.breakout_board.working import action, MAX_MOUNTING_HOLES
 from part_details import SOURCE, definition_id
 import breakout_interface
 import breakout_pinout
+from breakout_checks import has_errors, provisional_label
 from oomp_labels import link_pdf
+from kicad_agents.oomp_library import parts_path
 
 ROOT = Path(__file__).resolve().parent
 BASE = Path(os.getenv("KICAD_ROOT", "C:/Program Files/KiCad/10.99"))
 CLI = BASE / "bin/kicad-cli.exe"
+_tool_times = ContextVar("tool_times", default=None)
+
+
+@contextmanager
+def build_timing(part, mode):
+    """Report one invocation, including failed work, without changing generated files."""
+    times = Counter()
+    token = _tool_times.set(times)
+    started = monotonic()
+    status = "interrupted"
+    try:
+        yield
+        status = "finished"
+    finally:
+        total = monotonic() - started
+        _tool_times.reset(token)
+        times["other"] = max(0, total - times.total())
+        print(f"Timing {part} {mode} {status} total={total:.1f}s",
+              *(f"{k}={v:.1f}s" for k, v in times.most_common()), flush=True)
 
 
 def clean_svg_styles(path):
@@ -31,8 +56,34 @@ def clean_svg_styles(path):
 
 
 def run(*args):
+    started = monotonic()
     print(Path(args[0]).name, *[Path(arg).name if isinstance(arg,Path) else arg for arg in args[1:3]], flush=True)
-    result = subprocess.run(args, capture_output=True, timeout=180)
+    # Some Windows KiCad runs stall during library loading. Only retry a
+    # timed-out parity check, never a completed check with violations.
+    parity = args[:4] == (CLI, "pcb", "drc", "--schematic-parity")
+    # Let a high-resolution render finish on a busy workstation. Restarting
+    # it from scratch loses all the ray tracing already completed.
+    render_high = (args[:3] == (CLI, "pcb", "render") and
+                   (("--quality", "high") in zip(args, args[1:]) or
+                    ("--width", "3200") in zip(args, args[1:])))
+    # Even a clean parity check can take over five minutes. Give the first
+    # attempt the full window so it can finish without reloading the libraries.
+    limit = 360 if render_high or parity else 180
+    try:
+        result = subprocess.run(args, capture_output=True, timeout=limit)
+    except subprocess.TimeoutExpired:
+        if not parity:
+            raise
+        print(f"KiCad parity check timed out after {limit} s. Retrying once with {limit} s.", flush=True)
+        Path(args[args.index("-o")+1]).unlink(missing_ok=True)
+        result = subprocess.run(args, capture_output=True, timeout=limit)
+    finally:
+        elapsed = monotonic() - started
+        print(f"Elapsed {elapsed:.1f} s", flush=True)
+        times = _tool_times.get()
+        if times is not None:
+            stage = "inkscape" if args[0] == "inkscape" else "_".join(args[1:3])
+            times[stage] += elapsed
     if result.returncode:
         raise RuntimeError((result.stdout + result.stderr).decode(errors="replace")[-1700:])
 
@@ -41,15 +92,21 @@ def export_svg(svg, out, width=1520):
     run("inkscape", str(svg), "--export-filename="+str(out), "--export-width="+str(width))
 
 
-def drawings(b, images):
+def dimension_diagrams(b):
     w, h = b["breakout_pcb_width"], b["breakout_pcb_height"]
     holes = [[round(w/2+x,3), round(h/2-y,3)] for x,y in b["mounting_holes"]]
     for paper, name in [("standalone","dimensions"),("a4","dimensions_a4")]:
         diagram = action(b["id"],w,h,b["thickness_mm"],b["corner_radius_mm"],
-                         b["hole_diameter_mm"],holes,paper)
+                         b.get("hole_diameter_mm"),holes,paper, outline=b.get("breakout_outline"),
+                         scale_note=provisional_label(b))
+        yield paper,name,diagram.replace("AI-generated example. Verify dimensions before drilling.",
+                                        "Provisional geometry. Verify against a sample before drilling.")
+
+
+def drawings(b, images, diagrams=None):
+    for paper,name,diagram in diagrams if diagrams is not None else dimension_diagrams(b):
         svg = images / (name+".svg")
-        svg.write_text(diagram.replace("AI-generated example. Verify dimensions before drilling.",
-                                      "Provisional geometry. Verify against a sample before drilling."),encoding="utf-8")
+        svg.write_text(diagram,encoding="utf-8")
         export_svg(svg, svg.with_suffix(".png"))
         if paper == "a4":
             export_svg(svg, svg.with_suffix(".pdf"))
@@ -78,10 +135,14 @@ def study_gaps(b):
     mixed = interface.get("kind") == "mixed"
     required = ("connectors",) if mixed else (("terminal_id","pitch_mm","pad_inset_mm","J1") if terminal else ("header_id","pitch_mm","row_spacing_mm","J1","J2"))
     missing = [key for key in ("title","breakout_pcb_width","breakout_pcb_height",
-                               "thickness_mm","corner_radius_mm","hole_diameter_mm","components")
+                               "thickness_mm","corner_radius_mm","components")
                if b.get(key) is None or b[key] in ("", [])]
-    if len(b.get("mounting_holes") or []) not in ((0,2,4) if mixed and interface.get("mounting_note") else (2,4)):
-        missing.append("mounting_holes (2 or 4)")
+    holes = b.get("mounting_holes")
+    if not (mixed and holes == [] and str(interface.get("mounting_note") or "").strip()):
+        if len(holes or []) not in (range(1, MAX_MOUNTING_HOLES+1) if mixed else (2, 4)):
+            missing.append(f"mounting_holes (1 to {MAX_MOUNTING_HOLES} for mixed studies)")
+        if b.get("hole_diameter_mm") in (None, "", []):
+            missing.append("hole_diameter_mm")
     if not (mixed or terminal or interface.get("header_id") or interface.get("J2")):
         missing.append("interface (dual headers or screw_terminal)")
     else:
@@ -97,7 +158,7 @@ def normalized(b, dst, source):
     interface_study = not study_gaps(b)
     if interface_study:
         print("Building connector model and local libraries", flush=True)
-        breakout_interface.build(b, oomp, ROOT.parent/"oomp_electronic_version_5/parts", BASE/"share/kicad")
+        breakout_interface.build(b, oomp, parts_path(ROOT), BASE/"share/kicad")
         licence = ROOT/"references/easyduino/oomp_normalized/oomp/libraries/LICENSE.md"
         shutil.copyfile(licence,oomp/"libraries/LICENSE.md")
     else:
@@ -129,6 +190,9 @@ def normalized(b, dst, source):
         return
     images = dst/"presentation/images"
     images.mkdir(parents=True)
+    # Reject invalid dimension layouts before spending minutes rendering the PCB.
+    diagrams = list(dimension_diagrams(b))
+    breakout_pinout.svg(b)
     pcb = oomp/"working.kicad_pcb"
     sch = oomp/"working.kicad_sch"
     iso = "325,0,60" if terminal else "330,0,345"
@@ -148,7 +212,7 @@ def normalized(b, dst, source):
     run(CLI,"sch","erc","-o",oomp/"working.kicad.erc",sch)
     run(CLI,"pcb","drc","--schematic-parity","-o",oomp/"working.kicad.drc",pcb)
     (oomp/"working.kicad_prl").unlink(missing_ok=True)
-    drawings(b, images)
+    drawings(b, images, diagrams)
     presentation_files(b, dst)
 
 
@@ -176,6 +240,18 @@ def presentation_files(b, dst):
 
 def package_notes(b, dst):
     from readme_gallery import gallery
+    groups = b["interface"].get("connectors", [])
+    if groups and all(g.get("location_only") for g in groups):
+        origin = ("All contacts are drawing locations with independent schematic labels. "
+                  "The markers do not specify copper, drilling or fitted connector hardware.")
+    else:
+        origin = ("For catalogue connectors the symbol and footprint come from OOMP Electronics "
+                  "and referenced 3D models come from the KiCad library.")
+    evidence = b.get("geometry_evidence", "")
+    if isinstance(evidence, dict):
+        evidence = "\n\n".join(str(value) for value in evidence.values())
+    if provisional_label(b):
+        evidence = "**" + provisional_label(b) + ". Verify on a sample before use.**\n\n" + evidence
     (dst/"README.md").write_text(f"""# {b['title']}
 
 {b.get('variant','')}
@@ -188,11 +264,11 @@ AI-generated reference. Check the physical board before using the dimensions or 
 
 {b.get('identity_evidence','')}
 
-{b.get('geometry_evidence','')}
+{evidence}
 
 The [source manifest](original/source_manifest.yaml) identifies user files or a generated snapshot. Native files pass through to original_converted. The separate [OOMP project](oomp/working.kicad_pro) models the external connectors. {b["interface"].get("model_note", "")} Do not fabricate from this reference. See [ERC](oomp/working.kicad.erc) and [DRC](oomp/working.kicad.drc).
 
-Connector footprint and symbol from the OOMP electronic catalogue. Local footprint silkscreen trimmed for edge clearance. The connector model is from the KiCad 3D library. {("Housing colour adapted for this study." if b["interface"].get("body_rgb") else "")} [Library licence](oomp/libraries/LICENSE.md).
+{origin} {("Housing colour adapted for this study." if b["interface"].get("body_rgb") else "")} [Library licence](oomp/libraries/LICENSE.md).
 
 [Definition and research sources](../../../config/part_details/{b['id']}/working.yaml)
 """,encoding="utf-8")
@@ -266,8 +342,7 @@ def verify(part, values, config):
             # Report those gaps, keeping all other DRC and ERC errors fatal.
             if ext == "drc" and "[unconnected_items]" in report:
                 print("Open pads reported by KiCad. Check every repeated label against the connector-only scope.")
-                report = re.sub(r"(?m)^\[unconnected_items\]:[^\n]*\n(?:[ \t]+[^\n]*\n)*", "", report)
-            if re.search(r";\s*error\b|\bErrors [1-9]", report, re.I):
+            if has_errors(ext, report):
                 raise ValueError(f"Review {ext.upper()} errors before using the study")
     for path in expected:
         if not path.is_file() or not path.stat().st_size:
@@ -280,7 +355,64 @@ def verify(part, values, config):
     print("Overview:",folder/"README.md")
 
 
-def main(part, plan=False, check=False):
+def mounting_content(svg):
+    """Ignore only the coordinates of plain, unrotated H identifiers."""
+    from xml.etree import ElementTree as ET
+    root = ET.fromstring(svg)
+    for node in root.findall(".//{*}text"):
+        if not len(node) and re.fullmatch(r"H[1-6]",node.text or ""):
+            x,y = node.get("x"),node.get("y")
+            if x and y and node.get("transform")==f"rotate(0 {x} {y})":
+                for key in ("x","y","transform"):
+                    del node.attrib[key]
+    return ET.tostring(root)
+
+
+def reprint_moved_labels(board, images):
+    changes=[]
+    for paper,name,diagram in dimension_diagrams(board):
+        previous = (images/(name+".svg")).read_text(encoding="utf-8")
+        if previous == diagram:
+            continue
+        if mounting_content(previous) != mounting_content(diagram):
+            raise ValueError("Mounting drawing content changed. Run a full single-board build.")
+        changes.append((paper,name,diagram))
+    if changes:
+        print("Reprinting mounting labels. Geometry and dimension text unchanged.",flush=True)
+        drawings(board, images, changes)
+
+
+def refresh_presentation(part, values, config):
+    """Reprint a verified study after a guide or survey layout change only."""
+    if study_gaps(values):
+        raise ValueError("A presentation refresh requires a complete interface study")
+    folder = ROOT/"parts"/part
+    norm = folder/"oomp_normalized"
+    manifest = (norm/"generated.json").read_bytes()
+    definition = config.read_bytes()
+    verify(part, values, config)
+    board = yaml.safe_load((folder/"working.yaml").read_bytes())
+    with TemporaryDirectory(prefix="breakout-print-") as tmp:
+        stage = Path(tmp)
+        for name, digest in json.loads(manifest)["files"].items():
+            src = (norm/name).resolve()
+            target = (stage/name).resolve()
+            if (norm.resolve() not in src.parents or stage.resolve() not in target.parents
+                    or sha256(src.read_bytes()).hexdigest() != digest):
+                raise ValueError(f"Unexpected or changed file: {name}")
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(src, target)
+        reprint_moved_labels(board, stage/"presentation/images")
+        presentation_files(board, stage)
+        if definition != config.read_bytes() or manifest != (norm/"generated.json").read_bytes():
+            raise ValueError("Source or package changed during the refresh")
+        publish(stage, norm)
+    from action_generate_readmes import generate
+    generate(ROOT, only=part)
+    verify(part, values, config)
+
+
+def main(part, plan=False, check=False, presentation=False):
     os.chdir(ROOT)
     source = ROOT / SOURCE / part
     if not re.fullmatch(r"electronic_breakout_[a-z0-9_]+",part) or source.resolve().parent != ROOT/SOURCE:
@@ -295,16 +427,29 @@ def main(part, plan=False, check=False):
         if values.get("listing_selection"):
             selection = values["listing_selection"]
             print("Select Size =", selection["size"], "and Current Range =", selection["current_range"])
-        print("If unavailable or wrong, stop and ask for help. Never look elsewhere.")
+        print("If unavailable or wrong, log the block and continue in the Terra queue. For single intake, stop and ask for help. For verified variants, check kicad_agents/SUPPLEMENTARY.md for missing evidence.")
         gaps = study_gaps(values)
         if gaps:
             print("Worksheet only. Missing:", ", ".join(gaps))
         else:
-            breakout_pinout.inventory(values)
-            print("Interface inputs present. Verify evidence and library IDs.")
+            candidate = dict(values, id=part)
+            if candidate["interface"].get("kind") == "mixed":
+                from breakout_mixed import check_land_inventory, connector_groups
+                check_land_inventory(candidate, connector_groups(candidate["interface"]))
+            if "provisional" in candidate.get("photo_metrology", {}):
+                from kicad_agents.photo_measure import check_board, view_coverage
+                reports = check_board(candidate)
+                print(provisional_label(candidate))
+                for line in view_coverage(candidate, reports):
+                    print("COVERAGE:", line)
+            list(dimension_diagrams(candidate))
+            breakout_pinout.svg(candidate)
+            print("Interface inputs present. Dimension and pin layouts generated in memory. Verify evidence and library IDs.")
         return
     if check:
         return verify(part, values, config)
+    if presentation:
+        return refresh_presentation(part, values, config)
     sys.path[1:1] = [str(ROOT.parent/s) for s in ("oomlout_oomp_version_5","oomlout_roboclick")]
     import working_oomp_populate, working_oomp
     print("Populating", part, flush=True)
@@ -331,5 +476,11 @@ if __name__=="__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--plan", action="store_true", help="Print the exact supplier URL and missing inputs without writing")
     mode.add_argument("--check", action="store_true", help="Verify a published package without rebuilding")
-    main(**vars(parser.parse_args()))
+    mode.add_argument("--presentation", action="store_true", help="Refresh guide and survey layout on an unchanged, verified study")
+    options = parser.parse_args()
+    if options.plan or options.check:
+        main(**vars(options))
+    else:
+        with build_timing(options.part, "presentation" if options.presentation else "build"):
+            main(**vars(options))
 

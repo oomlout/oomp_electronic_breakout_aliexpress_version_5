@@ -1,0 +1,607 @@
+bip_39_2_word_array:
+- fortune
+- valley
+bip_39_2_word_no_space: fortunevalley
+bip_39_2_word_space: fortune valley
+bip_39_2_word_underscore: fortune_valley
+bip_39_3_word_array:
+- fortune
+- valley
+- shove
+bip_39_3_word_no_space: fortunevalleyshove
+bip_39_3_word_space: fortune valley shove
+bip_39_3_word_underscore: fortune_valley_shove
+bip_39_4_word_array:
+- fortune
+- valley
+- shove
+- bachelor
+bip_39_4_word_no_space: fortunevalleyshovebachelor
+bip_39_4_word_space: fortune valley shove bachelor
+bip_39_4_word_underscore: fortune_valley_shove_bachelor
+bip_39_full_array:
+- fortune
+- valley
+- shove
+- bachelor
+- ahead
+- drift
+- blood
+- best
+- vapor
+- find
+- input
+- leaf
+bip_39_full_no_space: fortunevalleyshovebacheloraheaddriftbloodbestvaporfindinputleaf
+bip_39_full_space: fortune valley shove bachelor ahead drift blood best vapor find
+    input leaf
+bip_39_full_underscore: fortune_valley_shove_bachelor_ahead_drift_blood_best_vapor_find_input_leaf
+breakout_pcb_height: 12.8
+breakout_pcb_width: 15
+components:
+-   item: Solder lands
+    marking: Two six-position rows; individual labels not securely readable
+    quantity: 12
+    status: unmatched
+-   item: Loose header strip
+    marking: Two rows of six holes; pitch not independently verified
+    quantity: 1
+    status: unmatched
+-   item: Transistors and resistors
+    marking: Four apparent transistor packages and resistors; markings unknown
+    status: unmatched
+coordinate_system: Component side up, row 1 at top and row 2 at bottom; X right, Y
+    down from board upper left, mm.
+corner_radius_mm: 0
+description: Blue four-channel level shifter with two parallel six-position header
+    rows.
+directory: parts/electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+electronics:
+    function: Four-channel bidirectional logic level shifter, function per seller.
+    matching_notes: The header strip is loose. The contact holes have no established
+        copper or drill geometry; each row is represented by six surveyed locations
+        only.
+    placement_assumption: Component face up, two six-position rows at top and bottom.
+        Rear view mirrored once.
+    unknowns: Actual row functions, continuity, supply requirements and claimed regulator
+        and LED.
+geometry_evidence:
+    limits: Rows are exposed holes with loose header strip. Actual copper, drill sizes,
+        electrical mapping, local axes and pair wiring need sample verification. Regulator
+        and LED claims are disputed.
+    photo_estimate: Gallery 2 near-face-on rear board bounds approximately x198..295,
+        y234..312 pixels. Six centres span x207..288 and row centres y239 and 304;
+        15/97 and 12.8/78 mm per pixel give pitch approximately 2.50 mm, row centres
+        y0.8 and y11.5, and first centre x1.1 after reversing rear X. Estimation uncertainty
+        is at least one pixel plus seller/image distortion. Board edges require specimen
+        measurement.
+    seller: Gallery 1 labels selected blue board 15 x 12.8 mm; thickness 1.6 mm and
+        square outline assumed.
+id: electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+identity_evidence: Seller identifies four-channel bidirectional converter and pictures
+    a blue dual-row board.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Solder lands
+        label_edge: top
+        location_basis: Six exposed hole centres visible on rear; copper and drills
+            unknown. Header is supplied loose.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 1.1
+        - 0.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.5
+        ref: J1
+        signals:
+        - J1P1
+        - J1P2
+        - J1P3
+        - J1P4
+        - J1P5
+        - J1P6
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Solder lands
+        label_edge: bottom
+        location_basis: Six exposed hole centres visible on rear; copper and drills
+            unknown. Header is supplied loose.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 1.1
+        - 11.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.5
+        ref: J2
+        signals:
+        - J2P1
+        - J2P2
+        - J2P3
+        - J2P4
+        - J2P5
+        - J2P6
+    kind: mixed
+    mask: Blue
+    model_note: Twelve drawing-only positions; actual copper, drills and loose headers
+        omitted.
+    mounting_note: No separate mounting bores visible.
+    numbering: Each row numbers locations left to right, component-side view.
+    orientation: Component face up, two rows at top and bottom; rear mirrored once.
+    pin_descriptions:
+        J1P1: Physical location only; channel or supply function unverified.
+        J1P2: Physical location only; channel or supply function unverified.
+        J1P3: Physical location only; channel or supply function unverified.
+        J1P4: Physical location only; channel or supply function unverified.
+        J1P5: Physical location only; channel or supply function unverified.
+        J1P6: Physical location only; channel or supply function unverified.
+        J2P1: Physical location only; channel or supply function unverified.
+        J2P2: Physical location only; channel or supply function unverified.
+        J2P3: Physical location only; channel or supply function unverified.
+        J2P4: Physical location only; channel or supply function unverified.
+        J2P5: Physical location only; channel or supply function unverified.
+        J2P6: Physical location only; channel or supply function unverified.
+    pinout_note: All positions are positional aliases; verify actual supply and channel
+        mapping before connecting.
+    placement: Seller dimension and rear image give approximate 2.50 mm contact pitch
+        and 10.7 mm row separation.
+    row_order: J1 and J2 are positional aliases, not verified signal names.
+    survey:
+    -   - Contacts
+        - Two rows of six; positions only
+    -   - Headers
+        - Loose strip omitted
+    -   - Outline
+        - Seller 15 x 12.8 mm; verify
+    -   - Supplies
+        - Regulator claim unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller description claims an onboard 3.3 V LDO, LED and reverse protection,
+        whereas selected image appears to show four MOSFETs and resistors; fitted
+        regulation and required supply connections are unconfirmed.
+    item: '1005012826711321'
+    observations:
+    - Blue PCB has two rows of six holes and a separate strip of header pins.
+    - Seller image labels the PCB 15 by 12.8 mm.
+    selected_variant: 1PCS
+    source: Exact AliExpress listing in visible in-app browser and dimensioned main
+        image.
+    store: Nextronics Store
+md5: 5b9e1f1c0890528585f8aaf16ad5d2bf
+md5_10: 5b9e1f1c08
+md5_10_upper: 5B9E1F1C08
+md5_5: 5b9e1
+md5_5_upper: 5B9E1
+md5_6: 5b9e1f
+md5_6_alpha: 3kowvr
+md5_6_alpha_legacy: 3kowv
+md5_6_alpha_upper: 3KOWVR
+md5_6_upper: 5B9E1F
+mounting_holes: []
+name: Electronic Breakout Interface Logic Level Shifter Bidirectional 4 Channel Blue
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Logic Level Shifter Bidirectional 4 Channel
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Logic Level Shifter Bidirectional 4 Channel
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Logic Level Shifter Bidirectional 4 Channel
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Logic Level Shifter Bidirectional 4 Channel
+    Blue Pcb Aliexpress
+name_space: electronic breakout interface logic level shifter bidirectional 4 channel
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE LOGIC LEVEL SHIFTER BIDIRECTIONAL 4 CHANNEL
+    BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: fortune valley shove bachelor
+            bip_39_4_word_underscore: fortune_valley_shove_bachelor
+            breakout_pcb_height: 12.8
+            breakout_pcb_width: 15
+            components:
+            -   item: Solder lands
+                marking: Two six-position rows; individual labels not securely readable
+                quantity: 12
+                status: unmatched
+            -   item: Loose header strip
+                marking: Two rows of six holes; pitch not independently verified
+                quantity: 1
+                status: unmatched
+            -   item: Transistors and resistors
+                marking: Four apparent transistor packages and resistors; markings
+                    unknown
+                status: unmatched
+            coordinate_system: Component side up, row 1 at top and row 2 at bottom;
+                X right, Y down from board upper left, mm.
+            corner_radius_mm: 0
+            description: Blue four-channel level shifter with two parallel six-position
+                header rows.
+            directory: parts\electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+            electronics:
+                function: Four-channel bidirectional logic level shifter, function
+                    per seller.
+                matching_notes: The header strip is loose. The contact holes have
+                    no established copper or drill geometry; each row is represented
+                    by six surveyed locations only.
+                placement_assumption: Component face up, two six-position rows at
+                    top and bottom. Rear view mirrored once.
+                unknowns: Actual row functions, continuity, supply requirements and
+                    claimed regulator and LED.
+            geometry_evidence:
+                limits: Rows are exposed holes with loose header strip. Actual copper,
+                    drill sizes, electrical mapping, local axes and pair wiring need
+                    sample verification. Regulator and LED claims are disputed.
+                photo_estimate: Gallery 2 near-face-on rear board bounds approximately
+                    x198..295, y234..312 pixels. Six centres span x207..288 and row
+                    centres y239 and 304; 15/97 and 12.8/78 mm per pixel give pitch
+                    approximately 2.50 mm, row centres y0.8 and y11.5, and first centre
+                    x1.1 after reversing rear X. Estimation uncertainty is at least
+                    one pixel plus seller/image distortion. Board edges require specimen
+                    measurement.
+                seller: Gallery 1 labels selected blue board 15 x 12.8 mm; thickness
+                    1.6 mm and square outline assumed.
+            identity_evidence: Seller identifies four-channel bidirectional converter
+                and pictures a blue dual-row board.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Solder lands
+                    label_edge: top
+                    location_basis: Six exposed hole centres visible on rear; copper
+                        and drills unknown. Header is supplied loose.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 1.1
+                    - 0.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.5
+                    ref: J1
+                    signals:
+                    - J1P1
+                    - J1P2
+                    - J1P3
+                    - J1P4
+                    - J1P5
+                    - J1P6
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Solder lands
+                    label_edge: bottom
+                    location_basis: Six exposed hole centres visible on rear; copper
+                        and drills unknown. Header is supplied loose.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 1.1
+                    - 11.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.5
+                    ref: J2
+                    signals:
+                    - J2P1
+                    - J2P2
+                    - J2P3
+                    - J2P4
+                    - J2P5
+                    - J2P6
+                kind: mixed
+                mask: Blue
+                model_note: Twelve drawing-only positions; actual copper, drills and
+                    loose headers omitted.
+                mounting_note: No separate mounting bores visible.
+                numbering: Each row numbers locations left to right, component-side
+                    view.
+                orientation: Component face up, two rows at top and bottom; rear mirrored
+                    once.
+                pin_descriptions:
+                    J1P1: Physical location only; channel or supply function unverified.
+                    J1P2: Physical location only; channel or supply function unverified.
+                    J1P3: Physical location only; channel or supply function unverified.
+                    J1P4: Physical location only; channel or supply function unverified.
+                    J1P5: Physical location only; channel or supply function unverified.
+                    J1P6: Physical location only; channel or supply function unverified.
+                    J2P1: Physical location only; channel or supply function unverified.
+                    J2P2: Physical location only; channel or supply function unverified.
+                    J2P3: Physical location only; channel or supply function unverified.
+                    J2P4: Physical location only; channel or supply function unverified.
+                    J2P5: Physical location only; channel or supply function unverified.
+                    J2P6: Physical location only; channel or supply function unverified.
+                pinout_note: All positions are positional aliases; verify actual supply
+                    and channel mapping before connecting.
+                placement: Seller dimension and rear image give approximate 2.50 mm
+                    contact pitch and 10.7 mm row separation.
+                row_order: J1 and J2 are positional aliases, not verified signal names.
+                survey:
+                -   - Contacts
+                    - Two rows of six; positions only
+                -   - Headers
+                    - Loose strip omitted
+                -   - Outline
+                    - Seller 15 x 12.8 mm; verify
+                -   - Supplies
+                    - Regulator claim unverified
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller description claims an onboard 3.3 V LDO, LED and reverse
+                    protection, whereas selected image appears to show four MOSFETs
+                    and resistors; fitted regulation and required supply connections
+                    are unconfirmed.
+                item: '1005012826711321'
+                observations:
+                - Blue PCB has two rows of six holes and a separate strip of header
+                    pins.
+                - Seller image labels the PCB 15 by 12.8 mm.
+                selected_variant: 1PCS
+                source: Exact AliExpress listing in visible in-app browser and dimensioned
+                    main image.
+                store: Nextronics Store
+            md5: 5b9e1f1c0890528585f8aaf16ad5d2bf
+            md5_6_alpha: 3kowvr
+            md5_6_alpha_legacy: 3kowv
+            md5_6_alpha_upper: 3KOWVR
+            mounting_holes: []
+            name: electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Logic Level Shifter Bidirectional
+                4 Channel Blue Pcb Aliexpress
+            name_space: electronic breakout interface logic level shifter bidirectional
+                4 channel blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE LOGIC LEVEL SHIFTER BIDIRECTIONAL
+                4 CHANNEL BLUE PCB ALIEXPRESS
+            open_questions:
+            - Verify pin pitch, row separation, signal order, component markings and
+                seller dimensions.
+            - Resolve whether the selected board has an onboard regulator or needs
+                both low- and high-voltage supplies.
+            part_number_aliexpress: '1005012826711321'
+            shortlist_rank: 94
+            sources:
+                listing: https://www.aliexpress.com/item/1005012826711321.html
+            study_geometry:
+                basis: Twelve marker circles and 0.04 mm relief are illustrative positions,
+                    not copper or drill dimensions. Transistors and loose headers
+                    omitted.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Gallery 1 states 15 x 12.8 mm on the blue board, shows two six-position
+                    rows and a separate header strip.
+                - Gallery 2 shows both rear rows, each six centres. Labels are left
+                    positional because the low-resolution images and conflicting seller
+                    description do not establish every physical signal.
+                option: 'Color: 1PCS'
+                uncertainty: Verify all row labels, centres, copper and drills, loose
+                    header fit and whether separate supplies are required.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: logic_level_shifter
+            taxonomy_5: bidirectional
+            taxonomy_6: 4_channel
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Four-channel bidirectional logic level shifter
+            url_chat: ''
+            variant: 1PCS 3.3V to 5V four-channel board
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012826711321.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress
+open_questions:
+- Verify pin pitch, row separation, signal order, component markings and seller dimensions.
+- Resolve whether the selected board has an onboard regulator or needs both low- and
+    high-voltage supplies.
+part_number_aliexpress: '1005012826711321'
+shortlist_rank: 94
+sources:
+    listing: https://www.aliexpress.com/item/1005012826711321.html
+study_geometry:
+    basis: Twelve marker circles and 0.04 mm relief are illustrative positions, not
+        copper or drill dimensions. Transistors and loose headers omitted.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Gallery 1 states 15 x 12.8 mm on the blue board, shows two six-position rows
+        and a separate header strip.
+    - Gallery 2 shows both rear rows, each six centres. Labels are left positional
+        because the low-resolution images and conflicting seller description do not
+        establish every physical signal.
+    option: 'Color: 1PCS'
+    uncertainty: Verify all row labels, centres, copper and drills, loose header fit
+        and whether separate supplies are required.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: logic_level_shifter
+taxonomy_4_capital: Logic Level Shifter
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: lo
+taxonomy_4_length_3: log
+taxonomy_4_length_4: logi
+taxonomy_4_length_5: logic
+taxonomy_4_upper: LOGIC_LEVEL_SHIFTER
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LO
+taxonomy_4_upper_length_3: LOG
+taxonomy_4_upper_length_4: LOGI
+taxonomy_4_upper_length_5: LOGIC
+taxonomy_5: bidirectional
+taxonomy_5_capital: Bidirectional
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: bi
+taxonomy_5_length_3: bid
+taxonomy_5_length_4: bidi
+taxonomy_5_length_5: bidir
+taxonomy_5_upper: BIDIRECTIONAL
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BI
+taxonomy_5_upper_length_3: BID
+taxonomy_5_upper_length_4: BIDI
+taxonomy_5_upper_length_5: BIDIR
+taxonomy_6: 4_channel
+taxonomy_6_capital: 4 Channel
+taxonomy_6_first_letter: '4'
+taxonomy_6_first_letter_upper: '4'
+taxonomy_6_length_1: '4'
+taxonomy_6_length_2: '4_'
+taxonomy_6_length_3: 4_c
+taxonomy_6_length_4: 4_ch
+taxonomy_6_length_5: 4_cha
+taxonomy_6_upper: 4_CHANNEL
+taxonomy_6_upper_length_1: '4'
+taxonomy_6_upper_length_2: '4_'
+taxonomy_6_upper_length_3: 4_C
+taxonomy_6_upper_length_4: 4_CH
+taxonomy_6_upper_length_5: 4_CHA
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Four-channel bidirectional logic level shifter
+url_chat: ''
+variant: 1PCS 3.3V to 5V four-channel board
+webpage_aliexpress: https://www.aliexpress.com/item/1005012826711321.html

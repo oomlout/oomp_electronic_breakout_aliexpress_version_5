@@ -1,0 +1,824 @@
+<!-- oomp:readme:start -->
+# MAX9814 automatic gain microphone amplifier · AI notes
+
+Part ID `electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/ff16e2](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress) · BIP39 **yellow require rose turtle** · MD5-6 `FF16E2`
+
+[Exact item](https://www.aliexpress.com/item/1005006468621971.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 25.4 × 14.097 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/sound/microphone_amplifier/agc/max9814/purple_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller separates MAX9814 from MAX4466; selected option shows purple microphone board with MAX9814 marking and gain-related labels.
+
+**Outline** · Reference aspect 1.802. Gallery 3 projected edge lengths roughly 450 by 218 px with greater foreshortening on the short axis. Intersect straight sections at &#91;86,427&#93;, &#91;440,149&#93;, &#91;581,318&#93;, &#91;208,607&#93;. Exclude bevel, shadow and rounded corners. Both gold discs project to &#91;5.41,12.58&#93; and &#91;15.76,1.64&#93; against fiducials &#91;5.461,12.192&#93;, &#91;15.494,1.651&#93;. Projected solder pair at X 20.5 and Y 5.89/8.58 matches nominal X 20.161 and Y 5.685/8.285 within 0.5 mm each. Gallery 2 turns over about the long axis, reversing the row top to bottom. Capsule hides an edge there. No second calibration. Retain reference precision only for registration. Assumed 1.6 mm stock. Material and tolerances unknown.
+
+**Contacts** · Independent row span 10.611 vs 10.16 mm. Residual 0.451 within 0.5 mm limit for two centres at about 16 px/mm and four pixels per reading. Intervals 2.68, 2.63, 2.68, 2.62. X spread 0.046. Last contact projects 0.50 mm lower than nominal. Overall estimated reading uncertainty 1.68 mm. Use documented layout only as a comparison model. Exclude elevated parts and loose strip as scales. Check possible board size difference before mating. The IC centre is above the calibration plane.
+
+**Holes** · Projected &#91;23.77,2.04&#93;, &#91;23.66,12.45&#93; vs nominal &#91;23.368,2.032&#93;, &#91;23.368,12.065&#93;. Use reference drill as an estimated opening only. Edge web about 0.93 mm. Capsule to bore edge about 1.3 mm. Confirm plating, head, washer, nut, acoustic access and PCB edge clearances. Small gold discs are fiducials on reference, excluded from drilling.
+
+Amplifier up, J1 left, GND top. Millimetres right and down from top left. Hole offsets right and up from centre.
+
+### Connector study · 2026-12-27 · MAX9814
+
+- R
+- e
+- a
+- l
+- p
+- o
+- y
+- 
+- M
+- o
+- d
+- u
+- l
+- e
+- 
+- W
+- h
+- o
+- l
+- e
+- s
+- a
+- l
+- e
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- i
+- t
+- e
+- m
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 6
+- 4
+- 6
+- 8
+- 6
+- 2
+- 1
+- 9
+- 7
+- 1
+- .
+- 
+- C
+- h
+- a
+- n
+- g
+- e
+- d
+- 
+- M
+- A
+- X
+- 4
+- 4
+- 6
+- 6
+- 
+- t
+- o
+- 
+- M
+- A
+- X
+- 9
+- 8
+- 1
+- 4
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- .
+- 
+- S
+- e
+- v
+- e
+- n
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- p
+- o
+- s
+- i
+- t
+- i
+- o
+- n
+- s
+- .
+- 
+- F
+- i
+- r
+- s
+- t
+- 
+- c
+- o
+- m
+- p
+- a
+- r
+- e
+- s
+- 
+- t
+- w
+- o
+- 
+- b
+- o
+- a
+- r
+- d
+- s
+- .
+- 
+- 2
+- 
+- a
+- n
+- d
+- 
+- 7
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- m
+- i
+- c
+- r
+- o
+- p
+- h
+- o
+- n
+- e
+- 
+- f
+- a
+- c
+- e
+- 
+- a
+- n
+- d
+- 
+- s
+- e
+- p
+- a
+- r
+- a
+- t
+- e
+- 
+- f
+- i
+- v
+- e
+- -
+- p
+- i
+- n
+- 
+- s
+- t
+- r
+- i
+- p
+- .
+- 
+- 3
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- t
+- h
+- e
+- 
+- a
+- m
+- p
+- l
+- i
+- f
+- i
+- e
+- r
+- 
+- f
+- a
+- c
+- e
+- 
+- m
+- a
+- r
+- k
+- e
+- d
+- 
+- M
+- A
+- X
+- 9
+- 8
+- 1
+- 4
+- ,
+- 
+- A
+- G
+- C
+- 
+- M
+- i
+- c
+- 
+- A
+- m
+- p
+- 
+- a
+- n
+- d
+- 
+- a
+- d
+- a
+- f
+- r
+- u
+- i
+- t
+- !
+- 
+- w
+- i
+- t
+- h
+- 
+- t
+- w
+- o
+- 
+- l
+- a
+- r
+- g
+- e
+- 
+- o
+- p
+- e
+- n
+- i
+- n
+- g
+- s
+- ,
+- 
+- t
+- w
+- o
+- 
+- s
+- m
+- a
+- l
+- l
+- 
+- g
+- o
+- l
+- d
+- 
+- d
+- i
+- s
+- c
+- s
+- ,
+- 
+- f
+- i
+- v
+- e
+- 
+- r
+- o
+- u
+- n
+- d
+- 
+- c
+- o
+- n
+- t
+- a
+- c
+- t
+- s
+- 
+- a
+- n
+- d
+- 
+- t
+- w
+- o
+- 
+- s
+- o
+- l
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- 
+- a
+- t
+- 
+- t
+- h
+- e
+- 
+- m
+- i
+- c
+- r
+- o
+- p
+- h
+- o
+- n
+- e
+- 
+- e
+- n
+- d
+- .
+- 
+- 4
+- 
+- t
+- o
+- 
+- 6
+- 
+- a
+- r
+- e
+- 
+- M
+- A
+- X
+- 4
+- 4
+- 6
+- 6
+- .
+- 
+- R
+- e
+- a
+- d
+- 
+- b
+- o
+- t
+- h
+- 
+- e
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- .
+- 
+- T
+- h
+- e
+- 
+- 2
+- 0
+- .
+- 8
+- 
+- x
+- 
+- 1
+- 3
+- .
+- 8
+- 
+- x
+- 
+- 7
+- .
+- 5
+- 
+- d
+- i
+- m
+- e
+- n
+- s
+- i
+- o
+- n
+- s
+- 
+- i
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 1
+- 
+- b
+- e
+- l
+- o
+- n
+- g
+- 
+- t
+- o
+- 
+- M
+- A
+- X
+- 4
+- 4
+- 6
+- 6
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 2
+- 
+- g
+- i
+- v
+- e
+- s
+- 
+- M
+- A
+- X
+- 9
+- 8
+- 1
+- 4
+- 
+- c
+- h
+- i
+- p
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- i
+- n
+- c
+- l
+- u
+- d
+- i
+- n
+- g
+- 
+- 3
+- 
+- x
+- 
+- 3
+- 
+- m
+- m
+- 
+- T
+- D
+- F
+- N
+- 1
+- 4
+- ,
+- 
+- 2
+- .
+- 7
+- 
+- t
+- o
+- 
+- 5
+- .
+- 5
+- 
+- V
+- 
+- a
+- n
+- d
+- 
+- 4
+- 0
+- /
+- 5
+- 0
+- /
+- 6
+- 0
+- 
+- d
+- B
+- 
+- g
+- a
+- i
+- n
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- c
+- o
+- m
+- b
+- i
+- n
+- e
+- 
+- t
+- h
+- e
+- 
+- v
+- a
+- r
+- i
+- a
+- n
+- t
+- s
+- 
+- a
+- n
+- d
+- 
+- u
+- s
+- e
+- 
+- g
+- e
+- n
+- e
+- r
+- i
+- c
+- 
+- r
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- 
+- w
+- o
+- r
+- d
+- i
+- n
+- g
+- .
+- 
+- T
+- w
+- o
+- -
+- p
+- a
+- g
+- e
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- l
+- a
+- c
+- k
+- s
+- 
+- a
+- 
+- m
+- o
+- d
+- e
+- l
+- .
+- 
+- N
+- o
+- 
+- i
+- n
+- d
+- e
+- p
+- e
+- n
+- d
+- e
+- n
+- t
+- 
+- s
+- e
+- l
+- l
+- e
+- r
+- 
+- b
+- o
+- a
+- r
+- d
+- 
+- d
+- i
+- m
+- e
+- n
+- s
+- i
+- o
+- n
+- s
+- .
+
+The layout matches an Adafruit design. Origin, revision and scale on the supplied copy are unverified. Verify the carrier, pin order, drills, capsule height, actual device, gain straps and supply limits before use.
+
+### Physical checks
+
+- Measure the selected MAX9814 board outline, hole centres and microphone envelope, and verify fitted IC marking and gain and attack-release connections.
+
+From top to bottom on the left. Local pad 1 is GND. Amplifier face up. Five pads left, microphone underneath at right. GND VDD GAIN OUT AR. Estimated from matching reference layout. Loose strip omitted.
+
+Amplifier face up. Microphone underneath. Loose straight strip omitted. OOMP five-pin straight header has a symbol, 1 x 5 machine-solder grid and model. Same 2.54 mm pitch and 1 mm drill as reference. OOMP uses 1.7 mm lands and rectangular pad 1 vs 1.9304 mm round reference lands. Seller shows round pads. Nominal OOMP copper to left edge 0.547 mm but rectangular GND at &#91;1.397,2.159&#93; leaves only 0.422 mm to the arc in DRC vs 0.5 mm rule. Straight side gap 0.37 to 0.41 mm over observed X, less for the corner. Reference round lands would leave just 0.432 mm nominal on the left. Photo cannot resolve actual copper, drill or web at this precision. Reject the rectangular pad and do not transfer a reference drill pattern to the pictured copy. Local J1 corresponds to Eagle J2. Right-angle alternatives conflict with straight strip. Pin length unknown. Fitted device marking, control states, voltage, bias, continuity and exact connector dimensions.
+
+### Seller gallery
+
+- Board has an electret microphone at one end, mounting holes and five header pads.
+- Images show gain and attack-release labelling; pin order and chip marking need close physical confirmation.
+- Selected MAX9814 photograph shows five unsoldered contacts labelled A/R, GAIN, OUT, VDD and GND, and a separate five-pin header.
+- Selected variant images are oblique and have no reliable board dimensions or microphone height; the listing also shows a physically different MAX4466 option.
+
+### Discrepancies
+
+- Platform AI overview implies one board supports both MAX4466 and MAX9814; seller actually offers distinct options.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

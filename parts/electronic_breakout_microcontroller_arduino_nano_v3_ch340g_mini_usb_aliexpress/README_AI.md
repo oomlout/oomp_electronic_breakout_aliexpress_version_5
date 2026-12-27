@@ -13,6 +13,10 @@ Edit the [source definition](../../config/part_details/electronic_breakout_micro
 
 [Populated record](../../parts_source/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
 
+**Catalogue status** · Interface study · 45 × 18 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/microcontroller/arduino/nano_v3/ch340g/mini_usb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_microcontroller_arduino_nano_v3_ch340g_mini_usb_aliexpress)
+
 ## Source and build
 
 [Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)

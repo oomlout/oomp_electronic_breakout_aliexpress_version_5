@@ -1,0 +1,462 @@
+breakout_pcb_height: 43
+breakout_pcb_width: 41
+components:
+- item: Eight-pin header strip
+  marking: Loose in kit
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  quantity: 1
+  status: candidate
+- item: Four-pin header strip
+  marking: Loose in kit
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  quantity: 1
+  status: candidate
+- item: Solder lands
+  marking: Fine-pitch exposed row; functions unverified
+  quantity: 10
+  status: unmatched
+- item: NFC controller
+  marking: PN532 per seller
+  quantity: 1
+  status: unmatched
+- item: Selector switch
+  marking: Two switches
+  quantity: 1
+  status: unmatched
+- item: PCB perimeter antenna
+  marking: Visible loop
+  quantity: 1
+  status: unmatched
+- item: Accessory card, fob and cable
+  marking: Shown separate
+  status: unmatched
+- item: Small devices
+  marking: Passives and additional ICs
+  status: unmatched
+coordinate_system: Component face up, eight-hole row at left and four-hole row at
+  bottom. Bore coordinates from centre, +Y up; pads and solids from upper left, +Y
+  down, mm.
+corner_radius_mm: 0
+description: PN532 NFC and RFID reader board with a PCB perimeter antenna and selectable
+  I2C, SPI or HSU interfaces.
+electronics:
+  function: PN532-labelled NFC module with eight-position host row, four-position
+    auxiliary row and ten fine-pitch exposed positions.
+  matching_notes: 'Local 2.54 mm 8-pin and 4-pin header patterns are candidates, pads-only
+    because strips are supplied loose. Ten fine contacts are drawing locations only:
+    actual copper/drills and function are unknown.'
+  placement_assumption: Component side up, eight-hole row left and four-hole row at
+    bottom. Repeated supply legends and unlabelled fine positions are kept electrically
+    independent.
+  unknowns: Confirm fine row labels, actual pin geometry, mode switch settings, antenna
+    keepout and voltage compatibility.
+geometry_evidence:
+  estimate: 'Enlarged description image: board spans x302..718 and y201..638 px. Separate
+    scales 41/416 and 43/437 mm/px. Upper right bore centre (640,276) gives [33.3,7.4]
+    mm; lower left (378,563) gives [7.5,35.6]. Visible openings roughly 31 px suggest
+    3.1 mm diameter. Eight-contact row x369, y298..481; four-contact row y571, x468..545.
+    Fine row x615, y337..454, approximately 13 px spacing (1.28 mm). Candidate header
+    pitch 2.54 mm.'
+  limits: Physical PCB size, chamfers, bore and pad centres, drill and copper sizes,
+    fine contact construction, antenna keepout and component heights require sample
+    measurements.
+  note: Seller gallery 6 marks a 41 x 43 mm board. Approximate square outline omits
+    visible corner chamfers; 1.6 mm thickness assumed. No hole diameter is specified.
+hole_diameter_mm: 3.1
+identity_evidence: Selected PN532 listing option and gallery show a red ELECHOUSE
+  NFC MODULE V3 PCB with perimeter antenna and two-switch selector.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    pad1_mm:
+    - 6.6
+    - 9.6
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pads_only: true
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - RSTO
+    - IRQ
+    - GND1
+    - VCC1
+    - SS
+    - MOSI
+    - MISO
+    - SCK
+  - angle: 90
+    direction: 1
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    label_edge: bottom
+    pad1_mm:
+    - 16.4
+    - 36.4
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pads_only: true
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - GND2
+    - VCC2
+    - SDA
+    - SCL
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 13.4
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J3
+    ref_side: right
+    signals:
+    - AUX1
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 14.67
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J4
+    ref_side: right
+    signals:
+    - AUX2
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 15.94
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J5
+    ref_side: right
+    signals:
+    - AUX3
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 17.21
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J6
+    ref_side: right
+    signals:
+    - AUX4
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 18.48
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J7
+    ref_side: right
+    signals:
+    - AUX5
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 19.75
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J8
+    ref_side: right
+    signals:
+    - AUX6
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 21.02
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J9
+    ref_side: right
+    signals:
+    - AUX7
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 22.29
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J10
+    ref_side: right
+    signals:
+    - AUX8
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 23.56
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J11
+    ref_side: right
+    signals:
+    - AUX9
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 30.85
+    - 24.83
+    pads:
+    - 1
+    pitch_mm: 1.0
+    ref: J12
+    ref_side: right
+    signals:
+    - AUX10
+    size_mm:
+    - 0.8
+    - 0.8
+  kind: mixed
+  land_location_note: Ten fine-pitch exposed locations are shown without known copper,
+    mask or drilling; each marker is a drawing-only contact and carries no fabrication
+    pad.
+  mask: Red
+  model_note: Loose headers are pads-only. Fine contacts are locations only. IC and
+    selector are clearance boxes; PCB antenna, tracks, corner chamfers, small devices
+    and separate accessories omitted.
+  numbering: Eight-row top to bottom and four-row left to right, local pad 1 at first
+    position; fine contacts assigned individual J references top to bottom.
+  orientation: Component face up, eight-position row left and four-position row bottom.
+  pin_descriptions:
+    AUX1: Fine-row contact 1 top to bottom; function and construction unknown.
+    AUX10: Fine-row contact 10 top to bottom; function and construction unknown.
+    AUX2: Fine-row contact 2 top to bottom; function and construction unknown.
+    AUX3: Fine-row contact 3 top to bottom; function and construction unknown.
+    AUX4: Fine-row contact 4 top to bottom; function and construction unknown.
+    AUX5: Fine-row contact 5 top to bottom; function and construction unknown.
+    AUX6: Fine-row contact 6 top to bottom; function and construction unknown.
+    AUX7: Fine-row contact 7 top to bottom; function and construction unknown.
+    AUX8: Fine-row contact 8 top to bottom; function and construction unknown.
+    AUX9: Fine-row contact 9 top to bottom; function and construction unknown.
+    GND1: Ground legend at eight-position row; continuity untested.
+    GND2: Ground legend at four-position row; continuity untested.
+    IRQ: Interrupt-labelled position; behaviour unverified.
+    MISO: SPI MISO legend; direction unverified.
+    MOSI: SPI MOSI legend; direction unverified.
+    RSTO: Reset-labelled position; behaviour unverified.
+    SCK: SPI clock legend; settings unverified.
+    SCL: SCL-labelled position; mode and logic level unverified.
+    SDA: SDA-labelled position; mode and logic level unverified.
+    SS: SPI select legend; mode settings unverified.
+    VCC1: Supply legend at eight-position row; electrical limits unverified.
+    VCC2: Supply legend at four-position row; electrical limits unverified.
+  pin_names:
+    GND1: GND
+    GND2: GND
+    VCC1: VCC
+    VCC2: VCC
+  pinout_note: Verify every signal, mode setting, repeated supply connection and fine
+    contact on a sample.
+  placement: Photo-estimated positions. Header pitch assumed 2.54 mm; fine contact
+    centres follow approximately 1.27 mm photo spacing.
+  row_order: RSTO IRQ GND VCC SS MOSI MISO SCK; bottom GND VCC SDA SCL; fine AUX1
+    to AUX10.
+  survey:
+  - - Left row
+    - RSTO through SCK, top to bottom
+  - - Bottom row
+    - GND VCC SDA SCL
+  - - Fine row
+    - Ten unassigned locations only
+  - - Antenna
+    - Perimeter loop omitted; verify keepout
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005008333343115'
+  observations:
+  - Gallery shows a red board with perimeter antenna, two diagonally positioned mounting
+    holes and a two-position DIP switch bank.
+  - Seller dimensioned front image labels 41 by 43 mm; verify physically.
+  - Front image shows SPI-labelled pads and a separate GND VCC SDA SCL group; selector
+    table is visible but settings need confirmation.
+  - Seller describes I2C, SPI and HSU interfaces and claims an onboard level shifter;
+    confirm with hardware.
+  selected_variant: PN532
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and expanded seller description.
+  store: Eyewink Store
+mounting_holes:
+- - 12.8
+  - 14.1
+- - -13.0
+  - -14.1
+open_questions:
+- Measure PCB, hole centres, connector pitch, antenna perimeter and keepout.
+- Verify selector positions and pin assignments for each interface, component identity
+  and voltage compatibility.
+- Confirm which loose headers and cable are supplied and their installed heights.
+part_number_aliexpress: '1005008333343115'
+shortlist_rank: 23
+sources:
+  listing: https://www.aliexpress.com/item/1005008333343115.html
+study_geometry:
+  basis: Controller and selector clearance boxes are estimated from photo; antenna
+    traces, small parts and accessories omitted. Fine contacts have 0.04 mm illustrative
+    marker relief only.
+  boxes:
+  - - Controller
+    - charcoal
+    - 20.5
+    - 16.5
+    - 0
+    - 8
+    - 8
+    - 1.6
+  - - Selector
+    - charcoal
+    - 29.5
+    - 32.5
+    - 0
+    - 4
+    - 7
+    - 3
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Gallery 1 and 5 show red board, separate 8-pin and 4-pin strips, cable, card and
+    key fob. Gallery 2 shows the fob; 3 and 4 show board faces; 6 marks 41 x 43 mm.
+  - Expanded front image with eight-hole row left reads RSTO IRQ GND VCC SS MOSI MISO
+    SCK from top to bottom; four-hole row at bottom reads GND VCC SDA SCL left to
+    right. Two diagonal mounting holes are visible.
+  - The front also shows a vertical fine-pitch row of ten exposed positions to the
+    right of the chip. Their identities and physical land construction are not legible
+    in this listing. The two-position selector and printed mode table are visible.
+  - Seller claims level shifting and different interface logic levels; verify on actual
+    board. The perimeter antenna geometry and keepout are not established by the simplified
+    model.
+  option: 'Color: PN532'
+  uncertainty: Measure all locations and contact construction, verify labels, mode
+    settings, exact IC, logic levels, PCB chamfers, antenna clearance and accessory
+    fit.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: rfid
+taxonomy_5: reader
+taxonomy_6: pn532
+taxonomy_7: nfc
+taxonomy_8: v3
+taxonomy_9: red_pcb
+thickness_mm: 1.6
+title: PN532 V3 NFC RFID module, red PCB
+variant: Red NFC MODULE V3 reader PCB from the PN532 kit; card, key fob, cable and
+  loose headers are accessories.
+webpage_aliexpress: https://www.aliexpress.com/item/1005008333343115.html

@@ -1,0 +1,1028 @@
+<!-- oomp:readme:start -->
+# MAX6675 K-type thermocouple amplifier · AI notes
+
+Part ID `electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/539c98](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress) · BIP39 **fatal tooth abstract trophy** · MD5-6 `539C98`
+
+[Exact item](https://www.aliexpress.com/item/1005008743977083.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 15.5 × 32 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/temperature/thermocouple/spi/max6675/terminal_block/blue_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller selected MAX6675 option and images show the terminal-block board.
+
+**Scale** · Primary 6 rear, bare plane excluding pale wall. Start at minus corner and reflect X once. Apply Jin Hua PCB dimensions. Four pixels for edges and joint bases, roughly 0.30 mm per end plus corner uncertainty for a 0.75 mm span test. Conservative calculator allowance 1.18 mm excludes source uncertainty and distortion. No verified tolerances, material or thickness. Assume square corners and 1.6 mm laminate.
+
+**Aspect** · Trace near edge of opening A to L in gallery 6. Projected extents 3.91 by 3.89 mm, radii 1.93 to 2.10 mm around H1. Estimate 4 mm diameter. Outer ring spans about 6.5 mm. No plating assumption. Allow room for fastener head and isolation from nearby circuitry.
+
+**Contacts** · Header intervals about 2.51, 2.63, 2.60 and 2.43 mm. Outer span 10.17 vs 10.16 candidate, Y 30.57 to 30.74. Straighten at 30.65 with rounded 2.54 pitch. Terminal span 7.57 with 0.10 Y drift. Use mean Y 2.08. Confirm spacing, 1.35 mm header edge clearance, pad shape and drill centres. Do not take the raised tail tips as holes.
+
+**Clearance** · Estimate bent lead extension about 6 mm beyond header edge. Assume block height 12.4 above board from comparison 14 overall. Check the larger assembly claim, wire access, tool clearance and overhang.
+
+Terminal above header, plus left. Millimetres right and down from top left. Opening right and up from centre.
+
+### Connector study · 2026-12-27 · MAX6675
+
+- R
+- e
+- a
+- l
+- p
+- o
+- y
+- 
+- M
+- o
+- d
+- u
+- l
+- e
+- 
+- W
+- h
+- o
+- l
+- e
+- s
+- a
+- l
+- e
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 8
+- 7
+- 4
+- 3
+- 9
+- 7
+- 7
+- 0
+- 8
+- 3
+- .
+- 
+- C
+- h
+- a
+- n
+- g
+- e
+- d
+- 
+- C
+- o
+- l
+- o
+- r
+- 
+- f
+- r
+- o
+- m
+- 
+- C
+- a
+- b
+- l
+- e
+- 
+- t
+- o
+- 
+- M
+- A
+- X
+- 6
+- 6
+- 7
+- 5
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 9
+- 
+- i
+- s
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- b
+- o
+- a
+- r
+- d
+- ,
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- e
+- d
+- 
+- i
+- n
+- 
+- 2
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- a
+- n
+- d
+- 
+- 8
+- 
+- i
+- n
+- c
+- l
+- u
+- d
+- e
+- 
+- a
+- c
+- c
+- e
+- s
+- s
+- o
+- r
+- i
+- e
+- s
+- ,
+- 
+- 7
+- 
+- i
+- s
+- 
+- t
+- h
+- e
+- 
+- p
+- r
+- o
+- b
+- e
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- t
+- o
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- e
+- 
+- t
+- e
+- r
+- m
+- i
+- n
+- a
+- l
+- ,
+- 
+- c
+- e
+- n
+- t
+- r
+- a
+- l
+- 
+- p
+- l
+- a
+- t
+- e
+- d
+- -
+- l
+- o
+- o
+- k
+- i
+- n
+- g
+- 
+- o
+- p
+- e
+- n
+- i
+- n
+- g
+- ,
+- 
+- e
+- i
+- g
+- h
+- t
+- 
+- l
+- e
+- a
+- d
+- s
+- ,
+- 
+- o
+- n
+- e
+- 
+- c
+- h
+- i
+- p
+- 
+- p
+- a
+- s
+- s
+- i
+- v
+- e
+- ,
+- 
+- b
+- e
+- n
+- t
+- 
+- p
+- i
+- n
+- s
+- 
+- a
+- n
+- d
+- 
+- b
+- o
+- t
+- h
+- 
+- p
+- o
+- l
+- a
+- r
+- i
+- t
+- y
+- 
+- m
+- a
+- r
+- k
+- s
+- .
+- 
+- W
+- i
+- t
+- h
+- 
+- t
+- e
+- r
+- m
+- i
+- n
+- a
+- l
+- 
+- u
+- p
+- 
+- a
+- n
+- d
+- 
+- p
+- i
+- n
+- s
+- 
+- d
+- o
+- w
+- n
+- ,
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 9
+- 
+- r
+- e
+- a
+- d
+- s
+- 
+- G
+- N
+- D
+- 
+- V
+- C
+- C
+- 
+- S
+- C
+- K
+- 
+- C
+- S
+- 
+- S
+- O
+- 
+- f
+- r
+- o
+- m
+- 
+- l
+- e
+- f
+- t
+- .
+- 
+- P
+- l
+- u
+- s
+- 
+- a
+- t
+- 
+- l
+- e
+- f
+- t
+- 
+- b
+- y
+- 
+- s
+- c
+- r
+- e
+- w
+- 
+- b
+- l
+- o
+- c
+- k
+- ,
+- 
+- m
+- i
+- n
+- u
+- s
+- 
+- a
+- t
+- 
+- r
+- i
+- g
+- h
+- t
+- .
+- 
+- R
+- e
+- a
+- r
+- 
+- 6
+- 
+- h
+- a
+- s
+- 
+- M
+- A
+- X
+- 6
+- 6
+- 7
+- 5
+- 
+- K
+- 
+- t
+- y
+- p
+- e
+- 
+- t
+- e
+- x
+- t
+- ,
+- 
+- p
+- l
+- u
+- s
+- 
+- o
+- n
+- 
+- G
+- N
+- D
+- 
+- s
+- i
+- d
+- e
+- 
+- a
+- n
+- d
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- p
+- a
+- d
+- 
+- a
+- t
+- 
+- S
+- O
+- .
+- 
+- C
+- a
+- s
+- e
+- 
+- a
+- p
+- p
+- e
+- a
+- r
+- s
+- 
+- t
+- o
+- 
+- r
+- e
+- a
+- d
+- 
+- M
+- A
+- X
+- 6
+- 6
+- 7
+- 5
+- 
+- I
+- S
+- A
+- ,
+- 
+- s
+- u
+- f
+- f
+- i
+- x
+- 
+- u
+- n
+- c
+- e
+- r
+- t
+- a
+- i
+- n
+- .
+- 
+- O
+- n
+- e
+- 
+- e
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- d
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- i
+- m
+- a
+- g
+- e
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- s
+- 
+- t
+- h
+- e
+- 
+- m
+- o
+- d
+- u
+- l
+- e
+- 
+- a
+- n
+- d
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- S
+- P
+- I
+- ,
+- 
+- D
+- C
+- 
+- 5
+- 
+- V
+- ,
+- 
+- 5
+- 0
+- 
+- m
+- A
+- ,
+- 
+- 4
+- 
+- g
+- ,
+- 
+- 0
+- .
+- 2
+- 5
+- 
+- d
+- e
+- g
+- r
+- e
+- e
+- 
+- C
+- 
+- s
+- t
+- e
+- p
+- s
+- ,
+- 
+- a
+- c
+- c
+- u
+- r
+- a
+- c
+- y
+- 
+- +
+- /
+- -
+- 1
+- .
+- 5
+- 
+- d
+- e
+- g
+- r
+- e
+- e
+- s
+- 
+- C
+- 
+- a
+- n
+- d
+- 
+- -
+- 2
+- 0
+- 0
+- 
+- t
+- o
+- 
+- 1
+- 3
+- 0
+- 0
+- 
+- d
+- e
+- g
+- r
+- e
+- e
+- s
+- 
+- C
+- 
+- v
+- e
+- r
+- s
+- u
+- s
+- 
+- t
+- e
+- s
+- t
+- 
+- r
+- a
+- n
+- g
+- e
+- 
+- 0
+- 
+- t
+- o
+- 
+- 1
+- 0
+- 2
+- 3
+- 
+- d
+- e
+- g
+- r
+- e
+- e
+- s
+- 
+- C
+- .
+- 
+- S
+- t
+- o
+- r
+- a
+- g
+- e
+- 
+- c
+- l
+- a
+- i
+- m
+- 
+- -
+- 5
+- 0
+- 
+- t
+- o
+- 
+- 1
+- 5
+- 0
+- 
+- d
+- e
+- g
+- r
+- e
+- e
+- s
+- 
+- C
+- .
+- 
+- N
+- o
+- 
+- u
+- s
+- e
+- 
+- o
+- f
+- 
+- t
+- h
+- e
+- s
+- e
+- 
+- a
+- s
+- 
+- l
+- i
+- m
+- i
+- t
+- s
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- l
+- i
+- s
+- t
+- 
+- V
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- R
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- p
+- l
+- a
+- c
+- e
+- 
+- v
+- a
+- l
+- u
+- e
+- s
+- 
+- w
+- i
+- t
+- h
+- 
+- T
+- e
+- m
+- p
+- e
+- r
+- a
+- t
+- u
+- r
+- e
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- .
+- 
+- G
+- e
+- n
+- e
+- r
+- i
+- c
+- 
+- t
+- w
+- o
+- -
+- p
+- a
+- g
+- e
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- l
+- a
+- c
+- k
+- s
+- 
+- a
+- 
+- m
+- o
+- d
+- e
+- l
+- 
+- n
+- u
+- m
+- b
+- e
+- r
+- .
+
+Check actual PCB size, centre opening, connector spacing, polarity, ground paths and drive levels on a sample. No cable in selected option.
+
+### Physical checks
+
+- Verify PCB and terminal dimensions, polarity, five-pin signal labels and MAX6675 package marking.
+
+Left to right on header then left to right at terminal. Terminal up, plus left, header down. GND VCC SCK CS SO then TC_P TC_N. Rear solder bases projected to front. SO has square pad.
+
+Cable entry toward top, screw access from above. Header projects beyond lower edge. Short and long OOMP five-pin bent header models both have 2.54 mm grid, symbol and STEP. Exact reach and drills unknown. Two-pole OOMP terminals at 3.5 and 5 mm conflict with 7.57 mm estimate. No local 7.5 or 7.62 mm two-pole candidate or exact MAX6675 found. Thermocouple continuity, polarity, logic levels, IC suffix, range, passive value and connector ratings.
+
+### Seller gallery
+
+- Blue PCB has a green two-position screw terminal at one end and five-pin header at the other.
+- Seller separately offers a cable and a complete set.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

@@ -1,0 +1,1191 @@
+<!-- oomp:readme:start -->
+# DHT22 AM2302 temperature and humidity module · AI notes
+
+Part ID `electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/169c9f](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress) · BIP39 **bird top useful project** · MD5-6 `169C9F`
+
+[Exact item](https://www.aliexpress.com/item/1005012659003301.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 13.9 × 28.09 mm · Provisional scale · 2.54 mm pitch assumed
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/environmental/temperature_humidity/dht22_am2302/digital/black_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller title and image identify DHT22 AM2302 sensor on a three-pin black carrier.
+
+**Scale** · Gallery 3 rear, face-on within two pixels. Edges near 99 and 100 px across and 201 px long. Header joints project to 2.47 and 2.61 mm gaps using assumed 2.54 mm pitch. Three empty rings span 5.15 mm, outer sensor leads 7.91 mm. Reading allowance 2.35 by 4.10 mm before pitch error. Stock 1.6 and square corners assumed. Material, router radius and tolerances unknown. Verify 1.16 mm header to edge.
+
+**Check** · Gallery 4 rear 800 square corners &#91;538,384&#93; &#91;472,493&#93; &#91;243,365&#93; &#91;309,258&#93; mapped to this rectangle then mirrored once. Solder bases &#91;275,334&#93; &#91;287,316&#93; &#91;300,296&#93;, H1 &#91;326,337&#93;, open triplet &#91;374,397&#93; &#91;386,377&#93; &#91;398,357&#93;, flanking pair &#91;436,439&#93; &#91;472,378&#93; differ by under 0.2 mm from gallery 3. Allow 3 px for oblique reading. Checks position and revision only, not absolute scale.
+
+**Openings** · H1 inner width 19 px gives 2.65 mm excluding annular metal. No second PCB bore in the detail series. A to D trace square window inside white silk. Straighten opposite sides. Gallery 4 bright opening &#91;485,401&#93; &#91;462,439&#93; &#91;422,417&#93; &#91;446,379&#93; gives about 4.9 by 4.8 mm displaced up to 0.9 mm, possibly parallax to the white body. Verify router corners and roughly 1 mm from left ring centre to cut. Circular silk around the window is not a circular board cut.
+
+**Clearance** · Gallery 3 tab opening near &#91;398,515&#93;, end near &#91;398,537&#93;. Apparent extension about 9.6 mm. Gallery 2 body about 244 px across vs 222 px PCB at double zoom. Approximate width 15 mm. Assume centred case and allow lateral offset. Reserve room for tab above, grille, rear passives and projecting pins. Tab bore is in plastic. Omit it from PCB and do not locate a fastener from the housing estimate.
+
+Sensor tab at top, plus left. Millimetres right and down from bare upper left. Bore right and up from centre.
+
+### Connector study · 2026-12-27 · 1PCS
+
+- N
+- e
+- x
+- t
+- r
+- o
+- n
+- i
+- c
+- s
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 1
+- 2
+- 6
+- 5
+- 9
+- 0
+- 0
+- 3
+- 3
+- 0
+- 1
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- 
+- C
+- o
+- l
+- o
+- r
+- 
+- 1
+- P
+- C
+- S
+- ,
+- 
+- a
+- 
+- q
+- u
+- a
+- n
+- t
+- i
+- t
+- y
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- o
+- r
+- .
+- 
+- T
+- h
+- i
+- s
+- 
+- s
+- t
+- u
+- d
+- y
+- 
+- c
+- o
+- v
+- e
+- r
+- s
+- 
+- t
+- h
+- e
+- 
+- s
+- i
+- n
+- g
+- l
+- e
+- 
+- P
+- C
+- B
+- 
+- b
+- o
+- r
+- e
+- 
+- v
+- e
+- r
+- s
+- i
+- o
+- n
+- 
+- i
+- n
+- 
+- g
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 2
+- 
+- t
+- o
+- 
+- 6
+- 
+- a
+- n
+- d
+- 
+- a
+- l
+- l
+- 
+- s
+- i
+- x
+- 
+- e
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 2
+- 
+- a
+- n
+- d
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 1
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- e
+- 
+- v
+- e
+- n
+- t
+- e
+- d
+- 
+- w
+- h
+- i
+- t
+- e
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- 
+- a
+- n
+- d
+- 
+- s
+- e
+- p
+- a
+- r
+- a
+- t
+- e
+- 
+- j
+- u
+- m
+- p
+- e
+- r
+- 
+- s
+- o
+- c
+- k
+- e
+- t
+- s
+- .
+- 
+- W
+- i
+- t
+- h
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- 
+- u
+- p
+- 
+- t
+- h
+- e
+- 
+- f
+- r
+- o
+- n
+- t
+- 
+- m
+- a
+- r
+- k
+- s
+- 
+- a
+- r
+- e
+- 
+- +
+- 
+- I
+- /
+- O
+- 
+- -
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- r
+- e
+- a
+- r
+- 
+- r
+- e
+- a
+- d
+- s
+- 
+- +
+- 
+- O
+- U
+- T
+- 
+- -
+- 
+- a
+- f
+- t
+- e
+- r
+- 
+- r
+- e
+- f
+- l
+- e
+- c
+- t
+- i
+- o
+- n
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- ,
+- 
+- 4
+- 
+- a
+- n
+- d
+- 
+- 6
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- h
+- e
+- a
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- ,
+- 
+- C
+- 1
+- ,
+- 
+- R
+- 1
+- ,
+- 
+- f
+- o
+- u
+- r
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- ,
+- 
+- a
+- 
+- r
+- o
+- w
+- 
+- o
+- f
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- u
+- n
+- u
+- s
+- e
+- d
+- 
+- r
+- i
+- n
+- g
+- s
+- ,
+- 
+- a
+- 
+- p
+- a
+- i
+- r
+- 
+- f
+- l
+- a
+- n
+- k
+- i
+- n
+- g
+- 
+- a
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- w
+- i
+- n
+- d
+- o
+- w
+- 
+- i
+- n
+- s
+- i
+- d
+- e
+- 
+- a
+- 
+- c
+- i
+- r
+- c
+- u
+- l
+- a
+- r
+- 
+- o
+- u
+- t
+- l
+- i
+- n
+- e
+- 
+- w
+- i
+- t
+- h
+- 
+- p
+- l
+- u
+- s
+- 
+- a
+- t
+- 
+- l
+- e
+- f
+- t
+- ,
+- 
+- e
+- m
+- p
+- t
+- y
+- 
+- R
+- 2
+- 
+- a
+- n
+- d
+- 
+- a
+- 
+- v
+- a
+- c
+- a
+- n
+- t
+- 
+- t
+- h
+- r
+- e
+- e
+- -
+- p
+- a
+- d
+- 
+- c
+- o
+- m
+- p
+- o
+- n
+- e
+- n
+- t
+- 
+- s
+- i
+- t
+- e
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- b
+- e
+- n
+- t
+- 
+- p
+- i
+- n
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- c
+- o
+- v
+- e
+- r
+- 
+- h
+- a
+- s
+- 
+- O
+- U
+- T
+- 
+- o
+- n
+- 
+- f
+- r
+- o
+- n
+- t
+- ,
+- 
+- a
+- 
+- r
+- e
+- d
+- 
+- w
+- i
+- r
+- e
+- 
+- a
+- n
+- d
+- 
+- a
+- n
+- 
+- E
+- X
+- T
+- R
+- A
+- 
+- o
+- p
+- e
+- n
+- i
+- n
+- g
+- 
+- b
+- e
+- s
+- i
+- d
+- e
+- 
+- m
+- i
+- n
+- u
+- s
+- .
+- 
+- D
+- o
+- 
+- n
+- o
+- t
+- 
+- c
+- o
+- m
+- b
+- i
+- n
+- e
+- 
+- i
+- t
+- 
+- w
+- i
+- t
+- h
+- 
+- t
+- h
+- e
+- 
+- d
+- e
+- t
+- a
+- i
+- l
+- e
+- d
+- 
+- p
+- h
+- o
+- t
+- o
+- s
+- .
+- 
+- N
+- o
+- 
+- r
+- e
+- v
+- i
+- s
+- i
+- o
+- n
+- 
+- c
+- h
+- o
+- i
+- c
+- e
+- 
+- o
+- f
+- f
+- e
+- r
+- e
+- d
+- .
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 3
+- 
+- c
+- o
+- n
+- f
+- i
+- r
+- m
+- s
+- 
+- n
+- o
+- 
+- e
+- x
+- t
+- r
+- a
+- 
+- c
+- o
+- r
+- n
+- e
+- r
+- 
+- o
+- p
+- e
+- n
+- i
+- n
+- g
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- t
+- o
+- 
+- 6
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- 
+- i
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- 
+- 2
+- 
+- a
+- n
+- d
+- 
+- 4
+- 
+- t
+- o
+- 
+- 6
+- .
+- 
+- N
+- o
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- s
+- e
+- e
+- n
+- .
+- 
+- S
+- e
+- l
+- l
+- e
+- r
+- 
+- g
+- i
+- v
+- e
+- s
+- 
+- 3
+- 8
+- 
+- b
+- y
+- 
+- 1
+- 5
+- 
+- b
+- y
+- 
+- 1
+- 0
+- 
+- m
+- m
+- ,
+- 
+- 3
+- .
+- 3
+- 
+- t
+- o
+- 
+- 5
+- 
+- V
+- ,
+- 
+- 0
+- 
+- t
+- o
+- 
+- 1
+- 0
+- 0
+- 
+- p
+- e
+- r
+- c
+- e
+- n
+- t
+- 
+- R
+- H
+- 
+- w
+- i
+- t
+- h
+- i
+- n
+- 
+- 2
+- 
+- p
+- e
+- r
+- c
+- e
+- n
+- t
+- 
+- R
+- H
+- 
+- a
+- n
+- d
+- 
+- -
+- 4
+- 0
+- 
+- t
+- o
+- 
+- 8
+- 0
+- 
+- C
+- 
+- w
+- i
+- t
+- h
+- i
+- n
+- 
+- 0
+- .
+- 5
+- 
+- C
+- .
+- 
+- R
+- e
+- s
+- p
+- o
+- n
+- s
+- e
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- u
+- n
+- d
+- e
+- r
+- 
+- 5
+- 
+- a
+- n
+- d
+- 
+- 2
+- 0
+- 
+- s
+- e
+- c
+- o
+- n
+- d
+- s
+- 
+- r
+- e
+- s
+- p
+- e
+- c
+- t
+- i
+- v
+- e
+- l
+- y
+- .
+- 
+- H
+- a
+- l
+- l
+- 
+- S
+- e
+- n
+- s
+- o
+- r
+- 
+- a
+- n
+- d
+- 
+- M
+- e
+- t
+- a
+- l
+- 
+- e
+- n
+- t
+- r
+- i
+- e
+- s
+- 
+- d
+- o
+- 
+- n
+- o
+- t
+- 
+- i
+- d
+- e
+- n
+- t
+- i
+- f
+- y
+- 
+- t
+- h
+- i
+- s
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- 
+- o
+- r
+- 
+- t
+- h
+- e
+- 
+- l
+- a
+- m
+- i
+- n
+- a
+- t
+- e
+- .
+
+Check received revision before use. Cover differs. Verify pitch, opening, window, tab, supply order and unused contacts on sample. Seller figures are claims only. Cable colours do not establish mapping.
+
+### Physical checks
+
+- Verify PCB and sensor dimensions, mounting hole, cable connector and three signal labels.
+- Separate bare PCB dimensions from overall 38 x 15 x 10 mm and establish physical header order.
+
+Header then empty triplet then window pair, each left to right. Sensor up, plus left. One-bore detail version. POS DATA NEG then A1 to A3 and B1 B2. Rear solder joints and open rings reflected to front.
+
+Vents up, bent pins below. Cable shown separately. Keep housing and tab unobstructed. Short and long OOMP three-way right-angle headers have matching candidate grid, symbols and STEP. Bend and drills unknown. No local DHT22 match. The two spare groups look like alternate component sites. Record as locations only. R2 and unpopulated three-land pattern are component pads, no evidence of user jumpers. Sensor revision, R1 value, C1 value, spare nets, polarity and cable wiring.
+
+### Seller gallery
+
+- White vented sensor on a black PCB with three exposed header pins and a supplied three-wire cable.
+- A mounting hole is visible near the header end.
+- Seller description states overall size 38 x 15 x 10 mm and 3.3–5 V; whether length includes projecting sensor tab is unclear.
+- Seller names VCC, GND and Data but does not map them to the physical three-pin header.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

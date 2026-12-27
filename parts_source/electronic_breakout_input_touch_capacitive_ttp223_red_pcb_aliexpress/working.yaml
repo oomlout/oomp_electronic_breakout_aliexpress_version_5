@@ -1,0 +1,337 @@
+breakout_pcb_height: 14
+breakout_pcb_width: 11
+components:
+- item: Three-hole connection row
+  marking: GND I/O VCC
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  quantity: 1
+  status: candidate
+- item: Solder lands
+  marking: Three connection holes, A and B bridges and two unlabelled edge areas
+  quantity: 9
+  status: unmatched
+- item: Touch controller
+  marking: '223'
+  quantity: 1
+  status: unmatched
+- item: Indicator and chip passives
+  marking: resistor marked 121 and other values unverified
+  status: unmatched
+- item: Capacitive touch electrode
+  marking: TOUCH on reverse
+  quantity: 1
+  status: unmatched
+coordinate_system: Component face up, three-hole row at bottom, GND at left; positions
+  from upper left, X right and Y down in mm.
+corner_radius_mm: 0
+description: Single-channel capacitive touch key module with three connection pads
+  and mode selection pads.
+electronics:
+  function: Single capacitive touch button; listing claims TTP223.
+  matching_notes: Local 1x03 header is a pitch candidate only; no fitted header appears,
+    and its drill and copper are unverified. Three header locations and six other
+    solder areas are schematic and drawing-only contacts.
+  placement_assumption: Component face up, external three-hole row along bottom, GND
+    at left.
+  unknowns: Verify device marking, board perimeter, pad construction, contact functions,
+    supply and mode settings.
+geometry_evidence:
+  contact_review: The candidate header has 1.7 mm copper and 1 mm drills; its assumed
+    footprint at estimated 1.15 mm inset failed three 0.30 mm edge clearances against
+    a 0.50 mm rule. The photo shows connection holes but does not establish copper
+    or drill sizes. Preserve their centres as illustrative locations, not copper or
+    drill geometry.
+  estimate: 'Gallery 5 near-normal image rotated clockwise: apparent board x=128..470
+    and y=180..379 pixels, header centres x=442 and y=325,280,235. Separate scaling
+    by 14/342 and 11/199 gives header centres approximately [2.99,12.85], [5.47,12.85],
+    [7.96,12.85]. Model 2.54 mm candidate pitch centred on 5.5 mm. Two unlabelled
+    edge solder areas are estimated at [1.3,2.1] and [1.3,4.1]. A/B bridge positions
+    estimated from the same image. These estimates are not measurements.'
+  limits: Square corners, contact extents and component heights are assumed. The photos
+    do not establish copper dimensions, drill sizes, internal traces or edge clearances.
+  note: Gallery 3 claims 11 mm across three-hole edge, 14 mm perpendicular and 1 mm
+    thick. Verify whether outline includes panel breakaway.
+identity_evidence: Seller gallery shows red HW-763 boards with a circular TOUCH electrode,
+  three connection holes and A/B pads; listing identifies TTP223.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 2.96
+    - 12.85
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J1
+    signals:
+    - GND
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 5.5
+    - 12.85
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J2
+    signals:
+    - IO
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 8.04
+    - 12.85
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J3
+    signals:
+    - VCC
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.3
+    - 2.1
+    pads:
+    - 1
+    pitch_mm: 1
+    ref: J4
+    signals:
+    - EDGE_A
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.3
+    - 4.1
+    pads:
+    - 1
+    pitch_mm: 1
+    ref: J5
+    ref_side: left
+    signals:
+    - EDGE_B
+    size_mm:
+    - 0.8
+    - 0.8
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 3.92
+    - 8.06
+    pads:
+    - 1
+    pitch_mm: 0.8
+    ref: J6
+    signals:
+    - A1
+    size_mm:
+    - 0.6
+    - 0.6
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 4.86
+    - 8.06
+    pads:
+    - 1
+    pitch_mm: 0.8
+    ref: J7
+    signals:
+    - A2
+    size_mm:
+    - 0.6
+    - 0.6
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 6.3
+    - 8.06
+    pads:
+    - 1
+    pitch_mm: 0.8
+    ref: J8
+    signals:
+    - B1
+    size_mm:
+    - 0.6
+    - 0.6
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 7.24
+    - 8.06
+    pads:
+    - 1
+    pitch_mm: 0.8
+    ref: J9
+    signals:
+    - B2
+    size_mm:
+    - 0.6
+    - 0.6
+  kind: mixed
+  land_location_note: Nine exposed positions are drawing-only; actual copper, drill
+    and electrical continuity unknown. Photo shows holes in the three-row positions,
+    but their dimensions are unconfirmed.
+  mask: Red
+  model_note: Simplified controller envelope and nine contact markers; electrode,
+    traces and small parts omitted. No copper or drills are modelled. Confirm geometry
+    before fabrication.
+  mounting_note: No separate mounting bores established; visible three-hole row is
+    an interface.
+  numbering: GND I/O VCC left to right; individual configuration and unlabelled locations
+    follow independently.
+  orientation: Component face towards viewer, header row below, GND at left.
+  pin_descriptions:
+    A1: First contact at A configuration bridge; wiring unknown.
+    A2: Second contact at A configuration bridge; wiring unknown.
+    B1: First contact at B configuration bridge; wiring unknown.
+    B2: Second contact at B configuration bridge; wiring unknown.
+    EDGE_A: Unlabelled exposed solder area; function unknown.
+    EDGE_B: Second unlabelled exposed solder area; function unknown.
+    GND: Ground connection; square pad.
+    IO: Touch output connection per printed I/O legend.
+    VCC: Positive supply connection.
+  pin_names:
+    IO: I/O
+  pinout_note: Three-hole row reads GND I/O VCC. A/B contacts and two unlabelled edge
+    areas are independent; check continuity and construction.
+  placement: Header pitch candidate 2.54 mm, centred on outline; other contact centres
+    scaled from photograph.
+  row_order: GND I/O VCC, then individual observed solder areas.
+  survey:
+  - - Row
+    - GND I/O VCC with component face up
+  - - Mode
+    - A and B contact pairs need continuity check
+  - - Outline
+    - Seller claims 11 by 14 mm; verify
+  - - Model
+    - Nine contact locations only; no copper or drills
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005006246380749'
+  observations:
+  - The selected pack image shows a panel of red boards; the gallery shows an individual
+    HW-763 board with circular TOUCH area, A/B pads and three connection holes.
+  - Gallery dimension illustration labels 11 x 14 x 1 mm for an individual board.
+  - The product title identifies TTP223 single-channel capacitive touch; generic specification
+    fields include unrelated diode parameters.
+  selected_variant: 'Color: 10pcs'
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and seller description.
+  store: YouKeyi Store
+mounting_holes: []
+open_questions:
+- Confirm physical board and electrode dimensions, header pin order and A/B mode-pad
+  configuration.
+- Verify the default output mode and operating voltage on the supplied revision.
+part_number_aliexpress: '1005006246380749'
+shortlist_rank: 8
+sources:
+  listing: https://www.aliexpress.com/item/1005006246380749.html
+study_geometry:
+  basis: Controller clearance envelope estimated from gallery; nine marker reliefs
+    are illustrative only. Electrode, traces and small components omitted.
+  boxes:
+  - - Controller
+    - charcoal
+    - 5.5
+    - 4.5
+    - 0
+    - 3.5
+    - 3
+    - 1.2
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Gallery 1 shows red component and TOUCH faces in a panel, 2 an individual module,
+    3 dimensions 11 by 14 by 1 mm, 4 oblique component face, and 5 straight component
+    face.
+  - Gallery 5 shows HW-763, a device marked 223, A and B mode bridges, and three holes
+    labelled GND I/O VCC with square GND pad. Two unlabelled exposed solder areas
+    appear near another edge.
+  option: 'Color: 10pcs'
+  uncertainty: Confirm the panel breakaway boundary, actual header pitch and drilling,
+    A/B bridge wiring, identity and purpose of the two unlabelled solder areas, electrode
+    geometry and safe electrical limits. Reverse traces and small parts are omitted
+    from the model.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: input
+taxonomy_4: touch
+taxonomy_5: capacitive
+taxonomy_6: ttp223
+taxonomy_7: red_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1
+title: TTP223 capacitive touch button module
+variant: One red HW-763 module from the selected 10pcs pack
+webpage_aliexpress: https://www.aliexpress.com/item/1005006246380749.html

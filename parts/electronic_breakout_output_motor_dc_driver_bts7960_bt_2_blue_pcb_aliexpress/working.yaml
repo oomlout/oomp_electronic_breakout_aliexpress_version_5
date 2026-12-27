@@ -1,0 +1,794 @@
+bip_39_2_word_array:
+- allow
+- slim
+bip_39_2_word_no_space: allowslim
+bip_39_2_word_space: allow slim
+bip_39_2_word_underscore: allow_slim
+bip_39_3_word_array:
+- allow
+- slim
+- welcome
+bip_39_3_word_no_space: allowslimwelcome
+bip_39_3_word_space: allow slim welcome
+bip_39_3_word_underscore: allow_slim_welcome
+bip_39_4_word_array:
+- allow
+- slim
+- welcome
+- endorse
+bip_39_4_word_no_space: allowslimwelcomeendorse
+bip_39_4_word_space: allow slim welcome endorse
+bip_39_4_word_underscore: allow_slim_welcome_endorse
+bip_39_full_array:
+- allow
+- slim
+- welcome
+- endorse
+- tomorrow
+- pear
+- smoke
+- tortoise
+- expand
+- genre
+- water
+- reform
+bip_39_full_no_space: allowslimwelcomeendorsetomorrowpearsmoketortoiseexpandgenrewaterreform
+bip_39_full_space: allow slim welcome endorse tomorrow pear smoke tortoise expand
+    genre water reform
+bip_39_full_underscore: allow_slim_welcome_endorse_tomorrow_pear_smoke_tortoise_expand_genre_water_reform
+breakout_outline:
+    outer:
+    -   - 2
+        - 0
+    -   - 48
+        - 0
+    -   - 50
+        - 2
+    -   - 50
+        - 48
+    -   - 48
+        - 50
+    -   - 2
+        - 50
+    -   - 0
+        - 48
+    -   - 0
+        - 2
+breakout_pcb_height: 50
+breakout_pcb_width: 50
+components:
+-   item: Four-position power terminal
+    marking: Rear legend M- M+ B+ B-
+    quantity: 1
+    status: unmatched
+-   item: Two-row four-column control housing
+    marking: Offset eight-signal legend; physical assignments unknown
+    quantity: 1
+    status: unmatched
+-   item: Power driver packages
+    marking: BTS7960 claimed by seller; markings unverified
+    quantity: 2
+    status: unmatched
+-   item: Rear heatsink
+    marking: Black finned metal assembly
+    quantity: 1
+    status: unmatched
+-   item: Capacitor, logic and passives
+    marking: Dimensions and markings unverified
+    status: unmatched
+coordinate_system: Component face up, four-screw terminal at top; positions in mm
+    from upper left (+Y down); mounting offsets from board centre (+Y up).
+corner_radius_mm: 0
+description: DC motor H-bridge driver with a four-position power terminal, control
+    header and finned underside heatsink.
+directory: parts/electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+electronics:
+    function: H-bridge motor driver module with four screw terminals and one two-by-four
+        control housing.
+    matching_notes: The power block and one two-by-four housing remain unmatched.
+        Two surveyed rows represent positions in the same housing, not two separate
+        fitted connectors. Four power positions and eight control positions are drawing-only;
+        copper and drills unknown.
+    placement_assumption: Terminal at top, control housing at lower right, component
+        face up. Rear view mirrored once.
+    unknowns: Actual dimensions, connector land patterns, heatsink envelope, individual
+        control mapping and electrical ratings.
+geometry_evidence:
+    limits: Heatsink, board corners, bores, every contact centre, pitches, terminal
+        construction and all electrical ratings must be checked physically; no claim
+        of measured geometry.
+    photo_estimate: 'Recovery uses component and rear views: approximate PCB 50 mm
+        bounding square, clipped corners about 2 mm, mounting centres 4.5/45.5 mm
+        across and 5.6/47.2 mm down, bore diameter about 3 mm. Rear view mirrored
+        once. Control row about x31.1 to 39.0 mm, y45.5 and 48.3 mm; power contacts
+        x23.5 to 38.4 mm, y5.2 mm. Pixel resolution and assembly overhang limit precision;
+        all coordinates and features are illustrative estimates requiring a specimen.'
+    seller: Gallery dimension claim 5 cm by 5 cm; assumed bare PCB bounding box. Thickness
+        1.6 mm assumed.
+hole_diameter_mm: 3.0
+id: electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+identity_evidence: Selected BTS7960 43A option shows blue BT_2 PCB, two power devices,
+    four-screw terminal and black heatsink.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Four-position power terminal
+        label_edge: top
+        location_basis: Four visible contact centres estimated from seller front and
+            mirrored rear image; actual copper and drills unknown.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 23.5
+        - 5.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 4.97
+        ref: J1
+        signals:
+        - BMIN
+        - BPLUS
+        - MPLUS
+        - MMIN
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Two-row four-column control housing
+        label_edge: inline
+        location_basis: Four visible contact centres estimated from seller front and
+            mirrored rear image; actual copper and drills unknown.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 31.1
+        - 45.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.63
+        ref: J2
+        signals:
+        - A1
+        - A2
+        - A3
+        - A4
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Two-row four-column control housing
+        label_edge: bottom
+        location_basis: Four visible contact centres estimated from seller front and
+            mirrored rear image; actual copper and drills unknown.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 31.1
+        - 48.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.63
+        ref: J3
+        signals:
+        - C1
+        - C2
+        - C3
+        - C4
+    kind: mixed
+    mask: Blue
+    model_note: All twelve contacts are drawing-only. Power terminal, control housing,
+        components and heatsink omitted; no thermal envelope.
+    mounting_note: Four photo-estimated corner bores; verify diameters and centres.
+    numbering: Local positional IDs for two control rows; no assumed signal mapping.
+    orientation: Component face up, power terminal at top; control housing at lower
+        right.
+    pin_descriptions:
+        A1: Control housing position A1; signal assignment unverified.
+        A2: Control housing position A2; signal assignment unverified.
+        A3: Control housing position A3; signal assignment unverified.
+        A4: Control housing position A4; signal assignment unverified.
+        BMIN: Battery negative per mirrored rear legend; verify physically.
+        BPLUS: Battery positive per mirrored rear legend; verify physically.
+        C1: Control housing position C1; signal assignment unverified.
+        C2: Control housing position C2; signal assignment unverified.
+        C3: Control housing position C3; signal assignment unverified.
+        C4: Control housing position C4; signal assignment unverified.
+        MMIN: Motor negative per mirrored rear legend; verify physically.
+        MPLUS: Motor positive per mirrored rear legend; verify physically.
+    pin_names:
+        BMIN: B-
+        BPLUS: B+
+        MMIN: M-
+        MPLUS: M+
+    pinout_note: Power legend derived by mirroring rear once. All control assignments,
+        copper, drills and electrical ratings are unverified.
+    placement: All contact centres and pitches estimated from seller views; verify
+        sample.
+    row_order: Power left to right B- B+ M+ M-; control A1 to A4 then C1 to C4.
+    survey:
+    -   - Power
+        - B- B+ M+ M-; verify
+    -   - Control
+        - One 2x4 housing; functions unknown
+    -   - Mounting
+        - Four photo-estimated bores
+    -   - Heatsink
+        - Rear fins omitted; measure clearance
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005006570513212'
+    observations:
+    - Gallery shows blue PCB marked BT_2, four mounting holes, four-screw power terminal,
+        control header and finned heatsink on reverse.
+    - Seller dimensioned image indicates 50 by 50 mm board; heatsink extends beyond
+        the PCB in some directions.
+    - Seller calls it a double BTS7960 module and claims 43 A; component identity
+        and current rating remain unverified.
+    - Seller description section contained promotional images with no additional technical
+        description.
+    selected_variant: BTS7960 43A
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: EGBO Store
+md5: 06b97be524ee434433372c502c23df5a
+md5_10: 06b97be524
+md5_10_upper: 06B97BE524
+md5_5: 06b97
+md5_5_upper: 06B97
+md5_6: 06b97b
+md5_6_alpha: 9g1nss
+md5_6_alpha_legacy: 9g1n
+md5_6_alpha_upper: 9G1NSS
+md5_6_upper: 06B97B
+mounting_holes:
+-   - -20.5
+    - 19.4
+-   - 20.5
+    - 19.4
+-   - -20.5
+    - -22.2
+-   - 20.5
+    - -22.2
+name: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue Pcb Aliexpress
+name_space: electronic breakout output motor dc driver bts7960 bt 2 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER BTS7960 BT 2 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: allow slim welcome endorse
+            bip_39_4_word_underscore: allow_slim_welcome_endorse
+            breakout_outline:
+                outer:
+                -   - 2
+                    - 0
+                -   - 48
+                    - 0
+                -   - 50
+                    - 2
+                -   - 50
+                    - 48
+                -   - 48
+                    - 50
+                -   - 2
+                    - 50
+                -   - 0
+                    - 48
+                -   - 0
+                    - 2
+            breakout_pcb_height: 50
+            breakout_pcb_width: 50
+            components:
+            -   item: Four-position power terminal
+                marking: Rear legend M- M+ B+ B-
+                quantity: 1
+                status: unmatched
+            -   item: Two-row four-column control housing
+                marking: Offset eight-signal legend; physical assignments unknown
+                quantity: 1
+                status: unmatched
+            -   item: Power driver packages
+                marking: BTS7960 claimed by seller; markings unverified
+                quantity: 2
+                status: unmatched
+            -   item: Rear heatsink
+                marking: Black finned metal assembly
+                quantity: 1
+                status: unmatched
+            -   item: Capacitor, logic and passives
+                marking: Dimensions and markings unverified
+                status: unmatched
+            coordinate_system: Component face up, four-screw terminal at top; positions
+                in mm from upper left (+Y down); mounting offsets from board centre
+                (+Y up).
+            corner_radius_mm: 0
+            description: DC motor H-bridge driver with a four-position power terminal,
+                control header and finned underside heatsink.
+            directory: parts\electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+            electronics:
+                function: H-bridge motor driver module with four screw terminals and
+                    one two-by-four control housing.
+                matching_notes: The power block and one two-by-four housing remain
+                    unmatched. Two surveyed rows represent positions in the same housing,
+                    not two separate fitted connectors. Four power positions and eight
+                    control positions are drawing-only; copper and drills unknown.
+                placement_assumption: Terminal at top, control housing at lower right,
+                    component face up. Rear view mirrored once.
+                unknowns: Actual dimensions, connector land patterns, heatsink envelope,
+                    individual control mapping and electrical ratings.
+            geometry_evidence:
+                limits: Heatsink, board corners, bores, every contact centre, pitches,
+                    terminal construction and all electrical ratings must be checked
+                    physically; no claim of measured geometry.
+                photo_estimate: 'Recovery uses component and rear views: approximate
+                    PCB 50 mm bounding square, clipped corners about 2 mm, mounting
+                    centres 4.5/45.5 mm across and 5.6/47.2 mm down, bore diameter
+                    about 3 mm. Rear view mirrored once. Control row about x31.1 to
+                    39.0 mm, y45.5 and 48.3 mm; power contacts x23.5 to 38.4 mm, y5.2
+                    mm. Pixel resolution and assembly overhang limit precision; all
+                    coordinates and features are illustrative estimates requiring
+                    a specimen.'
+                seller: Gallery dimension claim 5 cm by 5 cm; assumed bare PCB bounding
+                    box. Thickness 1.6 mm assumed.
+            hole_diameter_mm: 3.0
+            identity_evidence: Selected BTS7960 43A option shows blue BT_2 PCB, two
+                power devices, four-screw terminal and black heatsink.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Four-position power terminal
+                    label_edge: top
+                    location_basis: Four visible contact centres estimated from seller
+                        front and mirrored rear image; actual copper and drills unknown.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 23.5
+                    - 5.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 4.97
+                    ref: J1
+                    signals:
+                    - BMIN
+                    - BPLUS
+                    - MPLUS
+                    - MMIN
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Two-row four-column control housing
+                    label_edge: inline
+                    location_basis: Four visible contact centres estimated from seller
+                        front and mirrored rear image; actual copper and drills unknown.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 31.1
+                    - 45.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.63
+                    ref: J2
+                    signals:
+                    - A1
+                    - A2
+                    - A3
+                    - A4
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Two-row four-column control housing
+                    label_edge: bottom
+                    location_basis: Four visible contact centres estimated from seller
+                        front and mirrored rear image; actual copper and drills unknown.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 31.1
+                    - 48.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.63
+                    ref: J3
+                    signals:
+                    - C1
+                    - C2
+                    - C3
+                    - C4
+                kind: mixed
+                mask: Blue
+                model_note: All twelve contacts are drawing-only. Power terminal,
+                    control housing, components and heatsink omitted; no thermal envelope.
+                mounting_note: Four photo-estimated corner bores; verify diameters
+                    and centres.
+                numbering: Local positional IDs for two control rows; no assumed signal
+                    mapping.
+                orientation: Component face up, power terminal at top; control housing
+                    at lower right.
+                pin_descriptions:
+                    A1: Control housing position A1; signal assignment unverified.
+                    A2: Control housing position A2; signal assignment unverified.
+                    A3: Control housing position A3; signal assignment unverified.
+                    A4: Control housing position A4; signal assignment unverified.
+                    BMIN: Battery negative per mirrored rear legend; verify physically.
+                    BPLUS: Battery positive per mirrored rear legend; verify physically.
+                    C1: Control housing position C1; signal assignment unverified.
+                    C2: Control housing position C2; signal assignment unverified.
+                    C3: Control housing position C3; signal assignment unverified.
+                    C4: Control housing position C4; signal assignment unverified.
+                    MMIN: Motor negative per mirrored rear legend; verify physically.
+                    MPLUS: Motor positive per mirrored rear legend; verify physically.
+                pin_names:
+                    BMIN: B-
+                    BPLUS: B+
+                    MMIN: M-
+                    MPLUS: M+
+                pinout_note: Power legend derived by mirroring rear once. All control
+                    assignments, copper, drills and electrical ratings are unverified.
+                placement: All contact centres and pitches estimated from seller views;
+                    verify sample.
+                row_order: Power left to right B- B+ M+ M-; control A1 to A4 then
+                    C1 to C4.
+                survey:
+                -   - Power
+                    - B- B+ M+ M-; verify
+                -   - Control
+                    - One 2x4 housing; functions unknown
+                -   - Mounting
+                    - Four photo-estimated bores
+                -   - Heatsink
+                    - Rear fins omitted; measure clearance
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005006570513212'
+                observations:
+                - Gallery shows blue PCB marked BT_2, four mounting holes, four-screw
+                    power terminal, control header and finned heatsink on reverse.
+                - Seller dimensioned image indicates 50 by 50 mm board; heatsink extends
+                    beyond the PCB in some directions.
+                - Seller calls it a double BTS7960 module and claims 43 A; component
+                    identity and current rating remain unverified.
+                - Seller description section contained promotional images with no
+                    additional technical description.
+                selected_variant: BTS7960 43A
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: EGBO Store
+            md5: 06b97be524ee434433372c502c23df5a
+            md5_6_alpha: 9g1nss
+            md5_6_alpha_legacy: 9g1n
+            md5_6_alpha_upper: 9G1NSS
+            mounting_holes:
+            -   - -20.5
+                - 19.4
+            -   - 20.5
+                - 19.4
+            -   - -20.5
+                - -22.2
+            -   - 20.5
+                - -22.2
+            name: electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Motor Dc Driver Bts7960 Bt 2 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout output motor dc driver bts7960 bt 2 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER BTS7960 BT 2 BLUE
+                PCB ALIEXPRESS
+            open_questions:
+            - Measure PCB and mounting-hole centres, terminal projections and heatsink
+                envelope including below-board clearance.
+            - Verify header and power-terminal physical order, pitch, signal functions
+                and component markings.
+            - Confirm supply, thermal and current limitations against the exact module.
+            part_number_aliexpress: '1005006570513212'
+            shortlist_rank: 24
+            sources:
+                listing: https://www.aliexpress.com/item/1005006570513212.html
+            study_geometry:
+                basis: Markers denote estimated contact locations only and are not
+                    copper. Heatsink and all fitted bodies omitted.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected option and gallery show one blue BT_2 board with four-position
+                    green screw terminal, two-row four-column control header, four
+                    corner bores, two power devices and a rear finned heatsink.
+                - "A later gallery image labels 5 cm in both directions. Reverse image\
+                    \ with terminal at top reads M\u2212 M+ B+ B\u2212 left to right;\
+                    \ mirroring once to the component face gives B\u2212 B+ M+ M\u2212\
+                    ."
+                - Reverse has a two-row legend containing RPWM, LPWM, R_EN, L_EN,
+                    R_IS, L_IS, VCC and GND. The printed table is offset from the
+                    two-row header and does not unambiguously establish every contact
+                    mapping or pad 1. Expanded description contains promotions without
+                    technical details.
+                - The 43 A claim is a seller description and has not been verified.
+                - 'Geometry recovery: front and rear gallery views show clipped PCB
+                    corners and the two-by-four control housing. The mirrored rear
+                    shows four power joints with M- M+ B+ B- left to right, and two
+                    rows of four control joints. The legend is offset, so its individual
+                    pin mapping is not assigned.'
+                investigation: The existing mixed recipe models only one-dimensional
+                    header rows; the pictured connector is one two-row four-column
+                    housing. The local electronics catalogue has no KiCad-ready matching
+                    2x4 header found, and its two-row OOBB entry has no KiCad symbol
+                    or footprint. Splitting a single housing into independent abutting
+                    single-row bodies would assert an unsupported match. A source-driven
+                    two-row connector recipe and audit plus verified mapping are needed.
+                option: 'Color: BTS7960 43A'
+                uncertainty: Measure bare outline, corner bores, terminal pitch and
+                    centre offsets, individual control-header positions and mapping,
+                    heatsink underside and overhang; verify voltage, thermal and current
+                    limits.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: motor
+            taxonomy_5: dc
+            taxonomy_6: driver
+            taxonomy_7: bts7960
+            taxonomy_8: bt_2
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: BTS7960 BT_2 motor driver module, blue PCB
+            url_chat: ''
+            variant: Blue BT_2 module from the BTS7960 43A single-board option.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006570513212.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress
+open_questions:
+- Measure PCB and mounting-hole centres, terminal projections and heatsink envelope
+    including below-board clearance.
+- Verify header and power-terminal physical order, pitch, signal functions and component
+    markings.
+- Confirm supply, thermal and current limitations against the exact module.
+part_number_aliexpress: '1005006570513212'
+shortlist_rank: 24
+sources:
+    listing: https://www.aliexpress.com/item/1005006570513212.html
+study_geometry:
+    basis: Markers denote estimated contact locations only and are not copper. Heatsink
+        and all fitted bodies omitted.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected option and gallery show one blue BT_2 board with four-position green
+        screw terminal, two-row four-column control header, four corner bores, two
+        power devices and a rear finned heatsink.
+    - "A later gallery image labels 5 cm in both directions. Reverse image with terminal\
+        \ at top reads M\u2212 M+ B+ B\u2212 left to right; mirroring once to the\
+        \ component face gives B\u2212 B+ M+ M\u2212."
+    - Reverse has a two-row legend containing RPWM, LPWM, R_EN, L_EN, R_IS, L_IS,
+        VCC and GND. The printed table is offset from the two-row header and does
+        not unambiguously establish every contact mapping or pad 1. Expanded description
+        contains promotions without technical details.
+    - The 43 A claim is a seller description and has not been verified.
+    - 'Geometry recovery: front and rear gallery views show clipped PCB corners and
+        the two-by-four control housing. The mirrored rear shows four power joints
+        with M- M+ B+ B- left to right, and two rows of four control joints. The legend
+        is offset, so its individual pin mapping is not assigned.'
+    investigation: The existing mixed recipe models only one-dimensional header rows;
+        the pictured connector is one two-row four-column housing. The local electronics
+        catalogue has no KiCad-ready matching 2x4 header found, and its two-row OOBB
+        entry has no KiCad symbol or footprint. Splitting a single housing into independent
+        abutting single-row bodies would assert an unsupported match. A source-driven
+        two-row connector recipe and audit plus verified mapping are needed.
+    option: 'Color: BTS7960 43A'
+    uncertainty: Measure bare outline, corner bores, terminal pitch and centre offsets,
+        individual control-header positions and mapping, heatsink underside and overhang;
+        verify voltage, thermal and current limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: motor
+taxonomy_4_capital: Motor
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moto
+taxonomy_4_length_5: motor
+taxonomy_4_upper: MOTOR
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTO
+taxonomy_4_upper_length_5: MOTOR
+taxonomy_5: dc
+taxonomy_5_capital: Dc
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: dc
+taxonomy_5_length_3: dc
+taxonomy_5_length_4: dc
+taxonomy_5_length_5: dc
+taxonomy_5_upper: DC
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DC
+taxonomy_5_upper_length_3: DC
+taxonomy_5_upper_length_4: DC
+taxonomy_5_upper_length_5: DC
+taxonomy_6: driver
+taxonomy_6_capital: Driver
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dr
+taxonomy_6_length_3: dri
+taxonomy_6_length_4: driv
+taxonomy_6_length_5: drive
+taxonomy_6_upper: DRIVER
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DR
+taxonomy_6_upper_length_3: DRI
+taxonomy_6_upper_length_4: DRIV
+taxonomy_6_upper_length_5: DRIVE
+taxonomy_7: bts7960
+taxonomy_7_capital: Bts7960
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bt
+taxonomy_7_length_3: bts
+taxonomy_7_length_4: bts7
+taxonomy_7_length_5: bts79
+taxonomy_7_upper: BTS7960
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BT
+taxonomy_7_upper_length_3: BTS
+taxonomy_7_upper_length_4: BTS7
+taxonomy_7_upper_length_5: BTS79
+taxonomy_8: bt_2
+taxonomy_8_capital: Bt 2
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bt
+taxonomy_8_length_3: bt_
+taxonomy_8_length_4: bt_2
+taxonomy_8_length_5: bt_2
+taxonomy_8_upper: BT_2
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BT
+taxonomy_8_upper_length_3: BT_
+taxonomy_8_upper_length_4: BT_2
+taxonomy_8_upper_length_5: BT_2
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: BTS7960 BT_2 motor driver module, blue PCB
+url_chat: ''
+variant: Blue BT_2 module from the BTS7960 43A single-board option.
+webpage_aliexpress: https://www.aliexpress.com/item/1005006570513212.html

@@ -1,0 +1,2994 @@
+{
+  "electronic_breakout_power_battery_charger_lithium_tp4056_usb_c_protected_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "USB-C up, IN- at left and IN+ at right. Lower OUT-, B- and the two distinct positive-side locations agree with the listing. Six estimated F.Fab drawings and schematic contacts only. USB-C body is an estimated envelope. DRC does not validate actual copper clearance or drill sizes. Verify the outline, polarity, continuity and port fit on a sample.",
+    "stamp": [
+      "4338e99c9805507441f30c027b65aaea1cd441811b763097c67d6cb53993e4e9",
+      "4abaa381431801f934482ee2b084b21a3fc08fc5c5a60acadcd39c582d916999"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "DRC",
+        "reason": "TP4056 USB-C. All six estimated solder lands fail copper_edge_clearance. KiCad reports 0.11 to 0.30 mm against the 0.50 mm project rule. The listing gives module dimensions only.",
+        "needed": "Obtain a scaled straight-on view or measured PCB outline, land centres, copper sizes and drill details. Check USB-C overhang, then correct the source and repeat DRC.",
+        "rank": "6",
+        "url": "https://www.aliexpress.com/item/1005012528599442.html",
+        "logged_at": "2026-12-23T00:08:25+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_input_touch_capacitive_ttp223_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Gallery component-side row endpoints GND square pad left and VCC right; I/O centre. A/B bridges and two unlabelled edge areas retained separately. Nine drawing-only contact locations omit unverified copper and drills; electrode, passives and traces omitted. Confirm PCB boundary, contact centres and construction, bridge continuity and operating limits on a sample. DRC zero; nine expected isolated-pin-label ERC warnings.",
+    "stamp": [
+      "a9074ee82506d21af9cf5f536fb3501360dae93446de7b488fb816e244bf84ed",
+      "6f97a081cfe1bd7c28b6f7857bd8d5fe6dce22889141ec20b39471915b926186"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    }
+  },
+  "electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Selected TF Card option: component-side row left CS and right GND with SCK MOSI MISO VCC between; matching six-pin header is provisional and square pad location unconfirmed. Socket and two packages are clearance envelopes; card edge notch, insertion path, traces and passives omitted. Measure 24.2 by 42 mm outline, four-hole grid, header, notch and socket; verify level conversion and voltage. Zero DRC errors; six expected isolated-pin-label ERC warnings. Rechecked the pin markers, PCB-style leaders and adjacent table after reprinting. CAD and pin CSV unchanged.",
+    "stamp": [
+      "e0d791bc1d0e6e090bf9f61d2239fac0f4154f4b0c13e0d7fc9a3c473a40e8c8",
+      "b0662b144be5e8fd36b7989eb60e8086bae947cdb252b17271085549b40ad439"
+    ],
+    "contacts": 6,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    }
+  },
+  "electronic_breakout_sensor_environmental_temperature_humidity_dht11_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Selected LED module: component-side row left VCC and right GND, DATA in centre. One bore, outline and three-pin pitch are photo estimates; verify dimensions, sensor package and operating limits on a sample. Vents, sensor leads, passives and traces are omitted from clearance model. Zero DRC errors; three expected isolated-pin-label ERC warnings.",
+    "stamp": [
+      "efb5b72df0259fc05934f10701303603961c38c243f2e8a2942bb925e3838446",
+      "a325c8e8e319da5ccef0f14602202c66aabe125b4b809b0dc225086877cb3872"
+    ],
+    "contacts": 3,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 3
+    }
+  },
+  "electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Blue HW-416, trimmers up. Checked front, reverse, A4 coordinates, survey, schematic, guide and CSV. P1 to P3, A1 to A2 and B1 to B2 left to right. S1 by L to exposed S3 downward. All 10 contacts are drawing-only. Green option labels excluded. Verify host mapping, auxiliary pairs, link, seller size, lens and wiring on a sample. No copper, lead drills or fitted bodies. H1 and H2 estimated at (1.5,12.1) and (30.5,12.2) mm. Both 0.4 mm edge webs within photo uncertainty. Verify before drilling. DRC clear. Ten isolated label warnings for ten single positions.",
+    "stamp": [
+      "2ebc0f03893da74cd388fe76a2c414da46bcd8142f29f884cdee4bdfa3762732",
+      "042ee0f1a4ad3fabf67c44f5482959d13a67a35d9d749908c6a59dbe3b15ef74"
+    ],
+    "contacts": 10,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Interface evidence",
+        "reason": "The selected blue HW-416 image obscures the jumper posts and does not identify the host pins; two additional exposed areas are unlabelled. The annotated pinout depicts the different green variant.",
+        "needed": "Clear straight-on photographs of both blue PCB faces with the jumper cap removed, identifying the host and jumper contacts and measuring their positions and mounting holes.",
+        "rank": "12",
+        "url": "https://www.aliexpress.com/item/1005009308670108.html",
+        "logged_at": "2026-12-23T00:55:43+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: obscured connectors",
+        "reason": "Rechecked exact HC-SR501-BLUE 1PCS: blue component and reverse gallery views remain oblique; yellow jumper cap conceals post count and centres, while the labelled close-up depicts the green variant. Two exposed blue-board areas remain ambiguous.",
+        "needed": "Provide straight-on blue-board photos of both faces with the jumper cap removed, and a measured reference span or connector and mounting coordinates.",
+        "rank": "12",
+        "url": "https://www.aliexpress.com/item/1005009308670108.html",
+        "logged_at": "2026-12-23T09:48:36+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Blue HW-416 reverse is oblique, has no independent plane check and selector cap conceals positions; green labelled views do not establish blue layout.",
+        "needed": "Scaled straight-on blue-board faces with selector cap removed, bare edges and all contacts visible.",
+        "rank": "12",
+        "url": "https://www.aliexpress.com/item/1005009308670108.html",
+        "logged_at": "2026-12-23T14:03:38+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_stepper_driver_uln2003_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "1set confirmed after reload. Four rear solder groups checked on both faces using two vias. J1 IN1 to IN7, J2 E1 to E7, J3 M1 to M5 are P3 tails, J4 L1 L2 VCC GND. Verified all 23 markers, printed table, survey and outline. No fitted bodies, copper, drills or mounting bores. Verify 20 x 40 mm, centres, link function and motor order on a sample. Clean DRC and 23 expected single-pin warnings.",
+    "stamp": [
+      "daba85d032726a50a5d790dadd040e0b39e563d09dcb6cdd17da99a9ce6e6dd9",
+      "1b33f6b70064408127f7c13c4a2738e05e2aea900f3d0b98c902abf5a018b380"
+    ],
+    "contacts": 23,
+    "location_only": 23,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 23
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Interface evidence",
+        "reason": "Seven input contacts are labelled, but the motor socket and link obscure other individual contact positions and the separate seven-pin output row is not fully identified. The linked manual has no board-specific information.",
+        "needed": "Straight-on photographs of both selected board faces with the jumper cap removed, identifying and measuring each socket, output and link contact and their functions.",
+        "rank": "13",
+        "url": "https://www.aliexpress.com/item/1005008557661871.html",
+        "logged_at": "2026-12-23T00:58:07+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: connector reconciliation",
+        "reason": "Selected 1set kit and reverse image show a seven-contact edge row and additional socket-side solder joints, but oblique images and the fitted link do not establish which joints belong to each socket or the hidden link centres; the board-specific manual does not resolve them.",
+        "needed": "Provide straight-on component and solder-side photos with the link removed, identify socket and link tails, and supply measured board outline and connector centres.",
+        "rank": "13",
+        "url": "https://www.aliexpress.com/item/1005008557661871.html",
+        "logged_at": "2026-12-23T09:49:04+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Oblique rear does not unambiguously assign socket and link solder groups or reveal covered link centres; no independent perspective check.",
+        "needed": "Scaled straight-on both faces with link removed and socket tail groups visible.",
+        "rank": "13",
+        "url": "https://www.aliexpress.com/item/1005008557661871.html",
+        "logged_at": "2026-12-23T14:04:43+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component-side row left GND and right CLK with + SW DT between; two photo-estimated mounting holes lie at left. Housing, shaft and projecting header are clearance shapes; knob cap, shaft flat, terminals, passives and reverse detail omitted. Measure board, hole centres and shaft and verify pad 1, knob fit and switch wiring. Zero DRC errors; five expected isolated-pin-label ERC warnings.",
+    "stamp": [
+      "aa2bed13a8289cc066f532845565c16cc31ed4c08ce2779938533c5bbca13c17",
+      "4dc99910254e27140ae1022fb77da7130718246938b3f5f5a20a4718c4f5178b"
+    ],
+    "contacts": 5,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    }
+  },
+  "electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Seller diagram rows RO to DI and VCC to GND confirmed; two terminal positions remain independent until continuity is checked. Pads-only connector candidates and terminal clearance omit IC, passives and wire entry. Verify 44 x 14 mm outline and 5.08 versus candidate 5 mm pitch on sample. DRC clean; ten isolated label ERC warnings expected.",
+    "stamp": [
+      "5dbbb9ccb7b44d7155feed9ae7776a7b97fd1f2662c1a1caaae51d50a808a2b8",
+      "63c5df680847f6a31274e9db6955d6610deb3474c2d54d5303f86e563750f854"
+    ],
+    "contacts": 10,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    }
+  },
+  "electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Gallery 2 shows MP3-TF-16P with eight positions per side; L1 to L8 and R1 to R8 are positional names. Sixteen positions are drawing-only, with copper and drills unverified. Header bodies and rear components omitted; socket represented as an approximate envelope. Verify PCB size, pitch, edge clearance and signal functions on a sample. Sixteen isolated-label ERC warnings expected.",
+    "stamp": [
+      "397c6c7fb10ec59f16ead7b57908b03c8e2fd5c1be014e922fd9cd39a82b9107",
+      "4347f18806447b85704a8718fa0b08c2085dda383218bd71c258ffd2e3052207"
+    ],
+    "contacts": 16,
+    "location_only": 16,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 16
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "DRC and pin evidence",
+        "reason": "Sixteen candidate header pads violate 0.50 mm board-edge clearance at photo-estimated positions (0.15 to 0.36 mm); listing does not identify individual pin functions or establish the actual copper/drill dimensions.",
+        "needed": "Measure the bare outline, all header centres and actual pad/drill geometry; provide a pin assignment for the selected MP3-TF-16P board.",
+        "rank": "17",
+        "url": "https://www.aliexpress.com/item/1005006166800318.html",
+        "logged_at": "2026-12-23T01:16:02+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "INMP441 single module. Reviewed both faces, all six labels and CSV, survey, schematic, A4, pin guide, links and STEP solids. With 441 upright the top reads L/R WS SCK and the bottom GND VDD SD. Three dots support a vertical reflection. Provisional 13.56 x 13.66 mm from assumed 2.54 mm pitch. Check flats, notches, port, pitch, supply and orientation on a sample. Six contact markers only. No copper, contact drills, fitted bodies or internal circuit. DRC clear on retry, six isolated labels expected.",
+    "stamp": [
+      "c7a5d0b862bec8bca84e399a5a0537f810ceccedd69d4f029ce56191ef8b2d71",
+      "ef6f0cbdfc178f5e866864e2c9169851930f223beb9e4e7fc43f54602f50c3fd"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Outline support and geometry",
+        "reason": "Selected PCB is round with two edge notches and a central acoustic opening; the mixed PCB generator, pin guide and dimension drawing currently assume rectangles. The listing provides no actual diameter or notch and opening dimensions.",
+        "needed": "Add and test consistent source-driven round/notched outline and acoustic-opening support across PCB, drawings and audit; measure diameter, notches, opening and contact centres on selected board.",
+        "rank": "18",
+        "url": "https://www.aliexpress.com/item/1005004862555297.html",
+        "logged_at": "2026-12-23T01:17:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: missing scale",
+        "reason": "Exact listing again shows the round notched PCB, six contacts and central acoustic opening; custom-outline support now exists, but the listing does not establish board diameter, header pitch, notch size or opening size. The loose header appearance does not independently establish a reference pitch.",
+        "needed": "Provide a measured PCB diameter and a straight-on scaled image or measurements of notch contour, acoustic opening and six contact centres.",
+        "rank": "18",
+        "url": "https://www.aliexpress.com/item/1005004862555297.html",
+        "logged_at": "2026-12-23T09:54:23+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Face views and notches are visible but no stated disk diameter, pitch or independent PCB-plane reference is available.",
+        "needed": "Measure exact board diameter, notch profile, six contacts and acoustic aperture or provide straight-on ruler photograph.",
+        "rank": "18",
+        "url": "https://www.aliexpress.com/item/1005004862555297.html",
+        "logged_at": "2026-12-23T14:05:40+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_breadboard_supply_mb102_hw_131_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "MB102 HW-131. Reviewed both faces, all 33 labels and CSV, survey, schematic, A4, pin guide, links and STEP solids. With jack upper left the two lower rail pairs read + then -. Upper pairs unassigned. USB and jack names are positions only. Five shared landmarks agree within 0.31 mm. Provisional 51.9 x 30.8 mm from assumed 2.54 mm pitch. Verify stepped feet, J1-J4, J5.1-2, J6.3-4 and J15 edge clearances, rail spacing, polarity, selector links and port wiring. Markers only. No copper, drills, fitted bodies or circuit. DRC clear after timeout retry, 33 isolated labels expected.",
+    "stamp": [
+      "a24d17b895ba24d5665a41ca153b183b91f8277ea043821ecbb067e5ee651d67",
+      "512ad7cf6d5364c3044e56c72c34bd552e771c7842befd5e43d2a93a7547caaa"
+    ],
+    "contacts": 33,
+    "location_only": 33,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 33
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Connector evidence and outline",
+        "reason": "Photos show a stepped PCB and four separate rear breadboard contact groups, but do not establish all pin centres and polarities or obscured selector posts; seller 55 x 35 mm is an overall envelope. The linked manual is a generic notice.",
+        "needed": "Measure the bare stepped outline and each rail/contact centre; document polarities and selector and barrel-jack connections on the selected board, and implement tested nonrectangular outline support.",
+        "rank": "19",
+        "url": "https://www.aliexpress.com/item/1005007792148930.html",
+        "logged_at": "2026-12-23T01:18:45+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: missing bare-board scale and hidden selectors",
+        "reason": "The exact HW-131 rear view shows four separate two-pin groups and stepped outline, but the 55 by 35 mm diagram describes the overall assembly and does not establish bare PCB limits. Selector caps hide posts; rear joints cannot all be assigned confidently to front connectors.",
+        "needed": "Provide measured bare stepped outline and rear pin-group centres, plus clear straight-on front and rear photos with selector caps removed and connector identities marked.",
+        "rank": "19",
+        "url": "https://www.aliexpress.com/item/1005007792148930.html",
+        "logged_at": "2026-12-23T09:54:48+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Seller 55 x 35 mm arrows fail the bare-outline aspect check and may include projecting hardware; selector and rear joint positions remain ambiguous.",
+        "needed": "Measure bare stepped PCB, rail pins and uncapped selector centres; supply scaled reverse photo.",
+        "rank": "19",
+        "url": "https://www.aliexpress.com/item/1005007792148930.html",
+        "logged_at": "2026-12-23T14:07:01+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_wireless_rf_receiver_ask_433mhz_rx470c_v01_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Receiver component face: antenna ANT then GND at left, host VCC DATA DATA GND left to right. All six contacts are drawing-only; fitted header, antenna spring and small passives omitted, IC and crystal simplified as boxes. Verify board size, estimated host pitch, copper, drills and duplicate signal continuity on a sample. Six isolated-label ERC warnings expected.",
+    "stamp": [
+      "48cd5da7fecc8429bfce37d10f0fe0631effd0e5b41f74fddd21ce5dd3f015e7",
+      "f4b836e45562646228c90b3bf0fe50ba7cda936bd39fffe826379cca14216b69"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "DRC",
+        "reason": "All four candidate fitted-header pads have 0.35 mm edge clearance against 0.50 mm required at photo-estimated centres; actual header copper and drill geometry is unknown.",
+        "needed": "Measure the selected receiver bare outline, four host contact centres and copper/drill pattern; verify antenna-end contact construction and duplicate signal continuity.",
+        "rank": "20",
+        "url": "https://www.aliexpress.com/item/1005007239689710.html",
+        "logged_at": "2026-12-23T01:23:27+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_proximity_infrared_obstacle_lm393_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component-side OUT GND VCC endpoints confirmed in seller photo; one 3 mm claimed hole and 15 x 31 mm outline remain provisional. Bent header and optical devices are clearance approximations; small parts and optical leads omitted. Verify hole, pitch, overhang and detection on sample. DRC clean, three expected isolated-label ERC warnings.",
+    "stamp": [
+      "67031dc68f7d0fc2ae32d9c90cd48a602a113501e0f903ecd1381bcf168b3c1f",
+      "8976f8288ba84a85292e134c720d1072414632e5e0e64c08d6ffcf70773aeaf7"
+    ],
+    "contacts": 3,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 3
+    }
+  },
+  "electronic_breakout_interface_rfid_reader_pn532_nfc_v3_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component-face left row RSTO through SCK and bottom row GND through SCL checked against listing. Ten fine contacts are drawing-only with unknown construction and function. Antenna loop, keepout, chamfers and loose accessories omitted; verify bore, contact geometry and logic levels on sample. DRC clean; 22 isolated-label ERC warnings expected.",
+    "stamp": [
+      "43b69845eea604182d9f59b26d2a25852d36b038d7f62f10b5f0c2658ed7dc62",
+      "58d3c3646995684e51e816d56738dba15db3566af28bb76ac32d59f1c4f54fbd"
+    ],
+    "contacts": 22,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 22
+    }
+  },
+  "electronic_breakout_output_motor_dc_driver_bts7960_bt_2_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component face up, terminal row B- B+ M+ M- per mirrored rear; one 2x4 housing shown as A1-A4 and C1-C4 with unknown functions. Twelve contacts are drawing-only; all fitted bodies and rear heatsink omitted. Verify photo-estimated outline, bores, contact centres, polarity, pin mapping and thermal clearance on a specimen. Twelve isolated-label ERC warnings expected. Rechecked the pin markers, PCB-style leaders and adjacent table after reprinting. CAD and pin CSV unchanged.",
+    "stamp": [
+      "3e4bc9adb55fed424087b7b1b76a426b5a6f5cabd90360d00305f3168ec01bc3",
+      "87a3dae01e2a7dd0b78a203e2b4a5fc3289e2b568fade52cf83cdf5e5fd9a895"
+    ],
+    "contacts": 12,
+    "location_only": 12,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 12
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Connector support and mapping",
+        "reason": "The pictured control connector is a single two-row, four-column header; current mixed recipe supports only single rows and no KiCad-ready matching OOMP 2x4 part was found. The offset printed legend does not unambiguously establish every physical contact mapping.",
+        "needed": "Provide a verified pad map and dimensions for the selected BT_2 header and implement and test a source-driven two-row connector with PCB, schematic, guide and audit support; measure terminal and heatsink.",
+        "rank": "24",
+        "url": "https://www.aliexpress.com/item/1005006570513212.html",
+        "logged_at": "2026-12-23T01:47:14+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_wireless_rf_transceiver_cc1101_433mhz_sma_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Type-1, E07-M1101D. Checked both survey pages, 15 x 28 mm A4 outline, CSV, schematic and split guide. Viewed through front, J1 runs P7 to P1 and J2 P8 to P2 on one rear 2x4. Guide 1 is P7. SMA front FL to FR via FC, rear BL to BR. DOT and MID separate. STEP has 15 markers, no bodies, aerial, pin drills or contact copper. DRC clean, 15 expected isolated labels. Verify pin functions and polarity, SMA overhang and bore fit. H1/H2 estimated webs 0.9/1.0 mm are within photo error. Measure before drilling.",
+    "stamp": [
+      "cf6a0b2fe225cc651e59baf89ade5889a7745769de6d859448565938ac458984",
+      "e69d5735c62ff40c86a82760654c09be182f631ab22d564877b4da6d8a0ee9b4"
+    ],
+    "contacts": 15,
+    "location_only": 15,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 15
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Connector support and evidence",
+        "reason": "Selected type-1 has a fitted two-row four-column header, unsupported by the current mixed recipe; listing images do not establish its contact assignments or board and hole dimensions, and linked manual was unreadable.",
+        "needed": "Implement and test source-driven two-row connector and audit support; provide a selected-board pin map and measurements of PCB, bores, SMA and antenna clearance.",
+        "rank": "25",
+        "url": "https://www.aliexpress.com/item/1005009014782065.html",
+        "logged_at": "2026-12-23T01:48:36+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no scale",
+        "reason": "The selected type-1 option shows a 2-by-4 housing, SMA connector and two mounting holes, but the item does not document a bare-board dimension, connector pitch or known component span for this exact board. A visually common 2.54 mm header is not an independent scale.",
+        "needed": "Measure the selected bare PCB, two mounting-hole centres and diameter, both header pitches and SMA overhang; provide a clear labelled photo to map the eight contacts.",
+        "rank": "25",
+        "url": "https://www.aliexpress.com/item/1005009014782065.html",
+        "logged_at": "2026-12-23T10:07:02+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected type-1 provides no established board dimension or pitch, and oblique header housing obscures individual board-plane contacts.",
+        "needed": "Scaled both faces or measured PCB, bores, eight header centres and SMA overhang.",
+        "rank": "25",
+        "url": "https://www.aliexpress.com/item/1005009014782065.html",
+        "logged_at": "2026-12-23T14:08:16+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress": {
+    "status": "blocked",
+    "stage": "metrology",
+    "reason": "DIN side resolved, but other end and intervening contact rows hidden. Repeated photos and conflicting 128 and 132 mm listings cannot establish the bare PCB.",
+    "needed": "Scaled rear photo of this four-tile board with all edges, end rows and inter-tile pads visible. Confirm bore and connector positions.",
+    "rank": "26",
+    "url": "https://www.aliexpress.com/item/1005009517965382.html",
+    "logged_at": "2026-12-27T13:27:27+00:00",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "Geometry and interface evidence",
+        "reason": "Seller gives square 12.8 x 12.8 cm dimensions inconsistent with the long four-tile board; oblique photos conceal the bare outline and do not establish both end-contact centres or physical pin order.",
+        "needed": "Provide straight-on front and reverse photos of the selected four-tile board, measure bare outline and hole and connector centres, and identify both input and output rows and display clearances.",
+        "rank": "26",
+        "url": "https://www.aliexpress.com/item/1005009517965382.html",
+        "logged_at": "2026-12-23T01:50:12+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no calibrated board plane",
+        "reason": "Selected four-tile photographs remain oblique and obscure the bare PCB boundary and far end. The seller 12.8 by 12.8 cm claim conflicts with the long pictured board. Neither four coplanar metric controls plus a held-out check nor an independent scale for the selected board is available.",
+        "needed": "Provide measured bare PCB length and width, a straight-on view of both connector ends and mounting holes, and the physical input/output pin orders.",
+        "rank": "26",
+        "url": "https://www.aliexpress.com/item/1005009517965382.html",
+        "logged_at": "2026-12-23T10:07:27+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Square seller dimensions cannot be attributed to pictured elongated four-tile carrier; exposed perimeter and both end rows lack a supported scale.",
+        "needed": "Measured long bare PCB, mounting holes and both end connectors, or scaled front/rear photos.",
+        "rank": "26",
+        "url": "https://www.aliexpress.com/item/1005009517965382.html",
+        "logged_at": "2026-12-23T14:09:24+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_gpio_expander_i2c_pcf8574_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "5PCS single board. Both survey pages, CSV, split tables, schematic, clipped A4 and STEP agree on 26 markers. J1 P0 to INT with P7 before INT. J5 socket and J3 pins VCC to SCL. Left L1-L3, middle M1-M3 and right R1-R3 observed on back. Eight shared bus points within 0.18 mm. Pitch assumed 2.54 mm. J1 side and J3 end gaps within reading error. Measure before use and check jumper bits. Bodies, copper, shunts, drills and mounting bores omitted. Zero DRC and 26 expected isolated labels.",
+    "stamp": [
+      "36a5508122f2352289d0b335ad67d10f79440506b76c72cb833e80495a283f7d",
+      "0d05a48b050dacae82fda90cfde39e66b05b6fba51533e83c37caf11abb16c63"
+    ],
+    "contacts": 26,
+    "location_only": 26,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 26
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Listing lacks board dimensions, contact centers, and legible side contact mapping.",
+        "needed": "Measure the bare board and connectors and verify side-strip functions and continuity; distinguish socket and address jumper contacts.",
+        "rank": "27",
+        "url": "https://www.aliexpress.com/item/1005011587328224.html",
+        "logged_at": "2026-12-23T01:52:06+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: scale and obscured contacts",
+        "reason": "Exact 5PCS listing shows side strip, end connector and address jumper solder joints, but lacks PCB dimensions or an independently established connector pitch. The fitted shunts and socket obscure some physical contacts; the oblique rear does not provide calibrated plane controls.",
+        "needed": "Measure PCB outline and connector pitches, and provide straight-on front and rear photos with jumper shunts removed and port and bus positions identified.",
+        "rank": "27",
+        "url": "https://www.aliexpress.com/item/1005011587328224.html",
+        "logged_at": "2026-12-23T10:07:56+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Both bus rows and address shunts identified but no board dimension or documented pitch; socket and shunts obscure positions.",
+        "needed": "Scaled front and rear with shunts removed or measured outline and all row centres.",
+        "rank": "27",
+        "url": "https://www.aliexpress.com/item/1005011587328224.html",
+        "logged_at": "2026-12-23T14:10:26+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "1pcs HW-504 rear R5. Checked both survey pages, CSV, schematic, pin guide and four-hole table. With header left, pin 1 GND through 5V, VRx and VRy to pin 5 SW. Verify partial legends. Assumed 2.54 mm and front aspect gave 33.1 x 26.1 mm. Rear centres within 0.30 mm of front. All web and J1 X margins within reading errors. Verify bores and cap travel. Five markers only, no bodies, copper or contact drills. DRC clean, five expected isolated labels.",
+    "stamp": [
+      "9f36d2127b3e3a4a53c7d2d748a61ebbfcd01af26dc4bdd44a4c8a646a502b0a",
+      "b7350b54a107ebfa9baec7bc20cea75c5247caee9a745c96838f47f634043638"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Listing does not establish PCB or hole dimensions, connector placement, or physical pin order.",
+        "needed": "Measure bare PCB, hole and header centers and joystick envelope, and verify five physical pin functions.",
+        "rank": "28",
+        "url": "https://www.aliexpress.com/item/1005008086523681.html",
+        "logged_at": "2026-12-23T01:52:42+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no independent scale",
+        "reason": "The 1pcs option shows the joystick cap projecting above the black PCB and a side header, but the visible listing offers no dimensioned bare board or independently identified connector pitch; the joystick obscures the pin and mounting locations.",
+        "needed": "Provide measured PCB dimensions, four hole centres, five header locations and pin order, plus joystick height and travel envelope.",
+        "rank": "28",
+        "url": "https://www.aliexpress.com/item/1005008086523681.html",
+        "logged_at": "2026-12-23T10:08:18+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Dimensioned HW-504 artwork says 35 x 32 mm but its bare-board pixel aspect rejects that fit; actual outline and contact locations remain ambiguous.",
+        "needed": "Measure exact board width and height, four hole centres and five header positions, or provide straight-on ruler photos.",
+        "rank": "28",
+        "url": "https://www.aliexpress.com/item/1005008086523681.html",
+        "logged_at": "2026-12-23T14:11:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "HW-504 four bores agree across views within 1% of either axis. Bare 461 by 363 pixel outline rejects 35 by 32 mm arrows. All five rear joint locations saved as observations without scale.",
+        "needed": "Measure both bare PCB edges on the selected HW-504 or supply a calibrated rear photo. Check bores, header order and joystick travel.",
+        "rank": "28",
+        "url": "https://www.aliexpress.com/item/1005008086523681.html",
+        "logged_at": "2026-12-26T20:25:36+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, labelled guide and A4 mounting sheet against selected blue HW-198 listing; ten separate drawing-only contacts follow visible VDD through A3 labels, not verified copper or drills. Loose header omitted from PCB. Seller 17.9 x 28.2 mm outline; hole positions and 3 mm diameters are photo estimates. DRC zero; ten expected isolated_pin_label warnings; confirm physical board and ADC marking.",
+    "stamp": [
+      "930ea9306d4af1f13a65b27864509b75c3e02b5f6c7c6e4ea105c267924b4132",
+      "c0b57bcd61ce2bfbd288e4210ea5923993c7d6ac6357b2f8ba8e5bf6a3aa6134"
+    ],
+    "contacts": 10,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    }
+  },
+  "electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, pinout and A4 against selected front photo. Four host and six bridge positions are drawing-only; loose header omitted. Outline and positions are scaled using assumed 2.54 mm pitch, lower contact marker edge clearance only about 0.3 mm and actual copper/drills unknown. DRC zero, ten expected isolated_pin_label warnings. Measure actual board, clearance and HX711 marking.",
+    "stamp": [
+      "844722c9ececbbea752a5db6c4c48f03235d345628a460ab453846f8a3861461",
+      "c2f62ba24befa79b5410902a1123f66487afcfee03efd106ac627159eb026729"
+    ],
+    "contacts": 10,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    }
+  },
+  "electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, pinout and A4 against selected DS3231 Module front photo. Three visible photo-estimated bores, six-pin candidate host header and four independent drawing-only auxiliary contacts. Header and lands have unverified physical fit/continuity; holder is an envelope, chamfers omitted. Seller outline 38 x 22 mm; battery absent and chemistry/charging unverified. DRC zero and ten expected isolated_pin_label warnings.",
+    "stamp": [
+      "878d8ce04da04520e2238b006593eebe6935f16c99fe686c4ea94860b58a325d",
+      "4d2dd5506148b1c0437c8cfa155da1dbf47a7dbeea587a48a0087db871329213"
+    ],
+    "contacts": 10,
+    "location_only": 4,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    }
+  },
+  "electronic_breakout_output_motor_servo_controller_pca9685_pwm_16_channel_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Blue HW-170, terminal up. Checked both faces, A4 H1 to H4, survey, schematic, guide key and CSV. Both ends GND to V+ top down. J3 V+ to GND. J4 to J15 left to right in PWM, V+, GND rows over channels 0 to 3, 4 to 7, 8 to 11 and 12 to 15. J16 E1 to E6 and J17 I1 to I6 are local link halves. All 74 positions drawing-only. No copper, lead drills, mating bodies or proven wiring. Confirm address bits, polarity, seller scale, 3.3 mm estimated bores, rounded corners and edge clearances at J2, J6, J9, J12, J15 and J16. DRC clear. 74 isolated pin labels expected.",
+    "stamp": [
+      "a11e96be9a2daae30a67ed1f711d22d4f8c2fd5fe310f94c591a89708ec87539",
+      "62140d006d11503d38c8367d92c2b3133f250665449273c70dba37c1afb821ca"
+    ],
+    "contacts": 74,
+    "location_only": 74,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 74
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Oblique images do not establish all fitted servo-bank and end connector positions, terminal polarity, address-contact geometry or complete channel order; multi-row bank generation also needs support.",
+        "needed": "Obtain measured straight-on evidence and verified mapping for all banks, end rows, power and address pads; implement and test accurate multi-row bank and guide support.",
+        "rank": "32",
+        "url": "https://www.aliexpress.com/item/1005010267049791.html",
+        "logged_at": "2026-12-23T02:09:34+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: insufficient coplanar controls",
+        "reason": "The exact 1 PCS listing includes a 62.18 by 25.17 mm dimension claim, but its front and reverse photos are oblique and no four independent known coplanar control points plus held-out check establish a perspective transform. Bodies and jumpers obscure address and connector contacts; the bank representation alone cannot recover them.",
+        "needed": "Provide a straight-on scaled image of both faces or calibrated control points and measured centres for all servo-bank, end, power and address contacts, with physical signal and terminal polarity mapping.",
+        "rank": "32",
+        "url": "https://www.aliexpress.com/item/1005010267049791.html",
+        "logged_at": "2026-12-23T10:08:44+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Exact selected listing states 62.18 x 25.17 mm and describes 0.1 inch servo headers; enlarged oblique rear shows grouped solder tails but rounded or obscured corners and unresolved end/address contacts prevent a checked full-board plane and complete contact survey.",
+        "needed": "Provide a calibrated perpendicular front and rear view or measure board edges, hole centres and every end and address contact; verify individual servo contacts and actual wiring.",
+        "rank": "32",
+        "url": "https://www.aliexpress.com/item/1005010267049791.html",
+        "logged_at": "2026-12-23T11:30:02+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Enlarged rear view has bank pads but the projecting pins obscure much of one long PCB edge; no independently checked board-plane fit and complete end-header/address-link contact centres can be established.",
+        "needed": "Orthogonal front and rear views or measurements showing board edges, multiple same-bank pitch intervals, end-header centres and address-bridge centres.",
+        "rank": "32",
+        "url": "https://www.aliexpress.com/item/1005010267049791.html",
+        "logged_at": "2026-12-23T14:13:38+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_motion_accelerometer_gyroscope_mpu6050_gy_521_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, pinout and A4 against the dimensioned first listing image: eight independently marked contacts INT AD0 XCL XDA SDA SCL GND VCC, two photo-estimated bores and loose headers. Seller states 16 x 21 mm and 2.54 mm pitch; gallery revisions differ. DRC zero, eight expected isolated_pin_label warnings; actual copper, drill, sensor marking and axes need physical verification.",
+    "stamp": [
+      "9a0dd3f79956f617ed4d99f6b96640abf411dff838d18e87c3c07fac05d9dada",
+      "b01aabdea6cd025c991b8b8ebb92a0c226b972c6afed800a0c99c8d5eb701653"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    }
+  },
+  "electronic_breakout_interface_usb_serial_ft232rl_usb_c_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Type-C USB up. J1 L1 to GND and J2 DCD to TXD run down. J3 H1 to H6 and J4 S1 to S3 run right. Review photo shows rear joints, 18 side holes agree within 0.36 mm. Provisional 2.54 mm grid only. Reading errors exceed edge gaps on sides and lower header. Verify pitch, selector, obscured signals and socket fit. 27 markers without bodies, copper or drills. DRC clear and 27 expected isolated labels.",
+    "stamp": [
+      "0c3a71026b7e0ac98c948ac4e68010d73a2989e50f959734622a3eed63650a11",
+      "5fb879b86b1059be0195ec4ff5e7eaa0037afd24075d00dd9bab633d07ea09ba"
+    ],
+    "contacts": 27,
+    "location_only": 27,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 27
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Type-C PCB dimensions and complete header/side-contact mapping are not established; some legends are obscured and generic dimensions cover multiple variants.",
+        "needed": "Measure the selected PCB, USB housing, header and side contacts; verify physical pin mapping, selector wiring, supply and logic levels.",
+        "rank": "35",
+        "url": "https://www.aliexpress.com/item/1005007395673301.html",
+        "logged_at": "2026-12-23T02:14:29+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: ambiguous dimensions and hidden contacts",
+        "reason": "Selected Type-C image shows side pads, an end header and a covered voltage selector, but the 43 by 17 mm seller claim is not attributed to Type-C versus Mini USB and does not establish bare PCB extent. USB-C receptacle and selector cover contact details; no independent pitch or verified variant span establishes scale.",
+        "needed": "Provide measured Type-C bare-board outline and contact pitches, straight-on both-face photos with selector removed, and identification of six header and side positions.",
+        "rank": "35",
+        "url": "https://www.aliexpress.com/item/1005007395673301.html",
+        "logged_at": "2026-12-23T10:09:09+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected Type-C front has about 2.0:1 bare-board aspect, inconsistent with unqualified 43 by 17 mm description; no verified Type-C scale or complete selector/end-header mapping.",
+        "needed": "Type-C-specific measured board size or verified pitch, end-header and selector mapping, and USB housing location.",
+        "rank": "35",
+        "url": "https://www.aliexpress.com/item/1005007395673301.html",
+        "logged_at": "2026-12-23T14:14:12+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Type-C front shows 18 side holes, six posts and selector. Bare aspect 2.02 conflicts with shared 43 x 17 mm size. Rear variant unconfirmed.",
+        "needed": "Measure one Type-C bare edge or verified pitch and obtain a matching underside with socket, selector and end-header joints.",
+        "rank": "35",
+        "url": "https://www.aliexpress.com/item/1005007395673301.html",
+        "logged_at": "2026-12-26T23:17:50+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Radio up, antenna right, STATE to EN down left side at six rear joints. Both six-pin reviews show EN where seller mentions KEY. Provisional 2.54 mm pitch. Check wiring, radio height and antenna keepout. Reading errors exceed margins at row and both ends. No sleeve, bodies, copper or drills. Six STEP markers checked, DRC clear, six isolated labels expected.",
+    "stamp": [
+      "56a983b9fa00fc20a4720f79a9273fd9e8a0673d21799e78ac418f0bb726e035",
+      "c56954250bc98c1621301388670da766f59a69528ca043c9dc16c0bb09f040da"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected six-pin carrier has no legible physical pin order or measured PCB outline; readable reverse photo depicts a different four-pin carrier.",
+        "needed": "Obtain straight-on images and measurements of the selected carrier; verify all six pins, button and antenna clearances and actual logic levels.",
+        "rank": "36",
+        "url": "https://www.aliexpress.com/item/1005006153672271.html",
+        "logged_at": "2026-12-23T02:15:17+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: variant and scale ambiguity",
+        "reason": "Selected HC-05 photo shows six fitted pins, but the clearer reverse and labels in the listing belong to a four-pin populated carrier. The 35.7 by 15.2 mm claim includes heat shrink and cannot establish this carrier PCB boundary or header pitch.",
+        "needed": "Provide straight-on measured front and rear views of the selected six-pin carrier, six contact centres and physical labels, plus antenna and button clearances.",
+        "rank": "36",
+        "url": "https://www.aliexpress.com/item/1005006153672271.html",
+        "logged_at": "2026-12-23T10:09:36+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected six-contact HC-05 cannot be matched to the clear four-pin reverse artwork; heat-shrink dimensions do not establish bare PCB or selected header geometry.",
+        "needed": "Selected six-pin carrier measured bare PCB and clear reverse showing all joint centres and labels.",
+        "rank": "36",
+        "url": "https://www.aliexpress.com/item/1005006153672271.html",
+        "logged_at": "2026-12-23T14:14:41+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Front VCC through XSHUT top down in CSV and guide. Rear mirrors row to right. Sheet shows both mounting ears inside 25 mm extent. Six drawing-only positions with isolated labels. Verify hole size, roots, optical clearance, header fit and voltage levels.",
+    "stamp": [
+      "73db2879ec9a8a5e253c87d23a17d26660e4bca98e74f28163a662cf7e221aa7",
+      "37ecaea68244ea9c9a7b50d5238c64d89d553cfe988ef20006b61add9a1f1bbc"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Two offset rounded PCB mounting ears and their bore centers are not dimensioned; the rectangular study generator cannot represent the actual outline.",
+        "needed": "Measure ear/body outline, hole centers and contact geometry; implement and test the nonrectangular outline across PCB, 3D and drawings.",
+        "rank": "37",
+        "url": "https://www.aliexpress.com/item/1005008119148487.html",
+        "logged_at": "2026-12-23T02:16:06+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: uncertain contour scale",
+        "reason": "Custom curves are now supported, and the selected board shows two offset rounded ears, but the item does not specify whether 25 by 12.5 mm includes the ears. Available angled views do not supply independent coplanar controls and an independent check for ear centres, radii or bores.",
+        "needed": "Provide a dimensioned straight-on bare-board image specifying overall extents including ears, and measurements of both ear contours, bore centres and contact row.",
+        "rank": "37",
+        "url": "https://www.aliexpress.com/item/1005008119148487.html",
+        "logged_at": "2026-12-23T10:10:02+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_environmental_temperature_humidity_pressure_bme280_gy_bme280_3_3_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Sensor face, SDO to VCC across top. Gallery 6 rear lettering mirrored once, nine shared features within 0.23 mm. Two estimated 3.1 mm bores at 2.3/9.0 and 12.5/8.9 mm. Reading uncertainty exceeds webs and row margins. Provisional 2.54 mm pitch, verify actual chip and humidity. Six markers, loose strip, bodies, copper and pin drills omitted. No DRC errors, six isolated labels.",
+    "stamp": [
+      "c40e77cd97dfd965952b97d9ecf075d9270ecfe8b5261bdb75b566a8ba9ba80b",
+      "a5187ce88d064a9ebf3abe2bb858fcce5b55d3ac066c84d377dc4d99c20d1d42"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected six-contact board has no readable pin mapping or measured outline; linked manual is a generic conformity notice.",
+        "needed": "Measure PCB, mounting holes and contacts, verify six physical pin functions and confirm actual BME280 and supply limits.",
+        "rank": "39",
+        "url": "https://www.aliexpress.com/item/1005008728942141.html",
+        "logged_at": "2026-12-23T02:17:47+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no calibrated span",
+        "reason": "Selected BME280-3.3v photo shows six positions and two bores, but neither board dimensions nor a verified pitch or exact component span are stated for this variant; the visible loose header cannot establish a metric reference. The contact labels and sensor marking remain unreadable.",
+        "needed": "Measure the selected PCB outline, six contact centres and bore geometry, provide readable front and rear labels, and confirm the actual sensor identity.",
+        "rank": "39",
+        "url": "https://www.aliexpress.com/item/1005008728942141.html",
+        "logged_at": "2026-12-23T10:10:29+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected purple PCB exposes six positions and two bores, but no variant-specific dimension, labelled pitch, readable pin order or identifiable sensor marking supplies a defensible study.",
+        "needed": "Measured selected board, hole/pad centres and six-position labels, plus confirmed BME280 identity.",
+        "rank": "39",
+        "url": "https://www.aliexpress.com/item/1005008728942141.html",
+        "logged_at": "2026-12-23T14:15:11+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_power_monitor_current_voltage_ina219_dual_side_connector_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Guide, CSV and survey show VCC to SDA above P1 and P2, four tails each side. Two rounded ears and inner returns visible in A4 and STEP views. 14 drawing-only locations and isolated labels. Check 16.4 vs 16 mm, bore size, socket retention, plug order and power polarity. Rechecked the pin markers, PCB-style leaders and adjacent table after reprinting. CAD and pin CSV unchanged.",
+    "stamp": [
+      "776ae2efbbee284a13875d8f7056b1a2144fbef45a56bf9a2b868617a2108ea4",
+      "fc6742693072bd211085df335bb41ed44ea81c00fc7c39058e2d2b77be45b33e"
+    ],
+    "contacts": 14,
+    "location_only": 14,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 14
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Notched board outline, fitted side socket identities/pin orders and power-terminal polarity cannot be established from the listing; rectangular outline generator is insufficient.",
+        "needed": "Measure outline and contacts, verify socket family and mapping, terminal polarity and address pads, then implement and test suitable outline/socket support.",
+        "rank": "40",
+        "url": "https://www.aliexpress.com/item/1005007039602344.html",
+        "logged_at": "2026-12-23T02:18:38+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: socket contacts obscured",
+        "reason": "The red board has a dimensioned front view and notched edges, but both fitted side-socket mating contacts and their orientation are hidden inside the housings. Their visible solder tails cannot establish the mating interface, and the two power contacts lack legible polarity. Board height is stated as both 16 and 16.4 mm.",
+        "needed": "Provide socket manufacturer and pitch or clear mating-face photos with measured socket and contact positions, both power-terminal labels, and measured notch, bore and PCB dimensions.",
+        "rank": "40",
+        "url": "https://www.aliexpress.com/item/1005007039602344.html",
+        "logged_at": "2026-12-23T10:10:55+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_stepper_driver_tmc2209_v2_0_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Chip side DIR to EN on left, GND to VM on right. Auxiliary A1 to A3 unassigned, THM rear heat area only. All 20 marker locations and STEP faces checked. Both rear images agree to 0.07 mm but may repeat artwork. Provisional 2.54 mm pitch and 12.8 mm separation, verify clearances. No bodies, sink, copper or drills. DRC clear and 20 isolated labels expected.",
+    "stamp": [
+      "d1807cf092441b967ef4917436a01e7bbb2eceadcd5ab5b6cbe9ff4c0e513615",
+      "f56e1f9b22332a5d54fd293a8a430948e3ff4ae626f3286e80ea4b0baecd5399"
+    ],
+    "contacts": 20,
+    "location_only": 20,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 20
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "V2.0 rear-view pin diagram is available, but bare PCB and row geometry and three exposed auxiliary-contact functions are not established.",
+        "needed": "Measure selected board, rows, copper and heatsink; verify diagram orientation and the three auxiliary contacts on a specimen.",
+        "rank": "41",
+        "url": "https://www.aliexpress.com/item/1005010646278731.html",
+        "logged_at": "2026-12-23T02:19:52+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no scale",
+        "reason": "The V2.0 rear pin diagram can be mirrored once and separately shows three unlabelled auxiliary contacts, but the selected carrier has no documented bare PCB size, row pitch or independent coplanar span. Fitted header bodies obscure the edges and the alternate non-V2 diagram is not evidence for this version.",
+        "needed": "Measure the V2.0 bare PCB and both header rows, locate all three auxiliary contacts, and verify rear diagram orientation and heatsink clearance on the selected module.",
+        "rank": "41",
+        "url": "https://www.aliexpress.com/item/1005010646278731.html",
+        "logged_at": "2026-12-23T10:11:21+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "V2.0 rear diagram labels both rows but provides no independent metric scale and leaves three auxiliary contacts unlabelled; fitted headers obscure board edges.",
+        "needed": "Measured V2.0 bare PCB, row centres and pitch, auxiliary contact mapping and component clearances.",
+        "rank": "41",
+        "url": "https://www.aliexpress.com/item/1005010646278731.html",
+        "logged_at": "2026-12-23T14:16:04+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_display_led_ring_addressable_rgb_ws2812_16_led_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "16LED gallery 10 matched four asymmetric rim openings on Adrirobot WCMCU-2812B-16. Inspected A4 annulus, survey pages, pinout and CSV. Four drawing-only rear markers project to left, DI J1.1 highlighted then 5V J2.1, GND J3.1 and DO J4.1, separate horizontal leaders. STEP core and markers checked. DRC clean, four expected isolated label warnings. Estimated 68 outer and 54 inner mm, assume 1.6 mm laminate. Verify reverse variant, size, supply, copper and drills. Four openings, edge remnants, LEDs and passives omitted.",
+    "stamp": [
+      "b682a50795f13534da5e000af0186a4638cd91c4120f952dc2d652515482079f",
+      "9c3b0e7e8a29e3979957f1e6561bbb0205665e18c8088e05d102dc1973153752"
+    ],
+    "contacts": 4,
+    "location_only": 4,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 4
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected ring diameters and all connection contact locations are absent; the rectangular generator cannot represent an annular PCB.",
+        "needed": "Measure both diameters and thickness, document all contact locations and LED placement, and implement/test annular outline support throughout the study pipeline.",
+        "rank": "42",
+        "url": "https://www.aliexpress.com/item/1005009175897882.html",
+        "logged_at": "2026-12-23T02:20:29+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: missing diameters and contacts",
+        "reason": "The 16LED option shows an annular PCB, which the current outline generator can represent, but neither ring diameter nor a verified component span is documented. The selected image does not expose the reverse contact positions or identify every input/output pad; rotational symmetry cannot establish them.",
+        "needed": "Measure the selected ring inner and outer diameters, and supply straight-on front and rear images with each contact centre and label plus LED orientation.",
+        "rank": "42",
+        "url": "https://www.aliexpress.com/item/1005009175897882.html",
+        "logged_at": "2026-12-23T10:11:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected 16-LED ring has no documented inner or outer diameter or reverse contact map; LED symmetry cannot supply contact positions or metric scale.",
+        "needed": "Measured ring diameters and thickness and selected reverse with pad centres and labels.",
+        "rank": "42",
+        "url": "https://www.aliexpress.com/item/1005009175897882.html",
+        "logged_at": "2026-12-23T14:16:53+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Verified black GMT020-02 VER 1.1. Reflected rear header GND J1.1 through CS J1.7 matches CON7, CSV, pin guide and survey. A4 H1 to H4 at X 4.5 and 32.5, Y 2 and 60 mm. Nominal drawing bores 2.5 mm appear larger in photos. Verify on sample. OOMP pad candidate and STEP screen, active window, rear spacer and seven pin envelopes checked. Verify drills, post height, supply, ST7789 suffix and resolution. Flex and rear electronics omitted. DRC clear. Seven isolated label warnings expected.",
+    "stamp": [
+      "3a6dc0b7156a7f4374dff20428b2a6c174319db0f6f98d62deb44b7d461711cc",
+      "ef22ae89a1fac13f7178da8f876b63715c965bbdc1c16a9d4161689e3d7a26e2"
+    ],
+    "contacts": 7,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Carrier dimensions, pin pitch and mounting centers are not given; assumed photo scaling conflicts with the separately labelled display-module drawing.",
+        "needed": "Measure selected carrier and display, bores and all seven contacts; verify drawing correspondence, physical order and display technology.",
+        "rank": "43",
+        "url": "https://www.aliexpress.com/item/1005006423066286.html",
+        "logged_at": "2026-12-23T02:21:55+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: inconsistent scale",
+        "reason": "The selected GHT020-02 carrier has seven visible contacts, but the 35.7 by 51.2 mm technical drawing is for a GMT020-01 display module rather than explicitly this carrier. The earlier 2.54 mm assumed header pitch conflicts with that drawing and neither establishes the bare PCB scale.",
+        "needed": "Measure the selected carrier outline, four mounting bores and seven contact centres; identify the screen model and its width relative to the PCB.",
+        "rank": "43",
+        "url": "https://www.aliexpress.com/item/1005006423066286.html",
+        "logged_at": "2026-12-23T10:12:14+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "The 35.7 x 51.2 mm seller dimensions explicitly refer to GMT020-01 display module, not the GHT020-02 carrier, and do not establish its PCB or seven contact pitch.",
+        "needed": "Measured GHT020-02 PCB, four bores, seven contacts and display offset, or documented carrier and panel correspondence.",
+        "rank": "43",
+        "url": "https://www.aliexpress.com/item/1005006423066286.html",
+        "logged_at": "2026-12-23T14:17:43+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_stepper_driver_a4988_stepstick_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "A4988 Red. Rear flipped to chip-up trimmer below. EN to DIR left, VMOT to GND right with 2B 2A 1A 1B and separate GM and GL ground aliases. Compared all 16 centres in seller panel 6 to red StepStick reference. Different chip and via pattern. Assumed 2.54 mm grid, 15 by 19.8 mm approximate. All horizontal margins and both ends of each row within reading error. Verify centre positions, pitch, current limit, chip and sink fit. Inspected survey, A4, numbered pin guide, CSV and STEP with 16 drawing-only contacts. No bores, copper, drills, sink, header or chip bodies. DRC clear, 16 isolated label warnings expected.",
+    "stamp": [
+      "948fee958adb26b2c13380224a0447ffaed1d038681efbaa8dbd75c098a3db94",
+      "bdecb56d10c7e46381dc2cd6ee6c434216bfd7d3a3e1ba9546c8fa19d486ee13"
+    ],
+    "contacts": 16,
+    "location_only": 16,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 16
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected red carrier has no established bare PCB dimensions or physical functions for its two fitted rows.",
+        "needed": "Measure PCB and row geometry, obtain readable both-face photos, and verify all pin functions, chip marking and heatsink fit.",
+        "rank": "44",
+        "url": "https://www.aliexpress.com/item/1005003985501966.html",
+        "logged_at": "2026-12-23T02:22:47+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no independent pitch",
+        "reason": "Selected A4988 Red pack shows two fitted rows and separate heatsinks, but the exact red board has no dimensioned outline or documented row pitch. The visible header appearance alone does not establish a reference, and its contact functions are not labelled legibly.",
+        "needed": "Measure the red PCB and both header rows, provide a clear front and reverse pin-label photograph, and confirm heatsink envelope and device marking.",
+        "rank": "44",
+        "url": "https://www.aliexpress.com/item/1005003985501966.html",
+        "logged_at": "2026-12-23T10:12:42+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected red carrier has no stated PCB dimensions, row pitch or row spacing and photographs do not resolve the full contact legends; heatsinks are separate.",
+        "needed": "Measured selected red PCB and two rows, legible pin mapping and heatsink clearance.",
+        "rank": "44",
+        "url": "https://www.aliexpress.com/item/1005003985501966.html",
+        "logged_at": "2026-12-23T14:18:52+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, pinout and A4 against selected listing and rotated seller VCC VOUT GND diagram. Seller states 8 x 10 mm PCB; candidate header pitch and row center estimated; lens and projecting pins are simplified clearance envelopes. DRC zero and three expected isolated_pin_label warnings. Verify pin orientation, lens axis/clearance and electrical limits on a specimen.",
+    "stamp": [
+      "196e8df21f4aacf61a2da82e1513fe17687cca24e1fe4b7856df02b8398b1ca4",
+      "47bfb3f883d4182e1100782b06590682c9d58c17ac3eee879bb45b9aa82f67dd"
+    ],
+    "contacts": 3,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 3
+    }
+  },
+  "electronic_breakout_power_voltage_regulator_linear_ams1117_3_3_three_pin_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected survey, pinout and A4 against selected option. Seller claims 8.6 x 12.33 mm for 3.3 V version; VIN OUT GND derived by rotating its labelled photo. Candidate header pitch and position estimated, projecting pins approximated, rear regulator omitted. DRC zero and three expected isolated_pin_label warnings. Measure board, verify orientation, fitted regulator and thermal limits.",
+    "stamp": [
+      "f49f30856d2cc6fdf0c7c6c4ff6d156962b530e4181b69dd6abf9da05725910e",
+      "da475ef6fb5ca4010c02b4db9a8e4170dc870f295ed84b4aa447f84ac96fe0a1"
+    ],
+    "contacts": 3,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 3
+    }
+  },
+  "electronic_breakout_interface_usb_serial_cp2102_usb_a_five_pin_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Reviewed selected CP2102 Red listing and survey, pinout and A4. Seller size and five visible labels recorded; USB plug envelope and header positions estimated. DRC clean; five isolated pin-label ERC warnings expected for interface-only schematic. Verify chip, PCB, plug and logic levels on a sample.",
+    "stamp": [
+      "12a76e198e779bc3f631d38b33eaa853fce10d8361636c6aabe0634cac40dd34",
+      "37d0475b52f9094ee00f783b716f33babc19c4c699112fa8b40b334c97780abb"
+    ],
+    "contacts": 5,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    }
+  },
+  "electronic_breakout_interface_serial_rs232_ttl_max3232_db9_female_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Inspected pin guide, A4, both survey pages, CSV and STEP. Chip face up with TTL on top. J1 VCC through GND, J2 A1 to A5 and J3 B1 to B4 are local tail positions of one socket. J4 LUGL and J5 LUGR at sides. 15 rear markers only, 15 expected isolated labels. Bodies and copper omitted. Verify assumed 2.54 mm pitch, both hole webs, host and anchor edge margins within photo uncertainty, shell overhang, socket pin numbers and serial directions.",
+    "stamp": [
+      "e07d1dcefd83f452d3b1187feba0d310ec68f686b1c03820ff5356c1285c9b51",
+      "69833d5f793a6756070316a9c57b4f5985b4cf9e24e60651aadb5646b539b499"
+    ],
+    "contacts": 15,
+    "location_only": 15,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 15
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected photos do not resolve the four-pin physical signal order or DB9 contact mapping; buyer reports TX/RX marking ambiguity.",
+        "needed": "Clear selected-board pin map or continuity measurements of the TTL header and DB9 contacts, including actual TX/RX direction.",
+        "rank": "48",
+        "url": "https://www.aliexpress.com/item/1005008264187706.html",
+        "logged_at": "2026-12-23T02:41:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: ambiguous PCB boundary and DB9 mapping",
+        "reason": "The selected female board reverse shows four host joints and staggered five-plus-four D-sub joints, but the 31.3 by 28 mm arrows do not clearly exclude DB9 overhang. The oblique views do not establish a calibrated bare-board plane or relate solder joints to mating pin numbers; TX/RX direction remains disputed.",
+        "needed": "Measure the bare PCB and both staggered joint rows and provide the DB9 connector part or continuity map, four host labels, and an electrical TX/RX direction check.",
+        "rank": "48",
+        "url": "https://www.aliexpress.com/item/1005008264187706.html",
+        "logged_at": "2026-12-23T10:13:13+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected female adapter shows four header joints and nine staggered DB9 tails; enlarged front reads VCC RXD TXD GND but direction remains unverified. The 31.3 x 28 mm arrows do not clearly isolate the bare PCB from DB9 overhang, so rear plane and tails cannot be calibrated reliably.",
+        "needed": "Measure the bare PCB and provide a calibrated perpendicular rear view or measured solder-tail centres; verify DB9 mating order and TX/RX direction.",
+        "rank": "48",
+        "url": "https://www.aliexpress.com/item/1005008264187706.html",
+        "logged_at": "2026-12-23T11:30:46+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Detached 31.3 and 28 mm arrows do not isolate bare PCB edges from DB9 shell and retaining hardware; rear joint plane lacks independent calibration.",
+        "needed": "Measured bare PCB and rear joint centres, socket-to-tail mapping and confirmed host RX/TX direction.",
+        "rank": "48",
+        "url": "https://www.aliexpress.com/item/1005008264187706.html",
+        "logged_at": "2026-12-23T14:19:46+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_audio_amplifier_stereo_pam8403_volume_control_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Verified A4, pinout, CSV, both survey pages and STEP core, five illustrative bodies and nine contacts. HW-012 component face with shaft up. J1 R- R+ L+ L-, J2 PWR- to PWR+, J3 L G R. Description 1 gives bare dimensions. Rear photos support clipped corner but J1.1 differs by up to 0.62 mm. Verify all lower edge and both end margins, signs, thread, panel and side overhang. No mounting bores identified. Small parts and hardware omitted. Nine expected isolated labels with no copper or drills.",
+    "stamp": [
+      "3a9bcf1ff2c28b13c3985f28d97d9c7c2e5be71b54dc810c18cd7bcf811591cf",
+      "884cdd1e32768970d35907ad15721434e39d4f3a34d7ba92426139c5a40e84fb"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Speaker-output polarity and bare PCB/shaft geometry are not sufficiently clear; the seller size describes the product rather than explicitly the bare board.",
+        "needed": "Legible contact map showing both speaker polarities plus measurements of PCB and potentiometer shaft, thread and position.",
+        "rank": "49",
+        "url": "https://www.aliexpress.com/item/1005008741597709.html",
+        "logged_at": "2026-12-23T02:42:00+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: assembly size ambiguity",
+        "reason": "The exact listing shows the shaft projecting beyond the PCB and nine edge contacts, but its 30 by 20 by 15 mm product size excludes the shaft without identifying the bare board edges or the potentiometer housing extent. No independently known coplanar span supports scaling; speaker polarity remains unreadable.",
+        "needed": "Measure bare PCB dimensions and shaft axis/overhang, provide a labelled image or continuity check of both speaker pairs and measure all nine pad centres.",
+        "rank": "49",
+        "url": "https://www.aliexpress.com/item/1005008741597709.html",
+        "logged_at": "2026-12-23T10:13:39+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Product dimensions exclude the shaft but do not define bare PCB extent or potentiometer housing; no independent scale and speaker polarity is unreadable.",
+        "needed": "Measured bare PCB and contact centres, speaker polarity, shaft and thread dimensions.",
+        "rank": "49",
+        "url": "https://www.aliexpress.com/item/1005008741597709.html",
+        "logged_at": "2026-12-23T14:20:42+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_reflectance_infrared_tcrt5000_comparator_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Trimmer up with bent header right. Verified VCC through GND, DO and AO against the plan, both faces, CSV and pinout. A4, survey and Edge.Cuts agree at X24 Y7 with a 3 mm estimated hole. STEP confirms underside optics and four rear markers. Four expected isolated labels. Verify all header edge margins within photo uncertainty, pitch, bore fit, pin voltage and optical height. Bodies illustrative, no contact drills or copper.",
+    "stamp": [
+      "6aeea519ca325cae126c31849320251076e22a95fe3aa6c9eef5d46bba5c1304",
+      "eecf155d4595d7cb08ee77ab8efcfa81d133b2925d8d882162571d074f43422f"
+    ],
+    "contacts": 4,
+    "location_only": 4,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 4
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller schematic names four signals but does not tie them to physical header positions; bare board size and hole centre are not supplied and AI size conflicts with the image.",
+        "needed": "Clear physical pin order and measured PCB size and mounting-hole centre for the selected board.",
+        "rank": "50",
+        "url": "https://www.aliexpress.com/item/1005006794737606.html",
+        "logged_at": "2026-12-23T02:42:52+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: no reliable scale",
+        "reason": "The selected one-piece option still displays the elongated board and a mounting bore, but no bare PCB dimensions or documented header pitch are provided. The seller calls the hole M3 without specifying its actual diameter, and its schematic does not orient the four named signals to the physical header.",
+        "needed": "Measure bare PCB and bore centre/diameter, four header centres and optical-sensor overhang, and provide a legible physical pin-order photo.",
+        "rank": "50",
+        "url": "https://www.aliexpress.com/item/1005006794737606.html",
+        "logged_at": "2026-12-23T10:14:08+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "M3 mounting-hole description supplies no precise bore diameter or board scale; four physical header positions are not mapped by the schematic.",
+        "needed": "Measured selected PCB, bore and four contact centres and legible physical header order.",
+        "rank": "50",
+        "url": "https://www.aliexpress.com/item/1005006794737606.html",
+        "logged_at": "2026-12-23T14:21:43+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_temperature_probe_adapter_one_wire_ds18b20_screw_terminal_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Reviewed dimensioned seller image and front and reverse layouts; both connector endpoints DAT and GND align top to bottom. The hole positions, pitches and clearance bodies are estimates; terminal/header continuity and passive values remain unverified. DRC clean, six expected isolated-label ERC warnings. Native terminal STEP unavailable; candidate pads only.",
+    "stamp": [
+      "cda56a73745b97560e31384e72a0dd1f37e4b40419107704e3ce5992a39e201b",
+      "cbd449827e188ff62e6987bef69b09936c66018e306b9b1c1f5004b6f90fe959"
+    ],
+    "contacts": 6,
+    "location_only": 0,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    }
+  },
+  "electronic_breakout_sensor_soil_moisture_capacitive_v1_2_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Text upright, tip left. Checked J1 GND VCC AOUT top to bottom, outer square P1 and round P2 P3 separately with unknown function. Six rear markers and expected isolated labels. Inspected CSV, pinout key, both survey pages, A4 and STEP. Metric dimensions and projected taper agree. Excluded inch width and V2.0 manual. Verify side notches, end clearance, pad construction, pitch and cable mapping. No bores seen. No copper, drills or lead modelled.",
+    "stamp": [
+      "f83e77c37a89647b15fb1dd8f517c378f610c296456beddeba21101087fe6237",
+      "38cf634877d59c2a8d71a4f4e498bbc298a5e48b8a7907b0a9a40237a4b316b5"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller gallery and description conflict on width, and the pointed PCB contour and physical socket contact order are not measured; current study generator is rectangular.",
+        "needed": "Measured bare pointed outline and contact map, reconcile seller width claims, then implement and test matching nonrectangular geometry support.",
+        "rank": "52",
+        "url": "https://www.aliexpress.com/item/1005010018899273.html",
+        "logged_at": "2026-12-23T02:56:43+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: inconsistent dimension evidence",
+        "reason": "The selected V1.2 probe has a pointed contour now supported by the generator. Its wiring graphic labels 3.9 by 0.63 inches but appears not to scale and includes the plug in length; the description instead claims 98 by 23 mm. These conflicting widths and the plug overhang cannot establish the bare PCB or socket-contact geometry.",
+        "needed": "Measure bare PCB width, tip and shoulder profile and length independently of the plug, and provide the three socket contact centres and physical signal order.",
+        "rank": "52",
+        "url": "https://www.aliexpress.com/item/1005010018899273.html",
+        "logged_at": "2026-12-23T10:14:52+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Wiring graphic 3.9 x 0.63 inch fails photo_measure aspect check; separate listing image claims 98.4 x 23 mm and 87.3 mm span, and plug inclusion and socket contacts are unclear.",
+        "needed": "Measure pointed bare PCB, plug overhang and socket contacts and reconcile 16 versus 23 mm width claims.",
+        "rank": "52",
+        "url": "https://www.aliexpress.com/item/1005010018899273.html",
+        "logged_at": "2026-12-23T14:23:29+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_gpio_expander_i2c_mcp23017_16_channel_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Compared guide, CSV, paired survey and A4. PB7 to PB0 above PA0 to PA7 after supply pairs. J3 and J4 run INTB to VCC, two left bores mirror to right. 32 drawing-only centres and isolated labels. Verify socket overhang, mating order, drill geometry and address bridges on sample.",
+    "stamp": [
+      "62da05e89e71f293b69d08b01ae9ebde9fd2bc22c1dc369963bda8039071eab8",
+      "44d6cc3a8d709199aebcd935d28481c479f2b7b56084e8c336d96ad6b4382b61"
+    ],
+    "contacts": 32,
+    "location_only": 32,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 32
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller supplies two port rows and dimensions, but the six-contact cable socket's physical order and relationship to the separate solder contacts are not established.",
+        "needed": "Obtain a clear socket contact map and continuity plus hole positions and socket footprint geometry for the selected board.",
+        "rank": "53",
+        "url": "https://www.aliexpress.com/item/1005008105806886.html",
+        "logged_at": "2026-12-23T02:57:45+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: socket and address geometry",
+        "reason": "Exact seller drawing establishes 38 by 23 mm, two ten-contact rows and 2.54 mm pitch; rear photo shows six solder pads and the separate PH2.0 housing. The visible housing obscures its six mating contacts, and the A0/A1/A2 address links are not resolved sufficiently to distinguish accessible contacts from component pads. Continuity between socket and solder pads is not established.",
+        "needed": "Provide clear close-up of PH2.0 mating face and A0/A1/A2 links with positions, identify the six exposed-pad legends and verify socket-to-pad continuity; measure socket overhang and mounting centres.",
+        "rank": "53",
+        "url": "https://www.aliexpress.com/item/1005008105806886.html",
+        "logged_at": "2026-12-23T10:16:45+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Reviewed reverse-photo row endpoints VM to GND and PWMA to GND mirrored to component face, plus complete guide and corrected schematic. Sixteen contacts are drawing-only; copper, drills and ground continuity require a sample. DRC clean with sixteen expected isolated-label ERC warnings; loose headers and passives omitted.",
+    "stamp": [
+      "959c5b1f1ab57c8f33007494dac2f23c4ed747c4508a3d276174b3d38bbe1721",
+      "f60af469710eb8029f3900cb04adda268b44e7d1c88cb92eb65ff5d5654d7c74"
+    ],
+    "contacts": 16,
+    "location_only": 16,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 16
+    }
+  },
+  "electronic_breakout_interface_logic_level_shifter_bidirectional_txs0108e_8_channel_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Reviewed the dimensioned image, two row endpoints UA to OE and UB to GND after clockwise rotation, full guide and five-row schematic. Twenty contacts are drawing-only; copper, drilling, hole dimensions and supply/OE limits require sample verification. DRC clean; twenty isolated-label ERC warnings expected.",
+    "stamp": [
+      "0c1624c5d857d499abc1ab1af256e3ca49a2609f88a182106e1b87d8f6215cd9",
+      "582140ec88f9aee73e138865dfd6c726c0c1f7be265099851c232b2bbc0a33f0"
+    ],
+    "contacts": 20,
+    "location_only": 20,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 20
+    }
+  },
+  "electronic_breakout_interface_usb_c_socket_breakout_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Blue 1pcs. Seller panels 9 to 11 identify blue size and both faces. Verified rounded PCB, STEP, A4, pin guide, survey, CSV and schematic. Socket opens up. CC2 SBU1 D+ D- CC1 SBU2 VBUS GND across J1. One receptacle with 12 visible solder tails and four projected shell anchors. All 24 positions drawing only. No copper, lead drills, connector bodies or plug mapping. Verify curved bore webs, thickness, socket clearance and continuity. DRC clear. ERC 24 isolated labels expected.",
+    "stamp": [
+      "eb187e63ebf8fece0605d12fde2395f01412398432a6f7dbfe232f29e94acd46",
+      "c29197bd8b38545d62eb85fa2ee3f7fa8ed813ede976d9ab712929c504a6ccec"
+    ],
+    "contacts": 24,
+    "location_only": 24,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 24
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Blue pin legends are visible, but seller dimensions describe red finish and may refer to a differently shaped option; the blue PCB and USB-C contact routing are not established.",
+        "needed": "Measured blue bare PCB, hole centres and receptacle geometry plus verified connector-to-header map and resistor population.",
+        "rank": "57",
+        "url": "https://www.aliexpress.com/item/1005009015653966.html",
+        "logged_at": "2026-12-23T03:16:02+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: variant-specific scale",
+        "reason": "The selected blue image shows eight labelled pads and two bores, but red, blue and green layouts differ. The description assigns 21.6 by 14.2 mm to red finish, and the generic listing title 16P to 2.54 does not explicitly identify the blue eight-position row as its reference.",
+        "needed": "Measure the blue PCB outline, its eight-pad pitch and two bores, and provide the selected receptacle mapping and resistor identification.",
+        "rank": "57",
+        "url": "https://www.aliexpress.com/item/1005009015653966.html",
+        "logged_at": "2026-12-23T10:17:41+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected blue board has eight labelled pads and two bores, but 21.6 x 14.2 mm and 2.54 mm description is associated with red finish and cannot be attributed to the different blue layout.",
+        "needed": "Blue-specific board, bore and eight-pad measurements, socket routing and verified row pitch.",
+        "rank": "57",
+        "url": "https://www.aliexpress.com/item/1005009015653966.html",
+        "logged_at": "2026-12-23T14:24:44+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_rotary_position_magnetic_encoder_as5600_white_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Reviewed front-image endpoints VCC to GND and DIR to GPO, guide, four-hole A4 and survey. Seven contact locations and all board and bore dimensions are photo estimates; confirm sensor alignment, magnet spacing and conflicting 3.3/5 V claims. DRC clean; seven isolated-label ERC warnings expected.",
+    "stamp": [
+      "02ab2f26a226f5186f472b60561af338646931402998562473987b3e73817707",
+      "c8560c7ef988e03eafa2f1894b33d48d3641d7f09d4c039c95ba86b3ba9f0d9f"
+    ],
+    "contacts": 7,
+    "location_only": 7,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    }
+  },
+  "electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress": {
+    "status": "blocked",
+    "stage": "listing",
+    "reason": "AliExpress reports item 1005006966187922 unavailable in the current UK location. No blue MQ-2 variant or gallery to verify.",
+    "needed": "Restore access to the original listing or provide scaled photos of the blue MQ-2, including all four joints, board edges and sensor height.",
+    "rank": "61",
+    "url": "https://www.aliexpress.com/item/1005006966187922.html",
+    "logged_at": "2026-12-27T16:05:51+00:00",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller ships board colour randomly blue or green; selected images do not establish physical header pin order or board and sensor dimensions.",
+        "needed": "A measured blue specimen or clear selected-variant images with pin markings, mounting centres and sensor-can dimensions, plus confirmation of available colour.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T03:25:14+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Geometry recovery: colour and scale ambiguity",
+        "reason": "MQ-2 option photo shows the blue Flying Fish board, but seller description says blue or green PCB is shipped randomly. No board dimensions, header pitch or selected sensor-can diameter are documented; the raised can cannot serve as a coplanar scale.",
+        "needed": "Confirm a selectable blue board or supply photos of the actual blue unit, measure its bare PCB, bores and header, and identify pin order and sensor can clearance.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T10:18:57+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Blue MQ-2 option has no measured PCB or verified header pitch; seller states blue or green is shipped randomly and raised sensing can is not a coplanar scale.",
+        "needed": "Measured blue PCB, holes and four contacts, sensor envelope and confirmed colour/layout.",
+        "rank": "61",
+        "url": "https://www.aliexpress.com/item/1005006966187922.html",
+        "logged_at": "2026-12-23T14:28:12+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_sound_microphone_amplifier_agc_max9814_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "MAX9814 amplifier side J1.1 GND to J1.5 AR. Five drawing-only contacts checked against both faces, CSV, schematic and pin guide. STEP and sheets show two estimated bores and simplified rear capsule and IC. Loose strip, passives, copper and contact drills omitted. Five isolated labels expected. Square OOMP pad differs from round photo and left only 0.422 mm at corner in trial. Row near edges within reading error. Check 10.16 mm span, edge webs, hole sizes and microphone clearance on sample.",
+    "stamp": [
+      "57c81d2277f57655014434a8fd21943fd43dec3861c84b45fa2530b672124428",
+      "5d417f85d5045356170d74af3f2da22b0937dbe591125f6593be01320d235f9f"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected MAX9814 photographs are oblique and do not establish board dimensions, mounting positions or microphone envelope; other listing images depict a different MAX4466 board.",
+        "needed": "Measured MAX9814 board or dimensioned straight-on selected-variant views, with microphone height and hole centres.",
+        "rank": "62",
+        "url": "https://www.aliexpress.com/item/1005006468621971.html",
+        "logged_at": "2026-12-23T03:26:10+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected MAX9814 images are oblique and provide no independently established board dimension or verified pitch; the loose header is not a scale.",
+        "needed": "Obtain a dimensioned drawing or straight-on calibrated photograph with independently measured PCB dimensions and mounting-hole centres.",
+        "rank": "62",
+        "url": "https://www.aliexpress.com/item/1005006468621971.html",
+        "logged_at": "2026-12-23T10:20:22+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "MAX9814 selected board has no independently documented dimensions or row pitch; loose header and raised microphone cannot establish a scale.",
+        "needed": "Measured MAX9814 PCB, five pads, mounting holes, microphone envelope and confirmed functions.",
+        "rank": "62",
+        "url": "https://www.aliexpress.com/item/1005006468621971.html",
+        "logged_at": "2026-12-23T14:29:17+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "KY-038 J1 AO G + DO matches the photo and CSV. Inspected forked A4, survey, schematic, guide and STEP. Eleven drawing-only contacts including S, G, + and four unknowns. Eleven isolated labels expected. No contact copper, drills, resistors, LEDs or pin bends. Check J3 J4 J6 edge margins within reading error, opening about 4.1 mm, 9.3 vs printed 8.5 mm fork, actual pitch and conflicting voltage claims.",
+    "stamp": [
+      "62a423211ace904142133a91a5f9511d31393eaae42cecab7482445086d463df",
+      "dfa3c2014081814bd3baccd549527370d87ecdfa4bbdacfe60e08c6c273260c8"
+    ],
+    "contacts": 11,
+    "location_only": 11,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 11
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected KY-038 board has a forked, non-rectangular microphone end that the study generator cannot represent, and the seller gives conflicting supply ranges.",
+        "needed": "Support for measured forked PCB outlines and microphone envelope, plus verified supply range.",
+        "rank": "63",
+        "url": "https://www.aliexpress.com/item/1005007037346128.html",
+        "logged_at": "2026-12-23T03:26:59+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Custom forked outlines are now supported, but the selected listing does not establish PCB dimensions or a sufficiently resolved calibration for the fork and hole centres; supply claims also conflict.",
+        "needed": "Measure the selected PCB outline, fork and mounting hole relative to a verified scale; independently verify its supply range.",
+        "rank": "63",
+        "url": "https://www.aliexpress.com/item/1005007037346128.html",
+        "logged_at": "2026-12-23T10:20:45+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Forked selected KY-038 lacks a verified board scale and unobscured slot, bore and four-contact geometry in the same plane; seller voltage claims conflict.",
+        "needed": "Measured forked PCB, slot, bore and four contacts with independent scale and confirmed supply limits.",
+        "rank": "63",
+        "url": "https://www.aliexpress.com/item/1005007037346128.html",
+        "logged_at": "2026-12-23T14:29:58+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Labelled face up, row runs from VCC at top to SDD at bottom. Six estimated drawing-only contacts, loose header and omitted sensor/passives. Two bore centres and copper need physical measurement; six isolated-pin ERC warnings are expected.",
+    "stamp": [
+      "173d20885813d2a8e1f845c402b31db1c092d8b9e11a618837a9b11abbabce5b",
+      "5e92a5c0425f8d46a5684b697a4261b30b3ebbbb9dccd298510b995cb59e2fd6"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    }
+  },
+  "electronic_breakout_sensor_environmental_temperature_humidity_sht31_d_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "SHT31-D VIN through SDA below, A1 A2 above and P possible fiducial. Seven drawing-only contacts and seven expected isolated labels. Provisional 2.54 mm pitch checked against upper pair. Verify edge gaps, 3.1 mm opening and disc clearance. No header, vent, rear components, contact drills or copper. Confirm chip and functions on sample. Inspected STEP, survey, A4, warning, CSV and guide.",
+    "stamp": [
+      "050541bf760cbe2e6e71142ab9366b3db00e27bdea718a0d5d81c8fa2d147ce4",
+      "de63955cb82c4ec52b2767b9198068ba0763362b2939b19116154ec26aebcd07"
+    ],
+    "contacts": 7,
+    "location_only": 7,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "The selected photo shows two extra exposed contacts without readable labels, while the seller describes three auxiliary pins without mapping; geometry and actual sensor identity are not specified.",
+        "needed": "Measured specimen with clear photos or continuity checks mapping both auxiliary contacts, plus PCB and mounting dimensions.",
+        "rank": "65",
+        "url": "https://www.aliexpress.com/item/1005006939280040.html",
+        "logged_at": "2026-12-23T03:35:42+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected SHT31-D photo shows four labelled pads and two auxiliary pads, but no readable auxiliary mapping or independently established scale; the seller describes three auxiliary signals.",
+        "needed": "Obtain calibrated front and rear images or a measured board, identify both auxiliary pad functions and verify the sensor marking.",
+        "rank": "65",
+        "url": "https://www.aliexpress.com/item/1005006939280040.html",
+        "logged_at": "2026-12-23T10:21:05+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected SHT31-D image shows four main and two unlabelled auxiliary pads, but no independently verified metric scale; three described auxiliary functions are not physically mapped.",
+        "needed": "Measured PCB, bore and six contacts; trace two auxiliary pads and confirm sensor identity.",
+        "rank": "65",
+        "url": "https://www.aliexpress.com/item/1005006939280040.html",
+        "logged_at": "2026-12-23T14:30:38+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_environmental_air_quality_temperature_humidity_ens160_aht21_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Sole advertised ENS160+AHT21 board, pictured AHT30. Verify delivered sensor. VIN to INT checked on both faces, CSV, schematic and pinout. Eight drawing-only locations with expected isolated labels. Provisional 2.54 mm pitch. A4 and STEP checked for U-slot, web and bore. Measure these, clearances and rails. No loose header, contact copper or drills, vents or small passives.",
+    "stamp": [
+      "d5977c37568cc06ac2c6e2da0d54cb7962c26eba2b626c8fbe20313b9f49fd7c",
+      "713711b6271e9e3f5bbfb70761ef68b0e597b5f20a3aa2a094fae3d3b35b1514"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected board has a U-shaped through-PCB isolation slot around a sensor; existing study geometry cannot represent it, and slot dimensions are not specified.",
+        "needed": "Measured slot and mounting geometry and validated generator support for board cutouts; verify sensor identity and board voltage.",
+        "rank": "67",
+        "url": "https://www.aliexpress.com/item/1005007487109675.html",
+        "logged_at": "2026-12-23T03:36:25+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The U-shaped cutout is supported by the outline generator, but listing images do not supply a verified PCB dimension or contact pitch to calibrate its width and remaining web.",
+        "needed": "Measure the PCB and slot, including inside radii, web width, mounting hole and pad positions, or provide a calibrated drawing.",
+        "rank": "67",
+        "url": "https://www.aliexpress.com/item/1005007487109675.html",
+        "logged_at": "2026-12-23T10:21:25+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Front and reverse show the U-slot and eight labelled contacts, but no verified PCB dimension or pitch scales the slot and web.",
+        "needed": "Measured PCB, U-slot and web, mounting bore and eight contact centres with confirmed sensor identity.",
+        "rank": "67",
+        "url": "https://www.aliexpress.com/item/1005007487109675.html",
+        "logged_at": "2026-12-23T14:31:15+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_input_touch_capacitive_controller_mpr121_v12_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Labelled face up, top row GND to 3V3 and bottom row E0 to E11. Eighteen estimated drawing-only contacts; loose headers, controller and passives omitted. Verify supply conflict and contact positions on sample; eighteen isolated-pin ERC warnings expected.",
+    "stamp": [
+      "97b7bd4fa8819c4520e3e5da06eb1583237b2940f9e77eb45a19a71bb639b8f1",
+      "0aa73a2981653380187643fd2ce91e82fcb8991f6667dd7db1401e2fc5a9ecac"
+    ],
+    "contacts": 18,
+    "location_only": 18,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 18
+    }
+  },
+  "electronic_breakout_interface_programmer_usb_serial_ch340g_esp_01_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "HW-305 socket left A1-A4 then B1-B4 square at B4. U1-U4 tails, L1/L2 uncertain locators, T1/T2 shell tabs. Sixteen drawing-only positions and expected isolated labels. Survey, guide, CSV, A4 and STEP agree. Simplified plug and socket, no contact drills, copper, radio or verified boot wiring. J1.1 margin within reading error. Measure length, overhang and continuity before use.",
+    "stamp": [
+      "20c58c450dd12b4bdff44f3835138e09d0686388df70d1579ca0a325a5498de5",
+      "61e9061544ac425a3cba3a39afb1ca50948156873de73d5caf6d2a0c98059f0d"
+    ],
+    "contacts": 16,
+    "location_only": 16,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 16
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "The fitted 2-by-4 ESP-01 socket has no board-specific contact mapping in the selected listing, and the current mixed-study connector model does not support this socket.",
+        "needed": "Measured socket pin map and boot wiring, board dimensions, plus validated dual-row fitted socket support.",
+        "rank": "69",
+        "url": "https://www.aliexpress.com/item/1005006939440457.html",
+        "logged_at": "2026-12-23T03:44:12+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "connector",
+        "reason": "Selected adapter has an eight-way female socket, but listing does not map its contacts or show sufficient rear-tail detail and calibrated board geometry; a male header would misrepresent the assembly.",
+        "needed": "Measure the bare PCB and socket, identify a matching OOMP female socket, and obtain continuity-tested contact mapping including GPIO0 boot wiring.",
+        "rank": "69",
+        "url": "https://www.aliexpress.com/item/1005006939440457.html",
+        "logged_at": "2026-12-23T10:21:44+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Rear shows two rows of four female-socket tails but no calibrated PCB scale or physical contact-to-signal map; boot-mode wiring is unverified.",
+        "needed": "Measured PCB and eight socket-tail centres, continuity mapping and boot-mode method.",
+        "rank": "69",
+        "url": "https://www.aliexpress.com/item/1005006939440457.html",
+        "logged_at": "2026-12-23T14:32:01+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_vibration_switch_sw_420_comparator_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Checked five gallery photos and eight seller panels. Description 2 and 3 correct the tentative middle pin to GND. Left J1 from DO through GND to VCC, rear J2 A1 above J3 A2 viewed through front. CSV, guide, both survey pages, A4 and 600E97 agree. Two rear views support all five drawing-only markers and H1. Seller 32 x 14 nominal, aspect suggests about 13.5 high. Verify spacing, lands, drills, estimated 3.5 bore, switch, trimmer access, output levels and overhang on sample. STEP core, markers and ten approximate bodies checked. No copper or wiring, clean DRC, five isolated label warnings expected.",
+    "stamp": [
+      "41b8fe5894062daf22d7567fc4db8203167dca90a7808c6f172520013d77a964",
+      "3534e5f16772d312814cdcd97b59f2ca9363b5d82ebf3f609b32b23b71c3817c"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller names VCC/GND/DO but provides no unambiguous physical header orientation or PCB dimensions; photo silkscreen cannot be read reliably.",
+        "needed": "Clear labelled board image or measured specimen establishing header order, PCB and mounting geometry, and sensor/trimmer clearances.",
+        "rank": "70",
+        "url": "https://www.aliexpress.com/item/1005008554781036.html",
+        "logged_at": "2026-12-23T03:44:58+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The oblique front and back views leave the three fitted contact labels unreadable and give no verified dimensional scale; the seller signal list does not establish physical order.",
+        "needed": "Obtain a calibrated perpendicular PCB photo or measurement and a readable close-up or continuity-tested order of VCC, GND and DO.",
+        "rank": "70",
+        "url": "https://www.aliexpress.com/item/1005008554781036.html",
+        "logged_at": "2026-12-23T10:22:02+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Three header joints and a separate bore are visible but no verified PCB dimensions or pitch establish their metric positions; physical labels remain provisional.",
+        "needed": "Measured board, three joints and bore, confirmed silkscreen and component clearances.",
+        "rank": "70",
+        "url": "https://www.aliexpress.com/item/1005008554781036.html",
+        "logged_at": "2026-12-23T14:32:43+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_power_monitor_current_voltage_ina226_cjmcu_226_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Rechecked no welding option and gallery 5 rear against the square ALERT pad and front artwork. Survey, CSV and guide agree on VCC to ALERT and VIN GND GND VOUT. Three independent ground labels. A4 bores at X 16 mm. Nine drawing-only contacts, nine isolated labels. Verify R010 vs R10, height, drills, terminal polarity and VBUS routing on a sample.",
+    "stamp": [
+      "67aa94309c8c064ad86b905aef2565a81e1ba22c7448005fc9d09e61e63dd42c",
+      "39db1ea5d82f35474fa12051399c6aff6511b3f691b68a860ed6c6d9647c8ee2"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Physical terminal and header pin mapping is not established, and a buyer reports fixed VBUS wiring inconsistent with the seller high/low-side claim.",
+        "needed": "Measured specimen and continuity map for terminals, VBUS, shunt and header, plus hole centres and component ratings.",
+        "rank": "71",
+        "url": "https://www.aliexpress.com/item/1005010311920166.html",
+        "logged_at": "2026-12-23T03:45:45+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller gives 20.1 by 27 mm and shows four terminal holes plus a header, but views are oblique without independent coplanar controls for valid correction; terminal polarity and VBUS wiring remain disputed.",
+        "needed": "Obtain a perpendicular calibrated front and rear view or measured hole centres, and continuity-check terminal polarity and VBUS before electrical claims.",
+        "rank": "71",
+        "url": "https://www.aliexpress.com/item/1005010311920166.html",
+        "logged_at": "2026-12-23T10:22:39+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Provisional 2.54 mm pitch. Header MIN MID S left to right, B1 to B3 lower and T1 to T3 upper. Nine drawing-only contacts match CSV, both survey pages, guide, code A0F7C7 and rear reflection. Two bores on A4 agree with estimate. H1 and H2 webs in both axes inside reading uncertainty. Verify before drilling. Plus on gallery 2 alone, check MID and sensor extension. STEP core, markers and twelve simplified bodies checked. No DRC errors, nine isolated pin warnings from intentionally unwired schematic.",
+    "stamp": [
+      "5935d1f8c4cb128654388672f335e337dc37281a67526038197e4ea6f4bae87a",
+      "74ed750532ebd17ea43c54e03e4511c6fdaaaa418e5ce372fda83eebcd56a79f"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected image does not unambiguously label all three header contacts and provides no dimensions or sensor overhang measurement.",
+        "needed": "Measured board and continuity or clear labelled evidence for all header positions, hole centres and Hall package orientation.",
+        "rank": "72",
+        "url": "https://www.aliexpress.com/item/1005006396288261.html",
+        "logged_at": "2026-12-23T03:46:34+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected black PCB has two visible holes and a projecting Hall package, but no verified bare-board scale and no complete readable physical header map.",
+        "needed": "Measure the bare PCB, hole centres and separate sensor projection, and establish header order and Hall device marking.",
+        "rank": "72",
+        "url": "https://www.aliexpress.com/item/1005006396288261.html",
+        "logged_at": "2026-12-23T10:22:58+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Black selected carrier shows two holes and three contacts but no measured bare PCB or verified pitch; projecting Hall body cannot define its edge and centre contact is unmapped.",
+        "needed": "Measured carrier, two holes and header centres, contact mapping and Hall package envelope.",
+        "rank": "72",
+        "url": "https://www.aliexpress.com/item/1005006396288261.html",
+        "logged_at": "2026-12-23T14:33:19+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_magnetic_linear_hall_ky_024_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Seller panel and two faces agree on forked HW-484 layout. AO G + DO top to bottom. S above G with PLUS and P5 through P9 separate. CSV, pinout, A4 and two survey pages checked with 487284. Verify fork radius, 3.8 opening, supply, auxiliary nets and sensor reach. J2 J3 J4 J6 J9 edge distances within reading error, J9 possibly fiducial. STEP checked including fork and approximate bodies. Twelve drawing-only markers, no contact drills. DRC clean, twelve isolated label warnings due to omitted wiring.",
+    "stamp": [
+      "f890fd6f70dbd06cc95d5352ecd1d9fd7ce0672dc76c615416b54a3414888ade",
+      "ec998a69cbea5a2d3e88a5780a4e6b9ff297c3efd80c4d6ea8f28269caa6649a"
+    ],
+    "contacts": 12,
+    "location_only": 12,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 12
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected board has forked sensor-end tabs and projecting Hall sensor, which the current rectangular study generator cannot represent.",
+        "needed": "Measured fork and sensor geometry, mounting position and validated non-rectangular PCB support.",
+        "rank": "73",
+        "url": "https://www.aliexpress.com/item/1005007037199663.html",
+        "logged_at": "2026-12-23T03:47:18+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Forked outlines are supported, but this oblique listing provides no verified PCB dimensions or scale for tab lengths, central hole and sensor projection.",
+        "needed": "Measure bare board outline, both fork tabs and hole, and separately measure the projecting Hall package and trimmer clearance.",
+        "rank": "73",
+        "url": "https://www.aliexpress.com/item/1005007037199663.html",
+        "logged_at": "2026-12-23T10:23:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Fork and Hall projection are visible separately but listing has no verified scale for internal contour, mounting bore or four contact centres.",
+        "needed": "Measured PCB fork outline and bore, four joints and Hall projection with sensing face.",
+        "rank": "73",
+        "url": "https://www.aliexpress.com/item/1005007037199663.html",
+        "logged_at": "2026-12-23T14:33:56+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Labelled reverse face up, row VCC to ADDR; five drawing-only contact locations and two photo-estimated bores; sensor, loose header and passives omitted. Verify aperture and dimensions on specimen. Five isolated-pin ERC warnings expected.",
+    "stamp": [
+      "4782dc6f3d70a43d63db7a550a0e1d2298d624bdc3e696338e2b0b1b6ddb5e4d",
+      "4de799ea3504bb0e6cd142e620d2fb777b701a98662b9b4742a301c601958569"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    }
+  },
+  "electronic_breakout_output_digital_to_analog_i2c_mcp4725_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component face up, row OUT to GND2; six drawing-only contacts and two photo-estimated bores. GND1 and GND2 remain independent pending continuity; verify dimensions and omitted DAC and passives on a specimen. Six isolated-pin ERC warnings expected.",
+    "stamp": [
+      "08ea57720eefb00f7ad9a22d2cd6dbf33918335b05b657536579b281a0f17bc5",
+      "f4fdee046b1ebb72d68ec38bc8b4e7242e724ece6f2587c0e67a8e64eeae16bc"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    }
+  },
+  "electronic_breakout_sensor_motion_accelerometer_adxl345_gy_291_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Component face up, left row GND to SCL; eight drawing-only contacts and two photo-estimated bores. Axes, dimensions, sensor and passives require specimen verification. Eight isolated-pin ERC warnings expected.",
+    "stamp": [
+      "c30a43bbd585c89c2dac4e7915f46f6f9781c0d7e62669741ffff9f3a41253bc",
+      "9d6d246aca222555641317d145810934ac978ec4efeeb13a45bbbb99f723a178"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    }
+  },
+  "electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "W5500 Lite, V455. Checked both faces, survey, A4 outline, schematic, CSV and print guide. Controller up and jack opens left. J1 G G MO SCK CS NT and J2 G V V NC RST MI from opening. Check NT, polarity and all short legends. J3 to J6 are twelve rear tails, J7 and J8 are separate shield tabs. 26 estimated positions only. Confirm both occupied openings, jack overhang, header and tail edge clearances on a sample. No copper, drills, connector bodies or verified plug mapping. Mirrored tab text fixed. DRC clear. ERC 26 isolated labels expected.",
+    "stamp": [
+      "f06239d26adf1c8d57bf689691a12e4cac83546c634cec410cf6d325463cd6d2",
+      "9e8a8401ea60593ef540ab9fa372198e914fb8fc0d20e8f7cb2041fadce77d43"
+    ],
+    "contacts": 26,
+    "location_only": 26,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 26
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "The exact listing gives board and assembly sizes but does not show readable physical signal order for the two fitted headers or the shielded RJ45 connections.",
+        "needed": "Clear front and reverse photos or measured board with header pin mapping and RJ45 position, magnetics and cable insertion clearance.",
+        "rank": "77",
+        "url": "https://www.aliexpress.com/item/1005013701038947.html",
+        "logged_at": "2026-12-23T04:20:38+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller states 23 by 25 mm PCB and a larger assembly, but oblique views and the RJ45 housing obscure coplanar pin centres and socket footprint; signals and jack internals remain unreadable.",
+        "needed": "Obtain calibrated board views or measurements of both fitted header rows and RJ45 footprint and envelope; verify connector mapping and claimed voltage tolerance.",
+        "rank": "77",
+        "url": "https://www.aliexpress.com/item/1005013701038947.html",
+        "logged_at": "2026-12-23T10:23:39+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Oblique views, fitted header bodies and RJ45 shell obscure board-plane centres and outline; no independent plane check is visible.",
+        "needed": "Straight-on front and rear images with ruler or measured row centres and jack envelope on selected module.",
+        "rank": "77",
+        "url": "https://www.aliexpress.com/item/1005013701038947.html",
+        "logged_at": "2026-12-23T11:36:23+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Seller separates 23 x 25 mm PCB from assembly, but oblique views, header insulators and HR961160C shell hide PCB-plane row centres and jack tails without independent fit check.",
+        "needed": "Measured both six-way rows, rear jack tails, PCB edges, shell overhang and physical signal labels.",
+        "rank": "77",
+        "url": "https://www.aliexpress.com/item/1005013701038947.html",
+        "logged_at": "2026-12-23T14:34:37+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v2_1_blue_pcb_aliexpress": {
+    "status": "blocked",
+    "stage": "variant",
+    "reason": "All readable rear views show XY-MOS V921. Registered V2.1 unconfirmed. The 1pcs photo shows two blocks but assembly sizes conflict and prior output hardware discrepancy remains.",
+    "needed": "Confirm target revision with scaled photos of both faces of the delivered board, terminal construction and bore positions.",
+    "rank": "78",
+    "url": "https://www.aliexpress.com/item/1005009684335384.html",
+    "logged_at": "2026-12-27T17:16:33+00:00",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Exact listing selected 1pcs MOSFET Trigger depicts conflicting physical connector arrangements: description image shows one input terminal and output solder holes, while another product image shows two fitted terminals; buyer reports output solder holes. Bare PCB dimensions and terminal polarity/order are not established. Seller 5-36 V and 15 A/400 W ratings remain unverified.",
+        "needed": "Obtain photos and measurements of the actual selected XY-MOS V2.1 specimen, including both faces, terminal and solder-hole mapping, PCB dimensions and mounting-hole centres.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T04:22:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "identity",
+        "reason": "The exact selected option mixes two-terminal photos with a one-terminal/output-hole depiction and a buyer confirms output holes; the delivered assembly cannot be identified confidently or calibrated.",
+        "needed": "Confirm the delivered XY-MOS V2.1 connector population with a sample or seller clarification, then measure PCB and test terminal polarity and ratings.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T10:23:59+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected two-block images conflict with same-option buyer report of output solder holes; no independently calibrated four power and control contacts or certain delivered assembly.",
+        "needed": "Confirmed selected specimen and measured PCB, all power/control positions and fitted terminal construction.",
+        "rank": "78",
+        "url": "https://www.aliexpress.com/item/1005009684335384.html",
+        "logged_at": "2026-12-23T14:35:31+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_display_tft_lcd_spi_st7735s_128x160_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Checked 1pcs gallery, matching front and rear panel 2, pinout leaders and caption, table, CSV, both survey pages, A4, short link 49DFCF and STEP core, eight markers and five bodies including rear U4. Display facing up with flex below, GND left through BL right. Zero DRC and ERC errors, eight expected isolated labels. Assumed 2.54 mm pitch, estimated four holes and clipped outline. Verify hole webs, row clearance, aperture, flex and stack on sample. ST7735 rear vs ST7735S title and TFT silk vs OLED field unresolved. Check supply and backlight. No pad drills or copper.",
+    "stamp": [
+      "9b4507d570a40cf4ab803972326cb38fd2f4c1f0e6a5cb11b6488a2dd020b362",
+      "5bae049faa52f4ebd6283e2dabcb513af31fdede672a75622735842cd4cf3742"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Exact selected listing shows eight loose-header contacts labelled GND VCC SCL SDA RES DC CS BL and four mounting holes; PCB corners are clipped. Display window and PCB dimensions and offsets are not specified, and the listing inconsistently calls the display TFT and OLED.",
+        "needed": "Measure the selected board outline including clipped corners, four mounting-hole centres and display/window offset and dimensions; confirm panel technology and supply.",
+        "rank": "79",
+        "url": "https://www.aliexpress.com/item/1005008974306385.html",
+        "logged_at": "2026-12-23T04:23:32+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected eight-contact carrier and clipped corners are visible, but 1.8 inch does not locate a measured diagonal or establish bare-PCB dimensions and pad scale; display technology labels conflict.",
+        "needed": "Measure the PCB, hole centres, clip sizes, contact spacing and display window and offset; confirm panel technology and controller.",
+        "rank": "79",
+        "url": "https://www.aliexpress.com/item/1005008974306385.html",
+        "logged_at": "2026-12-23T10:24:19+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected eight-pad clipped carrier has no measured PCB dimension or verified pitch; 1.8-inch display descriptor cannot calibrate its outline.",
+        "needed": "Measured PCB, four bores and eight contacts, display window and confirmed panel technology.",
+        "rank": "79",
+        "url": "https://www.aliexpress.com/item/1005008974306385.html",
+        "logged_at": "2026-12-23T14:36:13+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_current_hall_effect_acs712_20a_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Signed-in 20A selection, shared photo marked 30A. Verified survey, A4 outline, CSV and guide. J1 VCC OUT GND at right, J2 T1 to T2 at left from top. Five estimated centres only. No bodies, copper, drills or mounting bores. Via registration agrees within 0.14 mm. Measure 31 x 13 mm outline and J1 edge distances within 1.21 mm reading uncertainty. Verify range and terminal direction. Clean DRC, five expected isolated labels.",
+    "stamp": [
+      "6c278728e2ed6bb9572477c952f60f1e713efd5cf6e05ac087cb756658046ed0",
+      "9cd308d83eaaba05196012b9928e721c54354134bcdbf56f0bf99705b35aef96"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller states 31 x 13 mm PCB and selected image shows GND OUT VCC header and a two-position current terminal; chip marking and terminal direction are not legible. Board has no visible mounting holes, but terminal centres, pitch, extent and PCB trace isolation/current rating are not specified.",
+        "needed": "Measure the selected 20 A specimen and identify both terminal contacts and current direction, terminal pitch/centres, fitted device marking and relevant clearances; confirm ratings with appropriate evidence.",
+        "rank": "80",
+        "url": "https://www.aliexpress.com/item/1005009250838607.html",
+        "logged_at": "2026-12-23T04:24:30+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller claims 31 by 13 mm and GND OUT VCC is visible, but oblique photos conceal the two terminal pad centres and give no independent controls for perspective correction; the selected device marking is unreadable.",
+        "needed": "Measure both terminal pad centres and body clearance and the three header centres on the selected board; verify the chip marking, current rating and isolation independently.",
+        "rank": "80",
+        "url": "https://www.aliexpress.com/item/1005009250838607.html",
+        "logged_at": "2026-12-23T10:24:51+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Rear shows both terminal joints but the photographs are oblique with no independent reference for a checked plane fit; generic chip marking appears inconsistent with selected 20A.",
+        "needed": "Straight-on ruler photos or measured five contact centres and PCB outline; confirm 20A chip marking and terminal rating.",
+        "rank": "80",
+        "url": "https://www.aliexpress.com/item/1005009250838607.html",
+        "logged_at": "2026-12-23T11:37:15+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "31 x 13 mm seller claim lacks an independent plane check for five oblique rear joints; generic device marking appears inconsistent with selected 20A range.",
+        "needed": "Measured PCB, five joint centres and terminal envelope; verify selected chip and current rating.",
+        "rank": "80",
+        "url": "https://www.aliexpress.com/item/1005009250838607.html",
+        "logged_at": "2026-12-23T14:36:56+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_usb_c_pd_trigger_selectable_voltage_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Checked five-piece option and all front views, 26 drawing-only positions, guides and CSV, A4 outline, survey both pages, 811014 link and STEP board plus 26 markers and two illustrative boxes. USB opens left. Twelve local tails down in 2/8/2 groups, four shell tabs, 9 to 20 V selector pairs across and plus above minus on right. Zero DRC and ERC errors, 26 expected isolated labels. Bare edge aspect favours 23 x 11.5 over 23 x 12. No bore assumed. Rear unavailable. Verify thickness, edge gaps, output perforations, shell projection, toe mapping, 12 V link, polarity and supply. No copper or pad drills.",
+    "stamp": [
+      "a847a819b57c106668faedee71a5eef20d63e9c48ee0fd58c92924a3590c5f90",
+      "445b78e622e7953a8d9b42c15d1a63463af18669c382fb9544d41b8f525fafd7"
+    ],
+    "contacts": 26,
+    "location_only": 26,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 26
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller shows output + and - lands and a USB-C socket, but provides conflicting 11.5 mm versus 12 mm overall widths with uncertain bare-PCB versus socket extent; exact output-land and socket centres are not dimensioned. Voltage selector and fallback claims have not been verified.",
+        "needed": "Measure actual PCB, USB-C socket and + / - lands, provide clear close-up and continuity of selector pads, and verify requested-voltage and fallback behaviour.",
+        "rank": "81",
+        "url": "https://www.aliexpress.com/item/1005008115495704.html",
+        "logged_at": "2026-12-23T04:25:26+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The image labels 23 by 12 mm across the assembly; the socket obscures the lower PCB edge and text gives 11.5 mm width. The output lands and USB-C internal contact geometry are not dimensioned.",
+        "needed": "Measure the bare PCB separately from its USB-C socket, locate output and selector pads, identify the socket footprint, and test PD selection and fallback behaviour.",
+        "rank": "81",
+        "url": "https://www.aliexpress.com/item/1005008115495704.html",
+        "logged_at": "2026-12-23T10:25:18+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "23 x 12 mm image and 23 x 11.5 mm text describe module; USB shell obscures bare edge and output/configuration lands lack verified positions.",
+        "needed": "Measured PCB and socket overhang, output and configuration lands and USB solder contacts; verify voltage behavior.",
+        "rank": "81",
+        "url": "https://www.aliexpress.com/item/1005008115495704.html",
+        "logged_at": "2026-12-23T14:37:54+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_dc_to_dc_step_down_mp1584en_adjustable_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Selected adjustable gallery 2 shows 22 x 17 mm face-on board; gallery 5 labels input and output polarity by corner. Inspected survey, dimension sheet and pin guide: eight independently named drawing-only contact locations with estimated centres, no drills or copper, no assumed pair continuity. DRC clean; eight isolated-pin ERC warnings expected. Verify dimensions, contact construction, continuity and ratings on sample.",
+    "stamp": [
+      "851af12785d59ae7703773a9e7e4eb7ffa700ff5b95f47a8db17cb06abb7dd2f",
+      "2bb870ff6138090151e1c2f474b6088e14c27cba17c4c476885599bb812b0d7c"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller dimensioned image and description specify 22 x 17 mm; image shows two holes at each of four corner connection areas, with pair continuity and individual centres not dimensioned. Seller circuit ratings and controller are unverified.",
+        "needed": "Measure each of eight contact holes and bare PCB; confirm continuity of each pair and individual input/output polarities on the selected adjustable specimen.",
+        "rank": "83",
+        "url": "https://www.aliexpress.com/item/1005009628453769.html",
+        "logged_at": "2026-12-23T04:26:29+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_dc_driver_drv8833_dual_channel_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Guide, CSV, renders and sheet agree on L1-L6 and R1-R6 top down, D1 above, no separate mounting bores. 12 drawing-only positions and isolated labels. Header strips loose, verify rear orientation and contradictory sleep and alarm functions. 18.5 mm arrows versus 18.4 mm text.",
+    "stamp": [
+      "5f073288e3f27d48a6203da8ea051b7f24bf0ae18b7748556b2be0b0ebc2a1ae",
+      "b54db461e1440413a03a7cf707cbf56e65133906ea489cc7a1d8d46927c412dd"
+    ],
+    "contacts": 12,
+    "location_only": 12,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 12
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller description reverses ULT and EEP sleep/protection functions between sections, and physical row pin order remains illegible. Seller dimensions differ slightly at 18.4 versus 18.5 mm.",
+        "needed": "Obtain clear both-face photos of selected DRV8833 carrier and trace each pad, especially sleep and fault, to a verified pinout; confirm dimensions and rating.",
+        "rank": "84",
+        "url": "https://www.aliexpress.com/item/1005012665166822.html",
+        "logged_at": "2026-12-23T04:27:25+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller shows 18.5 x 16 mm while description says 18.4 x 16 mm; contact-row photo is small and tilted, without independent controls for perspective validation, and ULT/EEP functions conflict.",
+        "needed": "Measure row centres and PCB on the selected board, and use clear silkscreen or continuity tests to establish each physical signal and sleep/fault function.",
+        "rank": "84",
+        "url": "https://www.aliexpress.com/item/1005012665166822.html",
+        "logged_at": "2026-12-23T10:31:37+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_dc_to_dc_step_down_xl4015_cc_cv_two_trimmer_red_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Red 2PCS verified. Compared gallery 4 and selected pair against two matched red undersides including bores, vias, auxiliary pair and winding. Trimmers up, J1 IN+ to IN- at left and J2 OUT+ to OUT- at right from reflected solder joints. A1 square and A2 round unassigned. Checked all six drawing-only positions in guide, table, CSV, survey, schematic and STEP with twelve illustrative bodies, A4 hole table and ADD5AE link. No DRC or ERC errors, six expected isolated labels. Check J3 and bore edge webs, polarity, pitch, rear revision, controls and ratings on sample. No copper or contact drills.",
+    "stamp": [
+      "2a770cc4f014b35615d368e5c6440fcb1ceb7e8e5b6bdd17ef3537902975e204",
+      "8625f55ca2ce74b0bf57875daa4245652bbd03868086530cf1ae608e2db4f93a"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected red listing does not establish bare-PCB dimensions, terminal centres and polarity or mounting-hole positions; a buyer reports capacitor and diode substitutions compared with seller photos.",
+        "needed": "Measure the actual red board and terminal and hole positions, verify polarity and current/voltage adjustment mapping, identify delivered components and assess ratings.",
+        "rank": "85",
+        "url": "https://www.aliexpress.com/item/1005008646958482.html",
+        "logged_at": "2026-12-23T04:28:39+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected red board shows terminals and four mounting holes, but no verified PCB dimensions or terminal pitch; terminal bodies obscure pad centres and a buyer reports component substitutions.",
+        "needed": "Measure PCB, four hole centres and both terminal footprints and polarity on the delivered red variant; verify substituted components and safe ratings.",
+        "rank": "85",
+        "url": "https://www.aliexpress.com/item/1005008646958482.html",
+        "logged_at": "2026-12-23T10:31:58+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "New red-board drawing claims 52 x 26.5 mm and yields a consistent preliminary aspect, but terminal bodies hide four joints, two extra holes are unmapped and independent scale check is absent.",
+        "needed": "Measured terminal joints and polarities, bore diameters and extra-hole functions with independently checked PCB geometry.",
+        "rank": "85",
+        "url": "https://www.aliexpress.com/item/1005008646958482.html",
+        "logged_at": "2026-12-23T14:39:08+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "AEWL 1pc unsoldered. Reviewed both faces, all 11 centres, CSV, survey, schematic, A4, pin guide, linked board code and both STEP files. LRC to Vin along bottom, speaker minus left and plus right. Provisional 17.2 x 18.5 mm from candidate header. Check 3.5 mm terminal pitch, clips, bores and margins at LRC and Vin on a sample. Nine markers only. Copper, drills, components and wiring unverified. DRC clear on retry. Nine isolated labels expected.",
+    "stamp": [
+      "662a352637c6d1e304234331c6257a75b9c4eaedc4a0f7fd56fa3b97365a94d6",
+      "ace126e3339d9c9af2c75437e99ebe54087198694e822c6afc3585f8b33552b6"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "build",
+        "reason": "KiCad generated three PCB views and schematic but pcb drc --schematic-parity exceeded the existing 180-second timeout, so the build and visual review are incomplete. Selected BGA board is only inferred to match adjacent 18 x 19 mm variant.",
+        "needed": "Restore normal KiCad DRC execution, rerun this individual build and full validation and visual review, and verify dimensions and estimated contact centres on the selected BGA specimen.",
+        "rank": "86",
+        "url": "https://www.aliexpress.com/item/1005009759175798.html",
+        "logged_at": "2026-12-23T04:42:18+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The 18 x 19 mm label applies to an adjacent assembled variant, not explicitly to the selected unsoldered AEWL board. Previously entered outline, hole diameters and 2.54 mm pitch depend on that unverified transfer.",
+        "needed": "Measure or obtain a dimensioned view of the selected AEWL board itself, including corner shape, mounting bores and nine contact centres; then rerun full build and parity checks.",
+        "rank": "86",
+        "url": "https://www.aliexpress.com/item/1005009759175798.html",
+        "logged_at": "2026-12-23T10:32:27+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "18 x 19 mm arrows refer to adjacent assembled variant; selected AEWL geometry, hole sizes and 2.54 mm pitch remain unverified transfers.",
+        "needed": "Measured unsoldered AEWL PCB, bores and nine contacts, chip identity and loose hardware.",
+        "rank": "86",
+        "url": "https://www.aliexpress.com/item/1005009759175798.html",
+        "logged_at": "2026-12-23T14:40:29+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "AEWL photos agree on all eleven relative centres within 0.9 percent per axis. Only the neighbouring TQFN board has metric arrows. Seller manual and full description supply no AEWL scale. Earlier estimates withdrawn.",
+        "needed": "Measure the two bare AEWL edges or provide one calibrated perpendicular AEWL view. Confirm clips, bore diameters and nine contacts against photo_alignment.",
+        "rank": "86",
+        "url": "https://www.aliexpress.com/item/1005009759175798.html",
+        "logged_at": "2026-12-26T21:35:35+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Single pictured KY-006. Checked both faces, two-page survey, A4, CSV and pin guide table against header down S MID NEG then BZ_A plus and BZ_B minus. Seven centres checked. Xcluma PCB size only, rejected hole claims. Pitch, webs, case height and centre connection need a sample. OOMP short and long candidates unconfirmed. STEP core 1.51 vs nominal 1.6, seven bodies and five drawing-only contacts verified. DRC clean, ERC five isolated labels only. 5184E9.",
+    "stamp": [
+      "e82c7369e81b1b6551082473d9fe4e6ee69c64544b879b2d6867851dc7411aa9",
+      "4e542eb367d51006d7a0a8b1a31a6ba00bae3d6b8325b6c535c41d3aeaef3a22"
+    ],
+    "contacts": 5,
+    "location_only": 5,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 5
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller description discusses generic active and passive buzzers but does not provide the selected module PCB dimensions, three-header signal mapping or sounder and mounting-hole geometry; photo shows a fitted header and cylindrical sounder.",
+        "needed": "Obtain measured board and sounder dimensions, hole location and clear both-face header labels or continuity-tested pinout for the selected passive module.",
+        "rank": "87",
+        "url": "https://www.aliexpress.com/item/1005006181524488.html",
+        "logged_at": "2026-12-23T04:45:05+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected module has a fitted three-pin header and cylindrical buzzer, but the oblique listing has no verified PCB scale, housing dimensions or complete physical header mapping.",
+        "needed": "Measure the bare PCB, mounting hole, buzzer housing and opening and fitted header centres; continuity-check the physical pin functions.",
+        "rank": "87",
+        "url": "https://www.aliexpress.com/item/1005006181524488.html",
+        "logged_at": "2026-12-23T10:32:50+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "KY-006 carrier has no verified PCB scale, housing dimensions or complete physical header mapping; elevated buzzer is not a coplanar reference.",
+        "needed": "Measured PCB, hole and three contacts, full physical pin map and buzzer envelope.",
+        "rank": "87",
+        "url": "https://www.aliexpress.com/item/1005006181524488.html",
+        "logged_at": "2026-12-23T14:41:28+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "T1-T4 at left, A1B through B1A at right on guide and CSV. Four bores mirror correctly. 10 drawing-only joints and isolated labels. Terminal bodies omitted. Verify polarity, conflicting size and 0.6 mm minimum nominal web within photo error before mounting.",
+    "stamp": [
+      "4a0f806fb8bf0ad433ac2aaafdc617d00160d5b46528d8fa7b7623701ad0e8c9",
+      "93804d0857207118fe7a744ac401555b46bab18a6e8830e451b02087d49c1773"
+    ],
+    "contacts": 10,
+    "location_only": 10,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 10
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller specifies 28 x 21 mm PCB and 3 mm holes, but list order VCC GND AIA AIB BIA BIB differs from apparent physical photo label order; terminal assignments and hole centres are not dimensioned.",
+        "needed": "Verify actual header order and both terminal pairs on clear straight-on photos or a specimen; measure contact and hole centres and connector pitch and extent.",
+        "rank": "88",
+        "url": "https://www.aliexpress.com/item/1005011874313792.html",
+        "logged_at": "2026-12-23T04:45:47+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller states 28 x 21 mm and 3 mm bores, but the fitted terminals and header obscure PCB edges and pad centres in the face-on view; the exposed rear is oblique without independent correction controls.",
+        "needed": "Measure four bore centres and both fitted terminal and header pad locations, and verify physical signal order and terminal assignments on the selected board.",
+        "rank": "88",
+        "url": "https://www.aliexpress.com/item/1005011874313792.html",
+        "logged_at": "2026-12-23T10:33:22+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_temperature_thermocouple_spi_max6675_terminal_block_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "MAX6675 board only. Both faces and survey, CSV, A4, pin guide and table verified. Terminal up with plus left, GND VCC SCK CS SO then TC+ TC-. Jin Hua PCB 15.5 by 32 corroborated by rear header and ring, check width conflict, hole, ratings and clearance physically. No OOMP two-pole match at 7.57, bent length unresolved. Eight centres compared. STEP core 1.51 vs nominal 1.6, fourteen bodies and seven drawing-only contacts checked. DRC clean, ERC seven isolated labels only. 539C98.",
+    "stamp": [
+      "dd8ec2b4176a25e878395d218401b450aa8ad4c63dbcaf4222705231af88b558",
+      "522741130a82cc68a695d2a6ee5cc42e6e80cfa80f5d8e565cecced863d36fc4"
+    ],
+    "contacts": 7,
+    "location_only": 7,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected MAX6675 board photograph shows fitted screw terminal and five-pin header; seller image does not establish bare-PCB or connector dimensions and both header and thermocouple polarity labels are not fully readable.",
+        "needed": "Obtain straight-on both-face photos with legible signal and thermocouple polarity labels; measure PCB, fitted terminal and header locations and any mounting holes.",
+        "rank": "89",
+        "url": "https://www.aliexpress.com/item/1005008743977083.html",
+        "logged_at": "2026-12-23T04:46:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected board-only module has a five-pin fitted header and two-pole terminal; listing views do not establish a scale, terminal joint centres or fully legible signal and thermocouple polarity order.",
+        "needed": "Measure bare PCB, mounting hole, both connector footprints and header centres; verify physical labels and thermocouple polarity on a sample.",
+        "rank": "89",
+        "url": "https://www.aliexpress.com/item/1005008743977083.html",
+        "logged_at": "2026-12-23T10:33:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Board-only MAX6675 has five header and two terminal joints, but no verified PCB scale or complete readable signal and thermocouple polarity order.",
+        "needed": "Measured PCB, bore and seven joints with physical signal labels and thermocouple polarity.",
+        "rank": "89",
+        "url": "https://www.aliexpress.com/item/1005008743977083.html",
+        "logged_at": "2026-12-23T14:42:28+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_environmental_temperature_humidity_dht22_am2302_digital_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "1PCS single PCB hole version shown in detailed panels, cover differs. Checked survey, CSV, A4, both renders, pin guide and table. Sensor up, plus OUT minus then A1 to A3 and B1 B2 unassigned. Nine centres compared. STEP core 1.51 vs 1.6 nominal, window, bore, fourteen bodies and eight drawing-only contacts verified. Provisional 2.54 mm pitch assumed. Check version, header edge, cutout webs, polarity and tab projection physically. DRC clean. ERC eight isolated labels only. 169C9F.",
+    "stamp": [
+      "52ce32b07b5debb66261366e3389990abf4495a90545ac47f4d6b119f9f0fdde",
+      "6c9b87c33e7a644dbf39a557d44be1c314641d6e676bae2674214ad896a4862a"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "scale_warning": "Provisional scale · 2.54 mm pitch assumed",
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller gives overall size 38 x 15 x 10 mm and signals VCC GND Data, but physical header order and whether the dimensions include the projecting sensor tab are not established. Board and mounting-hole geometry remain unmeasured.",
+        "needed": "Measure bare carrier and projecting sensor outline, hole and fitted header positions; identify each physical VCC/Data/GND pin on the selected module.",
+        "rank": "90",
+        "url": "https://www.aliexpress.com/item/1005012659003301.html",
+        "logged_at": "2026-12-23T04:46:49+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Seller 38 x 15 x 10 mm is an overall assembly size; the vented sensor projects beyond and obscures the PCB edge, and the three fitted header functions are not mapped physically.",
+        "needed": "Measure the bare carrier and mounting hole separately from the sensor projection and verify the header signal order and mating cable.",
+        "rank": "90",
+        "url": "https://www.aliexpress.com/item/1005012659003301.html",
+        "logged_at": "2026-12-23T10:34:11+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Seller 38 x 15 x 10 mm describes the overall assembly; projecting sensor obscures bare PCB end and physical three-pin order is unmapped.",
+        "needed": "Measured PCB and housing/tab overhang, hole and header centres, physical pin order.",
+        "rank": "90",
+        "url": "https://www.aliexpress.com/item/1005012659003301.html",
+        "logged_at": "2026-12-23T14:43:29+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "1PCS. Checked the panel 11 dimensions and both faces against survey, A4, CSV and pin guide table. Header down minus plus S, B1 to B3 and T1 to T3 open. Both bores and nine positions compared. Check thin webs, spare contacts, pitch, receiver type and lens clearance physically. OOMP bend unresolved. STEP core 1.51 vs nominal 1.6, eleven bodies and nine drawing-only positions verified. DRC clean. ERC nine isolated labels only. 14874C.",
+    "stamp": [
+      "bcbac641bdec6b62b6260b20e680c3e111eef9df0a9622f29d454d2bea9b7f2c",
+      "228b498d053122cd36e0b55b9171c88824aef367294df9554c1766e1cd0d2d46"
+    ],
+    "contacts": 9,
+    "location_only": 9,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 9
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected receiver listing names multiple 1838 variants; expanded image includes confused specifications and lacks confirmed PCB and receiver dimensions or complete physical three-pin order. Two mounting holes are visible.",
+        "needed": "Measure the selected board, hole centres and receiver envelope; provide legible header labels or continuity mapping and confirm fitted receiver marking.",
+        "rank": "92",
+        "url": "https://www.aliexpress.com/item/1005006238555332.html",
+        "logged_at": "2026-12-23T04:47:13+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected receiver has two mounting bores and three fitted contacts, but no verified board scale, complete physical pin order or uniquely identified 1838 receiver variant.",
+        "needed": "Measure PCB, two bores and header centres; identify receiver package and lens orientation and continuity-check physical signal order.",
+        "rank": "92",
+        "url": "https://www.aliexpress.com/item/1005006238555332.html",
+        "logged_at": "2026-12-23T10:34:36+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Reverse shows two bores and three host joints, but no independently verified PCB scale, complete physical pin order or unique receiver identification.",
+        "needed": "Measured PCB, both bores and header centres, pin order and receiver marking.",
+        "rank": "92",
+        "url": "https://www.aliexpress.com/item/1005006238555332.html",
+        "logged_at": "2026-12-23T14:44:47+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_dc_to_dc_step_up_mt3608_adjustable_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "1 pcs four-pad board. Checked both faces, 7 locations, trimmer joint projection, pinout and table, survey, schematic, A4, CSV and both STEP files. VOUT at left and VIN at right, positives up. No separate mounting bores. Panel 16 short span supports 16 mm. Two views estimate 35.44 mm length. Verify against 37 mm module annotation on hardware. No contact copper, lead drills, internal wiring or bodies. Check plating, polarity, limits, tool access and thickness. DRC clear on retry. ERC seven isolated labels expected.",
+    "stamp": [
+      "9774999d2c82ce69a2a69c73e8c086ed4ea4614a26a08de94524c8a3de37eba8",
+      "7483719e59765faccc7b141cde66448d670ea76a9b92a5c0f8041875b1a156f3"
+    ],
+    "contacts": 7,
+    "location_only": 7,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller describes micro-USB input and 37 x 16 x 5 mm product but selected photo is a four-pad board without USB; dimensions and ratings cannot safely be attributed to the selected board. Pad centres and polarity need verification.",
+        "needed": "Measure the selected four-pad board and each contact, confirm input/output polarities and fitted controller and establish electrical limits.",
+        "rank": "93",
+        "url": "https://www.aliexpress.com/item/1005008598209388.html",
+        "logged_at": "2026-12-23T04:47:42+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "identity",
+        "reason": "Selected 1 pcs photo is a four-pad no-USB converter; the description mentioning micro-USB and 37 x 16 mm cannot be safely assigned to this pictured variant.",
+        "needed": "Obtain measured dimensions and four contact centres and polarity for the exact no-USB board; confirm controller marking and limits.",
+        "rank": "93",
+        "url": "https://www.aliexpress.com/item/1005008598209388.html",
+        "logged_at": "2026-12-23T10:35:04+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected four-pad no-USB image is not reliably matched to 37 x 16 mm description that mentions micro-USB input; no selected-specific scale.",
+        "needed": "Measured selected no-USB PCB and four pad centres, copper/drills, chip and trimmer envelope.",
+        "rank": "93",
+        "url": "https://www.aliexpress.com/item/1005008598209388.html",
+        "logged_at": "2026-12-23T14:45:43+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_logic_level_shifter_bidirectional_4_channel_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Selected 1PCS board has 15 x 12.8 mm seller dimensions; rear view shows two six-centre rows and loose header strip. Inspected pin guide, survey and A4 sheet. Twelve drawing-only positional contacts; actual functions, copper and drills and disputed regulator claim require specimen verification. DRC clean; twelve isolated-pin warnings expected. Rechecked the pin markers, PCB-style leaders and adjacent table after reprinting. CAD and pin CSV unchanged.",
+    "stamp": [
+      "dc96fd0dcd4efab61193a57d163dd0652ccd30d56a4102e4de8593e59cc036a1",
+      "de9462e6d58c82b2e159be420843514c2206c5ab910815efaab577bd0df4a23f"
+    ],
+    "contacts": 12,
+    "location_only": 12,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 12
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller claims onboard LDO, power indicator and reverse protection, but the photographed selected board appears to have only four MOSFETs and resistors. Full physical row mapping and actual supply requirements are not established despite the 15 x 12.8 mm image.",
+        "needed": "Trace both rows and supply rails on selected specimen or obtain reliable schematic, establish whether LDO exists, and measure row spacing and contact centres.",
+        "rank": "94",
+        "url": "https://www.aliexpress.com/item/1005012826711321.html",
+        "logged_at": "2026-12-23T04:48:20+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_motion_microwave_radar_rcwl_0516_green_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Checked enlarged gallery 3 and angled gallery 4. Main IC up, CDS through 3V3 top down at right, diagonal CDS pair and three rear adjustment pairs identified separately. Reviewed six estimated cutouts, survey, pin table and all 13 drawing-only contacts. No copper, electrical drills, components or antenna in the study. DRC clean and 13 expected isolated_pin_label warnings. REWL versus RCWL silk, voltage range, clearance and bores need sample verification. Thin edge webs within image uncertainty. Do not drill. Checked four local gallery originals against the description. The manual link returned a JPEG placeholder.",
+    "stamp": [
+      "16612fd8c0f8e89f8496889744b0ae1be3f1f710894ec5636b2820d631a62ac3",
+      "29767686dd410e76da50e5ecab7883561d5e0e573fc2c46f4c5291c2290ccf3a"
+    ],
+    "contacts": 13,
+    "location_only": 13,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 13
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Listing shows radar trace and edge contact holes but does not establish board outline dimensions, individual contact and mounting-hole positions or complete physical label order. Seller claims 4–28 V while buyer suggests 5–12 V.",
+        "needed": "Measure bare board, all holes and antenna keepout, map labelled edge contacts and confirm actual supply range and fitted control IC.",
+        "rank": "95",
+        "url": "https://www.aliexpress.com/item/1005004514421669.html",
+        "logged_at": "2026-12-23T04:48:47+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The exact listing depicts a green antenna-pattern PCB with edge contacts, but supplies no trustworthy PCB dimensions or known pitch and the input-voltage claims conflict.",
+        "needed": "Measure the bare outline and all contact and mounting-hole centres; verify actual board marking and input range while keeping the antenna artwork separate from the outline.",
+        "rank": "95",
+        "url": "https://www.aliexpress.com/item/1005004514421669.html",
+        "logged_at": "2026-12-23T10:40:19+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "New drawing claims 35.8 x 17.3 mm and shows five labelled edge pads plus six perimeter holes and extra CDS positions, but no independent scale check or hole diameters.",
+        "needed": "Independent measurements for PCB, all contacts, extra positions and six perimeter holes; verify conflicting input voltage claims.",
+        "rank": "95",
+        "url": "https://www.aliexpress.com/item/1005004514421669.html",
+        "logged_at": "2026-12-23T14:47:06+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_output_motor_stepper_driver_drv8825_stepstick_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Chip side up, trimmer top left. Two downward rows of eight, TP and projected rear PAD agree across the guide, table, survey and both faces. All 18 drawing locations and 29 clearance bodies checked in STEP. No DRC violations or ERC errors. Only 18 isolated labels. Reference outline estimate, no mounting holes seen. Candidate strips and fitted sink illustrative. Verify socket fit, cooling, copper, drills, polarity, obscured legends and both auxiliary features on a sample.",
+    "stamp": [
+      "0d951ee10d405c7fbc4b726a806913e8511603a872dcbec4986902c413d5d825",
+      "d9454956aae4a2149786408a916b10f8b2816c410315ce0168c084ee7899857c"
+    ],
+    "contacts": 18,
+    "location_only": 18,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 18
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Listing describes a DRV8825 carrier generically but photographs do not establish all 16 physical row signals, dimensions, fitted chip marking or heatsink/headers assembly for the sold purple board.",
+        "needed": "Obtain clear both-face labelled photos and measurements for the exact purple carrier, identify fitted chip, row positions, heatsink and thermal rating.",
+        "rank": "96",
+        "url": "https://www.aliexpress.com/item/1005006771742651.html",
+        "logged_at": "2026-12-23T04:49:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Purple carrier pictures show two header rows and heatsink but provide no verified PCB dimensions, visible sixteen-contact mapping, exact chip marking or reliable assembly state.",
+        "needed": "Measure the actual carrier and both row centres, read all sixteen board labels, and confirm whether headers and heatsink are supplied or fitted.",
+        "rank": "96",
+        "url": "https://www.aliexpress.com/item/1005006771742651.html",
+        "logged_at": "2026-12-23T10:40:48+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Purple DRV8825 carrier has no verified PCB size, row pitch or complete physical sixteen-contact mapping; heatsink assembly differs across images.",
+        "needed": "Measured purple carrier and both rows, physical signal map, device marking and heatsink assembly.",
+        "rank": "96",
+        "url": "https://www.aliexpress.com/item/1005006771742651.html",
+        "logged_at": "2026-12-23T14:47:58+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Host J1 at left SCL SDA H3 GND, display L1 to L16 along bottom and two link posts at right. Address bridges separate. Inspected both faces, pin table, CSV, schematic, A4, survey and STEP including 29 clearance bodies. 22 drawing-only contacts, no DRC violations or ERC errors, 22 isolated labels. Seller scale and pitch estimates require sample checks. No mounting holes seen. Check supply, display order, shunt, copper, drills and fit before use.",
+    "stamp": [
+      "e22bb771a416db3da30e809562cbae40e499976b8e463991c76a91c39d24f665",
+      "941490a2fc9ce00a7cbaf57a9a5be79cf12f819e0b6046ac8dcb83d492b72de5"
+    ],
+    "contacts": 22,
+    "location_only": 22,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 22
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected black backpack photo shows long soldered LCD row, trimmer and four-pin header; listing title conflates I2C and SPI and provides no verified display-row mapping, bare PCB dimensions or header positions.",
+        "needed": "Provide measured outline and connector locations and trace or labelled photos for all LCD and I2C contacts; confirm controller and supported protocol.",
+        "rank": "97",
+        "url": "https://www.aliexpress.com/item/1005006087330824.html",
+        "logged_at": "2026-12-23T04:49:42+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected backpack shows a long LCD solder row, fitted four-pin host header and jumper, but no independently documented row pitch or PCB dimensions and no reliable complete physical mapping.",
+        "needed": "Measure the bare PCB, LCD row and host header centres; inspect jumper and verify LCD and I2C pin assignments and actual PCF8574 marking.",
+        "rank": "97",
+        "url": "https://www.aliexpress.com/item/1005006087330824.html",
+        "logged_at": "2026-12-23T10:41:13+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected backpack has long LCD row, four-pin host and fitted jumper but no explicitly verified PCB dimensions, row pitch or complete physical mapping.",
+        "needed": "Measured PCB and LCD/host/jumper centres, physical signal map and controller identity.",
+        "rank": "97",
+        "url": "https://www.aliexpress.com/item/1005006087330824.html",
+        "logged_at": "2026-12-23T14:49:04+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_rain_comparator_interface_analog_digital_blue_pcb_aliexpress": {
+    "status": "blocked",
+    "stage": "metrology",
+    "reason": "Selected YL38 host and plate joints hidden. Flying Fish rear contradicts host order and shifts bore by 7.3 percent of PCB length. Other sellers show incompatible boards.",
+    "needed": "Scaled YL38 underside with all six solder joints, bare edges and opening rims visible. Confirm host orientation.",
+    "rank": "98",
+    "url": "https://www.aliexpress.com/item/1005008177136243.html",
+    "logged_at": "2026-12-27T19:16:36+00:00",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller specifies 55 x 40 mm for the separate rain plate, not the comparator board; selected kit photographs do not resolve interface PCB dimensions, physical control-header order or two-pin sensor connection mapping.",
+        "needed": "Measure comparator PCB and both fitted header positions, identify physical VCC GND AO DO order and plate contacts; verify LM393 marking.",
+        "rank": "98",
+        "url": "https://www.aliexpress.com/item/1005008177136243.html",
+        "logged_at": "2026-12-23T04:50:16+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The 55 x 40 mm seller size is for the separate rain plate; the selected comparator board has no established dimensions or verified physical four-pin and sensor connection order.",
+        "needed": "Measure comparator PCB and connector centres independently of the sensing plate; verify host order and two-pin sensor wiring on the selected kit.",
+        "rank": "98",
+        "url": "https://www.aliexpress.com/item/1005008177136243.html",
+        "logged_at": "2026-12-23T10:41:38+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "55 x 40 mm seller measurement belongs to separate rain plate; comparator scale and four host/two sensor physical contact mapping remain unestablished.",
+        "needed": "Measured comparator PCB, bore and six contacts, physical signal order and connector construction.",
+        "rank": "98",
+        "url": "https://www.aliexpress.com/item/1005008177136243.html",
+        "logged_at": "2026-12-23T14:49:58+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_sound_microphone_amplifier_adjustable_gain_max4466_purple_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Single pictured module. Gallery 4 gives 13.8 by 20.8 mm. Gallery 1 resolves the reverse. Four shared centres agree to 0.162 mm. Checked survey, pin guide, CSV, both faces, A4, schematic and STEP. Front OUT GND VCC in local order. Rear M1 M2 P1 functions unverified. Six drawing locations only. No contact copper, lead drills, component bodies or internal wiring. Check thin bore webs, thickness, microphone clearance and rear access. DRC clear after automatic retry. ERC six isolated labels expected.",
+    "stamp": [
+      "218dd47e7ae3e0df79bc56e44a6362b693ff9a6c3f0f167290e9e59297efb68d",
+      "7f974eb0ef5823099cccd83828b59733b81dc5e2adbd1efaeefa91e7649e61fa"
+    ],
+    "contacts": 6,
+    "location_only": 6,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 6
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller diagram shows OUT GND VCC and claims 2.4–5.5 V, but selected board and microphone dimensions, mounting-hole spacing and exact contact positions are not specified; component face and gain trimmer are on opposite sides.",
+        "needed": "Measure selected PCB, both mounting holes, microphone envelope and contact row; verify physical signal order and actual MAX4466 marking.",
+        "rank": "99",
+        "url": "https://www.aliexpress.com/item/1005010728064894.html",
+        "logged_at": "2026-12-23T04:50:45+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Both faces show microphone, reverse trimmer and OUT GND VCC contacts, but the listing supplies no independently established PCB or microphone dimension or pitch.",
+        "needed": "Measure PCB, two mounting bores, three contact centres and microphone and reverse-trimmer clearances on the selected board.",
+        "rank": "99",
+        "url": "https://www.aliexpress.com/item/1005010728064894.html",
+        "logged_at": "2026-12-23T10:42:03+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "MAX4466 both faces expose OUT GND VCC and reverse trimmer, but no independently established board size, microphone dimension or contact pitch.",
+        "needed": "Measured PCB, two bores, three contacts, microphone envelope and trimmer clearance.",
+        "rank": "99",
+        "url": "https://www.aliexpress.com/item/1005010728064894.html",
+        "logged_at": "2026-12-23T14:50:39+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_sensor_colour_rgb_i2c_tcs34725_double_hole_black_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Confirmed Black Double Hole. Sensor up, VIN GND 3V3 SCL SDA INT LED below left to right. Seller 25 mm bore span scales front, rear confirms nine positions after rotation and reflection. Checked both ear arcs, bores, seven drawing-only markers, approximate bodies, STEP core and assembly, A4 sheet, pin guide with table, CSV, schematic, survey faces and inventory. Two 2.54 mm candidates only. Verify estimated outline, screw clearance, row pitch, drills, IC and voltages. DRC clean, ERC seven isolated labels only.",
+    "stamp": [
+      "8f35c9e93746cc8c52f241620459f1b4c7f1dfb318b601c5df2e790fc7af3131",
+      "660a80c1dab2f37032e28a8dffc84e5828f1638e56678b95c323a7c5b9349281"
+    ],
+    "contacts": 7,
+    "location_only": 7,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 7
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected black variant has a nonrectangular PCB with two round projecting mounting ears; current rectangular study outline cannot represent it faithfully. Dimensions, hole centres and LED/sensor heights are not supplied. Photo labels VIN GND 3V3 SCL SDA INT LED.",
+        "needed": "Measure actual body and ear geometry, holes, contacts and component heights; add validated nonrectangular PCB outline support, then confirm device and pin functions.",
+        "rank": "100",
+        "url": "https://www.aliexpress.com/item/1005007729008989.html",
+        "logged_at": "2026-12-23T04:51:15+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Curved mounting ears are supported, but the selected Black Double Hole image supplies no independently verified pitch or dimension for ear radius, bore spacing or board size; loose headers do not establish scale.",
+        "needed": "Measure the outer ear arcs, bore centres and diameter, board envelope and seven contact centres; verify sensor and LED heights and actual device marking.",
+        "rank": "100",
+        "url": "https://www.aliexpress.com/item/1005007729008989.html",
+        "logged_at": "2026-12-23T10:42:32+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Black Double Hole image shows both curved ears and seven labelled contacts but no independently verified PCB dimensions, ear/bore size or pitch.",
+        "needed": "Measured body and ear contours, two bores, seven contacts and sensor/LED envelope.",
+        "rank": "100",
+        "url": "https://www.aliexpress.com/item/1005007729008989.html",
+        "logged_at": "2026-12-23T14:51:26+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_input_remote_control_servo_tester_purple_pcb_aliexpress": {
+    "status": "blocked",
+    "stage": "metrology",
+    "reason": "Checker underside yields a conditional bore rim fit but one web disappears within reading error. Fitted front hides common via and row bases. Bare converter has four extra edge contacts.",
+    "needed": "Measure checker outline, both bore centres and diameters, header pitch and knob envelope. Supply a scaled perpendicular photo of the fitted underside.",
+    "rank": "",
+    "url": "https://www.aliexpress.com/item/1005009566745868.html",
+    "logged_at": "2026-12-27T19:32:27+00:00",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Seller distinguishes checker servo tester with fitted potentiometer and pins from default resolver without potentiometer. The checker listing gives no board, mounting-hole or potentiometer dimensions and does not map its three physical pins.",
+        "needed": "Measure the exact checker variant and potentiometer, identify mounting holes and physical signal/power order, and confirm claimed supply range.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005009566745868.html",
+        "logged_at": "2026-12-23T04:51:54+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "The selected checker has a fitted knob and three-pin header distinct from the resolver, but its oblique image provides no verified bare-PCB scale, hole centres or contact mapping.",
+        "needed": "Measure checker PCB and mounting holes separately from potentiometer and knob overhang; identify its three physical header signals and confirm supply limits.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005009566745868.html",
+        "logged_at": "2026-12-23T10:43:00+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected checker has fitted knob and three-pin header distinct from resolver, but no verified bare PCB scale, hole centres or full physical contact mapping.",
+        "needed": "Measured checker PCB, hole and header centres, knob envelope, signal map and supply range.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005009566745868.html",
+        "logged_at": "2026-12-23T14:52:28+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_power_dc_to_dc_step_down_lm2596_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "Confirmed 1PCS LM2596. Input left and positives up. Verified guide, CSV, schematic, both survey pages and A4 coordinate table, both faces, component envelopes and STEP. Four corner power positions, two rear pairs and three trimmer joints. All 11 drawing-only. Seller arrows establish 43.3 by 21.2. Front and reflected rear bore check 0.071 mm. Both estimated webs within reading uncertainty. Verify screw clearance, polarity, current, rear nets and all drills. No accepted component match. DRC clean, ERC 11 isolated pin labels only.",
+    "stamp": [
+      "c70692de664cdd2051a3f543b3adb5bade313036392499dc90e3bcd83783e9ad",
+      "8b06e3f4f96d5bebec1757065a59a6d19a49f009c8df4f786257a970a90944a9"
+    ],
+    "contacts": 11,
+    "location_only": 11,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 11
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Selected blue LM2596 module has IN+/IN− and OUT+/OUT− direct-solder contacts, but bare-PCB outline, pad centres and mounting details are not dimensioned; the listing gives inconsistent operating-range endpoints.",
+        "needed": "Measure selected module and all four contact centres and copper, verify physical polarity, component marking and safe electrical limits.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005010001439374.html",
+        "logged_at": "2026-12-23T04:52:32+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "geometry",
+        "reason": "Selected blue converter identifies four input/output polarities but provides no independently verified PCB scale, contact centre dimensions or mounting-hole measurements.",
+        "needed": "Measure the selected bare board, four solder contacts and mounting holes; verify component marking, polarity and thermal limits.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005010001439374.html",
+        "logged_at": "2026-12-23T10:43:30+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "metrology",
+        "reason": "Selected blue LM2596 shows four labelled power lands and two mounting holes but no verified PCB scale, land centres or hole measurements.",
+        "needed": "Measured PCB, four land centres and copper/drills, mounting holes and component envelope.",
+        "rank": "",
+        "url": "https://www.aliexpress.com/item/1005010001439374.html",
+        "logged_at": "2026-12-23T14:53:52+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress": {
+    "status": "reviewed",
+    "review": "GUXINWAY GY-NEO6MV2. Checked header up VCC RX TX GND plus four unknown A1 A2 B1 B2 rear marks. Reflected X once using fifth opening. Pinout, table, A4 and both survey pages reviewed. STEP core and all eight drawing-only markers checked. DRC clean, only eight isolated label ERC warnings. Verify thin edge webs, holes, rear patches and levels on a sample.",
+    "stamp": [
+      "94a310085780d7eb112d19b3469ac321bb176d878fdf48fd98f129418a482285",
+      "3d6aacd0f17ba5db52e9ad09c6d0ccc51030bbfde7dc4e0184a7529ebe26e4f5"
+    ],
+    "contacts": 8,
+    "location_only": 8,
+    "drc": {},
+    "erc": {
+      "isolated_pin_label": 8
+    },
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "The seller specifies four mounting holes, but the selected board photo shows an additional large circular feature whose function and through-board status are unclear; mounting positions are also unmeasured.",
+        "needed": "A measured board or sufficiently clear front and back evidence establishing the extra feature, four hole centres and antenna connector clearance.",
+        "rank": "59",
+        "url": "https://www.aliexpress.com/item/1005010581779247.html",
+        "logged_at": "2026-12-23T03:23:51+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Listing unavailable",
+        "reason": "The exact configured item 1005010581779247 returns a page-not-found message in the visible in-app browser, including after reload; the selected option and both faces cannot be rechecked. The earlier large circular feature remains unresolved.",
+        "needed": "Restore the exact listing or provide dated images from that item showing both faces and the large circular feature, plus measured mounting and board dimensions.",
+        "rank": "59",
+        "url": "https://www.aliexpress.com/item/1005010581779247.html",
+        "logged_at": "2026-12-23T10:18:06+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Exact configured item 1005010581779247 still reports page not found in visible browser; selected board and circular feature cannot be rechecked.",
+        "needed": "Restore exact listing or obtain approved measured specimen and clear both-face evidence.",
+        "rank": "59",
+        "url": "https://www.aliexpress.com/item/1005010581779247.html",
+        "logged_at": "2026-12-23T14:26:03+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Signed-in visit to item 1005010581779247 returned page not found. No NEO-6M option or gallery.",
+        "needed": "Restore the configured item or provide scaled views of both faces showing the fifth circular feature, corner holes and header.",
+        "rank": "59",
+        "url": "https://www.aliexpress.com/item/1005010581779247.html",
+        "logged_at": "2026-12-26T19:22:26+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Item 1005010581779247 still reports page not found. No 1 PCS NEO-6M gallery to confirm the fifth feature or resolve 2 versus 3 mm bores.",
+        "needed": "Restore the exact item or supply scaled photos of both faces of this receiver with all openings and header positions.",
+        "rank": "59",
+        "url": "https://www.aliexpress.com/item/1005010581779247.html",
+        "logged_at": "2026-12-27T16:04:24+00:00"
+      }
+    ]
+  },
+  "electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress": {
+    "status": "pending",
+    "retry_action": "Verify current registration before building",
+    "history": [
+      {
+        "status": "blocked",
+        "stage": "evidence",
+        "reason": "Listing lacks board measurements and does not establish the physical order of the CAN terminal contacts; the terminal body obscures its markings.",
+        "needed": "Clear labelled terminal and header photographs or a measured board, including dimensions and mounting hole centres.",
+        "rank": "60",
+        "url": "https://www.aliexpress.com/item/1005012221661652.html",
+        "logged_at": "2026-12-23T03:24:36+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "Listing unavailable",
+        "reason": "Exact item 1005012221661652 returns page-not-found in the visible in-app browser; the requested selected option, rear terminal joints and host row cannot be rechecked. The previous absence of a measured board outline and CAN terminal order remains unresolved.",
+        "needed": "Restore the exact listing or provide dated selected-item front and rear photos, PCB dimensions, connector centres and CAN-H/CAN-L identification.",
+        "rank": "60",
+        "url": "https://www.aliexpress.com/item/1005012221661652.html",
+        "logged_at": "2026-12-23T10:18:27+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Exact configured item 1005012221661652 still reports page not found in the visible browser, preventing selected-board and terminal review.",
+        "needed": "Restore exact listing or obtain approved measured specimen, both faces and CAN terminal mapping.",
+        "rank": "60",
+        "url": "https://www.aliexpress.com/item/1005012221661652.html",
+        "logged_at": "2026-12-23T14:27:02+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Item 1005012221661652 returned page not found after sign-in. No MCP2515 option or photographs.",
+        "needed": "Restore the configured listing or supply scaled front and rear views with the header, jumpers and CAN terminal visible.",
+        "rank": "60",
+        "url": "https://www.aliexpress.com/item/1005012221661652.html",
+        "logged_at": "2026-12-26T19:23:07+00:00"
+      },
+      {
+        "status": "blocked",
+        "stage": "listing",
+        "reason": "Item 1005012221661652 still reports page not found. No MCP2515 option or gallery to check the SPI header, link positions or terminal order.",
+        "needed": "Restore the exact listing or provide scaled photos of both faces of the same board showing the host row, CAN terminal and jumpers.",
+        "rank": "60",
+        "url": "https://www.aliexpress.com/item/1005012221661652.html",
+        "logged_at": "2026-12-27T16:05:03+00:00"
+      }
+    ]
+  }
+}

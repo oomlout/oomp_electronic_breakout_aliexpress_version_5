@@ -1,0 +1,674 @@
+bip_39_2_word_array:
+- mistake
+- tornado
+bip_39_2_word_no_space: mistaketornado
+bip_39_2_word_space: mistake tornado
+bip_39_2_word_underscore: mistake_tornado
+bip_39_3_word_array:
+- mistake
+- tornado
+- upper
+bip_39_3_word_no_space: mistaketornadoupper
+bip_39_3_word_space: mistake tornado upper
+bip_39_3_word_underscore: mistake_tornado_upper
+bip_39_4_word_array:
+- mistake
+- tornado
+- upper
+- else
+bip_39_4_word_no_space: mistaketornadoupperelse
+bip_39_4_word_space: mistake tornado upper else
+bip_39_4_word_underscore: mistake_tornado_upper_else
+bip_39_full_array:
+- mistake
+- tornado
+- upper
+- else
+- elegant
+- castle
+- when
+- humble
+- blade
+- unable
+- call
+- rack
+bip_39_full_no_space: mistaketornadoupperelseelegantcastlewhenhumblebladeunablecallrack
+bip_39_full_space: mistake tornado upper else elegant castle when humble blade unable
+    call rack
+bip_39_full_underscore: mistake_tornado_upper_else_elegant_castle_when_humble_blade_unable_call_rack
+breakout_pcb_height: 21
+breakout_pcb_width: 18.4
+components:
+-   item: Five-pin header
+    marking: GND + SW DT CLK
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    quantity: 1
+    status: candidate
+-   item: Rotary encoder and switch
+    marking: shaft with flat side
+    quantity: 1
+    status: unmatched
+-   item: Knob cap
+    marking: black
+    quantity: 1
+    status: unmatched
+-   item: Chip passives
+    marking: reverse unseen
+    status: unmatched
+coordinate_system: Encoder face up, five-pin row along bottom, left pair of mounting
+    holes. Bore coordinates from centre with +Y up; connector and solids from upper
+    left with +Y down, mm.
+corner_radius_mm: 0
+description: Rotary encoder module with push switch, five-pin header and separate
+    knob cap.
+directory: parts/electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+electronics:
+    function: Rotary encoder and push switch with five external connections.
+    matching_notes: Local 2.54 mm five-pin straight footprint is a pitch candidate
+        only and is pads-only because the photo shows bent projecting tails. The encoder
+        and separate knob have no confirmed OOMP match; clearance envelopes are not
+        matched components.
+    placement_assumption: Component face up, holes left, header at bottom; legends
+        GND + SW DT CLK left to right.
+    unknowns: Measure bore positions, shaft and housing, header orientation and pitch;
+        verify phase behaviour and switch connections.
+geometry_evidence:
+    estimate: 'Gallery 1 near-normal front: board spans x approximately 213 to 394
+        and y 184 to 391 pixels. Five header centres span approximately 100 px; assuming
+        four 2.54 mm intervals gives 10.16/100 = 0.1016 mm/px. Outline estimates 181
+        by 207 px, or about 18.4 by 21 mm. Hole centres near (239,214) and (239,349)
+        give approximately [2.6,3.1] and [2.6,16.8] mm from upper left; visible openings
+        roughly 27 px suggest 2.7 mm diameter. Header at about x 6.5 through 16.66
+        mm, y 18.4 mm. Optical perspective and uncertain pixel positions limit accuracy.'
+    limits: Dimensions, assumed 2.54 mm pitch, 1.6 mm thickness, square corners, hole
+        diameter and shaft and knob geometry require physical verification.
+    note: No board, bore or shaft measurements supplied in the selected listing. Estimates
+        are based on assumed header pitch.
+hole_diameter_mm: 2.7
+id: electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+id_no_class: electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+id_no_size: electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+id_no_type: electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+identity_evidence: Selected 1 PCS photograph shows a black PCB with rotary shaft,
+    separate black knob, two mounting holes and a five-pin header marked CLK DT SW
+    + GND.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+        pad1_mm:
+        - 6.5
+        - 18.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - VCC
+        - SW
+        - DT
+        - CLK
+    kind: mixed
+    mask: Black
+    model_note: Encoder housing and shaft are estimated clearance shapes; separate
+        knob and encoder terminals omitted. Header footprint is pads-only with illustrative
+        bent tails.
+    numbering: Board positions left to right; local pad 1 assigned to GND, actual
+        pad shape unverified.
+    orientation: Encoder face up, mounting holes left, five-pin row at bottom.
+    pin_descriptions:
+        CLK: Encoder phase output; phase behaviour unverified.
+        DT: Encoder phase output; phase behaviour unverified.
+        GND: Ground connection per visible legend.
+        SW: Push-switch output; contact wiring unverified.
+        VCC: Supply connection marked plus; voltage unverified.
+    pin_names:
+        VCC: +
+    pinout_note: Component-side order GND + SW DT CLK. Check pad 1, shaft clearances
+        and switch wiring on a physical board.
+    placement: Candidate 2.54 mm pitch with photo-estimated row position. Header tail
+        geometry is illustrative.
+    row_order: GND + SW DT CLK left to right.
+    survey:
+    -   - Header
+        - GND + SW DT CLK left to right
+    -   - Mounting
+        - Two photo-estimated holes on left
+    -   - Outline
+        - Estimated from assumed header pitch
+    -   - Shaft
+        - Knob separate; verify fit and height
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005008796691020'
+    observations:
+    - Selected option shows one black board with rotary encoder and separate knob
+        cap. The gallery shows two mounting holes and a five-pin header.
+    - Gallery photograph labels the header CLK, DT, SW, + and GND; the push-switch
+        contact wiring and encoder phase behaviour are not tested.
+    - Seller title identifies KY-040 and advertises a 5 V rotary switch module; no
+        reliable PCB or shaft dimensions are supplied.
+    selected_variant: 'Color: 1 PCS'
+    source: Exact AliExpress listing in visible in-app browser; selected option, gallery,
+        specifications and expanded description images.
+    store: Monkey Electronic Kit Store
+md5: 8dfcafbc241478473e8b77171d8881d8
+md5_10: 8dfcafbc24
+md5_10_upper: 8DFCAFBC24
+md5_5: 8dfca
+md5_5_upper: 8DFCA
+md5_6: 8dfcaf
+md5_6_alpha: 5jfzjk
+md5_6_alpha_legacy: 5jfzj
+md5_6_alpha_upper: 5JFZJK
+md5_6_upper: 8DFCAF
+mounting_holes:
+-   - -6.6
+    - 7.4
+-   - -6.6
+    - -6.3
+name: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb Aliexpress
+name_proper: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb Aliexpress
+name_space: electronic breakout input rotary encoder ky 040 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT ROTARY ENCODER KY 040 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: mistake tornado upper else
+            bip_39_4_word_underscore: mistake_tornado_upper_else
+            breakout_pcb_height: 21
+            breakout_pcb_width: 18.4
+            components:
+            -   item: Five-pin header
+                marking: GND + SW DT CLK
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+                quantity: 1
+                status: candidate
+            -   item: Rotary encoder and switch
+                marking: shaft with flat side
+                quantity: 1
+                status: unmatched
+            -   item: Knob cap
+                marking: black
+                quantity: 1
+                status: unmatched
+            -   item: Chip passives
+                marking: reverse unseen
+                status: unmatched
+            coordinate_system: Encoder face up, five-pin row along bottom, left pair
+                of mounting holes. Bore coordinates from centre with +Y up; connector
+                and solids from upper left with +Y down, mm.
+            corner_radius_mm: 0
+            description: Rotary encoder module with push switch, five-pin header and
+                separate knob cap.
+            directory: parts\electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+            electronics:
+                function: Rotary encoder and push switch with five external connections.
+                matching_notes: Local 2.54 mm five-pin straight footprint is a pitch
+                    candidate only and is pads-only because the photo shows bent projecting
+                    tails. The encoder and separate knob have no confirmed OOMP match;
+                    clearance envelopes are not matched components.
+                placement_assumption: Component face up, holes left, header at bottom;
+                    legends GND + SW DT CLK left to right.
+                unknowns: Measure bore positions, shaft and housing, header orientation
+                    and pitch; verify phase behaviour and switch connections.
+            geometry_evidence:
+                estimate: 'Gallery 1 near-normal front: board spans x approximately
+                    213 to 394 and y 184 to 391 pixels. Five header centres span approximately
+                    100 px; assuming four 2.54 mm intervals gives 10.16/100 = 0.1016
+                    mm/px. Outline estimates 181 by 207 px, or about 18.4 by 21 mm.
+                    Hole centres near (239,214) and (239,349) give approximately [2.6,3.1]
+                    and [2.6,16.8] mm from upper left; visible openings roughly 27
+                    px suggest 2.7 mm diameter. Header at about x 6.5 through 16.66
+                    mm, y 18.4 mm. Optical perspective and uncertain pixel positions
+                    limit accuracy.'
+                limits: Dimensions, assumed 2.54 mm pitch, 1.6 mm thickness, square
+                    corners, hole diameter and shaft and knob geometry require physical
+                    verification.
+                note: No board, bore or shaft measurements supplied in the selected
+                    listing. Estimates are based on assumed header pitch.
+            hole_diameter_mm: 2.7
+            identity_evidence: Selected 1 PCS photograph shows a black PCB with rotary
+                shaft, separate black knob, two mounting holes and a five-pin header
+                marked CLK DT SW + GND.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+                    pad1_mm:
+                    - 6.5
+                    - 18.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                    - SW
+                    - DT
+                    - CLK
+                kind: mixed
+                mask: Black
+                model_note: Encoder housing and shaft are estimated clearance shapes;
+                    separate knob and encoder terminals omitted. Header footprint
+                    is pads-only with illustrative bent tails.
+                numbering: Board positions left to right; local pad 1 assigned to
+                    GND, actual pad shape unverified.
+                orientation: Encoder face up, mounting holes left, five-pin row at
+                    bottom.
+                pin_descriptions:
+                    CLK: Encoder phase output; phase behaviour unverified.
+                    DT: Encoder phase output; phase behaviour unverified.
+                    GND: Ground connection per visible legend.
+                    SW: Push-switch output; contact wiring unverified.
+                    VCC: Supply connection marked plus; voltage unverified.
+                pin_names:
+                    VCC: +
+                pinout_note: Component-side order GND + SW DT CLK. Check pad 1, shaft
+                    clearances and switch wiring on a physical board.
+                placement: Candidate 2.54 mm pitch with photo-estimated row position.
+                    Header tail geometry is illustrative.
+                row_order: GND + SW DT CLK left to right.
+                survey:
+                -   - Header
+                    - GND + SW DT CLK left to right
+                -   - Mounting
+                    - Two photo-estimated holes on left
+                -   - Outline
+                    - Estimated from assumed header pitch
+                -   - Shaft
+                    - Knob separate; verify fit and height
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005008796691020'
+                observations:
+                - Selected option shows one black board with rotary encoder and separate
+                    knob cap. The gallery shows two mounting holes and a five-pin
+                    header.
+                - Gallery photograph labels the header CLK, DT, SW, + and GND; the
+                    push-switch contact wiring and encoder phase behaviour are not
+                    tested.
+                - Seller title identifies KY-040 and advertises a 5 V rotary switch
+                    module; no reliable PCB or shaft dimensions are supplied.
+                selected_variant: 'Color: 1 PCS'
+                source: Exact AliExpress listing in visible in-app browser; selected
+                    option, gallery, specifications and expanded description images.
+                store: Monkey Electronic Kit Store
+            md5: 8dfcafbc241478473e8b77171d8881d8
+            md5_6_alpha: 5jfzjk
+            md5_6_alpha_legacy: 5jfzj
+            md5_6_alpha_upper: 5JFZJK
+            mounting_holes:
+            -   - -6.6
+                - 7.4
+            -   - -6.6
+                - -6.3
+            name: electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+            name_proper: Electronic Breakout Input Rotary Encoder Ky 040 Black Pcb
+                Aliexpress
+            name_space: electronic breakout input rotary encoder ky 040 black pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT ROTARY ENCODER KY 040 BLACK PCB
+                ALIEXPRESS
+            open_questions:
+            - Measure PCB outline, hole centres, shaft height and panel offset on
+                the selected unit.
+            - Verify the encoder phase pinout and push-switch connections and check
+                the supplied knob fits the shaft.
+            part_number_aliexpress: '1005008796691020'
+            shortlist_rank: 15
+            sources:
+                listing: https://www.aliexpress.com/item/1005008796691020.html
+            study_geometry:
+                basis: Encoder housing, shaft and bent header bodies are estimated
+                    from photos; knob cap, solder joints, terminals and reverse components
+                    omitted. Sizes are not physical measurements.
+                boxes:
+                -   - Encoder
+                    - silver
+                    - 10.9
+                    - 6.5
+                    - 0
+                    - 11
+                    - 11
+                    - 6
+                -   - HeaderBody
+                    - charcoal
+                    - 11.58
+                    - 18.4
+                    - 0
+                    - 12.7
+                    - 2.54
+                    - 2.54
+                -   - Pin1
+                    - silver
+                    - 6.5
+                    - 22.5
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin2
+                    - silver
+                    - 9.04
+                    - 22.5
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin3
+                    - silver
+                    - 11.58
+                    - 22.5
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin4
+                    - silver
+                    - 14.12
+                    - 22.5
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin5
+                    - silver
+                    - 16.66
+                    - 22.5
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                cylinders:
+                -   - Shaft
+                    - silver
+                    - 10.9
+                    - 6.5
+                    - 6
+                    - 3
+                    - 14
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Gallery 1 shows the shaft and component face with two holes at the
+                    left and a five-pin row at the bottom; with that orientation the
+                    visible legends read GND + SW DT CLK from left to right.
+                - Gallery 2 shows the black knob fitted; gallery 3 and the selected
+                    option show the knob separate and a flat-sided shaft. Remaining
+                    gallery images show multiple packs. The rear face is not shown
+                    clearly.
+                - Seller title calls the module KY-040 and advertises 5 V. Push-switch
+                    continuity, phase direction, fitted knob and electrical limits
+                    are unverified.
+                option: 'Color: 1 PCS'
+                uncertainty: Verify the PCB and hole geometry, header pitch and actual
+                    pad 1, bent pin projection, shaft height, encoder centre, knob
+                    fit and switch contacts. The rear illustration is generated and
+                    is not evidence.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: rotary_encoder
+            taxonomy_5: ky_040
+            taxonomy_6: black_pcb
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-040 rotary encoder module
+            url_chat: ''
+            variant: One black KY-040 encoder module with knob cap
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008796691020.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_rotary_encoder_ky_040_black_pcb_aliexpress
+open_questions:
+- Measure PCB outline, hole centres, shaft height and panel offset on the selected
+    unit.
+- Verify the encoder phase pinout and push-switch connections and check the supplied
+    knob fits the shaft.
+part_number_aliexpress: '1005008796691020'
+shortlist_rank: 15
+sources:
+    listing: https://www.aliexpress.com/item/1005008796691020.html
+study_geometry:
+    basis: Encoder housing, shaft and bent header bodies are estimated from photos;
+        knob cap, solder joints, terminals and reverse components omitted. Sizes are
+        not physical measurements.
+    boxes:
+    -   - Encoder
+        - silver
+        - 10.9
+        - 6.5
+        - 0
+        - 11
+        - 11
+        - 6
+    -   - HeaderBody
+        - charcoal
+        - 11.58
+        - 18.4
+        - 0
+        - 12.7
+        - 2.54
+        - 2.54
+    -   - Pin1
+        - silver
+        - 6.5
+        - 22.5
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin2
+        - silver
+        - 9.04
+        - 22.5
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin3
+        - silver
+        - 11.58
+        - 22.5
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin4
+        - silver
+        - 14.12
+        - 22.5
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin5
+        - silver
+        - 16.66
+        - 22.5
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    cylinders:
+    -   - Shaft
+        - silver
+        - 10.9
+        - 6.5
+        - 6
+        - 3
+        - 14
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Gallery 1 shows the shaft and component face with two holes at the left and
+        a five-pin row at the bottom; with that orientation the visible legends read
+        GND + SW DT CLK from left to right.
+    - Gallery 2 shows the black knob fitted; gallery 3 and the selected option show
+        the knob separate and a flat-sided shaft. Remaining gallery images show multiple
+        packs. The rear face is not shown clearly.
+    - Seller title calls the module KY-040 and advertises 5 V. Push-switch continuity,
+        phase direction, fitted knob and electrical limits are unverified.
+    option: 'Color: 1 PCS'
+    uncertainty: Verify the PCB and hole geometry, header pitch and actual pad 1,
+        bent pin projection, shaft height, encoder centre, knob fit and switch contacts.
+        The rear illustration is generated and is not evidence.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: rotary_encoder
+taxonomy_4_capital: Rotary Encoder
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: ro
+taxonomy_4_length_3: rot
+taxonomy_4_length_4: rota
+taxonomy_4_length_5: rotar
+taxonomy_4_upper: ROTARY_ENCODER
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RO
+taxonomy_4_upper_length_3: ROT
+taxonomy_4_upper_length_4: ROTA
+taxonomy_4_upper_length_5: ROTAR
+taxonomy_5: ky_040
+taxonomy_5_capital: Ky 040
+taxonomy_5_first_letter: k
+taxonomy_5_first_letter_upper: K
+taxonomy_5_length_1: k
+taxonomy_5_length_2: ky
+taxonomy_5_length_3: ky_
+taxonomy_5_length_4: ky_0
+taxonomy_5_length_5: ky_04
+taxonomy_5_upper: KY_040
+taxonomy_5_upper_length_1: K
+taxonomy_5_upper_length_2: KY
+taxonomy_5_upper_length_3: KY_
+taxonomy_5_upper_length_4: KY_0
+taxonomy_5_upper_length_5: KY_04
+taxonomy_6: black_pcb
+taxonomy_6_capital: Black Pcb
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bl
+taxonomy_6_length_3: bla
+taxonomy_6_length_4: blac
+taxonomy_6_length_5: black
+taxonomy_6_upper: BLACK_PCB
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BL
+taxonomy_6_upper_length_3: BLA
+taxonomy_6_upper_length_4: BLAC
+taxonomy_6_upper_length_5: BLACK
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-040 rotary encoder module
+url_chat: ''
+variant: One black KY-040 encoder module with knob cap
+webpage_aliexpress: https://www.aliexpress.com/item/1005008796691020.html

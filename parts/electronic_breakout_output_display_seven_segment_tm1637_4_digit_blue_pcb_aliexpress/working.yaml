@@ -1,0 +1,779 @@
+bip_39_2_word_array:
+- wink
+- hospital
+bip_39_2_word_no_space: winkhospital
+bip_39_2_word_space: wink hospital
+bip_39_2_word_underscore: wink_hospital
+bip_39_3_word_array:
+- wink
+- hospital
+- match
+bip_39_3_word_no_space: winkhospitalmatch
+bip_39_3_word_space: wink hospital match
+bip_39_3_word_underscore: wink_hospital_match
+bip_39_4_word_array:
+- wink
+- hospital
+- match
+- plunge
+bip_39_4_word_no_space: winkhospitalmatchplunge
+bip_39_4_word_space: wink hospital match plunge
+bip_39_4_word_underscore: wink_hospital_match_plunge
+bip_39_full_array:
+- wink
+- hospital
+- match
+- plunge
+- early
+- rose
+- speak
+- grab
+- output
+- coach
+- fan
+- else
+bip_39_full_no_space: winkhospitalmatchplungeearlyrosespeakgraboutputcoachfanelse
+bip_39_full_space: wink hospital match plunge early rose speak grab output coach fan
+    else
+bip_39_full_underscore: wink_hospital_match_plunge_early_rose_speak_grab_output_coach_fan_else
+board_revision: null
+breakout_pcb_height: 23
+breakout_pcb_width: 40
+component_review: null
+components:
+-   item: J1 four-pin row
+    marking: Square pad at GND
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: Four-digit LED
+    marking: U1 colon display with 12 rear joints
+    quantity: 1
+    status: unmatched
+-   item: Driver
+    marking: U2 TM1637 per listing
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors
+    marking: R1 R2 values unverified
+    quantity: 2
+    status: unmatched
+-   item: Chip capacitors
+    marking: C3 C4 and device near U2
+    status: unmatched
+connections: null
+continuity_review: null
+coordinate_system: Display facing viewer with text below digits and connector at right.
+    Holes from centre with +Y up, connector and solids from top left with +Y down,
+    mm.
+corner_radius_mm: 0
+description: Four-digit red seven-segment display with a central colon and TM1637
+    clock and data interface.
+directory: parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+electronics:
+    function: Four red digits and colon using clock and bidirectional data.
+    matching_notes: The 1x04 straight header is a pitch candidate only. The fitted
+        bent row is shown as an envelope. No exact local TM1637 match. A DIP BCD decoder
+        differs in interface and package.
+    placement_assumption: Read the rear labels top to bottom and mirror horizontally
+        to the display face.
+    unknowns: Confirm the corner grid, display package, header bend, supply and signalling
+        limits and U2 code.
+geometry_evidence:
+    estimate: "Gallery 4 near-normal reverse, rotated in plane. The four header centres\
+        \ span about 52 px. Assume 3 \xD7 2.54 mm over that span, giving 0.147 mm/px.\
+        \ An approximately 270 \xD7 155 px board suggests 40 \xD7 23 mm rounded. Roughly\
+        \ 15 px bores are consistent with the seller's 2.2 mm. Centre spacings about\
+        \ 248 and 131 px scale separately by 40/270 and 23/155 to about 36.7 and 19.4\
+        \ mm. Model a symmetric 36.6 \xD7 19.4 mm grid. Header inset about 13 px,\
+        \ rounded to 2 mm."
+    limits: "Square corners, 1.6 mm thickness, bent tails and display package are\
+        \ provisional. Display height uses 0.36 inch \xD7 25.4, independent of the\
+        \ PCB estimate. Materials, tolerances and actual clearances unknown."
+    note: Seller description claims four M2 mounting holes of 2.2 mm diameter; verify
+        on the actual module. PCB dimensions and digit window remain unmeasured.
+hole_diameter_mm: 2.2
+id: electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+identity_evidence: Listing gallery shows four digits with a colon, blue carrier with
+    four mounting holes and a four-pin header; title identifies TM1637 and 0.36 inch.
+interface:
+    connectors:
+    -   angle: 180
+        direction: -1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 38
+        - 15.31
+        pads:
+        - 4
+        - 3
+        - 2
+        - 1
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - CLK
+        - DIO
+        - VCC
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: Photo-scaled display clearance study. The segment windows are illustrative.
+        Verify the outline and holes before making a holder.
+    numbering: Board positions top to bottom. Pad 1 is the bottom square GND pad.
+    orientation: Display facing you, header at right, text below digits.
+    pin_descriptions:
+        CLK: Serial clock input from the host.
+        DIO: Bidirectional command and data line.
+        GND: Ground return. Square pad at bottom.
+        VCC: Display and driver supply input.
+    pinout_note: Board pin 1 is CLK. The square footprint pad is GND at the opposite
+        end. Check the rear legends.
+    placement: Pitch assumed 2.54 mm, row centred vertically at the right edge.
+    row_order: CLK DIO VCC GND from top to bottom.
+    survey:
+    -   - Order
+        - Top to bottom with the display facing you
+    -   - Square pad
+        - Bottom contact is GND
+    -   - Mounting
+        - Four 2.2 mm bores per seller
+    -   - Outline
+        - Estimate from header pitch. Check on sample.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005007038100614'
+    observations:
+    - Gallery shows four digits with a centre colon, blue PCB, four corner holes and
+        a four-pin header.
+    - Reverse gallery photograph labels the header CLK DIO VCC GND and board HW-069.
+    - Seller describes a TM1637 driver, 0.36-inch red display and four 2.2 mm mounting
+        holes.
+    selected_variant: Single product listing, 0.36-inch red four-digit display; no
+        option selector shown.
+    source: Exact AliExpress item in visible in-app browser, gallery, specifications
+        and expanded seller description.
+    store: HONGWEIWEI Factory Store
+md5: fbcdbe235374537834332a9d65954b24
+md5_10: fbcdbe2353
+md5_10_upper: FBCDBE2353
+md5_5: fbcdb
+md5_5_upper: FBCDB
+md5_6: fbcdbe
+md5_6_alpha: 9tp6ms
+md5_6_alpha_legacy: 9tp6m
+md5_6_alpha_upper: 9TP6MS
+md5_6_upper: FBCDBE
+measurements: null
+mounting_holes:
+-   - -18.3
+    - 9.7
+-   - 18.3
+    - 9.7
+-   - -18.3
+    - -9.7
+-   - 18.3
+    - -9.7
+name: Electronic Breakout Output Display Seven Segment Tm1637 4 Digit Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display Seven Segment Tm1637 4 Digit Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Seven Segment Tm1637 4 Digit Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Seven Segment Tm1637 4 Digit Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Seven Segment Tm1637 4 Digit Blue
+    Pcb Aliexpress
+name_space: electronic breakout output display seven segment tm1637 4 digit blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY SEVEN SEGMENT TM1637 4 DIGIT BLUE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: wink hospital match plunge
+            bip_39_4_word_underscore: wink_hospital_match_plunge
+            board_revision: null
+            breakout_pcb_height: 23
+            breakout_pcb_width: 40
+            component_review: null
+            components:
+            -   item: J1 four-pin row
+                marking: Square pad at GND
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: Four-digit LED
+                marking: U1 colon display with 12 rear joints
+                quantity: 1
+                status: unmatched
+            -   item: Driver
+                marking: U2 TM1637 per listing
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors
+                marking: R1 R2 values unverified
+                quantity: 2
+                status: unmatched
+            -   item: Chip capacitors
+                marking: C3 C4 and device near U2
+                status: unmatched
+            connections: null
+            continuity_review: null
+            coordinate_system: Display facing viewer with text below digits and connector
+                at right. Holes from centre with +Y up, connector and solids from
+                top left with +Y down, mm.
+            corner_radius_mm: 0
+            description: Four-digit red seven-segment display with a central colon
+                and TM1637 clock and data interface.
+            directory: parts\electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+            electronics:
+                function: Four red digits and colon using clock and bidirectional
+                    data.
+                matching_notes: The 1x04 straight header is a pitch candidate only.
+                    The fitted bent row is shown as an envelope. No exact local TM1637
+                    match. A DIP BCD decoder differs in interface and package.
+                placement_assumption: Read the rear labels top to bottom and mirror
+                    horizontally to the display face.
+                unknowns: Confirm the corner grid, display package, header bend, supply
+                    and signalling limits and U2 code.
+            geometry_evidence:
+                estimate: "Gallery 4 near-normal reverse, rotated in plane. The four\
+                    \ header centres span about 52 px. Assume 3 \xD7 2.54 mm over\
+                    \ that span, giving 0.147 mm/px. An approximately 270 \xD7 155\
+                    \ px board suggests 40 \xD7 23 mm rounded. Roughly 15 px bores\
+                    \ are consistent with the seller's 2.2 mm. Centre spacings about\
+                    \ 248 and 131 px scale separately by 40/270 and 23/155 to about\
+                    \ 36.7 and 19.4 mm. Model a symmetric 36.6 \xD7 19.4 mm grid.\
+                    \ Header inset about 13 px, rounded to 2 mm."
+                limits: "Square corners, 1.6 mm thickness, bent tails and display\
+                    \ package are provisional. Display height uses 0.36 inch \xD7\
+                    \ 25.4, independent of the PCB estimate. Materials, tolerances\
+                    \ and actual clearances unknown."
+                note: Seller description claims four M2 mounting holes of 2.2 mm diameter;
+                    verify on the actual module. PCB dimensions and digit window remain
+                    unmeasured.
+            hole_diameter_mm: 2.2
+            identity_evidence: Listing gallery shows four digits with a colon, blue
+                carrier with four mounting holes and a four-pin header; title identifies
+                TM1637 and 0.36 inch.
+            interface:
+                connectors:
+                -   angle: 180
+                    direction: -1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 38
+                    - 15.31
+                    pads:
+                    - 4
+                    - 3
+                    - 2
+                    - 1
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - CLK
+                    - DIO
+                    - VCC
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: Photo-scaled display clearance study. The segment windows
+                    are illustrative. Verify the outline and holes before making a
+                    holder.
+                numbering: Board positions top to bottom. Pad 1 is the bottom square
+                    GND pad.
+                orientation: Display facing you, header at right, text below digits.
+                pin_descriptions:
+                    CLK: Serial clock input from the host.
+                    DIO: Bidirectional command and data line.
+                    GND: Ground return. Square pad at bottom.
+                    VCC: Display and driver supply input.
+                pinout_note: Board pin 1 is CLK. The square footprint pad is GND at
+                    the opposite end. Check the rear legends.
+                placement: Pitch assumed 2.54 mm, row centred vertically at the right
+                    edge.
+                row_order: CLK DIO VCC GND from top to bottom.
+                survey:
+                -   - Order
+                    - Top to bottom with the display facing you
+                -   - Square pad
+                    - Bottom contact is GND
+                -   - Mounting
+                    - Four 2.2 mm bores per seller
+                -   - Outline
+                    - Estimate from header pitch. Check on sample.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005007038100614'
+                observations:
+                - Gallery shows four digits with a centre colon, blue PCB, four corner
+                    holes and a four-pin header.
+                - Reverse gallery photograph labels the header CLK DIO VCC GND and
+                    board HW-069.
+                - Seller describes a TM1637 driver, 0.36-inch red display and four
+                    2.2 mm mounting holes.
+                selected_variant: Single product listing, 0.36-inch red four-digit
+                    display; no option selector shown.
+                source: Exact AliExpress item in visible in-app browser, gallery,
+                    specifications and expanded seller description.
+                store: HONGWEIWEI Factory Store
+            md5: fbcdbe235374537834332a9d65954b24
+            md5_6_alpha: 9tp6ms
+            md5_6_alpha_legacy: 9tp6m
+            md5_6_alpha_upper: 9TP6MS
+            measurements: null
+            mounting_holes:
+            -   - -18.3
+                - 9.7
+            -   - 18.3
+                - 9.7
+            -   - -18.3
+                - -9.7
+            -   - 18.3
+                - -9.7
+            name: electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Seven Segment Tm1637 4
+                Digit Blue Pcb Aliexpress
+            name_space: electronic breakout output display seven segment tm1637 4
+                digit blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY SEVEN SEGMENT TM1637 4
+                DIGIT BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure the PCB outline, hole centres and digit window, and confirm
+                the supplied display and pin order.
+            - Verify the controller marking and safe operating voltage on the physical
+                board.
+            part_number_aliexpress: '1005007038100614'
+            pinout_review: null
+            schematic_review: null
+            shortlist_rank: 4
+            sources:
+                listing: https://www.aliexpress.com/item/1005007038100614.html
+            study_geometry:
+                basis: Display and rear IC envelopes from gallery proportions. Segment
+                    pattern illustrates the window positions only.
+                boxes:
+                -   - Housing
+                    - ivory
+                    - 19
+                    - 10.7
+                    - 0
+                    - 31
+                    - 14
+                    - 7
+                -   - Lens
+                    - charcoal
+                    - 19
+                    - 10.7
+                    - 7
+                    - 30.8
+                    - 13.8
+                    - 0.3
+                -   - Driver
+                    - charcoal
+                    - 6
+                    - 11.5
+                    - -3.5
+                    - 5.5
+                    - 13
+                    - 1.9
+                -   - Header
+                    - charcoal
+                    - 38
+                    - 11.5
+                    - 0
+                    - 2.54
+                    - 10.16
+                    - 2.54
+                -   - Clock
+                    - silver
+                    - 42.5
+                    - 7.69
+                    - 1
+                    - 6.5
+                    - 0.64
+                    - 0.64
+                -   - Data
+                    - silver
+                    - 42.5
+                    - 10.23
+                    - 1
+                    - 6.5
+                    - 0.64
+                    - 0.64
+                -   - Supply
+                    - silver
+                    - 42.5
+                    - 12.77
+                    - 1
+                    - 6.5
+                    - 0.64
+                    - 0.64
+                -   - Ground
+                    - silver
+                    - 42.5
+                    - 15.31
+                    - 1
+                    - 6.5
+                    - 0.64
+                    - 0.64
+                cylinders:
+                -   - ColonTop
+                    - red
+                    - 19
+                    - 8.7
+                    - 7.3
+                    - 0.52
+                    - 0.05
+                -   - ColonBase
+                    - red
+                    - 19
+                    - 12.7
+                    - 7.3
+                    - 0.52
+                    - 0.05
+                segment_windows:
+                -   centres:
+                    - 8.5
+                    - 15
+                    - 23
+                    - 29.5
+                    colour: red
+                    height: 9.14
+                    name: Digit
+                    relief: 0.05
+                    stroke: 0.72
+                    width: 5
+                    y: 10.7
+                    z: 7.3
+            study_review:
+                checked: '2026-12-22'
+                evidence:
+                - Gallery 1 shows 4-Digit Display below the digits with J1 on the
+                    right. The same top edge is up on the reverse, with J1 on the
+                    left. Top to bottom CLK DIO VCC GND. Square pad on GND.
+                - Gallery 2 and 3 show U1, a white housing with dark face and a bent
+                    four-way row. The 0.36 inch label describes the digits.
+                - Gallery 4 reverse shows U2, two rows of six display joints, R1 R2
+                    C3 C4 and a capacitor near U2. The driver marking is faint.
+                - Gallery 5 shows HW-069 and the colon. Specifications name TM1637
+                    and the description lists four 2.2 mm holes, bidirectional DIO
+                    and CLK.
+                option: Single red colon display
+                uncertainty: The description lists contacts starting with GND. That
+                    is local pad order from the bottom. Confirm connector orientation
+                    on receipt.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: seven_segment
+            taxonomy_6: tm1637
+            taxonomy_7: 4_digit
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TM1637 four-digit red display module
+            url_chat: ''
+            variant: Single 0.36-inch red colon display module on blue PCB
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007038100614.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress
+open_questions:
+- Measure the PCB outline, hole centres and digit window, and confirm the supplied
+    display and pin order.
+- Verify the controller marking and safe operating voltage on the physical board.
+part_number_aliexpress: '1005007038100614'
+pinout_review: null
+schematic_review: null
+shortlist_rank: 4
+sources:
+    listing: https://www.aliexpress.com/item/1005007038100614.html
+study_geometry:
+    basis: Display and rear IC envelopes from gallery proportions. Segment pattern
+        illustrates the window positions only.
+    boxes:
+    -   - Housing
+        - ivory
+        - 19
+        - 10.7
+        - 0
+        - 31
+        - 14
+        - 7
+    -   - Lens
+        - charcoal
+        - 19
+        - 10.7
+        - 7
+        - 30.8
+        - 13.8
+        - 0.3
+    -   - Driver
+        - charcoal
+        - 6
+        - 11.5
+        - -3.5
+        - 5.5
+        - 13
+        - 1.9
+    -   - Header
+        - charcoal
+        - 38
+        - 11.5
+        - 0
+        - 2.54
+        - 10.16
+        - 2.54
+    -   - Clock
+        - silver
+        - 42.5
+        - 7.69
+        - 1
+        - 6.5
+        - 0.64
+        - 0.64
+    -   - Data
+        - silver
+        - 42.5
+        - 10.23
+        - 1
+        - 6.5
+        - 0.64
+        - 0.64
+    -   - Supply
+        - silver
+        - 42.5
+        - 12.77
+        - 1
+        - 6.5
+        - 0.64
+        - 0.64
+    -   - Ground
+        - silver
+        - 42.5
+        - 15.31
+        - 1
+        - 6.5
+        - 0.64
+        - 0.64
+    cylinders:
+    -   - ColonTop
+        - red
+        - 19
+        - 8.7
+        - 7.3
+        - 0.52
+        - 0.05
+    -   - ColonBase
+        - red
+        - 19
+        - 12.7
+        - 7.3
+        - 0.52
+        - 0.05
+    segment_windows:
+    -   centres:
+        - 8.5
+        - 15
+        - 23
+        - 29.5
+        colour: red
+        height: 9.14
+        name: Digit
+        relief: 0.05
+        stroke: 0.72
+        width: 5
+        y: 10.7
+        z: 7.3
+study_review:
+    checked: '2026-12-22'
+    evidence:
+    - Gallery 1 shows 4-Digit Display below the digits with J1 on the right. The same
+        top edge is up on the reverse, with J1 on the left. Top to bottom CLK DIO
+        VCC GND. Square pad on GND.
+    - Gallery 2 and 3 show U1, a white housing with dark face and a bent four-way
+        row. The 0.36 inch label describes the digits.
+    - Gallery 4 reverse shows U2, two rows of six display joints, R1 R2 C3 C4 and
+        a capacitor near U2. The driver marking is faint.
+    - Gallery 5 shows HW-069 and the colon. Specifications name TM1637 and the description
+        lists four 2.2 mm holes, bidirectional DIO and CLK.
+    option: Single red colon display
+    uncertainty: The description lists contacts starting with GND. That is local pad
+        order from the bottom. Confirm connector orientation on receipt.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: seven_segment
+taxonomy_5_capital: Seven Segment
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: se
+taxonomy_5_length_3: sev
+taxonomy_5_length_4: seve
+taxonomy_5_length_5: seven
+taxonomy_5_upper: SEVEN_SEGMENT
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SE
+taxonomy_5_upper_length_3: SEV
+taxonomy_5_upper_length_4: SEVE
+taxonomy_5_upper_length_5: SEVEN
+taxonomy_6: tm1637
+taxonomy_6_capital: Tm1637
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tm
+taxonomy_6_length_3: tm1
+taxonomy_6_length_4: tm16
+taxonomy_6_length_5: tm163
+taxonomy_6_upper: TM1637
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TM
+taxonomy_6_upper_length_3: TM1
+taxonomy_6_upper_length_4: TM16
+taxonomy_6_upper_length_5: TM163
+taxonomy_7: 4_digit
+taxonomy_7_capital: 4 Digit
+taxonomy_7_first_letter: '4'
+taxonomy_7_first_letter_upper: '4'
+taxonomy_7_length_1: '4'
+taxonomy_7_length_2: '4_'
+taxonomy_7_length_3: 4_d
+taxonomy_7_length_4: 4_di
+taxonomy_7_length_5: 4_dig
+taxonomy_7_upper: 4_DIGIT
+taxonomy_7_upper_length_1: '4'
+taxonomy_7_upper_length_2: '4_'
+taxonomy_7_upper_length_3: 4_D
+taxonomy_7_upper_length_4: 4_DI
+taxonomy_7_upper_length_5: 4_DIG
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TM1637 four-digit red display module
+url_chat: ''
+variant: Single 0.36-inch red colon display module on blue PCB
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005007038100614.html

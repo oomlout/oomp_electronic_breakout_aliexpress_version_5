@@ -1,0 +1,686 @@
+bip_39_2_word_array:
+- another
+- 'false'
+bip_39_2_word_no_space: anotherfalse
+bip_39_2_word_space: another false
+bip_39_2_word_underscore: another_false
+bip_39_3_word_array:
+- another
+- 'false'
+- boat
+bip_39_3_word_no_space: anotherfalseboat
+bip_39_3_word_space: another false boat
+bip_39_3_word_underscore: another_false_boat
+bip_39_4_word_array:
+- another
+- 'false'
+- boat
+- world
+bip_39_4_word_no_space: anotherfalseboatworld
+bip_39_4_word_space: another false boat world
+bip_39_4_word_underscore: another_false_boat_world
+bip_39_full_array:
+- another
+- 'false'
+- boat
+- world
+- summer
+- day
+- wheat
+- home
+- tissue
+- welcome
+- pair
+- rescue
+bip_39_full_no_space: anotherfalseboatworldsummerdaywheathometissuewelcomepairrescue
+bip_39_full_space: another false boat world summer day wheat home tissue welcome pair
+    rescue
+bip_39_full_underscore: another_false_boat_world_summer_day_wheat_home_tissue_welcome_pair_rescue
+breakout_pcb_height: 18.5
+breakout_pcb_width: 13.9
+components:
+-   item: Solder lands
+    marking: VCC GND SCL SDA ADDR
+    quantity: 5
+    status: unmatched
+-   item: Loose five-pin header
+    marking: 2.54 mm pitch assumed
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    quantity: 1
+    status: candidate
+-   item: Ambient light sensor
+    marking: BH1750 per seller
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    status: unmatched
+coordinate_system: Labelled reverse face up; contacts along upper edge VCC left to
+    ADDR right. Contacts from upper left (+Y down); holes from board centre (+Y up),
+    mm.
+corner_radius_mm: 0
+description: Blue digital light sensor breakout with five connection pads and two
+    mounting holes.
+directory: parts/electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+electronics:
+    function: BH1750 digital ambient light sensor with I2C interface.
+    matching_notes: Header loose; five contact markers show locations only.
+    placement_assumption: Labelled reverse face up; VCC-to-ADDR contact row at top.
+        Optical sensor is on opposite face.
+    unknowns: Verify sensor and optical aperture position, hole geometry and electrical
+        details.
+geometry_evidence:
+    estimate: Reverse-face gallery photo shows header row on one short edge and two
+        bores on opposite short edge. Approximate corners (142,291), (269,426), (459,270),
+        (331,145) px; bore centres (327,186) and (410,256), projected to board axes
+        give approximately x2.2/11.6 y16.0 mm. Five contacts spaced 2.54 mm assumed,
+        centred at x1.87..12.03 y1.3 mm.
+    limits: Contact pitch, row position, hole centres and 3 mm diameter are photo-based
+        estimates, not measurements. PCB thickness 1.6 mm assumed. One millimetre
+        markers are illustrative locations only; sensor position and clear-view aperture
+        unmeasured.
+    seller_dimensions: Expanded listing description states 13.9 x 18.5 mm.
+hole_diameter_mm: 3.0
+id: electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+identity_evidence: Seller title identifies GY-302 BH1750FVI; selected image shows
+    blue PCB marked BH1750, with sensor, two mounting holes and five pads.
+interface:
+    back_view_caption: Sensor side
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.87
+        - 1.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 4.41
+        - 1.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.95
+        - 1.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SCL
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.49
+        - 1.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - SDA
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 12.03
+        - 1.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - ADDR
+        size_mm:
+        - 1.0
+        - 1.0
+    front_view_caption: Labelled face
+    kind: mixed
+    land_location_note: Five drawing-only contact locations; copper and drills unverified,
+        header loose.
+    mask: Blue
+    model_note: Contact relief markers only; optical sensor on opposite face and header
+        omitted.
+    mounting_note: Two image-estimated bores; verify positions relative to sensor
+        aperture.
+    numbering: Independent contact locations; physical pad numbers unverified.
+    orientation: Labelled reverse face up; contacts along upper edge VCC left to ADDR
+        right.
+    pin_descriptions:
+        ADDR: I2C address selection; verify board pull and voltage limits.
+        GND: Power return.
+        SCL: I2C clock.
+        SDA: I2C data.
+        VCC: Power supply; seller states 3-5 V.
+    pinout_note: Verify optical aperture alignment, signal positions and address selection
+        on sample.
+    placement: Seller outline, assumed pitch and image-estimated row and holes.
+    row_order: VCC GND SCL SDA ADDR left to right.
+    survey:
+    -   - Contacts
+        - Five drawing-only locations
+    -   - Mounting
+        - Two photo-estimated bores
+    -   - Outline
+        - Seller 13.9 x 18.5 mm
+    -   - Supply
+        - 3-5 V per seller
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005010446317363'
+    observations:
+    - Optical sensor is on the component face between the mounting-hole end and the
+        header row.
+    - Loose five-pin header is shown separately.
+    - Expanded description states 13.9 x 18.5 mm and 3-5 V supply.
+    - Reverse photo labels contacts VCC GND SCL SDA ADDR in order; five-pin header
+        is loose.
+    selected_variant: GY-302 1PCS
+    source: Exact AliExpress listing in visible in-app browser and selected option
+        photograph.
+    store: Module Wholesale Store
+md5: 098a48637edd92703e7b68e2df2a7c5b
+md5_10: 098a48637e
+md5_10_upper: 098A48637E
+md5_5: 098a4
+md5_5_upper: 098A4
+md5_6: 098a48
+md5_6_alpha: defcrf
+md5_6_alpha_legacy: defc
+md5_6_alpha_upper: DEFCRF
+md5_6_upper: 098A48
+mounting_holes:
+-   - -4.75
+    - -6.8
+-   - 4.65
+    - -6.8
+name: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302 Blue Pcb Aliexpress
+name_space: electronic breakout sensor ambient light i2c bh1750 gy 302 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR AMBIENT LIGHT I2C BH1750 GY 302 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: another false boat world
+            bip_39_4_word_underscore: another_false_boat_world
+            breakout_pcb_height: 18.5
+            breakout_pcb_width: 13.9
+            components:
+            -   item: Solder lands
+                marking: VCC GND SCL SDA ADDR
+                quantity: 5
+                status: unmatched
+            -   item: Loose five-pin header
+                marking: 2.54 mm pitch assumed
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+                quantity: 1
+                status: candidate
+            -   item: Ambient light sensor
+                marking: BH1750 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                status: unmatched
+            coordinate_system: Labelled reverse face up; contacts along upper edge
+                VCC left to ADDR right. Contacts from upper left (+Y down); holes
+                from board centre (+Y up), mm.
+            corner_radius_mm: 0
+            description: Blue digital light sensor breakout with five connection pads
+                and two mounting holes.
+            directory: parts\electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+            electronics:
+                function: BH1750 digital ambient light sensor with I2C interface.
+                matching_notes: Header loose; five contact markers show locations
+                    only.
+                placement_assumption: Labelled reverse face up; VCC-to-ADDR contact
+                    row at top. Optical sensor is on opposite face.
+                unknowns: Verify sensor and optical aperture position, hole geometry
+                    and electrical details.
+            geometry_evidence:
+                estimate: Reverse-face gallery photo shows header row on one short
+                    edge and two bores on opposite short edge. Approximate corners
+                    (142,291), (269,426), (459,270), (331,145) px; bore centres (327,186)
+                    and (410,256), projected to board axes give approximately x2.2/11.6
+                    y16.0 mm. Five contacts spaced 2.54 mm assumed, centred at x1.87..12.03
+                    y1.3 mm.
+                limits: Contact pitch, row position, hole centres and 3 mm diameter
+                    are photo-based estimates, not measurements. PCB thickness 1.6
+                    mm assumed. One millimetre markers are illustrative locations
+                    only; sensor position and clear-view aperture unmeasured.
+                seller_dimensions: Expanded listing description states 13.9 x 18.5
+                    mm.
+            hole_diameter_mm: 3.0
+            identity_evidence: Seller title identifies GY-302 BH1750FVI; selected
+                image shows blue PCB marked BH1750, with sensor, two mounting holes
+                and five pads.
+            interface:
+                back_view_caption: Sensor side
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.87
+                    - 1.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 4.41
+                    - 1.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.95
+                    - 1.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SCL
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.49
+                    - 1.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - SDA
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 12.03
+                    - 1.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - ADDR
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                front_view_caption: Labelled face
+                kind: mixed
+                land_location_note: Five drawing-only contact locations; copper and
+                    drills unverified, header loose.
+                mask: Blue
+                model_note: Contact relief markers only; optical sensor on opposite
+                    face and header omitted.
+                mounting_note: Two image-estimated bores; verify positions relative
+                    to sensor aperture.
+                numbering: Independent contact locations; physical pad numbers unverified.
+                orientation: Labelled reverse face up; contacts along upper edge VCC
+                    left to ADDR right.
+                pin_descriptions:
+                    ADDR: I2C address selection; verify board pull and voltage limits.
+                    GND: Power return.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    VCC: Power supply; seller states 3-5 V.
+                pinout_note: Verify optical aperture alignment, signal positions and
+                    address selection on sample.
+                placement: Seller outline, assumed pitch and image-estimated row and
+                    holes.
+                row_order: VCC GND SCL SDA ADDR left to right.
+                survey:
+                -   - Contacts
+                    - Five drawing-only locations
+                -   - Mounting
+                    - Two photo-estimated bores
+                -   - Outline
+                    - Seller 13.9 x 18.5 mm
+                -   - Supply
+                    - 3-5 V per seller
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005010446317363'
+                observations:
+                - Optical sensor is on the component face between the mounting-hole
+                    end and the header row.
+                - Loose five-pin header is shown separately.
+                - Expanded description states 13.9 x 18.5 mm and 3-5 V supply.
+                - Reverse photo labels contacts VCC GND SCL SDA ADDR in order; five-pin
+                    header is loose.
+                selected_variant: GY-302 1PCS
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    option photograph.
+                store: Module Wholesale Store
+            md5: 098a48637edd92703e7b68e2df2a7c5b
+            md5_6_alpha: defcrf
+            md5_6_alpha_legacy: defc
+            md5_6_alpha_upper: DEFCRF
+            mounting_holes:
+            -   - -4.75
+                - -6.8
+            -   - 4.65
+                - -6.8
+            name: electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Ambient Light I2C Bh1750 Gy 302
+                Blue Pcb Aliexpress
+            name_space: electronic breakout sensor ambient light i2c bh1750 gy 302
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR AMBIENT LIGHT I2C BH1750 GY 302
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure optical sensor position and clear-view aperture relative to
+                holes and board edges.
+            - Verify signal positions, actual pitch, hole centres and chip marking
+                on a sample.
+            part_number_aliexpress: '1005010446317363'
+            shortlist_rank: 74
+            sources:
+                listing: https://www.aliexpress.com/item/1005010446317363.html
+            study_geometry:
+                basis: Five illustrative contact relief markers; sensor on reverse,
+                    passives and loose header omitted.
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Seller states 13.9 x 18.5 mm, 3-5 V and BH1750 sensor.
+                - Reverse photograph labels VCC GND SCL SDA ADDR; two opposite-end
+                    holes visible, loose header.
+                option: GY-302 1PCS blue
+                uncertainty: Image-estimated mounting and contact positions and optical
+                    alignment require a measured sample.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: ambient_light
+            taxonomy_5: i2c
+            taxonomy_6: bh1750
+            taxonomy_7: gy_302
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GY-302 BH1750 ambient light sensor
+            url_chat: ''
+            variant: GY-302 1PCS, blue PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010446317363.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_ambient_light_i2c_bh1750_gy_302_blue_pcb_aliexpress
+open_questions:
+- Measure optical sensor position and clear-view aperture relative to holes and board
+    edges.
+- Verify signal positions, actual pitch, hole centres and chip marking on a sample.
+part_number_aliexpress: '1005010446317363'
+shortlist_rank: 74
+sources:
+    listing: https://www.aliexpress.com/item/1005010446317363.html
+study_geometry:
+    basis: Five illustrative contact relief markers; sensor on reverse, passives and
+        loose header omitted.
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Seller states 13.9 x 18.5 mm, 3-5 V and BH1750 sensor.
+    - Reverse photograph labels VCC GND SCL SDA ADDR; two opposite-end holes visible,
+        loose header.
+    option: GY-302 1PCS blue
+    uncertainty: Image-estimated mounting and contact positions and optical alignment
+        require a measured sample.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: ambient_light
+taxonomy_4_capital: Ambient Light
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: am
+taxonomy_4_length_3: amb
+taxonomy_4_length_4: ambi
+taxonomy_4_length_5: ambie
+taxonomy_4_upper: AMBIENT_LIGHT
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AM
+taxonomy_4_upper_length_3: AMB
+taxonomy_4_upper_length_4: AMBI
+taxonomy_4_upper_length_5: AMBIE
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: bh1750
+taxonomy_6_capital: Bh1750
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bh
+taxonomy_6_length_3: bh1
+taxonomy_6_length_4: bh17
+taxonomy_6_length_5: bh175
+taxonomy_6_upper: BH1750
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BH
+taxonomy_6_upper_length_3: BH1
+taxonomy_6_upper_length_4: BH17
+taxonomy_6_upper_length_5: BH175
+taxonomy_7: gy_302
+taxonomy_7_capital: Gy 302
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gy
+taxonomy_7_length_3: gy_
+taxonomy_7_length_4: gy_3
+taxonomy_7_length_5: gy_30
+taxonomy_7_upper: GY_302
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GY
+taxonomy_7_upper_length_3: GY_
+taxonomy_7_upper_length_4: GY_3
+taxonomy_7_upper_length_5: GY_30
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-302 BH1750 ambient light sensor
+url_chat: ''
+variant: GY-302 1PCS, blue PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005010446317363.html

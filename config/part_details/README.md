@@ -4,6 +4,40 @@ Keep breakout dimensions in `breakout_pcb_width` and `breakout_pcb_height` in mi
 
 Each part starts in `config/part_details/<oomp-id>/working.yaml`. Use **Add Item** in the web app or create the folder and file yourself. Make All discovers each file on every run.
 
+For optional `photo_metrology`, `breakout_outline`, repeated rows, dual headers
+and rear contacts, see [measurement and outline examples](../../kicad_agents/GEOMETRY.md).
+Keep raw observations with the source. Use the bounding box of the bare
+PCB for width and height. Mounting holes retain their own centre origin.
+
+## Breakout taxonomy
+
+Start with `electronic / breakout`. Use one field per level, with the branch in
+`taxonomy_3`. Follow the [catalogue tree](../../navigation/electronic/breakout/)
+for the family and subtype. Put the model and distinguishing options after the
+family, the PCB colour last when known, and `aliexpress` in `taxonomy_14`.
+Leave unused levels empty. A slash below means a new field. Underscores stay
+inside a single field.
+
+| Branch | Group by | Examples of levels after the branch |
+| --- | --- | --- |
+| `input` | Controls operated by a person | `touch / capacitive`, `joystick / dual_axis`, `rotary_encoder` |
+| `interface` | Data, conversion, expansion and clocks | `rfid / reader`, `gpio_expander / i2c`, `timekeeping / rtc` |
+| `microcontroller` | Processor board family | `arduino / nano_v3` |
+| `output` | Display, sound, movement and switching | `display / oled`, `audio / amplifier`, `motor / dc / driver`, `relay / 1_channel` |
+| `power` | Supply, conversion and charging | `dc_to_dc / step_down`, `dc_to_dc / step_up`, `battery_charger` |
+| `sensor` | Physical quantity or phenomenon | `environmental / temperature_humidity`, `distance / ultrasonic`, `motion / pir` |
+| `wireless` | Radio or positioning function | `bluetooth / serial`, `rf_transceiver`, `gps_receiver` |
+
+Under `output / motor`, use `dc / driver`, `dc / controller`,
+`stepper / driver` or `servo / controller` as appropriate. The previously
+published DC speed controller retains its rating immediately after `dc`
+to preserve its printed code and holder link. For new drivers put the model
+before variant details such as `dual_channel`. Store the relay channel count
+in its own level. Separate levels can give the same flattened ID as a single
+combined field, so check the path as well as the folder name.
+
+## Definition format
+
 For example, save this mapping in `config/part_details/oobb_part_plate_3x3/working.yaml`.
 
 ```yaml

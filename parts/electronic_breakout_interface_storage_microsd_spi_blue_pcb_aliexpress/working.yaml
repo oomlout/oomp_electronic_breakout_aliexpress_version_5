@@ -1,0 +1,630 @@
+bip_39_2_word_array:
+- raise
+- wife
+bip_39_2_word_no_space: raisewife
+bip_39_2_word_space: raise wife
+bip_39_2_word_underscore: raise_wife
+bip_39_3_word_array:
+- raise
+- wife
+- perfect
+bip_39_3_word_no_space: raisewifeperfect
+bip_39_3_word_space: raise wife perfect
+bip_39_3_word_underscore: raise_wife_perfect
+bip_39_4_word_array:
+- raise
+- wife
+- perfect
+- media
+bip_39_4_word_no_space: raisewifeperfectmedia
+bip_39_4_word_space: raise wife perfect media
+bip_39_4_word_underscore: raise_wife_perfect_media
+bip_39_full_array:
+- raise
+- wife
+- perfect
+- media
+- resource
+- solar
+- exile
+- upgrade
+- fragile
+- fantasy
+- agent
+- riot
+bip_39_full_no_space: raisewifeperfectmediaresourcesolarexileupgradefragilefantasyagentriot
+bip_39_full_space: raise wife perfect media resource solar exile upgrade fragile fantasy
+    agent riot
+bip_39_full_underscore: raise_wife_perfect_media_resource_solar_exile_upgrade_fragile_fantasy_agent_riot
+breakout_pcb_height: 42
+breakout_pcb_width: 24.2
+components:
+-   item: Six-pin header
+    marking: CS SCK MOSI MISO VCC GND
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    quantity: 1
+    status: candidate
+-   item: microSD socket
+    marking: metal card slot
+    quantity: 1
+    status: unmatched
+-   item: Logic package
+    marking: illegible; seller claims level conversion
+    quantity: 1
+    status: unmatched
+-   item: Three-lead tabbed package
+    marking: illegible; seller claims regulator
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors and capacitors
+    marking: values unverified
+    status: unmatched
+coordinate_system: Component face towards viewer, six-pin row at top, socket at bottom.
+    Hole centres relative to board centre with +Y up; connectors and solids from upper
+    left with +Y down, mm.
+corner_radius_mm: 0
+description: Six-pin microSD reader board with SPI interface and seller-described
+    level conversion.
+directory: parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+electronics:
+    function: SPI microSD card interface; seller claims level conversion and regulation.
+    matching_notes: Six-pin 2.54 mm OOMP header is a candidate for the visible fitted
+        strip; square local pad assigned to CS for convenience because photo solder
+        obscures the pad shape. No exact local card socket or IC match established;
+        clearance boxes are not matched components.
+    placement_assumption: Component face up, six-pin header at top, socket opening
+        towards bottom.
+    unknowns: Physical connector pitch and pad shape, regulator and logic markings,
+        socket profile, supply limits and level conversion require verification.
+geometry_evidence:
+    estimate: Expanded seller description shows an approximately face-on rotated component-side
+        board, roughly 207 px across the header edge and 360 px along the side. Four
+        holes appear near the corners. Their rough offsets are about 2 mm on each
+        axis, giving an approximate symmetric 20.2 by 38 mm centre grid. Six visible
+        pins span five assumed 2.54 mm pitches; centre the row at X 12.1 mm with Y
+        about 2.6 mm. Perspective, housing occlusion and image resolution limit these
+        estimates.
+    limits: 1.6 mm thickness and square corners assumed; the visible small notch on
+        the card edge is omitted from the rectangular outline. Hole positions, pitch,
+        exact copper geometry, socket dimensions and insertion clearance require physical
+        measurement.
+    note: Selected TF Card option and gallery 2/6 show 24.2 mm across the header and
+        42 mm perpendicular. Seller text claims four 2.2 mm mounting holes. These
+        are unverified seller claims.
+hole_diameter_mm: 2.2
+id: electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+identity_evidence: Selected TF Card image shows the 42 x 24.2 mm blue microSD reader
+    with six-pin header, socket, two IC packages and four corner holes.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        pad1_mm:
+        - 5.75
+        - 2.6
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - CS
+        - SCK
+        - MOSI
+        - MISO
+        - VCC
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: Socket and devices are estimated clearance envelopes; edge notch,
+        slot opening and card insertion path omitted. Check mounting and electrical
+        limits on a sample.
+    numbering: Board positions left to right; local pad 1 assigned to CS. Square pad
+        position is unverified.
+    orientation: Component face up, header at top, card socket at bottom.
+    pin_descriptions:
+        CS: SPI card-select control input.
+        GND: Module ground return.
+        MISO: SPI card-to-host data output.
+        MOSI: SPI host-to-card data input.
+        SCK: SPI serial clock input.
+        VCC: Module supply input; voltage limits unverified.
+    pinout_note: Row reads CS SCK MOSI MISO VCC GND with component side towards viewer.
+        Confirm local pad 1 and operating voltages.
+    placement: Candidate 2.54 mm pitch, centred at the top with approximately 2.6
+        mm inset.
+    row_order: CS SCK MOSI MISO VCC GND left to right.
+    survey:
+    -   - Header
+        - CS at left and GND at right
+    -   - Mounting
+        - Four 2.2 mm holes claimed by seller
+    -   - Outline
+        - Seller claims 24.2 by 42 mm; confirm
+    -   - Socket
+        - Card entry and clearances require measurement
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005006248599786'
+    observations:
+    - TF Card option shows a blue six-pin reader with a microSD socket; Mini SD Card
+        and SD Card options depict different boards.
+    - Selected photograph labels GND VCC MISO MOSI SCK CS and shows the card socket
+        at the opposite end from the header.
+    - Seller description claims level conversion, 4.5-5.5 V supply and four 2.2 mm
+        mounting holes; selected image labels 42 x 24.2 mm.
+    selected_variant: 'Color: TF Card'
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: Sincere Company Store
+md5: b13f5e8c453b799cd3ef755c6a6013dd
+md5_10: b13f5e8c45
+md5_10_upper: B13F5E8C45
+md5_5: b13f5
+md5_5_upper: B13F5
+md5_6: b13f5e
+md5_6_alpha: 6wz1at
+md5_6_alpha_legacy: 6wz1a
+md5_6_alpha_upper: 6WZ1AT
+md5_6_upper: B13F5E
+mounting_holes:
+-   - -10.1
+    - 19
+-   - 10.1
+    - 19
+-   - -10.1
+    - -19
+-   - 10.1
+    - -19
+name: Electronic Breakout Interface Storage Microsd Spi Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Storage Microsd Spi Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Storage Microsd Spi Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Storage Microsd Spi Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Storage Microsd Spi Blue Pcb Aliexpress
+name_space: electronic breakout interface storage microsd spi blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE STORAGE MICROSD SPI BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: raise wife perfect media
+            bip_39_4_word_underscore: raise_wife_perfect_media
+            breakout_pcb_height: 42
+            breakout_pcb_width: 24.2
+            components:
+            -   item: Six-pin header
+                marking: CS SCK MOSI MISO VCC GND
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                quantity: 1
+                status: candidate
+            -   item: microSD socket
+                marking: metal card slot
+                quantity: 1
+                status: unmatched
+            -   item: Logic package
+                marking: illegible; seller claims level conversion
+                quantity: 1
+                status: unmatched
+            -   item: Three-lead tabbed package
+                marking: illegible; seller claims regulator
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors and capacitors
+                marking: values unverified
+                status: unmatched
+            coordinate_system: Component face towards viewer, six-pin row at top,
+                socket at bottom. Hole centres relative to board centre with +Y up;
+                connectors and solids from upper left with +Y down, mm.
+            corner_radius_mm: 0
+            description: Six-pin microSD reader board with SPI interface and seller-described
+                level conversion.
+            directory: parts\electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+            electronics:
+                function: SPI microSD card interface; seller claims level conversion
+                    and regulation.
+                matching_notes: Six-pin 2.54 mm OOMP header is a candidate for the
+                    visible fitted strip; square local pad assigned to CS for convenience
+                    because photo solder obscures the pad shape. No exact local card
+                    socket or IC match established; clearance boxes are not matched
+                    components.
+                placement_assumption: Component face up, six-pin header at top, socket
+                    opening towards bottom.
+                unknowns: Physical connector pitch and pad shape, regulator and logic
+                    markings, socket profile, supply limits and level conversion require
+                    verification.
+            geometry_evidence:
+                estimate: Expanded seller description shows an approximately face-on
+                    rotated component-side board, roughly 207 px across the header
+                    edge and 360 px along the side. Four holes appear near the corners.
+                    Their rough offsets are about 2 mm on each axis, giving an approximate
+                    symmetric 20.2 by 38 mm centre grid. Six visible pins span five
+                    assumed 2.54 mm pitches; centre the row at X 12.1 mm with Y about
+                    2.6 mm. Perspective, housing occlusion and image resolution limit
+                    these estimates.
+                limits: 1.6 mm thickness and square corners assumed; the visible small
+                    notch on the card edge is omitted from the rectangular outline.
+                    Hole positions, pitch, exact copper geometry, socket dimensions
+                    and insertion clearance require physical measurement.
+                note: Selected TF Card option and gallery 2/6 show 24.2 mm across
+                    the header and 42 mm perpendicular. Seller text claims four 2.2
+                    mm mounting holes. These are unverified seller claims.
+            hole_diameter_mm: 2.2
+            identity_evidence: Selected TF Card image shows the 42 x 24.2 mm blue
+                microSD reader with six-pin header, socket, two IC packages and four
+                corner holes.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    pad1_mm:
+                    - 5.75
+                    - 2.6
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - CS
+                    - SCK
+                    - MOSI
+                    - MISO
+                    - VCC
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: Socket and devices are estimated clearance envelopes;
+                    edge notch, slot opening and card insertion path omitted. Check
+                    mounting and electrical limits on a sample.
+                numbering: Board positions left to right; local pad 1 assigned to
+                    CS. Square pad position is unverified.
+                orientation: Component face up, header at top, card socket at bottom.
+                pin_descriptions:
+                    CS: SPI card-select control input.
+                    GND: Module ground return.
+                    MISO: SPI card-to-host data output.
+                    MOSI: SPI host-to-card data input.
+                    SCK: SPI serial clock input.
+                    VCC: Module supply input; voltage limits unverified.
+                pinout_note: Row reads CS SCK MOSI MISO VCC GND with component side
+                    towards viewer. Confirm local pad 1 and operating voltages.
+                placement: Candidate 2.54 mm pitch, centred at the top with approximately
+                    2.6 mm inset.
+                row_order: CS SCK MOSI MISO VCC GND left to right.
+                survey:
+                -   - Header
+                    - CS at left and GND at right
+                -   - Mounting
+                    - Four 2.2 mm holes claimed by seller
+                -   - Outline
+                    - Seller claims 24.2 by 42 mm; confirm
+                -   - Socket
+                    - Card entry and clearances require measurement
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005006248599786'
+                observations:
+                - TF Card option shows a blue six-pin reader with a microSD socket;
+                    Mini SD Card and SD Card options depict different boards.
+                - Selected photograph labels GND VCC MISO MOSI SCK CS and shows the
+                    card socket at the opposite end from the header.
+                - Seller description claims level conversion, 4.5-5.5 V supply and
+                    four 2.2 mm mounting holes; selected image labels 42 x 24.2 mm.
+                selected_variant: 'Color: TF Card'
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: Sincere Company Store
+            md5: b13f5e8c453b799cd3ef755c6a6013dd
+            md5_6_alpha: 6wz1at
+            md5_6_alpha_legacy: 6wz1a
+            md5_6_alpha_upper: 6WZ1AT
+            mounting_holes:
+            -   - -10.1
+                - 19
+            -   - 10.1
+                - 19
+            -   - -10.1
+                - -19
+            -   - 10.1
+                - -19
+            name: electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Storage Microsd Spi Blue Pcb
+                Aliexpress
+            name_space: electronic breakout interface storage microsd spi blue pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE STORAGE MICROSD SPI BLUE PCB
+                ALIEXPRESS
+            open_questions:
+            - Measure PCB, card-edge notch and hole centres, socket overhang and clearance
+                needed for card insertion.
+            - Verify the actual level-conversion circuit and safe supply and logic
+                voltages for the selected board.
+            part_number_aliexpress: '1005006248599786'
+            shortlist_rank: 10
+            sources:
+                listing: https://www.aliexpress.com/item/1005006248599786.html
+            study_geometry:
+                basis: Socket and two device envelopes are rough photo proportions
+                    and assumed heights. Card opening, insertion path, traces, small
+                    components and solder joints omitted.
+                boxes:
+                -   - Card_socket
+                    - silver
+                    - 12.1
+                    - 33.5
+                    - 0
+                    - 16
+                    - 16
+                    - 2
+                -   - Logic
+                    - charcoal
+                    - 6
+                    - 14
+                    - 0
+                    - 5
+                    - 8
+                    - 1.5
+                -   - Regulator
+                    - charcoal
+                    - 16
+                    - 12
+                    - 0
+                    - 6.5
+                    - 7
+                    - 2
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Gallery 1 shows the separate full-size SD variant; gallery 2 and
+                    6 show the selected larger TF reader with 42 by 24.2 mm label;
+                    gallery 3 and 5 show the smaller Mini SD variant; gallery 4 compares
+                    all three.
+                - Expanded description front photo has six fitted pins, metal card
+                    socket, four corner bores, one multi-lead package and a three-lead
+                    tabbed package. With the header edge up, silkscreen left to right
+                    reads CS SCK MOSI MISO VCC GND; the reverse photograph is mirrored
+                    with the same edge up.
+                - Seller description claims four 2.2 mm M2 holes, level conversion,
+                    3.3 V regulator and 4.5 to 5.5 V supply. These claims and IC markings
+                    are unverified.
+                option: 'Color: TF Card'
+                uncertainty: Confirm board and hole geometry, header pin 1 shape and
+                    pitch, socket overhang and insertion path, regulator and logic
+                    parts, voltage limits and wiring. Model omits card-edge notch,
+                    socket opening, card, traces and passives.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: storage
+            taxonomy_5: microsd
+            taxonomy_6: spi
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: microSD SPI reader with level conversion
+            url_chat: ''
+            variant: TF Card option, blue rectangular microSD reader
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006248599786.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress
+open_questions:
+- Measure PCB, card-edge notch and hole centres, socket overhang and clearance needed
+    for card insertion.
+- Verify the actual level-conversion circuit and safe supply and logic voltages for
+    the selected board.
+part_number_aliexpress: '1005006248599786'
+shortlist_rank: 10
+sources:
+    listing: https://www.aliexpress.com/item/1005006248599786.html
+study_geometry:
+    basis: Socket and two device envelopes are rough photo proportions and assumed
+        heights. Card opening, insertion path, traces, small components and solder
+        joints omitted.
+    boxes:
+    -   - Card_socket
+        - silver
+        - 12.1
+        - 33.5
+        - 0
+        - 16
+        - 16
+        - 2
+    -   - Logic
+        - charcoal
+        - 6
+        - 14
+        - 0
+        - 5
+        - 8
+        - 1.5
+    -   - Regulator
+        - charcoal
+        - 16
+        - 12
+        - 0
+        - 6.5
+        - 7
+        - 2
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Gallery 1 shows the separate full-size SD variant; gallery 2 and 6 show the
+        selected larger TF reader with 42 by 24.2 mm label; gallery 3 and 5 show the
+        smaller Mini SD variant; gallery 4 compares all three.
+    - Expanded description front photo has six fitted pins, metal card socket, four
+        corner bores, one multi-lead package and a three-lead tabbed package. With
+        the header edge up, silkscreen left to right reads CS SCK MOSI MISO VCC GND;
+        the reverse photograph is mirrored with the same edge up.
+    - Seller description claims four 2.2 mm M2 holes, level conversion, 3.3 V regulator
+        and 4.5 to 5.5 V supply. These claims and IC markings are unverified.
+    option: 'Color: TF Card'
+    uncertainty: Confirm board and hole geometry, header pin 1 shape and pitch, socket
+        overhang and insertion path, regulator and logic parts, voltage limits and
+        wiring. Model omits card-edge notch, socket opening, card, traces and passives.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: storage
+taxonomy_4_capital: Storage
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: st
+taxonomy_4_length_3: sto
+taxonomy_4_length_4: stor
+taxonomy_4_length_5: stora
+taxonomy_4_upper: STORAGE
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: ST
+taxonomy_4_upper_length_3: STO
+taxonomy_4_upper_length_4: STOR
+taxonomy_4_upper_length_5: STORA
+taxonomy_5: microsd
+taxonomy_5_capital: Microsd
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mi
+taxonomy_5_length_3: mic
+taxonomy_5_length_4: micr
+taxonomy_5_length_5: micro
+taxonomy_5_upper: MICROSD
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MI
+taxonomy_5_upper_length_3: MIC
+taxonomy_5_upper_length_4: MICR
+taxonomy_5_upper_length_5: MICRO
+taxonomy_6: spi
+taxonomy_6_capital: Spi
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spi
+taxonomy_6_length_4: spi
+taxonomy_6_length_5: spi
+taxonomy_6_upper: SPI
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPI
+taxonomy_6_upper_length_4: SPI
+taxonomy_6_upper_length_5: SPI
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: microSD SPI reader with level conversion
+url_chat: ''
+variant: TF Card option, blue rectangular microSD reader
+webpage_aliexpress: https://www.aliexpress.com/item/1005006248599786.html

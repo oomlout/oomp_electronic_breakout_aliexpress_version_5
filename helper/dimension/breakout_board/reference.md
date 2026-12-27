@@ -1,8 +1,8 @@
 # dimension/breakout_board
 
-Show a rounded rectangular PCB outline with four corner holes or a pair of holes arranged diagonally or along one horizontal edge.
+Show a rectangular PCB with up to six equal-diameter mounting holes. Five or six holes use an ordered coordinate table.
 
-Avoid when slots, irregular edges, mixed hole diameters or layouts needing more than two rows or columns.
+Avoid when mixed bore diameters, more than six holes or an unverified mounting pattern.
 
 ## Source files relative to the project root
 
@@ -43,7 +43,7 @@ A focused dimensioned SVG by default or a companion A4 drawing with a hole table
 - thickness (number, mm, required, min 0.2, max 3.2) Bare PCB thickness.
 - corner_radius (number, mm, required, min 0, max 8) Radius at all four corners.
 - hole_diameter (number, mm, required, min 0.5, max 8) Finished diameter of each mounting hole.
-- holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H4.
+- holes (array, required) Ordered pairs [X, Y] in mm from the upper left of the board, with KiCad axes (+X right, +Y down). Input order sets H1 through H6.
 - paper (string, default standalone, choices ['standalone', 'a4']) Choose the standalone detail or the full drawing sheet.
 
 ## Selection
@@ -56,7 +56,9 @@ A focused dimensioned SVG by default or a companion A4 drawing with a hole table
 
 Changed · [Tests](test_working.py) · [Source](working.py) · [Metadata](helper.yaml) · [Usage](usage.md)
 
-Use KiCad top-view axes in millimetres. Set the local origin (0, 0) at the intersection of the left and top bounding lines. X increases right and Y increases down. When importing KiCad page coordinates, subtract the board's minimum X and minimum Y from each centre. List hole centres in the intended H1 to H4 order. Use two diagonal holes or four holes on a two-column, two-row grid. The outline, hole centre marks and pitch dimensions appear in both outputs. The A4 sheet adds a coordinate table, angled view and a 1:1 print check. Pass the same record to both formats and keep both SVG files. See helper/A4_GUIDE.md. These examples are illustrative. Verify the board revision, hole sizes and tolerances before fabrication.
+Use KiCad top-view axes in millimetres. Subtract the board's minimum X and minimum Y from each centre. X increases right and Y increases down from the upper left. Pass the same centres in H1 to H6 order to both formats. Five or six equal bores use individual coordinates, including staggered rows. Inspect each identifier against its row and check the printed scale. See helper/A4_GUIDE.md.
+
+Synthetic tests compare the standalone and A4 plans, check coordinate order and reject a sixth bore touching the edge or overlapping another. The rendered six-hole A4 example was checked for readable rows and labels. Verify the board revision, dimensions and tolerances on a sample before drilling.
 
 ## Local dependencies
 

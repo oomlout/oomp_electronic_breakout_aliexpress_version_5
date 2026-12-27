@@ -1,0 +1,1057 @@
+<!-- oomp:readme:start -->
+# PCF8574 I2C character LCD backpack · AI notes
+
+Part ID `electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/f24d65](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress) · BIP39 **venture hen hire fossil** · MD5-6 `F24D65`
+
+[Exact item](https://www.aliexpress.com/item/1005006087330824.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 42 × 19 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/interface/display_adapter/i2c/pcf8574/lcd_backpack/black_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_interface_display_adapter_i2c_pcf8574_lcd_backpack_black_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller title identifies PCF8574 LCD adapter and pictures the black backpack layout.
+
+**Scale** · Correction to previous attempt. Panel 4 arrows 42 mm (1.65 in) parallel to LCD row and 19 mm (0.75 in) across the ends. Offset arrows follow the board edges, excluding the host and shunt. Estimate a rectangular laminate with square corners. Front readings allow 5 px at obscured solder bases and edges, roughly 0.4 mm per end plus 0.2 mm for rounding over a long span. Limit 1.0 mm. Panels 1 and 4 each give 38.88 against 38.10 mm for fifteen nominal intervals. Both exceed nominal by 2 percent. Keep the seller outline and pictured spacings as estimates. A nominal display connector cannot establish the exact scale. Assume 1.6 mm laminate. Material and tolerances unknown.
+
+**Contacts** · Panel 4 LCD gaps about 2.47 to 2.64, cross spread 0.23 mm. Show 2.592 mm average on a straight line at Y 17.52. Panel 1 end positions differ by up to 0.44 mm. J1 follows the printed host reference. J2 and J3 are local names. Power and display nets unknown. L1 at host end is local numbering only.
+
+**Rear** · Panel 3 uses three visible corners and via near T1 in panel 4. Allow 4 px on rear and 5 on front, 0.8 mm combined for shared holes. Check two vias next to display, one near POWER and one near MH. Held-out differences 0.05 to 0.29 mm. Host and link spans 7.92 and 2.66 versus nominal 7.62 and 2.54 mm. Link just beyond control polygon but between the two end-edge segments. Reading estimates 2.60 front and 3.60 rear include accumulated residuals, larger than the margins and some gaps. Do not drill or assume a standard grid. Verify with calipers and continuity.
+
+**Address links** · {&#x27;basis&#x27;: &#x27;Panel 1 open-looking configuration pairs, estimated pad centres in mm. Confirm fitted state and address logic.&#x27;, &#x27;A2&#x27;: &#91;&#91;6.64, 2.02&#93;, &#91;6.63, 3.56&#93;&#93;, &#x27;A1&#x27;: &#91;&#91;9.11, 1.94&#93;, &#91;8.97, 3.54&#93;&#93;, &#x27;A0&#x27;: &#91;&#91;11.55, 2.07&#93;, &#91;11.57, 3.49&#93;&#93;}
+
+**Clearance** · Rear trim triangle under blue adjuster. Keep screwdriver access clear. Reserve space below for display pins, left for host socket and right for fitted shunt. Check standoff and shunt removal travel.
+
+Component face, LCD row at bottom and host left. Millimetres right and down from upper left. Reflect rear X once.
+
+### Connector study · 2026-12-27 · 1PCS
+
+- S
+- h
+- e
+- n
+- z
+- h
+- e
+- n
+- 
+- B
+- a
+- o
+- X
+- i
+- n
+- 
+- E
+- l
+- e
+- c
+- t
+- r
+- o
+- n
+- i
+- c
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- S
+- t
+- o
+- r
+- e
+- ,
+- 
+- i
+- t
+- e
+- m
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 6
+- 0
+- 8
+- 7
+- 3
+- 3
+- 0
+- 8
+- 2
+- 4
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- C
+- o
+- l
+- o
+- r
+- 
+- 1
+- P
+- C
+- S
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- i
+- s
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- f
+- r
+- o
+- n
+- t
+- ,
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- e
+- d
+- 
+- b
+- y
+- 
+- e
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- 2
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 2
+- 
+- m
+- a
+- t
+- c
+- h
+- e
+- s
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 3
+- 
+- r
+- e
+- a
+- r
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- s
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 4
+- 
+- w
+- i
+- t
+- h
+- 
+- b
+- a
+- r
+- e
+- 
+- d
+- i
+- m
+- e
+- n
+- s
+- i
+- o
+- n
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 4
+- 
+- a
+- n
+- d
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- 
+- a
+- n
+- 
+- L
+- C
+- D
+- 
+- a
+- n
+- d
+- 
+- a
+- 
+- s
+- e
+- p
+- a
+- r
+- a
+- t
+- e
+- 
+- r
+- e
+- d
+- 
+- b
+- o
+- a
+- r
+- d
+- ,
+- 
+- n
+- o
+- 
+- r
+- e
+- a
+- d
+- a
+- b
+- l
+- e
+- 
+- b
+- a
+- c
+- k
+- p
+- a
+- c
+- k
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 1
+- 
+- i
+- s
+- 
+- a
+- n
+- o
+- t
+- h
+- e
+- r
+- 
+- a
+- n
+- g
+- l
+- e
+- 
+- o
+- n
+- 
+- t
+- h
+- e
+- 
+- b
+- l
+- a
+- c
+- k
+- 
+- M
+- H
+- 
+- b
+- o
+- a
+- r
+- d
+- .
+- 
+- P
+- C
+- F
+- 8
+- 5
+- 7
+- 4
+- T
+- ,
+- 
+- 3
+- 3
+- 6
+- 2
+- 
+- a
+- n
+- d
+- 
+- P
+- 1
+- 0
+- 3
+- 
+- v
+- i
+- s
+- i
+- b
+- l
+- e
+- .
+- 
+- T
+- h
+- r
+- e
+- e
+- 
+- 1
+- 0
+- 2
+- 
+- r
+- e
+- s
+- i
+- s
+- t
+- o
+- r
+- s
+- ,
+- 
+- 4
+- 7
+- 2
+- 
+- m
+- a
+- r
+- k
+- i
+- n
+- g
+- s
+- ,
+- 
+- R
+- 1
+- 0
+- ,
+- 
+- 8
+- 0
+- 5
+- 0
+- ,
+- 
+- C
+- 1
+- ,
+- 
+- P
+- O
+- W
+- E
+- R
+- 
+- +
+- 
+- a
+- n
+- d
+- 
+- L
+- E
+- D
+- 
+- v
+- i
+- s
+- i
+- b
+- l
+- e
+- 
+- a
+- c
+- r
+- o
+- s
+- s
+- 
+- t
+- h
+- e
+- 
+- f
+- r
+- o
+- n
+- t
+- 
+- v
+- i
+- e
+- w
+- s
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 4
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- T
+- 1
+- 
+- n
+- e
+- a
+- r
+- 
+- t
+- h
+- e
+- 
+- t
+- r
+- a
+- n
+- s
+- i
+- s
+- t
+- o
+- r
+- .
+- 
+- D
+- o
+- 
+- n
+- o
+- t
+- 
+- a
+- s
+- s
+- u
+- m
+- e
+- 
+- i
+- d
+- e
+- n
+- t
+- i
+- c
+- a
+- l
+- 
+- p
+- a
+- s
+- s
+- i
+- v
+- e
+- 
+- p
+- o
+- p
+- u
+- l
+- a
+- t
+- i
+- o
+- n
+- s
+- .
+- 
+- S
+- i
+- x
+- t
+- e
+- e
+- n
+- 
+- s
+- o
+- l
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- 
+- a
+- l
+- o
+- n
+- g
+- 
+- l
+- o
+- w
+- e
+- r
+- 
+- e
+- d
+- g
+- e
+- 
+- w
+- i
+- t
+- h
+- 
+- h
+- e
+- a
+- d
+- e
+- r
+- 
+- f
+- i
+- t
+- t
+- e
+- d
+- 
+- o
+- n
+- 
+- r
+- e
+- a
+- r
+- .
+- 
+- N
+- o
+- 
+- c
+- o
+- m
+- p
+- l
+- e
+- t
+- e
+- 
+- d
+- i
+- s
+- p
+- l
+- a
+- y
+- 
+- l
+- e
+- g
+- e
+- n
+- d
+- .
+- 
+- H
+- o
+- s
+- t
+- 
+- a
+- t
+- 
+- l
+- e
+- f
+- t
+- ,
+- 
+- s
+- i
+- l
+- k
+- 
+- J
+- 1
+- ,
+- 
+- S
+- C
+- L
+- ,
+- 
+- S
+- D
+- A
+- ,
+- 
+- p
+- a
+- r
+- t
+- i
+- a
+- l
+- 
+- V
+- C
+- 
+- a
+- n
+- d
+- 
+- G
+- N
+- D
+- 
+- a
+- c
+- r
+- o
+- s
+- s
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- 
+- 1
+- ,
+- 
+- 2
+- 
+- a
+- n
+- d
+- 
+- 4
+- .
+- 
+- R
+- i
+- g
+- h
+- t
+- 
+- a
+- n
+- g
+- l
+- e
+- d
+- 
+- p
+- a
+- i
+- r
+- 
+- n
+- e
+- a
+- r
+- 
+- L
+- E
+- D
+- 
+- w
+- i
+- t
+- h
+- 
+- a
+- 
+- f
+- i
+- t
+- t
+- e
+- d
+- 
+- s
+- h
+- u
+- n
+- t
+- .
+- 
+- N
+- o
+- 
+- m
+- o
+- u
+- n
+- t
+- i
+- n
+- g
+- 
+- h
+- o
+- l
+- e
+- s
+- 
+- s
+- e
+- e
+- n
+- .
+- 
+- A
+- 2
+- ,
+- 
+- A
+- 1
+- 
+- a
+- n
+- d
+- 
+- A
+- 0
+- 
+- a
+- p
+- p
+- e
+- a
+- r
+- 
+- o
+- p
+- e
+- n
+- .
+- 
+- N
+- o
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- s
+- e
+- e
+- n
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- s
+- a
+- y
+- 
+- V
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- R
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- ,
+- 
+- s
+- u
+- p
+- p
+- l
+- y
+- 
+- 2
+- .
+- 5
+- -
+- 6
+- V
+- 
+- a
+- n
+- d
+- 
+- d
+- i
+- s
+- s
+- i
+- p
+- a
+- t
+- i
+- o
+- n
+- 
+- 5
+- v
+- .
+- 
+- T
+- h
+- e
+- s
+- e
+- 
+- f
+- i
+- e
+- l
+- d
+- s
+- 
+- a
+- n
+- d
+- 
+- t
+- i
+- t
+- l
+- e
+- 
+- S
+- P
+- I
+- 
+- a
+- r
+- e
+- 
+- s
+- u
+- s
+- p
+- e
+- c
+- t
+- .
+
+Verify supply, address, display order, jumper function, actual pitches, trim range, fitted parts and all electrical connections on a sample.
+
+### Physical checks
+
+- Verify PCB dimensions, LCD row pitch and signal mapping, header orientation and trimmer position.
+
+Host down, LCD left to right, then link down. Chip up, host left, LCD along bottom. Four host pins then L1 to L16 and two link posts. Display tails below board. Host and shunt on top.
+
+Display posts underneath, side host and removable link on top. OOMP standard straight sixteen and long-pin right-angle four and two have matching counts, 2.54 mm grids, symbols and models. Straight host and bent LCD would conflict. Lengths, spacing and attachment unverified. No local 8574 search hit. Retain position markers. Address links, display data order, pull-ups, supply range, shunt circuit and trim wiring.
+
+### Seller gallery
+
+- Black narrow PCB has long LCD solder row, blue contrast trimmer, jumper and four-pin header.
+- Existing blue PCF8574 GPIO expander is a different board layout.
+
+### Discrepancies
+
+- Seller title also says SPI; confirm actual supported interface and chip marking.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

@@ -1,0 +1,311 @@
+breakout_pcb_height: 21
+breakout_pcb_width: 16
+components:
+- item: Solder lands
+  marking: INT AD0 XCL XDA SDA SCL GND VCC
+  quantity: 8
+  status: unmatched
+- item: Loose eight-pin straight header
+  marking: Shown separate
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  quantity: 1
+  status: candidate
+- item: Loose angled header
+  marking: Shown separate
+  quantity: 1
+  status: unmatched
+- item: Motion sensor
+  marking: MPU6050 per seller
+  quantity: 1
+  status: unmatched
+- item: Regulator and passives
+  status: unmatched
+coordinate_system: Component face up, contact column right, INT uppermost; hole positions
+  from board centre (+Y up), contacts and bodies from upper left (+Y down), mm.
+corner_radius_mm: 0
+description: I2C accelerometer and gyroscope carrier with eight-pad interface and
+  two mounting holes.
+electronics:
+  function: Three-axis accelerometer and gyroscope sensor carrier with I2C interface.
+  matching_notes: Both straight and angled headers are shown loose. Eight location
+    markers have unknown copper and drill geometry; do not assume a fitted header.
+  placement_assumption: Dimensioned front image face up, exposed contact row right,
+    INT uppermost.
+  unknowns: Delivered revision, sensor marking, axes, operating limits and exact contact
+    geometry.
+geometry_evidence:
+  estimate: Dimensioned front photo shows eight contact centers on right and two mounting
+    holes on left. Approximate column x14.3 and y1.61 through 19.39 at seller-claimed
+    2.54 mm pitch. Hole centers estimated x2.7 and y3.4/18.0; hole diameter estimated
+    2.6 mm.
+  limits: Gallery depicts different board markings/revisions, so confirm that dimensions,
+    holes and row all belong to delivered specimen. Contact circle 1.5 mm depicts
+    estimated position only, not copper or drill. Thickness 1.6 mm and square corners
+    assumed.
+  seller: First gallery image labels 16 x 21 mm; seller description claims 2.54 mm
+    pin pitch.
+hole_diameter_mm: 2.6
+identity_evidence: Listing identifies GY-521 MPU6050; selected option and gallery
+  show a blue eight-pad board with two mounting holes and motion sensor.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 1.61
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - INT
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 4.15
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - AD0
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 6.69
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - XCL
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 9.23
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - XDA
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 11.77
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J5
+    signals:
+    - SDA
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 14.31
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J6
+    signals:
+    - SCL
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 16.85
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J7
+    signals:
+    - GND
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.3
+    - 19.39
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J8
+    signals:
+    - VCC
+    size_mm:
+    - 1.5
+    - 1.5
+  kind: mixed
+  land_location_note: Eight drawing-only contact positions; copper and drilled sizes
+    unknown. Loose headers not installed.
+  mask: Blue
+  model_note: Contacts are location markers only; sensor is a photo-estimated clearance
+    box. Loose headers and small components omitted.
+  numbering: Eight independent contacts top to bottom; physical pad numbering not
+    established.
+  orientation: Component face up; contact column right, INT uppermost.
+  pin_descriptions:
+    AD0: Address selection input per legend.
+    GND: Supply return.
+    INT: Interrupt output per legend.
+    SCL: Host I2C clock per legend.
+    SDA: Host I2C data per legend.
+    VCC: Supply input; seller claims 3–5 V module input.
+    XCL: Auxiliary sensor clock per legend.
+    XDA: Auxiliary sensor data per legend.
+  pinout_note: Check the exact delivered PCB revision, axes, contact dimensions and
+    signal order.
+  placement: Seller 16 x 21 mm outline and claimed 2.54 mm pitch; contact and hole
+    positions estimated from dimensioned photo.
+  row_order: INT AD0 XCL XDA SDA SCL GND VCC
+  survey:
+  - - Contacts
+    - Eight drawing-only positions
+  - - Header
+    - Straight and bent shown loose
+  - - Mounting
+    - Two estimated bores
+  - - Revision
+    - Listing images differ
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Gallery PCB markings differ between images; confirm the exact revision delivered.
+  - Seller description mixes MPU6000 family SPI claims with the MPU6050 listing; confirm
+    interface for the actual device.
+  item: '1005012722676424'
+  observations:
+  - Gallery shows blue PCB with eight interface pads, two mounting holes and loose
+    header strips.
+  - First gallery image claims 16 by 21 mm and shows HW-123 marking; other gallery
+    views show differently marked PCB.
+  - Seller describes MPU6050 I2C motion sensor and 2.54 mm pin pitch; verify hardware.
+  selected_variant: 1PCS
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and expanded seller description.
+  store: Nextronics Store
+mounting_holes:
+- - -5.3
+  - 7.1
+- - -5.3
+  - -7.5
+open_questions:
+- Measure PCB size, mounting-hole centres, header pitch and installed height on the
+  actual variant.
+- Confirm fitted sensor marking, pin order and orientation axes.
+- Determine which headers are included and whether they are installed.
+part_number_aliexpress: '1005012722676424'
+shortlist_rank: 33
+sources:
+  listing: https://www.aliexpress.com/item/1005012722676424.html
+study_geometry:
+  basis: Sensor body simplified as estimated clearance box; other components and separate
+    headers omitted. Contact relief is illustrative, not copper.
+  boxes:
+  - - Sensor
+    - charcoal
+    - 7.4
+    - 10.2
+    - 0
+    - 4
+    - 4
+    - 1.2
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Dimensioned first gallery image claims 16 x 21 mm and shows a blue HW-123 board,
+    eight contacts and two left holes; other gallery photos show MPU-6050-marked board.
+  - Top-to-bottom row on dimensioned image reads INT AD0 XCL XDA SDA SCL GND VCC;
+    both straight and angled headers shown loose. Seller claims 2.54 mm pitch.
+  - Seller describes MPU6050 I2C, but family text also makes SPI claims; actual chip
+    marking and interface must be checked.
+  option: 1PCS
+  uncertainty: Verify delivered revision, dimensions, holes, contact copper and drills,
+    header inclusion, sensor axes and operating limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer_gyroscope
+taxonomy_6: mpu6050
+taxonomy_7: gy_521
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-521 MPU6050 motion sensor, blue PCB
+variant: Blue GY-521-style board from selected 1PCS option with loose straight and
+  angled header strips pictured.
+webpage_aliexpress: https://www.aliexpress.com/item/1005012722676424.html

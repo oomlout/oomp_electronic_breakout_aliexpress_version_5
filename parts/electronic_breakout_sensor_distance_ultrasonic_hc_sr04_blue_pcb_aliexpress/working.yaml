@@ -1,0 +1,729 @@
+bip_39_2_word_array:
+- exhibit
+- auction
+bip_39_2_word_no_space: exhibitauction
+bip_39_2_word_space: exhibit auction
+bip_39_2_word_underscore: exhibit_auction
+bip_39_3_word_array:
+- exhibit
+- auction
+- knife
+bip_39_3_word_no_space: exhibitauctionknife
+bip_39_3_word_space: exhibit auction knife
+bip_39_3_word_underscore: exhibit_auction_knife
+bip_39_4_word_array:
+- exhibit
+- auction
+- knife
+- spare
+bip_39_4_word_no_space: exhibitauctionknifespare
+bip_39_4_word_space: exhibit auction knife spare
+bip_39_4_word_underscore: exhibit_auction_knife_spare
+bip_39_full_array:
+- exhibit
+- auction
+- knife
+- spare
+- mouse
+- discover
+- become
+- weird
+- rookie
+- street
+- six
+- end
+bip_39_full_no_space: exhibitauctionknifesparemousediscoverbecomeweirdrookiestreetsixend
+bip_39_full_space: exhibit auction knife spare mouse discover become weird rookie
+    street six end
+bip_39_full_underscore: exhibit_auction_knife_spare_mouse_discover_become_weird_rookie_street_six_end
+board_revision: null
+breakout_pcb_height: 20
+breakout_pcb_width: 45
+component_review: null
+components:
+-   item: Header J1
+    marking: Four contacts with bent tails
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: Ultrasonic transmitter
+    marking: T
+    quantity: 1
+    status: unmatched
+-   item: Ultrasonic receiver
+    marking: R
+    quantity: 1
+    status: unmatched
+-   item: Rear controller
+    marking: U1 body code unreadable
+    quantity: 1
+    status: unmatched
+-   item: Configuration links
+    marking: M1 and M2 mode key
+    status: unmatched
+-   item: Rear passives
+    marking: R and C references with unresolved values
+    status: unmatched
+connections: null
+continuity_review: null
+coordinate_system: Transducers facing viewer, T left and J1 down. Hole pairs are centre-origin
+    mm with +Y up. Connector positions are mm from upper left with +Y down.
+corner_radius_mm: 0
+description: Four-pin ultrasonic distance sensor module with trigger and echo signals
+    and two transducers.
+directory: parts/electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+electronics:
+    function: Ultrasonic pulse ranging with separate trigger and echo.
+    matching_notes: The local 1x04 straight part supplies only a candidate pad pattern.
+        The photograph shows a bent header. No verified local transducer or controller
+        match.
+    placement_assumption: Assumed GPIO mode. Pin positions follow the transducer face.
+    unknowns: Confirm can centres, header bend, controller marking, mode straps and
+        logic thresholds.
+geometry_evidence: "Provisional only. Use the first two seller module dimensions as\
+    \ the outline. Gallery 3 front crop spans about 210 \xD7 100 px. Corner offsets\
+    \ of 7 px each way give 7 \xD7 45/210 and 7 \xD7 20/100 mm, rounded to 1.5 mm.\
+    \ Openings near 9 px suggest about 2 mm. J1 is centred about 7 px above the lower\
+    \ edge. A roughly 35 px three-pitch span supports a 2.54 mm candidate. Can centres\
+    \ are near 40 and 170 px from left, diameters about 80 px. Thickness, square corners,\
+    \ depth, bent pins and U1 body are study assumptions. No measured dimensions,\
+    \ material, fit tolerance or verified keepout is available."
+hole_diameter_mm: 2
+id: electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+identity_evidence: The selected 1PCS image shows two cylindrical transducers and a
+    four-pin header on a blue PCB marked HC-SR04; the gallery identifies an HC-SR04
+    2022 revision.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 18.69
+        - 18.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - Trig
+        - Echo
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: Bent header represented by clearance solids and four candidate through
+        pads. No circuit or operating range verified.
+    numbering: Left to right on the transducer face.
+    orientation: Transducers facing you, T at left and header below.
+    pin_descriptions:
+        Echo: Pulse duration output for the return time.
+        GND: Supply return and signal reference.
+        Trig: Pulse input to start a distance reading.
+        VCC: Module supply input. Confirm revision.
+    pinout_note: GPIO names from the 2022 gallery. Check mode links, pin order and
+        signal levels on the supplied unit.
+    placement: Centred on the lower edge, 1.5 mm provisional inset.
+    row_order: J1 from VCC to GND.
+    survey:
+    -   - Transducers
+        - T on left and R on right
+    -   - Header
+        - Four bent contacts below the board
+    -   - Revision
+        - Check the fitted mode and logic levels
+    -   - Fit
+        - Confirm bore centres and can height
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - The title and gallery claim 3-5.5 V while the description specifies 5 V; confirm
+        the actual revision and voltage range.
+    item: '1005007252904201'
+    observations:
+    - The selected image shows the HC-SR04 marking, two transducers and a four-pin
+        header on a blue PCB.
+    - The overview gallery labels the product HC-SR04P and 3-5.5V; another gallery
+        image labels it HC-SR04 2022 and depicts the two faces.
+    - Seller specifications and description state module size 45 x 20 x 15 mm; this
+        is not confirmed to be the bare PCB size.
+    - The seller description identifies trigger and echo and claims a 5 V working
+        voltage.
+    selected_variant: 'Color: 1pcs Module'
+    source: Exact AliExpress item, visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: CAG 222 Store
+md5: 4f81ddeee8390a7dc4ffc9bbdadf2724
+md5_10: 4f81ddeee8
+md5_10_upper: 4F81DDEEE8
+md5_5: 4f81d
+md5_5_upper: 4F81D
+md5_6: 4f81dd
+md5_6_alpha: 33oilo
+md5_6_alpha_legacy: 33oil
+md5_6_alpha_upper: 33OILO
+md5_6_upper: 4F81DD
+measurements: null
+mounting_holes:
+-   - -21
+    - 8.5
+-   - 21
+    - 8.5
+-   - -21
+    - -8.5
+-   - 21
+    - -8.5
+name: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue Pcb Aliexpress
+name_space: electronic breakout sensor distance ultrasonic hc sr04 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR DISTANCE ULTRASONIC HC SR04 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: exhibit auction knife spare
+            bip_39_4_word_underscore: exhibit_auction_knife_spare
+            board_revision: null
+            breakout_pcb_height: 20
+            breakout_pcb_width: 45
+            component_review: null
+            components:
+            -   item: Header J1
+                marking: Four contacts with bent tails
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: Ultrasonic transmitter
+                marking: T
+                quantity: 1
+                status: unmatched
+            -   item: Ultrasonic receiver
+                marking: R
+                quantity: 1
+                status: unmatched
+            -   item: Rear controller
+                marking: U1 body code unreadable
+                quantity: 1
+                status: unmatched
+            -   item: Configuration links
+                marking: M1 and M2 mode key
+                status: unmatched
+            -   item: Rear passives
+                marking: R and C references with unresolved values
+                status: unmatched
+            connections: null
+            continuity_review: null
+            coordinate_system: Transducers facing viewer, T left and J1 down. Hole
+                pairs are centre-origin mm with +Y up. Connector positions are mm
+                from upper left with +Y down.
+            corner_radius_mm: 0
+            description: Four-pin ultrasonic distance sensor module with trigger and
+                echo signals and two transducers.
+            directory: parts\electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+            electronics:
+                function: Ultrasonic pulse ranging with separate trigger and echo.
+                matching_notes: The local 1x04 straight part supplies only a candidate
+                    pad pattern. The photograph shows a bent header. No verified local
+                    transducer or controller match.
+                placement_assumption: Assumed GPIO mode. Pin positions follow the
+                    transducer face.
+                unknowns: Confirm can centres, header bend, controller marking, mode
+                    straps and logic thresholds.
+            geometry_evidence: "Provisional only. Use the first two seller module\
+                \ dimensions as the outline. Gallery 3 front crop spans about 210\
+                \ \xD7 100 px. Corner offsets of 7 px each way give 7 \xD7 45/210\
+                \ and 7 \xD7 20/100 mm, rounded to 1.5 mm. Openings near 9 px suggest\
+                \ about 2 mm. J1 is centred about 7 px above the lower edge. A roughly\
+                \ 35 px three-pitch span supports a 2.54 mm candidate. Can centres\
+                \ are near 40 and 170 px from left, diameters about 80 px. Thickness,\
+                \ square corners, depth, bent pins and U1 body are study assumptions.\
+                \ No measured dimensions, material, fit tolerance or verified keepout\
+                \ is available."
+            hole_diameter_mm: 2
+            identity_evidence: The selected 1PCS image shows two cylindrical transducers
+                and a four-pin header on a blue PCB marked HC-SR04; the gallery identifies
+                an HC-SR04 2022 revision.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 18.69
+                    - 18.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - Trig
+                    - Echo
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: Bent header represented by clearance solids and four candidate
+                    through pads. No circuit or operating range verified.
+                numbering: Left to right on the transducer face.
+                orientation: Transducers facing you, T at left and header below.
+                pin_descriptions:
+                    Echo: Pulse duration output for the return time.
+                    GND: Supply return and signal reference.
+                    Trig: Pulse input to start a distance reading.
+                    VCC: Module supply input. Confirm revision.
+                pinout_note: GPIO names from the 2022 gallery. Check mode links, pin
+                    order and signal levels on the supplied unit.
+                placement: Centred on the lower edge, 1.5 mm provisional inset.
+                row_order: J1 from VCC to GND.
+                survey:
+                -   - Transducers
+                    - T on left and R on right
+                -   - Header
+                    - Four bent contacts below the board
+                -   - Revision
+                    - Check the fitted mode and logic levels
+                -   - Fit
+                    - Confirm bore centres and can height
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - The title and gallery claim 3-5.5 V while the description specifies
+                    5 V; confirm the actual revision and voltage range.
+                item: '1005007252904201'
+                observations:
+                - The selected image shows the HC-SR04 marking, two transducers and
+                    a four-pin header on a blue PCB.
+                - The overview gallery labels the product HC-SR04P and 3-5.5V; another
+                    gallery image labels it HC-SR04 2022 and depicts the two faces.
+                - Seller specifications and description state module size 45 x 20
+                    x 15 mm; this is not confirmed to be the bare PCB size.
+                - The seller description identifies trigger and echo and claims a
+                    5 V working voltage.
+                selected_variant: 'Color: 1pcs Module'
+                source: Exact AliExpress item, visible in-app browser, selected option,
+                    gallery, specifications and seller description.
+                store: CAG 222 Store
+            md5: 4f81ddeee8390a7dc4ffc9bbdadf2724
+            md5_6_alpha: 33oilo
+            md5_6_alpha_legacy: 33oil
+            md5_6_alpha_upper: 33OILO
+            measurements: null
+            mounting_holes:
+            -   - -21
+                - 8.5
+            -   - 21
+                - 8.5
+            -   - -21
+                - -8.5
+            -   - 21
+                - -8.5
+            name: electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Distance Ultrasonic Hc Sr04 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout sensor distance ultrasonic hc sr04 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR DISTANCE ULTRASONIC HC SR04 BLUE
+                PCB ALIEXPRESS
+            open_questions:
+            - Confirm the PCB outline, mounting-hole positions and pin order on the
+                selected revision.
+            - Verify the operating voltage and 3.3 V logic compatibility from the
+                actual board.
+            part_number_aliexpress: '1005007252904201'
+            pinout_review: null
+            schematic_review: null
+            shortlist_rank: 2
+            sources:
+                listing: https://www.aliexpress.com/item/1005007252904201.html
+            study_geometry:
+                basis: Clearance envelopes only. Heights assume a 15 mm module depth
+                    including PCB and rear device.
+                boxes:
+                -   - U1
+                    - charcoal
+                    - 22.5
+                    - 9
+                    - -3.2
+                    - 10
+                    - 5
+                    - 1.6
+                -   - Insulator
+                    - charcoal
+                    - 22.5
+                    - 19.3
+                    - -4.1
+                    - 10.16
+                    - 2.54
+                    - 2.5
+                -   - VccTail
+                    - silver
+                    - 18.69
+                    - 23.5
+                    - -3.2
+                    - 0.64
+                    - 6
+                    - 0.64
+                -   - TrigTail
+                    - silver
+                    - 21.23
+                    - 23.5
+                    - -3.2
+                    - 0.64
+                    - 6
+                    - 0.64
+                -   - EchoTail
+                    - silver
+                    - 23.77
+                    - 23.5
+                    - -3.2
+                    - 0.64
+                    - 6
+                    - 0.64
+                -   - GroundTail
+                    - silver
+                    - 26.31
+                    - 23.5
+                    - -3.2
+                    - 0.64
+                    - 6
+                    - 0.64
+                cylinders:
+                -   - Transmitter
+                    - silver
+                    - 8.9
+                    - 10
+                    - 0
+                    - 8
+                    - 11.5
+                -   - Receiver
+                    - silver
+                    - 36.1
+                    - 10
+                    - 0
+                    - 8
+                    - 11.5
+                -   - TxFace
+                    - charcoal
+                    - 8.9
+                    - 10
+                    - 11.5
+                    - 7.2
+                    - 0.1
+                -   - RxFace
+                    - charcoal
+                    - 36.1
+                    - 10
+                    - 11.5
+                    - 7.2
+                    - 0.1
+            study_review:
+                checked: '2026-12-22'
+                evidence:
+                - Selected zoom and gallery pack views show two cans, a bent four-way
+                    row and a blue HC-SR04 board. Quantity pictures repeat the same
+                    view.
+                - Gallery 2 advertises HC-SR04P. Gallery 3 shows HC-SR04, T on the
+                    left, R on the right and VCC, Trig, Echo, Gnd in the front view.
+                    Smaller alternate legends are indistinct.
+                - Gallery 3 rear shows RCWL-9610 design, 2022, U1, J1, M1, M2 and
+                    GPIO, IIC, UART, 1-WIRE. Do not infer a fitted controller code
+                    or strap state.
+                - Four corner openings appear on both faces. Gallery 4 shows an oblique
+                    laptop view. The pack count does not change the board inventory.
+                - "Expanded description lists a 10 us trigger, echo pulse and 45 \xD7\
+                    \ 20 \xD7 15 mm module. Specifications agree on size, but quote\
+                    \ up to 450 cm versus 400 cm in the description."
+                option: 1pcs Module
+                uncertainty: "Photo graphic also says 2.8\u20135.5 V. Confirm the\
+                    \ delivered revision and logic levels separately."
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: distance
+            taxonomy_5: ultrasonic
+            taxonomy_6: hc_sr04
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HC-SR04 ultrasonic ranging module
+            url_chat: ''
+            variant: 1pcs Module, blue PCB, 2022 HC-SR04 style
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007252904201.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_distance_ultrasonic_hc_sr04_blue_pcb_aliexpress
+open_questions:
+- Confirm the PCB outline, mounting-hole positions and pin order on the selected revision.
+- Verify the operating voltage and 3.3 V logic compatibility from the actual board.
+part_number_aliexpress: '1005007252904201'
+pinout_review: null
+schematic_review: null
+shortlist_rank: 2
+sources:
+    listing: https://www.aliexpress.com/item/1005007252904201.html
+study_geometry:
+    basis: Clearance envelopes only. Heights assume a 15 mm module depth including
+        PCB and rear device.
+    boxes:
+    -   - U1
+        - charcoal
+        - 22.5
+        - 9
+        - -3.2
+        - 10
+        - 5
+        - 1.6
+    -   - Insulator
+        - charcoal
+        - 22.5
+        - 19.3
+        - -4.1
+        - 10.16
+        - 2.54
+        - 2.5
+    -   - VccTail
+        - silver
+        - 18.69
+        - 23.5
+        - -3.2
+        - 0.64
+        - 6
+        - 0.64
+    -   - TrigTail
+        - silver
+        - 21.23
+        - 23.5
+        - -3.2
+        - 0.64
+        - 6
+        - 0.64
+    -   - EchoTail
+        - silver
+        - 23.77
+        - 23.5
+        - -3.2
+        - 0.64
+        - 6
+        - 0.64
+    -   - GroundTail
+        - silver
+        - 26.31
+        - 23.5
+        - -3.2
+        - 0.64
+        - 6
+        - 0.64
+    cylinders:
+    -   - Transmitter
+        - silver
+        - 8.9
+        - 10
+        - 0
+        - 8
+        - 11.5
+    -   - Receiver
+        - silver
+        - 36.1
+        - 10
+        - 0
+        - 8
+        - 11.5
+    -   - TxFace
+        - charcoal
+        - 8.9
+        - 10
+        - 11.5
+        - 7.2
+        - 0.1
+    -   - RxFace
+        - charcoal
+        - 36.1
+        - 10
+        - 11.5
+        - 7.2
+        - 0.1
+study_review:
+    checked: '2026-12-22'
+    evidence:
+    - Selected zoom and gallery pack views show two cans, a bent four-way row and
+        a blue HC-SR04 board. Quantity pictures repeat the same view.
+    - Gallery 2 advertises HC-SR04P. Gallery 3 shows HC-SR04, T on the left, R on
+        the right and VCC, Trig, Echo, Gnd in the front view. Smaller alternate legends
+        are indistinct.
+    - Gallery 3 rear shows RCWL-9610 design, 2022, U1, J1, M1, M2 and GPIO, IIC, UART,
+        1-WIRE. Do not infer a fitted controller code or strap state.
+    - Four corner openings appear on both faces. Gallery 4 shows an oblique laptop
+        view. The pack count does not change the board inventory.
+    - "Expanded description lists a 10 us trigger, echo pulse and 45 \xD7 20 \xD7\
+        \ 15 mm module. Specifications agree on size, but quote up to 450 cm versus\
+        \ 400 cm in the description."
+    option: 1pcs Module
+    uncertainty: "Photo graphic also says 2.8\u20135.5 V. Confirm the delivered revision\
+        \ and logic levels separately."
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: distance
+taxonomy_4_capital: Distance
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: dist
+taxonomy_4_length_5: dista
+taxonomy_4_upper: DISTANCE
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DIST
+taxonomy_4_upper_length_5: DISTA
+taxonomy_5: ultrasonic
+taxonomy_5_capital: Ultrasonic
+taxonomy_5_first_letter: u
+taxonomy_5_first_letter_upper: U
+taxonomy_5_length_1: u
+taxonomy_5_length_2: ul
+taxonomy_5_length_3: ult
+taxonomy_5_length_4: ultr
+taxonomy_5_length_5: ultra
+taxonomy_5_upper: ULTRASONIC
+taxonomy_5_upper_length_1: U
+taxonomy_5_upper_length_2: UL
+taxonomy_5_upper_length_3: ULT
+taxonomy_5_upper_length_4: ULTR
+taxonomy_5_upper_length_5: ULTRA
+taxonomy_6: hc_sr04
+taxonomy_6_capital: Hc Sr04
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hc
+taxonomy_6_length_3: hc_
+taxonomy_6_length_4: hc_s
+taxonomy_6_length_5: hc_sr
+taxonomy_6_upper: HC_SR04
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HC
+taxonomy_6_upper_length_3: HC_
+taxonomy_6_upper_length_4: HC_S
+taxonomy_6_upper_length_5: HC_SR
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-SR04 ultrasonic ranging module
+url_chat: ''
+variant: 1pcs Module, blue PCB, 2022 HC-SR04 style
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005007252904201.html

@@ -1,0 +1,222 @@
+breakout_pcb_height: 20.3
+breakout_pcb_width: 23.4
+components:
+- item: Three-position screw terminal
+  marking: DAT VCC GND
+  oomp: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p3_5_mm
+  quantity: 1
+  status: candidate
+- item: Three-pin header
+  marking: DAT VCC GND
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  quantity: 1
+  status: candidate
+- item: Passive components
+  marking: Values and function unverified
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face up, terminal at left, three-pin header at right.
+  Connector coordinates from upper left (+Y down); holes relative to board centre
+  (+Y up), mm.
+corner_radius_mm: 0
+description: Black probe adapter PCB with three-way screw terminal and three-pin header.
+electronics:
+  function: Three-position terminal adapter for a DS18B20 probe and separate three-pin
+    header.
+  matching_notes: Local 3.5 mm three-position terminal and 2.54 mm three-pin header
+    are candidates based on approximate photo spacing, both pads-only. Terminal-to-header
+    continuity not assumed. Native terminal STEP is unavailable in the installed KiCad
+    library, so the candidate body is omitted and a separate approximate clearance
+    box is used.
+  placement_assumption: Component face up, terminal left and header right, both labelled
+    DAT VCC GND top to bottom.
+  unknowns: Actual terminal wire entry, copper, connections, fitted passive values
+    and probe electrical limits require confirmation.
+geometry_evidence:
+  estimate: Front image spans x 532..798 and y 157..389 px; hole centres about x 767
+    y 190 and 359. Reverse spans x 532..798 and y 421..660; mirrored terminal solder
+    centres x 722 y 501,543,585 and header centres x 557 y 514,543,572. Separate scales
+    give front holes x 20.7, y 2.9 and 17.7, reverse terminal x 6.7, y 6.8,10.4,13.9
+    and header x 21.2, y 7.9,10.4,12.8. Round and assume nominal 3.5 and 2.54 mm pitches;
+    two independently photographed faces and image resampling may introduce errors.
+  limits: Hole diameter 3.2 mm is a visual estimate; square corners and 1.6 mm thickness
+    are assumptions. Photo suggests rounded corners, omitted from rectangular PCB
+    study. Connector heights, polarity continuity and actual centre coordinates require
+    physical measurement.
+  seller: Gallery dimensioned image labels board 23.4 x 20.3 mm. The photo appears
+    to dimension the bare outline; verify on sample.
+hole_diameter_mm: 3.2
+identity_evidence: Seller selected DS18B20 Adapter option image shows a black adapter
+  board with green three-way terminal, resistor and three-pin header; the sensor probe
+  is a separate listing option.
+interface:
+  connectors:
+  - angle: 270
+    direction: 1
+    family: terminal_block
+    id: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_3_pin_screw_terminal_1x03_p3_5_mm
+    label_edge: left
+    pad1_mm:
+    - 6.7
+    - 6.8
+    pads:
+    - 1
+    - 2
+    - 3
+    pads_only: true
+    pitch_mm: 3.5
+    ref: J1
+    signals:
+    - T_DAT
+    - T_VCC
+    - T_GND
+  - angle: 0
+    direction: 1
+    family: header
+    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    label_edge: right
+    pad1_mm:
+    - 21.2
+    - 7.9
+    pads:
+    - 1
+    - 2
+    - 3
+    pads_only: true
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - H_DAT
+    - H_VCC
+    - H_GND
+  kind: mixed
+  mask: Black
+  model_note: Candidate connector footprints are pads-only; terminal and bent header
+    represented by estimated clearance bodies. Passives and probe omitted.
+  mounting_note: Two right-side bores estimated from front image; verify diameter
+    and centres.
+  numbering: Top to bottom on each connector; local pad numbers assigned for study,
+    not verified.
+  orientation: Component face up, terminal left, header right.
+  pin_descriptions:
+    H_DAT: Header marked DAT, intended one-wire data; verify connection to terminal.
+    H_GND: Header marked GND; verify return and wiring.
+    H_VCC: Header marked VCC; verify supply and wiring.
+    T_DAT: Terminal marked DAT, intended one-wire data; verify connection to header.
+    T_GND: Terminal marked GND; verify return and wiring.
+    T_VCC: Terminal marked VCC; verify supply and wiring.
+  pinout_note: Same printed labels do not establish continuity; verify all wiring
+    and supply on a sample.
+  placement: Seller 23.4 x 20.3 mm outline, positions estimated from front and mirrored
+    rear photographs.
+  row_order: Terminal DAT VCC GND; header DAT VCC GND, top to bottom.
+  survey:
+  - - Terminal
+    - DAT VCC GND, top to bottom
+  - - Header
+    - DAT VCC GND, top to bottom
+  - - Bores
+    - Two; positions and diameter estimated
+  - - Continuity
+    - Not established by listing
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005008029184485'
+  observations:
+  - Adapter-only option is distinct from cable and adapter kits.
+  - Photograph shows two mounting holes and an onboard resistor; resistor value and
+    circuit function need confirmation.
+  selected_variant: DS18B20 Adapter
+  source: Exact AliExpress listing in visible in-app browser and selected adapter
+    option image.
+  store: Shenzhen BaoXin Electronic Store Store
+mounting_holes:
+- - 8.9
+  - 7.2
+- - 8.9
+  - -7.2
+open_questions:
+- Verify pull-up resistance and wiring, screw terminal and header signal labels, hole
+  centres and PCB dimensions before connector modelling.
+- Confirm both connector orders and continuity, bore dimensions, nominal 3.5/2.54
+  mm pitch, and fitted passive values.
+part_number_aliexpress: '1005008029184485'
+shortlist_rank: 51
+sources:
+  listing: https://www.aliexpress.com/item/1005008029184485.html
+study_geometry:
+  basis: Terminal body and bent header are approximate clearance solids from the photo;
+    passive parts, terminal openings and actual wiring omitted.
+  boxes:
+  - - Terminal
+    - green
+    - 6.7
+    - 10.3
+    - 0
+    - 8
+    - 11
+    - 8
+  - - HeaderBody
+    - charcoal
+    - 21.2
+    - 10.44
+    - 0
+    - 2.54
+    - 7.62
+    - 2.54
+  - - Pin1
+    - silver
+    - 24.5
+    - 7.9
+    - 1.1
+    - 7
+    - 0.64
+    - 0.64
+  - - Pin2
+    - silver
+    - 24.5
+    - 10.44
+    - 1.1
+    - 7
+    - 0.64
+    - 0.64
+  - - Pin3
+    - silver
+    - 24.5
+    - 12.98
+    - 1.1
+    - 7
+    - 0.64
+    - 0.64
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Dimensioned gallery image shows 23.4 x 20.3 mm, two bores at right and three-position
+    terminal on left; header on right.
+  - Component face labels both terminal and header DAT VCC GND top to bottom. Reverse
+    shows three solder joints per connector; labels do not prove continuity.
+  - Probe and cable are separate options; image also shows two small passive components
+    with unreadable markings.
+  option: DS18B20 Adapter
+  uncertainty: Verify PCB geometry, solder pitches, bore diameter and coordinates,
+    terminal/header continuity, resistor values and safe voltage on a physical sample.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: temperature_probe_adapter
+taxonomy_5: one_wire
+taxonomy_6: ds18b20
+taxonomy_7: screw_terminal
+taxonomy_8: black_pcb
+taxonomy_9: ''
+thickness_mm: 1.6
+title: DS18B20 probe terminal adapter
+variant: DS18B20 Adapter option
+webpage_aliexpress: https://www.aliexpress.com/item/1005008029184485.html

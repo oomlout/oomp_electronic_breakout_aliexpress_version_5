@@ -1,0 +1,1725 @@
+bip_39_2_word_array:
+- click
+- alone
+bip_39_2_word_no_space: clickalone
+bip_39_2_word_space: click alone
+bip_39_2_word_underscore: click_alone
+bip_39_3_word_array:
+- click
+- alone
+- fever
+bip_39_3_word_no_space: clickalonefever
+bip_39_3_word_space: click alone fever
+bip_39_3_word_underscore: click_alone_fever
+bip_39_4_word_array:
+- click
+- alone
+- fever
+- govern
+bip_39_4_word_no_space: clickalonefevergovern
+bip_39_4_word_space: click alone fever govern
+bip_39_4_word_underscore: click_alone_fever_govern
+bip_39_full_array:
+- click
+- alone
+- fever
+- govern
+- cabin
+- grass
+- attend
+- because
+- critic
+- chuckle
+- renew
+- provide
+bip_39_full_no_space: clickalonefevergoverncabingrassattendbecausecriticchucklerenewprovide
+bip_39_full_space: click alone fever govern cabin grass attend because critic chuckle
+    renew provide
+bip_39_full_underscore: click_alone_fever_govern_cabin_grass_attend_because_critic_chuckle_renew_provide
+breakout_outline:
+    outer:
+    -   - 0.9
+        - 0
+    -   - 16.3
+        - 0
+    -   - 17.2
+        - 0.9
+    -   - 17.2
+        - 17.6
+    -   - 16.3
+        - 18.5
+    -   - 0.9
+        - 18.5
+    -   - 0
+        - 17.6
+    -   - 0
+        - 0.9
+breakout_pcb_height: 18.5
+breakout_pcb_width: 17.2
+components:
+-   item: Solder lands
+    marking: LRC BCLK DIN GAIN SD GND VIN and speaker - +
+    quantity: 9
+    status: unmatched
+-   item: Loose seven-pin header
+    marking: 2.54 mm pitch assumed
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    quantity: 1
+    status: candidate
+-   item: Loose two-pole screw terminal
+    marking: Green two-position block, candidate 3.5 mm spacing
+    oomp: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_green_screw_terminal_1x02_p3_5_mm_green
+    quantity: 1
+    status: candidate
+-   item: Amplifier
+    marking: MAX98357AEWL per seller
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    status: unmatched
+coordinate_system: Component side, speaker pads up. Bores relative to centre with
+    Y up. Contacts from top left with Y down. All lengths in mm.
+corner_radius_mm: 0
+description: Purple I2S class D speaker amplifier breakout with two-pole output terminal
+    footprint.
+directory: parts/electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+electronics:
+    function: I2S input class D speaker amplifier breakout.
+    matching_notes: Loose hardware omitted; nine individual locations, not actual
+        copper or drills.
+    placement_assumption: Component face up, seven signal holes along lower edge and
+        speaker pads at top.
+    unknowns: Verify selected BGA device marking, actual supply and output limits,
+        assembly and contact positions.
+geometry_evidence:
+    comparison: Gallery 7 left and gallery 8 rear yield 17.14 x 18.48 and 17.26 x
+        18.54 mm. Use 17.2 x 18.5 mm as a working outline. Reading bounds are about
+        0.74 x 0.77 and 1.09 x 1.13 mm respectively. Maximum difference among eleven
+        projected centres is 0.174 mm at Vin. The two speaker holes span 3.53 and
+        3.54 mm, plausible for a separate 3.5 mm terminal candidate. Neither footprint
+        confirms the true scale.
+    contacts: Use rounded centres from both projections. Seven signal markers at 2.54
+        mm intervals span the observed row. Apparent rings about 31 px and 36 px suggest
+        marker diameters 1.75 and 2.0 mm for signals and speaker. Individual guide
+        spans use those diameters. Check the outer two signals against the edges.
+        Rear reading error exceeds their margins. No contact copper, drills, hardware
+        or internal connections. Assume 1.6 mm thickness for display. Material, tolerance,
+        clearance and physical fit unknown.
+    history: The older comparison below remains withdrawn. See withdrawn_geometry
+        for its original values.
+    outline: Front upper clips run about 15 px along each edge. Lower corners turn
+        over about 16 to 19 px with softened transitions. Approximate all four with
+        0.9 mm chamfers. Model the two upper openings at about 3 mm from roughly 52
+        px front and 36 px rear. Verify plating, local edge webs, drill sizes and
+        clip shape before use.
+    review: The following older estimates used a different package. Withdrawn from
+        the build on 26 December pending a scale for AEWL. All 11 centres agree between
+        the two photos to within 0.009 of the width and 0.008 of the height. The endpoint
+        span of the seven signal holes is about 89 percent of board width. These ratios
+        from photo_alignment cannot establish millimetres.
+    scale: Provisional geometry for the unsoldered AEWL only. Six intervals across
+        seven observed holes correspond to a candidate OOMP straight header at an
+        assumed 2.54 mm pitch. The loose header does not set the photo scale by its
+        apparent size. No dimension transferred from the TQFN.
+    withdrawn_estimate: Seller dimension image labels adjacent assembled variant 18
+        x 19 mm; selected unsoldered BGA board has visually matching outline. Estimated
+        positions scaled from image, assuming matching 18 x 19 mm outline; bores approx
+        x2.2/15.8 y2.4, diameter 3.2 mm. Contact centres x1.1 to 16.9 y17.0 at assumed
+        2.54 mm pitch; outputs approx x7.1/10.8 y3.4 mm.
+    withdrawn_limits: Dimensions are stated for adjacent assembled variant; confirm
+        selected BGA board, clipped corners, hole centres, diameter, copper and drill.
+        1.6 mm thickness and square outline are assumptions; markers are illustrative.
+hole_diameter_mm: 3.0
+id: electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+id_no_class: electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+id_no_size: electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+id_no_type: electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+identity_evidence: Seller selected MAX98357AEWL and pictures the purple I2S amplifier
+    board.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 0.95
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J1
+        signals:
+        - LRC
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 3.49
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J2
+        signals:
+        - BCLK
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.03
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J3
+        signals:
+        - DIN
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 8.57
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J4
+        signals:
+        - GAIN
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.11
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J5
+        signals:
+        - SD
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 13.65
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J6
+        signals:
+        - GND
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 16.19
+        - 16.25
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J7
+        signals:
+        - VIN
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.72
+        - 3.25
+        pads:
+        - 1
+        pitch_mm: 2.0
+        ref: J8
+        signals:
+        - SPK_MINUS
+        size_mm:
+        - 2.0
+        - 2.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 10.26
+        - 3.22
+        pads:
+        - 1
+        pitch_mm: 2.0
+        ref: J9
+        signals:
+        - SPK_PLUS
+        size_mm:
+        - 2.0
+        - 2.0
+    kind: mixed
+    land_location_note: Nine locations, no copper or drills; copper and drills unverified;
+        hardware loose.
+    mask: Purple
+    model_note: Contact relief markers only; amplifier, passives and loose hardware
+        omitted.
+    mounting_note: Two photo-estimated bores; verify diameter and centres.
+    numbering: Independent contact locations; physical pad numbers unverified.
+    orientation: Component face up; signal row at bottom, speaker pads at top.
+    pin_descriptions:
+        BCLK: I2S bit clock input.
+        DIN: I2S serial audio input.
+        GAIN: Gain selection input; configuration to verify.
+        GND: Supply ground.
+        LRC: I2S left/right word select input.
+        SD: Shutdown or channel selection input; configuration to verify.
+        SPK_MINUS: Negative differential speaker output; not supply ground.
+        SPK_PLUS: Positive differential speaker output.
+        VIN: Supply input; range to verify.
+    pin_names:
+        SPK_MINUS: SPK-
+        SPK_PLUS: SPK+
+        VIN: Vin
+    pinout_note: Contact locations only. Neither speaker terminal is a ground reference.
+    placement: Provisional 2.54 mm signal pitch. Both views checked against every
+        centre.
+    row_order: Signal row LRC BCLK DIN GAIN SD GND Vin left to right; speaker - then
+        + left to right.
+    survey:
+    -   - Contacts
+        - Nine locations, no copper or drills
+    -   - Mounting
+        - Two bores, about 3 mm each
+    -   - Outline
+        - Provisional, 2.54 mm pitch assumed
+    -   - Amplifier
+        - MAX98357AEWL per seller
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005009759175798'
+    observations:
+    - Purple PCB with two speaker output pads and supplied two-pole screw terminal.
+    - Listing also offers a distinct MAX98357AETE package and soldered variants.
+    - Dimension image shows selected unsoldered BGA board next to assembled alternative
+        dimensioned 18 x 19 mm; visual outlines appear alike.
+    - Visible row LRC BCLK DIN GAIN SD GND Vin and output -/+; seller describes I2S.
+    selected_variant: MAX98357AEWL, 1pc, unsoldered
+    source: Exact AliExpress listing in visible in-app browser.
+    store: Jessinie
+md5: 2aa0dd55b281fccbc3a09e33c512d8d6
+md5_10: 2aa0dd55b2
+md5_10_upper: 2AA0DD55B2
+md5_5: 2aa0d
+md5_5_upper: 2AA0D
+md5_6: 2aa0dd
+md5_6_alpha: 1nvmlu
+md5_6_alpha_legacy: 1nvml
+md5_6_alpha_upper: 1NVMLU
+md5_6_upper: 2AA0DD
+mounting_holes:
+-   - -6.4
+    - 7.03
+-   - 6.27
+    - 7.06
+name: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl Purple
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl Purple Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl Purple Pcb
+    Aliexpress
+name_proper: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl Purple Pcb
+    Aliexpress
+name_space: electronic breakout output audio amplifier i2s max98357aewl purple pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO AMPLIFIER I2S MAX98357AEWL PURPLE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: click alone fever govern
+            bip_39_4_word_underscore: click_alone_fever_govern
+            breakout_outline:
+                outer:
+                -   - 0.9
+                    - 0
+                -   - 16.3
+                    - 0
+                -   - 17.2
+                    - 0.9
+                -   - 17.2
+                    - 17.6
+                -   - 16.3
+                    - 18.5
+                -   - 0.9
+                    - 18.5
+                -   - 0
+                    - 17.6
+                -   - 0
+                    - 0.9
+            breakout_pcb_height: 18.5
+            breakout_pcb_width: 17.2
+            components:
+            -   item: Solder lands
+                marking: LRC BCLK DIN GAIN SD GND VIN and speaker - +
+                quantity: 9
+                status: unmatched
+            -   item: Loose seven-pin header
+                marking: 2.54 mm pitch assumed
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                quantity: 1
+                status: candidate
+            -   item: Loose two-pole screw terminal
+                marking: Green two-position block, candidate 3.5 mm spacing
+                oomp: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_green_screw_terminal_1x02_p3_5_mm_green
+                quantity: 1
+                status: candidate
+            -   item: Amplifier
+                marking: MAX98357AEWL per seller
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                status: unmatched
+            coordinate_system: Component side, speaker pads up. Bores relative to
+                centre with Y up. Contacts from top left with Y down. All lengths
+                in mm.
+            corner_radius_mm: 0
+            description: Purple I2S class D speaker amplifier breakout with two-pole
+                output terminal footprint.
+            directory: parts\electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+            electronics:
+                function: I2S input class D speaker amplifier breakout.
+                matching_notes: Loose hardware omitted; nine individual locations,
+                    not actual copper or drills.
+                placement_assumption: Component face up, seven signal holes along
+                    lower edge and speaker pads at top.
+                unknowns: Verify selected BGA device marking, actual supply and output
+                    limits, assembly and contact positions.
+            geometry_evidence:
+                comparison: Gallery 7 left and gallery 8 rear yield 17.14 x 18.48
+                    and 17.26 x 18.54 mm. Use 17.2 x 18.5 mm as a working outline.
+                    Reading bounds are about 0.74 x 0.77 and 1.09 x 1.13 mm respectively.
+                    Maximum difference among eleven projected centres is 0.174 mm
+                    at Vin. The two speaker holes span 3.53 and 3.54 mm, plausible
+                    for a separate 3.5 mm terminal candidate. Neither footprint confirms
+                    the true scale.
+                contacts: Use rounded centres from both projections. Seven signal
+                    markers at 2.54 mm intervals span the observed row. Apparent rings
+                    about 31 px and 36 px suggest marker diameters 1.75 and 2.0 mm
+                    for signals and speaker. Individual guide spans use those diameters.
+                    Check the outer two signals against the edges. Rear reading error
+                    exceeds their margins. No contact copper, drills, hardware or
+                    internal connections. Assume 1.6 mm thickness for display. Material,
+                    tolerance, clearance and physical fit unknown.
+                history: The older comparison below remains withdrawn. See withdrawn_geometry
+                    for its original values.
+                outline: Front upper clips run about 15 px along each edge. Lower
+                    corners turn over about 16 to 19 px with softened transitions.
+                    Approximate all four with 0.9 mm chamfers. Model the two upper
+                    openings at about 3 mm from roughly 52 px front and 36 px rear.
+                    Verify plating, local edge webs, drill sizes and clip shape before
+                    use.
+                review: The following older estimates used a different package. Withdrawn
+                    from the build on 26 December pending a scale for AEWL. All 11
+                    centres agree between the two photos to within 0.009 of the width
+                    and 0.008 of the height. The endpoint span of the seven signal
+                    holes is about 89 percent of board width. These ratios from photo_alignment
+                    cannot establish millimetres.
+                scale: Provisional geometry for the unsoldered AEWL only. Six intervals
+                    across seven observed holes correspond to a candidate OOMP straight
+                    header at an assumed 2.54 mm pitch. The loose header does not
+                    set the photo scale by its apparent size. No dimension transferred
+                    from the TQFN.
+                withdrawn_estimate: Seller dimension image labels adjacent assembled
+                    variant 18 x 19 mm; selected unsoldered BGA board has visually
+                    matching outline. Estimated positions scaled from image, assuming
+                    matching 18 x 19 mm outline; bores approx x2.2/15.8 y2.4, diameter
+                    3.2 mm. Contact centres x1.1 to 16.9 y17.0 at assumed 2.54 mm
+                    pitch; outputs approx x7.1/10.8 y3.4 mm.
+                withdrawn_limits: Dimensions are stated for adjacent assembled variant;
+                    confirm selected BGA board, clipped corners, hole centres, diameter,
+                    copper and drill. 1.6 mm thickness and square outline are assumptions;
+                    markers are illustrative.
+            hole_diameter_mm: 3.0
+            identity_evidence: Seller selected MAX98357AEWL and pictures the purple
+                I2S amplifier board.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 0.95
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J1
+                    signals:
+                    - LRC
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 3.49
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J2
+                    signals:
+                    - BCLK
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.03
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J3
+                    signals:
+                    - DIN
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 8.57
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J4
+                    signals:
+                    - GAIN
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.11
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J5
+                    signals:
+                    - SD
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 13.65
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J6
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 16.19
+                    - 16.25
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J7
+                    signals:
+                    - VIN
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.72
+                    - 3.25
+                    pads:
+                    - 1
+                    pitch_mm: 2.0
+                    ref: J8
+                    signals:
+                    - SPK_MINUS
+                    size_mm:
+                    - 2.0
+                    - 2.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 10.26
+                    - 3.22
+                    pads:
+                    - 1
+                    pitch_mm: 2.0
+                    ref: J9
+                    signals:
+                    - SPK_PLUS
+                    size_mm:
+                    - 2.0
+                    - 2.0
+                kind: mixed
+                land_location_note: Nine locations, no copper or drills; copper and
+                    drills unverified; hardware loose.
+                mask: Purple
+                model_note: Contact relief markers only; amplifier, passives and loose
+                    hardware omitted.
+                mounting_note: Two photo-estimated bores; verify diameter and centres.
+                numbering: Independent contact locations; physical pad numbers unverified.
+                orientation: Component face up; signal row at bottom, speaker pads
+                    at top.
+                pin_descriptions:
+                    BCLK: I2S bit clock input.
+                    DIN: I2S serial audio input.
+                    GAIN: Gain selection input; configuration to verify.
+                    GND: Supply ground.
+                    LRC: I2S left/right word select input.
+                    SD: Shutdown or channel selection input; configuration to verify.
+                    SPK_MINUS: Negative differential speaker output; not supply ground.
+                    SPK_PLUS: Positive differential speaker output.
+                    VIN: Supply input; range to verify.
+                pin_names:
+                    SPK_MINUS: SPK-
+                    SPK_PLUS: SPK+
+                    VIN: Vin
+                pinout_note: Contact locations only. Neither speaker terminal is a
+                    ground reference.
+                placement: Provisional 2.54 mm signal pitch. Both views checked against
+                    every centre.
+                row_order: Signal row LRC BCLK DIN GAIN SD GND Vin left to right;
+                    speaker - then + left to right.
+                survey:
+                -   - Contacts
+                    - Nine locations, no copper or drills
+                -   - Mounting
+                    - Two bores, about 3 mm each
+                -   - Outline
+                    - Provisional, 2.54 mm pitch assumed
+                -   - Amplifier
+                    - MAX98357AEWL per seller
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005009759175798'
+                observations:
+                - Purple PCB with two speaker output pads and supplied two-pole screw
+                    terminal.
+                - Listing also offers a distinct MAX98357AETE package and soldered
+                    variants.
+                - Dimension image shows selected unsoldered BGA board next to assembled
+                    alternative dimensioned 18 x 19 mm; visual outlines appear alike.
+                - Visible row LRC BCLK DIN GAIN SD GND Vin and output -/+; seller
+                    describes I2S.
+                selected_variant: MAX98357AEWL, 1pc, unsoldered
+                source: Exact AliExpress listing in visible in-app browser.
+                store: Jessinie
+            md5: 2aa0dd55b281fccbc3a09e33c512d8d6
+            md5_6_alpha: 1nvmlu
+            md5_6_alpha_legacy: 1nvml
+            md5_6_alpha_upper: 1NVMLU
+            mounting_holes:
+            -   - -6.4
+                - 7.03
+            -   - 6.27
+                - 7.06
+            name: electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Output Audio Amplifier I2S Max98357Aewl
+                Purple Pcb Aliexpress
+            name_space: electronic breakout output audio amplifier i2s max98357aewl
+                purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO AMPLIFIER I2S MAX98357AEWL
+                PURPLE PCB ALIEXPRESS
+            open_questions:
+            - Verify PCB dimensions, pin labels, chip marking, terminal dimensions
+                and footprint.
+            - Confirm whether output terminal and pin header are supplied loose for
+                the selected variant.
+            part_number_aliexpress: '1005009759175798'
+            photo_alignment:
+                front:
+                    corners_px: &id001
+                    -   - 89
+                        - 236
+                    -   - 391
+                        - 234
+                    -   - 393
+                        - 559
+                    -   - 92
+                        - 561
+                    error_px: 3
+                    image: Gallery 7 left half, 800 x 800
+                    option: MAX98357AEWL, 1pc, unsoldered
+                    points_px: &id002
+                        H1:
+                        - 128
+                        - 275
+                        H2:
+                        - 351
+                        - 272
+                        J1.1:
+                        - 108
+                        - 522
+                        J2.1:
+                        - 153
+                        - 521
+                        J3.1:
+                        - 197
+                        - 521
+                        J4.1:
+                        - 242
+                        - 520
+                        J5.1:
+                        - 287
+                        - 520
+                        J6.1:
+                        - 332
+                        - 519
+                        J7.1:
+                        - 376
+                        - 518
+                        J8.1:
+                        - 208
+                        - 292
+                        J9.1:
+                        - 270
+                        - 291
+                orientation: Component face with speaker pads up. Rear has the same
+                    edge up. Identify H1 and the minus output on the left of the front.
+                    J1 to J7 follow the silk from LRC to Vin. J8 is minus and J9 plus.
+                    The rear is an inset in the selected BGA image. Contact identities
+                    on the reverse are projected from the front, not independent signal
+                    readings. Corners are virtual intersections of straight edges
+                    across the clipped ends. All observations are in original pixels
+                    with no accepted scale.
+                rear:
+                    corners_px: &id003
+                    -   - 95
+                        - 488
+                    -   - 304
+                        - 487
+                    -   - 306
+                        - 712
+                    -   - 96
+                        - 713
+                    error_px: 3
+                    image: Gallery 8 selected option rear inset, 800 x 800
+                    option: MAX98357AEWL, 1pc, unsoldered
+                    points_px: &id004
+                        H1:
+                        - 278
+                        - 514
+                        H2:
+                        - 124
+                        - 515
+                        J1.1:
+                        - 294
+                        - 685
+                        J2.1:
+                        - 264
+                        - 685
+                        J3.1:
+                        - 233
+                        - 685
+                        J4.1:
+                        - 202
+                        - 685
+                        J5.1:
+                        - 171
+                        - 685
+                        J6.1:
+                        - 140
+                        - 685
+                        J7.1:
+                        - 109
+                        - 686
+                        J8.1:
+                        - 223
+                        - 527
+                        J9.1:
+                        - 180
+                        - 527
+                rear_reflection: x
+            photo_metrology:
+                provisional:
+                    basis: Loose straight seven-pin strip and matching row of seven
+                        holes on the unsoldered BGA board.
+                    cross_check:
+                        oomp: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_green_screw_terminal_1x02_p3_5_mm_green
+                        pitch_mm: 3.5
+                        points:
+                        - J8.1
+                        - J9.1
+                    limits: Both photos share this hypothesis. In-plane estimates
+                        scale with the actual pitch divided by 2.54 mm.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    corners_px: *id001
+                    error_px: 3
+                    face: front
+                    image: Gallery 7 left BGA face
+                    option: MAX98357AEWL, 1pc, unsoldered
+                    pitch_points:
+                    - J1.1
+                    - J2.1
+                    - J3.1
+                    - J4.1
+                    - J5.1
+                    - J6.1
+                    - J7.1
+                    points_px: *id002
+                    source: Six LRC to Vin intervals, provisional OOMP header
+                    straight_on: true
+                -   axis: x
+                    corners_px: *id003
+                    error_px: 3
+                    face: rear
+                    image: Gallery 8 rear inset
+                    option: MAX98357AEWL, 1pc, unsoldered
+                    pitch_points:
+                    - J1.1
+                    - J2.1
+                    - J3.1
+                    - J4.1
+                    - J5.1
+                    - J6.1
+                    - J7.1
+                    points_px: *id004
+                    source: Same row observed from reverse, same pitch assumption
+                    straight_on: true
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing selected BGA-9 option and comparison
+                    gallery image.
+                limits: Existing 18 x 19 mm outline, 3.2 mm holes and 2.54 mm row
+                    positions are explicitly provisional estimates derived from an
+                    unmatched adjacent variant; no independent selected-board scale
+                    or verified copper/drill dimensions was found.
+                needed: Measured unsoldered AEWL PCB, two bores, seven signal and
+                    two output pad centres and drills; verify supplied loose hardware
+                    and device.
+                observations: Selected board has seven signal pads, two speaker pads
+                    and two mounting bores with loose header and terminal. Comparison
+                    image places 18 x 19 mm arrows on the adjacent assembled board,
+                    with a visually similar but different device package.
+                option: MAX98357AEWL, 1pc, unsoldered
+            -   checked: '2026-12-26'
+                images: Jessinie Store, selected MAX98357AEWL and 1pc in the visible
+                    listing, reselected after one reload. Capture 20261226T213305638598Z.
+                    Gallery 5 and 7 to 11, all four description panels and both manual
+                    pages saved. Gallery 1 video cover and 2 to 4 and 6 inspected
+                    on screen. Gallery 7 repeats description 3.
+                limits: Gallery 7 arrows label only the assembled right-hand TQFN
+                    board. Its larger leaded device, silk placement and trace pattern
+                    around DIN and GAIN differ from the BGA version. Panel 1 is promotional
+                    and 2 and 4 repeat the same service notice. The linked manual
+                    Sa4b535d8384f47fa931a7b591e1b6e44V.pdf confirms 1005009759175798
+                    on page 1. Neither page establishes the selected PCB dimensions
+                    or pitch. Reject the previous adjacent-board scale and the assumed
+                    common pitch. No measured thickness or drill data.
+                needed: Supply a calibrated perpendicular view of this unsoldered
+                    AEWL board, or measure its two bare edges. Check the corner clips,
+                    hole diameters and connector positions against the saved points.
+                observations: Gallery 8 reads MAX98357AEWL BGA-9 and shows a separate
+                    green two-pole terminal and a loose straight seven-pin strip.
+                    Gallery 5 and the left side of gallery 7 match the selected small
+                    device, 105 mark, unfilled holes and LRC BCLK DIN GAIN SD GND
+                    Vin sequence. Output minus is at left, plus at right. The rear
+                    inset shows 4-8 ohm 3W, 2.5-5.5V, default 9dB gain and (L+R)/2.
+                    Treat ratings as untested.
+                option: MAX98357AEWL, 1pc, unsoldered
+            -   checked: '2026-12-26'
+                images: Rechecked visible gallery 7 S00fd9e9abc394a7387ee273e5e7fa6c2G
+                    and 8 Sec31ef8232a44812849c26410db01f1dm against saved capture
+                    20261226T213305638598Z. Expanded specifications, four panel identifiers
+                    and manual match.
+                limits: Absolute scale remains unknown. Conditional estimates replace
+                    the withdrawn adjacent-board draft for a drawing-only study.
+                needed: Measure actual pitch, two bare edges, both bores and clips.
+                    Verify device, output polarity, hardware and clearances.
+                observations: All eleven positions projected from both faces using
+                    a provisional 2.54 mm strip. Secondary terminal spacing agrees
+                    within 0.05 mm of a candidate 3.5 mm pitch.
+                option: MAX98357AEWL, 1pc, unsoldered
+            shortlist_rank: 86
+            sources:
+                listing: https://www.aliexpress.com/item/1005009759175798.html
+            study_geometry:
+                basis: Nine illustrative contact relief markers; amplifier, passives
+                    and loose hardware omitted.
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-26'
+                evidence:
+                - Reselected MAX98357AEWL and 1pc on the exact Jessinie item. Gallery
+                    8 shows loose hardware and the BGA-9 rear inset.
+                - Gallery 7 left matches the BGA face. Description panel 3 repeats
+                    gallery 7. The manual and earlier inspection supply no AEWL pitch.
+                - Conditional scale from a plausible seven-pin strip. Check actual
+                    pitch, speaker spacing and both bare edges before fitting.
+                - Selected BGA board image shows two mounting holes, speaker -/+ pads
+                    and seven signal holes LRC BCLK DIN GAIN SD GND Vin.
+                - Adjacent assembled variant dimensioned 18 x 19 mm; selected outline
+                    appears visually similar.
+                option: MAX98357AEWL, 1pc, unsoldered
+                uncertainty: Confirm outline including clipped corners, dimensions,
+                    contacts, bores, pin functions, actual device and loose hardware.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: audio
+            taxonomy_5: amplifier
+            taxonomy_6: i2s
+            taxonomy_7: max98357aewl
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MAX98357AEWL I2S audio amplifier module
+            url_chat: ''
+            variant: MAX98357AEWL BGA, unsoldered terminal and header.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009759175798.html
+            withdrawn_geometry:
+                breakout_pcb_height: 19
+                breakout_pcb_width: 18
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.1
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - LRC
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 3.64
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - BCLK
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.18
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - DIN
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 8.72
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - GAIN
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.26
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - SD
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 13.8
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 16.34
+                    - 17.0
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - VIN
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 7.1
+                    - 3.4
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J8
+                    signals:
+                    - SPK_MINUS
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 10.8
+                    - 3.4
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - SPK_PLUS
+                    size_mm:
+                    - 1.0
+                    - 1.0
+                corner_radius_mm: 0
+                hole_diameter_mm: 3.2
+                mounting_holes:
+                -   - -6.8
+                    - 7.1
+                -   - 6.8
+                    - 7.1
+                placement: Estimated from seller image and assumed 2.54 mm header
+                    pitch.
+                reason: The 23 December draft used a different package for scale.
+                    Do not restore without fresh evidence.
+                thickness_mm: 1.6
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_audio_amplifier_i2s_max98357aewl_purple_pcb_aliexpress
+open_questions:
+- Verify PCB dimensions, pin labels, chip marking, terminal dimensions and footprint.
+- Confirm whether output terminal and pin header are supplied loose for the selected
+    variant.
+part_number_aliexpress: '1005009759175798'
+photo_alignment:
+    front:
+        corners_px: &id005
+        -   - 89
+            - 236
+        -   - 391
+            - 234
+        -   - 393
+            - 559
+        -   - 92
+            - 561
+        error_px: 3
+        image: Gallery 7 left half, 800 x 800
+        option: MAX98357AEWL, 1pc, unsoldered
+        points_px: &id006
+            H1:
+            - 128
+            - 275
+            H2:
+            - 351
+            - 272
+            J1.1:
+            - 108
+            - 522
+            J2.1:
+            - 153
+            - 521
+            J3.1:
+            - 197
+            - 521
+            J4.1:
+            - 242
+            - 520
+            J5.1:
+            - 287
+            - 520
+            J6.1:
+            - 332
+            - 519
+            J7.1:
+            - 376
+            - 518
+            J8.1:
+            - 208
+            - 292
+            J9.1:
+            - 270
+            - 291
+    orientation: Component face with speaker pads up. Rear has the same edge up. Identify
+        H1 and the minus output on the left of the front. J1 to J7 follow the silk
+        from LRC to Vin. J8 is minus and J9 plus. The rear is an inset in the selected
+        BGA image. Contact identities on the reverse are projected from the front,
+        not independent signal readings. Corners are virtual intersections of straight
+        edges across the clipped ends. All observations are in original pixels with
+        no accepted scale.
+    rear:
+        corners_px: &id007
+        -   - 95
+            - 488
+        -   - 304
+            - 487
+        -   - 306
+            - 712
+        -   - 96
+            - 713
+        error_px: 3
+        image: Gallery 8 selected option rear inset, 800 x 800
+        option: MAX98357AEWL, 1pc, unsoldered
+        points_px: &id008
+            H1:
+            - 278
+            - 514
+            H2:
+            - 124
+            - 515
+            J1.1:
+            - 294
+            - 685
+            J2.1:
+            - 264
+            - 685
+            J3.1:
+            - 233
+            - 685
+            J4.1:
+            - 202
+            - 685
+            J5.1:
+            - 171
+            - 685
+            J6.1:
+            - 140
+            - 685
+            J7.1:
+            - 109
+            - 686
+            J8.1:
+            - 223
+            - 527
+            J9.1:
+            - 180
+            - 527
+    rear_reflection: x
+photo_metrology:
+    provisional:
+        basis: Loose straight seven-pin strip and matching row of seven holes on the
+            unsoldered BGA board.
+        cross_check:
+            oomp: electronic_connector_terminal_block_3_5_mm_pitch_through_hole_2_pin_green_screw_terminal_1x02_p3_5_mm_green
+            pitch_mm: 3.5
+            points:
+            - J8.1
+            - J9.1
+        limits: Both photos share this hypothesis. In-plane estimates scale with the
+            actual pitch divided by 2.54 mm.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        corners_px: *id005
+        error_px: 3
+        face: front
+        image: Gallery 7 left BGA face
+        option: MAX98357AEWL, 1pc, unsoldered
+        pitch_points:
+        - J1.1
+        - J2.1
+        - J3.1
+        - J4.1
+        - J5.1
+        - J6.1
+        - J7.1
+        points_px: *id006
+        source: Six LRC to Vin intervals, provisional OOMP header
+        straight_on: true
+    -   axis: x
+        corners_px: *id007
+        error_px: 3
+        face: rear
+        image: Gallery 8 rear inset
+        option: MAX98357AEWL, 1pc, unsoldered
+        pitch_points:
+        - J1.1
+        - J2.1
+        - J3.1
+        - J4.1
+        - J5.1
+        - J6.1
+        - J7.1
+        points_px: *id008
+        source: Same row observed from reverse, same pitch assumption
+        straight_on: true
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing selected BGA-9 option and comparison gallery
+        image.
+    limits: Existing 18 x 19 mm outline, 3.2 mm holes and 2.54 mm row positions are
+        explicitly provisional estimates derived from an unmatched adjacent variant;
+        no independent selected-board scale or verified copper/drill dimensions was
+        found.
+    needed: Measured unsoldered AEWL PCB, two bores, seven signal and two output pad
+        centres and drills; verify supplied loose hardware and device.
+    observations: Selected board has seven signal pads, two speaker pads and two mounting
+        bores with loose header and terminal. Comparison image places 18 x 19 mm arrows
+        on the adjacent assembled board, with a visually similar but different device
+        package.
+    option: MAX98357AEWL, 1pc, unsoldered
+-   checked: '2026-12-26'
+    images: Jessinie Store, selected MAX98357AEWL and 1pc in the visible listing,
+        reselected after one reload. Capture 20261226T213305638598Z. Gallery 5 and
+        7 to 11, all four description panels and both manual pages saved. Gallery
+        1 video cover and 2 to 4 and 6 inspected on screen. Gallery 7 repeats description
+        3.
+    limits: Gallery 7 arrows label only the assembled right-hand TQFN board. Its larger
+        leaded device, silk placement and trace pattern around DIN and GAIN differ
+        from the BGA version. Panel 1 is promotional and 2 and 4 repeat the same service
+        notice. The linked manual Sa4b535d8384f47fa931a7b591e1b6e44V.pdf confirms
+        1005009759175798 on page 1. Neither page establishes the selected PCB dimensions
+        or pitch. Reject the previous adjacent-board scale and the assumed common
+        pitch. No measured thickness or drill data.
+    needed: Supply a calibrated perpendicular view of this unsoldered AEWL board,
+        or measure its two bare edges. Check the corner clips, hole diameters and
+        connector positions against the saved points.
+    observations: Gallery 8 reads MAX98357AEWL BGA-9 and shows a separate green two-pole
+        terminal and a loose straight seven-pin strip. Gallery 5 and the left side
+        of gallery 7 match the selected small device, 105 mark, unfilled holes and
+        LRC BCLK DIN GAIN SD GND Vin sequence. Output minus is at left, plus at right.
+        The rear inset shows 4-8 ohm 3W, 2.5-5.5V, default 9dB gain and (L+R)/2. Treat
+        ratings as untested.
+    option: MAX98357AEWL, 1pc, unsoldered
+-   checked: '2026-12-26'
+    images: Rechecked visible gallery 7 S00fd9e9abc394a7387ee273e5e7fa6c2G and 8 Sec31ef8232a44812849c26410db01f1dm
+        against saved capture 20261226T213305638598Z. Expanded specifications, four
+        panel identifiers and manual match.
+    limits: Absolute scale remains unknown. Conditional estimates replace the withdrawn
+        adjacent-board draft for a drawing-only study.
+    needed: Measure actual pitch, two bare edges, both bores and clips. Verify device,
+        output polarity, hardware and clearances.
+    observations: All eleven positions projected from both faces using a provisional
+        2.54 mm strip. Secondary terminal spacing agrees within 0.05 mm of a candidate
+        3.5 mm pitch.
+    option: MAX98357AEWL, 1pc, unsoldered
+shortlist_rank: 86
+sources:
+    listing: https://www.aliexpress.com/item/1005009759175798.html
+study_geometry:
+    basis: Nine illustrative contact relief markers; amplifier, passives and loose
+        hardware omitted.
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-26'
+    evidence:
+    - Reselected MAX98357AEWL and 1pc on the exact Jessinie item. Gallery 8 shows
+        loose hardware and the BGA-9 rear inset.
+    - Gallery 7 left matches the BGA face. Description panel 3 repeats gallery 7.
+        The manual and earlier inspection supply no AEWL pitch.
+    - Conditional scale from a plausible seven-pin strip. Check actual pitch, speaker
+        spacing and both bare edges before fitting.
+    - Selected BGA board image shows two mounting holes, speaker -/+ pads and seven
+        signal holes LRC BCLK DIN GAIN SD GND Vin.
+    - Adjacent assembled variant dimensioned 18 x 19 mm; selected outline appears
+        visually similar.
+    option: MAX98357AEWL, 1pc, unsoldered
+    uncertainty: Confirm outline including clipped corners, dimensions, contacts,
+        bores, pin functions, actual device and loose hardware.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: audio
+taxonomy_4_capital: Audio
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: au
+taxonomy_4_length_3: aud
+taxonomy_4_length_4: audi
+taxonomy_4_length_5: audio
+taxonomy_4_upper: AUDIO
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AU
+taxonomy_4_upper_length_3: AUD
+taxonomy_4_upper_length_4: AUDI
+taxonomy_4_upper_length_5: AUDIO
+taxonomy_5: amplifier
+taxonomy_5_capital: Amplifier
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: am
+taxonomy_5_length_3: amp
+taxonomy_5_length_4: ampl
+taxonomy_5_length_5: ampli
+taxonomy_5_upper: AMPLIFIER
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AM
+taxonomy_5_upper_length_3: AMP
+taxonomy_5_upper_length_4: AMPL
+taxonomy_5_upper_length_5: AMPLI
+taxonomy_6: i2s
+taxonomy_6_capital: I2S
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2s
+taxonomy_6_length_4: i2s
+taxonomy_6_length_5: i2s
+taxonomy_6_upper: I2S
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2S
+taxonomy_6_upper_length_4: I2S
+taxonomy_6_upper_length_5: I2S
+taxonomy_7: max98357aewl
+taxonomy_7_capital: Max98357Aewl
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: ma
+taxonomy_7_length_3: max
+taxonomy_7_length_4: max9
+taxonomy_7_length_5: max98
+taxonomy_7_upper: MAX98357AEWL
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MA
+taxonomy_7_upper_length_3: MAX
+taxonomy_7_upper_length_4: MAX9
+taxonomy_7_upper_length_5: MAX98
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MAX98357AEWL I2S audio amplifier module
+url_chat: ''
+variant: MAX98357AEWL BGA, unsoldered terminal and header.
+webpage_aliexpress: https://www.aliexpress.com/item/1005009759175798.html
+withdrawn_geometry:
+    breakout_pcb_height: 19
+    breakout_pcb_width: 18
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.1
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - LRC
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 3.64
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - BCLK
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.18
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - DIN
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 8.72
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - GAIN
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.26
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - SD
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 13.8
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - GND
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 16.34
+        - 17.0
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - VIN
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 7.1
+        - 3.4
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J8
+        signals:
+        - SPK_MINUS
+        size_mm:
+        - 1.0
+        - 1.0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 10.8
+        - 3.4
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - SPK_PLUS
+        size_mm:
+        - 1.0
+        - 1.0
+    corner_radius_mm: 0
+    hole_diameter_mm: 3.2
+    mounting_holes:
+    -   - -6.8
+        - 7.1
+    -   - 6.8
+        - 7.1
+    placement: Estimated from seller image and assumed 2.54 mm header pitch.
+    reason: The 23 December draft used a different package for scale. Do not restore
+        without fresh evidence.
+    thickness_mm: 1.6

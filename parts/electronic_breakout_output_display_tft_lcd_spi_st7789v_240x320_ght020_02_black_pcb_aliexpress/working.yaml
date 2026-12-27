@@ -1,0 +1,1204 @@
+bip_39_2_word_array:
+- spoil
+- unknown
+bip_39_2_word_no_space: spoilunknown
+bip_39_2_word_space: spoil unknown
+bip_39_2_word_underscore: spoil_unknown
+bip_39_3_word_array:
+- spoil
+- unknown
+- conduct
+bip_39_3_word_no_space: spoilunknownconduct
+bip_39_3_word_space: spoil unknown conduct
+bip_39_3_word_underscore: spoil_unknown_conduct
+bip_39_4_word_array:
+- spoil
+- unknown
+- conduct
+- genuine
+bip_39_4_word_no_space: spoilunknownconductgenuine
+bip_39_4_word_space: spoil unknown conduct genuine
+bip_39_4_word_underscore: spoil_unknown_conduct_genuine
+bip_39_full_array:
+- spoil
+- unknown
+- conduct
+- genuine
+- trumpet
+- analyst
+- meadow
+- cart
+- gather
+- regular
+- antique
+- foil
+bip_39_full_no_space: spoilunknownconductgenuinetrumpetanalystmeadowcartgatherregularantiquefoil
+bip_39_full_space: spoil unknown conduct genuine trumpet analyst meadow cart gather
+    regular antique foil
+bip_39_full_underscore: spoil_unknown_conduct_genuine_trumpet_analyst_meadow_cart_gather_regular_antique_foil
+board_revision: GMT020-02 VER:1.1
+breakout_pcb_height: 62.0
+breakout_pcb_width: 37.25
+components:
+-   item: SPI row
+    marking: GND VCC SCL SDA RST DC CS
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+    quantity: 1
+    status: candidate
+-   item: TFT and backlight
+    marking: 2.0TFTSPI
+    quantity: 1
+    status: unmatched
+-   item: Flex and controller
+    marking: ST7789V family per seller
+    status: unmatched
+-   item: Rear device
+    marking: Q1
+    quantity: 1
+    status: unmatched
+-   item: Diodes
+    marking: D1 to D5
+    quantity: 5
+    status: unmatched
+-   item: Passives
+    marking: R1 to R6 and C1 C2
+    status: unmatched
+coordinate_system: Display facing viewer, header at top. Mounting offsets from PCB
+    centre in mm, +X right and +Y up.
+corner_radius_mm: 0
+description: Black PCB SPI TFT display module with four corner mounting holes and
+    portrait screen.
+directory: parts/electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+electronics:
+    function: Portrait colour display with seven-wire power and SPI interface.
+    matching_notes: Local seven-way OOMP symbol and through-hole pattern have seven
+        consecutive positions at 2.54 mm. Rotate 90 degrees. A square pad 1, 1.7 mm
+        pads and 1 mm drill are footprint assumptions. Manufacturer 0.8 mm callout
+        does not prove the drill. Suppress the local upright STEP body in favour of
+        a rear clearance envelope. Rear photo shows Q1 with a tab and three leads.
+        Do not equate it with a specific regulator.
+    placement_assumption: Display facing viewer with header above screen and posts
+        projecting behind.
+    unknowns: Confirm ST7789V versus ST7789VW, resolution, supply, logic levels, rotation,
+        backlight and component values.
+geometry_evidence:
+    bores: Drawing gives 4.5 mm from left to first column, 2 mm from top, 28 x 58
+        mm spacing. The 0.25 mm left/right margin difference is intentional in this
+        transcription. Drawing diameter 2.50 mm conflicts with apparent openings about
+        20 to 21 px (2.8 to 2.9 mm) in gallery 3. Leave finished diameter unresolved
+        until the edges can be checked.
+    correction: On 2026-12-27 the enlarged rear inscriptions in gallery 2 and 3 both
+        read GMT020-02 VER:1.1. Supersedes the old GHT transcription in the 2026-12-23
+        notes. Retain the legacy taxonomy token for ID stability. The earlier roughly
+        32 mm width estimate is superseded by the full-resolution header span.
+    header: Front left to right GND VCC SCL SDA RST DC CS. Drawing gives first centre
+        [10.72,2.80] mm from top left and six 2.54 mm intervals. Right margin 11.29
+        mm. The 0.80 mm callout concerns the header location, not a verified finished
+        drill on this revision.
+    layout_check: Nominal square corners. Manufacturer projection used for study.
+        With 2.50 mm nominal circles, top and bottom edge webs 0.75 mm. Recheck on
+        actual laminate. Compare connected bright regions at grey >174, equivalent
+        diameters 2*sqrt(area/pi). Gallery 3 front 20.3 to 21.3 px, rear 19.3 to 19.8
+        px, about 2.7 to 3.0 mm. Gallery 7 front 25.6 to 26.9 px across openings at
+        about 9.2 px/mm. These are apparent white apertures, subject to resampling
+        and compositing. Keep the explicit drawing diameter for modelling, not a physical
+        clearance claim. Active window offset and LED stack depend on the actual revision.
+        Material unknown. Connector and panel positions use bounding box X right,
+        Y down in mm.
+    observations: Gallery 3 original 800 x 800. Front row spans 110 px or 15.29 mm
+        using 37.25 mm over 268 px. Check against 15.24 mm in drawing. Both face samples
+        are from one panel. Rear projects through the PCB with one X reflection. Diameter,
+        component clearance and electrical limits still open.
+    reference: GoldenMorning seven-pin carrier drawing. Published PCB width and height
+        each +/-0.20 mm. Thickness 1.20 mm and maximum assembly depth 12.10 mm. Check
+        the exact revision on a specimen. The bare LCD and its flex cable use a different
+        outline and pin count.
+hole_diameter_mm: 2.5
+id: electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+identity_evidence: Seller title identifies 2.0 inch TFT, ST7789V and 240RGBx320; selected
+    black carrier in enlarged gallery images 2 and 3 reads GMT020-02 VER 1.1.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+        pad1_mm:
+        - 10.72
+        - 2.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - VCC
+        - SCL
+        - SDA
+        - RST
+        - DC
+        - CS
+    kind: mixed
+    mask: Black
+    model_note: Screen and rear header are envelopes. Verify bore diameter, post length
+        and panel seating. Flex and small parts omitted.
+    mounting_note: Nominal 2.5 mm bores. Verify diameter and edge clearance.
+    numbering: GND at left, CS at right. View through to rear header.
+    orientation: Screen facing you, SPI header at top.
+    pin_descriptions:
+        CS: Chip select for this display.
+        DC: Selects data or command.
+        GND: Supply return and signal reference.
+        RST: Display reset. Verify polarity.
+        SCL: SPI clock from host.
+        SDA: Serial data from host.
+        VCC: Supply input. Verify voltage.
+    pinout_note: Rear header through front. Check supply and logic levels.
+    placement: Rear posts. Pin 1 is 10.72 mm from left and 2.8 mm from top.
+    row_order: GND VCC SCL SDA RST DC CS.
+    survey:
+    -   - Carrier
+        - GMT020-02 revision 1.1
+    -   - Screen
+        - Nominal 30.6 x 40.8 mm window
+    -   - Rear
+        - Check pin length and flex clearance
+    -   - Holes
+        - Verify nominal 2.5 mm diameter
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller title combines OLED and LCD labels, while specifications identify TFT;
+        screen technology needs confirmation.
+    item: '1005006423066286'
+    observations:
+    - Photograph shows portrait display, mounting holes at four corners and a connection
+        row near one short edge.
+    - Seller title gives SPI and 240RGBx320 resolution; active display dimensions
+        were not established.
+    selected_variant: 2.0 TFT Black
+    source: Exact AliExpress listing in visible in-app browser and selected option
+        images.
+    store: Estardyn Choice Store
+md5: d25dbcbb30ae9810a2691860769827ad
+md5_10: d25dbcbb30
+md5_10_upper: D25DBCBB30
+md5_5: d25db
+md5_5_upper: D25DB
+md5_6: d25dbc
+md5_6_alpha: 87hrwn
+md5_6_alpha_legacy: 87hrw
+md5_6_alpha_upper: 87HRWN
+md5_6_upper: D25DBC
+mounting_holes:
+-   - -14.125
+    - 29
+-   - 13.875
+    - 29
+-   - 13.875
+    - -29
+-   - -14.125
+    - -29
+name: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320 Ght020 02 Black
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320 Ght020
+    02 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320 Ght020
+    02 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320 Ght020
+    02 Black Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320 Ght020
+    02 Black Pcb Aliexpress
+name_space: electronic breakout output display tft lcd spi st7789v 240x320 ght020
+    02 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY TFT LCD SPI ST7789V 240X320 GHT020
+    02 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: spoil unknown conduct genuine
+            bip_39_4_word_underscore: spoil_unknown_conduct_genuine
+            board_revision: GMT020-02 VER:1.1
+            breakout_pcb_height: 62.0
+            breakout_pcb_width: 37.25
+            components:
+            -   item: SPI row
+                marking: GND VCC SCL SDA RST DC CS
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                quantity: 1
+                status: candidate
+            -   item: TFT and backlight
+                marking: 2.0TFTSPI
+                quantity: 1
+                status: unmatched
+            -   item: Flex and controller
+                marking: ST7789V family per seller
+                status: unmatched
+            -   item: Rear device
+                marking: Q1
+                quantity: 1
+                status: unmatched
+            -   item: Diodes
+                marking: D1 to D5
+                quantity: 5
+                status: unmatched
+            -   item: Passives
+                marking: R1 to R6 and C1 C2
+                status: unmatched
+            coordinate_system: Display facing viewer, header at top. Mounting offsets
+                from PCB centre in mm, +X right and +Y up.
+            corner_radius_mm: 0
+            description: Black PCB SPI TFT display module with four corner mounting
+                holes and portrait screen.
+            directory: parts\electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+            electronics:
+                function: Portrait colour display with seven-wire power and SPI interface.
+                matching_notes: Local seven-way OOMP symbol and through-hole pattern
+                    have seven consecutive positions at 2.54 mm. Rotate 90 degrees.
+                    A square pad 1, 1.7 mm pads and 1 mm drill are footprint assumptions.
+                    Manufacturer 0.8 mm callout does not prove the drill. Suppress
+                    the local upright STEP body in favour of a rear clearance envelope.
+                    Rear photo shows Q1 with a tab and three leads. Do not equate
+                    it with a specific regulator.
+                placement_assumption: Display facing viewer with header above screen
+                    and posts projecting behind.
+                unknowns: Confirm ST7789V versus ST7789VW, resolution, supply, logic
+                    levels, rotation, backlight and component values.
+            geometry_evidence:
+                bores: Drawing gives 4.5 mm from left to first column, 2 mm from top,
+                    28 x 58 mm spacing. The 0.25 mm left/right margin difference is
+                    intentional in this transcription. Drawing diameter 2.50 mm conflicts
+                    with apparent openings about 20 to 21 px (2.8 to 2.9 mm) in gallery
+                    3. Leave finished diameter unresolved until the edges can be checked.
+                correction: On 2026-12-27 the enlarged rear inscriptions in gallery
+                    2 and 3 both read GMT020-02 VER:1.1. Supersedes the old GHT transcription
+                    in the 2026-12-23 notes. Retain the legacy taxonomy token for
+                    ID stability. The earlier roughly 32 mm width estimate is superseded
+                    by the full-resolution header span.
+                header: Front left to right GND VCC SCL SDA RST DC CS. Drawing gives
+                    first centre [10.72,2.80] mm from top left and six 2.54 mm intervals.
+                    Right margin 11.29 mm. The 0.80 mm callout concerns the header
+                    location, not a verified finished drill on this revision.
+                layout_check: Nominal square corners. Manufacturer projection used
+                    for study. With 2.50 mm nominal circles, top and bottom edge webs
+                    0.75 mm. Recheck on actual laminate. Compare connected bright
+                    regions at grey >174, equivalent diameters 2*sqrt(area/pi). Gallery
+                    3 front 20.3 to 21.3 px, rear 19.3 to 19.8 px, about 2.7 to 3.0
+                    mm. Gallery 7 front 25.6 to 26.9 px across openings at about 9.2
+                    px/mm. These are apparent white apertures, subject to resampling
+                    and compositing. Keep the explicit drawing diameter for modelling,
+                    not a physical clearance claim. Active window offset and LED stack
+                    depend on the actual revision. Material unknown. Connector and
+                    panel positions use bounding box X right, Y down in mm.
+                observations: Gallery 3 original 800 x 800. Front row spans 110 px
+                    or 15.29 mm using 37.25 mm over 268 px. Check against 15.24 mm
+                    in drawing. Both face samples are from one panel. Rear projects
+                    through the PCB with one X reflection. Diameter, component clearance
+                    and electrical limits still open.
+                reference: GoldenMorning seven-pin carrier drawing. Published PCB
+                    width and height each +/-0.20 mm. Thickness 1.20 mm and maximum
+                    assembly depth 12.10 mm. Check the exact revision on a specimen.
+                    The bare LCD and its flex cable use a different outline and pin
+                    count.
+            hole_diameter_mm: 2.5
+            identity_evidence: Seller title identifies 2.0 inch TFT, ST7789V and 240RGBx320;
+                selected black carrier in enlarged gallery images 2 and 3 reads GMT020-02
+                VER 1.1.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                    pad1_mm:
+                    - 10.72
+                    - 2.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                    - SCL
+                    - SDA
+                    - RST
+                    - DC
+                    - CS
+                kind: mixed
+                mask: Black
+                model_note: Screen and rear header are envelopes. Verify bore diameter,
+                    post length and panel seating. Flex and small parts omitted.
+                mounting_note: Nominal 2.5 mm bores. Verify diameter and edge clearance.
+                numbering: GND at left, CS at right. View through to rear header.
+                orientation: Screen facing you, SPI header at top.
+                pin_descriptions:
+                    CS: Chip select for this display.
+                    DC: Selects data or command.
+                    GND: Supply return and signal reference.
+                    RST: Display reset. Verify polarity.
+                    SCL: SPI clock from host.
+                    SDA: Serial data from host.
+                    VCC: Supply input. Verify voltage.
+                pinout_note: Rear header through front. Check supply and logic levels.
+                placement: Rear posts. Pin 1 is 10.72 mm from left and 2.8 mm from
+                    top.
+                row_order: GND VCC SCL SDA RST DC CS.
+                survey:
+                -   - Carrier
+                    - GMT020-02 revision 1.1
+                -   - Screen
+                    - Nominal 30.6 x 40.8 mm window
+                -   - Rear
+                    - Check pin length and flex clearance
+                -   - Holes
+                    - Verify nominal 2.5 mm diameter
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller title combines OLED and LCD labels, while specifications
+                    identify TFT; screen technology needs confirmation.
+                item: '1005006423066286'
+                observations:
+                - Photograph shows portrait display, mounting holes at four corners
+                    and a connection row near one short edge.
+                - Seller title gives SPI and 240RGBx320 resolution; active display
+                    dimensions were not established.
+                selected_variant: 2.0 TFT Black
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    option images.
+                store: Estardyn Choice Store
+            md5: d25dbcbb30ae9810a2691860769827ad
+            md5_6_alpha: 87hrwn
+            md5_6_alpha_legacy: 87hrw
+            md5_6_alpha_upper: 87HRWN
+            mounting_holes:
+            -   - -14.125
+                - 29
+            -   - 13.875
+                - 29
+            -   - 13.875
+                - -29
+            -   - -14.125
+                - -29
+            name: electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Tft Lcd Spi St7789V 240X320
+                Ght020 02 Black Pcb Aliexpress
+            name_space: electronic breakout output display tft lcd spi st7789v 240x320
+                ght020 02 black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY TFT LCD SPI ST7789V 240X320
+                GHT020 02 BLACK PCB ALIEXPRESS
+            open_questions:
+            - Measure active area, board outline and display offset and confirm orientation,
+                controller, connection labels and pin pitch before matching another
+                TFT.
+            part_number_aliexpress: '1005006423066286'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 430
+                    - 135
+                    - 698
+                    - 587
+                    error_px: 2
+                    face: front
+                    image: Gallery 3 display face, Sfdc39ed443374e60b9724d817806edbaX,
+                        800 px
+                    option: 2.0 TFT Black
+                    points_px:
+                        H1:
+                        - 460
+                        - 149
+                        H2:
+                        - 664
+                        - 149
+                        H3:
+                        - 664
+                        - 573
+                        H4:
+                        - 459
+                        - 573
+                        J1.1:
+                        - 506
+                        - 154
+                        J1.2:
+                        - 524
+                        - 154
+                        J1.3:
+                        - 543
+                        - 154
+                        J1.4:
+                        - 562
+                        - 154
+                        J1.5:
+                        - 579
+                        - 154
+                        J1.6:
+                        - 598
+                        - 154
+                        J1.7:
+                        - 616
+                        - 154
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                    size_mm:
+                    - 37.25
+                    - 62.0
+                    source: GoldenMorning GMT020-02 PCB drawing, 37.25 x 62.00 mm,
+                        and Estardyn gallery 3
+                    straight_on: true
+                -   bounds_px:
+                    - 98
+                    - 223
+                    - 366
+                    - 674
+                    error_px: 2
+                    face: rear
+                    image: Gallery 3 rear face, Sfdc39ed443374e60b9724d817806edbaX,
+                        800 px
+                    option: 2.0 TFT Black
+                    points_px:
+                        H1:
+                        - 335
+                        - 237
+                        H2:
+                        - 133
+                        - 236
+                        H3:
+                        - 133
+                        - 660
+                        H4:
+                        - 338
+                        - 659
+                    size_mm:
+                    - 37.25
+                    - 62.0
+                    source: Same GoldenMorning drawing and Estardyn panel, header
+                        at top
+                    straight_on: true
+            previous_study_review:
+                blocker: Measure exact carrier outline, four bore centers and diameter,
+                    seven contact pitch/positions/copper/drills, and display enclosure/active
+                    area, and confirm GHT020-02 versus GMT020-01 correspondence.
+                checked: '2026-12-23'
+                evidence:
+                - Selected image shows black GHT020-02 VER1.1 carrier, four corner
+                    holes, exposed connection row and portrait display. Enlarged rear
+                    image labels the row CS DC RST SDA SCL VCC GND left to right when
+                    viewed from rear.
+                - Seller title claims 2.0 inch, ST7789V, SPI and 240 x 320. Expanded
+                    technical drawing is titled GMT020-01 and lists display module
+                    size 35.7 x 51.2 x 2.2 mm and active area 30.6 x 40.8 mm; these
+                    are not explicitly carrier PCB dimensions.
+                - Assuming 2.54 mm pin pitch on the listing image would suggest a
+                    PCB width around 32 mm, inconsistent with the stated 35.7 mm display-module
+                    width when display nearly spans the PCB; therefore neither scale
+                    nor fit is established. Listing title also calls it OLED while
+                    listing specifications call it TFT.
+                option: 2.0 TFT Black
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing selected image and seller technical
+                    feature table.
+                limits: The display module dimensions do not identify the bare carrier
+                    PCB, and the different codes are not explicitly equated; the prior
+                    assumed 2.54 mm row pitch conflicts with using that module width
+                    as board scale.
+                needed: Exact GHT020-02 carrier dimensions, seven contact and four
+                    bore centres, and display offset or documented correlation to
+                    the GMT020-01 module.
+                observations: The selected carrier has four corner bores and seven
+                    row positions. The description expressly calls its measured item
+                    GMT020-01 TFT LCD module composed of panel, ICs, FPC and backlight;
+                    it lists 35.7 x 51.2 x 2.2 mm for that module. The selected rear
+                    carrier is marked GHT020-02 VER1.1.
+                option: 2.0 TFT Black
+            shortlist_rank: 43
+            sources:
+                listing: https://www.aliexpress.com/item/1005006423066286.html
+            study_geometry:
+                basis: Manufacturer backlight outline and offset. Centre active area
+                    horizontally within panel. Split 2.20 mm into glass and a 0.10
+                    mm surface tint. Rear spacer and posts are estimates, 11.94 mm
+                    including display versus 12.10 mm maximum on drawing. Omit protective
+                    tab, flex, Q1 and passives.
+                boxes:
+                -   - Panel
+                    - charcoal
+                    - 18.7
+                    - 31.2
+                    - 0
+                    - 35.7
+                    - 51.2
+                    - 2.1
+                -   - Window
+                    - graphite
+                    - 18.7
+                    - 28.44
+                    - 2.1
+                    - 30.6
+                    - 40.8
+                    - 0.1
+                -   - Header
+                    - charcoal
+                    - 18.34
+                    - 2.8
+                    - -3.74
+                    - 17.78
+                    - 2.54
+                    - 2.54
+                -   - GND
+                    - silver
+                    - 10.72
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - VCC
+                    - silver
+                    - 13.26
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - SCL
+                    - silver
+                    - 15.8
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - SDA
+                    - silver
+                    - 18.34
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - RST
+                    - silver
+                    - 20.88
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - DC
+                    - silver
+                    - 23.42
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - CS
+                    - silver
+                    - 25.96
+                    - 2.8
+                    - -9.74
+                    - 0.64
+                    - 0.64
+                    - 6
+            study_review:
+                cache: web_aliexpress/20261227T145601497903Z
+                checked: '2026-12-27'
+                evidence:
+                - Estardyn Choice Store item 1005006423066286. Selected black option,
+                    seven gallery views, specifications and all ten image panels.
+                    Gallery 1 to 3 confirm GMT020-02 VER 1.1. Retain old ID.
+                - Rear SPI legends CS DC RST SDA SCL VCC GND. Seller panel 4 CON7
+                    matches after reflection. Panels 2 and 3 show the twelve internal
+                    panel connections, separate from the external row.
+                - Title says 240RGBx320 and ST7789V. Panel 1 says GMT020-01, 240RGBx320
+                    TFT, ST7789VW. Specifications say 128*64. Keep the title resolution
+                    supported by the maker and technical panel, with revision unverified.
+                - Nominal carrier and mounting centres from GoldenMorning drawing
+                    checked on gallery 3. Panel 1 dimensions refer to LCD stack.
+                option: 2.0 TFT Black
+                uncertainty: Verify VER 1.1 hole sizes, bare width, glass and flex
+                    offsets, screen type, connector drill, tail height and electrical
+                    limits.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Verify bare width, bore size, tolerances, connector height
+                    and panel seating on VER 1.1 before fit.
+                option: 2.0 TFT Black
+                primary: '1005006423066286'
+                question: Which drawing describes the seven-pin carrier and where
+                    are its mounting centres?
+                sources:
+                -   drawing: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Drawing2.0-inch-TFT.webp
+                    finding: PCB and connector dimensions recorded above. The backlight
+                        is 35.70 x 51.20 mm. Active area 30.60 x 40.80 mm.
+                    match: GMT020-02 marking, four bores, seven pins in matching order,
+                        same display orientation, compatible aspect and spans. Drawing
+                        lacks an explicit VER 1.1 label.
+                    pin_table: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Pin-Assignment2.0-inchTFTPins-7P.webp
+                    status: matched
+                    url: https://goldenmorninglcd.com/tft-display-module/2-inch-240x320-st7789v-gmt020-02/
+                    use: Nominal outline, thickness, hole pattern and header positions
+                        for a study. Check bore diameter separately.
+                -   finding: V1 panel measures 34.60 x 47.80 mm, maximum 2.03 mm thick.
+                        Active area agrees.
+                    match: Same product code, but page 4 shows a 22-contact flex and
+                        no carrier mounting pattern.
+                    status: conflict
+                    url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/GMT020-02.pdf
+                    use: Panel context only. Exclude from PCB size and external pin
+                        numbering.
+                -   finding: Gives 37.5 x 62 x 3.4 mm. Width exceeds the drawing nominal
+                        by 0.25 mm, outside its stated +/-0.20 mm.
+                    match: GMT020-02, seven pins at 2.54 mm and matching active area.
+                        No VER 1.1 identification.
+                    status: conflict
+                    url: https://toppoplcd.com/productdetails_5632923.html
+                    use: Keep the maker's dimensioned carrier drawing as nominal.
+                        Do not average widths or infer a 3.4 mm laminate.
+            -   checked: '2026-12-27'
+                next_check: Confirm bore diameter and actual panel seating on the
+                    black VER 1.1 carrier.
+                option: 2.0 TFT Black
+                primary: https://www.aliexpress.com/item/1005006423066286.html
+                question: Can the carrier drawing resolve the display offset, bore
+                    callouts and pin order?
+                sources:
+                -   finding: Left panel offset 0.85 mm, top 5.60 mm, active window
+                        2.44 mm below panel edge. Four bores nominally 2.5 mm.
+                    match: Same four corners, seven-pin top row, pitch span, panel
+                        and SPI orientation. No revision guarantee.
+                    status: matched
+                    url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Drawing2.0-inch-TFT.webp
+                    use: Layout study with nominal bores only. Do not transfer screw
+                        clearance or claim measured fit.
+                -   finding: GND VCC SCL SDA RST DC CS from front.
+                    match: All seven numbers match seller panel 4 and reflected rear
+                        SPI header.
+                    status: matched
+                    url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Pin-Assignment2.0-inchTFTPins-7P.webp
+                    use: External legend mapping. Check supply, levels, reset polarity
+                        and actual controller separately.
+            taxonomy_1: electronic
+            taxonomy_10: black_pcb
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: tft_lcd
+            taxonomy_6: spi
+            taxonomy_7: st7789v
+            taxonomy_8: 240x320
+            taxonomy_9: ght020_02
+            thickness_mm: 1.2
+            title: ST7789V 240 by 320 TFT display module
+            url_chat: ''
+            variant: 2.0 TFT Black, GMT020-02 version 1.1 marking
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006423066286.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_tft_lcd_spi_st7789v_240x320_ght020_02_black_pcb_aliexpress
+open_questions:
+- Measure active area, board outline and display offset and confirm orientation, controller,
+    connection labels and pin pitch before matching another TFT.
+part_number_aliexpress: '1005006423066286'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 430
+        - 135
+        - 698
+        - 587
+        error_px: 2
+        face: front
+        image: Gallery 3 display face, Sfdc39ed443374e60b9724d817806edbaX, 800 px
+        option: 2.0 TFT Black
+        points_px:
+            H1:
+            - 460
+            - 149
+            H2:
+            - 664
+            - 149
+            H3:
+            - 664
+            - 573
+            H4:
+            - 459
+            - 573
+            J1.1:
+            - 506
+            - 154
+            J1.2:
+            - 524
+            - 154
+            J1.3:
+            - 543
+            - 154
+            J1.4:
+            - 562
+            - 154
+            J1.5:
+            - 579
+            - 154
+            J1.6:
+            - 598
+            - 154
+            J1.7:
+            - 616
+            - 154
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+        size_mm:
+        - 37.25
+        - 62.0
+        source: GoldenMorning GMT020-02 PCB drawing, 37.25 x 62.00 mm, and Estardyn
+            gallery 3
+        straight_on: true
+    -   bounds_px:
+        - 98
+        - 223
+        - 366
+        - 674
+        error_px: 2
+        face: rear
+        image: Gallery 3 rear face, Sfdc39ed443374e60b9724d817806edbaX, 800 px
+        option: 2.0 TFT Black
+        points_px:
+            H1:
+            - 335
+            - 237
+            H2:
+            - 133
+            - 236
+            H3:
+            - 133
+            - 660
+            H4:
+            - 338
+            - 659
+        size_mm:
+        - 37.25
+        - 62.0
+        source: Same GoldenMorning drawing and Estardyn panel, header at top
+        straight_on: true
+previous_study_review:
+    blocker: Measure exact carrier outline, four bore centers and diameter, seven
+        contact pitch/positions/copper/drills, and display enclosure/active area,
+        and confirm GHT020-02 versus GMT020-01 correspondence.
+    checked: '2026-12-23'
+    evidence:
+    - Selected image shows black GHT020-02 VER1.1 carrier, four corner holes, exposed
+        connection row and portrait display. Enlarged rear image labels the row CS
+        DC RST SDA SCL VCC GND left to right when viewed from rear.
+    - Seller title claims 2.0 inch, ST7789V, SPI and 240 x 320. Expanded technical
+        drawing is titled GMT020-01 and lists display module size 35.7 x 51.2 x 2.2
+        mm and active area 30.6 x 40.8 mm; these are not explicitly carrier PCB dimensions.
+    - Assuming 2.54 mm pin pitch on the listing image would suggest a PCB width around
+        32 mm, inconsistent with the stated 35.7 mm display-module width when display
+        nearly spans the PCB; therefore neither scale nor fit is established. Listing
+        title also calls it OLED while listing specifications call it TFT.
+    option: 2.0 TFT Black
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing selected image and seller technical feature table.
+    limits: The display module dimensions do not identify the bare carrier PCB, and
+        the different codes are not explicitly equated; the prior assumed 2.54 mm
+        row pitch conflicts with using that module width as board scale.
+    needed: Exact GHT020-02 carrier dimensions, seven contact and four bore centres,
+        and display offset or documented correlation to the GMT020-01 module.
+    observations: The selected carrier has four corner bores and seven row positions.
+        The description expressly calls its measured item GMT020-01 TFT LCD module
+        composed of panel, ICs, FPC and backlight; it lists 35.7 x 51.2 x 2.2 mm for
+        that module. The selected rear carrier is marked GHT020-02 VER1.1.
+    option: 2.0 TFT Black
+shortlist_rank: 43
+sources:
+    listing: https://www.aliexpress.com/item/1005006423066286.html
+study_geometry:
+    basis: Manufacturer backlight outline and offset. Centre active area horizontally
+        within panel. Split 2.20 mm into glass and a 0.10 mm surface tint. Rear spacer
+        and posts are estimates, 11.94 mm including display versus 12.10 mm maximum
+        on drawing. Omit protective tab, flex, Q1 and passives.
+    boxes:
+    -   - Panel
+        - charcoal
+        - 18.7
+        - 31.2
+        - 0
+        - 35.7
+        - 51.2
+        - 2.1
+    -   - Window
+        - graphite
+        - 18.7
+        - 28.44
+        - 2.1
+        - 30.6
+        - 40.8
+        - 0.1
+    -   - Header
+        - charcoal
+        - 18.34
+        - 2.8
+        - -3.74
+        - 17.78
+        - 2.54
+        - 2.54
+    -   - GND
+        - silver
+        - 10.72
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - VCC
+        - silver
+        - 13.26
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - SCL
+        - silver
+        - 15.8
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - SDA
+        - silver
+        - 18.34
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - RST
+        - silver
+        - 20.88
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - DC
+        - silver
+        - 23.42
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+    -   - CS
+        - silver
+        - 25.96
+        - 2.8
+        - -9.74
+        - 0.64
+        - 0.64
+        - 6
+study_review:
+    cache: web_aliexpress/20261227T145601497903Z
+    checked: '2026-12-27'
+    evidence:
+    - Estardyn Choice Store item 1005006423066286. Selected black option, seven gallery
+        views, specifications and all ten image panels. Gallery 1 to 3 confirm GMT020-02
+        VER 1.1. Retain old ID.
+    - Rear SPI legends CS DC RST SDA SCL VCC GND. Seller panel 4 CON7 matches after
+        reflection. Panels 2 and 3 show the twelve internal panel connections, separate
+        from the external row.
+    - Title says 240RGBx320 and ST7789V. Panel 1 says GMT020-01, 240RGBx320 TFT, ST7789VW.
+        Specifications say 128*64. Keep the title resolution supported by the maker
+        and technical panel, with revision unverified.
+    - Nominal carrier and mounting centres from GoldenMorning drawing checked on gallery
+        3. Panel 1 dimensions refer to LCD stack.
+    option: 2.0 TFT Black
+    uncertainty: Verify VER 1.1 hole sizes, bare width, glass and flex offsets, screen
+        type, connector drill, tail height and electrical limits.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Verify bare width, bore size, tolerances, connector height and panel
+        seating on VER 1.1 before fit.
+    option: 2.0 TFT Black
+    primary: '1005006423066286'
+    question: Which drawing describes the seven-pin carrier and where are its mounting
+        centres?
+    sources:
+    -   drawing: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Drawing2.0-inch-TFT.webp
+        finding: PCB and connector dimensions recorded above. The backlight is 35.70
+            x 51.20 mm. Active area 30.60 x 40.80 mm.
+        match: GMT020-02 marking, four bores, seven pins in matching order, same display
+            orientation, compatible aspect and spans. Drawing lacks an explicit VER
+            1.1 label.
+        pin_table: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Pin-Assignment2.0-inchTFTPins-7P.webp
+        status: matched
+        url: https://goldenmorninglcd.com/tft-display-module/2-inch-240x320-st7789v-gmt020-02/
+        use: Nominal outline, thickness, hole pattern and header positions for a study.
+            Check bore diameter separately.
+    -   finding: V1 panel measures 34.60 x 47.80 mm, maximum 2.03 mm thick. Active
+            area agrees.
+        match: Same product code, but page 4 shows a 22-contact flex and no carrier
+            mounting pattern.
+        status: conflict
+        url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/GMT020-02.pdf
+        use: Panel context only. Exclude from PCB size and external pin numbering.
+    -   finding: Gives 37.5 x 62 x 3.4 mm. Width exceeds the drawing nominal by 0.25
+            mm, outside its stated +/-0.20 mm.
+        match: GMT020-02, seven pins at 2.54 mm and matching active area. No VER 1.1
+            identification.
+        status: conflict
+        url: https://toppoplcd.com/productdetails_5632923.html
+        use: Keep the maker's dimensioned carrier drawing as nominal. Do not average
+            widths or infer a 3.4 mm laminate.
+-   checked: '2026-12-27'
+    next_check: Confirm bore diameter and actual panel seating on the black VER 1.1
+        carrier.
+    option: 2.0 TFT Black
+    primary: https://www.aliexpress.com/item/1005006423066286.html
+    question: Can the carrier drawing resolve the display offset, bore callouts and
+        pin order?
+    sources:
+    -   finding: Left panel offset 0.85 mm, top 5.60 mm, active window 2.44 mm below
+            panel edge. Four bores nominally 2.5 mm.
+        match: Same four corners, seven-pin top row, pitch span, panel and SPI orientation.
+            No revision guarantee.
+        status: matched
+        url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Drawing2.0-inch-TFT.webp
+        use: Layout study with nominal bores only. Do not transfer screw clearance
+            or claim measured fit.
+    -   finding: GND VCC SCL SDA RST DC CS from front.
+        match: All seven numbers match seller panel 4 and reflected rear SPI header.
+        status: matched
+        url: https://goldenmorninglcd.com/wp-content/uploads/2023/08/Pin-Assignment2.0-inchTFTPins-7P.webp
+        use: External legend mapping. Check supply, levels, reset polarity and actual
+            controller separately.
+taxonomy_1: electronic
+taxonomy_10: black_pcb
+taxonomy_10_capital: Black Pcb
+taxonomy_10_first_letter: b
+taxonomy_10_first_letter_upper: B
+taxonomy_10_length_1: b
+taxonomy_10_length_2: bl
+taxonomy_10_length_3: bla
+taxonomy_10_length_4: blac
+taxonomy_10_length_5: black
+taxonomy_10_upper: BLACK_PCB
+taxonomy_10_upper_length_1: B
+taxonomy_10_upper_length_2: BL
+taxonomy_10_upper_length_3: BLA
+taxonomy_10_upper_length_4: BLAC
+taxonomy_10_upper_length_5: BLACK
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: tft_lcd
+taxonomy_5_capital: Tft Lcd
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tf
+taxonomy_5_length_3: tft
+taxonomy_5_length_4: tft_
+taxonomy_5_length_5: tft_l
+taxonomy_5_upper: TFT_LCD
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TF
+taxonomy_5_upper_length_3: TFT
+taxonomy_5_upper_length_4: TFT_
+taxonomy_5_upper_length_5: TFT_L
+taxonomy_6: spi
+taxonomy_6_capital: Spi
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spi
+taxonomy_6_length_4: spi
+taxonomy_6_length_5: spi
+taxonomy_6_upper: SPI
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPI
+taxonomy_6_upper_length_4: SPI
+taxonomy_6_upper_length_5: SPI
+taxonomy_7: st7789v
+taxonomy_7_capital: St7789V
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: st
+taxonomy_7_length_3: st7
+taxonomy_7_length_4: st77
+taxonomy_7_length_5: st778
+taxonomy_7_upper: ST7789V
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: ST
+taxonomy_7_upper_length_3: ST7
+taxonomy_7_upper_length_4: ST77
+taxonomy_7_upper_length_5: ST778
+taxonomy_8: 240x320
+taxonomy_8_capital: 240X320
+taxonomy_8_first_letter: '2'
+taxonomy_8_first_letter_upper: '2'
+taxonomy_8_length_1: '2'
+taxonomy_8_length_2: '24'
+taxonomy_8_length_3: '240'
+taxonomy_8_length_4: 240x
+taxonomy_8_length_5: 240x3
+taxonomy_8_upper: 240X320
+taxonomy_8_upper_length_1: '2'
+taxonomy_8_upper_length_2: '24'
+taxonomy_8_upper_length_3: '240'
+taxonomy_8_upper_length_4: 240X
+taxonomy_8_upper_length_5: 240X3
+taxonomy_9: ght020_02
+taxonomy_9_capital: Ght020 02
+taxonomy_9_first_letter: g
+taxonomy_9_first_letter_upper: G
+taxonomy_9_length_1: g
+taxonomy_9_length_2: gh
+taxonomy_9_length_3: ght
+taxonomy_9_length_4: ght0
+taxonomy_9_length_5: ght02
+taxonomy_9_upper: GHT020_02
+taxonomy_9_upper_length_1: G
+taxonomy_9_upper_length_2: GH
+taxonomy_9_upper_length_3: GHT
+taxonomy_9_upper_length_4: GHT0
+taxonomy_9_upper_length_5: GHT02
+thickness_mm: 1.2
+title: ST7789V 240 by 320 TFT display module
+url_chat: ''
+variant: 2.0 TFT Black, GMT020-02 version 1.1 marking
+webpage_aliexpress: https://www.aliexpress.com/item/1005006423066286.html

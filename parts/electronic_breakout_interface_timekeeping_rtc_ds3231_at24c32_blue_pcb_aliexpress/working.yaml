@@ -1,0 +1,799 @@
+bip_39_2_word_array:
+- aunt
+- dial
+bip_39_2_word_no_space: auntdial
+bip_39_2_word_space: aunt dial
+bip_39_2_word_underscore: aunt_dial
+bip_39_3_word_array:
+- aunt
+- dial
+- fly
+bip_39_3_word_no_space: auntdialfly
+bip_39_3_word_space: aunt dial fly
+bip_39_3_word_underscore: aunt_dial_fly
+bip_39_4_word_array:
+- aunt
+- dial
+- fly
+- person
+bip_39_4_word_no_space: auntdialflyperson
+bip_39_4_word_space: aunt dial fly person
+bip_39_4_word_underscore: aunt_dial_fly_person
+bip_39_full_array:
+- aunt
+- dial
+- fly
+- person
+- minimum
+- output
+- mystery
+- identify
+- glove
+- remain
+- anger
+- wreck
+bip_39_full_no_space: auntdialflypersonminimumoutputmysteryidentifygloveremainangerwreck
+bip_39_full_space: aunt dial fly person minimum output mystery identify glove remain
+    anger wreck
+bip_39_full_underscore: aunt_dial_fly_person_minimum_output_mystery_identify_glove_remain_anger_wreck
+breakout_pcb_height: 22
+breakout_pcb_width: 38
+components:
+-   item: Six-pin host header
+    marking: 32K SQW SCL SDA VCC GND
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    quantity: 1
+    status: candidate
+-   item: Solder lands
+    marking: SCL SDA VCC GND auxiliary row
+    quantity: 4
+    status: unmatched
+-   item: Coin-cell holder
+    marking: Battery not included per listing
+    quantity: 1
+    status: unmatched
+-   item: RTC and memory
+    marking: DS3231 and AT24C32 per seller
+    quantity: 2
+    status: unmatched
+-   item: Passives
+    status: unmatched
+coordinate_system: Component face up, auxiliary contacts at left, fitted header at
+    right, 32K uppermost. Hole coordinates from board centre (+Y up); connectors and
+    bodies from upper left (+Y down), mm.
+corner_radius_mm: 0
+description: I2C clock and memory board with coin-cell holder and end headers.
+directory: parts/electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+electronics:
+    function: DS3231 real-time clock with AT24C32 memory, I2C host and auxiliary contacts.
+    matching_notes: Six-pin 2.54 mm OOMP header is a pitch candidate and is pads-only
+        because pictured tails are bent. Auxiliary contact positions are drawing-only
+        and their copper and drills are unverified; no continuity assumed.
+    placement_assumption: Holder component face up; fitted host header right, auxiliary
+        contacts left.
+    unknowns: Chip markings, auxiliary continuity, battery charging circuit, compatible
+        chemistry, and all dimensions require physical verification.
+geometry_evidence:
+    connections: Right fitted header top to bottom 32K SQW SCL SDA VCC GND, center
+        x about 36.6, y=5.2 to 17.9 mm. Left exposed contacts SCL SDA VCC GND, estimated
+        x=1.7, y=7.4 to 15.02 mm. Both pitch assumed 2.54 mm.
+    limits: Dimensions and placement need specimen measurement, including edge clearance,
+        corner chamfers and holder size. Board thickness 1.6 mm and square corners
+        are assumptions; chamfers are omitted.
+    photo: "Straight-on gallery image spans x163\u2013409, y205\u2013351 pixels, with\
+        \ visible hole centers approximately (190,218), (361,218), (361,340), equivalent\
+        \ to [4.1,2.0], [30.6,2.0], [30.6,20.3] mm. Approximate hole diameter 2.1\
+        \ mm. No fourth hole is visible at lower left."
+    seller: Seller description states 38 x 22 x 14 mm overall; outline taken as provisional
+        38 x 22 mm.
+hole_diameter_mm: 2.1
+id: electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+identity_evidence: Selected DS3231 Module option shows blue rectangular board with
+    coin-cell holder, three visible mounting holes, fitted six-pin header and four
+    exposed end contacts; seller identifies DS3231 and AT24C32.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        pad1_mm:
+        - 36.6
+        - 5.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - 32K
+        - SQW
+        - SCL
+        - SDA
+        - VCC
+        - GND
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.7
+        - 7.4
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - SCL_AUX
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.7
+        - 9.94
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SDA_AUX
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.7
+        - 12.48
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - VCC_AUX
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.7
+        - 15.02
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - GND_AUX
+        size_mm:
+        - 1.5
+        - 1.5
+    kind: mixed
+    land_location_note: Four auxiliary locations shown as drawing-only because copper
+        and drilling are unknown. Shared labels do not establish continuity.
+    mask: Blue
+    model_note: Header candidate uses pads only; bent tails and holder are estimated
+        clearance solids. Auxiliary contacts are markers, not copper. Chamfers and
+        small parts omitted.
+    numbering: Right header top to bottom; independent left contact drawings top to
+        bottom.
+    orientation: Holder face up; fitted header at right, 32K uppermost.
+    pin_descriptions:
+        32K: 32 kHz output per legend.
+        GND: Supply return.
+        GND_AUX: Auxiliary return-labelled contact; continuity unverified.
+        SCL: I2C clock per legend.
+        SCL_AUX: Auxiliary clock-labelled contact; continuity unverified.
+        SDA: I2C data per legend.
+        SDA_AUX: Auxiliary data-labelled contact; continuity unverified.
+        SQW: Square-wave / interrupt output per legend.
+        VCC: Supply input; seller claims 3.3 to 5.5 V.
+        VCC_AUX: Auxiliary supply-labelled contact; continuity unverified.
+    pinout_note: Measure all locations and hole sizes; verify duplicate labels and
+        battery charging circuit on a sample.
+    placement: Photo-estimated centers; 2.54 mm pitch candidate, edge clearance to
+        be verified.
+    row_order: 'Right: 32K SQW SCL SDA VCC GND. Left: SCL SDA VCC GND.'
+    survey:
+    -   - Host
+        - 32K SQW SCL SDA VCC GND
+    -   - Auxiliary
+        - Four drawing-only contacts
+    -   - Mounting
+        - Three visible bores, estimated
+    -   - Battery
+        - Not included; chemistry unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller description mentions an LIR2032 rechargeable cell but also says battery
+        is not included; verify charging circuit and actual compatible cell before
+        use.
+    item: '1005012408387206'
+    observations:
+    - Selected option image shows blue board, large coin-cell holder, fitted six-pin
+        end header and three visible mounting holes. The earlier four-hole description
+        was corrected after viewing the straight-on gallery image.
+    - Seller description claims 38 by 22 mm, DS3231 clock and AT24C32 memory; component
+        markings need verification.
+    - Selected board image labels 32K, SQW, SCL, SDA, VCC and GND; other end has additional
+        pads.
+    - Specification states battery not included; listing distinguishes a mini option.
+    selected_variant: DS3231 Module
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and expanded seller description.
+    store: EstarDyn Factory Store
+md5: 0f47a167d1a8d13ae49b8463b6b022ff
+md5_10: 0f47a167d1
+md5_10_upper: 0F47A167D1
+md5_5: 0f47a
+md5_5_upper: 0F47A
+md5_6: 0f47a1
+md5_6_alpha: lgo1to
+md5_6_alpha_legacy: lgo1
+md5_6_alpha_upper: LGO1TO
+md5_6_upper: 0F47A1
+mounting_holes:
+-   - -14.9
+    - 9.0
+-   - 11.6
+    - 9.0
+-   - 11.6
+    - -9.3
+name: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32 Blue Pcb
+    Aliexpress
+name_space: electronic breakout interface timekeeping rtc ds3231 at24c32 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC DS3231 AT24C32 BLUE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: aunt dial fly person
+            bip_39_4_word_underscore: aunt_dial_fly_person
+            breakout_pcb_height: 22
+            breakout_pcb_width: 38
+            components:
+            -   item: Six-pin host header
+                marking: 32K SQW SCL SDA VCC GND
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                quantity: 1
+                status: candidate
+            -   item: Solder lands
+                marking: SCL SDA VCC GND auxiliary row
+                quantity: 4
+                status: unmatched
+            -   item: Coin-cell holder
+                marking: Battery not included per listing
+                quantity: 1
+                status: unmatched
+            -   item: RTC and memory
+                marking: DS3231 and AT24C32 per seller
+                quantity: 2
+                status: unmatched
+            -   item: Passives
+                status: unmatched
+            coordinate_system: Component face up, auxiliary contacts at left, fitted
+                header at right, 32K uppermost. Hole coordinates from board centre
+                (+Y up); connectors and bodies from upper left (+Y down), mm.
+            corner_radius_mm: 0
+            description: I2C clock and memory board with coin-cell holder and end
+                headers.
+            directory: parts\electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+            electronics:
+                function: DS3231 real-time clock with AT24C32 memory, I2C host and
+                    auxiliary contacts.
+                matching_notes: Six-pin 2.54 mm OOMP header is a pitch candidate and
+                    is pads-only because pictured tails are bent. Auxiliary contact
+                    positions are drawing-only and their copper and drills are unverified;
+                    no continuity assumed.
+                placement_assumption: Holder component face up; fitted host header
+                    right, auxiliary contacts left.
+                unknowns: Chip markings, auxiliary continuity, battery charging circuit,
+                    compatible chemistry, and all dimensions require physical verification.
+            geometry_evidence:
+                connections: Right fitted header top to bottom 32K SQW SCL SDA VCC
+                    GND, center x about 36.6, y=5.2 to 17.9 mm. Left exposed contacts
+                    SCL SDA VCC GND, estimated x=1.7, y=7.4 to 15.02 mm. Both pitch
+                    assumed 2.54 mm.
+                limits: Dimensions and placement need specimen measurement, including
+                    edge clearance, corner chamfers and holder size. Board thickness
+                    1.6 mm and square corners are assumptions; chamfers are omitted.
+                photo: "Straight-on gallery image spans x163\u2013409, y205\u2013\
+                    351 pixels, with visible hole centers approximately (190,218),\
+                    \ (361,218), (361,340), equivalent to [4.1,2.0], [30.6,2.0], [30.6,20.3]\
+                    \ mm. Approximate hole diameter 2.1 mm. No fourth hole is visible\
+                    \ at lower left."
+                seller: Seller description states 38 x 22 x 14 mm overall; outline
+                    taken as provisional 38 x 22 mm.
+            hole_diameter_mm: 2.1
+            identity_evidence: Selected DS3231 Module option shows blue rectangular
+                board with coin-cell holder, three visible mounting holes, fitted
+                six-pin header and four exposed end contacts; seller identifies DS3231
+                and AT24C32.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    pad1_mm:
+                    - 36.6
+                    - 5.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - 32K
+                    - SQW
+                    - SCL
+                    - SDA
+                    - VCC
+                    - GND
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.7
+                    - 7.4
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - SCL_AUX
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.7
+                    - 9.94
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SDA_AUX
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.7
+                    - 12.48
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - VCC_AUX
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.7
+                    - 15.02
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - GND_AUX
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                kind: mixed
+                land_location_note: Four auxiliary locations shown as drawing-only
+                    because copper and drilling are unknown. Shared labels do not
+                    establish continuity.
+                mask: Blue
+                model_note: Header candidate uses pads only; bent tails and holder
+                    are estimated clearance solids. Auxiliary contacts are markers,
+                    not copper. Chamfers and small parts omitted.
+                numbering: Right header top to bottom; independent left contact drawings
+                    top to bottom.
+                orientation: Holder face up; fitted header at right, 32K uppermost.
+                pin_descriptions:
+                    32K: 32 kHz output per legend.
+                    GND: Supply return.
+                    GND_AUX: Auxiliary return-labelled contact; continuity unverified.
+                    SCL: I2C clock per legend.
+                    SCL_AUX: Auxiliary clock-labelled contact; continuity unverified.
+                    SDA: I2C data per legend.
+                    SDA_AUX: Auxiliary data-labelled contact; continuity unverified.
+                    SQW: Square-wave / interrupt output per legend.
+                    VCC: Supply input; seller claims 3.3 to 5.5 V.
+                    VCC_AUX: Auxiliary supply-labelled contact; continuity unverified.
+                pinout_note: Measure all locations and hole sizes; verify duplicate
+                    labels and battery charging circuit on a sample.
+                placement: Photo-estimated centers; 2.54 mm pitch candidate, edge
+                    clearance to be verified.
+                row_order: 'Right: 32K SQW SCL SDA VCC GND. Left: SCL SDA VCC GND.'
+                survey:
+                -   - Host
+                    - 32K SQW SCL SDA VCC GND
+                -   - Auxiliary
+                    - Four drawing-only contacts
+                -   - Mounting
+                    - Three visible bores, estimated
+                -   - Battery
+                    - Not included; chemistry unverified
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller description mentions an LIR2032 rechargeable cell but also
+                    says battery is not included; verify charging circuit and actual
+                    compatible cell before use.
+                item: '1005012408387206'
+                observations:
+                - Selected option image shows blue board, large coin-cell holder,
+                    fitted six-pin end header and three visible mounting holes. The
+                    earlier four-hole description was corrected after viewing the
+                    straight-on gallery image.
+                - Seller description claims 38 by 22 mm, DS3231 clock and AT24C32
+                    memory; component markings need verification.
+                - Selected board image labels 32K, SQW, SCL, SDA, VCC and GND; other
+                    end has additional pads.
+                - Specification states battery not included; listing distinguishes
+                    a mini option.
+                selected_variant: DS3231 Module
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and expanded seller description.
+                store: EstarDyn Factory Store
+            md5: 0f47a167d1a8d13ae49b8463b6b022ff
+            md5_6_alpha: lgo1to
+            md5_6_alpha_legacy: lgo1
+            md5_6_alpha_upper: LGO1TO
+            mounting_holes:
+            -   - -14.9
+                - 9.0
+            -   - 11.6
+                - 9.0
+            -   - 11.6
+                - -9.3
+            name: electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Timekeeping Rtc Ds3231 At24C32
+                Blue Pcb Aliexpress
+            name_space: electronic breakout interface timekeeping rtc ds3231 at24c32
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC DS3231 AT24C32
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure PCB and mounting centres, holder footprint and height and header
+                overhang.
+            - Confirm DS3231 and AT24C32 component markings, both connector pin orders
+                and bus connections.
+            - Verify charging circuitry and compatible battery chemistry on the actual
+                board.
+            part_number_aliexpress: '1005012408387206'
+            shortlist_rank: 31
+            sources:
+                listing: https://www.aliexpress.com/item/1005012408387206.html
+            study_geometry:
+                basis: Holder and bent header approximated by solid clearance envelopes,
+                    not detailed construction. Four auxiliary markers are illustrative
+                    only.
+                boxes:
+                -   - HeaderBody
+                    - charcoal
+                    - 36.6
+                    - 11.55
+                    - 0
+                    - 2.54
+                    - 15.24
+                    - 2.54
+                contact_relief_mm: 0.05
+                cylinders:
+                -   - Holder
+                    - charcoal
+                    - 16.5
+                    - 11
+                    - 0
+                    - 10.1
+                    - 7
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected gallery photo shows three visible bores, fitted six-pin
+                    right-angle host header and four exposed contacts at opposite
+                    end, with readable labels.
+                - Right row 32K SQW SCL SDA VCC GND top to bottom. Left row SCL SDA
+                    VCC GND top to bottom. Separate signal names preserve unknown
+                    continuity.
+                - Seller claims 38 x 22 x 14 mm and DS3231/AT24C32; listing says battery
+                    not included while describing an LIR2032 rechargeable cell.
+                option: DS3231 Module
+                uncertainty: Measure outline, chamfers, hole positions and sizes,
+                    contact copper, host header and holder. Verify actual IC markings,
+                    connectivity and charging circuit/battery chemistry.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: timekeeping
+            taxonomy_5: rtc
+            taxonomy_6: ds3231
+            taxonomy_7: at24c32
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: DS3231 AT24C32 real-time clock module, blue PCB
+            url_chat: ''
+            variant: Blue DS3231 Module option with coin-cell holder; distinct from
+                Mini DS3231 Module.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012408387206.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_timekeeping_rtc_ds3231_at24c32_blue_pcb_aliexpress
+open_questions:
+- Measure PCB and mounting centres, holder footprint and height and header overhang.
+- Confirm DS3231 and AT24C32 component markings, both connector pin orders and bus
+    connections.
+- Verify charging circuitry and compatible battery chemistry on the actual board.
+part_number_aliexpress: '1005012408387206'
+shortlist_rank: 31
+sources:
+    listing: https://www.aliexpress.com/item/1005012408387206.html
+study_geometry:
+    basis: Holder and bent header approximated by solid clearance envelopes, not detailed
+        construction. Four auxiliary markers are illustrative only.
+    boxes:
+    -   - HeaderBody
+        - charcoal
+        - 36.6
+        - 11.55
+        - 0
+        - 2.54
+        - 15.24
+        - 2.54
+    contact_relief_mm: 0.05
+    cylinders:
+    -   - Holder
+        - charcoal
+        - 16.5
+        - 11
+        - 0
+        - 10.1
+        - 7
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected gallery photo shows three visible bores, fitted six-pin right-angle
+        host header and four exposed contacts at opposite end, with readable labels.
+    - Right row 32K SQW SCL SDA VCC GND top to bottom. Left row SCL SDA VCC GND top
+        to bottom. Separate signal names preserve unknown continuity.
+    - Seller claims 38 x 22 x 14 mm and DS3231/AT24C32; listing says battery not included
+        while describing an LIR2032 rechargeable cell.
+    option: DS3231 Module
+    uncertainty: Measure outline, chamfers, hole positions and sizes, contact copper,
+        host header and holder. Verify actual IC markings, connectivity and charging
+        circuit/battery chemistry.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: timekeeping
+taxonomy_4_capital: Timekeeping
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: ti
+taxonomy_4_length_3: tim
+taxonomy_4_length_4: time
+taxonomy_4_length_5: timek
+taxonomy_4_upper: TIMEKEEPING
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TI
+taxonomy_4_upper_length_3: TIM
+taxonomy_4_upper_length_4: TIME
+taxonomy_4_upper_length_5: TIMEK
+taxonomy_5: rtc
+taxonomy_5_capital: Rtc
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rt
+taxonomy_5_length_3: rtc
+taxonomy_5_length_4: rtc
+taxonomy_5_length_5: rtc
+taxonomy_5_upper: RTC
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RT
+taxonomy_5_upper_length_3: RTC
+taxonomy_5_upper_length_4: RTC
+taxonomy_5_upper_length_5: RTC
+taxonomy_6: ds3231
+taxonomy_6_capital: Ds3231
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: ds
+taxonomy_6_length_3: ds3
+taxonomy_6_length_4: ds32
+taxonomy_6_length_5: ds323
+taxonomy_6_upper: DS3231
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DS
+taxonomy_6_upper_length_3: DS3
+taxonomy_6_upper_length_4: DS32
+taxonomy_6_upper_length_5: DS323
+taxonomy_7: at24c32
+taxonomy_7_capital: At24C32
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: at
+taxonomy_7_length_3: at2
+taxonomy_7_length_4: at24
+taxonomy_7_length_5: at24c
+taxonomy_7_upper: AT24C32
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AT
+taxonomy_7_upper_length_3: AT2
+taxonomy_7_upper_length_4: AT24
+taxonomy_7_upper_length_5: AT24C
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: DS3231 AT24C32 real-time clock module, blue PCB
+url_chat: ''
+variant: Blue DS3231 Module option with coin-cell holder; distinct from Mini DS3231
+    Module.
+webpage_aliexpress: https://www.aliexpress.com/item/1005012408387206.html

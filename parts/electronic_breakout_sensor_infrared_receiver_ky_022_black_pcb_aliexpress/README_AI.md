@@ -1,0 +1,1014 @@
+<!-- oomp:readme:start -->
+# KY-022 infrared receiver module · AI notes
+
+Part ID `electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/14874c](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress) · BIP39 **behind denial brick roof** · MD5-6 `14874C`
+
+[Exact item](https://www.aliexpress.com/item/1005006238555332.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 14 × 17.9 mm
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/infrared/receiver/ky_022/black_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller identifies KY-022 receiver and shows the black three-pin module.
+
+**Scale** · Description 11 bare PCB arrows exclude pins. Front 412 by 527 px and reverse 413 by 526 px after rotation. Width predicts 17.91 and 17.83 mm length. Four pixels allowed at edges and joints. Reading estimate 0.28 mm excludes lens distortion and seller error. Assume 1.6 mm laminate and square corners. Material and tolerances unknown. Use rear coordinates throughout. Mirror X once.
+
+**Check** · Both bores and six empty positions match within 0.16 mm across straight views. Additional gallery 3 rear at 960 square with corners &#91;181,274&#93; &#91;599,124&#93; &#91;774,663&#93; &#91;360,815&#93; projects reflected H1 &#91;574,197&#93; and H2 &#91;248,314&#93; to &#91;1.47,1.89&#93; and &#91;12.40,1.88&#93;. Header &#91;629,650&#93; &#91;554,680&#93; &#91;480,707&#93; gives X 4.27 to 9.33 at Y 15.93 to 16.00. Agreement within 0.21 mm. Four px reading allowance.
+
+**Contacts** · Rear spans 5.12, 5.15 and 5.15 mm. Use half spans and first pad of each row. Compare to 5.08 mm on bent candidates. RX1 to RX3 at Y 7.38 are fitted shielded receiver joints, not external contacts.
+
+**Holes** · Inner widths 62 to 63 px give 2.11 to 2.14 mm. Estimated side webs 0.33 and 0.36 mm are close to reading uncertainty. Top webs about 0.74 mm. Check both edges and fastener heads before mounting.
+
+**Clearance** · Front shield body about 200 by 100 px and lens extends about 70 px toward upper edge. Approximate 6 mm pin projection. Keep light path clear above spare row. Verify receiver and lead heights.
+
+Receiver faces upward toward bore edge. Header below. Millimetres right and down from upper left, bores right and up from centre.
+
+### Connector study · 2026-12-27 · 1PCS
+
+- D
+- I
+- Y
+- -
+- V
+- i
+- c
+- t
+- o
+- r
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 6
+- 2
+- 3
+- 8
+- 5
+- 5
+- 5
+- 3
+- 3
+- 2
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- 
+- C
+- o
+- l
+- o
+- r
+- 
+- 1
+- P
+- C
+- S
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 8
+- 
+- i
+- s
+- 
+- t
+- h
+- e
+- 
+- s
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- v
+- i
+- e
+- w
+- ,
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- e
+- d
+- 
+- i
+- n
+- 
+- 4
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- v
+- i
+- d
+- e
+- o
+- 
+- p
+- o
+- s
+- t
+- e
+- r
+- 
+- r
+- e
+- p
+- e
+- a
+- t
+- s
+- 
+- s
+- t
+- i
+- l
+- l
+- 
+- 2
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- a
+- n
+- d
+- 
+- 7
+- 
+- r
+- e
+- a
+- r
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- w
+- o
+- 
+- b
+- o
+- r
+- e
+- s
+- ,
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- h
+- e
+- a
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- ,
+- 
+- t
+- w
+- o
+- 
+- e
+- m
+- p
+- t
+- y
+- 
+- t
+- r
+- i
+- p
+- l
+- e
+- t
+- s
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- f
+- i
+- t
+- t
+- e
+- d
+- 
+- r
+- e
+- c
+- e
+- i
+- v
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 5
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- R
+- 1
+- 
+- m
+- a
+- r
+- k
+- e
+- d
+- 
+- 3
+- 3
+- 1
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- e
+- 
+- L
+- E
+- D
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 6
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- t
+- h
+- e
+- 
+- l
+- e
+- n
+- s
+- 
+- f
+- a
+- c
+- i
+- n
+- g
+- 
+- t
+- h
+- e
+- 
+- e
+- d
+- g
+- e
+- 
+- w
+- i
+- t
+- h
+- 
+- t
+- h
+- e
+- 
+- t
+- w
+- o
+- 
+- b
+- o
+- r
+- e
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 9
+- 
+- i
+- s
+- 
+- a
+- 
+- p
+- a
+- c
+- k
+- .
+- 
+- W
+- i
+- t
+- h
+- 
+- h
+- e
+- a
+- d
+- e
+- r
+- 
+- d
+- o
+- w
+- n
+- ,
+- 
+- m
+- i
+- n
+- u
+- s
+- 
+- l
+- e
+- f
+- t
+- ,
+- 
+- p
+- l
+- u
+- s
+- 
+- m
+- i
+- d
+- d
+- l
+- e
+- ,
+- 
+- S
+- 
+- r
+- i
+- g
+- h
+- t
+- 
+- i
+- n
+- 
+- 4
+- 
+- a
+- n
+- d
+- 
+- 5
+- .
+- 
+- B
+- o
+- t
+- h
+- 
+- s
+- p
+- a
+- r
+- e
+- 
+- r
+- o
+- w
+- s
+- 
+- h
+- a
+- v
+- e
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- p
+- a
+- d
+- s
+- 
+- t
+- o
+- 
+- r
+- i
+- g
+- h
+- t
+- ,
+- 
+- m
+- i
+- n
+- u
+- s
+- 
+- n
+- e
+- a
+- r
+- 
+- u
+- p
+- p
+- e
+- r
+- 
+- r
+- i
+- g
+- h
+- t
+- 
+- a
+- n
+- d
+- 
+- S
+- 
+- n
+- e
+- a
+- r
+- 
+- l
+- o
+- w
+- e
+- r
+- 
+- r
+- i
+- g
+- h
+- t
+- .
+- 
+- D
+- o
+- 
+- n
+- o
+- t
+- 
+- i
+- n
+- f
+- e
+- r
+- 
+- c
+- o
+- n
+- t
+- i
+- n
+- u
+- i
+- t
+- y
+- 
+- b
+- e
+- t
+- w
+- e
+- e
+- n
+- 
+- r
+- o
+- w
+- s
+- .
+- 
+- E
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- s
+- 
+- 1
+- 
+- t
+- o
+- 
+- 1
+- 0
+- 
+- a
+- r
+- e
+- 
+- u
+- n
+- r
+- e
+- l
+- a
+- t
+- e
+- d
+- 
+- a
+- d
+- v
+- e
+- r
+- t
+- i
+- s
+- e
+- m
+- e
+- n
+- t
+- s
+- .
+- 
+- P
+- a
+- n
+- e
+- l
+- 
+- 1
+- 1
+- 
+- h
+- a
+- s
+- 
+- f
+- u
+- l
+- l
+- 
+- d
+- i
+- m
+- e
+- n
+- s
+- i
+- o
+- n
+- 
+- a
+- r
+- r
+- o
+- w
+- s
+- ,
+- 
+- b
+- o
+- t
+- h
+- 
+- f
+- a
+- c
+- e
+- s
+- 
+- a
+- n
+- d
+- 
+- s
+- i
+- x
+- 
+- m
+- o
+- r
+- e
+- 
+- v
+- i
+- e
+- w
+- s
+- .
+- 
+- S
+- e
+- l
+- l
+- e
+- r
+- 
+- s
+- a
+- y
+- s
+- 
+- 1
+- 8
+- 3
+- 8
+- ,
+- 
+- 3
+- 7
+- .
+- 9
+- 
+- k
+- H
+- z
+- ,
+- 
+- 1
+- 8
+- 
+- m
+- ,
+- 
+- 1
+- .
+- 8
+- 
+- g
+- .
+- 
+- T
+- i
+- t
+- l
+- e
+- 
+- n
+- a
+- m
+- e
+- s
+- 
+- T
+- L
+- 1
+- 8
+- 3
+- 8
+- 
+- a
+- n
+- d
+- 
+- V
+- S
+- 1
+- 8
+- 3
+- 8
+- B
+- .
+- 
+- A
+- n
+- g
+- l
+- e
+- 
+- f
+- i
+- e
+- l
+- d
+- 
+- c
+- o
+- n
+- t
+- a
+- i
+- n
+- s
+- 
+- v
+- o
+- l
+- t
+- a
+- g
+- e
+- ,
+- 
+- v
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- f
+- i
+- e
+- l
+- d
+- 
+- c
+- o
+- n
+- t
+- a
+- i
+- n
+- s
+- 
+- a
+- 
+- p
+- o
+- w
+- e
+- r
+- 
+- e
+- x
+- p
+- r
+- e
+- s
+- s
+- i
+- o
+- n
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- l
+- i
+- s
+- t
+- 
+- V
+- o
+- l
+- t
+- a
+- g
+- e
+- 
+- R
+- e
+- g
+- u
+- l
+- a
+- t
+- o
+- r
+- 
+- a
+- n
+- d
+- 
+- -
+- 4
+- 0
+- -
+- 8
+- 0
+- 
+- w
+- i
+- t
+- h
+- o
+- u
+- t
+- 
+- c
+- r
+- e
+- d
+- i
+- b
+- l
+- e
+- 
+- u
+- n
+- i
+- t
+- s
+- .
+- 
+- N
+- o
+- 
+- m
+- a
+- n
+- u
+- a
+- l
+- 
+- s
+- e
+- e
+- n
+- .
+
+Check delivered package, receiver markings, supply, polarity, lens height, both hole webs and all contact positions. Verify spare nets.
+
+### Physical checks
+
+- Verify receiver type, lens direction, PCB dimensions, hole spacing and header signals.
+
+Left to right on header then lower and upper spare rows. Header down, LED left, lens toward upper edge. MIN POS S then B1 to B3 and T1 to T3. Rear joints and six open rings reflected to front.
+
+Lens toward two openings. Header below. LED and R1 at left. OOMP short and long three-way bent headers have 2.54 mm footprints, symbols and STEP. Cannot confirm reach or drills. No local 1838 match. Unpopulated rows have no confirmed attached parts. Receiver type, height, spare connections, indicator circuit and supply limits.
+
+### Seller gallery
+
+- Black rectangular PCB has a three-pin header, two mounting holes and a metal-shielded infrared receiver.
+- Seller title lists both TL1838 and VS1838B names without identifying the installed receiver precisely.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

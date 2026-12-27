@@ -1,0 +1,1632 @@
+bip_39_2_word_array:
+- between
+- buzz
+bip_39_2_word_no_space: betweenbuzz
+bip_39_2_word_space: between buzz
+bip_39_2_word_underscore: between_buzz
+bip_39_3_word_array:
+- between
+- buzz
+- outside
+bip_39_3_word_no_space: betweenbuzzoutside
+bip_39_3_word_space: between buzz outside
+bip_39_3_word_underscore: between_buzz_outside
+bip_39_4_word_array:
+- between
+- buzz
+- outside
+- replace
+bip_39_4_word_no_space: betweenbuzzoutsidereplace
+bip_39_4_word_space: between buzz outside replace
+bip_39_4_word_underscore: between_buzz_outside_replace
+bip_39_full_array:
+- between
+- buzz
+- outside
+- replace
+- glow
+- height
+- excite
+- minute
+- copper
+- middle
+- symbol
+- keep
+bip_39_full_no_space: betweenbuzzoutsidereplaceglowheightexciteminutecoppermiddlesymbolkeep
+bip_39_full_space: between buzz outside replace glow height excite minute copper middle
+    symbol keep
+bip_39_full_underscore: between_buzz_outside_replace_glow_height_excite_minute_copper_middle_symbol_keep
+breakout_outline:
+    outer:
+    -   - 0
+        - 0
+    -   - 35.5
+        - 0
+    -   - 35.5
+        - 3.1
+    -   - 31.8
+        - 3.1
+    -   to:
+        - 30.8
+        - 4.1
+        via:
+        - 31.093
+        - 3.393
+    -   - 30.8
+        - 11.4
+    -   to:
+        - 31.8
+        - 12.4
+        via:
+        - 31.093
+        - 12.107
+    -   - 35.5
+        - 12.4
+    -   - 35.5
+        - 15
+    -   - 0
+        - 15
+breakout_pcb_height: 15
+breakout_pcb_width: 35.5
+components:
+-   item: Bent header
+    marking: AO G + DO
+    quantity: 1
+    status: unmatched
+-   item: Header candidate
+    marking: Grid only
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+    status: candidate
+-   item: Header alternative
+    marking: Same model
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+    status: candidate
+-   item: Solder lands
+    marking: S G plus and four uncertain
+    quantity: 7
+    status: unmatched
+-   item: Electret capsule
+    marking: Small top-facing
+    quantity: 1
+    status: unmatched
+-   item: Comparator
+    marking: LM393 per seller
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: W 104
+    quantity: 1
+    status: unmatched
+-   item: LEDs
+    marking: Power and sensor per seller
+    quantity: 2
+    status: unmatched
+-   item: Resistors
+    marking: R1 to R6
+    quantity: 6
+    status: unmatched
+coordinate_system: Trimmer face. Pins exit left, fork right. Top left in mm, right
+    and down. Bore offset from centre right and up.
+corner_radius_mm: 0
+description: Red sound detector board with electret microphone, threshold trimmer
+    and four-pin header.
+directory: parts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+electronics:
+    function: Microphone level detector with analog and threshold outputs per seller.
+    matching_notes: OOMP four-way short and long right-angle headers have symbols
+        and 1 x 4 grids, 2.54 mm pitch, 1.7 mm lands and 1 mm drill. Both use the
+        same horizontal STEP projecting 10.04 mm from the axis. Rear photo suggests
+        roughly 8 to 9 mm from joints to post ends. Pin length, bend, pitch and drill
+        uncertain. Candidate left clearance 1.6 to 1.68 mm across observed centres.
+        Straight header is upright. Retain surveyed row and independent display bodies.
+        No verified land pattern.
+    placement_assumption: Blue adjuster up. Bent four-pin strip exits left. Small
+        capsule at right.
+    unknowns: Auxiliary functions, LED states, pin levels, comparator identity, voltage
+        and fit.
+geometry_evidence:
+    contacts: Rear row projects X 2.45 to 2.53 and Y 3.78 to 11.71 at intervals 2.65,
+        2.63, 2.65. Use 2.65 for observed centres. At the fork S and G flank the opening,
+        plus lies inward on top edge. Keep isolated from header nets. Additional rear
+        circle by mic joints, bright junction above trimmer and two small openings
+        in oblong lands near capsule retained as unknowns. Upper oblong partly hidden
+        on front. J4 and J6 close to top, J3 close to bottom within rear reading error.
+        Verify all edge clearances. No traces or hidden contacts inferred.
+    dimensions: Panel 2 arrows stop at the laminate short edges excluding posts and
+        across the fork tips. Use the stated 35.5 x 15 as a provisional box. Compare
+        independently in 800 px square originals. Gallery 5 4 px allowance at about
+        17 px/mm supports a 0.6 mm limit between picked joints including solder blur.
+        Rear four contacts span 7.93 vs 7.62 mm. Trimmer joints span 5.15 vs 5.08
+        in the other direction. Registration checked on the asymmetric top land J4.
+        Rear reflected X gives [28.57,0.99] vs [28.47,0.97] on front. H1 differs by
+        about 0.1. Reading estimates 1.36 mm rear and 0.94 front, excluding reference
+        uncertainty. Material and tolerances unknown. Assume 1.6 mm stock.
+    fork: Reject printed 8.5 mm as a calibration check. Rear inner tips [98,225] and
+        [43,372] project to a 9.32 mm mouth, off by 0.82. Front [751,529] and [672,665]
+        give 9.39, off by 0.89. Both exceed 0.6. Both agree on a wider opening. Use
+        rear traced outline only, Y 3.1 to 12.4, inset to X 30.8. AT BT AB BB mark
+        transitions, model about R1 internal corners and square tips. Check before
+        fit. Capsule hides the upper return on front. No rectangular substitute.
+    opening: Bright aperture inside metal rim, opposite edges on each near surface.
+        Rear spans about 4.03 and 4.19, front about 4.12 mm. Estimate 4.1 at [8.8,7.7].
+        Check ring plating, actual drill, screw purpose, nut and head near strip.
+        Least straight web about 5.25 mm. No hardware assumed.
+hole_diameter_mm: 4.1
+id: electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+identity_evidence: Seller offers distinct KY-038 and KY-037 options; selected KY-038
+    image shows a red board with small microphone, trimmer and four-pin header.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Bent header
+        label_edge: left
+        location_basis: Rear joints seen. Pin bend and drill unknown.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 2.5
+        - 3.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.65
+        ref: J1
+        signals:
+        - AO
+        - GND
+        - VCC
+        - DO
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 33.4
+        - 1.45
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J2
+        signals:
+        - S
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 33.4
+        - 13.8
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J3
+        signals:
+        - G
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 28.5
+        - 1
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J4
+        signals:
+        - PLUS
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 26.95
+        - 7.65
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J5
+        signals:
+        - P5
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 17.9
+        - 1.1
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J6
+        signals:
+        - P6
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 28.25
+        - 3.75
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J7
+        signals:
+        - P7
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 28.25
+        - 11.75
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J8
+        signals:
+        - P8
+        size_mm:
+        - 1.2
+        - 1.2
+    kind: mixed
+    land_location_note: Extra openings and solder points visible. Copper and drill
+        sizes unknown.
+    mask: Red
+    model_note: Eleven markers only. No contact drills, copper, LEDs or resistors.
+    mounting_note: Estimated 4.1 mm opening. Confirm fit and disputed fork width.
+    numbering: J1 top to bottom. Separate positions J2 through J8.
+    orientation: Trimmer up. Pins left, microphone right.
+    pin_descriptions:
+        AO: Analog microphone output.
+        DO: Comparator output.
+        G: Lower fork G. Check function.
+        GND: Return marked G.
+        P5: Rear by mic. Function unknown.
+        P6: Rear by trim. Function unknown.
+        P7: Upper mic land. Check function.
+        P8: Lower mic land. Check function.
+        PLUS: Upper +. Check continuity.
+        S: Upper fork S. Check function.
+        VCC: Supply marked +. Check limits.
+    pinout_note: Position study only. Verify extra lands and conflicting supply claims.
+    placement: Estimated from both faces. Rear positions shown through board.
+    row_order: AO G + DO. Auxiliary positions independent.
+    survey:
+    -   - Header
+        - Bent posts left.
+    -   - Extra
+        - Seven uncertain lands.
+    -   - Fork
+        - Check slot and bore.
+    -   - Power
+        - Seller voltages conflict.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller image claims 4-6 V working voltage in one place and VCC input 3-24 V
+        elsewhere; actual supported supply is unresolved.
+    item: '1005007037346128'
+    observations:
+    - The selected image is explicitly captioned KY-038 and shows a forked microphone
+        end and a central mounting hole.
+    - Header labels include analog and digital outputs; actual order and comparator
+        operation need verification.
+    - The seller KY-038 description image labels physical header order AO, G, +, DO
+        and identifies an LM393 and a 3 mm positioning hole.
+    - The selected board has a forked microphone end; the existing mixed-study outline
+        generator represents rectangles only.
+    selected_variant: KY-038
+    source: Exact AliExpress listing in visible in-app browser and selected KY-038
+        option image.
+    store: Realpoy Electronic Components Wholesale Store
+md5: 15a3f2765b663cd553b46a2ff18b71bc
+md5_10: 15a3f2765b
+md5_10_upper: 15A3F2765B
+md5_5: 15a3f
+md5_5_upper: 15A3F
+md5_6: 15a3f2
+md5_6_alpha: ueb6on
+md5_6_alpha_legacy: ueb6
+md5_6_alpha_upper: UEB6ON
+md5_6_upper: 15A3F2
+mounting_holes:
+-   - -8.95
+    - -0.2
+name: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb Aliexpress
+name_space: electronic breakout sensor sound detector ky 038 red pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR SOUND DETECTOR KY 038 RED PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: between buzz outside replace
+            bip_39_4_word_underscore: between_buzz_outside_replace
+            breakout_outline:
+                outer:
+                -   - 0
+                    - 0
+                -   - 35.5
+                    - 0
+                -   - 35.5
+                    - 3.1
+                -   - 31.8
+                    - 3.1
+                -   to:
+                    - 30.8
+                    - 4.1
+                    via:
+                    - 31.093
+                    - 3.393
+                -   - 30.8
+                    - 11.4
+                -   to:
+                    - 31.8
+                    - 12.4
+                    via:
+                    - 31.093
+                    - 12.107
+                -   - 35.5
+                    - 12.4
+                -   - 35.5
+                    - 15
+                -   - 0
+                    - 15
+            breakout_pcb_height: 15
+            breakout_pcb_width: 35.5
+            components:
+            -   item: Bent header
+                marking: AO G + DO
+                quantity: 1
+                status: unmatched
+            -   item: Header candidate
+                marking: Grid only
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+                status: candidate
+            -   item: Header alternative
+                marking: Same model
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+                status: candidate
+            -   item: Solder lands
+                marking: S G plus and four uncertain
+                quantity: 7
+                status: unmatched
+            -   item: Electret capsule
+                marking: Small top-facing
+                quantity: 1
+                status: unmatched
+            -   item: Comparator
+                marking: LM393 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: W 104
+                quantity: 1
+                status: unmatched
+            -   item: LEDs
+                marking: Power and sensor per seller
+                quantity: 2
+                status: unmatched
+            -   item: Resistors
+                marking: R1 to R6
+                quantity: 6
+                status: unmatched
+            coordinate_system: Trimmer face. Pins exit left, fork right. Top left
+                in mm, right and down. Bore offset from centre right and up.
+            corner_radius_mm: 0
+            description: Red sound detector board with electret microphone, threshold
+                trimmer and four-pin header.
+            directory: parts\electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+            electronics:
+                function: Microphone level detector with analog and threshold outputs
+                    per seller.
+                matching_notes: OOMP four-way short and long right-angle headers have
+                    symbols and 1 x 4 grids, 2.54 mm pitch, 1.7 mm lands and 1 mm
+                    drill. Both use the same horizontal STEP projecting 10.04 mm from
+                    the axis. Rear photo suggests roughly 8 to 9 mm from joints to
+                    post ends. Pin length, bend, pitch and drill uncertain. Candidate
+                    left clearance 1.6 to 1.68 mm across observed centres. Straight
+                    header is upright. Retain surveyed row and independent display
+                    bodies. No verified land pattern.
+                placement_assumption: Blue adjuster up. Bent four-pin strip exits
+                    left. Small capsule at right.
+                unknowns: Auxiliary functions, LED states, pin levels, comparator
+                    identity, voltage and fit.
+            geometry_evidence:
+                contacts: Rear row projects X 2.45 to 2.53 and Y 3.78 to 11.71 at
+                    intervals 2.65, 2.63, 2.65. Use 2.65 for observed centres. At
+                    the fork S and G flank the opening, plus lies inward on top edge.
+                    Keep isolated from header nets. Additional rear circle by mic
+                    joints, bright junction above trimmer and two small openings in
+                    oblong lands near capsule retained as unknowns. Upper oblong partly
+                    hidden on front. J4 and J6 close to top, J3 close to bottom within
+                    rear reading error. Verify all edge clearances. No traces or hidden
+                    contacts inferred.
+                dimensions: Panel 2 arrows stop at the laminate short edges excluding
+                    posts and across the fork tips. Use the stated 35.5 x 15 as a
+                    provisional box. Compare independently in 800 px square originals.
+                    Gallery 5 4 px allowance at about 17 px/mm supports a 0.6 mm limit
+                    between picked joints including solder blur. Rear four contacts
+                    span 7.93 vs 7.62 mm. Trimmer joints span 5.15 vs 5.08 in the
+                    other direction. Registration checked on the asymmetric top land
+                    J4. Rear reflected X gives [28.57,0.99] vs [28.47,0.97] on front.
+                    H1 differs by about 0.1. Reading estimates 1.36 mm rear and 0.94
+                    front, excluding reference uncertainty. Material and tolerances
+                    unknown. Assume 1.6 mm stock.
+                fork: Reject printed 8.5 mm as a calibration check. Rear inner tips
+                    [98,225] and [43,372] project to a 9.32 mm mouth, off by 0.82.
+                    Front [751,529] and [672,665] give 9.39, off by 0.89. Both exceed
+                    0.6. Both agree on a wider opening. Use rear traced outline only,
+                    Y 3.1 to 12.4, inset to X 30.8. AT BT AB BB mark transitions,
+                    model about R1 internal corners and square tips. Check before
+                    fit. Capsule hides the upper return on front. No rectangular substitute.
+                opening: Bright aperture inside metal rim, opposite edges on each
+                    near surface. Rear spans about 4.03 and 4.19, front about 4.12
+                    mm. Estimate 4.1 at [8.8,7.7]. Check ring plating, actual drill,
+                    screw purpose, nut and head near strip. Least straight web about
+                    5.25 mm. No hardware assumed.
+            hole_diameter_mm: 4.1
+            identity_evidence: Seller offers distinct KY-038 and KY-037 options; selected
+                KY-038 image shows a red board with small microphone, trimmer and
+                four-pin header.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Bent header
+                    label_edge: left
+                    location_basis: Rear joints seen. Pin bend and drill unknown.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 2.5
+                    - 3.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.65
+                    ref: J1
+                    signals:
+                    - AO
+                    - GND
+                    - VCC
+                    - DO
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 33.4
+                    - 1.45
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J2
+                    signals:
+                    - S
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 33.4
+                    - 13.8
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J3
+                    signals:
+                    - G
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 28.5
+                    - 1
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J4
+                    signals:
+                    - PLUS
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 26.95
+                    - 7.65
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J5
+                    signals:
+                    - P5
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 17.9
+                    - 1.1
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J6
+                    signals:
+                    - P6
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 28.25
+                    - 3.75
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J7
+                    signals:
+                    - P7
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 28.25
+                    - 11.75
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J8
+                    signals:
+                    - P8
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                kind: mixed
+                land_location_note: Extra openings and solder points visible. Copper
+                    and drill sizes unknown.
+                mask: Red
+                model_note: Eleven markers only. No contact drills, copper, LEDs or
+                    resistors.
+                mounting_note: Estimated 4.1 mm opening. Confirm fit and disputed
+                    fork width.
+                numbering: J1 top to bottom. Separate positions J2 through J8.
+                orientation: Trimmer up. Pins left, microphone right.
+                pin_descriptions:
+                    AO: Analog microphone output.
+                    DO: Comparator output.
+                    G: Lower fork G. Check function.
+                    GND: Return marked G.
+                    P5: Rear by mic. Function unknown.
+                    P6: Rear by trim. Function unknown.
+                    P7: Upper mic land. Check function.
+                    P8: Lower mic land. Check function.
+                    PLUS: Upper +. Check continuity.
+                    S: Upper fork S. Check function.
+                    VCC: Supply marked +. Check limits.
+                pinout_note: Position study only. Verify extra lands and conflicting
+                    supply claims.
+                placement: Estimated from both faces. Rear positions shown through
+                    board.
+                row_order: AO G + DO. Auxiliary positions independent.
+                survey:
+                -   - Header
+                    - Bent posts left.
+                -   - Extra
+                    - Seven uncertain lands.
+                -   - Fork
+                    - Check slot and bore.
+                -   - Power
+                    - Seller voltages conflict.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller image claims 4-6 V working voltage in one place and VCC input
+                    3-24 V elsewhere; actual supported supply is unresolved.
+                item: '1005007037346128'
+                observations:
+                - The selected image is explicitly captioned KY-038 and shows a forked
+                    microphone end and a central mounting hole.
+                - Header labels include analog and digital outputs; actual order and
+                    comparator operation need verification.
+                - The seller KY-038 description image labels physical header order
+                    AO, G, +, DO and identifies an LM393 and a 3 mm positioning hole.
+                - The selected board has a forked microphone end; the existing mixed-study
+                    outline generator represents rectangles only.
+                selected_variant: KY-038
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    KY-038 option image.
+                store: Realpoy Electronic Components Wholesale Store
+            md5: 15a3f2765b663cd553b46a2ff18b71bc
+            md5_6_alpha: ueb6on
+            md5_6_alpha_legacy: ueb6
+            md5_6_alpha_upper: UEB6ON
+            mounting_holes:
+            -   - -8.95
+                - -0.2
+            name: electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Sound Detector Ky 038 Red Pcb
+                Aliexpress
+            name_space: electronic breakout sensor sound detector ky 038 red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR SOUND DETECTOR KY 038 RED PCB ALIEXPRESS
+            open_questions:
+            - Measure forked outline, mounting-hole centre and microphone height;
+                add verified non-rectangular board support before building.
+            - Confirm actual supply range and delivered comparator marking.
+            part_number_aliexpress: '1005007037346128'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    -   - 118
+                        - 176
+                    -   - 676
+                        - 494
+                    -   - 565
+                        - 737
+                    -   - 28
+                        - 412
+                    error_px: 4
+                    face: rear
+                    image: Gallery 5, 800 x 800, underside
+                    option: KY-038
+                    plane:
+                        check_span_mm: 7.62
+                        check_span_px:
+                        -   - 607
+                            - 533
+                        -   - 549
+                            - 661
+                        max_error_mm: 0.6
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 35.5
+                            - 0
+                        -   - 35.5
+                            - 15
+                        -   - 0
+                            - 15
+                        px:
+                        -   - 118
+                            - 176
+                        -   - 676
+                            - 494
+                        -   - 565
+                            - 737
+                        -   - 28
+                            - 412
+                    points_px:
+                        AB:
+                        - 100
+                        - 404
+                        AT:
+                        - 152
+                        - 256
+                        BB:
+                        - 117
+                        - 396
+                        BOTRIM:
+                        - 458
+                        - 569
+                        BT:
+                        - 162
+                        - 278
+                        H1:
+                        - 475
+                        - 537
+                        J1.1:
+                        - 607
+                        - 533
+                        J1.2:
+                        - 587
+                        - 576
+                        J1.3:
+                        - 567
+                        - 618
+                        J1.4:
+                        - 549
+                        - 661
+                        J2.1:
+                        - 139
+                        - 217
+                        J3.1:
+                        - 65
+                        - 412
+                        J4.1:
+                        - 215
+                        - 251
+                        J5.1:
+                        - 197
+                        - 372
+                        J6.1:
+                        - 378
+                        - 346
+                        J7.1:
+                        - 202
+                        - 298
+                        J8.1:
+                        - 152
+                        - 425
+                        LEFT:
+                        - 509
+                        - 554
+                        MIC1:
+                        - 175
+                        - 334
+                        MIC2:
+                        - 158
+                        - 376
+                        POT1:
+                        - 320
+                        - 366
+                        POT2:
+                        - 360
+                        - 388
+                        POT3:
+                        - 400
+                        - 412
+                        RIGHT:
+                        - 443
+                        - 521
+                        TOPRIM:
+                        - 491
+                        - 504
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                    source: Seller panel 2 PCB edges. Match fork to small capsule,
+                        white label and plated bore. Check 3 candidate header intervals.
+                -   bounds_px:
+                    -   - 215
+                        - 231
+                    -   - 774
+                        - 486
+                    -   - 650
+                        - 704
+                    -   - 78
+                        - 430
+                    error_px: 4
+                    face: front
+                    image: Gallery 4, 800 x 800, component side
+                    option: KY-038
+                    plane:
+                        check_mm:
+                        - 28.57
+                        - 0.99
+                        check_px:
+                        - 651
+                        - 447
+                        max_error_mm: 0.6
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 35.5
+                            - 0
+                        -   - 35.5
+                            - 15
+                        -   - 0
+                            - 15
+                        px:
+                        -   - 215
+                            - 231
+                        -   - 774
+                            - 486
+                        -   - 650
+                            - 704
+                        -   - 78
+                            - 430
+                    points_px:
+                        H1:
+                        - 281
+                        - 394
+                        IC:
+                        - 397
+                        - 509
+                        J2.1:
+                        - 727
+                        - 489
+                        J3.1:
+                        - 624
+                        - 667
+                        J4.1:
+                        - 651
+                        - 447
+                        J8.1:
+                        - 556
+                        - 596
+                        LEFT:
+                        - 249
+                        - 379
+                        RIGHT:
+                        - 313
+                        - 409
+                        TRIM:
+                        - 438
+                        - 417
+                    source: Same picture as selected option and seller panel 2. Bare
+                        PCB corner intersections only.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing selected option front and rear gallery.
+                limits: No bare PCB dimensions or verified pitch independently calibrate
+                    the slot, central hole and contact row in one plane. Seller supply
+                    claims conflict and must remain separate.
+                needed: Measured forked PCB outline and slot, bore and four contact
+                    centres with an independently verified scale; resolve supply limits.
+                observations: Selected front shows red forked microphone end, central
+                    mounting hole and four fitted header positions; seller KY-038
+                    graphic labels AO, G, +, DO and calls the positioning hole 3 mm.
+                    Rear image is oblique and the microphone and header obscure parts
+                    of the outline.
+                option: KY-038
+            shortlist_rank: 63
+            sources:
+                listing: https://www.aliexpress.com/item/1005007037346128.html
+            study_geometry:
+                basis: Approximate outlines only. Place trimmer over rear joint group
+                    and comparator near projected body centre. Heights illustrative.
+                    Small capsule about 110 px wide at about 17 px/mm, projecting
+                    over the cutout. Rear mic joints at X 29. No wires, solder, bend,
+                    resistors or LEDs. Simplified insulator and straight projecting
+                    sections of bent posts. Verify access, post height and clearance
+                    to fork. All marker diameters and 0.05 relief are display only.
+                boxes:
+                -   - Housing
+                    - charcoal
+                    - 1.3
+                    - 7.775
+                    - 0
+                    - 2.6
+                    - 10.5
+                    - 2.5
+                -   - Post1
+                    - silver
+                    - -3
+                    - 3.8
+                    - 1
+                    - 6
+                    - 0.6
+                    - 0.6
+                -   - Post2
+                    - silver
+                    - -3
+                    - 6.45
+                    - 1
+                    - 6
+                    - 0.6
+                    - 0.6
+                -   - Post3
+                    - silver
+                    - -3
+                    - 9.1
+                    - 1
+                    - 6
+                    - 0.6
+                    - 0.6
+                -   - Post4
+                    - silver
+                    - -3
+                    - 11.75
+                    - 1
+                    - 6
+                    - 0.6
+                    - 0.6
+                -   - Trim
+                    - blue
+                    - 17.9
+                    - 3.7
+                    - 0
+                    - 9.5
+                    - 4.8
+                    - 9.5
+                -   - Comparator
+                    - charcoal
+                    - 18
+                    - 11
+                    - 0
+                    - 5
+                    - 4
+                    - 1.6
+                contact_relief_mm: 0.05
+                cylinders:
+                -   - Adjust
+                    - silver
+                    - 14.4
+                    - 3.7
+                    - 9.5
+                    - 1.1
+                    - 0.8
+                -   - Mic
+                    - silver
+                    - 30.65
+                    - 7.7
+                    - 0
+                    - 3.1
+                    - 3
+                -   - Mesh
+                    - graphite
+                    - 30.65
+                    - 7.7
+                    - 3
+                    - 2.8
+                    - 0.15
+            study_review:
+                checked: '2026-12-27'
+                evidence: Realpoy Electronic Components Wholesale Store item 1005007037346128.
+                    Selected KY-038. Seven gallery positions. 1 compares two sensors,
+                    2, 3 and 7 show the larger end-facing KY-037 with HW-484 rear.
+                    4 and 6 repeat the selected small top-facing capsule, W 104 trimmer,
+                    eight-pin package and AO G + DO by a bent strip. 5 shows matching
+                    underside with fork, metal rim, four solder joints, white sticker
+                    and trimmer trio. Specifications generic KY Sensor Module and
+                    Voltage Regulator. Manual has no model. Read both expanded seller
+                    panels at full resolution. Correction to the December reviews
+                    above. Panel 1 and its 3 mm bore, 34.6 mm length and 5 V claim
+                    describe KY-037. Panel 2 labels KY-038 and shows 35.5 x 15 mm
+                    PCB with 8.5 mm opening and LM393 claim. The 4 to 6 V and 3 to
+                    24 V claims conflict. Neither verified.
+                option: KY-038
+                uncertainty: Study only. Eleven drawing positions. Verify fork width
+                    and radius, bore size and purpose, header pitch and reach, extra
+                    land functions, microphone height, actual marking, output behaviour
+                    and supply before use.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Measure the fork and plated opening, header and auxiliary
+                    contacts on the exact board.
+                option: KY-038
+                primary: https://www.aliexpress.com/item/1005007037346128.html
+                question: Can the two axes and fork on this red layout be checked
+                    independently?
+                sources:
+                -   finding: Four-way 2.54 mm header. Three intervals span 7.62 mm.
+                    match: Same four functions in order and comparator family. Exact
+                        revision unknown.
+                    status: candidate
+                    url: https://voltdocs.dev/components/sensor.acoustic.ky038/
+                    use: Cross-check rear row with observed fitted strip and local
+                        grid. Do not assume the electrical limits.
+                -   finding: 3296W terminal pitch 2.54 mm. Two intervals span 5.08
+                        mm.
+                    match: Blue rectangular W 104 style top adjuster with three inline
+                        pins. Maker unknown.
+                    status: candidate
+                    url: https://www.bourns.com/docs/Product-Datasheets/3296.pdf
+                    use: Independent long-axis comparison at trimmer solder joints
+                        only.
+                -   finding: Approximate 3 mm hole conflicts with both primary images.
+                    match: Same KY-038 name. Exact fork and rim not established.
+                    status: conflict
+                    url: https://okystar.com/wp-content/uploads/2017/07/OKY3135.pdf
+                    use: No transfer of drill, body sizes or ratings.
+                -   finding: General product comparison only.
+                    match: KY-038 small microphone family. No measured cutout endpoints.
+                    status: candidate
+                    url: https://www.beemong.com/product/small-microphone-sound-sensor-module
+                    use: Excluded from calibration.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: sound
+            taxonomy_5: detector
+            taxonomy_6: ky_038
+            taxonomy_7: red_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-038 microphone sound detector
+            url_chat: ''
+            variant: KY-038 option, red PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007037346128.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_sound_detector_ky_038_red_pcb_aliexpress
+open_questions:
+- Measure forked outline, mounting-hole centre and microphone height; add verified
+    non-rectangular board support before building.
+- Confirm actual supply range and delivered comparator marking.
+part_number_aliexpress: '1005007037346128'
+photo_metrology:
+    views:
+    -   bounds_px:
+        -   - 118
+            - 176
+        -   - 676
+            - 494
+        -   - 565
+            - 737
+        -   - 28
+            - 412
+        error_px: 4
+        face: rear
+        image: Gallery 5, 800 x 800, underside
+        option: KY-038
+        plane:
+            check_span_mm: 7.62
+            check_span_px:
+            -   - 607
+                - 533
+            -   - 549
+                - 661
+            max_error_mm: 0.6
+            mm:
+            -   - 0
+                - 0
+            -   - 35.5
+                - 0
+            -   - 35.5
+                - 15
+            -   - 0
+                - 15
+            px:
+            -   - 118
+                - 176
+            -   - 676
+                - 494
+            -   - 565
+                - 737
+            -   - 28
+                - 412
+        points_px:
+            AB:
+            - 100
+            - 404
+            AT:
+            - 152
+            - 256
+            BB:
+            - 117
+            - 396
+            BOTRIM:
+            - 458
+            - 569
+            BT:
+            - 162
+            - 278
+            H1:
+            - 475
+            - 537
+            J1.1:
+            - 607
+            - 533
+            J1.2:
+            - 587
+            - 576
+            J1.3:
+            - 567
+            - 618
+            J1.4:
+            - 549
+            - 661
+            J2.1:
+            - 139
+            - 217
+            J3.1:
+            - 65
+            - 412
+            J4.1:
+            - 215
+            - 251
+            J5.1:
+            - 197
+            - 372
+            J6.1:
+            - 378
+            - 346
+            J7.1:
+            - 202
+            - 298
+            J8.1:
+            - 152
+            - 425
+            LEFT:
+            - 509
+            - 554
+            MIC1:
+            - 175
+            - 334
+            MIC2:
+            - 158
+            - 376
+            POT1:
+            - 320
+            - 366
+            POT2:
+            - 360
+            - 388
+            POT3:
+            - 400
+            - 412
+            RIGHT:
+            - 443
+            - 521
+            TOPRIM:
+            - 491
+            - 504
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+        source: Seller panel 2 PCB edges. Match fork to small capsule, white label
+            and plated bore. Check 3 candidate header intervals.
+    -   bounds_px:
+        -   - 215
+            - 231
+        -   - 774
+            - 486
+        -   - 650
+            - 704
+        -   - 78
+            - 430
+        error_px: 4
+        face: front
+        image: Gallery 4, 800 x 800, component side
+        option: KY-038
+        plane:
+            check_mm:
+            - 28.57
+            - 0.99
+            check_px:
+            - 651
+            - 447
+            max_error_mm: 0.6
+            mm:
+            -   - 0
+                - 0
+            -   - 35.5
+                - 0
+            -   - 35.5
+                - 15
+            -   - 0
+                - 15
+            px:
+            -   - 215
+                - 231
+            -   - 774
+                - 486
+            -   - 650
+                - 704
+            -   - 78
+                - 430
+        points_px:
+            H1:
+            - 281
+            - 394
+            IC:
+            - 397
+            - 509
+            J2.1:
+            - 727
+            - 489
+            J3.1:
+            - 624
+            - 667
+            J4.1:
+            - 651
+            - 447
+            J8.1:
+            - 556
+            - 596
+            LEFT:
+            - 249
+            - 379
+            RIGHT:
+            - 313
+            - 409
+            TRIM:
+            - 438
+            - 417
+        source: Same picture as selected option and seller panel 2. Bare PCB corner
+            intersections only.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing selected option front and rear gallery.
+    limits: No bare PCB dimensions or verified pitch independently calibrate the slot,
+        central hole and contact row in one plane. Seller supply claims conflict and
+        must remain separate.
+    needed: Measured forked PCB outline and slot, bore and four contact centres with
+        an independently verified scale; resolve supply limits.
+    observations: Selected front shows red forked microphone end, central mounting
+        hole and four fitted header positions; seller KY-038 graphic labels AO, G,
+        +, DO and calls the positioning hole 3 mm. Rear image is oblique and the microphone
+        and header obscure parts of the outline.
+    option: KY-038
+shortlist_rank: 63
+sources:
+    listing: https://www.aliexpress.com/item/1005007037346128.html
+study_geometry:
+    basis: Approximate outlines only. Place trimmer over rear joint group and comparator
+        near projected body centre. Heights illustrative. Small capsule about 110
+        px wide at about 17 px/mm, projecting over the cutout. Rear mic joints at
+        X 29. No wires, solder, bend, resistors or LEDs. Simplified insulator and
+        straight projecting sections of bent posts. Verify access, post height and
+        clearance to fork. All marker diameters and 0.05 relief are display only.
+    boxes:
+    -   - Housing
+        - charcoal
+        - 1.3
+        - 7.775
+        - 0
+        - 2.6
+        - 10.5
+        - 2.5
+    -   - Post1
+        - silver
+        - -3
+        - 3.8
+        - 1
+        - 6
+        - 0.6
+        - 0.6
+    -   - Post2
+        - silver
+        - -3
+        - 6.45
+        - 1
+        - 6
+        - 0.6
+        - 0.6
+    -   - Post3
+        - silver
+        - -3
+        - 9.1
+        - 1
+        - 6
+        - 0.6
+        - 0.6
+    -   - Post4
+        - silver
+        - -3
+        - 11.75
+        - 1
+        - 6
+        - 0.6
+        - 0.6
+    -   - Trim
+        - blue
+        - 17.9
+        - 3.7
+        - 0
+        - 9.5
+        - 4.8
+        - 9.5
+    -   - Comparator
+        - charcoal
+        - 18
+        - 11
+        - 0
+        - 5
+        - 4
+        - 1.6
+    contact_relief_mm: 0.05
+    cylinders:
+    -   - Adjust
+        - silver
+        - 14.4
+        - 3.7
+        - 9.5
+        - 1.1
+        - 0.8
+    -   - Mic
+        - silver
+        - 30.65
+        - 7.7
+        - 0
+        - 3.1
+        - 3
+    -   - Mesh
+        - graphite
+        - 30.65
+        - 7.7
+        - 3
+        - 2.8
+        - 0.15
+study_review:
+    checked: '2026-12-27'
+    evidence: Realpoy Electronic Components Wholesale Store item 1005007037346128.
+        Selected KY-038. Seven gallery positions. 1 compares two sensors, 2, 3 and
+        7 show the larger end-facing KY-037 with HW-484 rear. 4 and 6 repeat the selected
+        small top-facing capsule, W 104 trimmer, eight-pin package and AO G + DO by
+        a bent strip. 5 shows matching underside with fork, metal rim, four solder
+        joints, white sticker and trimmer trio. Specifications generic KY Sensor Module
+        and Voltage Regulator. Manual has no model. Read both expanded seller panels
+        at full resolution. Correction to the December reviews above. Panel 1 and
+        its 3 mm bore, 34.6 mm length and 5 V claim describe KY-037. Panel 2 labels
+        KY-038 and shows 35.5 x 15 mm PCB with 8.5 mm opening and LM393 claim. The
+        4 to 6 V and 3 to 24 V claims conflict. Neither verified.
+    option: KY-038
+    uncertainty: Study only. Eleven drawing positions. Verify fork width and radius,
+        bore size and purpose, header pitch and reach, extra land functions, microphone
+        height, actual marking, output behaviour and supply before use.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Measure the fork and plated opening, header and auxiliary contacts
+        on the exact board.
+    option: KY-038
+    primary: https://www.aliexpress.com/item/1005007037346128.html
+    question: Can the two axes and fork on this red layout be checked independently?
+    sources:
+    -   finding: Four-way 2.54 mm header. Three intervals span 7.62 mm.
+        match: Same four functions in order and comparator family. Exact revision
+            unknown.
+        status: candidate
+        url: https://voltdocs.dev/components/sensor.acoustic.ky038/
+        use: Cross-check rear row with observed fitted strip and local grid. Do not
+            assume the electrical limits.
+    -   finding: 3296W terminal pitch 2.54 mm. Two intervals span 5.08 mm.
+        match: Blue rectangular W 104 style top adjuster with three inline pins. Maker
+            unknown.
+        status: candidate
+        url: https://www.bourns.com/docs/Product-Datasheets/3296.pdf
+        use: Independent long-axis comparison at trimmer solder joints only.
+    -   finding: Approximate 3 mm hole conflicts with both primary images.
+        match: Same KY-038 name. Exact fork and rim not established.
+        status: conflict
+        url: https://okystar.com/wp-content/uploads/2017/07/OKY3135.pdf
+        use: No transfer of drill, body sizes or ratings.
+    -   finding: General product comparison only.
+        match: KY-038 small microphone family. No measured cutout endpoints.
+        status: candidate
+        url: https://www.beemong.com/product/small-microphone-sound-sensor-module
+        use: Excluded from calibration.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: sound
+taxonomy_4_capital: Sound
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: so
+taxonomy_4_length_3: sou
+taxonomy_4_length_4: soun
+taxonomy_4_length_5: sound
+taxonomy_4_upper: SOUND
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SO
+taxonomy_4_upper_length_3: SOU
+taxonomy_4_upper_length_4: SOUN
+taxonomy_4_upper_length_5: SOUND
+taxonomy_5: detector
+taxonomy_5_capital: Detector
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: de
+taxonomy_5_length_3: det
+taxonomy_5_length_4: dete
+taxonomy_5_length_5: detec
+taxonomy_5_upper: DETECTOR
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DE
+taxonomy_5_upper_length_3: DET
+taxonomy_5_upper_length_4: DETE
+taxonomy_5_upper_length_5: DETEC
+taxonomy_6: ky_038
+taxonomy_6_capital: Ky 038
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_03
+taxonomy_6_upper: KY_038
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_03
+taxonomy_7: red_pcb
+taxonomy_7_capital: Red Pcb
+taxonomy_7_first_letter: r
+taxonomy_7_first_letter_upper: R
+taxonomy_7_length_1: r
+taxonomy_7_length_2: re
+taxonomy_7_length_3: red
+taxonomy_7_length_4: red_
+taxonomy_7_length_5: red_p
+taxonomy_7_upper: RED_PCB
+taxonomy_7_upper_length_1: R
+taxonomy_7_upper_length_2: RE
+taxonomy_7_upper_length_3: RED
+taxonomy_7_upper_length_4: RED_
+taxonomy_7_upper_length_5: RED_P
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-038 microphone sound detector
+url_chat: ''
+variant: KY-038 option, red PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005007037346128.html

@@ -1,0 +1,312 @@
+breakout_pcb_height: 20
+breakout_pcb_width: 15
+components:
+- item: Solder lands
+  marking: IN− IN+ OUT− B− and plus near two positive-side lands
+  quantity: 6
+  status: unmatched
+- item: USB-C receptacle
+  marking: unreadable
+  quantity: 1
+  status: unmatched
+- item: Eight-pin controller
+  marking: unreadable; seller claims TP4056
+  quantity: 1
+  status: unmatched
+- item: Small protection package
+  marking: unreadable; protection claimed by seller
+  quantity: 1
+  status: unmatched
+- item: Chip passives and indicators
+  marking: R 010 and 202 visible; others unverified
+  status: unmatched
+coordinate_system: Component side up, USB-C at top; PCB X right and Y down from upper
+  left, mm. There are no inferred mounting holes.
+corner_radius_mm: 0
+description: USB-C single-cell lithium battery charging and discharge board, advertised
+  with protection and separate battery and output negative pads.
+electronics:
+  function: Seller advertises single-cell lithium charging and protection, pending
+    functional verification.
+  matching_notes: No local solder-land match. Six independent schematic contacts correspond
+    to labelled F.Fab outlines at photo-estimated centres. Drills and copper patterns
+    are unknown. USB-C is an estimated clearance solid with no confirmed connector
+    match.
+  placement_assumption: Component face up, USB-C upper edge, four battery/output lands
+    at lower edge. Every observed external land is kept electrically separate.
+  unknowns: Verify actual outline, USB port and land geometry, polarity and continuity,
+    fitted components, safe charging and protection behaviour.
+geometry_evidence:
+  contact_review: Rechecked the configured NovaLink 1PCS listing in the visible browser
+    on 2026-12-23. Gallery 3 and 5 show round input contacts and four square contacts
+    at the opposite edge. Gallery 4 and expanded seller description give the module
+    dimensions only. The zoomed option shows the six bright centres. No copper dimensions
+    or drill schedule are supplied. Retain the prior 1.5 mm illustrative extents and
+    centre estimates in the drawing. Treating those extents as copper would give 0.11
+    to 0.30 mm edge gaps versus the 0.50 mm rule. Verify actual land dimensions, drilling
+    and edge clearance before footprint design.
+  estimate: 'Gallery 6 selected option near normal: apparent PCB spans x=172..329
+    and y=189..390 pixels. Separate X and Y scaling 15/157 and 20/201 mm per pixel:
+    input lands near (183,221) and (320,221) give [1.05,3.18] and [14.14,3.18] mm;
+    lower lands near (183,380),(212,380),(292,380),(320,380) give [1.05,19.00],[3.82,19.00],[11.46,19.00],[14.14,19.00]
+    mm. Rough contact shape and size estimated at 1.5 mm square. Rounded values are
+    not measurements.'
+  limits: Module dimensions may include port overhang; PCB thickness 1.6 mm, square
+    corners, land size and component heights are assumptions. Photographs do not conclusively
+    establish land drill or positive-pad continuity.
+  note: Seller gallery 4 states 2 x 1.5 x 0.5 cm for module. With USB-C at top use
+    provisional 15 mm width and 20 mm height for bare PCB; whether the 20 mm includes
+    port overhang is unconfirmed.
+identity_evidence: Selected image shows a black USB-C board with OUT- and B- pads,
+  two positive pads and a small device; listing title identifies TP4056 with protection.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.05
+    - 3.18
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J1
+    signals:
+    - IN_NEG
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 14.14
+    - 3.18
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J2
+    signals:
+    - IN_POS
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.05
+    - 19
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J3
+    signals:
+    - OUT_NEG
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 3.82
+    - 19
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J4
+    signals:
+    - B_NEG
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 11.46
+    - 19
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J5
+    signals:
+    - POS_A
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: bottom
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 14.14
+    - 19
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J6
+    signals:
+    - POS_B
+    size_mm:
+    - 1.5
+    - 1.5
+  kind: mixed
+  land_location_note: Photos locate six contacts but do not establish the copper or
+    drill pattern. Each J reference pairs a drawing on F.Fab with a schematic contact.
+    No manufacturing pads are defined.
+  mask: Black
+  model_note: Six estimated contact locations only. Copper, drill and edge clearances
+    remain unverified. The USB-C envelope omits the opening and internal contacts.
+    Do not fabricate or wire from this study.
+  mounting_note: No mounting bores confirmed. Six contact positions only.
+  numbering: Input contacts left and right, then four opposite-edge lands left to
+    right. Board numbers are study positions.
+  orientation: Component side up, USB-C at top and four lands below.
+  pin_descriptions:
+    B_NEG: Battery negative contact per silkscreen.
+    IN_NEG: Input negative contact; verify continuity.
+    IN_POS: Input positive contact; verify continuity.
+    OUT_NEG: Output negative contact per silkscreen.
+    POS_A: Positive-side contact A; function unverified.
+    POS_B: Positive-side contact B; function unverified.
+  pin_names:
+    B_NEG: B−
+    IN_NEG: IN−
+    IN_POS: IN+
+    OUT_NEG: OUT−
+    POS_A: + A
+    POS_B: + B
+  pinout_note: Locations only. Check both positive contacts independently. Copper
+    sizes and drills are unknown.
+  placement: Contact centres estimated against provisional 15 x 20 mm outline. Single-land
+    pitch values set the printed symbol span only.
+  row_order: IN−, IN+; OUT−, B−, positive-side A, positive-side B.
+  survey:
+  - - Input
+    - USB-C and IN− / IN+ lands
+  - - Opposite edge
+    - OUT−, B−, two positive-side lands
+  - - Outline
+    - Seller module 20 × 15 mm; PCB unmeasured
+  - - Model
+    - Port envelope and six locations. No copper or drills.
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005012528599442'
+  observations:
+  - Selected photograph shows USB-C, separate OUT- and B- pads, two pads on the positive
+    side and a plus marking.
+  - Listing title claims TP4056 charging and discharge protection; component markings
+    and protection behaviour are not verified from the photograph.
+  - Gallery claims overall dimensions 2 x 1.5 x 0.5 cm; whether those dimensions include
+    USB-C overhang is not clear.
+  - Seller description lists Type-C and 3.7 V lithium batteries.
+  selected_variant: 'Color: 1PCS'
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and seller description.
+  store: NovaLink Store
+mounting_holes: []
+open_questions:
+- Verify the positive pad connections, controller and protection components and the
+  actual charge current on the selected board.
+- Measure bare PCB dimensions, port overhang and pad centres, and check the protection
+  behaviour before use.
+part_number_aliexpress: '1005012528599442'
+shortlist_rank: 6
+sources:
+  listing: https://www.aliexpress.com/item/1005012528599442.html
+study_geometry:
+  basis: USB-C body and IC clearance boxes estimated from seller images; opaque port
+    omits the opening, internal contacts and mating path. Small devices, traces and
+    indicators are omitted. Silver contact markers have 0.04 mm display relief only.
+    This is not a measured copper thickness.
+  boxes:
+  - - USB_C_envelope
+    - silver
+    - 7.5
+    - 1.7
+    - 0
+    - 9.5
+    - 8
+    - 3.2
+  - - Controller
+    - charcoal
+    - 7.4
+    - 11.8
+    - 0
+    - 5
+    - 5
+    - 1.3
+  - - Small_package
+    - charcoal
+    - 7.4
+    - 17.4
+    - 0
+    - 2.8
+    - 2
+    - 1
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Gallery 1 compatibility illustration; 2 staged power-bank scene; 3 oblique board
+    image; 4 states 2 x 1.5 x 0.5 cm; 5 shows component and reverse faces; 6 and selected
+    1PCS image show the black board.
+  - Component side with USB-C at top has IN− at upper left and IN+ at upper right.
+    Opposite edge left to right is OUT−, B−, and two contacts adjacent to a plus sign;
+    the two positive contacts are not distinguished or assumed connected.
+  - Reverse image has Voltage 4.2V and Current 1A text. Seller title says TP4056 with
+    protection; the IC markings and circuit are not legible enough to confirm either.
+  - Seller description says Type-C, 5–6 V supply, 3.7 V lithium battery, and module
+    size 2 x 0.5 x 1.5 cm. These are claims, not verified electrical limits.
+  option: 'Color: 1PCS'
+  uncertainty: Bare PCB versus module overall size, solder land diameters and whether
+    the visible white centres are drilled, USB-C contacts, two positive contacts,
+    chip marking and charge/protection behaviour require a physical sample. Model
+    does not reproduce USB opening, internal contacts, copper traces, LED or small
+    passives.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_charger
+taxonomy_5: lithium
+taxonomy_6: tp4056
+taxonomy_7: usb_c
+taxonomy_8: protected
+taxonomy_9: black_pcb
+thickness_mm: 1.6
+title: TP4056 USB-C lithium charger with protection
+variant: 1PCS black USB-C charging board with protection
+webpage_aliexpress: https://www.aliexpress.com/item/1005012528599442.html

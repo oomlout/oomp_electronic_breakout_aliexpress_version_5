@@ -1,0 +1,1114 @@
+bip_39_2_word_array:
+- benefit
+- area
+bip_39_2_word_no_space: benefitarea
+bip_39_2_word_space: benefit area
+bip_39_2_word_underscore: benefit_area
+bip_39_3_word_array:
+- benefit
+- area
+- mountain
+bip_39_3_word_no_space: benefitareamountain
+bip_39_3_word_space: benefit area mountain
+bip_39_3_word_underscore: benefit_area_mountain
+bip_39_4_word_array:
+- benefit
+- area
+- mountain
+- family
+bip_39_4_word_no_space: benefitareamountainfamily
+bip_39_4_word_space: benefit area mountain family
+bip_39_4_word_underscore: benefit_area_mountain_family
+bip_39_full_array:
+- benefit
+- area
+- mountain
+- family
+- tragic
+- float
+- hub
+- mechanic
+- essay
+- later
+- topic
+- initial
+bip_39_full_no_space: benefitareamountainfamilytragicfloathubmechanicessaylatertopicinitial
+bip_39_full_space: benefit area mountain family tragic float hub mechanic essay later
+    topic initial
+bip_39_full_underscore: benefit_area_mountain_family_tragic_float_hub_mechanic_essay_later_topic_initial
+breakout_pcb_height: 24
+breakout_pcb_width: 32
+components:
+-   item: Host header
+    marking: Three posts
+    quantity: 1
+    status: unmatched
+-   item: Selector
+    marking: L beside capped end
+    quantity: 1
+    status: unmatched
+-   item: Side contacts
+    marking: Two unlabelled silver positions
+    quantity: 1
+    status: unmatched
+-   item: Inner contacts
+    marking: Two unlabelled silver positions
+    quantity: 1
+    status: unmatched
+-   item: Shunt
+    marking: Yellow
+    quantity: 1
+    status: unmatched
+-   item: PIR assembly
+    marking: White dome
+    quantity: 1
+    status: unmatched
+-   item: Trimmers
+    marking: Orange wheels
+    quantity: 2
+    status: unmatched
+-   item: Controller
+    marking: BISS0001 appears on package
+    quantity: 1
+    status: unmatched
+-   item: Cylindrical capacitors
+    marking: Black sleeves
+    quantity: 4
+    status: unmatched
+-   item: Diode
+    marking: Red glass body
+    quantity: 1
+    status: unmatched
+-   item: Three-lead device
+    marking: Near HW-416
+    quantity: 1
+    status: unmatched
+-   item: Surface mount passives
+    marking: Various codes including 103
+    status: unmatched
+coordinate_system: Electronics face, top left in mm, X right and Y down. Bore offsets
+    from centre, Y up.
+corner_radius_mm: 0
+description: PIR motion sensor board with a domed lens, three-pin output and adjustable
+    sensitivity and delay controls.
+directory: parts/electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+earlier_study_review:
+    checked: '2026-12-23'
+    evidence:
+    - The selected blue option has a white domed lens and two orange adjustments.
+        The blue reverse photo shows HW-416, a three-pin host header, two exposed
+        unlabelled circular areas near it and a yellow-covered jumper.
+    - The gallery's annotated power-minus, output and power-plus diagram shows the
+        different green PCB. It does not establish individual contacts or jumper settings
+        on the selected blue PCB.
+    - The seller text claims a 32 by 24 mm board, 23 mm lens diameter and 4.5 to 20
+        V supply; none has been physically verified.
+    option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+    uncertainty: The blue-board host signals, the number and centres of the posts
+        hidden by the jumper cap, the purpose of the exposed circular areas and mounting
+        locations are not reliably established. A clear straight-on photograph of
+        both blue faces with the jumper cap removed, plus measured connector and hole
+        positions, is needed.
+electronics:
+    function: Adjustable passive infrared motion detector as advertised.
+    matching_notes: Local electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        has a symbol, 1 by 3 through-hole footprint and model. Neither the long nor
+        the socket version is supported. Host intervals 2.65 to 2.69 mm and selector
+        intervals 2.60 to 2.70 mm from photos cannot establish nominal pitch, post
+        length, drill, copper or orientation of pin one. No fitted library parts.
+    placement_assumption: Electronics up with orange trimmers at top and white dome
+        on reverse.
+    unknowns: Check functions, link positions, voltage and all mating clearances on
+        hardware.
+geometry_evidence:
+    bores: Two open holes show the background on both faces. Near inner rims across
+        the lens image at y 598 from x 202 to 249 and y 336 from x 739 to 786 give
+        2.15 and 2.21 mm. Front vertical spans at x 265 from y 757 to 806 and x 738
+        from y 275 to 323 give 2.25 and 2.20 mm. Illustrate both at 2.2 mm using the
+        lens-side centres rounded to 0.1 mm. About 0.4 mm of edge material remains
+        in the drawing, within the reading error. Verify both diameters and webs before
+        drilling.
+    calibration: Provisional rectangular bare outline from the seller description.
+        Four lens-side corners set the scale. H2 replaces the front corner hidden
+        by the cap. Reserve H1 on both faces as a check. Front H1 at (1.63,12.05)
+        mm is 0.11 mm from (1.53,12.09) on the lens side. Allow 0.6 mm for two centre
+        readings of roughly 5 px each at about 0.05 mm per pixel. This checks local
+        alignment only. Upper edge observations can differ by 0.8 mm. Reading allowances
+        are 0.99 mm rear and 1.35 mm front (9 px for partly hidden seats). Front control
+        propagation, distortion and seller tolerance are unknown. Material and true
+        thickness unknown. Square corners and 1.6 mm illustrative.
+    contacts: Host estimates use the centres of the three insulator seats at PCB level,
+        excluding raised tips. The cap hides two selector posts. Three distinct solder
+        bases along the lens-side edge project to the two capped positions followed
+        by the exposed post. The electronics face also has two separate pairs of silver
+        contacts with white outlines, one pair near the left edge and one just inside
+        the host. Their holes, copper sizes, purpose and continuity are unknown. Use
+        mean measured intervals within each row. No assumed standard pitch.
+    frame: HW-416 electronics face up, trimmers along the 32 mm top edge, yellow cap
+        upper right and host at bottom. On the lens photo start at the corner beside
+        the cap and follow the trimmer edge to the left in the raw image. This rotates
+        that view half a turn before the single X reflection. Two trimmers, selector
+        and both bores agree.
+    note: Seller description claims board dimensions 32 x 24 mm; width is tentatively
+        assigned along the edge with two trimmers based on the photographed board
+        proportions. Verify orientation and dimensions on the selected unit.
+hole_diameter_mm: 2.2
+id: electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+identity_evidence: Selected blue option shows a white Fresnel dome on a blue PCB with
+    two orange trimmers; gallery shows the blue reverse marked HW-416.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Host header
+        label_edge: bottom
+        location_basis: Three insulator seats on bottom edge.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 13.9
+        - 21.9
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.67
+        ref: J1
+        signals:
+        - P1
+        - P2
+        - P3
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Selector
+        label_edge: right
+        location_basis: Three rear joints beside yellow link.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 30.8
+        - 1.4
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.65
+        ref: J2
+        signals:
+        - S1
+        - S2
+        - S3
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Side contacts
+        label_edge: inline
+        location_basis: Two centres inside left white outline.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 5.2
+        - 11.1
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.61
+        ref: J3
+        signals:
+        - A1
+        - A2
+    -   angle: 90
+        direction: 1
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Inner contacts
+        label_edge: inline
+        location_basis: Two centres just inside the host.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 11.8
+        - 19.3
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.6
+        ref: J4
+        signals:
+        - B1
+        - B2
+    kind: mixed
+    mask: Blue
+    model_note: Ten positions only. No copper, lead drills or fitted parts.
+    mounting_note: Both webs about 0.4 mm. Verify before drilling.
+    numbering: Read across from left. Read selector from top.
+    orientation: Electronics up. Trimmers at top and host at bottom.
+    pin_descriptions:
+        A1: Left of side pair. Function unknown.
+        A2: Right of side pair. Function unknown.
+        B1: Left of inner pair. Function unknown.
+        B2: Right of inner pair. Function unknown.
+        P1: Left host post. Check signal.
+        P2: Centre host post. Check signal.
+        P3: Right host post. Check signal.
+        S1: Top selector post by L. Check mode.
+        S2: Middle selector post. Check link.
+        S3: Lower exposed post. Check mode.
+    pinout_note: Local names only. Check wiring and link on the blue unit.
+    placement: Estimated from blue PCB faces. Seller size unverified.
+    row_order: Host, selector, left pair and inner pair.
+    survey:
+    -   - Host
+        - Verify all three pins
+    -   - Selector
+        - Check link setting
+    -   - Auxiliary
+        - Two unknown pairs
+    -   - Model
+        - 10 estimated positions
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005009308670108'
+    observations:
+    - Selected blue board has a domed white lens and two orange trimmer controls;
+        the gallery includes both blue and green variants.
+    - Seller description claims 32 x 24 mm board dimensions and 23 mm lens diameter;
+        these are not measurements of the received unit.
+    - The green variant diagram labels power, ground and output and the two adjustments;
+        do not assume its orientation matches the selected blue PCB.
+    selected_variant: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and expanded seller description.
+    store: SAILBOT Choice Store
+md5: 15216a42294e6eb25ba4514d2fab9439
+md5_10: 15216a4229
+md5_10_upper: 15216A4229
+md5_5: '15216'
+md5_5_upper: '15216'
+md5_6: 15216a
+md5_6_alpha: toiyvq
+md5_6_alpha_legacy: toiy
+md5_6_alpha_upper: TOIYVQ
+md5_6_upper: 15216A
+mounting_holes:
+-   - -14.5
+    - -0.1
+-   - 14.5
+    - -0.2
+name: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+name_space: electronic breakout sensor motion pir hc sr501 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR HC SR501 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: benefit area mountain family
+            bip_39_4_word_underscore: benefit_area_mountain_family
+            breakout_pcb_height: 24
+            breakout_pcb_width: 32
+            components:
+            -   item: Host header
+                marking: Three posts
+                quantity: 1
+                status: unmatched
+            -   item: Selector
+                marking: L beside capped end
+                quantity: 1
+                status: unmatched
+            -   item: Side contacts
+                marking: Two unlabelled silver positions
+                quantity: 1
+                status: unmatched
+            -   item: Inner contacts
+                marking: Two unlabelled silver positions
+                quantity: 1
+                status: unmatched
+            -   item: Shunt
+                marking: Yellow
+                quantity: 1
+                status: unmatched
+            -   item: PIR assembly
+                marking: White dome
+                quantity: 1
+                status: unmatched
+            -   item: Trimmers
+                marking: Orange wheels
+                quantity: 2
+                status: unmatched
+            -   item: Controller
+                marking: BISS0001 appears on package
+                quantity: 1
+                status: unmatched
+            -   item: Cylindrical capacitors
+                marking: Black sleeves
+                quantity: 4
+                status: unmatched
+            -   item: Diode
+                marking: Red glass body
+                quantity: 1
+                status: unmatched
+            -   item: Three-lead device
+                marking: Near HW-416
+                quantity: 1
+                status: unmatched
+            -   item: Surface mount passives
+                marking: Various codes including 103
+                status: unmatched
+            coordinate_system: Electronics face, top left in mm, X right and Y down.
+                Bore offsets from centre, Y up.
+            corner_radius_mm: 0
+            description: PIR motion sensor board with a domed lens, three-pin output
+                and adjustable sensitivity and delay controls.
+            directory: parts\electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+            earlier_study_review:
+                checked: '2026-12-23'
+                evidence:
+                - The selected blue option has a white domed lens and two orange adjustments.
+                    The blue reverse photo shows HW-416, a three-pin host header,
+                    two exposed unlabelled circular areas near it and a yellow-covered
+                    jumper.
+                - The gallery's annotated power-minus, output and power-plus diagram
+                    shows the different green PCB. It does not establish individual
+                    contacts or jumper settings on the selected blue PCB.
+                - The seller text claims a 32 by 24 mm board, 23 mm lens diameter
+                    and 4.5 to 20 V supply; none has been physically verified.
+                option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                uncertainty: The blue-board host signals, the number and centres of
+                    the posts hidden by the jumper cap, the purpose of the exposed
+                    circular areas and mounting locations are not reliably established.
+                    A clear straight-on photograph of both blue faces with the jumper
+                    cap removed, plus measured connector and hole positions, is needed.
+            electronics:
+                function: Adjustable passive infrared motion detector as advertised.
+                matching_notes: Local electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    has a symbol, 1 by 3 through-hole footprint and model. Neither
+                    the long nor the socket version is supported. Host intervals 2.65
+                    to 2.69 mm and selector intervals 2.60 to 2.70 mm from photos
+                    cannot establish nominal pitch, post length, drill, copper or
+                    orientation of pin one. No fitted library parts.
+                placement_assumption: Electronics up with orange trimmers at top and
+                    white dome on reverse.
+                unknowns: Check functions, link positions, voltage and all mating
+                    clearances on hardware.
+            geometry_evidence:
+                bores: Two open holes show the background on both faces. Near inner
+                    rims across the lens image at y 598 from x 202 to 249 and y 336
+                    from x 739 to 786 give 2.15 and 2.21 mm. Front vertical spans
+                    at x 265 from y 757 to 806 and x 738 from y 275 to 323 give 2.25
+                    and 2.20 mm. Illustrate both at 2.2 mm using the lens-side centres
+                    rounded to 0.1 mm. About 0.4 mm of edge material remains in the
+                    drawing, within the reading error. Verify both diameters and webs
+                    before drilling.
+                calibration: Provisional rectangular bare outline from the seller
+                    description. Four lens-side corners set the scale. H2 replaces
+                    the front corner hidden by the cap. Reserve H1 on both faces as
+                    a check. Front H1 at (1.63,12.05) mm is 0.11 mm from (1.53,12.09)
+                    on the lens side. Allow 0.6 mm for two centre readings of roughly
+                    5 px each at about 0.05 mm per pixel. This checks local alignment
+                    only. Upper edge observations can differ by 0.8 mm. Reading allowances
+                    are 0.99 mm rear and 1.35 mm front (9 px for partly hidden seats).
+                    Front control propagation, distortion and seller tolerance are
+                    unknown. Material and true thickness unknown. Square corners and
+                    1.6 mm illustrative.
+                contacts: Host estimates use the centres of the three insulator seats
+                    at PCB level, excluding raised tips. The cap hides two selector
+                    posts. Three distinct solder bases along the lens-side edge project
+                    to the two capped positions followed by the exposed post. The
+                    electronics face also has two separate pairs of silver contacts
+                    with white outlines, one pair near the left edge and one just
+                    inside the host. Their holes, copper sizes, purpose and continuity
+                    are unknown. Use mean measured intervals within each row. No assumed
+                    standard pitch.
+                frame: HW-416 electronics face up, trimmers along the 32 mm top edge,
+                    yellow cap upper right and host at bottom. On the lens photo start
+                    at the corner beside the cap and follow the trimmer edge to the
+                    left in the raw image. This rotates that view half a turn before
+                    the single X reflection. Two trimmers, selector and both bores
+                    agree.
+                note: Seller description claims board dimensions 32 x 24 mm; width
+                    is tentatively assigned along the edge with two trimmers based
+                    on the photographed board proportions. Verify orientation and
+                    dimensions on the selected unit.
+            hole_diameter_mm: 2.2
+            identity_evidence: Selected blue option shows a white Fresnel dome on
+                a blue PCB with two orange trimmers; gallery shows the blue reverse
+                marked HW-416.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Host header
+                    label_edge: bottom
+                    location_basis: Three insulator seats on bottom edge.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 13.9
+                    - 21.9
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.67
+                    ref: J1
+                    signals:
+                    - P1
+                    - P2
+                    - P3
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Selector
+                    label_edge: right
+                    location_basis: Three rear joints beside yellow link.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 30.8
+                    - 1.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.65
+                    ref: J2
+                    signals:
+                    - S1
+                    - S2
+                    - S3
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Side contacts
+                    label_edge: inline
+                    location_basis: Two centres inside left white outline.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 5.2
+                    - 11.1
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.61
+                    ref: J3
+                    signals:
+                    - A1
+                    - A2
+                -   angle: 90
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Inner contacts
+                    label_edge: inline
+                    location_basis: Two centres just inside the host.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 11.8
+                    - 19.3
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.6
+                    ref: J4
+                    signals:
+                    - B1
+                    - B2
+                kind: mixed
+                mask: Blue
+                model_note: Ten positions only. No copper, lead drills or fitted parts.
+                mounting_note: Both webs about 0.4 mm. Verify before drilling.
+                numbering: Read across from left. Read selector from top.
+                orientation: Electronics up. Trimmers at top and host at bottom.
+                pin_descriptions:
+                    A1: Left of side pair. Function unknown.
+                    A2: Right of side pair. Function unknown.
+                    B1: Left of inner pair. Function unknown.
+                    B2: Right of inner pair. Function unknown.
+                    P1: Left host post. Check signal.
+                    P2: Centre host post. Check signal.
+                    P3: Right host post. Check signal.
+                    S1: Top selector post by L. Check mode.
+                    S2: Middle selector post. Check link.
+                    S3: Lower exposed post. Check mode.
+                pinout_note: Local names only. Check wiring and link on the blue unit.
+                placement: Estimated from blue PCB faces. Seller size unverified.
+                row_order: Host, selector, left pair and inner pair.
+                survey:
+                -   - Host
+                    - Verify all three pins
+                -   - Selector
+                    - Check link setting
+                -   - Auxiliary
+                    - Two unknown pairs
+                -   - Model
+                    - 10 estimated positions
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005009308670108'
+                observations:
+                - Selected blue board has a domed white lens and two orange trimmer
+                    controls; the gallery includes both blue and green variants.
+                - Seller description claims 32 x 24 mm board dimensions and 23 mm
+                    lens diameter; these are not measurements of the received unit.
+                - The green variant diagram labels power, ground and output and the
+                    two adjustments; do not assume its orientation matches the selected
+                    blue PCB.
+                selected_variant: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and expanded seller description.
+                store: SAILBOT Choice Store
+            md5: 15216a42294e6eb25ba4514d2fab9439
+            md5_6_alpha: toiyvq
+            md5_6_alpha_legacy: toiy
+            md5_6_alpha_upper: TOIYVQ
+            mounting_holes:
+            -   - -14.5
+                - -0.1
+            -   - 14.5
+                - -0.2
+            name: electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Pir Hc Sr501 Blue Pcb Aliexpress
+            name_space: electronic breakout sensor motion pir hc sr501 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR HC SR501 BLUE PCB ALIEXPRESS
+            open_questions:
+            - Measure the blue PCB, lens protrusion and trimmer and mounting-hole
+                positions, and verify the three-pin order.
+            - Confirm supply range, trigger jumper and adjustment behaviour on the
+                selected board.
+            part_number_aliexpress: '1005009308670108'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 928
+                        - 505
+                    -   - 330
+                        - 803
+                    -   - 69
+                        - 433
+                    -   - 659
+                        - 152
+                    error_px: 5
+                    face: rear
+                    image: Gallery 2, blue lens face, 1000 x 1000 px
+                    option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                    plane:
+                        check_px:
+                        - 226
+                        - 600
+                        max_error_mm: 0.6
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 32
+                            - 0
+                        -   - 32
+                            - 24
+                        -   - 0
+                            - 24
+                        paired_front:
+                            check_px:
+                            - 265
+                            - 781
+                            controls_px:
+                            -   - 18
+                                - 640
+                            -   - 738
+                                - 299
+                            -   - 987
+                                - 439
+                            -   - 460
+                                - 977
+                            error_px: 9
+                            image: Gallery 3, blue HW-416 electronics, 1000 x 1000
+                                px
+                            option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                            points_px:
+                                H1:
+                                - 265
+                                - 781
+                                H2:
+                                - 738
+                                - 299
+                                J1.1:
+                                - 650
+                                - 716
+                                J1.2:
+                                - 693
+                                - 670
+                                J1.3:
+                                - 736
+                                - 625
+                                J3.1:
+                                - 304
+                                - 708
+                                J3.2:
+                                - 347
+                                - 665
+                                J4.1:
+                                - 566
+                                - 714
+                                J4.2:
+                                - 608
+                                - 670
+                            reflect: x
+                            replaced_corner: 1
+                            rows:
+                                J1:
+                                    axis: x
+                                    points:
+                                    - J1.1
+                                    - J1.2
+                                    - J1.3
+                                J3:
+                                    axis: x
+                                    points:
+                                    - J3.1
+                                    - J3.2
+                                J4:
+                                    axis: x
+                                    points:
+                                    - J4.1
+                                    - J4.2
+                        px: *id001
+                        transfer_px:
+                        - 763
+                        - 337
+                    points_px:
+                        H1:
+                        - 226
+                        - 600
+                        H2:
+                        - 763
+                        - 337
+                        J2.1:
+                        - 892
+                        - 494
+                        J2.2:
+                        - 858
+                        - 455
+                        J2.3:
+                        - 829
+                        - 416
+                    rows:
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                    source: Seller Board Dimensions 32mm*24mm and two common holes
+                        in gallery 2 and 3.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Selected option, gallery 1-6 and expanded description including
+                    enlarged blue HW-416 reverse and green labelled panels.
+                limits: Blue reverse is oblique with selector posts and some board
+                    edges obscured; no labelled pitch, usable independent plane check
+                    or complete blue host legends. Enlarged signal diagram is green,
+                    not selected blue. No reliable calibrated pixel frame was available.
+                needed: Straight-on scaled images of both blue faces with selector
+                    cap removed, showing all contacts and bare edges; confirm host
+                    order and selector post positions.
+                observations: Blue reverse shows a three-position host, two trimmers,
+                    mounting openings, BISS0001 marking and a yellow-capped selector;
+                    description states 32 x 24 mm board and 23 mm lens.
+                option: HC-SR501-BLUE, 1PCS
+            -   checked: '2026-12-26'
+                images: Blue gallery 2 and 3, repeated as seller panels 5 and 3. Partial
+                    local capture.
+                limits: The two faces constrain positions only. The green pin diagram
+                    cannot establish blue-board wiring.
+                needed: Check a sample for all legends, post pitches, four contact
+                    functions, bore webs, thickness and lens clearance.
+                observations: Both bores agree across the two faces. Three selector
+                    joints on the lens face resolve the post count. Four separate
+                    silver positions on the electronics face.
+                option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+            shortlist_rank: 12
+            sources:
+                listing: https://www.aliexpress.com/item/1005009308670108.html
+            study_geometry:
+                basis: Illustrative 0.7 mm markers raised 0.04 mm. No lens, component
+                    bodies, copper or lead drills.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-26'
+                evidence:
+                - SAILBOT Choice Store. Selected HC-SR501-BLUE and 1PCS and rechecked
+                    after reload. Zoomed option and gallery 2 and 7 show a blue board
+                    with a white faceted dome. Gallery 1 shows several pack quantities.
+                - Gallery 3 shows HW-416, BISS0001, two orange trimmers, yellow link
+                    beside L, three host posts and two other pairs of exposed contacts.
+                    No clear mapping for the three host signals.
+                - Gallery 4 to 6 and 8 show green hardware. The signal and adjustment
+                    diagram belongs to that version. The six expanded panels repeat
+                    gallery 4, 5, 3, 6, 2 and 1 in order.
+                - Specifications say Biosensor. Seller claims 4.5 to 20 V DC, below
+                    50 uA quiescent, adjustable delay, L and H trigger modes, 32 x
+                    24 mm PCB and 23 mm lens. No manual seen.
+                option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                uncertainty: Verify supply, ground, output, polarity, adjustments,
+                    link function, timing and clearances on a sample before use. No
+                    electrical checks.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: pir
+            taxonomy_6: hc_sr501
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HC-SR501 adjustable PIR motion sensor
+            url_chat: ''
+            variant: HC-SR501-BLUE, 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009308670108.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_pir_hc_sr501_blue_pcb_aliexpress
+open_questions:
+- Measure the blue PCB, lens protrusion and trimmer and mounting-hole positions, and
+    verify the three-pin order.
+- Confirm supply range, trigger jumper and adjustment behaviour on the selected board.
+part_number_aliexpress: '1005009308670108'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 928
+            - 505
+        -   - 330
+            - 803
+        -   - 69
+            - 433
+        -   - 659
+            - 152
+        error_px: 5
+        face: rear
+        image: Gallery 2, blue lens face, 1000 x 1000 px
+        option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+        plane:
+            check_px:
+            - 226
+            - 600
+            max_error_mm: 0.6
+            mm:
+            -   - 0
+                - 0
+            -   - 32
+                - 0
+            -   - 32
+                - 24
+            -   - 0
+                - 24
+            paired_front:
+                check_px:
+                - 265
+                - 781
+                controls_px:
+                -   - 18
+                    - 640
+                -   - 738
+                    - 299
+                -   - 987
+                    - 439
+                -   - 460
+                    - 977
+                error_px: 9
+                image: Gallery 3, blue HW-416 electronics, 1000 x 1000 px
+                option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+                points_px:
+                    H1:
+                    - 265
+                    - 781
+                    H2:
+                    - 738
+                    - 299
+                    J1.1:
+                    - 650
+                    - 716
+                    J1.2:
+                    - 693
+                    - 670
+                    J1.3:
+                    - 736
+                    - 625
+                    J3.1:
+                    - 304
+                    - 708
+                    J3.2:
+                    - 347
+                    - 665
+                    J4.1:
+                    - 566
+                    - 714
+                    J4.2:
+                    - 608
+                    - 670
+                reflect: x
+                replaced_corner: 1
+                rows:
+                    J1:
+                        axis: x
+                        points:
+                        - J1.1
+                        - J1.2
+                        - J1.3
+                    J3:
+                        axis: x
+                        points:
+                        - J3.1
+                        - J3.2
+                    J4:
+                        axis: x
+                        points:
+                        - J4.1
+                        - J4.2
+            px: *id002
+            transfer_px:
+            - 763
+            - 337
+        points_px:
+            H1:
+            - 226
+            - 600
+            H2:
+            - 763
+            - 337
+            J2.1:
+            - 892
+            - 494
+            J2.2:
+            - 858
+            - 455
+            J2.3:
+            - 829
+            - 416
+        rows:
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+        source: Seller Board Dimensions 32mm*24mm and two common holes in gallery
+            2 and 3.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Selected option, gallery 1-6 and expanded description including enlarged
+        blue HW-416 reverse and green labelled panels.
+    limits: Blue reverse is oblique with selector posts and some board edges obscured;
+        no labelled pitch, usable independent plane check or complete blue host legends.
+        Enlarged signal diagram is green, not selected blue. No reliable calibrated
+        pixel frame was available.
+    needed: Straight-on scaled images of both blue faces with selector cap removed,
+        showing all contacts and bare edges; confirm host order and selector post
+        positions.
+    observations: Blue reverse shows a three-position host, two trimmers, mounting
+        openings, BISS0001 marking and a yellow-capped selector; description states
+        32 x 24 mm board and 23 mm lens.
+    option: HC-SR501-BLUE, 1PCS
+-   checked: '2026-12-26'
+    images: Blue gallery 2 and 3, repeated as seller panels 5 and 3. Partial local
+        capture.
+    limits: The two faces constrain positions only. The green pin diagram cannot establish
+        blue-board wiring.
+    needed: Check a sample for all legends, post pitches, four contact functions,
+        bore webs, thickness and lens clearance.
+    observations: Both bores agree across the two faces. Three selector joints on
+        the lens face resolve the post count. Four separate silver positions on the
+        electronics face.
+    option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+shortlist_rank: 12
+sources:
+    listing: https://www.aliexpress.com/item/1005009308670108.html
+study_geometry:
+    basis: Illustrative 0.7 mm markers raised 0.04 mm. No lens, component bodies,
+        copper or lead drills.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-26'
+    evidence:
+    - SAILBOT Choice Store. Selected HC-SR501-BLUE and 1PCS and rechecked after reload.
+        Zoomed option and gallery 2 and 7 show a blue board with a white faceted dome.
+        Gallery 1 shows several pack quantities.
+    - Gallery 3 shows HW-416, BISS0001, two orange trimmers, yellow link beside L,
+        three host posts and two other pairs of exposed contacts. No clear mapping
+        for the three host signals.
+    - Gallery 4 to 6 and 8 show green hardware. The signal and adjustment diagram
+        belongs to that version. The six expanded panels repeat gallery 4, 5, 3, 6,
+        2 and 1 in order.
+    - Specifications say Biosensor. Seller claims 4.5 to 20 V DC, below 50 uA quiescent,
+        adjustable delay, L and H trigger modes, 32 x 24 mm PCB and 23 mm lens. No
+        manual seen.
+    option: 'Color: HC-SR501-BLUE; Model Number: 1PCS'
+    uncertainty: Verify supply, ground, output, polarity, adjustments, link function,
+        timing and clearances on a sample before use. No electrical checks.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: pir
+taxonomy_5_capital: Pir
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pi
+taxonomy_5_length_3: pir
+taxonomy_5_length_4: pir
+taxonomy_5_length_5: pir
+taxonomy_5_upper: PIR
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PI
+taxonomy_5_upper_length_3: PIR
+taxonomy_5_upper_length_4: PIR
+taxonomy_5_upper_length_5: PIR
+taxonomy_6: hc_sr501
+taxonomy_6_capital: Hc Sr501
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hc
+taxonomy_6_length_3: hc_
+taxonomy_6_length_4: hc_s
+taxonomy_6_length_5: hc_sr
+taxonomy_6_upper: HC_SR501
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HC
+taxonomy_6_upper_length_3: HC_
+taxonomy_6_upper_length_4: HC_S
+taxonomy_6_upper_length_5: HC_SR
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-SR501 adjustable PIR motion sensor
+url_chat: ''
+variant: HC-SR501-BLUE, 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005009308670108.html

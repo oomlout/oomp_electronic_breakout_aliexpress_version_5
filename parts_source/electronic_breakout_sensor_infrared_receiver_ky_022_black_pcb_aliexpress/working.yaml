@@ -1,0 +1,527 @@
+breakout_pcb_height: 17.9
+breakout_pcb_width: 14
+components:
+- item: Bent header
+  marking: Minus plus S
+  quantity: 1
+  status: unmatched
+- item: Short candidate
+  marking: Grid only
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin
+  status: candidate
+- item: Long candidate
+  marking: Verify length
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_3_pin
+  status: candidate
+- item: Lower holes
+  marking: S at right
+  quantity: 3
+  status: unmatched
+- item: Upper holes
+  marking: Minus at right
+  quantity: 3
+  status: unmatched
+- item: IR receiver
+  marking: Shielded 1838 family
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: LED by left edge
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: R1 331
+  quantity: 1
+  status: unmatched
+coordinate_system: Receiver faces upward toward bore edge. Header below. Millimetres
+  right and down from upper left, bores right and up from centre.
+corner_radius_mm: 0
+description: Black three-pin infrared receiver board with a forward-facing receiver
+  lens.
+electronics:
+  function: Infrared receiver with indicator. Confirm fitted type and output behaviour.
+  matching_notes: OOMP short and long three-way bent headers have 2.54 mm footprints,
+    symbols and STEP. Cannot confirm reach or drills. No local 1838 match. Unpopulated
+    rows have no confirmed attached parts.
+  placement_assumption: Lens toward two openings. Header below. LED and R1 at left.
+  unknowns: Receiver type, height, spare connections, indicator circuit and supply
+    limits.
+geometry_evidence:
+  check: Both bores and six empty positions match within 0.16 mm across straight views.
+    Additional gallery 3 rear at 960 square with corners [181,274] [599,124] [774,663]
+    [360,815] projects reflected H1 [574,197] and H2 [248,314] to [1.47,1.89] and
+    [12.40,1.88]. Header [629,650] [554,680] [480,707] gives X 4.27 to 9.33 at Y 15.93
+    to 16.00. Agreement within 0.21 mm. Four px reading allowance.
+  clearance: Front shield body about 200 by 100 px and lens extends about 70 px toward
+    upper edge. Approximate 6 mm pin projection. Keep light path clear above spare
+    row. Verify receiver and lead heights.
+  contacts: Rear spans 5.12, 5.15 and 5.15 mm. Use half spans and first pad of each
+    row. Compare to 5.08 mm on bent candidates. RX1 to RX3 at Y 7.38 are fitted shielded
+    receiver joints, not external contacts.
+  holes: Inner widths 62 to 63 px give 2.11 to 2.14 mm. Estimated side webs 0.33 and
+    0.36 mm are close to reading uncertainty. Top webs about 0.74 mm. Check both edges
+    and fastener heads before mounting.
+  scale: Description 11 bare PCB arrows exclude pins. Front 412 by 527 px and reverse
+    413 by 526 px after rotation. Width predicts 17.91 and 17.83 mm length. Four pixels
+    allowed at edges and joints. Reading estimate 0.28 mm excludes lens distortion
+    and seller error. Assume 1.6 mm laminate and square corners. Material and tolerances
+    unknown. Use rear coordinates throughout. Mirror X once.
+hole_diameter_mm: 2.12
+identity_evidence: Seller identifies KY-022 receiver and shows the black three-pin
+  module.
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Bent header
+    label_edge: bottom
+    location_basis: Description 11 rear solder bases. Check bend.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 4.41
+    - 15.99
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.56
+    ref: J1
+    signals:
+    - MIN
+    - POS
+    - S
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Lower holes
+    label_edge: inline
+    location_basis: Open rings below receiver. Square at right.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 4.41
+    - 10.96
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.575
+    ref: J2
+    signals:
+    - B1
+    - B2
+    - B3
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Upper holes
+    label_edge: top
+    location_basis: Open rings by lens. Square at right.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 4.41
+    - 3.85
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.575
+    ref: J3
+    signals:
+    - T1
+    - T2
+    - T3
+  kind: mixed
+  mask: Black
+  model_note: Nine location markers and approximate bodies. No copper or contact drills.
+  mounting_note: Two estimated bores. Verify thin outer webs.
+  numbering: Left to right on header then lower and upper spare rows.
+  orientation: Header down, LED left, lens toward upper edge.
+  pin_descriptions:
+    B1: Lower left. Net unknown.
+    B2: Lower centre. Net unknown.
+    B3: Lower right by S. Verify net.
+    MIN: Minus mark. Check return.
+    POS: Plus mark. Verify supply.
+    S: Signal mark. Verify output.
+    T1: Upper left. Net unknown.
+    T2: Upper centre. Net unknown.
+    T3: Upper right by minus. Verify.
+  pin_names:
+    MIN: '-'
+    POS: +
+  pinout_note: Check supply and spare connections. Keep lens clear above upper row.
+  placement: Rear joints and six open rings reflected to front.
+  row_order: MIN POS S then B1 to B3 and T1 to T3.
+  survey:
+  - - Header
+    - Minus left and S right.
+  - - Open
+    - Two spare triplets.
+  - - Lens
+    - Toward upper edge.
+  - - Check
+    - Shield and supply.
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005006238555332'
+  observations:
+  - Black rectangular PCB has a three-pin header, two mounting holes and a metal-shielded
+    infrared receiver.
+  - Seller title lists both TL1838 and VS1838B names without identifying the installed
+    receiver precisely.
+  selected_variant: 1PCS
+  source: Exact AliExpress listing in visible in-app browser.
+  store: DIY-Victor Store
+mounting_holes:
+- - -5.61
+  - 7.15
+- - 5.58
+  - 7.15
+open_questions:
+- Verify receiver type, lens direction, PCB dimensions, hole spacing and header signals.
+part_number_aliexpress: '1005006238555332'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 194
+    - 729
+    - 721
+    - 1141
+    error_px: 4
+    face: front
+    image: Description 11 front at 1000 by 7330
+    option: 1PCS
+    points_px:
+      H1:
+      - 246
+      - 1096
+      H1a:
+      - 215
+      - 1096
+      H1b:
+      - 277
+      - 1096
+      H2:
+      - 246
+      - 769
+      H2a:
+      - 215
+      - 769
+      H2b:
+      - 277
+      - 769
+      J2.1:
+      - 514
+      - 1009
+      J2.2:
+      - 514
+      - 934
+      J2.3:
+      - 514
+      - 858
+      J3.1:
+      - 306
+      - 1008
+      J3.2:
+      - 306
+      - 933
+      J3.3:
+      - 306
+      - 858
+      LED:
+      - 380
+      - 1097
+      R1:
+      - 546
+      - 1097
+    rotate_cw: 90
+    rows:
+      J2:
+        axis: x
+        points:
+        - J2.1
+        - J2.2
+        - J2.3
+      J3:
+        axis: x
+        points:
+        - J3.1
+        - J3.2
+        - J3.3
+    size_mm:
+    - 14
+    - 17.9
+    source: Seller arrows between laminate edges. Rotate clockwise. Omit header overhang.
+      Measure visible auxiliary rows and holes only.
+    straight_on: true
+  - bounds_px:
+    - 193
+    - 1247
+    - 719
+    - 1660
+    error_px: 4
+    face: rear
+    image: Description 11 reverse at 1000 by 7330
+    option: 1PCS
+    points_px:
+      H1:
+      - 246
+      - 1288
+      H1a:
+      - 215
+      - 1288
+      H1b:
+      - 278
+      - 1288
+      H2:
+      - 246
+      - 1618
+      H2a:
+      - 215
+      - 1618
+      H2b:
+      - 278
+      - 1618
+      J1.1:
+      - 663
+      - 1377
+      J1.2:
+      - 663
+      - 1453
+      J1.3:
+      - 663
+      - 1528
+      J2.1:
+      - 515
+      - 1377
+      J2.2:
+      - 515
+      - 1453
+      J2.3:
+      - 515
+      - 1529
+      J3.1:
+      - 306
+      - 1377
+      J3.2:
+      - 306
+      - 1453
+      J3.3:
+      - 306
+      - 1529
+      RX1:
+      - 410
+      - 1377
+      RX2:
+      - 410
+      - 1453
+      RX3:
+      - 410
+      - 1529
+    rotate_cw: 90
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+      J2:
+        axis: x
+        points:
+        - J2.1
+        - J2.2
+        - J2.3
+      J3:
+        axis: x
+        points:
+        - J3.1
+        - J3.2
+        - J3.3
+    size_mm:
+    - 14
+    - 17.9
+    source: Same bore edge to top. Rotate clockwise and reflect X once. Check square
+      pads and three receiver joints.
+    straight_on: true
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected option and reverse gallery photograph.
+  limits: No independently documented PCB dimension or row pitch scales both bores
+    and three host joints, and physical signal order remains incomplete.
+  needed: Measured bare PCB, two bores and three header centres, physical pin order
+    and receiver marking.
+  observations: Reverse shows two PCB mounting bores and three fitted header solder
+    joints; the receiver leads are additional component joints, not the host header.
+    Seller lists TL1838 and VS1838B names without uniquely identifying the fitted
+    receiver.
+  option: 1PCS
+shortlist_rank: 92
+sources:
+  listing: https://www.aliexpress.com/item/1005006238555332.html
+study_geometry:
+  basis: Shield and axial lens envelope from Description 11. Assume height and lead
+    standoff. Lens face simplified as flat. Approximate straight tails omit bends.
+    Markers show location only.
+  boxes:
+  - - Housing
+    - charcoal
+    - 6.97
+    - 15.99
+    - 0
+    - 7.62
+    - 2.54
+    - 2.5
+  - - Pin1
+    - silver
+    - 4.41
+    - 20.58
+    - 1
+    - 0.6
+    - 6.64
+    - 0.6
+  - - Pin2
+    - silver
+    - 6.97
+    - 20.58
+    - 1
+    - 0.6
+    - 6.64
+    - 0.6
+  - - Pin3
+    - silver
+    - 9.53
+    - 20.58
+    - 1
+    - 0.6
+    - 6.64
+    - 0.6
+  - - Shield
+    - silver
+    - 6.98
+    - 7.38
+    - 1
+    - 6.8
+    - 3.4
+    - 6.4
+  - - Lead1
+    - silver
+    - 4.41
+    - 7.38
+    - 0
+    - 0.5
+    - 0.5
+    - 1
+  - - Lead2
+    - silver
+    - 6.98
+    - 7.38
+    - 0
+    - 0.5
+    - 0.5
+    - 1
+  - - Lead3
+    - silver
+    - 9.56
+    - 7.38
+    - 0
+    - 0.5
+    - 0.5
+    - 1
+  - - LED
+    - ivory
+    - 1.5
+    - 6.32
+    - 0
+    - 1.5
+    - 3.2
+    - 1.1
+  - - R1
+    - graphite
+    - 1.5
+    - 11.96
+    - 0
+    - 1.5
+    - 3.2
+    - 0.7
+  contact_relief_mm: 0.05
+  shafts:
+  - - Lens
+    - charcoal
+    - 6.98
+    - 5.68
+    - 4.2
+    - 2.35
+    - 2.15
+study_review:
+  checked: '2026-12-27'
+  evidence: DIY-Victor Store 1005006238555332. Selected and read back Color 1PCS.
+    Gallery 8 is the selected view, repeated in 4. Gallery 1 video poster repeats
+    still 2. Gallery 3 and 7 rear show two bores, three header joints, two empty triplets
+    and three fitted receiver joints. Gallery 5 shows R1 marked 331 and the LED. Gallery
+    6 shows the lens facing the edge with the two bores. Gallery 9 is a pack. With
+    header down, minus left, plus middle, S right in 4 and 5. Both spare rows have
+    square pads to right, minus near upper right and S near lower right. Do not infer
+    continuity between rows. Expanded Description panels 1 to 10 are unrelated advertisements.
+    Panel 11 has full dimension arrows, both faces and six more views. Seller says
+    1838, 37.9 kHz, 18 m, 1.8 g. Title names TL1838 and VS1838B. Angle field contains
+    voltage, voltage field contains a power expression. Specifications list Voltage
+    Regulator and -40-80 without credible units. No manual seen.
+  option: 1PCS
+  uncertainty: Check delivered package, receiver markings, supply, polarity, lens
+    height, both hole webs and all contact positions. Verify spare nets.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Read can and device markings and measure shield and lens height on delivered
+    carrier.
+  option: 1PCS
+  primary: https://www.aliexpress.com/item/1005006238555332.html
+  question: Does a matching shield and board establish which 1838 variant is fitted?
+  sources:
+  - finding: Refers to an 1838-type receiver for 38 kHz without a unique fitted part.
+    match: Metal housing, right-angle row, two openings and indicator. Silk, LED side
+      and auxiliary detail differ.
+    status: candidate
+    url: https://epartners.co.nz/collections/esp32/products/sp3001
+    use: Family only. No transfer of footprint or limits.
+  - finding: 38 kHz receiver description does not establish the part on the selected
+      PCB.
+    match: Similar housing and S position. Joy-IT branding and plated openings differ.
+    status: candidate
+    url: https://sensorkit.joy-it.net/en/sensors/ky-022
+    use: No dimensional or electrical transfer.
+  - finding: Receiver clearance varies across KY-022 assemblies.
+    match: Similar shield but raised on longer wires with different board markings.
+    status: conflict
+    url: https://arduinomodules.info/ky-022-infrared-receiver-module/
+    use: Reject height transfer.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: infrared
+taxonomy_5: receiver
+taxonomy_6: ky_022
+taxonomy_7: black_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-022 infrared receiver module
+variant: KY-022 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005006238555332.html

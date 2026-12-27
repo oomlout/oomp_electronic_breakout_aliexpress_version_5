@@ -1,0 +1,1127 @@
+bip_39_2_word_array:
+- cat
+- must
+bip_39_2_word_no_space: catmust
+bip_39_2_word_space: cat must
+bip_39_2_word_underscore: cat_must
+bip_39_3_word_array:
+- cat
+- must
+- south
+bip_39_3_word_no_space: catmustsouth
+bip_39_3_word_space: cat must south
+bip_39_3_word_underscore: cat_must_south
+bip_39_4_word_array:
+- cat
+- must
+- south
+- reveal
+bip_39_4_word_no_space: catmustsouthreveal
+bip_39_4_word_space: cat must south reveal
+bip_39_4_word_underscore: cat_must_south_reveal
+bip_39_full_array:
+- cat
+- must
+- south
+- reveal
+- issue
+- crop
+- couch
+- sunset
+- scissors
+- rigid
+- mutual
+- guess
+bip_39_full_no_space: catmustsouthrevealissuecropcouchsunsetscissorsrigidmutualguess
+bip_39_full_space: cat must south reveal issue crop couch sunset scissors rigid mutual
+    guess
+bip_39_full_underscore: cat_must_south_reveal_issue_crop_couch_sunset_scissors_rigid_mutual_guess
+breakout_pcb_height: 21
+breakout_pcb_width: 28
+components:
+-   item: Screw blocks
+    marking: Green, two poles per block
+    quantity: 2
+    status: unmatched
+-   item: Control header
+    marking: Black, six pins
+    quantity: 1
+    status: unmatched
+-   item: Driver IC
+    marking: L9110S
+    quantity: 2
+    status: unmatched
+-   item: LED
+    marking: D1
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: 103 resistors, capacitors
+    status: unmatched
+coordinate_system: Component face, terminals left, control header right. Origin upper
+    left, mm, X right, Y down. Bore offsets from centre, Y up.
+corner_radius_mm: 0
+description: Blue dual H-bridge motor driver board with four screw terminals and a
+    control header.
+directory: parts/electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+electronics:
+    function: L9110S dual motor driver module per seller.
+    matching_notes: OOMP screw_terminal_1x02_p5_mm and 2.54 mm six-pin single header
+        each have model, footprint and symbol. Pitch estimates, drilled holes and
+        body shape cannot confirm either. Retain both fitted families as surveyed
+        joints.
+    placement_assumption: Component face, terminals left, control header right.
+    unknowns: Measure both PCB extents, bore web, joint centres, body overhang, entry
+        direction and actual terminal assignments before fitting or wiring.
+geometry_evidence:
+    alternative: Rescaling to 29.2 x 23 mm shifts the header X by about 1.15 mm and
+        lower bores Y by about 1.8 mm. Horizontal bore checks worsen on the larger
+        scale. Nominal minimum bore edge web 0.6 mm is below the uncertainty. No fit
+        claim.
+    estimate: Four corners in each rear view, checked independently against near bore
+        rims. Residuals 0.39 mm and 0.24 mm against 0.45 mm reading allowance. Projected
+        estimates can vary by 1.4 mm, excluding part tolerances. Header intervals
+        average 2.44 and 2.40 mm. Terminal pair spans 4.69 to 5.04 mm. Round representative
+        centres across views, keeping pairs separate. Assume square corners.
+    initial: Seller description gives 28 x 21 mm PCB with 3 mm mounting holes; verify
+        actual specimen and centres.
+    limits: Measure both PCB extents, bore web, joint centres, body overhang, entry
+        direction and actual terminal assignments before fitting or wiring. Material,
+        stack and tolerances unknown.
+hole_diameter_mm: 3
+id: electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+identity_evidence: Seller identifies L9110S dual driver and pictures blue board with
+    two driver ICs.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Screw blocks
+        location_basis: Exposed solder joints in rear images 3 and 5. Terminal identity
+            and lead diameters unknown.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 3.25
+        - 2.9
+        pads:
+        - 1
+        - 2
+        pitch_mm: 4.85
+        ref: J1
+        signals:
+        - J1_1
+        - J1_2
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Screw blocks
+        location_basis: Exposed solder joints in rear images 3 and 5. Terminal identity
+            and lead diameters unknown.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 3.3
+        - 13.3
+        pads:
+        - 1
+        - 2
+        pitch_mm: 4.8
+        ref: J2
+        signals:
+        - J2_1
+        - J2_2
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Control header
+        location_basis: Six rear joints and front silk. Tail centres estimated.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 26.75
+        - 4.45
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.42
+        ref: J3
+        signals:
+        - J3_1
+        - J3_2
+        - J3_3
+        - J3_4
+        - J3_5
+        - J3_6
+    kind: mixed
+    mask: Blue
+    model_note: 10 drawing-only tail centres. No copper, lead drills or component
+        bodies. Heights unknown.
+    mounting_note: Four 3 mm bores. Small edge margins require measurement.
+    numbering: Horizontal rows left to right, vertical rows top to bottom.
+    orientation: Component face, terminals left, control header right.
+    pin_descriptions:
+        J1_1: Upper motor pair, top. Polarity unknown.
+        J1_2: Upper motor pair, bottom. Polarity unknown.
+        J2_1: Lower motor pair, top. Polarity unknown.
+        J2_2: Lower motor pair, bottom. Polarity unknown.
+        J3_1: A input B marking. Verify logic.
+        J3_2: A input A marking. Verify logic.
+        J3_3: Supply marking. Verify voltage.
+        J3_4: Ground marking. Check continuity.
+        J3_5: B input B marking. Verify logic.
+        J3_6: B input A marking. Verify logic.
+    pin_names:
+        J1_1: T1
+        J1_2: T2
+        J2_1: T3
+        J2_2: T4
+        J3_1: A1B
+        J3_2: A1A
+        J3_3: VCC
+        J3_4: GND
+        J3_5: B1B
+        J3_6: B1A
+    pinout_note: J1 and J2 motor pairs, J3 silk order. Verify polarity and orientation.
+    placement: Four corners in each rear view, checked independently against near
+        bore rims. Residuals 0.39 mm and 0.24 mm against 0.45 mm reading allowance.
+        Projected estimates can vary by 1.4 mm, excluding part tolerances. Header
+        intervals average 2.44 and 2.40 mm. Terminal pair spans 4.69 to 5.04 mm. Round
+        representative centres across views, keeping pairs separate. Assume square
+        corners.
+    row_order: J1 and J2 motor pairs, J3 silk order. Verify polarity and orientation.
+    survey:
+    -   - Terminals
+        - Two pairs, polarity unknown
+    -   - Control
+        - Six joints, A1B to B1A
+    -   - Scale
+        - 28 x 21 PCB, check 29.2 x 23 claim
+    -   - Model
+        - 10 markers, bodies omitted
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Seller signal list begins VCC GND, while photographed silkscreen appears to
+        put A-IA A-IB before VCC GND; confirm physical order directly.
+    item: '1005011874313792'
+    observations:
+    - Blue PCB has two dual-position screw terminal blocks along one edge and a header
+        along the opposite edge.
+    - Seller images show four mounting holes.
+    - "Seller describes 2.5\u201312 V, 0.8 A maximum and two motor outputs; electrical\
+        \ ratings are unverified."
+    - Seller lists six header signals VCC GND AIA AIB BIA BIB and two two-contact
+        output groups; this list does not establish physical order.
+    selected_variant: Single pictured module
+    source: Exact AliExpress listing in visible in-app browser.
+    store: Keshy Store
+md5: 23d24340dc376a67cc3eccc1173e48b3
+md5_10: 23d24340dc
+md5_10_upper: 23D24340DC
+md5_5: 23d24
+md5_5_upper: 23D24
+md5_6: 23d243
+md5_6_alpha: 1eberb
+md5_6_alpha_legacy: 1eber
+md5_6_alpha_upper: 1EBERB
+md5_6_upper: 23D243
+mounting_holes:
+-   - -4.8
+    - 8.3
+-   - 8.3
+    - 8.4
+-   - -4.8
+    - -8.4
+-   - 8.3
+    - -8.4
+name: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel Blue Pcb
+    Aliexpress
+name_space: electronic breakout output motor dc driver l9110s dual channel blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER L9110S DUAL CHANNEL BLUE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: cat must south reveal
+            bip_39_4_word_underscore: cat_must_south_reveal
+            breakout_pcb_height: 21
+            breakout_pcb_width: 28
+            components:
+            -   item: Screw blocks
+                marking: Green, two poles per block
+                quantity: 2
+                status: unmatched
+            -   item: Control header
+                marking: Black, six pins
+                quantity: 1
+                status: unmatched
+            -   item: Driver IC
+                marking: L9110S
+                quantity: 2
+                status: unmatched
+            -   item: LED
+                marking: D1
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: 103 resistors, capacitors
+                status: unmatched
+            coordinate_system: Component face, terminals left, control header right.
+                Origin upper left, mm, X right, Y down. Bore offsets from centre,
+                Y up.
+            corner_radius_mm: 0
+            description: Blue dual H-bridge motor driver board with four screw terminals
+                and a control header.
+            directory: parts\electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+            electronics:
+                function: L9110S dual motor driver module per seller.
+                matching_notes: OOMP screw_terminal_1x02_p5_mm and 2.54 mm six-pin
+                    single header each have model, footprint and symbol. Pitch estimates,
+                    drilled holes and body shape cannot confirm either. Retain both
+                    fitted families as surveyed joints.
+                placement_assumption: Component face, terminals left, control header
+                    right.
+                unknowns: Measure both PCB extents, bore web, joint centres, body
+                    overhang, entry direction and actual terminal assignments before
+                    fitting or wiring.
+            geometry_evidence:
+                alternative: Rescaling to 29.2 x 23 mm shifts the header X by about
+                    1.15 mm and lower bores Y by about 1.8 mm. Horizontal bore checks
+                    worsen on the larger scale. Nominal minimum bore edge web 0.6
+                    mm is below the uncertainty. No fit claim.
+                estimate: Four corners in each rear view, checked independently against
+                    near bore rims. Residuals 0.39 mm and 0.24 mm against 0.45 mm
+                    reading allowance. Projected estimates can vary by 1.4 mm, excluding
+                    part tolerances. Header intervals average 2.44 and 2.40 mm. Terminal
+                    pair spans 4.69 to 5.04 mm. Round representative centres across
+                    views, keeping pairs separate. Assume square corners.
+                initial: Seller description gives 28 x 21 mm PCB with 3 mm mounting
+                    holes; verify actual specimen and centres.
+                limits: Measure both PCB extents, bore web, joint centres, body overhang,
+                    entry direction and actual terminal assignments before fitting
+                    or wiring. Material, stack and tolerances unknown.
+            hole_diameter_mm: 3
+            identity_evidence: Seller identifies L9110S dual driver and pictures blue
+                board with two driver ICs.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Screw blocks
+                    location_basis: Exposed solder joints in rear images 3 and 5.
+                        Terminal identity and lead diameters unknown.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 3.25
+                    - 2.9
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 4.85
+                    ref: J1
+                    signals:
+                    - J1_1
+                    - J1_2
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Screw blocks
+                    location_basis: Exposed solder joints in rear images 3 and 5.
+                        Terminal identity and lead diameters unknown.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 3.3
+                    - 13.3
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 4.8
+                    ref: J2
+                    signals:
+                    - J2_1
+                    - J2_2
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Control header
+                    location_basis: Six rear joints and front silk. Tail centres estimated.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 26.75
+                    - 4.45
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.42
+                    ref: J3
+                    signals:
+                    - J3_1
+                    - J3_2
+                    - J3_3
+                    - J3_4
+                    - J3_5
+                    - J3_6
+                kind: mixed
+                mask: Blue
+                model_note: 10 drawing-only tail centres. No copper, lead drills or
+                    component bodies. Heights unknown.
+                mounting_note: Four 3 mm bores. Small edge margins require measurement.
+                numbering: Horizontal rows left to right, vertical rows top to bottom.
+                orientation: Component face, terminals left, control header right.
+                pin_descriptions:
+                    J1_1: Upper motor pair, top. Polarity unknown.
+                    J1_2: Upper motor pair, bottom. Polarity unknown.
+                    J2_1: Lower motor pair, top. Polarity unknown.
+                    J2_2: Lower motor pair, bottom. Polarity unknown.
+                    J3_1: A input B marking. Verify logic.
+                    J3_2: A input A marking. Verify logic.
+                    J3_3: Supply marking. Verify voltage.
+                    J3_4: Ground marking. Check continuity.
+                    J3_5: B input B marking. Verify logic.
+                    J3_6: B input A marking. Verify logic.
+                pin_names:
+                    J1_1: T1
+                    J1_2: T2
+                    J2_1: T3
+                    J2_2: T4
+                    J3_1: A1B
+                    J3_2: A1A
+                    J3_3: VCC
+                    J3_4: GND
+                    J3_5: B1B
+                    J3_6: B1A
+                pinout_note: J1 and J2 motor pairs, J3 silk order. Verify polarity
+                    and orientation.
+                placement: Four corners in each rear view, checked independently against
+                    near bore rims. Residuals 0.39 mm and 0.24 mm against 0.45 mm
+                    reading allowance. Projected estimates can vary by 1.4 mm, excluding
+                    part tolerances. Header intervals average 2.44 and 2.40 mm. Terminal
+                    pair spans 4.69 to 5.04 mm. Round representative centres across
+                    views, keeping pairs separate. Assume square corners.
+                row_order: J1 and J2 motor pairs, J3 silk order. Verify polarity and
+                    orientation.
+                survey:
+                -   - Terminals
+                    - Two pairs, polarity unknown
+                -   - Control
+                    - Six joints, A1B to B1A
+                -   - Scale
+                    - 28 x 21 PCB, check 29.2 x 23 claim
+                -   - Model
+                    - 10 markers, bodies omitted
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Seller signal list begins VCC GND, while photographed silkscreen
+                    appears to put A-IA A-IB before VCC GND; confirm physical order
+                    directly.
+                item: '1005011874313792'
+                observations:
+                - Blue PCB has two dual-position screw terminal blocks along one edge
+                    and a header along the opposite edge.
+                - Seller images show four mounting holes.
+                - "Seller describes 2.5\u201312 V, 0.8 A maximum and two motor outputs;\
+                    \ electrical ratings are unverified."
+                - Seller lists six header signals VCC GND AIA AIB BIA BIB and two
+                    two-contact output groups; this list does not establish physical
+                    order.
+                selected_variant: Single pictured module
+                source: Exact AliExpress listing in visible in-app browser.
+                store: Keshy Store
+            md5: 23d24340dc376a67cc3eccc1173e48b3
+            md5_6_alpha: 1eberb
+            md5_6_alpha_legacy: 1eber
+            md5_6_alpha_upper: 1EBERB
+            mounting_holes:
+            -   - -4.8
+                - 8.3
+            -   - 8.3
+                - 8.4
+            -   - -4.8
+                - -8.4
+            -   - 8.3
+                - -8.4
+            name: electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Motor Dc Driver L9110S Dual Channel
+                Blue Pcb Aliexpress
+            name_space: electronic breakout output motor dc driver l9110s dual channel
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER L9110S DUAL CHANNEL
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Verify board and hole dimensions, chip markings, signal labels and screw-terminal
+                opening directions.
+            - Measure both PCB extents, bore web, joint centres, body overhang, entry
+                direction and actual terminal assignments before fitting or wiring.
+            part_number_aliexpress: '1005011874313792'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 225
+                        - 164
+                    -   - 476
+                        - 246
+                    -   - 397
+                        - 439
+                    -   - 140
+                        - 350
+                    error_px: 2
+                    face: rear
+                    image: Gallery 5 rear, 514 x 497 viewport
+                    option: Single pictured module
+                    plane:
+                        check_span_mm: 3
+                        check_span_px:
+                        -   - 252
+                            - 192
+                        -   - 282
+                            - 202
+                        max_error_mm: 0.45
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 28
+                            - 0
+                        -   - 28
+                            - 21
+                        -   - 0
+                            - 21
+                        px: *id001
+                    points_px:
+                        H1:
+                        - 385
+                        - 236
+                        H2:
+                        - 267
+                        - 197
+                        H3:
+                        - 320
+                        - 389
+                        H4:
+                        - 201
+                        - 348
+                        J1.1:
+                        - 438
+                        - 258
+                        J1.2:
+                        - 418
+                        - 303
+                        J2.1:
+                        - 396
+                        - 353
+                        J2.2:
+                        - 378
+                        - 398
+                        J3.1:
+                        - 220
+                        - 204
+                        J3.2:
+                        - 209
+                        - 226
+                        J3.3:
+                        - 199
+                        - 247
+                        J3.4:
+                        - 189
+                        - 268
+                        J3.5:
+                        - 180
+                        - 290
+                        J3.6:
+                        - 170
+                        - 312
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                            - J3.5
+                            - J3.6
+                    source: Seller PCB size 2.8 x 2.1 cm. Independent 3 mm bore at
+                        near surface, allow 2 px per endpoint at about 0.11 mm/px.
+                -   bounds_px: &id002
+                    -   - 485
+                        - 341
+                    -   - 215
+                        - 435
+                    -   - 130
+                        - 231
+                    -   - 395
+                        - 144
+                    error_px: 2
+                    face: rear
+                    image: Gallery 3 rear, 514 x 497 viewport
+                    option: Single pictured module
+                    plane:
+                        check_span_mm: 3
+                        check_span_px:
+                        -   - 211
+                            - 225
+                        -   - 242
+                            - 215
+                        max_error_mm: 0.45
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 28
+                            - 0
+                        -   - 28
+                            - 21
+                        -   - 0
+                            - 21
+                        px: *id002
+                    points_px:
+                        H1:
+                        - 295
+                        - 380
+                        H2:
+                        - 421
+                        - 338
+                        H3:
+                        - 227
+                        - 220
+                        H4:
+                        - 351
+                        - 179
+                        J1.1:
+                        - 233
+                        - 391
+                        J1.2:
+                        - 214
+                        - 345
+                        J2.1:
+                        - 192
+                        - 291
+                        J2.2:
+                        - 171
+                        - 246
+                        J3.1:
+                        - 453
+                        - 300
+                        J3.2:
+                        - 443
+                        - 278
+                        J3.3:
+                        - 432
+                        - 255
+                        J3.4:
+                        - 422
+                        - 232
+                        J3.5:
+                        - 412
+                        - 210
+                        J3.6:
+                        - 400
+                        - 188
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                            - J3.5
+                            - J3.6
+                    source: Seller PCB size 2.8 x 2.1 cm. Independent 3 mm bore at
+                        near surface, allow 2 px per endpoint at about 0.11 mm/px.
+            shortlist_rank: 88
+            sources:
+                listing: https://www.aliexpress.com/item/1005011874313792.html
+            study_geometry:
+                basis: Marker diameter and 0.04 mm relief are illustrative. Assume
+                    1.6 mm thickness. 10 drawing-only tail centres. No copper, lead
+                    drills or component bodies. Heights unknown.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Exact Keshy Store single module. Gallery 1-6, specifications and
+                    expanded description. Two L9110S markings, two green screw blocks
+                    and black six-pin header. Front 2 and 4 read A-1B A-1A VCC GND
+                    B-1B B-1A from top. Use silk order, not seller list. Motor A appears
+                    above B, check before use.
+                - Gallery 4 arrows span the fitted assembly and indicate 29.2 x 23
+                    mm. Prose explicitly specifies PCB 2.8 x 2.1 cm and bores 3 mm.
+                    Front 2 visible aspect about 324/238 is closer to 28/21. Use smaller
+                    PCB as provisional only.
+                - Rear 5 header left, with two through joints on each block. Rotate
+                    gallery 3 by 180 degrees via corner order, matching short bent
+                    trace near lower side. Mirror each once to front. Two tiny vias
+                    between the terminal pins are excluded.
+                option: Single pictured module
+                uncertainty: Measure both PCB extents, bore web, joint centres, body
+                    overhang, entry direction and actual terminal assignments before
+                    fitting or wiring.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: motor
+            taxonomy_5: dc
+            taxonomy_6: driver
+            taxonomy_7: l9110s
+            taxonomy_8: dual_channel
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: L9110S dual motor driver module
+            url_chat: ''
+            variant: L9110S dual motor driver
+            webpage_aliexpress: https://www.aliexpress.com/item/1005011874313792.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_motor_dc_driver_l9110s_dual_channel_blue_pcb_aliexpress
+open_questions:
+- Verify board and hole dimensions, chip markings, signal labels and screw-terminal
+    opening directions.
+- Measure both PCB extents, bore web, joint centres, body overhang, entry direction
+    and actual terminal assignments before fitting or wiring.
+part_number_aliexpress: '1005011874313792'
+photo_metrology:
+    views:
+    -   bounds_px: &id003
+        -   - 225
+            - 164
+        -   - 476
+            - 246
+        -   - 397
+            - 439
+        -   - 140
+            - 350
+        error_px: 2
+        face: rear
+        image: Gallery 5 rear, 514 x 497 viewport
+        option: Single pictured module
+        plane:
+            check_span_mm: 3
+            check_span_px:
+            -   - 252
+                - 192
+            -   - 282
+                - 202
+            max_error_mm: 0.45
+            mm:
+            -   - 0
+                - 0
+            -   - 28
+                - 0
+            -   - 28
+                - 21
+            -   - 0
+                - 21
+            px: *id003
+        points_px:
+            H1:
+            - 385
+            - 236
+            H2:
+            - 267
+            - 197
+            H3:
+            - 320
+            - 389
+            H4:
+            - 201
+            - 348
+            J1.1:
+            - 438
+            - 258
+            J1.2:
+            - 418
+            - 303
+            J2.1:
+            - 396
+            - 353
+            J2.2:
+            - 378
+            - 398
+            J3.1:
+            - 220
+            - 204
+            J3.2:
+            - 209
+            - 226
+            J3.3:
+            - 199
+            - 247
+            J3.4:
+            - 189
+            - 268
+            J3.5:
+            - 180
+            - 290
+            J3.6:
+            - 170
+            - 312
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+                - J3.5
+                - J3.6
+        source: Seller PCB size 2.8 x 2.1 cm. Independent 3 mm bore at near surface,
+            allow 2 px per endpoint at about 0.11 mm/px.
+    -   bounds_px: &id004
+        -   - 485
+            - 341
+        -   - 215
+            - 435
+        -   - 130
+            - 231
+        -   - 395
+            - 144
+        error_px: 2
+        face: rear
+        image: Gallery 3 rear, 514 x 497 viewport
+        option: Single pictured module
+        plane:
+            check_span_mm: 3
+            check_span_px:
+            -   - 211
+                - 225
+            -   - 242
+                - 215
+            max_error_mm: 0.45
+            mm:
+            -   - 0
+                - 0
+            -   - 28
+                - 0
+            -   - 28
+                - 21
+            -   - 0
+                - 21
+            px: *id004
+        points_px:
+            H1:
+            - 295
+            - 380
+            H2:
+            - 421
+            - 338
+            H3:
+            - 227
+            - 220
+            H4:
+            - 351
+            - 179
+            J1.1:
+            - 233
+            - 391
+            J1.2:
+            - 214
+            - 345
+            J2.1:
+            - 192
+            - 291
+            J2.2:
+            - 171
+            - 246
+            J3.1:
+            - 453
+            - 300
+            J3.2:
+            - 443
+            - 278
+            J3.3:
+            - 432
+            - 255
+            J3.4:
+            - 422
+            - 232
+            J3.5:
+            - 412
+            - 210
+            J3.6:
+            - 400
+            - 188
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+                - J3.5
+                - J3.6
+        source: Seller PCB size 2.8 x 2.1 cm. Independent 3 mm bore at near surface,
+            allow 2 px per endpoint at about 0.11 mm/px.
+shortlist_rank: 88
+sources:
+    listing: https://www.aliexpress.com/item/1005011874313792.html
+study_geometry:
+    basis: Marker diameter and 0.04 mm relief are illustrative. Assume 1.6 mm thickness.
+        10 drawing-only tail centres. No copper, lead drills or component bodies.
+        Heights unknown.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Exact Keshy Store single module. Gallery 1-6, specifications and expanded description.
+        Two L9110S markings, two green screw blocks and black six-pin header. Front
+        2 and 4 read A-1B A-1A VCC GND B-1B B-1A from top. Use silk order, not seller
+        list. Motor A appears above B, check before use.
+    - Gallery 4 arrows span the fitted assembly and indicate 29.2 x 23 mm. Prose explicitly
+        specifies PCB 2.8 x 2.1 cm and bores 3 mm. Front 2 visible aspect about 324/238
+        is closer to 28/21. Use smaller PCB as provisional only.
+    - Rear 5 header left, with two through joints on each block. Rotate gallery 3
+        by 180 degrees via corner order, matching short bent trace near lower side.
+        Mirror each once to front. Two tiny vias between the terminal pins are excluded.
+    option: Single pictured module
+    uncertainty: Measure both PCB extents, bore web, joint centres, body overhang,
+        entry direction and actual terminal assignments before fitting or wiring.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: motor
+taxonomy_4_capital: Motor
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moto
+taxonomy_4_length_5: motor
+taxonomy_4_upper: MOTOR
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTO
+taxonomy_4_upper_length_5: MOTOR
+taxonomy_5: dc
+taxonomy_5_capital: Dc
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: dc
+taxonomy_5_length_3: dc
+taxonomy_5_length_4: dc
+taxonomy_5_length_5: dc
+taxonomy_5_upper: DC
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DC
+taxonomy_5_upper_length_3: DC
+taxonomy_5_upper_length_4: DC
+taxonomy_5_upper_length_5: DC
+taxonomy_6: driver
+taxonomy_6_capital: Driver
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dr
+taxonomy_6_length_3: dri
+taxonomy_6_length_4: driv
+taxonomy_6_length_5: drive
+taxonomy_6_upper: DRIVER
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DR
+taxonomy_6_upper_length_3: DRI
+taxonomy_6_upper_length_4: DRIV
+taxonomy_6_upper_length_5: DRIVE
+taxonomy_7: l9110s
+taxonomy_7_capital: L9110S
+taxonomy_7_first_letter: l
+taxonomy_7_first_letter_upper: L
+taxonomy_7_length_1: l
+taxonomy_7_length_2: l9
+taxonomy_7_length_3: l91
+taxonomy_7_length_4: l911
+taxonomy_7_length_5: l9110
+taxonomy_7_upper: L9110S
+taxonomy_7_upper_length_1: L
+taxonomy_7_upper_length_2: L9
+taxonomy_7_upper_length_3: L91
+taxonomy_7_upper_length_4: L911
+taxonomy_7_upper_length_5: L9110
+taxonomy_8: dual_channel
+taxonomy_8_capital: Dual Channel
+taxonomy_8_first_letter: d
+taxonomy_8_first_letter_upper: D
+taxonomy_8_length_1: d
+taxonomy_8_length_2: du
+taxonomy_8_length_3: dua
+taxonomy_8_length_4: dual
+taxonomy_8_length_5: dual_
+taxonomy_8_upper: DUAL_CHANNEL
+taxonomy_8_upper_length_1: D
+taxonomy_8_upper_length_2: DU
+taxonomy_8_upper_length_3: DUA
+taxonomy_8_upper_length_4: DUAL
+taxonomy_8_upper_length_5: DUAL_
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: L9110S dual motor driver module
+url_chat: ''
+variant: L9110S dual motor driver
+webpage_aliexpress: https://www.aliexpress.com/item/1005011874313792.html

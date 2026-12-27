@@ -1,0 +1,1392 @@
+bip_39_2_word_array:
+- ivory
+- interest
+bip_39_2_word_no_space: ivoryinterest
+bip_39_2_word_space: ivory interest
+bip_39_2_word_underscore: ivory_interest
+bip_39_3_word_array:
+- ivory
+- interest
+- retire
+bip_39_3_word_no_space: ivoryinterestretire
+bip_39_3_word_space: ivory interest retire
+bip_39_3_word_underscore: ivory_interest_retire
+bip_39_4_word_array:
+- ivory
+- interest
+- retire
+- general
+bip_39_4_word_no_space: ivoryinterestretiregeneral
+bip_39_4_word_space: ivory interest retire general
+bip_39_4_word_underscore: ivory_interest_retire_general
+bip_39_full_array:
+- ivory
+- interest
+- retire
+- general
+- mixture
+- middle
+- purse
+- grape
+- gap
+- speed
+- spring
+- merry
+bip_39_full_no_space: ivoryinterestretiregeneralmixturemiddlepursegrapegapspeedspringmerry
+bip_39_full_space: ivory interest retire general mixture middle purse grape gap speed
+    spring merry
+bip_39_full_underscore: ivory_interest_retire_general_mixture_middle_purse_grape_gap_speed_spring_merry
+breakout_outline:
+    cutouts:
+    -   center:
+        - 10.77
+        - 32.3
+        diameter: 4.25
+    outer:
+    -   - 0
+        - 0
+    -   - 25
+        - 0
+    -   - 25
+        - 35
+    -   - 0
+        - 35
+breakout_pcb_height: 35
+breakout_pcb_width: 25
+components:
+-   item: Header holes
+    marking: VCC RX TX GND
+    quantity: 4
+    status: unmatched
+-   item: Loose strip
+    marking: Check length
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: Solder lands
+    marking: Exposed rear patches
+    quantity: 4
+    status: unmatched
+-   item: Receiver
+    marking: NEO-6M family
+    quantity: 1
+    status: unmatched
+-   item: Antenna socket
+    marking: Coaxial snap type
+    quantity: 1
+    status: unmatched
+-   item: External patch
+    marking: Wired ceramic
+    quantity: 1
+    status: unmatched
+-   item: Backup cell
+    marking: Near VCC
+    quantity: 1
+    status: unmatched
+-   item: Memory candidate
+    marking: Eight leads
+    quantity: 1
+    status: unmatched
+-   item: Other devices
+    marking: LED and passives
+    status: unmatched
+coordinate_system: Header up on front. Millimetres right and down from upper left.
+    Bores right and up from centre.
+corner_radius_mm: 0
+description: Blue GY-NEO6MV2 GPS carrier with separate ceramic antenna and miniature
+    coaxial connection.
+directory: parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+electronics:
+    function: GPS receiver with serial row and external antenna.
+    matching_notes: OOMP straight four-position 2.54 mm strip has symbol, footprint
+        and model. Check fit. No local NEO-6M match.
+    placement_assumption: Shield on front. Antenna socket at lower right.
+    unknowns: Net assignments of rear patches, receiver suffix, antenna type and logic
+        voltage.
+geometry_evidence:
+    check: Gallery 3 VCC to GND at [221,249] [250,230] [279,211] [309,191] span 7.59
+        mm. Rear span 7.50 versus 7.62 on candidate strip. Front bore centres [154,309]
+        [391,151] [420,655] [660,485]. All nine common features within 0.17 mm. Use
+        rear centres.
+    clearance: Front shield near [412,400], antenna connector [607,513], cell [196,370]
+        and eight-lead device [304,508]. Approximate envelopes. Verify height and
+        allow cable and external patch clearance.
+    contacts: Four unpopulated contacts. Represent four rear rectangles as unidentified
+        patches, no continuity assumed. Upper left rear patch in front coordinates
+        from pixels [539,368] [611,318] [644,359] [565,411], roughly 3.8 by 6.9 mm.
+        Other patches similar.
+    front_reference:
+        corners_mm:
+        -   - 0
+            - 0
+        -   - 25
+            - 0
+        -   - 25
+            - 35
+        -   - 0
+            - 35
+        corners_px:
+        -   - 110
+            - 305
+        -   - 398
+            - 112
+        -   - 705
+            - 492
+        -   - 414
+            - 699
+        error_px: 3
+        image: Gallery 3 front 800 square. Hold out fifth opening.
+        via_mm:
+        - 10.68
+        - 32.24
+        via_px:
+        - 515
+        - 578
+    holes: Rear inner widths imply 3.41 to 3.52 mm for four corners, fifth opening
+        4.25 mm. Front widths x126 to 181 at y309, 365 to 417 at 151, 392 to 449 at
+        655 and 633 to 688 at 485 suggest 3.67 to 3.85 mm including uncertain rims.
+        Fifth x483 to 547 at 578 gives 4.35 mm. Model rear estimates. Neither seller
+        3 mm claim nor old item 2 mm used. Minimum web about 0.35 mm. Check before
+        mounting.
+    scale: Selected carrier dimensions in description. Gallery 3 and 4 match on corner
+        layout, fifth hole and square VCC pad. Reflect rear X once. Allow 0.5 mm cross-face
+        residual for two 3 px readings at about 0.075 mm per pixel. Recheck with --via-reflection
+        x. Assume 1.6 mm thickness and square corners. Unknown material and tolerances.
+hole_diameter_mm: 3.5
+id: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+identity_evidence: Blue GY-NEO6MV2, VCC RX TX GND, separate wired patch, four corner
+    holes and a fifth opening opposite the row. Rejected black five-pin alternative
+    1005013110344503.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header holes
+        label_edge: top
+        location_basis: Open plated row. Check loose strip.
+        location_only: true
+        marker_mm: 1.15
+        pad1_mm:
+        - 8.76
+        - 1.28
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.5
+        ref: J1
+        signals:
+        - VCC
+        - RX
+        - TX
+        - GND
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 6.36
+        - 6.16
+        pads:
+        - 1
+        pitch_mm: 2
+        ref: J2
+        signals:
+        - A1
+        size_mm:
+        - 3.7
+        - 6.7
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 18.66
+        - 6.1
+        pads:
+        - 1
+        pitch_mm: 2
+        ref: J3
+        signals:
+        - A2
+        size_mm:
+        - 3.7
+        - 6.7
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 6.29
+        - 28.79
+        pads:
+        - 1
+        pitch_mm: 2
+        ref: J4
+        signals:
+        - B1
+        size_mm:
+        - 3.7
+        - 6.7
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 18.52
+        - 28.65
+        pads:
+        - 1
+        pitch_mm: 2
+        ref: J5
+        signals:
+        - B2
+        size_mm:
+        - 3.7
+        - 6.7
+    kind: mixed
+    land_location_note: Markers only. Verify copper and drill sizes.
+    mask: Blue
+    model_note: Approximate bodies. Loose strip and patch omitted.
+    mounting_note: Verify four thin webs. Fifth opening purpose unknown.
+    numbering: Header left to right then rear patches across each row.
+    orientation: Shield up. Header at top. Rear patches projected through board.
+    pin_descriptions:
+        A1: Upper left rear patch.
+        A2: Upper right rear patch.
+        B1: Lower left rear patch.
+        B2: Lower right rear patch.
+        GND: Supply and signal return.
+        RX: Receiver serial input.
+        TX: Receiver serial output.
+        VCC: Supply input. Verify level.
+    pinout_note: Rear marks have unknown nets. Check supply and mounting holes.
+    placement: Rear reflected once. Square pad at left on front.
+    row_order: VCC RX TX GND and four rear positions.
+    survey:
+    -   - Row
+        - VCC at left.
+    -   - Rear
+        - Four unknown patches.
+    -   - Bores
+        - Check thin edge webs.
+    -   - Antenna
+        - Snap socket at right.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-27'
+    conflicts:
+    - Description names GY-GPS6MV2. Use selected marking GY-NEO6MV2. Earlier item
+        claimed 2 mm mounting holes. Do not transfer.
+    item: '1005013551770988'
+    observations:
+    - Gallery 1 and 7 selected kit, 2 rear, 3 close front, 4 underside, 5 and 6 angled
+        fronts. Seller says 25 by 35 mm and 3 mm mounting aperture.
+    selected_variant: GY-NEO6MV2
+    source: Visible AliExpress item and selected option.
+    store: GUXINWAY Store
+md5: 76eeb6dfb068e518aba32e5f5a234cc5
+md5_10: 76eeb6dfb0
+md5_10_upper: 76EEB6DFB0
+md5_5: 76eeb
+md5_5_upper: 76EEB
+md5_6: 76eeb6
+md5_6_alpha: 4n25yn
+md5_6_alpha_legacy: 4n25y
+md5_6_alpha_upper: 4N25YN
+md5_6_upper: 76EEB6
+mounting_holes:
+-   - -10.13
+    - 15.33
+-   - 10.3
+    - 15.37
+-   - -10.23
+    - -15.4
+-   - 10.28
+    - -15.25
+name: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2 Blue Pcb
+    Aliexpress
+name_space: electronic breakout wireless gps receiver neo 6m gy neo6mv2 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS GPS RECEIVER NEO 6M GY NEO6MV2 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: ivory interest retire general
+            bip_39_4_word_underscore: ivory_interest_retire_general
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 10.77
+                    - 32.3
+                    diameter: 4.25
+                outer:
+                -   - 0
+                    - 0
+                -   - 25
+                    - 0
+                -   - 25
+                    - 35
+                -   - 0
+                    - 35
+            breakout_pcb_height: 35
+            breakout_pcb_width: 25
+            components:
+            -   item: Header holes
+                marking: VCC RX TX GND
+                quantity: 4
+                status: unmatched
+            -   item: Loose strip
+                marking: Check length
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: Solder lands
+                marking: Exposed rear patches
+                quantity: 4
+                status: unmatched
+            -   item: Receiver
+                marking: NEO-6M family
+                quantity: 1
+                status: unmatched
+            -   item: Antenna socket
+                marking: Coaxial snap type
+                quantity: 1
+                status: unmatched
+            -   item: External patch
+                marking: Wired ceramic
+                quantity: 1
+                status: unmatched
+            -   item: Backup cell
+                marking: Near VCC
+                quantity: 1
+                status: unmatched
+            -   item: Memory candidate
+                marking: Eight leads
+                quantity: 1
+                status: unmatched
+            -   item: Other devices
+                marking: LED and passives
+                status: unmatched
+            coordinate_system: Header up on front. Millimetres right and down from
+                upper left. Bores right and up from centre.
+            corner_radius_mm: 0
+            description: Blue GY-NEO6MV2 GPS carrier with separate ceramic antenna
+                and miniature coaxial connection.
+            directory: parts\electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+            electronics:
+                function: GPS receiver with serial row and external antenna.
+                matching_notes: OOMP straight four-position 2.54 mm strip has symbol,
+                    footprint and model. Check fit. No local NEO-6M match.
+                placement_assumption: Shield on front. Antenna socket at lower right.
+                unknowns: Net assignments of rear patches, receiver suffix, antenna
+                    type and logic voltage.
+            geometry_evidence:
+                check: Gallery 3 VCC to GND at [221,249] [250,230] [279,211] [309,191]
+                    span 7.59 mm. Rear span 7.50 versus 7.62 on candidate strip. Front
+                    bore centres [154,309] [391,151] [420,655] [660,485]. All nine
+                    common features within 0.17 mm. Use rear centres.
+                clearance: Front shield near [412,400], antenna connector [607,513],
+                    cell [196,370] and eight-lead device [304,508]. Approximate envelopes.
+                    Verify height and allow cable and external patch clearance.
+                contacts: Four unpopulated contacts. Represent four rear rectangles
+                    as unidentified patches, no continuity assumed. Upper left rear
+                    patch in front coordinates from pixels [539,368] [611,318] [644,359]
+                    [565,411], roughly 3.8 by 6.9 mm. Other patches similar.
+                front_reference:
+                    corners_mm:
+                    -   - 0
+                        - 0
+                    -   - 25
+                        - 0
+                    -   - 25
+                        - 35
+                    -   - 0
+                        - 35
+                    corners_px:
+                    -   - 110
+                        - 305
+                    -   - 398
+                        - 112
+                    -   - 705
+                        - 492
+                    -   - 414
+                        - 699
+                    error_px: 3
+                    image: Gallery 3 front 800 square. Hold out fifth opening.
+                    via_mm:
+                    - 10.68
+                    - 32.24
+                    via_px:
+                    - 515
+                    - 578
+                holes: Rear inner widths imply 3.41 to 3.52 mm for four corners, fifth
+                    opening 4.25 mm. Front widths x126 to 181 at y309, 365 to 417
+                    at 151, 392 to 449 at 655 and 633 to 688 at 485 suggest 3.67 to
+                    3.85 mm including uncertain rims. Fifth x483 to 547 at 578 gives
+                    4.35 mm. Model rear estimates. Neither seller 3 mm claim nor old
+                    item 2 mm used. Minimum web about 0.35 mm. Check before mounting.
+                scale: Selected carrier dimensions in description. Gallery 3 and 4
+                    match on corner layout, fifth hole and square VCC pad. Reflect
+                    rear X once. Allow 0.5 mm cross-face residual for two 3 px readings
+                    at about 0.075 mm per pixel. Recheck with --via-reflection x.
+                    Assume 1.6 mm thickness and square corners. Unknown material and
+                    tolerances.
+            hole_diameter_mm: 3.5
+            identity_evidence: Blue GY-NEO6MV2, VCC RX TX GND, separate wired patch,
+                four corner holes and a fifth opening opposite the row. Rejected black
+                five-pin alternative 1005013110344503.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header holes
+                    label_edge: top
+                    location_basis: Open plated row. Check loose strip.
+                    location_only: true
+                    marker_mm: 1.15
+                    pad1_mm:
+                    - 8.76
+                    - 1.28
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.5
+                    ref: J1
+                    signals:
+                    - VCC
+                    - RX
+                    - TX
+                    - GND
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 6.36
+                    - 6.16
+                    pads:
+                    - 1
+                    pitch_mm: 2
+                    ref: J2
+                    signals:
+                    - A1
+                    size_mm:
+                    - 3.7
+                    - 6.7
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 18.66
+                    - 6.1
+                    pads:
+                    - 1
+                    pitch_mm: 2
+                    ref: J3
+                    signals:
+                    - A2
+                    size_mm:
+                    - 3.7
+                    - 6.7
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 6.29
+                    - 28.79
+                    pads:
+                    - 1
+                    pitch_mm: 2
+                    ref: J4
+                    signals:
+                    - B1
+                    size_mm:
+                    - 3.7
+                    - 6.7
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 18.52
+                    - 28.65
+                    pads:
+                    - 1
+                    pitch_mm: 2
+                    ref: J5
+                    signals:
+                    - B2
+                    size_mm:
+                    - 3.7
+                    - 6.7
+                kind: mixed
+                land_location_note: Markers only. Verify copper and drill sizes.
+                mask: Blue
+                model_note: Approximate bodies. Loose strip and patch omitted.
+                mounting_note: Verify four thin webs. Fifth opening purpose unknown.
+                numbering: Header left to right then rear patches across each row.
+                orientation: Shield up. Header at top. Rear patches projected through
+                    board.
+                pin_descriptions:
+                    A1: Upper left rear patch.
+                    A2: Upper right rear patch.
+                    B1: Lower left rear patch.
+                    B2: Lower right rear patch.
+                    GND: Supply and signal return.
+                    RX: Receiver serial input.
+                    TX: Receiver serial output.
+                    VCC: Supply input. Verify level.
+                pinout_note: Rear marks have unknown nets. Check supply and mounting
+                    holes.
+                placement: Rear reflected once. Square pad at left on front.
+                row_order: VCC RX TX GND and four rear positions.
+                survey:
+                -   - Row
+                    - VCC at left.
+                -   - Rear
+                    - Four unknown patches.
+                -   - Bores
+                    - Check thin edge webs.
+                -   - Antenna
+                    - Snap socket at right.
+            listing_review:
+                checked: '2026-12-27'
+                conflicts:
+                - Description names GY-GPS6MV2. Use selected marking GY-NEO6MV2. Earlier
+                    item claimed 2 mm mounting holes. Do not transfer.
+                item: '1005013551770988'
+                observations:
+                - Gallery 1 and 7 selected kit, 2 rear, 3 close front, 4 underside,
+                    5 and 6 angled fronts. Seller says 25 by 35 mm and 3 mm mounting
+                    aperture.
+                selected_variant: GY-NEO6MV2
+                source: Visible AliExpress item and selected option.
+                store: GUXINWAY Store
+            md5: 76eeb6dfb068e518aba32e5f5a234cc5
+            md5_6_alpha: 4n25yn
+            md5_6_alpha_legacy: 4n25y
+            md5_6_alpha_upper: 4N25YN
+            mounting_holes:
+            -   - -10.13
+                - 15.33
+            -   - 10.3
+                - 15.37
+            -   - -10.23
+                - -15.4
+            -   - 10.28
+                - -15.25
+            name: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Gps Receiver Neo 6M Gy Neo6Mv2
+                Blue Pcb Aliexpress
+            name_space: electronic breakout wireless gps receiver neo 6m gy neo6mv2
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS GPS RECEIVER NEO 6M GY NEO6MV2
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Confirm the additional circular feature and its diameter, location and
+                whether it is a through hole; confirm all four corner hole centres
+                and board dimensions against a measured specimen.
+            - Verify antenna connector family and clearance, and receiver marking
+                before CAD modelling.
+            part_number_aliexpress: '1005013551770988'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    -   - 124
+                        - 388
+                    -   - 507
+                        - 131
+                    -   - 712
+                        - 382
+                    -   - 327
+                        - 652
+                    error_px: 3
+                    face: rear
+                    image: Gallery 4 rear at 800 square
+                    option: GY-NEO6MV2
+                    plane:
+                        check_mm:
+                        - 14.32
+                        - 32.24
+                        check_px:
+                        - 269
+                        - 516
+                        max_error_mm: 0.5
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 25
+                            - 0
+                        -   - 25
+                            - 35
+                        -   - 0
+                            - 35
+                        px:
+                        -   - 507
+                            - 131
+                        -   - 712
+                            - 382
+                        -   - 327
+                            - 652
+                        -   - 124
+                            - 388
+                    points_px:
+                        Ca:
+                        - 239
+                        - 516
+                        Cb:
+                        - 298
+                        - 516
+                        Cut:
+                        - 269
+                        - 516
+                        H1:
+                        - 669
+                        - 374
+                        H1a:
+                        - 646
+                        - 374
+                        H1b:
+                        - 693
+                        - 374
+                        H2:
+                        - 502
+                        - 168
+                        H2a:
+                        - 478
+                        - 168
+                        H2b:
+                        - 525
+                        - 168
+                        H3:
+                        - 332
+                        - 611
+                        H3a:
+                        - 309
+                        - 611
+                        H3b:
+                        - 357
+                        - 611
+                        H4:
+                        - 167
+                        - 394
+                        H4a:
+                        - 143
+                        - 394
+                        H4b:
+                        - 190
+                        - 394
+                        J1.1:
+                        - 626
+                        - 302
+                        J1.2:
+                        - 605
+                        - 277
+                        J1.3:
+                        - 584
+                        - 252
+                        J1.4:
+                        - 564
+                        - 227
+                        J2.1:
+                        - 593
+                        - 363
+                        J3.1:
+                        - 493
+                        - 238
+                        J4.1:
+                        - 345
+                        - 536
+                        J5.1:
+                        - 247
+                        - 407
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                    source: Seller carrier dimensions and gallery 3 fifth opening
+                        check. Mirror X.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured AliExpress item opened in visible in-app
+                    browser.
+                limits: Earlier noted fifth circular feature, PCB dimensions and physical
+                    contacts cannot be rechecked from the configured source.
+                needed: Restore access to the exact item or obtain an approved measured
+                    specimen and clear both-face evidence.
+                observations: The item page reports the requested page cannot be found;
+                    selected-option photographs are unavailable for this retry.
+                option: 1 PCS NEO-6M
+            -   checked: '2026-12-26'
+                images: No gallery or option on the configured item in the signed-in
+                    in-app browser.
+                limits: Unable to check the fifth circular feature, four corner holes
+                    or header positions.
+                needed: Restore item 1005010581779247 or supply scaled views of both
+                    faces of that exact option.
+                observations: AliExpress reported the requested page could not be
+                    found. Only recommendations followed the error.
+                option: 1 PCS NEO-6M (requested, unavailable)
+            -   checked: '2026-12-27'
+                images: No product gallery or selectable variant on the exact item
+                    in the visible in-app browser.
+                limits: Item 1005010581779247 still reports page not found. No 1 PCS
+                    NEO-6M gallery to confirm the fifth feature or resolve 2 versus
+                    3 mm bores.
+                needed: Restore the exact item or supply scaled photos of both faces
+                    of this receiver with all openings and header positions.
+                observations: AliExpress item 1005010581779247 returned its page not
+                    found message again during the catalogue retry.
+                option: 1 PCS NEO-6M (requested, unavailable)
+            registration_history:
+            -   changed: '2026-12-27'
+                comparison: Blue GY-NEO6MV2, VCC RX TX GND, separate wired patch,
+                    four corner holes and a fifth opening opposite the row. Rejected
+                    black five-pin alternative 1005013110344503.
+                description: Blue GY-NEO6MV2 GPS carrier with separate ceramic antenna
+                    and miniature coaxial connection.
+                id: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+                identity_evidence: Seller identifies NEO-6M; close-up photo shows
+                    blue PCB marked GY-NEO6MV2, a shielded GPS module and a small
+                    antenna socket.
+                listing_review:
+                    checked: '2026-12-22'
+                    conflicts:
+                    - Seller description claims four mounting holes, but the selected
+                        board photo shows a fifth, larger circular feature; its function
+                        and whether it passes through the PCB are unclear.
+                    - Description calls the antenna integrated while selected product
+                        photographs show a separate wired antenna.
+                    item: '1005010581779247'
+                    observations:
+                    - Separate ceramic patch antenna and coaxial lead are shown with
+                        the board; small snap connector is near a board corner.
+                    - Photograph shows four signal pads on one edge and four corner
+                        mounting holes.
+                    - Expanded seller description states module dimensions 25 x 35
+                        mm, four 2.0 mm mounting holes, UART interface, AT24C32 EEPROM,
+                        and loose unsoldered header.
+                    - Straight-on seller photo labels the four contacts VCC, RX, TX,
+                        GND in order, and shows an additional large circular feature
+                        near the opposite edge.
+                    selected_variant: 1 PCS NEO-6M
+                    source: Exact AliExpress listing in visible in-app browser and
+                        selected option photographs.
+                    store: Shop1105002259 Store
+                part_number_aliexpress: '1005010581779247'
+                reason: Original item still returned page not found. Re-registered
+                    against a live selected kit.
+                sources:
+                    listing: https://www.aliexpress.com/item/1005010581779247.html
+                title: NEO-6M GPS receiver carrier with ceramic antenna
+                variant: 1 PCS NEO-6M option
+                webpage_aliexpress: https://www.aliexpress.com/item/1005010581779247.html
+            shortlist_rank: 59
+            sources:
+                listing: https://www.aliexpress.com/item/1005013551770988.html
+            study_geometry:
+                basis: Projected bases and approximate bodies. Heights assumed. Illustrative
+                    marker relief.
+                boxes:
+                -   - Receiver
+                    - silver
+                    - 12.75
+                    - 17.87
+                    - 0
+                    - 16
+                    - 12.2
+                    - 3
+                -   - Socket
+                    - ivory
+                    - 18.62
+                    - 32.25
+                    - 0
+                    - 2.8
+                    - 2.8
+                    - 1
+                -   - Memory
+                    - charcoal
+                    - 2.1
+                    - 19.8
+                    - 0
+                    - 3
+                    - 4.5
+                    - 1.4
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Cell
+                    - silver
+                    - 2.2
+                    - 7.4
+                    - 0
+                    - 2
+                    - 1.8
+                -   - Snap
+                    - yellow
+                    - 18.62
+                    - 32.25
+                    - 1
+                    - 0.9
+                    - 0.7
+            study_review:
+                checked: '2026-12-27'
+                evidence:
+                - GUXINWAY Store 1005013551770988. Selected GY-NEO6MV2. Gallery 1
+                    repeated in 7 shows a separate ceramic patch, lead, loose straight
+                    strip and four open contacts.
+                - Gallery 2 and 4 show the rear with four exposed rectangles. Gallery
+                    3 has GY-NEO6MV2, apparent NEO-6M-0-001, VCC RX TX GND left to
+                    right. Gallery 5 and 6 show the assembly from other angles.
+                - Description panels 1 to 6 repeat gallery. Panel 7 store message.
+                    Seller calls it GY-GPS6MV2 and gives 25 by 35 mm, 3 mm mounting
+                    aperture, separate 25 mm square antenna, EEPROM, battery, LED,
+                    9600 baud and 3 to 5 V. Generic Logic ICs fields. No manual seen.
+                option: GY-NEO6MV2
+                uncertainty: Confirm shield, connector type, power and serial levels,
+                    opening diameters, thin edges, fifth opening purpose and rear
+                    patch construction.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Restore the original listing or obtain both faces of the
+                    original option with a scale. Measure all five openings separately.
+                option: 1 PCS NEO-6M
+                primary: '1005010581779247'
+                primary_status: page_not_found
+                question: Is the larger fifth circle an opening on comparable GY-NEO6MV2
+                    boards?
+                sources:
+                -   finding: A larger circular opening appears on both faces opposite
+                        the four-pin row, left of the antenna socket with the row
+                        at top in front view. The comparison listing states 25 x 35
+                        mm and a 3 mm mounting diameter, conflicting with the original
+                        2 mm.
+                    front: https://static.plusivo.ph/525-large_default/gy-neo6mv2-gps-module.jpg
+                    match: The configured page again reported that it could not be
+                        found. The earlier notes match Plusivo's blue GY-NEO6MV2,
+                        four corner holes, separate antenna and four positions labelled
+                        VCC RX TX GND across the top. The comparison photo shows NEO-6M-0-001.
+                    rear: https://static.plusivo.ph/524-large_default/gy-neo6mv2-gps-module.jpg
+                    status: candidate
+                    url: https://www.plusivo.ph/gps/136-gy-neo6mv2-gps-module.html
+                    use: Evidence for a fifth through-opening on the comparison board
+                        only. Do not assign a fifth mounting position or copy its
+                        bore sizes.
+                -   finding: Repeats 25 x 35 mm and 3 mm mounting hole. No distinct
+                        diameter or purpose for the fifth feature established.
+                    match: Named GY-NEO6MV2. Same module and antenna size claims as
+                        Plusivo.
+                    status: conflict
+                    url: https://www.openimpulse.com/blog/products-page/product-category/gy-neo6mv2-gps-module/
+                    use: Repeated specification cannot resolve the original discrepancy
+                        or establish the exact revision.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: gps_receiver
+            taxonomy_5: neo_6m
+            taxonomy_6: gy_neo6mv2
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: NEO-6M GPS receiver carrier with ceramic antenna
+            url_chat: ''
+            variant: GY-NEO6MV2
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013551770988.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+open_questions:
+- Confirm the additional circular feature and its diameter, location and whether it
+    is a through hole; confirm all four corner hole centres and board dimensions against
+    a measured specimen.
+- Verify antenna connector family and clearance, and receiver marking before CAD modelling.
+part_number_aliexpress: '1005013551770988'
+photo_metrology:
+    views:
+    -   bounds_px:
+        -   - 124
+            - 388
+        -   - 507
+            - 131
+        -   - 712
+            - 382
+        -   - 327
+            - 652
+        error_px: 3
+        face: rear
+        image: Gallery 4 rear at 800 square
+        option: GY-NEO6MV2
+        plane:
+            check_mm:
+            - 14.32
+            - 32.24
+            check_px:
+            - 269
+            - 516
+            max_error_mm: 0.5
+            mm:
+            -   - 0
+                - 0
+            -   - 25
+                - 0
+            -   - 25
+                - 35
+            -   - 0
+                - 35
+            px:
+            -   - 507
+                - 131
+            -   - 712
+                - 382
+            -   - 327
+                - 652
+            -   - 124
+                - 388
+        points_px:
+            Ca:
+            - 239
+            - 516
+            Cb:
+            - 298
+            - 516
+            Cut:
+            - 269
+            - 516
+            H1:
+            - 669
+            - 374
+            H1a:
+            - 646
+            - 374
+            H1b:
+            - 693
+            - 374
+            H2:
+            - 502
+            - 168
+            H2a:
+            - 478
+            - 168
+            H2b:
+            - 525
+            - 168
+            H3:
+            - 332
+            - 611
+            H3a:
+            - 309
+            - 611
+            H3b:
+            - 357
+            - 611
+            H4:
+            - 167
+            - 394
+            H4a:
+            - 143
+            - 394
+            H4b:
+            - 190
+            - 394
+            J1.1:
+            - 626
+            - 302
+            J1.2:
+            - 605
+            - 277
+            J1.3:
+            - 584
+            - 252
+            J1.4:
+            - 564
+            - 227
+            J2.1:
+            - 593
+            - 363
+            J3.1:
+            - 493
+            - 238
+            J4.1:
+            - 345
+            - 536
+            J5.1:
+            - 247
+            - 407
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+        source: Seller carrier dimensions and gallery 3 fifth opening check. Mirror
+            X.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured AliExpress item opened in visible in-app browser.
+    limits: Earlier noted fifth circular feature, PCB dimensions and physical contacts
+        cannot be rechecked from the configured source.
+    needed: Restore access to the exact item or obtain an approved measured specimen
+        and clear both-face evidence.
+    observations: The item page reports the requested page cannot be found; selected-option
+        photographs are unavailable for this retry.
+    option: 1 PCS NEO-6M
+-   checked: '2026-12-26'
+    images: No gallery or option on the configured item in the signed-in in-app browser.
+    limits: Unable to check the fifth circular feature, four corner holes or header
+        positions.
+    needed: Restore item 1005010581779247 or supply scaled views of both faces of
+        that exact option.
+    observations: AliExpress reported the requested page could not be found. Only
+        recommendations followed the error.
+    option: 1 PCS NEO-6M (requested, unavailable)
+-   checked: '2026-12-27'
+    images: No product gallery or selectable variant on the exact item in the visible
+        in-app browser.
+    limits: Item 1005010581779247 still reports page not found. No 1 PCS NEO-6M gallery
+        to confirm the fifth feature or resolve 2 versus 3 mm bores.
+    needed: Restore the exact item or supply scaled photos of both faces of this receiver
+        with all openings and header positions.
+    observations: AliExpress item 1005010581779247 returned its page not found message
+        again during the catalogue retry.
+    option: 1 PCS NEO-6M (requested, unavailable)
+registration_history:
+-   changed: '2026-12-27'
+    comparison: Blue GY-NEO6MV2, VCC RX TX GND, separate wired patch, four corner
+        holes and a fifth opening opposite the row. Rejected black five-pin alternative
+        1005013110344503.
+    description: Blue GY-NEO6MV2 GPS carrier with separate ceramic antenna and miniature
+        coaxial connection.
+    id: electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress
+    identity_evidence: Seller identifies NEO-6M; close-up photo shows blue PCB marked
+        GY-NEO6MV2, a shielded GPS module and a small antenna socket.
+    listing_review:
+        checked: '2026-12-22'
+        conflicts:
+        - Seller description claims four mounting holes, but the selected board photo
+            shows a fifth, larger circular feature; its function and whether it passes
+            through the PCB are unclear.
+        - Description calls the antenna integrated while selected product photographs
+            show a separate wired antenna.
+        item: '1005010581779247'
+        observations:
+        - Separate ceramic patch antenna and coaxial lead are shown with the board;
+            small snap connector is near a board corner.
+        - Photograph shows four signal pads on one edge and four corner mounting holes.
+        - Expanded seller description states module dimensions 25 x 35 mm, four 2.0
+            mm mounting holes, UART interface, AT24C32 EEPROM, and loose unsoldered
+            header.
+        - Straight-on seller photo labels the four contacts VCC, RX, TX, GND in order,
+            and shows an additional large circular feature near the opposite edge.
+        selected_variant: 1 PCS NEO-6M
+        source: Exact AliExpress listing in visible in-app browser and selected option
+            photographs.
+        store: Shop1105002259 Store
+    part_number_aliexpress: '1005010581779247'
+    reason: Original item still returned page not found. Re-registered against a live
+        selected kit.
+    sources:
+        listing: https://www.aliexpress.com/item/1005010581779247.html
+    title: NEO-6M GPS receiver carrier with ceramic antenna
+    variant: 1 PCS NEO-6M option
+    webpage_aliexpress: https://www.aliexpress.com/item/1005010581779247.html
+shortlist_rank: 59
+sources:
+    listing: https://www.aliexpress.com/item/1005013551770988.html
+study_geometry:
+    basis: Projected bases and approximate bodies. Heights assumed. Illustrative marker
+        relief.
+    boxes:
+    -   - Receiver
+        - silver
+        - 12.75
+        - 17.87
+        - 0
+        - 16
+        - 12.2
+        - 3
+    -   - Socket
+        - ivory
+        - 18.62
+        - 32.25
+        - 0
+        - 2.8
+        - 2.8
+        - 1
+    -   - Memory
+        - charcoal
+        - 2.1
+        - 19.8
+        - 0
+        - 3
+        - 4.5
+        - 1.4
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Cell
+        - silver
+        - 2.2
+        - 7.4
+        - 0
+        - 2
+        - 1.8
+    -   - Snap
+        - yellow
+        - 18.62
+        - 32.25
+        - 1
+        - 0.9
+        - 0.7
+study_review:
+    checked: '2026-12-27'
+    evidence:
+    - GUXINWAY Store 1005013551770988. Selected GY-NEO6MV2. Gallery 1 repeated in
+        7 shows a separate ceramic patch, lead, loose straight strip and four open
+        contacts.
+    - Gallery 2 and 4 show the rear with four exposed rectangles. Gallery 3 has GY-NEO6MV2,
+        apparent NEO-6M-0-001, VCC RX TX GND left to right. Gallery 5 and 6 show the
+        assembly from other angles.
+    - Description panels 1 to 6 repeat gallery. Panel 7 store message. Seller calls
+        it GY-GPS6MV2 and gives 25 by 35 mm, 3 mm mounting aperture, separate 25 mm
+        square antenna, EEPROM, battery, LED, 9600 baud and 3 to 5 V. Generic Logic
+        ICs fields. No manual seen.
+    option: GY-NEO6MV2
+    uncertainty: Confirm shield, connector type, power and serial levels, opening
+        diameters, thin edges, fifth opening purpose and rear patch construction.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Restore the original listing or obtain both faces of the original
+        option with a scale. Measure all five openings separately.
+    option: 1 PCS NEO-6M
+    primary: '1005010581779247'
+    primary_status: page_not_found
+    question: Is the larger fifth circle an opening on comparable GY-NEO6MV2 boards?
+    sources:
+    -   finding: A larger circular opening appears on both faces opposite the four-pin
+            row, left of the antenna socket with the row at top in front view. The
+            comparison listing states 25 x 35 mm and a 3 mm mounting diameter, conflicting
+            with the original 2 mm.
+        front: https://static.plusivo.ph/525-large_default/gy-neo6mv2-gps-module.jpg
+        match: The configured page again reported that it could not be found. The
+            earlier notes match Plusivo's blue GY-NEO6MV2, four corner holes, separate
+            antenna and four positions labelled VCC RX TX GND across the top. The
+            comparison photo shows NEO-6M-0-001.
+        rear: https://static.plusivo.ph/524-large_default/gy-neo6mv2-gps-module.jpg
+        status: candidate
+        url: https://www.plusivo.ph/gps/136-gy-neo6mv2-gps-module.html
+        use: Evidence for a fifth through-opening on the comparison board only. Do
+            not assign a fifth mounting position or copy its bore sizes.
+    -   finding: Repeats 25 x 35 mm and 3 mm mounting hole. No distinct diameter or
+            purpose for the fifth feature established.
+        match: Named GY-NEO6MV2. Same module and antenna size claims as Plusivo.
+        status: conflict
+        url: https://www.openimpulse.com/blog/products-page/product-category/gy-neo6mv2-gps-module/
+        use: Repeated specification cannot resolve the original discrepancy or establish
+            the exact revision.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: gps_receiver
+taxonomy_4_capital: Gps Receiver
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: gp
+taxonomy_4_length_3: gps
+taxonomy_4_length_4: gps_
+taxonomy_4_length_5: gps_r
+taxonomy_4_upper: GPS_RECEIVER
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GP
+taxonomy_4_upper_length_3: GPS
+taxonomy_4_upper_length_4: GPS_
+taxonomy_4_upper_length_5: GPS_R
+taxonomy_5: neo_6m
+taxonomy_5_capital: Neo 6M
+taxonomy_5_first_letter: n
+taxonomy_5_first_letter_upper: N
+taxonomy_5_length_1: n
+taxonomy_5_length_2: ne
+taxonomy_5_length_3: neo
+taxonomy_5_length_4: neo_
+taxonomy_5_length_5: neo_6
+taxonomy_5_upper: NEO_6M
+taxonomy_5_upper_length_1: N
+taxonomy_5_upper_length_2: NE
+taxonomy_5_upper_length_3: NEO
+taxonomy_5_upper_length_4: NEO_
+taxonomy_5_upper_length_5: NEO_6
+taxonomy_6: gy_neo6mv2
+taxonomy_6_capital: Gy Neo6Mv2
+taxonomy_6_first_letter: g
+taxonomy_6_first_letter_upper: G
+taxonomy_6_length_1: g
+taxonomy_6_length_2: gy
+taxonomy_6_length_3: gy_
+taxonomy_6_length_4: gy_n
+taxonomy_6_length_5: gy_ne
+taxonomy_6_upper: GY_NEO6MV2
+taxonomy_6_upper_length_1: G
+taxonomy_6_upper_length_2: GY
+taxonomy_6_upper_length_3: GY_
+taxonomy_6_upper_length_4: GY_N
+taxonomy_6_upper_length_5: GY_NE
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: NEO-6M GPS receiver carrier with ceramic antenna
+url_chat: ''
+variant: GY-NEO6MV2
+webpage_aliexpress: https://www.aliexpress.com/item/1005013551770988.html

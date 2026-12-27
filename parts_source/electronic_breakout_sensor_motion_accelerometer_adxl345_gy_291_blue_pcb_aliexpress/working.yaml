@@ -1,0 +1,285 @@
+breakout_pcb_height: 20.6
+breakout_pcb_width: 15.5
+components:
+- item: Solder lands
+  marking: GND VCC CS INT1 INT2 SDO SDA SCL
+  quantity: 8
+  status: unmatched
+- item: Loose eight-pin header
+  marking: 2.54 mm pitch assumed
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  quantity: 1
+  status: candidate
+- item: Accelerometer
+  marking: ADXL345 per seller
+  quantity: 1
+  status: unmatched
+- item: Passive components
+  status: unmatched
+coordinate_system: Component face up; contact row left, GND at top. Contacts from
+  upper left (+Y down); holes from board centre (+Y up), mm.
+corner_radius_mm: 0
+description: Blue digital accelerometer breakout with I2C and SPI interface pads.
+electronics:
+  function: Three-axis accelerometer breakout with I2C/SPI and interrupts.
+  matching_notes: Loose header candidate; eight individual location markers with no
+    copper or drill assumptions.
+  placement_assumption: Component face up, contact row left with GND at top.
+  unknowns: Sensor axis directions, chip identity, contact geometry and logic limits
+    require sample verification.
+geometry_evidence:
+  estimate: Selected front image outline approximately x148..251, y232..369 px; eight
+    contacts span y242..360 px over seven intervals. Assuming 2.54 mm pitch gives
+    6.64 px/mm, yielding approximately 15.5 x 20.6 mm. Bore centres x234 y249/352
+    correspond to x13.0 y2.6/18.1 mm; contact row x1.35, y1.6..19.38 mm.
+  limits: Dimensions, hole centres and 2.4 mm diameter are photo estimates based on
+    assumed 2.54 mm pitch; thickness 1.6 mm assumed. Contact markers 1 mm illustrative,
+    not copper/drill dimensions. Verify axes and all geometry on specimen.
+hole_diameter_mm: 2.4
+identity_evidence: Seller title and selected option identify GY-291 ADXL345; image
+  shows blue board with sensor, two mounting holes and a single header row.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 1.6
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 4.14
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - VCC
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 6.68
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - CS
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 9.22
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - INT1
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 11.76
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J5
+    signals:
+    - INT2
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 14.3
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J6
+    signals:
+    - SDO
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 16.84
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J7
+    signals:
+    - SDA
+    size_mm:
+    - 1.0
+    - 1.0
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 1.35
+    - 19.38
+    pads:
+    - 1
+    pitch_mm: 2.54
+    ref: J8
+    signals:
+    - SCL
+    size_mm:
+    - 1.0
+    - 1.0
+  kind: mixed
+  land_location_note: Eight drawing-only locations; copper and drills unverified,
+    header loose.
+  mask: Blue
+  model_note: Contact relief markers only; sensor, passives and loose header omitted.
+  mounting_note: Two photo-estimated bores; verify centres relative to sensor.
+  numbering: Independent locations; physical pad numbering unverified.
+  orientation: Component face up; contact row left, GND at top.
+  pin_descriptions:
+    CS: SPI chip select / interface selection.
+    GND: Power return.
+    INT1: Interrupt output 1.
+    INT2: Interrupt output 2.
+    SCL: I2C or SPI clock.
+    SDA: I2C data / SPI data input.
+    SDO: SPI data output / I2C alternate address input.
+    VCC: Board supply; seller states 3-5 V, verify logic limits.
+  pinout_note: Verify X/Y/Z axis directions, supply/logic limits and mode selection
+    on sample.
+  placement: Dimensions and holes scaled from seller image using assumed pitch.
+  row_order: GND VCC CS INT1 INT2 SDO SDA SCL top to bottom.
+  survey:
+  - - Contacts
+    - Eight drawing-only locations
+  - - Mounting
+    - Two photo-estimated bores
+  - - Outline
+    - Photo estimate
+  - - Axes
+    - Directions unverified
+listing_review:
+  checked: '2026-12-22'
+  conflicts: []
+  item: '1005006861300476'
+  observations:
+  - The component face has a row of signal pads along one long edge and two holes
+    along the opposite edge.
+  - Seller identifies IIC and SPI communication; axis orientation is not sufficiently
+    legible in the selected image.
+  - Selected image labels row GND VCC CS INT1 INT2 SDO SDA SCL, top to bottom, with
+    a loose eight-pin header.
+  - Expanded description claims 3-5 V supply and I2C/SPI; image axis arrows are too
+    small to establish their directions reliably.
+  selected_variant: 1pc
+  source: Exact AliExpress listing in visible in-app browser and selected option image.
+  store: HNX Electric Store
+mounting_holes:
+- - 5.25
+  - 7.7
+- - 5.25
+  - -7.8
+open_questions:
+- Determine X, Y and Z directions relative to board edges and header; verify device
+  marking and logic-voltage limits.
+- Measure PCB, mounting holes, contact positions, pitch and copper on a sample.
+part_number_aliexpress: '1005006861300476'
+shortlist_rank: 76
+sources:
+  listing: https://www.aliexpress.com/item/1005006861300476.html
+study_geometry:
+  basis: Eight illustrative contact relief markers; accelerometer, passives and loose
+    header omitted.
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-23'
+  evidence:
+  - Seller says ADXL345, 3-5 V board supply and I2C/SPI; selected image labels eight
+    contacts and shows two holes.
+  - Image-scaled geometry assumes 2.54 mm header pitch; X/Y/Z direction is not established.
+  option: GY-291 1pc blue
+  uncertainty: Measure board, bores and contact centres; identify chip and axis directions
+    and verify logic voltage.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer
+taxonomy_6: adxl345
+taxonomy_7: gy_291
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-291 ADXL345 three-axis accelerometer
+variant: 1pc GY-291 blue PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005006861300476.html

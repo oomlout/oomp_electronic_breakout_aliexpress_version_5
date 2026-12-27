@@ -1,0 +1,784 @@
+<!-- oomp:readme:start -->
+# KY-003 Hall magnetic switch module · AI notes
+
+Part ID `electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress`
+
+[Part overview](README.md) · [Project workflow](../../README_AI.md)
+
+[oom.lt/a0f7c7](https://github.com/oomlout/oomp_electronic_breakout_aliexpress_version_5/tree/main/parts/electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress) · BIP39 **path sail sibling system** · MD5-6 `A0F7C7`
+
+[Exact item](https://www.aliexpress.com/item/1005006396288261.html) · Open in the in-app browser. If it fails to load, pause and ask for help.
+
+Edit the [source definition](../../config/part_details/electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress/working.yaml). Preserve taxonomy, evidence and unrelated fields.
+
+[Populated record](../../parts_source/electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress/working.yaml) · [Generated record](working.yaml) · [Output hashes](oomp_normalized/generated.json)
+
+**Catalogue status** · Interface study · 14.62 × 18.49 mm · Provisional scale · 2.54 mm pitch assumed
+
+[Taxonomy record](../../navigation/electronic/breakout/sensor/magnetic/hall_switch/ky_003/black_pcb/aliexpress/) · [Local checklist](http://127.0.0.1:5703/breakouts/electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress)
+
+## Source and build
+
+[Manifest](oomp_normalized/original/source_manifest.yaml) · [Original PCB](oomp_normalized/original/working.kicad_pcb) · [Converted PCB](oomp_normalized/original_converted/working.kicad_pcb) · [OOMP project](oomp_normalized/oomp/working.kicad_pro) · [Matches](oomp_normalized/oomp/matches.json) · [Footprint table](oomp_normalized/oomp/fp-lib-table) · [Library licence](oomp_normalized/oomp/libraries/LICENSE.md)
+
+Source origin — generated mixed connector interface. OOMP project is a separate interface study. No supplier CAD or verified internal circuit implied.
+
+Rebuild from the repository root with `.\make electronic_breakout_sensor_magnetic_hall_switch_ky_003_black_pcb_aliexpress`.
+
+## Evidence and checks
+
+Seller title identifies KY-003 Hall sensor; image shows a black PCB with three-pin header and a three-lead sensor package extending from the opposite edge.
+
+**Scale** · Gallery 3 almost normal rear face, rotate then reflect X once. Approximately 264 by 334 px excluding edge thickness. Rear header intervals 45.7 and 46.1 px with under 1 px drift. 2.54 assumption yields 14.62 by 18.49 mm, reading allowances 1.38 and 1.65 mm excluding scale and distortion. Auxiliary spans project to 4.98 and 5.03 versus 5.08 nominal. Assume square corners, 1.6 stock, laminate and tolerances unconfirmed.
+
+**Cross check** · Gallery 1 front corners &#91;448,230&#93; &#91;602,444&#93; &#91;334,610&#93; &#91;180,389&#93; projected onto the rear estimate. Bore centres &#91;442,279&#93; &#91;547,426&#93; give &#91;2.19,2.03&#93; &#91;12.19,2.05&#93;. Open lower row &#91;337,393&#93; &#91;363,431&#93; &#91;390,469&#93; gives X 4.63 to 9.71 near Y 11.1. Upper row &#91;433,338&#93; &#91;459,374&#93; &#91;486,413&#93; gives X 4.76 to 9.83 near Y 4.55. Within 0.4 mm of reflected positions. Allow 4 px on oblique face. Header seats concealed on front. Use rear only for model.
+
+**Holes** · Gallery 3 bright inner widths near y292 x429 to 469 and y364 x264 to 306. About 2.3 mm ignoring wall and glint. Estimated outer webs near 1.2 mm. Both webs of each hole fall inside the 1.38 and 1.65 mm reading allowances. Measure before drilling. Check fastener, head and lead clearance physically.
+
+**Clearance** · Rear package about 66 px wide and 51 long. Outermost edge about 90 px past laminate. Other views show different lead lengths. Reserve more room until measured. Three fitted joints between the unfilled rows are component leads. No extra header inferred.
+
+Sensor at top and LED left. Millimetres right and down from top left. Bores right and up from centre.
+
+### Connector study · 2026-12-27 · 1pcs
+
+- Y
+- o
+- u
+- K
+- e
+- y
+- i
+- 
+- S
+- t
+- o
+- r
+- e
+- 
+- 1
+- 0
+- 0
+- 5
+- 0
+- 0
+- 6
+- 3
+- 9
+- 6
+- 2
+- 8
+- 8
+- 2
+- 6
+- 1
+- .
+- 
+- S
+- e
+- l
+- e
+- c
+- t
+- e
+- d
+- 
+- a
+- n
+- d
+- 
+- r
+- e
+- a
+- d
+- 
+- b
+- a
+- c
+- k
+- 
+- C
+- o
+- l
+- o
+- r
+- 
+- 1
+- p
+- c
+- s
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 1
+- 
+- a
+- n
+- d
+- 
+- o
+- n
+- l
+- y
+- 
+- D
+- e
+- s
+- c
+- r
+- i
+- p
+- t
+- i
+- o
+- n
+- 
+- p
+- a
+- n
+- e
+- l
+- 
+- s
+- h
+- o
+- w
+- 
+- t
+- h
+- e
+- 
+- s
+- a
+- m
+- e
+- 
+- b
+- l
+- a
+- c
+- k
+- 
+- c
+- a
+- r
+- r
+- i
+- e
+- r
+- ,
+- 
+- p
+- r
+- o
+- j
+- e
+- c
+- t
+- i
+- n
+- g
+- 
+- t
+- h
+- r
+- e
+- e
+- -
+- l
+- e
+- a
+- d
+- 
+- p
+- a
+- c
+- k
+- a
+- g
+- e
+- ,
+- 
+- t
+- w
+- o
+- 
+- h
+- o
+- l
+- e
+- s
+- ,
+- 
+- L
+- E
+- D
+- 
+- a
+- n
+- d
+- 
+- R
+- 1
+- 
+- m
+- a
+- r
+- k
+- e
+- d
+- 
+- 1
+- 0
+- 2
+- .
+- 
+- H
+- e
+- a
+- d
+- e
+- r
+- 
+- r
+- e
+- a
+- d
+- s
+- 
+- m
+- i
+- n
+- u
+- s
+- 
+- a
+- t
+- 
+- l
+- e
+- f
+- t
+- ,
+- 
+- S
+- 
+- a
+- t
+- 
+- r
+- i
+- g
+- h
+- t
+- 
+- w
+- i
+- t
+- h
+- 
+- s
+- e
+- n
+- s
+- o
+- r
+- 
+- a
+- t
+- 
+- t
+- o
+- p
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 2
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- a
+- 
+- p
+- l
+- u
+- s
+- 
+- b
+- e
+- s
+- i
+- d
+- e
+- 
+- t
+- h
+- e
+- 
+- m
+- i
+- d
+- d
+- l
+- e
+- 
+- p
+- i
+- n
+- 
+- b
+- u
+- t
+- 
+- a
+- 
+- d
+- i
+- f
+- f
+- e
+- r
+- e
+- n
+- t
+- 
+- l
+- e
+- a
+- d
+- 
+- e
+- x
+- t
+- e
+- n
+- s
+- i
+- o
+- n
+- 
+- a
+- n
+- d
+- 
+- s
+- i
+- l
+- k
+- .
+- 
+- G
+- a
+- l
+- l
+- e
+- r
+- y
+- 
+- 3
+- 
+- r
+- e
+- v
+- e
+- r
+- s
+- e
+- 
+- s
+- h
+- o
+- w
+- s
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- h
+- e
+- a
+- d
+- e
+- r
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- ,
+- 
+- s
+- i
+- x
+- 
+- o
+- p
+- e
+- n
+- 
+- a
+- u
+- x
+- i
+- l
+- i
+- a
+- r
+- y
+- 
+- h
+- o
+- l
+- e
+- s
+- 
+- i
+- n
+- 
+- t
+- w
+- o
+- 
+- r
+- o
+- w
+- s
+- 
+- a
+- n
+- d
+- 
+- t
+- h
+- r
+- e
+- e
+- 
+- f
+- i
+- t
+- t
+- e
+- d
+- 
+- s
+- w
+- i
+- t
+- c
+- h
+- 
+- j
+- o
+- i
+- n
+- t
+- s
+- .
+- 
+- E
+- a
+- c
+- h
+- 
+- o
+- p
+- e
+- n
+- 
+- r
+- o
+- w
+- 
+- h
+- a
+- s
+- 
+- a
+- 
+- s
+- q
+- u
+- a
+- r
+- e
+- 
+- l
+- a
+- n
+- d
+- 
+- a
+- t
+- 
+- r
+- i
+- g
+- h
+- t
+- 
+- v
+- i
+- e
+- w
+- e
+- d
+- 
+- f
+- r
+- o
+- m
+- 
+- t
+- h
+- e
+- 
+- f
+- r
+- o
+- n
+- t
+- .
+- 
+- S
+- e
+- n
+- s
+- o
+- r
+- -
+- e
+- n
+- d
+- 
+- r
+- o
+- w
+- 
+- h
+- a
+- s
+- 
+- a
+- 
+- m
+- i
+- n
+- u
+- s
+- 
+- a
+- t
+- 
+- r
+- i
+- g
+- h
+- t
+- ,
+- 
+- i
+- n
+- n
+- e
+- r
+- 
+- r
+- o
+- w
+- 
+- S
+- 
+- a
+- t
+- 
+- r
+- i
+- g
+- h
+- t
+- .
+- 
+- E
+- x
+- p
+- a
+- n
+- d
+- e
+- d
+- 
+- t
+- e
+- x
+- t
+- 
+- c
+- l
+- a
+- i
+- m
+- s
+- 
+- 3
+- 1
+- 4
+- 4
+- 
+- s
+- e
+- r
+- i
+- e
+- s
+- 
+- w
+- i
+- t
+- h
+- 
+- o
+- p
+- e
+- n
+- 
+- c
+- o
+- l
+- l
+- e
+- c
+- t
+- o
+- r
+- .
+- 
+- S
+- p
+- e
+- c
+- i
+- f
+- i
+- c
+- a
+- t
+- i
+- o
+- n
+- s
+- 
+- s
+- a
+- y
+- 
+- s
+- w
+- i
+- t
+- c
+- h
+- i
+- n
+- g
+- 
+- t
+- r
+- a
+- n
+- s
+- d
+- u
+- c
+- e
+- r
+- .
+- 
+- P
+- o
+- r
+- c
+- e
+- l
+- a
+- i
+- n
+- 
+- e
+- n
+- t
+- r
+- y
+- 
+- d
+- o
+- e
+- s
+- 
+- n
+- o
+- t
+- 
+- e
+- s
+- t
+- a
+- b
+- l
+- i
+- s
+- h
+- 
+- P
+- C
+- B
+- 
+- s
+- t
+- o
+- c
+- k
+- .
+
+Nine drawing positions only. Assumed 2.54 mm grid. Verify the centre pin, both auxiliary rows, supply, indicator wiring and actual polarity. Measure both bores, all contacts, package extension and board on sample.
+
+### Physical checks
+
+- Identify the centre header contact and verify complete physical signal map by continuity; measure PCB, both holes and projecting sensor package.
+- Confirm sensor marking, sensitive face and magnetic polarity.
+
+Left to right on header then lower and upper open rows. Sensor at top, LED left, header below. MIN MID S then B1 to B3 and T1 to T3. Rear joints viewed through front. Pitch assumed.
+
+Header projects below PCB. Sensor extends above top edge on three leads. Both OOMP right-angle three-pin lengths have symbols, 2.54 grids and STEP. Exact bend, length and drilling unknown. Neither matches the two loose rows as fitted hardware. Use observed positions only. Middle pin, output stage, supply limits, auxiliary connections, active face and sensor marking.
+
+### Seller gallery
+
+- The sensor package projects past the edge opposite the three-pin header; the active magnetic face is not established by the image.
+- A board mounting hole is visible near the sensing end.
+- Expanded seller text claims a 3144-series Hall switch and digital output, but gives no board measurements or complete physical header map.
+- Selected photo shows two holes near the sensor end; only S and a minus marking are visible near the three-pin header.
+
+[Pin guide](oomp_normalized/presentation/images/pinout.pdf) · [Vector drawing](oomp_normalized/presentation/images/pinout.svg) · [Pin numbers and local pads](oomp_normalized/presentation/pinout.csv) · [Component evidence](oomp_normalized/presentation/bom.csv) · [Board checks](oomp_normalized/oomp/working.kicad.drc) · [Electrical checks](oomp_normalized/oomp/working.kicad.erc)
+<!-- oomp:readme:end -->

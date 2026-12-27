@@ -1,0 +1,1385 @@
+bip_39_2_word_array:
+- face
+- chef
+bip_39_2_word_no_space: facechef
+bip_39_2_word_space: face chef
+bip_39_2_word_underscore: face_chef
+bip_39_3_word_array:
+- face
+- chef
+- effort
+bip_39_3_word_no_space: facechefeffort
+bip_39_3_word_space: face chef effort
+bip_39_3_word_underscore: face_chef_effort
+bip_39_4_word_array:
+- face
+- chef
+- effort
+- follow
+bip_39_4_word_no_space: facechefeffortfollow
+bip_39_4_word_space: face chef effort follow
+bip_39_4_word_underscore: face_chef_effort_follow
+bip_39_full_array:
+- face
+- chef
+- effort
+- follow
+- charge
+- honey
+- pretty
+- crunch
+- swim
+- aim
+- trap
+- humor
+bip_39_full_no_space: facechefeffortfollowchargehoneyprettycrunchswimaimtraphumor
+bip_39_full_space: face chef effort follow charge honey pretty crunch swim aim trap
+    humor
+bip_39_full_underscore: face_chef_effort_follow_charge_honey_pretty_crunch_swim_aim_trap_humor
+breakout_pcb_height: 18.5
+breakout_pcb_width: 15
+components:
+-   item: Bent header
+    marking: S and minus
+    quantity: 1
+    status: unmatched
+-   item: Short candidate
+    marking: Grid only
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin
+    status: candidate
+-   item: Long candidate
+    marking: Verify length
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_3_pin
+    status: candidate
+-   item: Sounder
+    marking: Plus on lid
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Plus and minus
+    quantity: 2
+    status: unmatched
+coordinate_system: Header down, S left. Millimetres right and down from top left except
+    bores right and up from centre.
+corner_radius_mm: 0
+description: Black passive buzzer board with three-pin header and top sound opening.
+directory: parts/electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+electronics:
+    function: Seller identifies passive sounder. Confirm drive and polarity.
+    matching_notes: OOMP short and long right-angle 2.54 mm three-pin headers have
+        symbols and STEP but the bend, seat, pitch and drills remain uncertain. No
+        exact transducer identified. All five contacts are drawing markers.
+    placement_assumption: Bent pins project below the PCB. Leave central sound opening
+        clear.
+    unknowns: Middle connection, buzzer technology, net mapping, drive limits and
+        hidden rear joints.
+geometry_evidence:
+    clearance: Top opening about 68 px across a 330 px raised lid in gallery 2 and
+        45 across 233 px in comparison. Use ratio only. Check case diameter, sound
+        path, pin reach and full height physically.
+    contacts: Rear J1 centres from left to right project to [5.16,17.25], [7.86,17.20]
+        and [10.47,17.16]. Straighten at first Y using half the outer span. Check
+        1.25 mm to bottom edge. Buzzer lands use primary centres only. P1 to P4 along
+        the central axis of the comparison rear may be solder joints or alternate
+        leads. Hidden on primary. Do not assume another connector or replicate unconfirmed
+        holes.
+    holes: Gallery 2 openings near 48 by 35 and 46 by 33 px. Projected principal diameters
+        about 1.79 by 1.73 and 1.70 by 1.64 mm. Xcluma front about 1.93 and 1.87 mm.
+        Use 1.8 only for illustration. Estimated side webs 0.96 and 0.63, top webs
+        1.00 and 0.91 mm within reading uncertainty. No fastener fit or purpose established.
+    registration: Gallery 2 near affine front with one hidden corner. Transfer H2
+        from rear. Reserved H1 and both buzzer lands differ by 0.11, 0.27 and 0.56
+        mm. Edge residuals below 0.14 mm. Conservative reading allowances about 1.03,
+        1.25 and 2.41 mm respectively across three views. These exclude lens distortion,
+        seller error and revision differences.
+    scale: Use Xcluma explicit PCB dimensions with short side parallel to header.
+        Square corners and 1.6 mm laminate assumed. Material and tolerances unknown.
+        Three exposed primary corners alone give 11.49 mm across openings. Compare
+        11.74 and 11.77 on the two Xcluma faces. Reflected rear header span 5.31 vs
+        nominal 5.08. Allow 0.70 and 0.65 mm for roughly 3 to 4 px picking uncertainty
+        at both ends and corners.
+hole_diameter_mm: 1.8
+id: electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+identity_evidence: Seller title identifies KY-006 passive buzzer and photo shows black
+    three-pin board.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Bent header
+        label_edge: bottom
+        location_basis: Estimated from three reflected joints. Check pitch and bend.
+        location_only: true
+        marker_mm: 1.1
+        pad1_mm:
+        - 5.16
+        - 17.25
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.655
+        ref: J1
+        signals:
+        - S
+        - MID
+        - NEG
+    -   angle: 0
+        direction: 1
+        face: front
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 4
+        - 4.92
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J2
+        signals:
+        - BZ_A
+        size_mm:
+        - 1.2
+        - 1.0
+    -   angle: 0
+        direction: 1
+        face: front
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 11.23
+        - 4.52
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J3
+        signals:
+        - BZ_B
+        size_mm:
+        - 1.2
+        - 1.0
+    kind: mixed
+    land_location_note: Case hides copper and any slots. Rectangles show estimated
+        centres only.
+    mask: Black
+    model_note: Five markers. Case and leads approximate. No contact drills or vent
+        cut.
+    mounting_note: Two small openings. Check edge webs and case clearance.
+    numbering: Header left to right then two lands by the case.
+    orientation: Header down, S left, sound opening facing viewer.
+    pin_descriptions:
+        BZ_A: Plus by case. Verify lead.
+        BZ_B: Minus by case. Verify lead.
+        MID: Unmarked. Verify continuity.
+        NEG: Minus mark. Check return.
+        S: Signal mark. Check drive.
+    pinout_note: Verify MID and polarity. Case lands are separate from header pins.
+    placement: Reflected rear header estimate and two front lands.
+    row_order: S MID NEG then BZ_A and BZ_B.
+    survey:
+    -   - Header
+        - S left and minus right.
+    -   - Middle
+        - Unmarked.
+    -   - Case
+        - Plus at left land.
+    -   - Check
+        - Keep vent clear.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005006181524488'
+    observations:
+    - Black PCB with cylindrical buzzer and central top opening; three pins project
+        from one end.
+    - A mounting hole appears at the opposite end.
+    selected_variant: Single pictured KY-006 module
+    source: Exact AliExpress listing in visible in-app browser.
+    store: AITEXM ROBOT Choice Store
+md5: 5184e91aad5268da6a89a7dbe0ab9d37
+md5_10: 5184e91aad
+md5_10_upper: 5184E91AAD
+md5_5: 5184e
+md5_5_upper: 5184E
+md5_6: 5184e9
+md5_6_alpha: 36i95j
+md5_6_alpha_legacy: 36i95
+md5_6_alpha_upper: 36I95J
+md5_6_upper: 5184E9
+mounting_holes:
+-   - -5.64
+    - 7.35
+-   - 5.97
+    - 7.44
+name: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black Pcb Aliexpress
+name_proper: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black Pcb Aliexpress
+name_space: electronic breakout output audio buzzer passive ky 006 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO BUZZER PASSIVE KY 006 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: face chef effort follow
+            bip_39_4_word_underscore: face_chef_effort_follow
+            breakout_pcb_height: 18.5
+            breakout_pcb_width: 15
+            components:
+            -   item: Bent header
+                marking: S and minus
+                quantity: 1
+                status: unmatched
+            -   item: Short candidate
+                marking: Grid only
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin
+                status: candidate
+            -   item: Long candidate
+                marking: Verify length
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_3_pin
+                status: candidate
+            -   item: Sounder
+                marking: Plus on lid
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Plus and minus
+                quantity: 2
+                status: unmatched
+            coordinate_system: Header down, S left. Millimetres right and down from
+                top left except bores right and up from centre.
+            corner_radius_mm: 0
+            description: Black passive buzzer board with three-pin header and top
+                sound opening.
+            directory: parts\electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+            electronics:
+                function: Seller identifies passive sounder. Confirm drive and polarity.
+                matching_notes: OOMP short and long right-angle 2.54 mm three-pin
+                    headers have symbols and STEP but the bend, seat, pitch and drills
+                    remain uncertain. No exact transducer identified. All five contacts
+                    are drawing markers.
+                placement_assumption: Bent pins project below the PCB. Leave central
+                    sound opening clear.
+                unknowns: Middle connection, buzzer technology, net mapping, drive
+                    limits and hidden rear joints.
+            geometry_evidence:
+                clearance: Top opening about 68 px across a 330 px raised lid in gallery
+                    2 and 45 across 233 px in comparison. Use ratio only. Check case
+                    diameter, sound path, pin reach and full height physically.
+                contacts: Rear J1 centres from left to right project to [5.16,17.25],
+                    [7.86,17.20] and [10.47,17.16]. Straighten at first Y using half
+                    the outer span. Check 1.25 mm to bottom edge. Buzzer lands use
+                    primary centres only. P1 to P4 along the central axis of the comparison
+                    rear may be solder joints or alternate leads. Hidden on primary.
+                    Do not assume another connector or replicate unconfirmed holes.
+                holes: Gallery 2 openings near 48 by 35 and 46 by 33 px. Projected
+                    principal diameters about 1.79 by 1.73 and 1.70 by 1.64 mm. Xcluma
+                    front about 1.93 and 1.87 mm. Use 1.8 only for illustration. Estimated
+                    side webs 0.96 and 0.63, top webs 1.00 and 0.91 mm within reading
+                    uncertainty. No fastener fit or purpose established.
+                registration: Gallery 2 near affine front with one hidden corner.
+                    Transfer H2 from rear. Reserved H1 and both buzzer lands differ
+                    by 0.11, 0.27 and 0.56 mm. Edge residuals below 0.14 mm. Conservative
+                    reading allowances about 1.03, 1.25 and 2.41 mm respectively across
+                    three views. These exclude lens distortion, seller error and revision
+                    differences.
+                scale: Use Xcluma explicit PCB dimensions with short side parallel
+                    to header. Square corners and 1.6 mm laminate assumed. Material
+                    and tolerances unknown. Three exposed primary corners alone give
+                    11.49 mm across openings. Compare 11.74 and 11.77 on the two Xcluma
+                    faces. Reflected rear header span 5.31 vs nominal 5.08. Allow
+                    0.70 and 0.65 mm for roughly 3 to 4 px picking uncertainty at
+                    both ends and corners.
+            hole_diameter_mm: 1.8
+            identity_evidence: Seller title identifies KY-006 passive buzzer and photo
+                shows black three-pin board.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Bent header
+                    label_edge: bottom
+                    location_basis: Estimated from three reflected joints. Check pitch
+                        and bend.
+                    location_only: true
+                    marker_mm: 1.1
+                    pad1_mm:
+                    - 5.16
+                    - 17.25
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.655
+                    ref: J1
+                    signals:
+                    - S
+                    - MID
+                    - NEG
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 4
+                    - 4.92
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J2
+                    signals:
+                    - BZ_A
+                    size_mm:
+                    - 1.2
+                    - 1.0
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 11.23
+                    - 4.52
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J3
+                    signals:
+                    - BZ_B
+                    size_mm:
+                    - 1.2
+                    - 1.0
+                kind: mixed
+                land_location_note: Case hides copper and any slots. Rectangles show
+                    estimated centres only.
+                mask: Black
+                model_note: Five markers. Case and leads approximate. No contact drills
+                    or vent cut.
+                mounting_note: Two small openings. Check edge webs and case clearance.
+                numbering: Header left to right then two lands by the case.
+                orientation: Header down, S left, sound opening facing viewer.
+                pin_descriptions:
+                    BZ_A: Plus by case. Verify lead.
+                    BZ_B: Minus by case. Verify lead.
+                    MID: Unmarked. Verify continuity.
+                    NEG: Minus mark. Check return.
+                    S: Signal mark. Check drive.
+                pinout_note: Verify MID and polarity. Case lands are separate from
+                    header pins.
+                placement: Reflected rear header estimate and two front lands.
+                row_order: S MID NEG then BZ_A and BZ_B.
+                survey:
+                -   - Header
+                    - S left and minus right.
+                -   - Middle
+                    - Unmarked.
+                -   - Case
+                    - Plus at left land.
+                -   - Check
+                    - Keep vent clear.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005006181524488'
+                observations:
+                - Black PCB with cylindrical buzzer and central top opening; three
+                    pins project from one end.
+                - A mounting hole appears at the opposite end.
+                selected_variant: Single pictured KY-006 module
+                source: Exact AliExpress listing in visible in-app browser.
+                store: AITEXM ROBOT Choice Store
+            md5: 5184e91aad5268da6a89a7dbe0ab9d37
+            md5_6_alpha: 36i95j
+            md5_6_alpha_legacy: 36i95
+            md5_6_alpha_upper: 36I95J
+            mounting_holes:
+            -   - -5.64
+                - 7.35
+            -   - 5.97
+                - 7.44
+            name: electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Audio Buzzer Passive Ky 006 Black
+                Pcb Aliexpress
+            name_space: electronic breakout output audio buzzer passive ky 006 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO BUZZER PASSIVE KY 006 BLACK
+                PCB ALIEXPRESS
+            open_questions:
+            - Verify PCB and buzzer dimensions, sound opening, header pinout and mounting
+                hole location.
+            part_number_aliexpress: '1005006181524488'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    -   - 215
+                        - 495
+                    -   - 270
+                        - 256
+                    -   - 584
+                        - 335
+                    -   - 517
+                        - 576
+                    error_px: 3
+                    face: front
+                    image: Xcluma BE-02-2542 front at 800 square
+                    option: Single pictured KY-006 module
+                    plane:
+                        check_span_mm: 11.49
+                        check_span_px:
+                        -   - 248
+                            - 474
+                        -   - 293
+                            - 287
+                        max_error_mm: 0.7
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 15
+                            - 0
+                        -   - 15
+                            - 18.5
+                        -   - 0
+                            - 18.5
+                        px:
+                        -   - 215
+                            - 495
+                        -   - 270
+                            - 256
+                        -   - 584
+                            - 335
+                        -   - 517
+                            - 576
+                    points_px:
+                        A:
+                        - 232
+                        - 474
+                        B:
+                        - 264
+                        - 474
+                        C:
+                        - 277
+                        - 287
+                        D:
+                        - 309
+                        - 287
+                        H1:
+                        - 248
+                        - 474
+                        H2:
+                        - 293
+                        - 287
+                    source: PCB size on the same listing. Check corner bore spacing
+                        against gallery 2. Exclude raised row and rim from scale.
+                -   bounds_px:
+                    -   - 195
+                        - 487
+                    -   - 228
+                        - 243
+                    -   - 574
+                        - 321
+                    -   - 505
+                        - 570
+                    error_px: 4
+                    face: rear
+                    image: Xcluma BE-04-2542 rear at 800 square
+                    option: Single pictured KY-006 module
+                    plane:
+                        check_span_mm: 5.08
+                        check_span_px:
+                        -   - 525
+                            - 407
+                        -   - 500
+                            - 494
+                        max_error_mm: 0.65
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 15
+                            - 0
+                        -   - 15
+                            - 18.5
+                        -   - 0
+                            - 18.5
+                        px:
+                        -   - 195
+                            - 487
+                        -   - 228
+                            - 243
+                        -   - 574
+                            - 321
+                        -   - 505
+                            - 570
+                    points_px:
+                        H1:
+                        - 255
+                        - 284
+                        H2:
+                        - 227
+                        - 475
+                        J1.1:
+                        - 525
+                        - 407
+                        J1.2:
+                        - 512
+                        - 452
+                        J1.3:
+                        - 500
+                        - 494
+                        J2.1:
+                        - 309
+                        - 335
+                        J3.1:
+                        - 287
+                        - 450
+                        P1:
+                        - 293
+                        - 396
+                        P2:
+                        - 323
+                        - 402
+                        P3:
+                        - 356
+                        - 412
+                        P4:
+                        - 428
+                        - 431
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                    source: Bare face opposite header plastic, same size reference.
+                        Check against two candidate header intervals. Reflect X.
+                -   affine_front:
+                        checks:
+                        - H1
+                        - BZ_A
+                        - BZ_B
+                        edge_checks_px:
+                            bottom:
+                            - 675
+                            - 428
+                            left:
+                            - 494
+                            - 574
+                            right:
+                            - 167
+                            - 379
+                            top:
+                            - 180
+                            - 560
+                        hidden_corner: 2
+                        max_error_mm: 0.7
+                        rear:
+                            corners_px:
+                            -   - 195
+                                - 487
+                            -   - 228
+                                - 243
+                            -   - 574
+                                - 321
+                            -   - 505
+                                - 570
+                            error_px: 4
+                            image: Xcluma BE-04-2542 rear at 800 square
+                            option: Single pictured KY-006 module
+                            vias_px:
+                                BZ_A:
+                                - 309
+                                - 335
+                                BZ_B:
+                                - 287
+                                - 450
+                                H1:
+                                - 255
+                                - 284
+                                H2:
+                                - 227
+                                - 475
+                        size_mm:
+                        - 15
+                        - 18.5
+                        transfer: H2
+                        vias_px:
+                            BZ_A:
+                            - 342
+                            - 556
+                            BZ_B:
+                            - 221
+                            - 445
+                            H1:
+                            - 307
+                            - 626
+                            H2:
+                            - 125
+                            - 441
+                        visible_corners_px:
+                        -   - 293
+                            - 678
+                        -   - 58
+                            - 435
+                        -   - 710
+                            - 460
+                    error_px: 4
+                    face: front
+                    image: Primary gallery 2, 800 square
+                    option: Single pictured KY-006 module
+                    points_px:
+                        H1:
+                        - 307
+                        - 626
+                        H1a:
+                        - 283
+                        - 626
+                        H1b:
+                        - 331
+                        - 626
+                        H1c:
+                        - 307
+                        - 609
+                        H1d:
+                        - 307
+                        - 644
+                        H2:
+                        - 125
+                        - 441
+                        H2a:
+                        - 102
+                        - 441
+                        H2b:
+                        - 148
+                        - 441
+                        H2c:
+                        - 125
+                        - 424
+                        H2d:
+                        - 125
+                        - 457
+                        J2.1:
+                        - 342
+                        - 556
+                        J3.1:
+                        - 221
+                        - 445
+                    source: Exposed top face excluding wall. Register by three bare
+                        corners and minus side hole. Check plus side hole, buzzer
+                        lands and edges.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Exact configured listing front and side gallery photographs.
+                limits: No verified PCB dimension or pitch calibrates the board plane;
+                    the raised buzzer diameter cannot serve as a coplanar reference,
+                    and the full physical header mapping is not established.
+                needed: Measured PCB, hole and three header centres, complete pin
+                    mapping and buzzer envelope.
+                observations: A fitted three-pin header projects from one edge, a
+                    cylindrical buzzer sits above the black carrier, and a separate
+                    PCB hole is visible at the opposite end. Seller identifies a passive
+                    buzzer but does not provide carrier or housing dimensions.
+                option: Single pictured KY-006 module
+            shortlist_rank: 87
+            sources:
+                listing: https://www.aliexpress.com/item/1005006181524488.html
+            study_geometry:
+                basis: Two illustrative tiers around 12.5 mm outside diameter. Height
+                    assumed 8.5 mm. Thin dark disc locates vent only. Assumed header
+                    reach near 6 mm and straight tails omit bends. Contact relief
+                    illustrative.
+                boxes:
+                -   - Housing
+                    - charcoal
+                    - 7.815
+                    - 17.25
+                    - 0
+                    - 7.85
+                    - 2.54
+                    - 2.5
+                -   - Pin1
+                    - silver
+                    - 5.16
+                    - 21.42
+                    - 1
+                    - 0.6
+                    - 5.8
+                    - 0.6
+                -   - Pin2
+                    - silver
+                    - 7.815
+                    - 21.42
+                    - 1
+                    - 0.6
+                    - 5.8
+                    - 0.6
+                -   - Pin3
+                    - silver
+                    - 10.47
+                    - 21.42
+                    - 1
+                    - 0.6
+                    - 5.8
+                    - 0.6
+                contact_relief_mm: 0.05
+                cylinders:
+                -   - Base
+                    - charcoal
+                    - 7.65
+                    - 9.35
+                    - 0.05
+                    - 6.25
+                    - 2.5
+                -   - Sounder
+                    - graphite
+                    - 7.65
+                    - 9.35
+                    - 2.55
+                    - 6.05
+                    - 6
+                -   - Vent
+                    - charcoal
+                    - 7.65
+                    - 9.35
+                    - 8.55
+                    - 1.23
+                    - 0.05
+            study_review:
+                checked: '2026-12-27'
+                evidence: AITEXM ROBOT Choice Store 1005006181524488. Single product,
+                    no selector. Gallery 1 and 5 show black PCB, top opening, S at
+                    left and minus at right with header down. Gallery 2 resolves TWO
+                    openings opposite the row and a separate pair of lands beside
+                    plus and minus at the case. Gallery 3 shows S and plus, 4 the
+                    wall and projecting pins. Description repeats gallery 1, 4, 2
+                    and 3. No manual. Voltage regulator and SMD entries conflict with
+                    pictured assembly.
+                option: Single pictured KY-006 module
+                uncertainty: Verify the dimensions, rear pattern, header pitch, unmarked
+                    middle pin, polarity, passive operation and drive limits on a
+                    sample. Drawing only.
+            supplementary_reviews:
+            -   checked: '2026-12-27'
+                next_check: Measure both openings, pin centres, vent clearance and
+                    thickness. Check polarity and middle contact by continuity.
+                option: Single pictured KY-006 module
+                primary: https://www.aliexpress.com/item/1005006181524488.html
+                question: Can the board size and three header seats be checked independently
+                    of the elevated transducer?
+                sources:
+                -   finding: PCB size 18.5 by 15 mm. Hole spacing and diameter claims
+                        of 10 and 3 mm disagree with photos from both sellers.
+                    match: BE-002542 black two-hole PCB with S left, minus right,
+                        two-level body and offset plus and minus lands. Front BE-02-2542
+                        and rear BE-04-2542.
+                    status: matched
+                    url: https://www.xcluma.com/ky-006-ky006-small-passive-buzzer-module
+                    use: Bare size and reflected row locations only. Reject printed
+                        bore figures. Verify delivered revision.
+                -   finding: Claims 2.54 mm pitch and unused centre.
+                    match: Same three-pin family. Larger holes and different rear
+                        land pattern.
+                    status: candidate
+                    url: https://funduino.com/en/products/ky-006-passive-buzzer-alarm-module-for-arduino
+                    use: Pitch comparison only. Do not assign centre.
+                -   finding: Also quotes 18.5 by 15 mm.
+                    match: Similar carrier with extra Keyes lettering.
+                    status: candidate
+                    url: https://smartqat.com/products/passive-buzzer-module-5v
+                    use: Size comparison only.
+                -   finding: Similar overall dimensions do not resolve this pattern.
+                    match: Larger plated bores without the same visible buzzer lands.
+                    status: conflict
+                    url: https://shillehtek.com/products/ky-006-passive-piezo-buzzer-alarm-module-for-arduino-projects
+                    use: No transfer.
+                -   finding: Other revisions circulate under this name.
+                    match: MH marked reverse differs in hole pattern and spacing.
+                    status: conflict
+                    url: https://forum.arduino.cc/t/passive-buzzer-ky-006-wiring/876043
+                    use: No transfer of rear or wiring.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: audio
+            taxonomy_5: buzzer
+            taxonomy_6: passive
+            taxonomy_7: ky_006
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-006 passive buzzer module
+            url_chat: ''
+            variant: KY-006 passive buzzer
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006181524488.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_audio_buzzer_passive_ky_006_black_pcb_aliexpress
+open_questions:
+- Verify PCB and buzzer dimensions, sound opening, header pinout and mounting hole
+    location.
+part_number_aliexpress: '1005006181524488'
+photo_metrology:
+    views:
+    -   bounds_px:
+        -   - 215
+            - 495
+        -   - 270
+            - 256
+        -   - 584
+            - 335
+        -   - 517
+            - 576
+        error_px: 3
+        face: front
+        image: Xcluma BE-02-2542 front at 800 square
+        option: Single pictured KY-006 module
+        plane:
+            check_span_mm: 11.49
+            check_span_px:
+            -   - 248
+                - 474
+            -   - 293
+                - 287
+            max_error_mm: 0.7
+            mm:
+            -   - 0
+                - 0
+            -   - 15
+                - 0
+            -   - 15
+                - 18.5
+            -   - 0
+                - 18.5
+            px:
+            -   - 215
+                - 495
+            -   - 270
+                - 256
+            -   - 584
+                - 335
+            -   - 517
+                - 576
+        points_px:
+            A:
+            - 232
+            - 474
+            B:
+            - 264
+            - 474
+            C:
+            - 277
+            - 287
+            D:
+            - 309
+            - 287
+            H1:
+            - 248
+            - 474
+            H2:
+            - 293
+            - 287
+        source: PCB size on the same listing. Check corner bore spacing against gallery
+            2. Exclude raised row and rim from scale.
+    -   bounds_px:
+        -   - 195
+            - 487
+        -   - 228
+            - 243
+        -   - 574
+            - 321
+        -   - 505
+            - 570
+        error_px: 4
+        face: rear
+        image: Xcluma BE-04-2542 rear at 800 square
+        option: Single pictured KY-006 module
+        plane:
+            check_span_mm: 5.08
+            check_span_px:
+            -   - 525
+                - 407
+            -   - 500
+                - 494
+            max_error_mm: 0.65
+            mm:
+            -   - 0
+                - 0
+            -   - 15
+                - 0
+            -   - 15
+                - 18.5
+            -   - 0
+                - 18.5
+            px:
+            -   - 195
+                - 487
+            -   - 228
+                - 243
+            -   - 574
+                - 321
+            -   - 505
+                - 570
+        points_px:
+            H1:
+            - 255
+            - 284
+            H2:
+            - 227
+            - 475
+            J1.1:
+            - 525
+            - 407
+            J1.2:
+            - 512
+            - 452
+            J1.3:
+            - 500
+            - 494
+            J2.1:
+            - 309
+            - 335
+            J3.1:
+            - 287
+            - 450
+            P1:
+            - 293
+            - 396
+            P2:
+            - 323
+            - 402
+            P3:
+            - 356
+            - 412
+            P4:
+            - 428
+            - 431
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+        source: Bare face opposite header plastic, same size reference. Check against
+            two candidate header intervals. Reflect X.
+    -   affine_front:
+            checks:
+            - H1
+            - BZ_A
+            - BZ_B
+            edge_checks_px:
+                bottom:
+                - 675
+                - 428
+                left:
+                - 494
+                - 574
+                right:
+                - 167
+                - 379
+                top:
+                - 180
+                - 560
+            hidden_corner: 2
+            max_error_mm: 0.7
+            rear:
+                corners_px:
+                -   - 195
+                    - 487
+                -   - 228
+                    - 243
+                -   - 574
+                    - 321
+                -   - 505
+                    - 570
+                error_px: 4
+                image: Xcluma BE-04-2542 rear at 800 square
+                option: Single pictured KY-006 module
+                vias_px:
+                    BZ_A:
+                    - 309
+                    - 335
+                    BZ_B:
+                    - 287
+                    - 450
+                    H1:
+                    - 255
+                    - 284
+                    H2:
+                    - 227
+                    - 475
+            size_mm:
+            - 15
+            - 18.5
+            transfer: H2
+            vias_px:
+                BZ_A:
+                - 342
+                - 556
+                BZ_B:
+                - 221
+                - 445
+                H1:
+                - 307
+                - 626
+                H2:
+                - 125
+                - 441
+            visible_corners_px:
+            -   - 293
+                - 678
+            -   - 58
+                - 435
+            -   - 710
+                - 460
+        error_px: 4
+        face: front
+        image: Primary gallery 2, 800 square
+        option: Single pictured KY-006 module
+        points_px:
+            H1:
+            - 307
+            - 626
+            H1a:
+            - 283
+            - 626
+            H1b:
+            - 331
+            - 626
+            H1c:
+            - 307
+            - 609
+            H1d:
+            - 307
+            - 644
+            H2:
+            - 125
+            - 441
+            H2a:
+            - 102
+            - 441
+            H2b:
+            - 148
+            - 441
+            H2c:
+            - 125
+            - 424
+            H2d:
+            - 125
+            - 457
+            J2.1:
+            - 342
+            - 556
+            J3.1:
+            - 221
+            - 445
+        source: Exposed top face excluding wall. Register by three bare corners and
+            minus side hole. Check plus side hole, buzzer lands and edges.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Exact configured listing front and side gallery photographs.
+    limits: No verified PCB dimension or pitch calibrates the board plane; the raised
+        buzzer diameter cannot serve as a coplanar reference, and the full physical
+        header mapping is not established.
+    needed: Measured PCB, hole and three header centres, complete pin mapping and
+        buzzer envelope.
+    observations: A fitted three-pin header projects from one edge, a cylindrical
+        buzzer sits above the black carrier, and a separate PCB hole is visible at
+        the opposite end. Seller identifies a passive buzzer but does not provide
+        carrier or housing dimensions.
+    option: Single pictured KY-006 module
+shortlist_rank: 87
+sources:
+    listing: https://www.aliexpress.com/item/1005006181524488.html
+study_geometry:
+    basis: Two illustrative tiers around 12.5 mm outside diameter. Height assumed
+        8.5 mm. Thin dark disc locates vent only. Assumed header reach near 6 mm and
+        straight tails omit bends. Contact relief illustrative.
+    boxes:
+    -   - Housing
+        - charcoal
+        - 7.815
+        - 17.25
+        - 0
+        - 7.85
+        - 2.54
+        - 2.5
+    -   - Pin1
+        - silver
+        - 5.16
+        - 21.42
+        - 1
+        - 0.6
+        - 5.8
+        - 0.6
+    -   - Pin2
+        - silver
+        - 7.815
+        - 21.42
+        - 1
+        - 0.6
+        - 5.8
+        - 0.6
+    -   - Pin3
+        - silver
+        - 10.47
+        - 21.42
+        - 1
+        - 0.6
+        - 5.8
+        - 0.6
+    contact_relief_mm: 0.05
+    cylinders:
+    -   - Base
+        - charcoal
+        - 7.65
+        - 9.35
+        - 0.05
+        - 6.25
+        - 2.5
+    -   - Sounder
+        - graphite
+        - 7.65
+        - 9.35
+        - 2.55
+        - 6.05
+        - 6
+    -   - Vent
+        - charcoal
+        - 7.65
+        - 9.35
+        - 8.55
+        - 1.23
+        - 0.05
+study_review:
+    checked: '2026-12-27'
+    evidence: AITEXM ROBOT Choice Store 1005006181524488. Single product, no selector.
+        Gallery 1 and 5 show black PCB, top opening, S at left and minus at right
+        with header down. Gallery 2 resolves TWO openings opposite the row and a separate
+        pair of lands beside plus and minus at the case. Gallery 3 shows S and plus,
+        4 the wall and projecting pins. Description repeats gallery 1, 4, 2 and 3.
+        No manual. Voltage regulator and SMD entries conflict with pictured assembly.
+    option: Single pictured KY-006 module
+    uncertainty: Verify the dimensions, rear pattern, header pitch, unmarked middle
+        pin, polarity, passive operation and drive limits on a sample. Drawing only.
+supplementary_reviews:
+-   checked: '2026-12-27'
+    next_check: Measure both openings, pin centres, vent clearance and thickness.
+        Check polarity and middle contact by continuity.
+    option: Single pictured KY-006 module
+    primary: https://www.aliexpress.com/item/1005006181524488.html
+    question: Can the board size and three header seats be checked independently of
+        the elevated transducer?
+    sources:
+    -   finding: PCB size 18.5 by 15 mm. Hole spacing and diameter claims of 10 and
+            3 mm disagree with photos from both sellers.
+        match: BE-002542 black two-hole PCB with S left, minus right, two-level body
+            and offset plus and minus lands. Front BE-02-2542 and rear BE-04-2542.
+        status: matched
+        url: https://www.xcluma.com/ky-006-ky006-small-passive-buzzer-module
+        use: Bare size and reflected row locations only. Reject printed bore figures.
+            Verify delivered revision.
+    -   finding: Claims 2.54 mm pitch and unused centre.
+        match: Same three-pin family. Larger holes and different rear land pattern.
+        status: candidate
+        url: https://funduino.com/en/products/ky-006-passive-buzzer-alarm-module-for-arduino
+        use: Pitch comparison only. Do not assign centre.
+    -   finding: Also quotes 18.5 by 15 mm.
+        match: Similar carrier with extra Keyes lettering.
+        status: candidate
+        url: https://smartqat.com/products/passive-buzzer-module-5v
+        use: Size comparison only.
+    -   finding: Similar overall dimensions do not resolve this pattern.
+        match: Larger plated bores without the same visible buzzer lands.
+        status: conflict
+        url: https://shillehtek.com/products/ky-006-passive-piezo-buzzer-alarm-module-for-arduino-projects
+        use: No transfer.
+    -   finding: Other revisions circulate under this name.
+        match: MH marked reverse differs in hole pattern and spacing.
+        status: conflict
+        url: https://forum.arduino.cc/t/passive-buzzer-ky-006-wiring/876043
+        use: No transfer of rear or wiring.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: audio
+taxonomy_4_capital: Audio
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: au
+taxonomy_4_length_3: aud
+taxonomy_4_length_4: audi
+taxonomy_4_length_5: audio
+taxonomy_4_upper: AUDIO
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AU
+taxonomy_4_upper_length_3: AUD
+taxonomy_4_upper_length_4: AUDI
+taxonomy_4_upper_length_5: AUDIO
+taxonomy_5: buzzer
+taxonomy_5_capital: Buzzer
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: bu
+taxonomy_5_length_3: buz
+taxonomy_5_length_4: buzz
+taxonomy_5_length_5: buzze
+taxonomy_5_upper: BUZZER
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BU
+taxonomy_5_upper_length_3: BUZ
+taxonomy_5_upper_length_4: BUZZ
+taxonomy_5_upper_length_5: BUZZE
+taxonomy_6: passive
+taxonomy_6_capital: Passive
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pa
+taxonomy_6_length_3: pas
+taxonomy_6_length_4: pass
+taxonomy_6_length_5: passi
+taxonomy_6_upper: PASSIVE
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PA
+taxonomy_6_upper_length_3: PAS
+taxonomy_6_upper_length_4: PASS
+taxonomy_6_upper_length_5: PASSI
+taxonomy_7: ky_006
+taxonomy_7_capital: Ky 006
+taxonomy_7_first_letter: k
+taxonomy_7_first_letter_upper: K
+taxonomy_7_length_1: k
+taxonomy_7_length_2: ky
+taxonomy_7_length_3: ky_
+taxonomy_7_length_4: ky_0
+taxonomy_7_length_5: ky_00
+taxonomy_7_upper: KY_006
+taxonomy_7_upper_length_1: K
+taxonomy_7_upper_length_2: KY
+taxonomy_7_upper_length_3: KY_
+taxonomy_7_upper_length_4: KY_0
+taxonomy_7_upper_length_5: KY_00
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-006 passive buzzer module
+url_chat: ''
+variant: KY-006 passive buzzer
+webpage_aliexpress: https://www.aliexpress.com/item/1005006181524488.html

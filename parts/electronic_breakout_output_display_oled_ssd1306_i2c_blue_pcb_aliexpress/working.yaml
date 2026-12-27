@@ -1,0 +1,754 @@
+bip_39_2_word_array:
+- shuffle
+- magic
+bip_39_2_word_no_space: shufflemagic
+bip_39_2_word_space: shuffle magic
+bip_39_2_word_underscore: shuffle_magic
+bip_39_3_word_array:
+- shuffle
+- magic
+- welcome
+bip_39_3_word_no_space: shufflemagicwelcome
+bip_39_3_word_space: shuffle magic welcome
+bip_39_3_word_underscore: shuffle_magic_welcome
+bip_39_4_word_array:
+- shuffle
+- magic
+- welcome
+- foster
+bip_39_4_word_no_space: shufflemagicwelcomefoster
+bip_39_4_word_space: shuffle magic welcome foster
+bip_39_4_word_underscore: shuffle_magic_welcome_foster
+bip_39_full_array:
+- shuffle
+- magic
+- welcome
+- foster
+- asset
+- taste
+- lonely
+- robot
+- proof
+- habit
+- kingdom
+- bus
+bip_39_full_no_space: shufflemagicwelcomefosterassettastelonelyrobotproofhabitkingdombus
+bip_39_full_space: shuffle magic welcome foster asset taste lonely robot proof habit
+    kingdom bus
+bip_39_full_underscore: shuffle_magic_welcome_foster_asset_taste_lonely_robot_proof_habit_kingdom_bus
+board_revision: null
+breakout_pcb_height: 27.8
+breakout_pcb_width: 27.5
+component_review: null
+components:
+-   item: I2C row
+    marking: GND VCC SCL SDA
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 1
+    status: candidate
+-   item: OLED glass
+    marking: "White 128 \xD7 64 option"
+    quantity: 1
+    status: unmatched
+-   item: Flex tail
+    marking: Folded beneath display
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: SSD1306 seller claim only
+    quantity: 1
+    status: unmatched
+-   item: Address link
+    marking: IIC ADDRESS SELECT
+    status: unmatched
+-   item: Rear device
+    marking: Three leads with unreadable code
+    quantity: 1
+    status: unmatched
+-   item: Resistors and capacitors
+    marking: Rear R and C references
+    status: unmatched
+connections: null
+continuity_review: null
+coordinate_system: Display facing viewer and J1 at top. Hole centres in mm from PCB
+    centre with +Y up. Connector and panel coordinates in mm from top left with +Y
+    down.
+corner_radius_mm: 0
+description: Four-pin I2C OLED display module with a 0.96-inch 128 by 64 pixel white
+    display.
+directory: parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+electronics:
+    function: "Two-wire 128 \xD7 64 monochrome display."
+    matching_notes: Four positions on the seller 2.54 mm pitch match the candidate
+        header land pattern. No verified display assembly or controller package match.
+    placement_assumption: Rear header clearance based on gallery 2. Bare pads may
+        be supplied instead.
+    unknowns: Verify strap setting, address, pull-ups, supply limits, fitted header
+        and mechanical stack.
+geometry_evidence:
+    limits: Rectangular clearance outline only. The drawing and photo show a bottom
+        ribbon recess whose exact width and depth need measurement. Do not fill that
+        space with a mounting feature. Thickness, square corners, panel depth, rear
+        header and flex fold are assumptions. PCB material and mechanical stack tolerances
+        unknown.
+    mounting: "Gallery 6 specifies 23.500 \xD7 23.800 mm centres, 2 mm from edges,\
+        \ four R1.00 openings. Half spans give \xB111.75 and \xB111.90 mm. The 7.62\
+        \ mm row is centred horizontally. The header inset is estimated at 1.5 mm\
+        \ by comparison with the 2 mm bore offset."
+    note: Drawing claims PCB 27.500 +/- 0.5 mm wide and 27.800 +/- 0.2 mm high. Dimensions
+        are seller claims, not physical measurements; confirm selected unit and mounting
+        centres.
+    panel: "Gallery 6 shows 26.700 \xB10.2 \xD7 19.260 \xB10.2 mm panel, 0.4 mm side\
+        \ inset and 4.27 mm top inset. Active area 21.744 \xD7 10.864 mm starts at\
+        \ (2.878, 6.370) mm."
+    source: Seller gallery dimension drawing; front view with header at top. Width
+        is parallel to the header; height is perpendicular.
+hole_diameter_mm: 2
+id: electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+identity_evidence: Selected White 1pcs image shows a blue four-hole OLED carrier and
+    four pads labelled GND VCC SCL SDA. Seller title and description identify SSD1306
+    and 128x64.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 9.94
+        - 1.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - VCC
+        - SCL
+        - SDA
+    kind: mixed
+    mask: Blue
+    model_note: Glass, active area, flex and rear pins are clearance estimates. The
+        bounding rectangle encloses the unmeasured flex recess. Verify the actual
+        connector before use.
+    numbering: Left to right from GND as drawn by the seller.
+    orientation: Display facing you, header at top and flex below.
+    pin_descriptions:
+        GND: Supply return and signal reference.
+        SCL: I2C serial clock from the host.
+        SDA: Bidirectional I2C serial data.
+        VCC: Display supply. Confirm the voltage range.
+    pinout_note: White 1pcs front view. Do not transfer the supply order to a different
+        carrier.
+    placement: Centred 7.62 mm span with provisional 1.5 mm top inset.
+    row_order: J1 GND VCC SCL SDA.
+    survey:
+    -   - Selected panel
+        - "White 128 \xD7 64 pixels"
+    -   - Mounting
+        - "Round holes on 23.5 \xD7 23.8 mm centres"
+    -   - Rear clearance
+        - Check pin length and flex fold
+    -   - Address
+        - Inspect IIC ADDRESS SELECT before use
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - The interface diagram claims 2.2-5.5 V while sample wiring and description state
+        3.3-5 V; confirm the selected hardware before using either range.
+    item: '1005006141235306'
+    observations:
+    - The selected option image shows four pads labelled GND VCC SCL SDA from left
+        to right with the display facing forward and header at the top.
+    - The seller description identifies SSD1306, 128 x 64 pixels and I2C/IIC; the
+        option label is White 1pcs.
+    - The gallery diagram shows four corner holes, 2.54 mm header pitch, and a nominal
+        27.5 by 27.8 mm PCB.
+    selected_variant: 'Color: White 1pcs'
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: YouKeyi Store
+md5: c770bbe52e00dbbc60edd9ac4d05ea8f
+md5_10: c770bbe52e
+md5_10_upper: C770BBE52E
+md5_5: c770b
+md5_5_upper: C770B
+md5_6: c770bb
+md5_6_alpha: 7s5a3f
+md5_6_alpha_legacy: 7s5a3
+md5_6_alpha_upper: 7S5A3F
+md5_6_upper: C770BB
+measurements: null
+mounting_holes:
+-   - -11.75
+    - 11.9
+-   - 11.75
+    - 11.9
+-   - -11.75
+    - -11.9
+-   - 11.75
+    - -11.9
+name: Electronic Breakout Output Display Oled Ssd1306 I2C Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display Oled Ssd1306 I2C Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Oled Ssd1306 I2C Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Oled Ssd1306 I2C Blue Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Oled Ssd1306 I2C Blue Pcb Aliexpress
+name_space: electronic breakout output display oled ssd1306 i2c blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY OLED SSD1306 I2C BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: shuffle magic welcome foster
+            bip_39_4_word_underscore: shuffle_magic_welcome_foster
+            board_revision: null
+            breakout_pcb_height: 27.8
+            breakout_pcb_width: 27.5
+            component_review: null
+            components:
+            -   item: I2C row
+                marking: GND VCC SCL SDA
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 1
+                status: candidate
+            -   item: OLED glass
+                marking: "White 128 \xD7 64 option"
+                quantity: 1
+                status: unmatched
+            -   item: Flex tail
+                marking: Folded beneath display
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: SSD1306 seller claim only
+                quantity: 1
+                status: unmatched
+            -   item: Address link
+                marking: IIC ADDRESS SELECT
+                status: unmatched
+            -   item: Rear device
+                marking: Three leads with unreadable code
+                quantity: 1
+                status: unmatched
+            -   item: Resistors and capacitors
+                marking: Rear R and C references
+                status: unmatched
+            connections: null
+            continuity_review: null
+            coordinate_system: Display facing viewer and J1 at top. Hole centres in
+                mm from PCB centre with +Y up. Connector and panel coordinates in
+                mm from top left with +Y down.
+            corner_radius_mm: 0
+            description: Four-pin I2C OLED display module with a 0.96-inch 128 by
+                64 pixel white display.
+            directory: parts\electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+            electronics:
+                function: "Two-wire 128 \xD7 64 monochrome display."
+                matching_notes: Four positions on the seller 2.54 mm pitch match the
+                    candidate header land pattern. No verified display assembly or
+                    controller package match.
+                placement_assumption: Rear header clearance based on gallery 2. Bare
+                    pads may be supplied instead.
+                unknowns: Verify strap setting, address, pull-ups, supply limits,
+                    fitted header and mechanical stack.
+            geometry_evidence:
+                limits: Rectangular clearance outline only. The drawing and photo
+                    show a bottom ribbon recess whose exact width and depth need measurement.
+                    Do not fill that space with a mounting feature. Thickness, square
+                    corners, panel depth, rear header and flex fold are assumptions.
+                    PCB material and mechanical stack tolerances unknown.
+                mounting: "Gallery 6 specifies 23.500 \xD7 23.800 mm centres, 2 mm\
+                    \ from edges, four R1.00 openings. Half spans give \xB111.75 and\
+                    \ \xB111.90 mm. The 7.62 mm row is centred horizontally. The header\
+                    \ inset is estimated at 1.5 mm by comparison with the 2 mm bore\
+                    \ offset."
+                note: Drawing claims PCB 27.500 +/- 0.5 mm wide and 27.800 +/- 0.2
+                    mm high. Dimensions are seller claims, not physical measurements;
+                    confirm selected unit and mounting centres.
+                panel: "Gallery 6 shows 26.700 \xB10.2 \xD7 19.260 \xB10.2 mm panel,\
+                    \ 0.4 mm side inset and 4.27 mm top inset. Active area 21.744\
+                    \ \xD7 10.864 mm starts at (2.878, 6.370) mm."
+                source: Seller gallery dimension drawing; front view with header at
+                    top. Width is parallel to the header; height is perpendicular.
+            hole_diameter_mm: 2
+            identity_evidence: Selected White 1pcs image shows a blue four-hole OLED
+                carrier and four pads labelled GND VCC SCL SDA. Seller title and description
+                identify SSD1306 and 128x64.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 9.94
+                    - 1.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                    - SCL
+                    - SDA
+                kind: mixed
+                mask: Blue
+                model_note: Glass, active area, flex and rear pins are clearance estimates.
+                    The bounding rectangle encloses the unmeasured flex recess. Verify
+                    the actual connector before use.
+                numbering: Left to right from GND as drawn by the seller.
+                orientation: Display facing you, header at top and flex below.
+                pin_descriptions:
+                    GND: Supply return and signal reference.
+                    SCL: I2C serial clock from the host.
+                    SDA: Bidirectional I2C serial data.
+                    VCC: Display supply. Confirm the voltage range.
+                pinout_note: White 1pcs front view. Do not transfer the supply order
+                    to a different carrier.
+                placement: Centred 7.62 mm span with provisional 1.5 mm top inset.
+                row_order: J1 GND VCC SCL SDA.
+                survey:
+                -   - Selected panel
+                    - "White 128 \xD7 64 pixels"
+                -   - Mounting
+                    - "Round holes on 23.5 \xD7 23.8 mm centres"
+                -   - Rear clearance
+                    - Check pin length and flex fold
+                -   - Address
+                    - Inspect IIC ADDRESS SELECT before use
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - The interface diagram claims 2.2-5.5 V while sample wiring and description
+                    state 3.3-5 V; confirm the selected hardware before using either
+                    range.
+                item: '1005006141235306'
+                observations:
+                - The selected option image shows four pads labelled GND VCC SCL SDA
+                    from left to right with the display facing forward and header
+                    at the top.
+                - The seller description identifies SSD1306, 128 x 64 pixels and I2C/IIC;
+                    the option label is White 1pcs.
+                - The gallery diagram shows four corner holes, 2.54 mm header pitch,
+                    and a nominal 27.5 by 27.8 mm PCB.
+                selected_variant: 'Color: White 1pcs'
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: YouKeyi Store
+            md5: c770bbe52e00dbbc60edd9ac4d05ea8f
+            md5_6_alpha: 7s5a3f
+            md5_6_alpha_legacy: 7s5a3
+            md5_6_alpha_upper: 7S5A3F
+            measurements: null
+            mounting_holes:
+            -   - -11.75
+                - 11.9
+            -   - 11.75
+                - 11.9
+            -   - -11.75
+                - -11.9
+            -   - 11.75
+                - -11.9
+            name: electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Oled Ssd1306 I2C Blue
+                Pcb Aliexpress
+            name_space: electronic breakout output display oled ssd1306 i2c blue pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY OLED SSD1306 I2C BLUE PCB
+                ALIEXPRESS
+            open_questions:
+            - Confirm actual PCB outline, hole centres, thickness and selected unit
+                pin order by measurement.
+            - Verify the controller and safe supply and logic voltages for the supplied
+                revision.
+            part_number_aliexpress: '1005006141235306'
+            pinout_review: null
+            schematic_review: null
+            shortlist_rank: 3
+            sources:
+                listing: https://www.aliexpress.com/item/1005006141235306.html
+            study_geometry:
+                basis: Seller panel and active window in XY. Assumed depths and rear
+                    pin lengths. Dark surface denotes the inactive screen.
+                boxes:
+                -   - Glass
+                    - charcoal
+                    - 13.75
+                    - 13.9
+                    - 0
+                    - 26.7
+                    - 19.26
+                    - 1.5
+                -   - Window
+                    - graphite
+                    - 13.75
+                    - 11.802
+                    - 1.5
+                    - 21.744
+                    - 10.864
+                    - 0.1
+                -   - Flex
+                    - amber
+                    - 13.75
+                    - 25
+                    - 0
+                    - 10
+                    - 3
+                    - 0.2
+                -   - Tail
+                    - amber
+                    - 13.75
+                    - 23
+                    - -1.8
+                    - 10
+                    - 7
+                    - 0.2
+                -   - Header
+                    - charcoal
+                    - 13.75
+                    - 1.5
+                    - -4.14
+                    - 10.16
+                    - 2.54
+                    - 2.54
+                -   - GND
+                    - silver
+                    - 9.94
+                    - 1.5
+                    - -10.14
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - VCC
+                    - silver
+                    - 12.48
+                    - 1.5
+                    - -10.14
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - SCL
+                    - silver
+                    - 15.02
+                    - 1.5
+                    - -10.14
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - SDA
+                    - silver
+                    - 17.56
+                    - 1.5
+                    - -10.14
+                    - 0.64
+                    - 0.64
+                    - 6
+            study_review:
+                checked: '2026-12-22'
+                evidence:
+                - Option zoom and gallery 1 show GND VCC SCL SDA above the glass.
+                    Three display colours are illustrated. The selected white image
+                    has four round corner holes.
+                - Gallery 2 shows a rear four-pin header, IIC ADDRESS SELECT, a small
+                    three-lead package, passives and a folded copper flex. No readable
+                    controller code.
+                - Gallery 3 and 4 are wiring examples with elongated mounting slots.
+                    Their hole shape differs from the selected unit.
+                - Gallery 5 shows GND VCC SCL SDA. Gallery 6 numbers these 1 to 4
+                    left to right. Remaining images illustrate display colours.
+                - "Expanded description says SSD1306 and I2C. Specifications confirm\
+                    \ 128 \xD7 64. The seller voltage ranges still disagree."
+                option: White 1pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: oled
+            taxonomy_6: ssd1306
+            taxonomy_7: i2c
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: SSD1306 I2C white OLED module
+            url_chat: ''
+            variant: White 1pcs, four-pin I2C display on blue PCB
+            verification: null
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006141235306.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress
+open_questions:
+- Confirm actual PCB outline, hole centres, thickness and selected unit pin order
+    by measurement.
+- Verify the controller and safe supply and logic voltages for the supplied revision.
+part_number_aliexpress: '1005006141235306'
+pinout_review: null
+schematic_review: null
+shortlist_rank: 3
+sources:
+    listing: https://www.aliexpress.com/item/1005006141235306.html
+study_geometry:
+    basis: Seller panel and active window in XY. Assumed depths and rear pin lengths.
+        Dark surface denotes the inactive screen.
+    boxes:
+    -   - Glass
+        - charcoal
+        - 13.75
+        - 13.9
+        - 0
+        - 26.7
+        - 19.26
+        - 1.5
+    -   - Window
+        - graphite
+        - 13.75
+        - 11.802
+        - 1.5
+        - 21.744
+        - 10.864
+        - 0.1
+    -   - Flex
+        - amber
+        - 13.75
+        - 25
+        - 0
+        - 10
+        - 3
+        - 0.2
+    -   - Tail
+        - amber
+        - 13.75
+        - 23
+        - -1.8
+        - 10
+        - 7
+        - 0.2
+    -   - Header
+        - charcoal
+        - 13.75
+        - 1.5
+        - -4.14
+        - 10.16
+        - 2.54
+        - 2.54
+    -   - GND
+        - silver
+        - 9.94
+        - 1.5
+        - -10.14
+        - 0.64
+        - 0.64
+        - 6
+    -   - VCC
+        - silver
+        - 12.48
+        - 1.5
+        - -10.14
+        - 0.64
+        - 0.64
+        - 6
+    -   - SCL
+        - silver
+        - 15.02
+        - 1.5
+        - -10.14
+        - 0.64
+        - 0.64
+        - 6
+    -   - SDA
+        - silver
+        - 17.56
+        - 1.5
+        - -10.14
+        - 0.64
+        - 0.64
+        - 6
+study_review:
+    checked: '2026-12-22'
+    evidence:
+    - Option zoom and gallery 1 show GND VCC SCL SDA above the glass. Three display
+        colours are illustrated. The selected white image has four round corner holes.
+    - Gallery 2 shows a rear four-pin header, IIC ADDRESS SELECT, a small three-lead
+        package, passives and a folded copper flex. No readable controller code.
+    - Gallery 3 and 4 are wiring examples with elongated mounting slots. Their hole
+        shape differs from the selected unit.
+    - Gallery 5 shows GND VCC SCL SDA. Gallery 6 numbers these 1 to 4 left to right.
+        Remaining images illustrate display colours.
+    - "Expanded description says SSD1306 and I2C. Specifications confirm 128 \xD7\
+        \ 64. The seller voltage ranges still disagree."
+    option: White 1pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: oled
+taxonomy_5_capital: Oled
+taxonomy_5_first_letter: o
+taxonomy_5_first_letter_upper: O
+taxonomy_5_length_1: o
+taxonomy_5_length_2: ol
+taxonomy_5_length_3: ole
+taxonomy_5_length_4: oled
+taxonomy_5_length_5: oled
+taxonomy_5_upper: OLED
+taxonomy_5_upper_length_1: O
+taxonomy_5_upper_length_2: OL
+taxonomy_5_upper_length_3: OLE
+taxonomy_5_upper_length_4: OLED
+taxonomy_5_upper_length_5: OLED
+taxonomy_6: ssd1306
+taxonomy_6_capital: Ssd1306
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: ss
+taxonomy_6_length_3: ssd
+taxonomy_6_length_4: ssd1
+taxonomy_6_length_5: ssd13
+taxonomy_6_upper: SSD1306
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SS
+taxonomy_6_upper_length_3: SSD
+taxonomy_6_upper_length_4: SSD1
+taxonomy_6_upper_length_5: SSD13
+taxonomy_7: i2c
+taxonomy_7_capital: I2C
+taxonomy_7_first_letter: i
+taxonomy_7_first_letter_upper: I
+taxonomy_7_length_1: i
+taxonomy_7_length_2: i2
+taxonomy_7_length_3: i2c
+taxonomy_7_length_4: i2c
+taxonomy_7_length_5: i2c
+taxonomy_7_upper: I2C
+taxonomy_7_upper_length_1: I
+taxonomy_7_upper_length_2: I2
+taxonomy_7_upper_length_3: I2C
+taxonomy_7_upper_length_4: I2C
+taxonomy_7_upper_length_5: I2C
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: SSD1306 I2C white OLED module
+url_chat: ''
+variant: White 1pcs, four-pin I2C display on blue PCB
+verification: null
+webpage_aliexpress: https://www.aliexpress.com/item/1005006141235306.html

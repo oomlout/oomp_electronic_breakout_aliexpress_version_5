@@ -4,9 +4,11 @@ For connector studies, include the signal descriptions and check the labelled ou
 
 Keep breakout dimensions in `breakout_pcb_width` and `breakout_pcb_height` in millimetres. Omit board sizes from taxonomy fields and folder names. Retain the board colour when known, such as `red_pcb`, and a separate channel count for relay variants.
 
-For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact configured item in the visible in-app browser first. If the listing or its evidence fails to load, pause and ask the user for help. Never look for it elsewhere. Build only the requested IDs, one at a time, with `.\make <oomp_id>`. For a relay, follow [AGENT_RELAY.md](AGENT_RELAY.md) and require the full connector study.
+For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact configured item in the visible in-app browser first. For gaps in registered boards, use [supplementary sources](kicad_agents/SUPPLEMENTARY.md) after the primary check. Keep the original item and option as the identity anchor. For a single intake, pause and ask for help when evidence fails. For the [Terra catalogue queue](kicad_agents/TERRA_FULL_INGEST.md#blocked-boards), log any unresolved board-specific failure and immediately continue with the next pending ID. Pause the batch only for a shared blocker. Build only the requested IDs, one at a time, with `.\make <oomp_id>`. For a relay, follow [AGENT_RELAY.md](AGENT_RELAY.md) and require the full connector study.
 
 Keep paired `README.md` and `README_AI.md` files in the project root and generated part folders. Put the purpose, main image, AI origin and finished-file links in the short overview. Keep provenance, reproducible commands, assumptions and open checks in the AI guide. Link existing assets in `oomp_normalized/` directly when present. Run `python action_generate_readmes.py` for a documentation-only refresh and keep manual notes outside the generated markers.
+
+After updating drawings, run `action_documentation_regenerate.bat` to refresh the A4 book, gallery, paired READMEs and navigation. Use `action_documentation_regenerate_all.bat` when the featured boards or their drawings change. It also rebuilds the packed Blender scene. Keep the complete dimensioned A4 sheet beneath each model. See [catalogue maintenance](README_AI.md#catalogue-maintenance).
 
 Create and maintain one [source definition](config/part_details/README.md) per part in
 `config/part_details/<oomp-id>/working.yaml`. Read it before starting work on that part.

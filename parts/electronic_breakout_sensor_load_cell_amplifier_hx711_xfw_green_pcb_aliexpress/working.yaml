@@ -1,0 +1,901 @@
+bip_39_2_word_array:
+- goddess
+- speak
+bip_39_2_word_no_space: goddessspeak
+bip_39_2_word_space: goddess speak
+bip_39_2_word_underscore: goddess_speak
+bip_39_3_word_array:
+- goddess
+- speak
+- quick
+bip_39_3_word_no_space: goddessspeakquick
+bip_39_3_word_space: goddess speak quick
+bip_39_3_word_underscore: goddess_speak_quick
+bip_39_4_word_array:
+- goddess
+- speak
+- quick
+- license
+bip_39_4_word_no_space: goddessspeakquicklicense
+bip_39_4_word_space: goddess speak quick license
+bip_39_4_word_underscore: goddess_speak_quick_license
+bip_39_full_array:
+- goddess
+- speak
+- quick
+- license
+- page
+- various
+- flat
+- copy
+- nominee
+- oblige
+- squirrel
+- proud
+bip_39_full_no_space: goddessspeakquicklicensepagevariousflatcopynomineeobligesquirrelproud
+bip_39_full_space: goddess speak quick license page various flat copy nominee oblige
+    squirrel proud
+bip_39_full_underscore: goddess_speak_quick_license_page_various_flat_copy_nominee_oblige_squirrel_proud
+breakout_pcb_height: 23.5
+breakout_pcb_width: 15.5
+components:
+-   item: Solder lands
+    marking: GND DT SCK VCC / E+ E- A- A+ B- B+
+    quantity: 10
+    status: unmatched
+-   item: Loose header accessory
+    marking: Straight male strip
+    quantity: 1
+    status: unmatched
+-   item: ADC
+    marking: HX711 per seller
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    status: unmatched
+coordinate_system: Component face up, host row at top, bridge row at bottom; positions
+    from upper left, +X right and +Y down, mm.
+corner_radius_mm: 0
+description: Mini HX711 weighing amplifier carrier with separate bridge and host connection
+    rows.
+directory: parts/electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+electronics:
+    function: HX711 load-cell amplifier and ADC with host and bridge contacts.
+    matching_notes: Photo shows loose straight header; local 2.54 mm headers are possible
+        accessories. Contact copper and drilling are not established.
+    placement_assumption: Green component face up, host contacts at top and bridge
+        contacts below.
+    unknowns: Actual land pattern and distances to board edges, converter marking
+        and load-cell compatibility.
+geometry_evidence:
+    basis: "Selected Only MINI HX711 front photograph: PCB spans approximately x196\u2013\
+        342 and y136\u2013358 pixels; bottom row centers x209,233,257,281,305,329\
+        \ at y347, top row x234,258,282,306 at y156. Assuming 2.54 mm pitch gives\
+        \ about 9.45 pixels/mm and provisional 15.5 x 23.5 mm outline."
+    contacts: Host centers approximately [4.0,2.1] to [11.62,2.1], bridge centers
+        [1.4,22.3] to [14.1,22.3]; 2.54 mm pitch assumed. 1.8 mm circles approximate
+        visible bright contact region only. Lower row marker bottom edge is about
+        0.3 mm from estimated outline; the actual copper, drilling and their clearance
+        are unknown.
+    limits: Image and assumed pitch are not measurements. Verify board outline and
+        all contacts, especially edge copper and drilled holes, on a specimen. Thickness
+        1.6 mm and square corners assumed.
+id: electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+identity_evidence: Selected Only MINI HX711 option shows green PCB marked XFW-HX711
+    with separate 4-pad host and 6-pad bridge rows and loose header.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 4.0
+        - 2.1
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.54
+        - 2.1
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - DT
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.08
+        - 2.1
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SCK
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.62
+        - 2.1
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - VCC
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.4
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - E+
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 3.94
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - E-
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.48
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - A-
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.02
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J8
+        signals:
+        - A+
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.56
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - B-
+        size_mm:
+        - 1.8
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.1
+        - 22.3
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J10
+        signals:
+        - B+
+        size_mm:
+        - 1.8
+        - 1.8
+    kind: mixed
+    land_location_note: Ten drawing-only contact locations; actual copper extents
+        and drill sizes unverified. Lower markers lie close to estimated PCB edge,
+        so actual clearance needs measurement.
+    mask: Green
+    model_note: No inferred copper, drills or fitted header; marker sizes approximate
+        visible bright areas, clearance bodies are illustrative.
+    mounting_note: No separate mounting holes visible.
+    numbering: Host row left to right then bridge row left to right; independent contact
+        locations.
+    orientation: Component face up, host row top and bridge row bottom.
+    pin_descriptions:
+        A+: Channel A differential positive.
+        A-: Channel A differential negative.
+        B+: Channel B differential positive.
+        B-: Channel B differential negative.
+        DT: Serial data output.
+        E+: Bridge excitation positive.
+        E-: Bridge excitation negative.
+        GND: Supply return.
+        SCK: Serial clock input.
+        VCC: Supply input; seller claims 2.6 to 5.5 V.
+    pinout_note: Confirm all positions, pin labels, copper and drill geometry and
+        edge clearance on a physical board.
+    placement: Photo-estimated positions and outline scaled using assumed 2.54 mm
+        row pitch.
+    row_order: GND DT SCK VCC / E+ E- A- A+ B- B+
+    survey:
+    -   - Host
+        - GND DT SCK VCC
+    -   - Bridge
+        - E+ E- A- A+ B- B+
+    -   - Contacts
+        - Ten drawing-only locations
+    -   - Outline
+        - Photo-scaled estimate only
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Generic specification labels the device a Hall sensor and biosensor; these do
+        not describe the HX711 amplifier board.
+    item: '1005006827930173'
+    observations:
+    - Selected image shows green XFW-HX711 PCB, four host pads and six bridge pads,
+        and separate straight header strip.
+    - Host labels in zoomed option image read GND, DT, SCK and VCC; bridge row appears
+        labelled E+, E-, A-, A+, B-, B+ and needs close confirmation.
+    - Seller description claims 2.6 to 5.5 V operation and gives sample load-cell
+        wiring; it also covers separate load-cell options.
+    selected_variant: Only MINI HX711
+    source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: Estardyn Choice Store
+md5: 643a1abec099efe316218095f3074ed6
+md5_10: 643a1abec0
+md5_10_upper: 643A1ABEC0
+md5_5: 643a1
+md5_5_upper: 643A1
+md5_6: 643a1a
+md5_6_alpha: 3ws9my
+md5_6_alpha_legacy: 3ws9m
+md5_6_alpha_upper: 3WS9MY
+md5_6_upper: 643A1A
+mounting_holes: []
+name: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw Green Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw Green Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw Green Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw Green Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw Green Pcb Aliexpress
+name_space: electronic breakout sensor load cell amplifier hx711 xfw green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR LOAD CELL AMPLIFIER HX711 XFW GREEN PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: goddess speak quick license
+            bip_39_4_word_underscore: goddess_speak_quick_license
+            breakout_pcb_height: 23.5
+            breakout_pcb_width: 15.5
+            components:
+            -   item: Solder lands
+                marking: GND DT SCK VCC / E+ E- A- A+ B- B+
+                quantity: 10
+                status: unmatched
+            -   item: Loose header accessory
+                marking: Straight male strip
+                quantity: 1
+                status: unmatched
+            -   item: ADC
+                marking: HX711 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                status: unmatched
+            coordinate_system: Component face up, host row at top, bridge row at bottom;
+                positions from upper left, +X right and +Y down, mm.
+            corner_radius_mm: 0
+            description: Mini HX711 weighing amplifier carrier with separate bridge
+                and host connection rows.
+            directory: parts\electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+            electronics:
+                function: HX711 load-cell amplifier and ADC with host and bridge contacts.
+                matching_notes: Photo shows loose straight header; local 2.54 mm headers
+                    are possible accessories. Contact copper and drilling are not
+                    established.
+                placement_assumption: Green component face up, host contacts at top
+                    and bridge contacts below.
+                unknowns: Actual land pattern and distances to board edges, converter
+                    marking and load-cell compatibility.
+            geometry_evidence:
+                basis: "Selected Only MINI HX711 front photograph: PCB spans approximately\
+                    \ x196\u2013342 and y136\u2013358 pixels; bottom row centers x209,233,257,281,305,329\
+                    \ at y347, top row x234,258,282,306 at y156. Assuming 2.54 mm\
+                    \ pitch gives about 9.45 pixels/mm and provisional 15.5 x 23.5\
+                    \ mm outline."
+                contacts: Host centers approximately [4.0,2.1] to [11.62,2.1], bridge
+                    centers [1.4,22.3] to [14.1,22.3]; 2.54 mm pitch assumed. 1.8
+                    mm circles approximate visible bright contact region only. Lower
+                    row marker bottom edge is about 0.3 mm from estimated outline;
+                    the actual copper, drilling and their clearance are unknown.
+                limits: Image and assumed pitch are not measurements. Verify board
+                    outline and all contacts, especially edge copper and drilled holes,
+                    on a specimen. Thickness 1.6 mm and square corners assumed.
+            identity_evidence: Selected Only MINI HX711 option shows green PCB marked
+                XFW-HX711 with separate 4-pad host and 6-pad bridge rows and loose
+                header.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 4.0
+                    - 2.1
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.54
+                    - 2.1
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - DT
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.08
+                    - 2.1
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SCK
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.62
+                    - 2.1
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - VCC
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.4
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - E+
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 3.94
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - E-
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.48
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - A-
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.02
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J8
+                    signals:
+                    - A+
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.56
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - B-
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.1
+                    - 22.3
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J10
+                    signals:
+                    - B+
+                    size_mm:
+                    - 1.8
+                    - 1.8
+                kind: mixed
+                land_location_note: Ten drawing-only contact locations; actual copper
+                    extents and drill sizes unverified. Lower markers lie close to
+                    estimated PCB edge, so actual clearance needs measurement.
+                mask: Green
+                model_note: No inferred copper, drills or fitted header; marker sizes
+                    approximate visible bright areas, clearance bodies are illustrative.
+                mounting_note: No separate mounting holes visible.
+                numbering: Host row left to right then bridge row left to right; independent
+                    contact locations.
+                orientation: Component face up, host row top and bridge row bottom.
+                pin_descriptions:
+                    A+: Channel A differential positive.
+                    A-: Channel A differential negative.
+                    B+: Channel B differential positive.
+                    B-: Channel B differential negative.
+                    DT: Serial data output.
+                    E+: Bridge excitation positive.
+                    E-: Bridge excitation negative.
+                    GND: Supply return.
+                    SCK: Serial clock input.
+                    VCC: Supply input; seller claims 2.6 to 5.5 V.
+                pinout_note: Confirm all positions, pin labels, copper and drill geometry
+                    and edge clearance on a physical board.
+                placement: Photo-estimated positions and outline scaled using assumed
+                    2.54 mm row pitch.
+                row_order: GND DT SCK VCC / E+ E- A- A+ B- B+
+                survey:
+                -   - Host
+                    - GND DT SCK VCC
+                -   - Bridge
+                    - E+ E- A- A+ B- B+
+                -   - Contacts
+                    - Ten drawing-only locations
+                -   - Outline
+                    - Photo-scaled estimate only
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Generic specification labels the device a Hall sensor and biosensor;
+                    these do not describe the HX711 amplifier board.
+                item: '1005006827930173'
+                observations:
+                - Selected image shows green XFW-HX711 PCB, four host pads and six
+                    bridge pads, and separate straight header strip.
+                - Host labels in zoomed option image read GND, DT, SCK and VCC; bridge
+                    row appears labelled E+, E-, A-, A+, B-, B+ and needs close confirmation.
+                - Seller description claims 2.6 to 5.5 V operation and gives sample
+                    load-cell wiring; it also covers separate load-cell options.
+                selected_variant: Only MINI HX711
+                source: Exact AliExpress item in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: Estardyn Choice Store
+            md5: 643a1abec099efe316218095f3074ed6
+            md5_6_alpha: 3ws9my
+            md5_6_alpha_legacy: 3ws9m
+            md5_6_alpha_upper: 3WS9MY
+            mounting_holes: []
+            name: electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Load Cell Amplifier Hx711 Xfw
+                Green Pcb Aliexpress
+            name_space: electronic breakout sensor load cell amplifier hx711 xfw green
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR LOAD CELL AMPLIFIER HX711 XFW GREEN
+                PCB ALIEXPRESS
+            open_questions:
+            - Measure PCB dimensions, row spacing, pad pitch and component heights.
+            - Confirm all bridge pad labels and host pin orientation and converter
+                marking on the physical board.
+            - Verify compatibility and wiring with the specific load cell used later.
+            part_number_aliexpress: '1005006827930173'
+            shortlist_rank: 30
+            sources:
+                listing: https://www.aliexpress.com/item/1005006827930173.html
+            study_geometry:
+                basis: ADC clearance box estimated from front photo; loose header,
+                    leads and small parts omitted. Thin markers represent contact
+                    positions, not copper.
+                boxes:
+                -   - ADC
+                    - charcoal
+                    - 7.8
+                    - 9.6
+                    - 0
+                    - 10.6
+                    - 3.6
+                    - 1.5
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected photo shows loose straight header, green XFW-HX711 PCB,
+                    four top and six lower exposed contact locations; no separate
+                    mounting holes visible.
+                - Top labels left to right GND DT SCK VCC; lower labels left to right
+                    E+ E- A- A+ B- B+.
+                - "Seller description claims 2.6\u20135.5 V and presents example load\
+                    \ cell wiring. Sensor and header shown separately are not fitted\
+                    \ to this model."
+                option: Only MINI HX711
+                uncertainty: Measure board and contact centers, copper and drill geometry,
+                    edge clearances, actual chip marking and operating characteristics.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: load_cell_amplifier
+            taxonomy_5: hx711
+            taxonomy_6: xfw
+            taxonomy_7: green_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HX711 load-cell amplifier, green PCB
+            url_chat: ''
+            variant: Green XFW-HX711 carrier from Only MINI HX711 option; load cell
+                is excluded.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006827930173.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_load_cell_amplifier_hx711_xfw_green_pcb_aliexpress
+open_questions:
+- Measure PCB dimensions, row spacing, pad pitch and component heights.
+- Confirm all bridge pad labels and host pin orientation and converter marking on
+    the physical board.
+- Verify compatibility and wiring with the specific load cell used later.
+part_number_aliexpress: '1005006827930173'
+shortlist_rank: 30
+sources:
+    listing: https://www.aliexpress.com/item/1005006827930173.html
+study_geometry:
+    basis: ADC clearance box estimated from front photo; loose header, leads and small
+        parts omitted. Thin markers represent contact positions, not copper.
+    boxes:
+    -   - ADC
+        - charcoal
+        - 7.8
+        - 9.6
+        - 0
+        - 10.6
+        - 3.6
+        - 1.5
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected photo shows loose straight header, green XFW-HX711 PCB, four top and
+        six lower exposed contact locations; no separate mounting holes visible.
+    - Top labels left to right GND DT SCK VCC; lower labels left to right E+ E- A-
+        A+ B- B+.
+    - "Seller description claims 2.6\u20135.5 V and presents example load cell wiring.\
+        \ Sensor and header shown separately are not fitted to this model."
+    option: Only MINI HX711
+    uncertainty: Measure board and contact centers, copper and drill geometry, edge
+        clearances, actual chip marking and operating characteristics.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: load_cell_amplifier
+taxonomy_4_capital: Load Cell Amplifier
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: lo
+taxonomy_4_length_3: loa
+taxonomy_4_length_4: load
+taxonomy_4_length_5: load_
+taxonomy_4_upper: LOAD_CELL_AMPLIFIER
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LO
+taxonomy_4_upper_length_3: LOA
+taxonomy_4_upper_length_4: LOAD
+taxonomy_4_upper_length_5: LOAD_
+taxonomy_5: hx711
+taxonomy_5_capital: Hx711
+taxonomy_5_first_letter: h
+taxonomy_5_first_letter_upper: H
+taxonomy_5_length_1: h
+taxonomy_5_length_2: hx
+taxonomy_5_length_3: hx7
+taxonomy_5_length_4: hx71
+taxonomy_5_length_5: hx711
+taxonomy_5_upper: HX711
+taxonomy_5_upper_length_1: H
+taxonomy_5_upper_length_2: HX
+taxonomy_5_upper_length_3: HX7
+taxonomy_5_upper_length_4: HX71
+taxonomy_5_upper_length_5: HX711
+taxonomy_6: xfw
+taxonomy_6_capital: Xfw
+taxonomy_6_first_letter: x
+taxonomy_6_first_letter_upper: X
+taxonomy_6_length_1: x
+taxonomy_6_length_2: xf
+taxonomy_6_length_3: xfw
+taxonomy_6_length_4: xfw
+taxonomy_6_length_5: xfw
+taxonomy_6_upper: XFW
+taxonomy_6_upper_length_1: X
+taxonomy_6_upper_length_2: XF
+taxonomy_6_upper_length_3: XFW
+taxonomy_6_upper_length_4: XFW
+taxonomy_6_upper_length_5: XFW
+taxonomy_7: green_pcb
+taxonomy_7_capital: Green Pcb
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gr
+taxonomy_7_length_3: gre
+taxonomy_7_length_4: gree
+taxonomy_7_length_5: green
+taxonomy_7_upper: GREEN_PCB
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GR
+taxonomy_7_upper_length_3: GRE
+taxonomy_7_upper_length_4: GREE
+taxonomy_7_upper_length_5: GREEN
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HX711 load-cell amplifier, green PCB
+url_chat: ''
+variant: Green XFW-HX711 carrier from Only MINI HX711 option; load cell is excluded.
+webpage_aliexpress: https://www.aliexpress.com/item/1005006827930173.html

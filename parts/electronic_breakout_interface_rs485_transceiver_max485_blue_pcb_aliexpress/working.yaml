@@ -1,0 +1,646 @@
+bip_39_2_word_array:
+- unaware
+- vivid
+bip_39_2_word_no_space: unawarevivid
+bip_39_2_word_space: unaware vivid
+bip_39_2_word_underscore: unaware_vivid
+bip_39_3_word_array:
+- unaware
+- vivid
+- account
+bip_39_3_word_no_space: unawarevividaccount
+bip_39_3_word_space: unaware vivid account
+bip_39_3_word_underscore: unaware_vivid_account
+bip_39_4_word_array:
+- unaware
+- vivid
+- account
+- lunar
+bip_39_4_word_no_space: unawarevividaccountlunar
+bip_39_4_word_space: unaware vivid account lunar
+bip_39_4_word_underscore: unaware_vivid_account_lunar
+bip_39_full_array:
+- unaware
+- vivid
+- account
+- lunar
+- strategy
+- race
+- home
+- evidence
+- general
+- fetch
+- impose
+- kangaroo
+bip_39_full_no_space: unawarevividaccountlunarstrategyracehomeevidencegeneralfetchimposekangaroo
+bip_39_full_space: unaware vivid account lunar strategy race home evidence general
+    fetch impose kangaroo
+bip_39_full_underscore: unaware_vivid_account_lunar_strategy_race_home_evidence_general_fetch_impose_kangaroo
+breakout_pcb_height: 14
+breakout_pcb_width: 44
+components:
+-   item: Four-position header rows
+    marking: RO RE DE DI; VCC B A GND
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    quantity: 2
+    status: candidate
+-   item: Two-position screw terminal
+    marking: Green two screw; seller claims 5.08 mm pitch
+    oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_screw_terminal_1x02_p5_mm
+    quantity: 1
+    status: candidate
+-   item: Transceiver IC
+    marking: MAX485 per seller
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors, capacitor and indicator
+    marking: Several small parts visible
+    status: unmatched
+coordinate_system: Component side up, RO row at left and terminal at right. Connector
+    and body coordinates from upper left, +Y down, mm.
+corner_radius_mm: 0
+description: TTL to RS485 transceiver board with a two-position screw terminal and
+    separate receive and transmit enable connections.
+directory: parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+electronics:
+    function: TTL to RS485 transceiver board with two four-position header rows and
+        a two-position screw terminal.
+    matching_notes: The local 2.54 mm four-pin header is a pitch candidate. Local
+        5 mm two-pole screw terminal footprint approximates the seller-claimed 5.08
+        mm pitch; a 5.08 mm local entry is a pluggable socket without KiCad files
+        and is not a physical match. Both candidate bodies omitted.
+    placement_assumption: Component side up; RO row at left and terminal towards right.
+        Terminal positions named independently because continuity to A and B is not
+        tested.
+    unknowns: Verify footprint pitch, geometry, fitting, terminal signal mapping,
+        exact MAX485 device and board electrical limits.
+geometry_evidence:
+    estimate: Seller description diagram shows board x 147..733 and y 172..360 pixels,
+        with RO/RE/DE/DI centres x168 y214,248,282,315 and VCC/B/A/GND centres x711
+        at the same y. Two terminal contacts x612 y233 and 300. Separate axis scales
+        44/586 and 14/188 mm/px give row x about 1.6 and 42.4, first y about 3.1 and
+        terminal x about 34.9, first y about 4.5. Header pitch assumed 2.54 mm. Seller
+        claims 5.08 mm terminal pitch; 5 mm footprint is a provisional close candidate,
+        not a measurement.
+    limits: Diagram proportions, all centre coordinates, assumed board outline and
+        thickness, terminal pitch and footprint, wire entry and height require checking
+        on a physical sample.
+    note: Seller gallery labels outline 44 x 14 mm; assume it is the bare PCB. Thickness
+        1.6 mm and square corners assumed. No mounting bores visible.
+id: electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+identity_evidence: Seller gallery shows a blue narrow PCB with an eight-pin device,
+    two-position green screw terminal and header pads; title identifies MAX485.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 1.6
+        - 3.1
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - RO
+        - RE
+        - DE
+        - DI
+    -   angle: 0
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pad1_mm:
+        - 42.4
+        - 3.1
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VCC
+        - B
+        - A
+        - GND
+    -   angle: 270
+        direction: 1
+        family: terminal_block
+        id: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_screw_terminal_1x02_p5_mm
+        label_edge: split
+        pad1_mm:
+        - 34.9
+        - 4.5
+        pads:
+        - 1
+        - 2
+        pads_only: true
+        pitch_mm: 5
+        ref: J3
+        signals:
+        - T1
+        - T2
+    kind: mixed
+    mask: Blue
+    model_note: Candidate connector footprints are pads-only; estimated terminal housing
+        is clearance only. IC, passives and copper tracks omitted.
+    mounting_note: No mounting bores visible in listing gallery or diagram.
+    numbering: Rows top to bottom; local pad 1 assigned top position for all rows.
+        Actual pad-1 markings not verified.
+    orientation: Component face up, RO row left, terminal towards right.
+    pin_descriptions:
+        A: RS485 signal marked A; terminal continuity unverified.
+        B: RS485 signal marked B; terminal continuity unverified.
+        DE: Driver enable, active high per seller.
+        DI: Driver input, seller description.
+        GND: Supply return per diagram.
+        RE: Receiver enable, active low per seller.
+        RO: Receiver output, seller description.
+        T1: Upper screw terminal, signal and continuity unverified.
+        T2: Lower screw terminal, signal and continuity unverified.
+        VCC: Supply marked VCC; seller claims 5 V.
+    pinout_note: 'Terminal positions are independent unknowns: verify their continuity
+        to A/B. Check header order and all dimensions on a sample.'
+    placement: Estimated from seller diagram. Header pitch assumed 2.54 mm. Terminal
+        candidate 5 mm, seller claims 5.08 mm.
+    row_order: Left RO RE DE DI; terminal T1 T2; right VCC B A GND, all top to bottom.
+    survey:
+    -   - Left row
+        - RO RE DE DI top to bottom
+    -   - Right row
+        - VCC B A GND top to bottom
+    -   - Terminal
+        - Two positions; verify A/B continuity
+    -   - Outline
+        - Seller 44 x 14 mm; verify bare board
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005008258254062'
+    observations:
+    - Gallery shows a narrow blue board, green two-position screw terminal and header
+        pads; the listing title identifies MAX485 and RS485.
+    - The seller description claims 5 V supply and a two-pole terminal with 5.08 mm
+        pitch; the gallery marks a 44 x 14 mm outline.
+    - Seller describes separate RE and DE direction controls; exact labels and electrical
+        behaviour need confirmation on the supplied unit.
+    selected_variant: Single product listing; no option selector shown.
+    source: Exact AliExpress listing in visible in-app browser; gallery, specifications
+        and expanded seller description.
+    store: HONGWEIWEI Factory Store
+md5: ec7ea406428d6d60db426e60caa9c7bc
+md5_10: ec7ea40642
+md5_10_upper: EC7EA40642
+md5_5: ec7ea
+md5_5_upper: EC7EA
+md5_6: ec7ea4
+md5_6_alpha: 9871gc
+md5_6_alpha_legacy: 9871g
+md5_6_alpha_upper: 9871GC
+md5_6_upper: EC7EA4
+mounting_holes: []
+name: Electronic Breakout Interface Rs485 Transceiver Max485 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Rs485 Transceiver Max485 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Rs485 Transceiver Max485 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Rs485 Transceiver Max485 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Rs485 Transceiver Max485 Blue Pcb Aliexpress
+name_space: electronic breakout interface rs485 transceiver max485 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE RS485 TRANSCEIVER MAX485 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: unaware vivid account lunar
+            bip_39_4_word_underscore: unaware_vivid_account_lunar
+            breakout_pcb_height: 14
+            breakout_pcb_width: 44
+            components:
+            -   item: Four-position header rows
+                marking: RO RE DE DI; VCC B A GND
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                quantity: 2
+                status: candidate
+            -   item: Two-position screw terminal
+                marking: Green two screw; seller claims 5.08 mm pitch
+                oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_screw_terminal_1x02_p5_mm
+                quantity: 1
+                status: candidate
+            -   item: Transceiver IC
+                marking: MAX485 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors, capacitor and indicator
+                marking: Several small parts visible
+                status: unmatched
+            coordinate_system: Component side up, RO row at left and terminal at right.
+                Connector and body coordinates from upper left, +Y down, mm.
+            corner_radius_mm: 0
+            description: TTL to RS485 transceiver board with a two-position screw
+                terminal and separate receive and transmit enable connections.
+            directory: parts\electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+            electronics:
+                function: TTL to RS485 transceiver board with two four-position header
+                    rows and a two-position screw terminal.
+                matching_notes: The local 2.54 mm four-pin header is a pitch candidate.
+                    Local 5 mm two-pole screw terminal footprint approximates the
+                    seller-claimed 5.08 mm pitch; a 5.08 mm local entry is a pluggable
+                    socket without KiCad files and is not a physical match. Both candidate
+                    bodies omitted.
+                placement_assumption: Component side up; RO row at left and terminal
+                    towards right. Terminal positions named independently because
+                    continuity to A and B is not tested.
+                unknowns: Verify footprint pitch, geometry, fitting, terminal signal
+                    mapping, exact MAX485 device and board electrical limits.
+            geometry_evidence:
+                estimate: Seller description diagram shows board x 147..733 and y
+                    172..360 pixels, with RO/RE/DE/DI centres x168 y214,248,282,315
+                    and VCC/B/A/GND centres x711 at the same y. Two terminal contacts
+                    x612 y233 and 300. Separate axis scales 44/586 and 14/188 mm/px
+                    give row x about 1.6 and 42.4, first y about 3.1 and terminal
+                    x about 34.9, first y about 4.5. Header pitch assumed 2.54 mm.
+                    Seller claims 5.08 mm terminal pitch; 5 mm footprint is a provisional
+                    close candidate, not a measurement.
+                limits: Diagram proportions, all centre coordinates, assumed board
+                    outline and thickness, terminal pitch and footprint, wire entry
+                    and height require checking on a physical sample.
+                note: Seller gallery labels outline 44 x 14 mm; assume it is the bare
+                    PCB. Thickness 1.6 mm and square corners assumed. No mounting
+                    bores visible.
+            identity_evidence: Seller gallery shows a blue narrow PCB with an eight-pin
+                device, two-position green screw terminal and header pads; title identifies
+                MAX485.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 1.6
+                    - 3.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - RO
+                    - RE
+                    - DE
+                    - DI
+                -   angle: 0
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pad1_mm:
+                    - 42.4
+                    - 3.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VCC
+                    - B
+                    - A
+                    - GND
+                -   angle: 270
+                    direction: 1
+                    family: terminal_block
+                    id: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_screw_terminal_1x02_p5_mm
+                    label_edge: split
+                    pad1_mm:
+                    - 34.9
+                    - 4.5
+                    pads:
+                    - 1
+                    - 2
+                    pads_only: true
+                    pitch_mm: 5
+                    ref: J3
+                    signals:
+                    - T1
+                    - T2
+                kind: mixed
+                mask: Blue
+                model_note: Candidate connector footprints are pads-only; estimated
+                    terminal housing is clearance only. IC, passives and copper tracks
+                    omitted.
+                mounting_note: No mounting bores visible in listing gallery or diagram.
+                numbering: Rows top to bottom; local pad 1 assigned top position for
+                    all rows. Actual pad-1 markings not verified.
+                orientation: Component face up, RO row left, terminal towards right.
+                pin_descriptions:
+                    A: RS485 signal marked A; terminal continuity unverified.
+                    B: RS485 signal marked B; terminal continuity unverified.
+                    DE: Driver enable, active high per seller.
+                    DI: Driver input, seller description.
+                    GND: Supply return per diagram.
+                    RE: Receiver enable, active low per seller.
+                    RO: Receiver output, seller description.
+                    T1: Upper screw terminal, signal and continuity unverified.
+                    T2: Lower screw terminal, signal and continuity unverified.
+                    VCC: Supply marked VCC; seller claims 5 V.
+                pinout_note: 'Terminal positions are independent unknowns: verify
+                    their continuity to A/B. Check header order and all dimensions
+                    on a sample.'
+                placement: Estimated from seller diagram. Header pitch assumed 2.54
+                    mm. Terminal candidate 5 mm, seller claims 5.08 mm.
+                row_order: Left RO RE DE DI; terminal T1 T2; right VCC B A GND, all
+                    top to bottom.
+                survey:
+                -   - Left row
+                    - RO RE DE DI top to bottom
+                -   - Right row
+                    - VCC B A GND top to bottom
+                -   - Terminal
+                    - Two positions; verify A/B continuity
+                -   - Outline
+                    - Seller 44 x 14 mm; verify bare board
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005008258254062'
+                observations:
+                - Gallery shows a narrow blue board, green two-position screw terminal
+                    and header pads; the listing title identifies MAX485 and RS485.
+                - The seller description claims 5 V supply and a two-pole terminal
+                    with 5.08 mm pitch; the gallery marks a 44 x 14 mm outline.
+                - Seller describes separate RE and DE direction controls; exact labels
+                    and electrical behaviour need confirmation on the supplied unit.
+                selected_variant: Single product listing; no option selector shown.
+                source: Exact AliExpress listing in visible in-app browser; gallery,
+                    specifications and expanded seller description.
+                store: HONGWEIWEI Factory Store
+            md5: ec7ea406428d6d60db426e60caa9c7bc
+            md5_6_alpha: 9871gc
+            md5_6_alpha_legacy: 9871g
+            md5_6_alpha_upper: 9871GC
+            mounting_holes: []
+            name: electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Rs485 Transceiver Max485 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout interface rs485 transceiver max485 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE RS485 TRANSCEIVER MAX485 BLUE
+                PCB ALIEXPRESS
+            open_questions:
+            - Verify board outline, pad centres, connector pitch and terminal and
+                header labels on the actual module.
+            - Confirm fitted IC, termination and direction-control wiring before detailed
+                modelling.
+            part_number_aliexpress: '1005008258254062'
+            shortlist_rank: 16
+            sources:
+                listing: https://www.aliexpress.com/item/1005008258254062.html
+            study_geometry:
+                basis: Terminal clearance body only, estimated from listing; actual
+                    component heights, wire access, semiconductor and passive bodies
+                    omitted.
+                boxes:
+                -   - Terminal
+                    - green
+                    - 34.9
+                    - 7
+                    - 0
+                    - 7.5
+                    - 10
+                    - 9
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Gallery 1 marks 44 x 14 mm; galleries 2 to 4 show the blue board
+                    and green two-screw block; gallery 5 shows both faces with two
+                    four-pin rows and two terminal solder joints.
+                - 'Expanded seller description contains an illustrated component-face
+                    diagram: with RO row on left the left row reads RO RE DE DI top
+                    to bottom and right row reads VCC B A GND. Terminal positions
+                    are shown but terminal to header continuity is not established.'
+                - Seller claims 5 V supply and 5.08 mm terminal pitch and describes
+                    RE and DE control. The gallery does not establish exact fitted
+                    component part numbers or ratings.
+                option: Single item; no option selector shown
+                uncertainty: Check outline and contact centres, actual 5 versus 5.08
+                    mm terminal pitch, terminal-to-header wiring, all fitted components
+                    and safe operating conditions.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: rs485
+            taxonomy_5: transceiver
+            taxonomy_6: max485
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MAX485 TTL to RS485 module
+            url_chat: ''
+            variant: Single blue MAX485 module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008258254062.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress
+open_questions:
+- Verify board outline, pad centres, connector pitch and terminal and header labels
+    on the actual module.
+- Confirm fitted IC, termination and direction-control wiring before detailed modelling.
+part_number_aliexpress: '1005008258254062'
+shortlist_rank: 16
+sources:
+    listing: https://www.aliexpress.com/item/1005008258254062.html
+study_geometry:
+    basis: Terminal clearance body only, estimated from listing; actual component
+        heights, wire access, semiconductor and passive bodies omitted.
+    boxes:
+    -   - Terminal
+        - green
+        - 34.9
+        - 7
+        - 0
+        - 7.5
+        - 10
+        - 9
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Gallery 1 marks 44 x 14 mm; galleries 2 to 4 show the blue board and green two-screw
+        block; gallery 5 shows both faces with two four-pin rows and two terminal
+        solder joints.
+    - 'Expanded seller description contains an illustrated component-face diagram:
+        with RO row on left the left row reads RO RE DE DI top to bottom and right
+        row reads VCC B A GND. Terminal positions are shown but terminal to header
+        continuity is not established.'
+    - Seller claims 5 V supply and 5.08 mm terminal pitch and describes RE and DE
+        control. The gallery does not establish exact fitted component part numbers
+        or ratings.
+    option: Single item; no option selector shown
+    uncertainty: Check outline and contact centres, actual 5 versus 5.08 mm terminal
+        pitch, terminal-to-header wiring, all fitted components and safe operating
+        conditions.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: rs485
+taxonomy_4_capital: Rs485
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rs
+taxonomy_4_length_3: rs4
+taxonomy_4_length_4: rs48
+taxonomy_4_length_5: rs485
+taxonomy_4_upper: RS485
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RS
+taxonomy_4_upper_length_3: RS4
+taxonomy_4_upper_length_4: RS48
+taxonomy_4_upper_length_5: RS485
+taxonomy_5: transceiver
+taxonomy_5_capital: Transceiver
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tr
+taxonomy_5_length_3: tra
+taxonomy_5_length_4: tran
+taxonomy_5_length_5: trans
+taxonomy_5_upper: TRANSCEIVER
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TR
+taxonomy_5_upper_length_3: TRA
+taxonomy_5_upper_length_4: TRAN
+taxonomy_5_upper_length_5: TRANS
+taxonomy_6: max485
+taxonomy_6_capital: Max485
+taxonomy_6_first_letter: m
+taxonomy_6_first_letter_upper: M
+taxonomy_6_length_1: m
+taxonomy_6_length_2: ma
+taxonomy_6_length_3: max
+taxonomy_6_length_4: max4
+taxonomy_6_length_5: max48
+taxonomy_6_upper: MAX485
+taxonomy_6_upper_length_1: M
+taxonomy_6_upper_length_2: MA
+taxonomy_6_upper_length_3: MAX
+taxonomy_6_upper_length_4: MAX4
+taxonomy_6_upper_length_5: MAX48
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MAX485 TTL to RS485 module
+url_chat: ''
+variant: Single blue MAX485 module
+webpage_aliexpress: https://www.aliexpress.com/item/1005008258254062.html

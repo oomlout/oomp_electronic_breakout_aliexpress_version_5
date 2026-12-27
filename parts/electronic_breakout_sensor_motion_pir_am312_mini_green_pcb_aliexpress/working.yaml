@@ -1,0 +1,579 @@
+bip_39_2_word_array:
+- profit
+- enable
+bip_39_2_word_no_space: profitenable
+bip_39_2_word_space: profit enable
+bip_39_2_word_underscore: profit_enable
+bip_39_3_word_array:
+- profit
+- enable
+- gasp
+bip_39_3_word_no_space: profitenablegasp
+bip_39_3_word_space: profit enable gasp
+bip_39_3_word_underscore: profit_enable_gasp
+bip_39_4_word_array:
+- profit
+- enable
+- gasp
+- gun
+bip_39_4_word_no_space: profitenablegaspgun
+bip_39_4_word_space: profit enable gasp gun
+bip_39_4_word_underscore: profit_enable_gasp_gun
+bip_39_full_array:
+- profit
+- enable
+- gasp
+- gun
+- attend
+- truth
+- stay
+- loop
+- bleak
+- gentle
+- brief
+- clarify
+bip_39_full_no_space: profitenablegaspgunattendtruthstayloopbleakgentlebriefclarify
+bip_39_full_space: profit enable gasp gun attend truth stay loop bleak gentle brief
+    clarify
+bip_39_full_underscore: profit_enable_gasp_gun_attend_truth_stay_loop_bleak_gentle_brief_clarify
+breakout_pcb_height: 10
+breakout_pcb_width: 8
+components:
+-   item: Three-pin header
+    marking: VCC VOUT GND per seller diagram
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    quantity: 1
+    status: candidate
+-   item: PIR detector and lens
+    marking: AM312 per seller
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    status: unmatched
+coordinate_system: Component face up, lens end at top, header at bottom. Positions
+    from upper left, +X right and +Y down, mm.
+corner_radius_mm: 0
+description: Green mini PIR motion sensor board with white lens and three-pin header.
+directory: parts/electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+electronics:
+    function: AM312 mini passive infrared motion detector with three-pin digital output.
+    matching_notes: Local 2.54 mm three-pin header is a candidate; the pictured projecting
+        pins require a pads-only footprint and simplified clearance envelopes.
+    placement_assumption: Green component face up with lens pointing to top, header
+        toward bottom.
+    unknowns: Physical PCB and lens dimensions, pin layout, sensing and electrical
+        limits require specimen testing.
+geometry_evidence:
+    estimate: Seller pin diagram shows VCC VOUT GND top to bottom with lens to the
+        right; rotating counterclockwise puts them left to right with lens at top.
+        Header row center near y=8.0 mm estimated from the diagram; 2.54 mm pitch
+        assumed and centered at x=4.
+    limits: Measure actual PCB and row position, header pitch and tails, lens axis,
+        diameter, height and projection. Thickness 1.6 mm and square corners assumed;
+        dome and header are rough clearance envelopes.
+    seller: Seller description claims PCB 10 x 8 mm and overall size approximately
+        12 x 25 mm. Use 8 mm across header by 10 mm along module as provisional PCB
+        dimensions.
+id: electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+identity_evidence: Seller title and selected single-piece option identify AM312; photo
+    shows green narrow board, white domed lens and three pins.
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        family: header
+        id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pad1_mm:
+        - 1.46
+        - 8
+        pads:
+        - 1
+        - 2
+        - 3
+        pads_only: true
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - VOUT
+        - GND
+    kind: mixed
+    mask: Green
+    model_note: Header candidate uses pads only; lens and projecting pins are rough
+        clearance envelopes, not detailed optical geometry.
+    mounting_note: No separate mounting bores visible.
+    numbering: VCC VOUT GND left to right based on rotated seller diagram; physical
+        pin numbering unverified.
+    orientation: Component face up, lens at top, connector at bottom.
+    pin_descriptions:
+        GND: Supply return.
+        VCC: "Supply input; seller claims 2.7\u201312 V."
+        VOUT: Digital motion-detection output.
+    pinout_note: Confirm dimensions, orientation and pin order on the selected specimen.
+    placement: Seller 8 x 10 mm PCB; row position is diagram-estimated and 2.54 mm
+        pitch assumed.
+    row_order: VCC VOUT GND
+    survey:
+    -   - Header
+        - VCC VOUT GND
+    -   - PCB
+        - Seller claims 8 x 10 mm
+    -   - Lens
+        - Clearance envelope only
+    -   - Mounting
+        - No separate holes visible
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005009455778257'
+    observations:
+    - Photo shows no trimmers, unlike larger adjustable PIR boards.
+    - Listing offers single, five and ten piece packs.
+    selected_variant: 1PC
+    source: Exact AliExpress listing in visible in-app browser and selected option
+        photographs.
+    store: EXinko Electronics Store
+md5: abc92980b3f0e9d3b53c1f178c246f94
+md5_10: abc92980b3
+md5_10_upper: ABC92980B3
+md5_5: abc92
+md5_5_upper: ABC92
+md5_6: abc929
+md5_6_alpha: 6pauhq
+md5_6_alpha_legacy: 6pauh
+md5_6_alpha_upper: 6PAUHQ
+md5_6_upper: ABC929
+mounting_holes: []
+name: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb Aliexpress
+name_space: electronic breakout sensor motion pir am312 mini green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR AM312 MINI GREEN PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: profit enable gasp gun
+            bip_39_4_word_underscore: profit_enable_gasp_gun
+            breakout_pcb_height: 10
+            breakout_pcb_width: 8
+            components:
+            -   item: Three-pin header
+                marking: VCC VOUT GND per seller diagram
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                quantity: 1
+                status: candidate
+            -   item: PIR detector and lens
+                marking: AM312 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                status: unmatched
+            coordinate_system: Component face up, lens end at top, header at bottom.
+                Positions from upper left, +X right and +Y down, mm.
+            corner_radius_mm: 0
+            description: Green mini PIR motion sensor board with white lens and three-pin
+                header.
+            directory: parts\electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+            electronics:
+                function: AM312 mini passive infrared motion detector with three-pin
+                    digital output.
+                matching_notes: Local 2.54 mm three-pin header is a candidate; the
+                    pictured projecting pins require a pads-only footprint and simplified
+                    clearance envelopes.
+                placement_assumption: Green component face up with lens pointing to
+                    top, header toward bottom.
+                unknowns: Physical PCB and lens dimensions, pin layout, sensing and
+                    electrical limits require specimen testing.
+            geometry_evidence:
+                estimate: Seller pin diagram shows VCC VOUT GND top to bottom with
+                    lens to the right; rotating counterclockwise puts them left to
+                    right with lens at top. Header row center near y=8.0 mm estimated
+                    from the diagram; 2.54 mm pitch assumed and centered at x=4.
+                limits: Measure actual PCB and row position, header pitch and tails,
+                    lens axis, diameter, height and projection. Thickness 1.6 mm and
+                    square corners assumed; dome and header are rough clearance envelopes.
+                seller: Seller description claims PCB 10 x 8 mm and overall size approximately
+                    12 x 25 mm. Use 8 mm across header by 10 mm along module as provisional
+                    PCB dimensions.
+            identity_evidence: Seller title and selected single-piece option identify
+                AM312; photo shows green narrow board, white domed lens and three
+                pins.
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    family: header
+                    id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pad1_mm:
+                    - 1.46
+                    - 8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pads_only: true
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - VOUT
+                    - GND
+                kind: mixed
+                mask: Green
+                model_note: Header candidate uses pads only; lens and projecting pins
+                    are rough clearance envelopes, not detailed optical geometry.
+                mounting_note: No separate mounting bores visible.
+                numbering: VCC VOUT GND left to right based on rotated seller diagram;
+                    physical pin numbering unverified.
+                orientation: Component face up, lens at top, connector at bottom.
+                pin_descriptions:
+                    GND: Supply return.
+                    VCC: "Supply input; seller claims 2.7\u201312 V."
+                    VOUT: Digital motion-detection output.
+                pinout_note: Confirm dimensions, orientation and pin order on the
+                    selected specimen.
+                placement: Seller 8 x 10 mm PCB; row position is diagram-estimated
+                    and 2.54 mm pitch assumed.
+                row_order: VCC VOUT GND
+                survey:
+                -   - Header
+                    - VCC VOUT GND
+                -   - PCB
+                    - Seller claims 8 x 10 mm
+                -   - Lens
+                    - Clearance envelope only
+                -   - Mounting
+                    - No separate holes visible
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005009455778257'
+                observations:
+                - Photo shows no trimmers, unlike larger adjustable PIR boards.
+                - Listing offers single, five and ten piece packs.
+                selected_variant: 1PC
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    option photographs.
+                store: EXinko Electronics Store
+            md5: abc92980b3f0e9d3b53c1f178c246f94
+            md5_6_alpha: 6pauhq
+            md5_6_alpha_legacy: 6pauh
+            md5_6_alpha_upper: 6PAUHQ
+            mounting_holes: []
+            name: electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Pir Am312 Mini Green Pcb
+                Aliexpress
+            name_space: electronic breakout sensor motion pir am312 mini green pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR AM312 MINI GREEN PCB
+                ALIEXPRESS
+            open_questions:
+            - Verify lens and PCB dimensions, header pitch and pin order, board markings,
+                supply limits and sensing characteristics on a sample.
+            part_number_aliexpress: '1005009455778257'
+            shortlist_rank: 45
+            sources:
+                listing: https://www.aliexpress.com/item/1005009455778257.html
+            study_geometry:
+                basis: Lens dome approximated by a rectangular optical clearance envelope.
+                    Header body and outward tails are simplified and unmeasured.
+                boxes:
+                -   - Lens
+                    - ivory
+                    - 4
+                    - 0
+                    - 0
+                    - 12
+                    - 8
+                    - 7
+                -   - HeaderBody
+                    - charcoal
+                    - 4
+                    - 8
+                    - 0
+                    - 7.62
+                    - 2.54
+                    - 2.54
+                -   - Pin1
+                    - silver
+                    - 1.46
+                    - 12
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin2
+                    - silver
+                    - 4
+                    - 12
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+                -   - Pin3
+                    - silver
+                    - 6.54
+                    - 12
+                    - 1.1
+                    - 0.64
+                    - 7
+                    - 0.64
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Seller description states PCB 10 x 8 mm and overall approx 12 x
+                    25 mm; photos show three fitted projecting header pins and dome.
+                - Gallery pin diagram labels VCC VOUT GND top-to-bottom with lens
+                    pointing right.
+                - "Seller claims 2.7\u201312 V supply and a nominal 2 second delay;\
+                    \ actual revision and performance need verification."
+                option: 1PC
+                uncertainty: Confirm physical pin order and layout, bent pin projection,
+                    dome orientation and envelope, supply and detection characteristics.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: pir
+            taxonomy_6: am312
+            taxonomy_7: mini
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: AM312 mini PIR motion sensor module
+            url_chat: ''
+            variant: 1PC option, green PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009455778257.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_pir_am312_mini_green_pcb_aliexpress
+open_questions:
+- Verify lens and PCB dimensions, header pitch and pin order, board markings, supply
+    limits and sensing characteristics on a sample.
+part_number_aliexpress: '1005009455778257'
+shortlist_rank: 45
+sources:
+    listing: https://www.aliexpress.com/item/1005009455778257.html
+study_geometry:
+    basis: Lens dome approximated by a rectangular optical clearance envelope. Header
+        body and outward tails are simplified and unmeasured.
+    boxes:
+    -   - Lens
+        - ivory
+        - 4
+        - 0
+        - 0
+        - 12
+        - 8
+        - 7
+    -   - HeaderBody
+        - charcoal
+        - 4
+        - 8
+        - 0
+        - 7.62
+        - 2.54
+        - 2.54
+    -   - Pin1
+        - silver
+        - 1.46
+        - 12
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin2
+        - silver
+        - 4
+        - 12
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+    -   - Pin3
+        - silver
+        - 6.54
+        - 12
+        - 1.1
+        - 0.64
+        - 7
+        - 0.64
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Seller description states PCB 10 x 8 mm and overall approx 12 x 25 mm; photos
+        show three fitted projecting header pins and dome.
+    - Gallery pin diagram labels VCC VOUT GND top-to-bottom with lens pointing right.
+    - "Seller claims 2.7\u201312 V supply and a nominal 2 second delay; actual revision\
+        \ and performance need verification."
+    option: 1PC
+    uncertainty: Confirm physical pin order and layout, bent pin projection, dome
+        orientation and envelope, supply and detection characteristics.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: pir
+taxonomy_5_capital: Pir
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pi
+taxonomy_5_length_3: pir
+taxonomy_5_length_4: pir
+taxonomy_5_length_5: pir
+taxonomy_5_upper: PIR
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PI
+taxonomy_5_upper_length_3: PIR
+taxonomy_5_upper_length_4: PIR
+taxonomy_5_upper_length_5: PIR
+taxonomy_6: am312
+taxonomy_6_capital: Am312
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: am
+taxonomy_6_length_3: am3
+taxonomy_6_length_4: am31
+taxonomy_6_length_5: am312
+taxonomy_6_upper: AM312
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AM
+taxonomy_6_upper_length_3: AM3
+taxonomy_6_upper_length_4: AM31
+taxonomy_6_upper_length_5: AM312
+taxonomy_7: mini
+taxonomy_7_capital: Mini
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mi
+taxonomy_7_length_3: min
+taxonomy_7_length_4: mini
+taxonomy_7_length_5: mini
+taxonomy_7_upper: MINI
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MI
+taxonomy_7_upper_length_3: MIN
+taxonomy_7_upper_length_4: MINI
+taxonomy_7_upper_length_5: MINI
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: AM312 mini PIR motion sensor module
+url_chat: ''
+variant: 1PC option, green PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005009455778257.html

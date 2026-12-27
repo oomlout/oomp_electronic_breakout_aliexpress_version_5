@@ -1,0 +1,922 @@
+bip_39_2_word_array:
+- person
+- mixed
+bip_39_2_word_no_space: personmixed
+bip_39_2_word_space: person mixed
+bip_39_2_word_underscore: person_mixed
+bip_39_3_word_array:
+- person
+- mixed
+- crumble
+bip_39_3_word_no_space: personmixedcrumble
+bip_39_3_word_space: person mixed crumble
+bip_39_3_word_underscore: person_mixed_crumble
+bip_39_4_word_array:
+- person
+- mixed
+- crumble
+- curious
+bip_39_4_word_no_space: personmixedcrumblecurious
+bip_39_4_word_space: person mixed crumble curious
+bip_39_4_word_underscore: person_mixed_crumble_curious
+bip_39_full_array:
+- person
+- mixed
+- crumble
+- curious
+- curtain
+- hour
+- wave
+- orient
+- walnut
+- suspect
+- domain
+- fatigue
+bip_39_full_no_space: personmixedcrumblecuriouscurtainhourwaveorientwalnutsuspectdomainfatigue
+bip_39_full_space: person mixed crumble curious curtain hour wave orient walnut suspect
+    domain fatigue
+bip_39_full_underscore: person_mixed_crumble_curious_curtain_hour_wave_orient_walnut_suspect_domain_fatigue
+breakout_outline:
+    outer:
+    -   - 0
+        - 4.55
+    -   - 3.9
+        - 4.55
+    -   - 3.9
+        - 2.5
+    -   to:
+        - 8.9
+        - 2.5
+        via:
+        - 6.4
+        - 0
+    -   - 8.9
+        - 4.55
+    -   - 12.5
+        - 4.55
+    -   - 12.5
+        - 20.35
+    -   - 8.9
+        - 20.35
+    -   - 8.9
+        - 22.5
+    -   to:
+        - 3.9
+        - 22.5
+        via:
+        - 6.4
+        - 25
+    -   - 3.9
+        - 20.35
+    -   - 0
+        - 20.35
+    -   - 0
+        - 4.55
+breakout_pcb_height: 25
+breakout_pcb_width: 12.5
+components:
+-   item: Solder lands
+    marking: Six exposed circular positions
+    quantity: 6
+    status: unmatched
+-   item: Loose header
+    marking: Single row
+    quantity: 1
+    status: unmatched
+-   item: Optical sensor
+    marking: VL53L0X per listing
+    quantity: 1
+    status: unmatched
+-   item: Reverse electronics
+    marking: IC and passives, codes uncertain
+    status: unmatched
+coordinate_system: Sensor face, VCC at upper left, XSHUT below. Origin upper left,
+    mm, X right, Y down. Bore offsets from centre, Y up.
+corner_radius_mm: 0
+description: Purple VL53L0X V2 I2C ranging sensor module with six connection pads
+    and mounting ears.
+directory: parts/electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+electronics:
+    function: VL53L0X V2 time-of-flight distance sensor breakout per seller.
+    matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        has symbol, model and footprint. Similar spacing cannot establish hole or
+        plating dimensions. Header is loose. Survey centres only.
+    placement_assumption: Sensor face, VCC at upper left, XSHUT below.
+    unknowns: Measure bore diameter and spacing, ear offsets, actual pad construction,
+        optics keepout, signal levels and header fit on a specimen.
+geometry_evidence:
+    estimate: Raw FRONT and BACK in one description panel. Allow 2 px for front edges,
+        3 px for blur and slight rear slope. X scales about 0.069 and 0.070 mm per
+        pixel, Y 0.0674. Reading errors about 0.28 and 0.43 mm before lens and scale
+        uncertainty. Host intervals 2.49 to 2.56 mm in both views. Bore spacing about
+        20.1 mm.
+    initial: Seller dimension image claims 25 by 12.5 mm; verify orientation and whether
+        mounting ears are included before modelling.
+    limits: Measure bore diameter and spacing, ear offsets, actual pad construction,
+        optics keepout, signal levels and header fit on a specimen. Material, stack
+        and tolerances unknown.
+    optics: Front package projects around image X607..681, Y439..489. Approximate
+        centre X8.3 Y12.5 mm. Optical aperture, field of view, height and keepout
+        unknown.
+    profile: Front shoulders at image X525 and 760. Ear width about 74 px, bore about
+        50 px. Approximate semicircles R2.5 with square roots, small transition fillets
+        unresolved. Use common X6.4 within front and rear uncertainty. Nominal radial
+        web 0.8 mm.
+hole_diameter_mm: 3.4
+id: electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+identity_evidence: Selected VL53L0X V2 option and seller listing title identify the
+    module; gallery shows purple PCB with six pads and separate header.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Solder lands
+        location_basis: All six centres visible on both faces. Copper and drill unresolved.
+        location_only: true
+        marker_mm: 0.7
+        pad1_mm:
+        - 1.6
+        - 6.24
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.55
+        ref: J1
+        signals:
+        - J1_1
+        - J1_2
+        - J1_3
+        - J1_4
+        - J1_5
+        - J1_6
+    kind: mixed
+    mask: Purple
+    model_note: Six drawing-only centres. Copper, drills, loose header and sensor
+        body omitted.
+    mounting_note: Two estimated 3.4 mm bores. Check narrow ear walls.
+    numbering: Horizontal rows left to right, vertical rows top to bottom.
+    orientation: Sensor face, VCC at upper left, XSHUT below.
+    pin_descriptions:
+        J1_1: Supply marking. Verify voltage.
+        J1_2: Ground marking. Check continuity.
+        J1_3: I2C clock marking.
+        J1_4: I2C data marking.
+        J1_5: Interrupt per seller. Verify levels.
+        J1_6: Shutdown input. Check pullup and levels.
+    pin_names:
+        J1_1: VCC
+        J1_2: GND
+        J1_3: SCL
+        J1_4: SDA
+        J1_5: GPIO1
+        J1_6: XSHUT
+    pinout_note: Front silk order. Check supply, logic and XSHUT before connecting.
+    placement: Raw FRONT and BACK in one description panel. Allow 2 px for front edges,
+        3 px for blur and slight rear slope. X scales about 0.069 and 0.070 mm per
+        pixel, Y 0.0674. Reading errors about 0.28 and 0.43 mm before lens and scale
+        uncertainty. Host intervals 2.49 to 2.56 mm in both views. Bore spacing about
+        20.1 mm.
+    row_order: Front silk order. Check supply, logic and XSHUT before connecting.
+    survey:
+    -   - Contacts
+        - VCC to XSHUT, 6 markers only
+    -   - Outline
+        - 25 mm includes both ears
+    -   - Bores
+        - Check 20 mm estimated spacing
+    -   - Optics
+        - Measure clearance above sensor
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Platform AI overview claims 4 m but seller description states 2 m; do not rely
+        on AI overview.
+    item: '1005008119148487'
+    observations:
+    - Seller states IIC communication, 3.3 to 5 V supply and 2 m measuring distance.
+    - Purple board has mounting ears and six pads with a loose header shown.
+    selected_variant: VL53L0X V2
+    source: Exact AliExpress listing in visible in-app browser, selected option, gallery,
+        specifications and seller description.
+    store: HONGWEIWEI Factory Store
+md5: a351c4d31af362dcbdfce4f6db5903a9
+md5_10: a351c4d31a
+md5_10_upper: A351C4D31A
+md5_5: a351c
+md5_5_upper: A351C
+md5_6: a351c4
+md5_6_alpha: 6depwf
+md5_6_alpha_legacy: 6depw
+md5_6_alpha_upper: 6DEPWF
+md5_6_upper: A351C4
+mounting_holes:
+-   - 0.15
+    - 10
+-   - 0.15
+    - -10
+name: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X V2 Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X V2 Purple
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X V2 Purple
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X V2 Purple
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X V2 Purple
+    Pcb Aliexpress
+name_space: electronic breakout sensor distance time of flight vl53l0x v2 purple pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR DISTANCE TIME OF FLIGHT VL53L0X V2 PURPLE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: person mixed crumble curious
+            bip_39_4_word_underscore: person_mixed_crumble_curious
+            breakout_outline:
+                outer:
+                -   - 0
+                    - 4.55
+                -   - 3.9
+                    - 4.55
+                -   - 3.9
+                    - 2.5
+                -   to:
+                    - 8.9
+                    - 2.5
+                    via:
+                    - 6.4
+                    - 0
+                -   - 8.9
+                    - 4.55
+                -   - 12.5
+                    - 4.55
+                -   - 12.5
+                    - 20.35
+                -   - 8.9
+                    - 20.35
+                -   - 8.9
+                    - 22.5
+                -   to:
+                    - 3.9
+                    - 22.5
+                    via:
+                    - 6.4
+                    - 25
+                -   - 3.9
+                    - 20.35
+                -   - 0
+                    - 20.35
+                -   - 0
+                    - 4.55
+            breakout_pcb_height: 25
+            breakout_pcb_width: 12.5
+            components:
+            -   item: Solder lands
+                marking: Six exposed circular positions
+                quantity: 6
+                status: unmatched
+            -   item: Loose header
+                marking: Single row
+                quantity: 1
+                status: unmatched
+            -   item: Optical sensor
+                marking: VL53L0X per listing
+                quantity: 1
+                status: unmatched
+            -   item: Reverse electronics
+                marking: IC and passives, codes uncertain
+                status: unmatched
+            coordinate_system: Sensor face, VCC at upper left, XSHUT below. Origin
+                upper left, mm, X right, Y down. Bore offsets from centre, Y up.
+            corner_radius_mm: 0
+            description: Purple VL53L0X V2 I2C ranging sensor module with six connection
+                pads and mounting ears.
+            directory: parts\electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+            electronics:
+                function: VL53L0X V2 time-of-flight distance sensor breakout per seller.
+                matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    has symbol, model and footprint. Similar spacing cannot establish
+                    hole or plating dimensions. Header is loose. Survey centres only.
+                placement_assumption: Sensor face, VCC at upper left, XSHUT below.
+                unknowns: Measure bore diameter and spacing, ear offsets, actual pad
+                    construction, optics keepout, signal levels and header fit on
+                    a specimen.
+            geometry_evidence:
+                estimate: Raw FRONT and BACK in one description panel. Allow 2 px
+                    for front edges, 3 px for blur and slight rear slope. X scales
+                    about 0.069 and 0.070 mm per pixel, Y 0.0674. Reading errors about
+                    0.28 and 0.43 mm before lens and scale uncertainty. Host intervals
+                    2.49 to 2.56 mm in both views. Bore spacing about 20.1 mm.
+                initial: Seller dimension image claims 25 by 12.5 mm; verify orientation
+                    and whether mounting ears are included before modelling.
+                limits: Measure bore diameter and spacing, ear offsets, actual pad
+                    construction, optics keepout, signal levels and header fit on
+                    a specimen. Material, stack and tolerances unknown.
+                optics: Front package projects around image X607..681, Y439..489.
+                    Approximate centre X8.3 Y12.5 mm. Optical aperture, field of view,
+                    height and keepout unknown.
+                profile: Front shoulders at image X525 and 760. Ear width about 74
+                    px, bore about 50 px. Approximate semicircles R2.5 with square
+                    roots, small transition fillets unresolved. Use common X6.4 within
+                    front and rear uncertainty. Nominal radial web 0.8 mm.
+            hole_diameter_mm: 3.4
+            identity_evidence: Selected VL53L0X V2 option and seller listing title
+                identify the module; gallery shows purple PCB with six pads and separate
+                header.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Solder lands
+                    location_basis: All six centres visible on both faces. Copper
+                        and drill unresolved.
+                    location_only: true
+                    marker_mm: 0.7
+                    pad1_mm:
+                    - 1.6
+                    - 6.24
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.55
+                    ref: J1
+                    signals:
+                    - J1_1
+                    - J1_2
+                    - J1_3
+                    - J1_4
+                    - J1_5
+                    - J1_6
+                kind: mixed
+                mask: Purple
+                model_note: Six drawing-only centres. Copper, drills, loose header
+                    and sensor body omitted.
+                mounting_note: Two estimated 3.4 mm bores. Check narrow ear walls.
+                numbering: Horizontal rows left to right, vertical rows top to bottom.
+                orientation: Sensor face, VCC at upper left, XSHUT below.
+                pin_descriptions:
+                    J1_1: Supply marking. Verify voltage.
+                    J1_2: Ground marking. Check continuity.
+                    J1_3: I2C clock marking.
+                    J1_4: I2C data marking.
+                    J1_5: Interrupt per seller. Verify levels.
+                    J1_6: Shutdown input. Check pullup and levels.
+                pin_names:
+                    J1_1: VCC
+                    J1_2: GND
+                    J1_3: SCL
+                    J1_4: SDA
+                    J1_5: GPIO1
+                    J1_6: XSHUT
+                pinout_note: Front silk order. Check supply, logic and XSHUT before
+                    connecting.
+                placement: Raw FRONT and BACK in one description panel. Allow 2 px
+                    for front edges, 3 px for blur and slight rear slope. X scales
+                    about 0.069 and 0.070 mm per pixel, Y 0.0674. Reading errors about
+                    0.28 and 0.43 mm before lens and scale uncertainty. Host intervals
+                    2.49 to 2.56 mm in both views. Bore spacing about 20.1 mm.
+                row_order: Front silk order. Check supply, logic and XSHUT before
+                    connecting.
+                survey:
+                -   - Contacts
+                    - VCC to XSHUT, 6 markers only
+                -   - Outline
+                    - 25 mm includes both ears
+                -   - Bores
+                    - Check 20 mm estimated spacing
+                -   - Optics
+                    - Measure clearance above sensor
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Platform AI overview claims 4 m but seller description states 2
+                    m; do not rely on AI overview.
+                item: '1005008119148487'
+                observations:
+                - Seller states IIC communication, 3.3 to 5 V supply and 2 m measuring
+                    distance.
+                - Purple board has mounting ears and six pads with a loose header
+                    shown.
+                selected_variant: VL53L0X V2
+                source: Exact AliExpress listing in visible in-app browser, selected
+                    option, gallery, specifications and seller description.
+                store: HONGWEIWEI Factory Store
+            md5: a351c4d31af362dcbdfce4f6db5903a9
+            md5_6_alpha: 6depwf
+            md5_6_alpha_legacy: 6depw
+            md5_6_alpha_upper: 6DEPWF
+            mounting_holes:
+            -   - 0.15
+                - 10
+            -   - 0.15
+                - -10
+            name: electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Distance Time Of Flight Vl53L0X
+                V2 Purple Pcb Aliexpress
+            name_space: electronic breakout sensor distance time of flight vl53l0x
+                v2 purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR DISTANCE TIME OF FLIGHT VL53L0X
+                V2 PURPLE PCB ALIEXPRESS
+            open_questions:
+            - Verify board dimensions, mounting-hole geometry, connector labels, pitch,
+                sensor marking and electrical characteristics against a physical sample.
+            - Measure bore diameter and spacing, ear offsets, actual pad construction,
+                optics keepout, signal levels and header fit on a specimen.
+            part_number_aliexpress: '1005008119148487'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 458
+                    - 403
+                    - 829
+                    - 584
+                    error_px: 2
+                    face: front
+                    image: Description front panel, 880 x 635 viewport
+                    option: 'Color: VL53L0X V2'
+                    points_px:
+                        H1:
+                        - 494
+                        - 493
+                        H2:
+                        - 792
+                        - 491
+                        J1.1:
+                        - 550
+                        - 562
+                        J1.2:
+                        - 588
+                        - 562
+                        J1.3:
+                        - 626
+                        - 562
+                        J1.4:
+                        - 664
+                        - 562
+                        J1.5:
+                        - 702
+                        - 562
+                        J1.6:
+                        - 739
+                        - 562
+                    rotate_cw: 90
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    size_mm:
+                    - 12.5
+                    - 25
+                    source: Selected option image, 12.5 mm body width and 25 mm between
+                        extension lines at ear tips. Both faces in one seller composite.
+                    straight_on: true
+                -   bounds_px:
+                    - 72
+                    - 406
+                    - 443
+                    - 585
+                    error_px: 3
+                    face: rear
+                    image: Description rear panel, 880 x 635 viewport
+                    option: 'Color: VL53L0X V2'
+                    points_px:
+                        H1:
+                        - 405
+                        - 490
+                        H2:
+                        - 107
+                        - 493
+                        J1.1:
+                        - 350
+                        - 561
+                        J1.2:
+                        - 312
+                        - 561
+                        J1.3:
+                        - 274
+                        - 561
+                        J1.4:
+                        - 236
+                        - 561
+                        J1.5:
+                        - 199
+                        - 561
+                        J1.6:
+                        - 161
+                        - 561
+                    rotate_cw: 270
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    size_mm:
+                    - 12.5
+                    - 25
+                    source: Selected option image, 12.5 mm body width and 25 mm between
+                        extension lines at ear tips. Both faces in one seller composite.
+                    straight_on: true
+            previous_study_review:
+                blocker: Measure the bare body and both offset ears and bore centers,
+                    contact centers/copper/drilling and optical clearance. Add tested
+                    source-driven nonrectangular outline support consistently across
+                    KiCad, 3D and dimension/pinout drawings before completing.
+                checked: '2026-12-23'
+                evidence:
+                - Selected gallery shows purple GY-VL53L0XV2 board with two offset
+                    protruding rounded mounting ears and six exposed contact positions;
+                    straight six-pin header is loose.
+                - "Front legends read VCC GND SCL SDA GPIO1 XSHUT in order. Seller\
+                    \ identifies IIC and XSHUT/reset and GPIO/interrupt, claiming\
+                    \ 3.3\u20135 V and 2 m range; AI overview says 4 m."
+                - Existing source quotes 25 x 12.5 mm from a dimension image, but
+                    ear radii, offsets, hole centers and board body outline are not
+                    dimensioned; angled gallery prevents confident placement.
+                option: VL53L0X V2
+            shortlist_rank: 37
+            sources:
+                listing: https://www.aliexpress.com/item/1005008119148487.html
+            study_geometry:
+                basis: Marker diameter and 0.04 mm relief are illustrative. Assume
+                    1.6 mm thickness. Six drawing-only centres. Copper, drills, loose
+                    header and sensor body omitted.
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Exact HONGWEIWEI VL53L0X V2 selection. Gallery 1-7, option magnifier
+                    and expanded description and specifications. HW-843, VL53L0XV2
+                    and six legends match FRONT panel. BACK has three small parts
+                    near HW and the same single row. Straight header shown loose.
+                - Selected option and gallery 7 have extension lines outside both
+                    rounded ears. Face-on FRONT spans 371 px including ears and about
+                    235 px between main shoulders, at 181 px width. Only full span
+                    is close to the stated 2:1 aspect. BACK spans 371 by 179. Rotated
+                    front clockwise and back counterclockwise before mirroring rear
+                    once, matching corner dot.
+                - Use printed VCC GND SCL SDA GPIO1 XSHUT. Adjacent generic table
+                    adds VDD and VIN and switches data and clock order, so do not
+                    copy its electrical claims. Seller says 2 m and 3.3 to 5 V. Ratings,
+                    logic and actual sensor unconfirmed.
+                option: 'Color: VL53L0X V2'
+                uncertainty: Measure bore diameter and spacing, ear offsets, actual
+                    pad construction, optics keepout, signal levels and header fit
+                    on a specimen.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: distance
+            taxonomy_5: time_of_flight
+            taxonomy_6: vl53l0x
+            taxonomy_7: v2
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: VL53L0X V2 time-of-flight distance sensor breakout
+            url_chat: ''
+            variant: GY-VL53L0XV2 purple PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008119148487.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_distance_time_of_flight_vl53l0x_v2_purple_pcb_aliexpress
+open_questions:
+- Verify board dimensions, mounting-hole geometry, connector labels, pitch, sensor
+    marking and electrical characteristics against a physical sample.
+- Measure bore diameter and spacing, ear offsets, actual pad construction, optics
+    keepout, signal levels and header fit on a specimen.
+part_number_aliexpress: '1005008119148487'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 458
+        - 403
+        - 829
+        - 584
+        error_px: 2
+        face: front
+        image: Description front panel, 880 x 635 viewport
+        option: 'Color: VL53L0X V2'
+        points_px:
+            H1:
+            - 494
+            - 493
+            H2:
+            - 792
+            - 491
+            J1.1:
+            - 550
+            - 562
+            J1.2:
+            - 588
+            - 562
+            J1.3:
+            - 626
+            - 562
+            J1.4:
+            - 664
+            - 562
+            J1.5:
+            - 702
+            - 562
+            J1.6:
+            - 739
+            - 562
+        rotate_cw: 90
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        size_mm:
+        - 12.5
+        - 25
+        source: Selected option image, 12.5 mm body width and 25 mm between extension
+            lines at ear tips. Both faces in one seller composite.
+        straight_on: true
+    -   bounds_px:
+        - 72
+        - 406
+        - 443
+        - 585
+        error_px: 3
+        face: rear
+        image: Description rear panel, 880 x 635 viewport
+        option: 'Color: VL53L0X V2'
+        points_px:
+            H1:
+            - 405
+            - 490
+            H2:
+            - 107
+            - 493
+            J1.1:
+            - 350
+            - 561
+            J1.2:
+            - 312
+            - 561
+            J1.3:
+            - 274
+            - 561
+            J1.4:
+            - 236
+            - 561
+            J1.5:
+            - 199
+            - 561
+            J1.6:
+            - 161
+            - 561
+        rotate_cw: 270
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        size_mm:
+        - 12.5
+        - 25
+        source: Selected option image, 12.5 mm body width and 25 mm between extension
+            lines at ear tips. Both faces in one seller composite.
+        straight_on: true
+previous_study_review:
+    blocker: Measure the bare body and both offset ears and bore centers, contact
+        centers/copper/drilling and optical clearance. Add tested source-driven nonrectangular
+        outline support consistently across KiCad, 3D and dimension/pinout drawings
+        before completing.
+    checked: '2026-12-23'
+    evidence:
+    - Selected gallery shows purple GY-VL53L0XV2 board with two offset protruding
+        rounded mounting ears and six exposed contact positions; straight six-pin
+        header is loose.
+    - "Front legends read VCC GND SCL SDA GPIO1 XSHUT in order. Seller identifies\
+        \ IIC and XSHUT/reset and GPIO/interrupt, claiming 3.3\u20135 V and 2 m range;\
+        \ AI overview says 4 m."
+    - Existing source quotes 25 x 12.5 mm from a dimension image, but ear radii, offsets,
+        hole centers and board body outline are not dimensioned; angled gallery prevents
+        confident placement.
+    option: VL53L0X V2
+shortlist_rank: 37
+sources:
+    listing: https://www.aliexpress.com/item/1005008119148487.html
+study_geometry:
+    basis: Marker diameter and 0.04 mm relief are illustrative. Assume 1.6 mm thickness.
+        Six drawing-only centres. Copper, drills, loose header and sensor body omitted.
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Exact HONGWEIWEI VL53L0X V2 selection. Gallery 1-7, option magnifier and expanded
+        description and specifications. HW-843, VL53L0XV2 and six legends match FRONT
+        panel. BACK has three small parts near HW and the same single row. Straight
+        header shown loose.
+    - Selected option and gallery 7 have extension lines outside both rounded ears.
+        Face-on FRONT spans 371 px including ears and about 235 px between main shoulders,
+        at 181 px width. Only full span is close to the stated 2:1 aspect. BACK spans
+        371 by 179. Rotated front clockwise and back counterclockwise before mirroring
+        rear once, matching corner dot.
+    - Use printed VCC GND SCL SDA GPIO1 XSHUT. Adjacent generic table adds VDD and
+        VIN and switches data and clock order, so do not copy its electrical claims.
+        Seller says 2 m and 3.3 to 5 V. Ratings, logic and actual sensor unconfirmed.
+    option: 'Color: VL53L0X V2'
+    uncertainty: Measure bore diameter and spacing, ear offsets, actual pad construction,
+        optics keepout, signal levels and header fit on a specimen.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: distance
+taxonomy_4_capital: Distance
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: dist
+taxonomy_4_length_5: dista
+taxonomy_4_upper: DISTANCE
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DIST
+taxonomy_4_upper_length_5: DISTA
+taxonomy_5: time_of_flight
+taxonomy_5_capital: Time Of Flight
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: ti
+taxonomy_5_length_3: tim
+taxonomy_5_length_4: time
+taxonomy_5_length_5: time_
+taxonomy_5_upper: TIME_OF_FLIGHT
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TI
+taxonomy_5_upper_length_3: TIM
+taxonomy_5_upper_length_4: TIME
+taxonomy_5_upper_length_5: TIME_
+taxonomy_6: vl53l0x
+taxonomy_6_capital: Vl53L0X
+taxonomy_6_first_letter: v
+taxonomy_6_first_letter_upper: V
+taxonomy_6_length_1: v
+taxonomy_6_length_2: vl
+taxonomy_6_length_3: vl5
+taxonomy_6_length_4: vl53
+taxonomy_6_length_5: vl53l
+taxonomy_6_upper: VL53L0X
+taxonomy_6_upper_length_1: V
+taxonomy_6_upper_length_2: VL
+taxonomy_6_upper_length_3: VL5
+taxonomy_6_upper_length_4: VL53
+taxonomy_6_upper_length_5: VL53L
+taxonomy_7: v2
+taxonomy_7_capital: V2
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v2
+taxonomy_7_length_4: v2
+taxonomy_7_length_5: v2
+taxonomy_7_upper: V2
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V2
+taxonomy_7_upper_length_4: V2
+taxonomy_7_upper_length_5: V2
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: VL53L0X V2 time-of-flight distance sensor breakout
+url_chat: ''
+variant: GY-VL53L0XV2 purple PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005008119148487.html

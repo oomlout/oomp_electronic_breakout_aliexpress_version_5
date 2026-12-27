@@ -1,0 +1,1405 @@
+bip_39_2_word_array:
+- life
+- betray
+bip_39_2_word_no_space: lifebetray
+bip_39_2_word_space: life betray
+bip_39_2_word_underscore: life_betray
+bip_39_3_word_array:
+- life
+- betray
+- derive
+bip_39_3_word_no_space: lifebetrayderive
+bip_39_3_word_space: life betray derive
+bip_39_3_word_underscore: life_betray_derive
+bip_39_4_word_array:
+- life
+- betray
+- derive
+- afford
+bip_39_4_word_no_space: lifebetrayderiveafford
+bip_39_4_word_space: life betray derive afford
+bip_39_4_word_underscore: life_betray_derive_afford
+bip_39_full_array:
+- life
+- betray
+- derive
+- afford
+- carbon
+- copper
+- squeeze
+- early
+- clock
+- total
+- congress
+- glide
+bip_39_full_no_space: lifebetrayderiveaffordcarboncoppersqueezeearlyclocktotalcongressglide
+bip_39_full_space: life betray derive afford carbon copper squeeze early clock total
+    congress glide
+bip_39_full_underscore: life_betray_derive_afford_carbon_copper_squeeze_early_clock_total_congress_glide
+breakout_outline:
+    cutouts:
+    -   center:
+        - 6.83
+        - 6.85
+        diameter: 1.25
+    outer:
+    -   - 5.73
+        - 0
+    -   to:
+        - 7.83
+        - 0
+        via:
+        - 6.78
+        - 0.8
+    -   to:
+        - 13.56
+        - 5.496
+        via:
+        - 11.666
+        - 1.944
+    -   - 13.56
+        - 8.164
+    -   to:
+        - 7.83
+        - 13.66
+        via:
+        - 11.666
+        - 11.716
+    -   to:
+        - 5.73
+        - 13.66
+        via:
+        - 6.78
+        - 12.86
+    -   to:
+        - 0
+        - 8.164
+        via:
+        - 1.894
+        - 11.716
+    -   - 0
+        - 5.496
+    -   to:
+        - 5.73
+        - 0
+        via:
+        - 1.894
+        - 1.944
+breakout_pcb_height: 13.66
+breakout_pcb_width: 13.56
+components:
+-   item: Solder lands
+    marking: Rear legends on six contact rings
+    quantity: 6
+    status: unmatched
+-   item: Possible header sections
+    marking: Single loose six-pin strip pictured
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    quantity: 2
+    status: candidate
+-   item: Microphone
+    marking: 441 visible and INMP441 per seller
+    quantity: 1
+    status: unmatched
+-   item: Small passives
+    marking: One tan and one dark body. Values unverified.
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, 441 upright. All coordinates in mm from top left
+    with Y down.
+corner_radius_mm: 0
+description: Round digital MEMS microphone breakout with six through holes in two
+    groups of three and a bottom acoustic port.
+directory: parts/electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+electronics:
+    function: Bottom-port digital MEMS microphone with I2S output per seller.
+    matching_notes: Six location markers only. Loose strip and fitted parts omitted.
+    placement_assumption: Component face with 441 upright, passives to left.
+    unknowns: Confirm actual microphone, supply limits, L/R behaviour, pin order and
+        acoustic clearance.
+geometry_evidence:
+    contacts: Row spacing 7.71 and 7.75 mm. Use 7.74 mm with a small common right
+        and upper offset. Ring widths 34 to 37 px suggest 1.45 mm illustration diameters.
+        Contact locations only. Copper, drills, tolerances, actual thickness, material
+        and hardware fit remain unknown. Display thickness assumed 1.6 mm. No component
+        height envelope.
+    orientation: The older review mirrored X with the rear top edge held fixed. Here
+        the 441 mark is upright with the metal can on the right. Match the triangular
+        pattern of dots by reflecting Y once. Rear left dot above L/R matches the
+        lower left front dot, inner left dot matches the upper one, and the right
+        dot stays right. Check registration and each signal on a sample before use.
+    outline: Parent radii 6.90 and 6.92 mm. Use a symmetric 13.56 x 13.66 mm profile
+        with short side flats, notch lips 2.1 mm apart and depths about 0.8 mm. Ignore
+        panel tabs and laminate shadows. Approximated arc joins and flat lengths require
+        measurement. Rear port outer gold ring spans 41 px. Inner rim about 31 px
+        at 24 px/mm suggests a 1.25 mm opening near the centre. Keep the sound path
+        clear. Bore and clearance unknown.
+    scale: Provisional 2.54 mm pitch. Both faces fit separately using four end holes,
+        circular rim samples and two interior holes as checks. Reading bounds exclude
+        pitch error, departures from circularity, lens distortion and board thickness.
+        Front 13.41 x 13.77 and rear 13.68 x 13.68 mm with about 0.8 mm reading allowance
+        in each axis. Largest disagreement across 17 points is 0.329 mm at the bottom
+        notch depth point. Both middle holes are within 0.03 mm of the predicted centres
+        on each face.
+id: electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+identity_evidence: Exact seller listing identifies INMP441 and I2S; images show a
+    circular black PCB with a central acoustic opening on the reverse.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 4.3
+        - 2.89
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J1
+        signals:
+        - LR
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.84
+        - 2.89
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J2
+        signals:
+        - WS
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.38
+        - 2.89
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J3
+        signals:
+        - SCK
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 4.3
+        - 10.63
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J4
+        signals:
+        - GND
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 6.84
+        - 10.63
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J5
+        signals:
+        - VDD
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.38
+        - 10.63
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J6
+        signals:
+        - SD
+        size_mm:
+        - 1.45
+        - 1.45
+    kind: mixed
+    land_location_note: Six locations, no copper or drills. Verify on sample.
+    mask: Black
+    model_note: Six relief markers only. Microphone, passives and loose strip omitted.
+    mounting_note: No mounting holes visible. Central opening is the sound port.
+    numbering: Independent contact markers. Pad numbers unknown.
+    orientation: Component face, 441 upright and metal can at right.
+    pin_descriptions:
+        GND: Supply ground.
+        LR: Left or right I2S channel select input.
+        SCK: I2S serial bit clock input.
+        SD: I2S serial audio data output.
+        VDD: Supply input. Verify limits on sample.
+        WS: I2S word select input.
+    pin_names:
+        LR: L/R
+    pinout_note: Keep the rear sound port clear. Confirm orientation and supply before
+        use.
+    placement: Provisional 2.54 mm pitch from a straight header candidate. Rear reflected
+        vertically.
+    row_order: Top L/R WS SCK and bottom GND VDD SD from left to right.
+    survey:
+    -   - Contacts
+        - Six locations only. Copper and drills unknown.
+    -   - Mounting
+        - No mounting holes seen. Keep port clear.
+    -   - Outline
+        - Provisional. Assumes 2.54 mm pitch.
+    -   - Microphone
+        - INMP441 per seller. Confirm package.
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts:
+    - Generic AI overview package dimensions are not credible PCB dimensions; do not
+        use for geometry.
+    item: '1005004862555297'
+    observations:
+    - Gallery shows microphone package, round board, six holes and loose straight
+        header.
+    - Reverse image shows central acoustic port and labels GND, VDD, SD, L/R, WS and
+        SCK.
+    - Seller describes a bottom-port microphone and claims 1.8 to 3.3 V input.
+    selected_variant: Single listed module; no variant selector shown.
+    source: Exact AliExpress item in visible in-app browser, gallery, specifications
+        and seller description.
+    store: Liludin Electronics Store
+md5: 8142aced8232265ff4e2292b7cb8bc31
+md5_10: 8142aced82
+md5_10_upper: 8142ACED82
+md5_5: 8142a
+md5_5_upper: 8142A
+md5_6: 8142ac
+md5_6_alpha: 51kfgp
+md5_6_alpha_legacy: 51kfg
+md5_6_alpha_upper: 51KFGP
+md5_6_upper: 8142AC
+mounting_holes: []
+name: Electronic Breakout Sensor Sound Microphone Inmp441 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Sound Microphone Inmp441 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Sound Microphone Inmp441 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Sound Microphone Inmp441 Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Sound Microphone Inmp441 Black Pcb Aliexpress
+name_space: electronic breakout sensor sound microphone inmp441 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR SOUND MICROPHONE INMP441 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: life betray derive afford
+            bip_39_4_word_underscore: life_betray_derive_afford
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 6.83
+                    - 6.85
+                    diameter: 1.25
+                outer:
+                -   - 5.73
+                    - 0
+                -   to:
+                    - 7.83
+                    - 0
+                    via:
+                    - 6.78
+                    - 0.8
+                -   to:
+                    - 13.56
+                    - 5.496
+                    via:
+                    - 11.666
+                    - 1.944
+                -   - 13.56
+                    - 8.164
+                -   to:
+                    - 7.83
+                    - 13.66
+                    via:
+                    - 11.666
+                    - 11.716
+                -   to:
+                    - 5.73
+                    - 13.66
+                    via:
+                    - 6.78
+                    - 12.86
+                -   to:
+                    - 0
+                    - 8.164
+                    via:
+                    - 1.894
+                    - 11.716
+                -   - 0
+                    - 5.496
+                -   to:
+                    - 5.73
+                    - 0
+                    via:
+                    - 1.894
+                    - 1.944
+            breakout_pcb_height: 13.66
+            breakout_pcb_width: 13.56
+            components:
+            -   item: Solder lands
+                marking: Rear legends on six contact rings
+                quantity: 6
+                status: unmatched
+            -   item: Possible header sections
+                marking: Single loose six-pin strip pictured
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                quantity: 2
+                status: candidate
+            -   item: Microphone
+                marking: 441 visible and INMP441 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Small passives
+                marking: One tan and one dark body. Values unverified.
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, 441 upright. All coordinates in mm
+                from top left with Y down.
+            corner_radius_mm: 0
+            description: Round digital MEMS microphone breakout with six through holes
+                in two groups of three and a bottom acoustic port.
+            directory: parts\electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+            electronics:
+                function: Bottom-port digital MEMS microphone with I2S output per
+                    seller.
+                matching_notes: Six location markers only. Loose strip and fitted
+                    parts omitted.
+                placement_assumption: Component face with 441 upright, passives to
+                    left.
+                unknowns: Confirm actual microphone, supply limits, L/R behaviour,
+                    pin order and acoustic clearance.
+            geometry_evidence:
+                contacts: Row spacing 7.71 and 7.75 mm. Use 7.74 mm with a small common
+                    right and upper offset. Ring widths 34 to 37 px suggest 1.45 mm
+                    illustration diameters. Contact locations only. Copper, drills,
+                    tolerances, actual thickness, material and hardware fit remain
+                    unknown. Display thickness assumed 1.6 mm. No component height
+                    envelope.
+                orientation: The older review mirrored X with the rear top edge held
+                    fixed. Here the 441 mark is upright with the metal can on the
+                    right. Match the triangular pattern of dots by reflecting Y once.
+                    Rear left dot above L/R matches the lower left front dot, inner
+                    left dot matches the upper one, and the right dot stays right.
+                    Check registration and each signal on a sample before use.
+                outline: Parent radii 6.90 and 6.92 mm. Use a symmetric 13.56 x 13.66
+                    mm profile with short side flats, notch lips 2.1 mm apart and
+                    depths about 0.8 mm. Ignore panel tabs and laminate shadows. Approximated
+                    arc joins and flat lengths require measurement. Rear port outer
+                    gold ring spans 41 px. Inner rim about 31 px at 24 px/mm suggests
+                    a 1.25 mm opening near the centre. Keep the sound path clear.
+                    Bore and clearance unknown.
+                scale: Provisional 2.54 mm pitch. Both faces fit separately using
+                    four end holes, circular rim samples and two interior holes as
+                    checks. Reading bounds exclude pitch error, departures from circularity,
+                    lens distortion and board thickness. Front 13.41 x 13.77 and rear
+                    13.68 x 13.68 mm with about 0.8 mm reading allowance in each axis.
+                    Largest disagreement across 17 points is 0.329 mm at the bottom
+                    notch depth point. Both middle holes are within 0.03 mm of the
+                    predicted centres on each face.
+            identity_evidence: Exact seller listing identifies INMP441 and I2S; images
+                show a circular black PCB with a central acoustic opening on the reverse.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 4.3
+                    - 2.89
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J1
+                    signals:
+                    - LR
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.84
+                    - 2.89
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J2
+                    signals:
+                    - WS
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.38
+                    - 2.89
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J3
+                    signals:
+                    - SCK
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 4.3
+                    - 10.63
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J4
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 6.84
+                    - 10.63
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J5
+                    signals:
+                    - VDD
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.38
+                    - 10.63
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J6
+                    signals:
+                    - SD
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                kind: mixed
+                land_location_note: Six locations, no copper or drills. Verify on
+                    sample.
+                mask: Black
+                model_note: Six relief markers only. Microphone, passives and loose
+                    strip omitted.
+                mounting_note: No mounting holes visible. Central opening is the sound
+                    port.
+                numbering: Independent contact markers. Pad numbers unknown.
+                orientation: Component face, 441 upright and metal can at right.
+                pin_descriptions:
+                    GND: Supply ground.
+                    LR: Left or right I2S channel select input.
+                    SCK: I2S serial bit clock input.
+                    SD: I2S serial audio data output.
+                    VDD: Supply input. Verify limits on sample.
+                    WS: I2S word select input.
+                pin_names:
+                    LR: L/R
+                pinout_note: Keep the rear sound port clear. Confirm orientation and
+                    supply before use.
+                placement: Provisional 2.54 mm pitch from a straight header candidate.
+                    Rear reflected vertically.
+                row_order: Top L/R WS SCK and bottom GND VDD SD from left to right.
+                survey:
+                -   - Contacts
+                    - Six locations only. Copper and drills unknown.
+                -   - Mounting
+                    - No mounting holes seen. Keep port clear.
+                -   - Outline
+                    - Provisional. Assumes 2.54 mm pitch.
+                -   - Microphone
+                    - INMP441 per seller. Confirm package.
+            listing_review:
+                checked: '2026-12-22'
+                conflicts:
+                - Generic AI overview package dimensions are not credible PCB dimensions;
+                    do not use for geometry.
+                item: '1005004862555297'
+                observations:
+                - Gallery shows microphone package, round board, six holes and loose
+                    straight header.
+                - Reverse image shows central acoustic port and labels GND, VDD, SD,
+                    L/R, WS and SCK.
+                - Seller describes a bottom-port microphone and claims 1.8 to 3.3
+                    V input.
+                selected_variant: Single listed module; no variant selector shown.
+                source: Exact AliExpress item in visible in-app browser, gallery,
+                    specifications and seller description.
+                store: Liludin Electronics Store
+            md5: 8142aced8232265ff4e2292b7cb8bc31
+            md5_6_alpha: 51kfgp
+            md5_6_alpha_legacy: 51kfg
+            md5_6_alpha_upper: 51KFGP
+            mounting_holes: []
+            name: electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Sound Microphone Inmp441 Black
+                Pcb Aliexpress
+            name_space: electronic breakout sensor sound microphone inmp441 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR SOUND MICROPHONE INMP441 BLACK
+                PCB ALIEXPRESS
+            open_questions:
+            - Measure board diameter, edge notches, thickness, hole pitch and acoustic
+                port position.
+            - Confirm microphone identity, pinout, electrical limits and whether the
+                pictured header is included.
+            - Confirm acoustic-port clearance and usable mounting arrangement on a
+                physical module.
+            part_number_aliexpress: '1005004862555297'
+            photo_metrology:
+                provisional:
+                    basis: Two three-hole rows with a loose six-pin straight breakaway
+                        strip pictured. Test two three-pin sections.
+                    limits: Pitch unconfirmed. A 2 mm alternative scales all lengths
+                        by 2/2.54. Measure both rows before fit.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pitch_mm: 2.54
+                views:
+                -   disk:
+                        extrema:
+                        - left
+                        - top_left
+                        - right
+                        - bottom_right
+                        rim_px:
+                        -   - 737
+                            - 463
+                        -   - 717
+                            - 481
+                        -   - 693
+                            - 495
+                        -   - 669
+                            - 505
+                        -   - 643
+                            - 511
+                        -   - 521
+                            - 485
+                        -   - 500
+                            - 470
+                        -   - 481
+                            - 450
+                        -   - 465
+                            - 428
+                        -   - 454
+                            - 403
+                        -   - 485
+                            - 271
+                        -   - 506
+                            - 254
+                        -   - 529
+                            - 241
+                        -   - 554
+                            - 233
+                        -   - 579
+                            - 228
+                        -   - 695
+                            - 255
+                        -   - 716
+                            - 269
+                        -   - 735
+                            - 287
+                        -   - 750
+                            - 308
+                        -   - 761
+                            - 333
+                        rows:
+                        -   - J1.1
+                            - J2.1
+                            - J3.1
+                        -   - J4.1
+                            - J5.1
+                            - J6.1
+                    error_px: 2
+                    face: front
+                    image: Gallery 2 front 800px
+                    option: Single item, no selector
+                    points_px:
+                        J1.1:
+                        - 569
+                        - 277
+                        J2.1:
+                        - 627
+                        - 289
+                        J3.1:
+                        - 685
+                        - 302
+                        J4.1:
+                        - 535
+                        - 431.5
+                        J5.1:
+                        - 594
+                        - 444.5
+                        J6.1:
+                        - 653
+                        - 457
+                        bottom_depth:
+                        - 579
+                        - 490
+                        bottom_left:
+                        - 555
+                        - 502
+                        bottom_right:
+                        - 603
+                        - 514
+                        dot_a:
+                        - 554
+                        - 317
+                        dot_b:
+                        - 508
+                        - 378
+                        dot_c:
+                        - 721
+                        - 397
+                        left:
+                        - 453
+                        - 333
+                        right:
+                        - 762
+                        - 399
+                        top_depth:
+                        - 636
+                        - 248
+                        top_left:
+                        - 614
+                        - 227
+                        top_right:
+                        - 661
+                        - 237
+                    source: Exact INMP441 seller image, black surface boundary and
+                        gold ring centres.
+                -   disk:
+                        extrema:
+                        - left
+                        - bottom_left
+                        - right
+                        - top_right
+                        reflect: y
+                        rim_px:
+                        -   - 687
+                            - 576
+                        -   - 667
+                            - 596
+                        -   - 644
+                            - 611
+                        -   - 619
+                            - 622
+                        -   - 594
+                            - 629
+                        -   - 467
+                            - 615
+                        -   - 443
+                            - 602
+                        -   - 422
+                            - 583
+                        -   - 403
+                            - 561
+                        -   - 389
+                            - 535
+                        -   - 415
+                            - 397
+                        -   - 436
+                            - 378
+                        -   - 459
+                            - 363
+                        -   - 484
+                            - 352
+                        -   - 509
+                            - 345
+                        -   - 634
+                            - 361
+                        -   - 658
+                            - 374
+                        -   - 679
+                            - 392
+                        -   - 697
+                            - 414
+                        -   - 712
+                            - 439
+                        rows:
+                        -   - J1.1
+                            - J2.1
+                            - J3.1
+                        -   - J4.1
+                            - J5.1
+                            - J6.1
+                    error_px: 2
+                    face: rear
+                    image: Gallery 3 rear 800px
+                    option: Single item, no selector
+                    points_px:
+                        J1.1:
+                        - 472.5
+                        - 558
+                        J2.1:
+                        - 535
+                        - 568
+                        J3.1:
+                        - 598
+                        - 577
+                        J4.1:
+                        - 506
+                        - 397
+                        J5.1:
+                        - 567.5
+                        - 406.5
+                        J6.1:
+                        - 628.5
+                        - 415
+                        bottom_depth:
+                        - 577
+                        - 361
+                        bottom_left:
+                        - 552
+                        - 342
+                        bottom_right:
+                        - 603
+                        - 349
+                        dot_a:
+                        - 476
+                        - 510
+                        dot_b:
+                        - 458
+                        - 436
+                        dot_c:
+                        - 671
+                        - 494
+                        left:
+                        - 383
+                        - 462
+                        port:
+                        - 551.5
+                        - 484
+                        port_left:
+                        - 536
+                        - 482
+                        port_right:
+                        - 567
+                        - 487
+                        right:
+                        - 717
+                        - 511
+                        top_depth:
+                        - 521
+                        - 614
+                        top_left:
+                        - 495
+                        - 626
+                        top_right:
+                        - 548
+                        - 635
+                    source: Exact INMP441 rear seller image with gold arcs and all
+                        six labels.
+            recovery_attempts:
+            -   checked: '2026-12-23'
+                images: Gallery 1-4 and enlarged front and reverse photographs in
+                    expanded seller description.
+                limits: No board diameter, notch dimensions, hole pitch or other independently
+                    established PCB-plane scale is stated. Loose header appearance
+                    is not a calibrated reference. Acoustic opening is not a mounting
+                    bore.
+                needed: Measure disk diameter and notch profile, plus contact spacing
+                    and acoustic aperture on this exact module, or provide a straight-on
+                    photo with a ruler.
+                observations: Round black PCB has opposed semicircular edge notches,
+                    two three-hole rows and a central acoustic opening; reverse legends
+                    include GND, VDD, SD, L/R, WS and SCK. Loose header is shown separately.
+                option: Single item; no selector
+            -   checked: '2026-12-27'
+                images: Exact Liludin listing in visible in-app browser. Capture 20261227T002011589382Z.
+                    Four gallery images and both expanded description panels. PDF
+                    returned invalid response.
+                limits: Assume two equal parallel rows accepting halves of the pictured
+                    loose six-pin strip. Neither the seller nor the generic specifications
+                    give a verified board scale.
+                needed: Confirm header pitch, contact order, rim, notches and acoustic
+                    opening on this revision.
+                observations: Gallery 2 and 3 show opposite faces. The description
+                    repeats the front and rear. Three small via-like dots align after
+                    reflecting Y. The component face with 441 upright therefore has
+                    L/R WS SCK at the top, GND VDD SD below. No mounting bores seen.
+                option: Single item, no selector
+            shortlist_rank: 18
+            sources:
+                listing: https://www.aliexpress.com/item/1005004862555297.html
+                manual: https://ae-pic-a1.aliexpress-media.com/kf/Sab816d3d113c4cdfa6320df1885d1327G.pdf
+            study_geometry:
+                basis: Six illustrative contact markers, hardware omitted.
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-27'
+                evidence:
+                - Fresh inspection confirms gallery and seller panels. Use 441 upright
+                    and reflect Y from the rear for this drawing.
+                - The older X reflection below used a frame rotated 180 degrees. Arc
+                    and cutout support now exists.
+                - Gallery 1, 2 and 4 show a black round module, microphone package,
+                    two opposing edge notches, two rows of three contacts and a separate
+                    straight header strip.
+                - 'Gallery 3 shows the reverse: with notch at top, top row reads GND
+                    VDD SD left to right and bottom row reads L/R WS SCK. Mirror horizontally
+                    once when referring to the microphone face with the same top edge.
+                    A central acoustic opening is visible.'
+                - Expanded description describes SCK, WS, L/R and SD and claims 1.8
+                    to 3.3 V input; the listing does not supply a board diameter,
+                    notch dimensions or acoustic opening dimensions. The linked manual
+                    opens as a 100 by 100 placeholder and supplied no readable geometry.
+                investigation_2026_12_23: The mixed PCB generator emits only a rectangular
+                    Edge.Cuts; its pin guide and dimension views also render rectangular
+                    outlines. Circle references in the code are limited to individual
+                    contacts and mounting holes. A round PCB with two edge notches
+                    and an acoustic opening requires coordinated, tested outline,
+                    drawing and audit support; a rectangle would misrepresent the
+                    part.
+                option: Single item, no selector
+                uncertainty: Measure diameter, notches, central acoustic bore and
+                    clearance, header locations and copper/drill pattern; verify legends,
+                    wiring and safe voltage on the selected unit.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: sound
+            taxonomy_5: microphone
+            taxonomy_6: inmp441
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: INMP441 I2S MEMS microphone module, black PCB
+            url_chat: ''
+            variant: MH-ET LIVE INMP441 I2S microphone module, black round PCB with
+                loose header.
+            webpage_aliexpress: https://www.aliexpress.com/item/1005004862555297.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_sound_microphone_inmp441_black_pcb_aliexpress
+open_questions:
+- Measure board diameter, edge notches, thickness, hole pitch and acoustic port position.
+- Confirm microphone identity, pinout, electrical limits and whether the pictured
+    header is included.
+- Confirm acoustic-port clearance and usable mounting arrangement on a physical module.
+part_number_aliexpress: '1005004862555297'
+photo_metrology:
+    provisional:
+        basis: Two three-hole rows with a loose six-pin straight breakaway strip pictured.
+            Test two three-pin sections.
+        limits: Pitch unconfirmed. A 2 mm alternative scales all lengths by 2/2.54.
+            Measure both rows before fit.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pitch_mm: 2.54
+    views:
+    -   disk:
+            extrema:
+            - left
+            - top_left
+            - right
+            - bottom_right
+            rim_px:
+            -   - 737
+                - 463
+            -   - 717
+                - 481
+            -   - 693
+                - 495
+            -   - 669
+                - 505
+            -   - 643
+                - 511
+            -   - 521
+                - 485
+            -   - 500
+                - 470
+            -   - 481
+                - 450
+            -   - 465
+                - 428
+            -   - 454
+                - 403
+            -   - 485
+                - 271
+            -   - 506
+                - 254
+            -   - 529
+                - 241
+            -   - 554
+                - 233
+            -   - 579
+                - 228
+            -   - 695
+                - 255
+            -   - 716
+                - 269
+            -   - 735
+                - 287
+            -   - 750
+                - 308
+            -   - 761
+                - 333
+            rows:
+            -   - J1.1
+                - J2.1
+                - J3.1
+            -   - J4.1
+                - J5.1
+                - J6.1
+        error_px: 2
+        face: front
+        image: Gallery 2 front 800px
+        option: Single item, no selector
+        points_px:
+            J1.1:
+            - 569
+            - 277
+            J2.1:
+            - 627
+            - 289
+            J3.1:
+            - 685
+            - 302
+            J4.1:
+            - 535
+            - 431.5
+            J5.1:
+            - 594
+            - 444.5
+            J6.1:
+            - 653
+            - 457
+            bottom_depth:
+            - 579
+            - 490
+            bottom_left:
+            - 555
+            - 502
+            bottom_right:
+            - 603
+            - 514
+            dot_a:
+            - 554
+            - 317
+            dot_b:
+            - 508
+            - 378
+            dot_c:
+            - 721
+            - 397
+            left:
+            - 453
+            - 333
+            right:
+            - 762
+            - 399
+            top_depth:
+            - 636
+            - 248
+            top_left:
+            - 614
+            - 227
+            top_right:
+            - 661
+            - 237
+        source: Exact INMP441 seller image, black surface boundary and gold ring centres.
+    -   disk:
+            extrema:
+            - left
+            - bottom_left
+            - right
+            - top_right
+            reflect: y
+            rim_px:
+            -   - 687
+                - 576
+            -   - 667
+                - 596
+            -   - 644
+                - 611
+            -   - 619
+                - 622
+            -   - 594
+                - 629
+            -   - 467
+                - 615
+            -   - 443
+                - 602
+            -   - 422
+                - 583
+            -   - 403
+                - 561
+            -   - 389
+                - 535
+            -   - 415
+                - 397
+            -   - 436
+                - 378
+            -   - 459
+                - 363
+            -   - 484
+                - 352
+            -   - 509
+                - 345
+            -   - 634
+                - 361
+            -   - 658
+                - 374
+            -   - 679
+                - 392
+            -   - 697
+                - 414
+            -   - 712
+                - 439
+            rows:
+            -   - J1.1
+                - J2.1
+                - J3.1
+            -   - J4.1
+                - J5.1
+                - J6.1
+        error_px: 2
+        face: rear
+        image: Gallery 3 rear 800px
+        option: Single item, no selector
+        points_px:
+            J1.1:
+            - 472.5
+            - 558
+            J2.1:
+            - 535
+            - 568
+            J3.1:
+            - 598
+            - 577
+            J4.1:
+            - 506
+            - 397
+            J5.1:
+            - 567.5
+            - 406.5
+            J6.1:
+            - 628.5
+            - 415
+            bottom_depth:
+            - 577
+            - 361
+            bottom_left:
+            - 552
+            - 342
+            bottom_right:
+            - 603
+            - 349
+            dot_a:
+            - 476
+            - 510
+            dot_b:
+            - 458
+            - 436
+            dot_c:
+            - 671
+            - 494
+            left:
+            - 383
+            - 462
+            port:
+            - 551.5
+            - 484
+            port_left:
+            - 536
+            - 482
+            port_right:
+            - 567
+            - 487
+            right:
+            - 717
+            - 511
+            top_depth:
+            - 521
+            - 614
+            top_left:
+            - 495
+            - 626
+            top_right:
+            - 548
+            - 635
+        source: Exact INMP441 rear seller image with gold arcs and all six labels.
+recovery_attempts:
+-   checked: '2026-12-23'
+    images: Gallery 1-4 and enlarged front and reverse photographs in expanded seller
+        description.
+    limits: No board diameter, notch dimensions, hole pitch or other independently
+        established PCB-plane scale is stated. Loose header appearance is not a calibrated
+        reference. Acoustic opening is not a mounting bore.
+    needed: Measure disk diameter and notch profile, plus contact spacing and acoustic
+        aperture on this exact module, or provide a straight-on photo with a ruler.
+    observations: Round black PCB has opposed semicircular edge notches, two three-hole
+        rows and a central acoustic opening; reverse legends include GND, VDD, SD,
+        L/R, WS and SCK. Loose header is shown separately.
+    option: Single item; no selector
+-   checked: '2026-12-27'
+    images: Exact Liludin listing in visible in-app browser. Capture 20261227T002011589382Z.
+        Four gallery images and both expanded description panels. PDF returned invalid
+        response.
+    limits: Assume two equal parallel rows accepting halves of the pictured loose
+        six-pin strip. Neither the seller nor the generic specifications give a verified
+        board scale.
+    needed: Confirm header pitch, contact order, rim, notches and acoustic opening
+        on this revision.
+    observations: Gallery 2 and 3 show opposite faces. The description repeats the
+        front and rear. Three small via-like dots align after reflecting Y. The component
+        face with 441 upright therefore has L/R WS SCK at the top, GND VDD SD below.
+        No mounting bores seen.
+    option: Single item, no selector
+shortlist_rank: 18
+sources:
+    listing: https://www.aliexpress.com/item/1005004862555297.html
+    manual: https://ae-pic-a1.aliexpress-media.com/kf/Sab816d3d113c4cdfa6320df1885d1327G.pdf
+study_geometry:
+    basis: Six illustrative contact markers, hardware omitted.
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-27'
+    evidence:
+    - Fresh inspection confirms gallery and seller panels. Use 441 upright and reflect
+        Y from the rear for this drawing.
+    - The older X reflection below used a frame rotated 180 degrees. Arc and cutout
+        support now exists.
+    - Gallery 1, 2 and 4 show a black round module, microphone package, two opposing
+        edge notches, two rows of three contacts and a separate straight header strip.
+    - 'Gallery 3 shows the reverse: with notch at top, top row reads GND VDD SD left
+        to right and bottom row reads L/R WS SCK. Mirror horizontally once when referring
+        to the microphone face with the same top edge. A central acoustic opening
+        is visible.'
+    - Expanded description describes SCK, WS, L/R and SD and claims 1.8 to 3.3 V input;
+        the listing does not supply a board diameter, notch dimensions or acoustic
+        opening dimensions. The linked manual opens as a 100 by 100 placeholder and
+        supplied no readable geometry.
+    investigation_2026_12_23: The mixed PCB generator emits only a rectangular Edge.Cuts;
+        its pin guide and dimension views also render rectangular outlines. Circle
+        references in the code are limited to individual contacts and mounting holes.
+        A round PCB with two edge notches and an acoustic opening requires coordinated,
+        tested outline, drawing and audit support; a rectangle would misrepresent
+        the part.
+    option: Single item, no selector
+    uncertainty: Measure diameter, notches, central acoustic bore and clearance, header
+        locations and copper/drill pattern; verify legends, wiring and safe voltage
+        on the selected unit.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: sound
+taxonomy_4_capital: Sound
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: so
+taxonomy_4_length_3: sou
+taxonomy_4_length_4: soun
+taxonomy_4_length_5: sound
+taxonomy_4_upper: SOUND
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SO
+taxonomy_4_upper_length_3: SOU
+taxonomy_4_upper_length_4: SOUN
+taxonomy_4_upper_length_5: SOUND
+taxonomy_5: microphone
+taxonomy_5_capital: Microphone
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mi
+taxonomy_5_length_3: mic
+taxonomy_5_length_4: micr
+taxonomy_5_length_5: micro
+taxonomy_5_upper: MICROPHONE
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MI
+taxonomy_5_upper_length_3: MIC
+taxonomy_5_upper_length_4: MICR
+taxonomy_5_upper_length_5: MICRO
+taxonomy_6: inmp441
+taxonomy_6_capital: Inmp441
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: in
+taxonomy_6_length_3: inm
+taxonomy_6_length_4: inmp
+taxonomy_6_length_5: inmp4
+taxonomy_6_upper: INMP441
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: IN
+taxonomy_6_upper_length_3: INM
+taxonomy_6_upper_length_4: INMP
+taxonomy_6_upper_length_5: INMP4
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: INMP441 I2S MEMS microphone module, black PCB
+url_chat: ''
+variant: MH-ET LIVE INMP441 I2S microphone module, black round PCB with loose header.
+webpage_aliexpress: https://www.aliexpress.com/item/1005004862555297.html

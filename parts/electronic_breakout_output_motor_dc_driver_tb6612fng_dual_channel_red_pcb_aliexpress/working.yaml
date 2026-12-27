@@ -1,0 +1,1176 @@
+bip_39_2_word_array:
+- venue
+- entry
+bip_39_2_word_no_space: venueentry
+bip_39_2_word_space: venue entry
+bip_39_2_word_underscore: venue_entry
+bip_39_3_word_array:
+- venue
+- entry
+- chief
+bip_39_3_word_no_space: venueentrychief
+bip_39_3_word_space: venue entry chief
+bip_39_3_word_underscore: venue_entry_chief
+bip_39_4_word_array:
+- venue
+- entry
+- chief
+- surface
+bip_39_4_word_no_space: venueentrychiefsurface
+bip_39_4_word_space: venue entry chief surface
+bip_39_4_word_underscore: venue_entry_chief_surface
+bip_39_full_array:
+- venue
+- entry
+- chief
+- surface
+- dinner
+- rain
+- setup
+- pair
+- run
+- thrive
+- excite
+- remember
+bip_39_full_no_space: venueentrychiefsurfacedinnerrainsetuppairrunthriveexciteremember
+bip_39_full_space: venue entry chief surface dinner rain setup pair run thrive excite
+    remember
+bip_39_full_underscore: venue_entry_chief_surface_dinner_rain_setup_pair_run_thrive_excite_remember
+breakout_pcb_height: 20.32
+breakout_pcb_width: 20.32
+components:
+-   item: Solder lands
+    marking: Two rows of eight; reverse legends
+    quantity: 16
+    status: unmatched
+-   item: Loose eight-pin header strips
+    marking: 0.1 inch pitch per seller
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    quantity: 2
+    status: candidate
+-   item: Motor driver IC
+    marking: TB6612FNG per seller
+    quantity: 1
+    status: unmatched
+-   item: Capacitors and other passives
+    status: unmatched
+coordinate_system: Component face up, TB6612FNG text along bottom; motor-output row
+    left, control row right. Contact coordinates from upper left, +Y down, mm.
+corner_radius_mm: 0
+description: Red dual DC motor driver carrier with two parallel header rows.
+directory: parts/electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+electronics:
+    function: Dual DC motor driver breakout with two rows of eight exposed contact
+        locations and loose header strips.
+    matching_notes: Loose 2.54 mm eight-position headers are candidate accessories,
+        not installed. No copper footprint or drill size can be established from the
+        angled photographs.
+    placement_assumption: Component side up, board text at bottom, motor-output row
+        left.
+    unknowns: Verify device marking, exact solder lands, continuity of grounds and
+        electrical ratings on the physical board.
+geometry_evidence:
+    estimate: Two rows of eight contacts at opposite edges in selected front and reverse
+        images. On assumed 2.54 mm pitch the row span is 17.78 mm; centred along a
+        20.32 mm board gives end centres y 1.27 and 19.05 mm. Row x 1.27 and 19.05
+        mm are approximate from angled photographs.
+    limits: Actual PCB outline, contact centres, copper extents and drills are not
+        measured. Markers 1.2 mm diameter only indicate locations. Square corners
+        and 1.6 mm thickness assumed; sample needed.
+    seller: Expanded TB6612 section states 0.8 x 0.8 inch board and two 0.1 inch pitch
+        header rows; nominal 20.32 x 20.32 mm.
+id: electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+id_no_class: electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+id_no_size: electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+id_no_type: electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+identity_evidence: Selected TB6612FNG option is distinct from DRV8833; image shows
+    red PCB labelled TB6612FNG and two loose header strips.
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 1.27
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VM
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 3.81
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VCC
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 6.35
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - GND_L1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 8.89
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - A1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 11.43
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - A2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 13.97
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J6
+        signals:
+        - B2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 16.51
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J7
+        signals:
+        - B1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 1.27
+        - 19.05
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J8
+        signals:
+        - GND_L2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 1.27
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J9
+        signals:
+        - PWMA
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 3.81
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J10
+        signals:
+        - AIN2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 6.35
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J11
+        signals:
+        - AIN1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 8.89
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J12
+        signals:
+        - STBY
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 11.43
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J13
+        signals:
+        - BIN1
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 13.97
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J14
+        signals:
+        - BIN2
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 16.51
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J15
+        signals:
+        - PWMB
+        size_mm:
+        - 1.2
+        - 1.2
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.05
+        - 19.05
+        pads:
+        - 1
+        pitch_mm: 2.54
+        ref: J16
+        signals:
+        - GND_R
+        size_mm:
+        - 1.2
+        - 1.2
+    kind: mixed
+    land_location_note: Sixteen drawing-only locations; photo does not establish copper
+        dimensions, drill or header installation.
+    mask: Red
+    model_note: Sixteen thin markers indicate locations only, not copper or drilling;
+        loose headers and small passives omitted. Driver envelope approximate.
+    mounting_note: No separate mounting bores visible.
+    numbering: Each displayed contact is independently numbered; physical pad numbering
+        not established.
+    orientation: Component side up, TB6612FNG text along bottom; motor output row
+        at left.
+    pin_descriptions:
+        A1: Motor A output 1 per board legend.
+        A2: Motor A output 2 per board legend.
+        AIN1: Motor A control input 1.
+        AIN2: Motor A control input 2.
+        B1: Motor B output 1 per board legend.
+        B2: Motor B output 2 per board legend.
+        BIN1: Motor B control input 1.
+        BIN2: Motor B control input 2.
+        GND_L1: Ground-marked contact near VCC; continuity unverified.
+        GND_L2: Ground-marked contact at end of motor row; continuity unverified.
+        GND_R: Ground-marked contact on control row; continuity unverified.
+        PWMA: Motor A PWM control input.
+        PWMB: Motor B PWM control input.
+        STBY: Standby control; seller says pull high to enable.
+        VCC: Logic supply input; verify limits.
+        VM: Motor supply input; verify limits.
+    pin_names:
+        GND_L1: GND
+        GND_L2: GND
+        GND_R: GND
+    pinout_note: Verify orientation and all contact geometry; identically marked GND
+        contacts kept independent.
+    placement: Seller 20.32 mm square and 2.54 mm pitch; positions estimated and centred.
+    row_order: Left VM VCC GND A1 A2 B2 B1 GND; right PWMA AIN2 AIN1 STBY BIN1 BIN2
+        PWMB GND, top to bottom.
+    survey:
+    -   - Contacts
+        - Sixteen drawing-only locations
+    -   - Headers
+        - Two loose 8-pin strips
+    -   - PCB
+        - Seller 0.8 inch square
+    -   - Grounds
+        - Continuity unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-22'
+    conflicts: []
+    item: '1005009106533265'
+    observations:
+    - Carrier has a row of pads along each long edge, with headers shown separately.
+    - Product photographs also show a different DRV8833 variant; retain the selected
+        TB6612FNG identity.
+    selected_variant: TB6612FNG
+    source: Exact AliExpress listing in visible in-app browser and selected option
+        image.
+    store: Realpoy Module Wholesale Store
+md5: f269749f6d13e5623124f8bd5c253b5a
+md5_10: f269749f6d
+md5_10_upper: F269749F6D
+md5_5: f2697
+md5_5_upper: F2697
+md5_6: f26974
+md5_6_alpha: 9gi9gm
+md5_6_alpha_legacy: 9gi9g
+md5_6_alpha_upper: 9GI9GM
+md5_6_upper: F26974
+mounting_holes: []
+name: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual Channel Red Pcb Aliexpress
+name_no_class: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual Channel Red
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual Channel Red
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual Channel Red
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual Channel Red
+    Pcb Aliexpress
+name_space: electronic breakout output motor dc driver tb6612fng dual channel red
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER TB6612FNG DUAL CHANNEL RED
+    PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: venue entry chief surface
+            bip_39_4_word_underscore: venue_entry_chief_surface
+            breakout_pcb_height: 20.32
+            breakout_pcb_width: 20.32
+            components:
+            -   item: Solder lands
+                marking: Two rows of eight; reverse legends
+                quantity: 16
+                status: unmatched
+            -   item: Loose eight-pin header strips
+                marking: 0.1 inch pitch per seller
+                oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+                quantity: 2
+                status: candidate
+            -   item: Motor driver IC
+                marking: TB6612FNG per seller
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors and other passives
+                status: unmatched
+            coordinate_system: Component face up, TB6612FNG text along bottom; motor-output
+                row left, control row right. Contact coordinates from upper left,
+                +Y down, mm.
+            corner_radius_mm: 0
+            description: Red dual DC motor driver carrier with two parallel header
+                rows.
+            directory: parts\electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+            electronics:
+                function: Dual DC motor driver breakout with two rows of eight exposed
+                    contact locations and loose header strips.
+                matching_notes: Loose 2.54 mm eight-position headers are candidate
+                    accessories, not installed. No copper footprint or drill size
+                    can be established from the angled photographs.
+                placement_assumption: Component side up, board text at bottom, motor-output
+                    row left.
+                unknowns: Verify device marking, exact solder lands, continuity of
+                    grounds and electrical ratings on the physical board.
+            geometry_evidence:
+                estimate: Two rows of eight contacts at opposite edges in selected
+                    front and reverse images. On assumed 2.54 mm pitch the row span
+                    is 17.78 mm; centred along a 20.32 mm board gives end centres
+                    y 1.27 and 19.05 mm. Row x 1.27 and 19.05 mm are approximate from
+                    angled photographs.
+                limits: Actual PCB outline, contact centres, copper extents and drills
+                    are not measured. Markers 1.2 mm diameter only indicate locations.
+                    Square corners and 1.6 mm thickness assumed; sample needed.
+                seller: Expanded TB6612 section states 0.8 x 0.8 inch board and two
+                    0.1 inch pitch header rows; nominal 20.32 x 20.32 mm.
+            identity_evidence: Selected TB6612FNG option is distinct from DRV8833;
+                image shows red PCB labelled TB6612FNG and two loose header strips.
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 1.27
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VM
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 3.81
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VCC
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 6.35
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - GND_L1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 8.89
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - A1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 11.43
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - A2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 13.97
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J6
+                    signals:
+                    - B2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 16.51
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J7
+                    signals:
+                    - B1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 1.27
+                    - 19.05
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J8
+                    signals:
+                    - GND_L2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 1.27
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J9
+                    signals:
+                    - PWMA
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 3.81
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J10
+                    signals:
+                    - AIN2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 6.35
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J11
+                    signals:
+                    - AIN1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 8.89
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J12
+                    signals:
+                    - STBY
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 11.43
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J13
+                    signals:
+                    - BIN1
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 13.97
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J14
+                    signals:
+                    - BIN2
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 16.51
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J15
+                    signals:
+                    - PWMB
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.05
+                    - 19.05
+                    pads:
+                    - 1
+                    pitch_mm: 2.54
+                    ref: J16
+                    signals:
+                    - GND_R
+                    size_mm:
+                    - 1.2
+                    - 1.2
+                kind: mixed
+                land_location_note: Sixteen drawing-only locations; photo does not
+                    establish copper dimensions, drill or header installation.
+                mask: Red
+                model_note: Sixteen thin markers indicate locations only, not copper
+                    or drilling; loose headers and small passives omitted. Driver
+                    envelope approximate.
+                mounting_note: No separate mounting bores visible.
+                numbering: Each displayed contact is independently numbered; physical
+                    pad numbering not established.
+                orientation: Component side up, TB6612FNG text along bottom; motor
+                    output row at left.
+                pin_descriptions:
+                    A1: Motor A output 1 per board legend.
+                    A2: Motor A output 2 per board legend.
+                    AIN1: Motor A control input 1.
+                    AIN2: Motor A control input 2.
+                    B1: Motor B output 1 per board legend.
+                    B2: Motor B output 2 per board legend.
+                    BIN1: Motor B control input 1.
+                    BIN2: Motor B control input 2.
+                    GND_L1: Ground-marked contact near VCC; continuity unverified.
+                    GND_L2: Ground-marked contact at end of motor row; continuity
+                        unverified.
+                    GND_R: Ground-marked contact on control row; continuity unverified.
+                    PWMA: Motor A PWM control input.
+                    PWMB: Motor B PWM control input.
+                    STBY: Standby control; seller says pull high to enable.
+                    VCC: Logic supply input; verify limits.
+                    VM: Motor supply input; verify limits.
+                pin_names:
+                    GND_L1: GND
+                    GND_L2: GND
+                    GND_R: GND
+                pinout_note: Verify orientation and all contact geometry; identically
+                    marked GND contacts kept independent.
+                placement: Seller 20.32 mm square and 2.54 mm pitch; positions estimated
+                    and centred.
+                row_order: Left VM VCC GND A1 A2 B2 B1 GND; right PWMA AIN2 AIN1 STBY
+                    BIN1 BIN2 PWMB GND, top to bottom.
+                survey:
+                -   - Contacts
+                    - Sixteen drawing-only locations
+                -   - Headers
+                    - Two loose 8-pin strips
+                -   - PCB
+                    - Seller 0.8 inch square
+                -   - Grounds
+                    - Continuity unverified
+            listing_review:
+                checked: '2026-12-22'
+                conflicts: []
+                item: '1005009106533265'
+                observations:
+                - Carrier has a row of pads along each long edge, with headers shown
+                    separately.
+                - Product photographs also show a different DRV8833 variant; retain
+                    the selected TB6612FNG identity.
+                selected_variant: TB6612FNG
+                source: Exact AliExpress listing in visible in-app browser and selected
+                    option image.
+                store: Realpoy Module Wholesale Store
+            md5: f269749f6d13e5623124f8bd5c253b5a
+            md5_6_alpha: 9gi9gm
+            md5_6_alpha_legacy: 9gi9g
+            md5_6_alpha_upper: 9GI9GM
+            mounting_holes: []
+            name: electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+            name_proper: Electronic Breakout Output Motor Dc Driver Tb6612Fng Dual
+                Channel Red Pcb Aliexpress
+            name_space: electronic breakout output motor dc driver tb6612fng dual
+                channel red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER TB6612FNG DUAL
+                CHANNEL RED PCB ALIEXPRESS
+            open_questions:
+            - Compare both header orders with the SparkFun carrier, verify driver
+                chip marking, PCB dimensions, electrical limits and header pitch.
+            - Confirm mirrored row order, PCB and individual contact geometry and
+                all GND continuity on the selected carrier.
+            part_number_aliexpress: '1005009106533265'
+            shortlist_rank: 54
+            sources:
+                listing: https://www.aliexpress.com/item/1005009106533265.html
+            study_geometry:
+                basis: Approximate driver clearance box; 16 contact relief markers
+                    are illustrative and not physical copper. Capacitors and loose
+                    headers omitted.
+                boxes:
+                -   - Driver
+                    - charcoal
+                    - 10.16
+                    - 10.16
+                    - 0
+                    - 6
+                    - 6
+                    - 1.5
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-23'
+                evidence:
+                - Selected option image shows red TB6612FNG board and separate header
+                    strips. Reverse photograph reads VM VCC GND A1 A2 B2 B1 GND and
+                    PWMA AIN2 AIN1 STBY BIN1 BIN2 PWMB GND on the two rows, in their
+                    shown top-to-bottom directions.
+                - Rear mirrored once to the component view places VM row on left and
+                    PWMA row on right, with text at bottom.
+                - Seller TB6612 description states 0.8 inch square and 0.1 inch row
+                    pitch. Other dimensions in DRV8833 section apply to a different
+                    option.
+                option: TB6612FNG, red
+                uncertainty: Confirm mirrored orientation, actual PCB and contact
+                    geometry, connectivity of the three GND-labelled contacts, fitted
+                    chip and operating limits.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: motor
+            taxonomy_5: dc
+            taxonomy_6: driver
+            taxonomy_7: tb6612fng
+            taxonomy_8: dual_channel
+            taxonomy_9: red_pcb
+            thickness_mm: 1.6
+            title: TB6612FNG dual motor driver carrier
+            url_chat: ''
+            variant: TB6612FNG option, red PCB
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009106533265.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_motor_dc_driver_tb6612fng_dual_channel_red_pcb_aliexpress
+open_questions:
+- Compare both header orders with the SparkFun carrier, verify driver chip marking,
+    PCB dimensions, electrical limits and header pitch.
+- Confirm mirrored row order, PCB and individual contact geometry and all GND continuity
+    on the selected carrier.
+part_number_aliexpress: '1005009106533265'
+shortlist_rank: 54
+sources:
+    listing: https://www.aliexpress.com/item/1005009106533265.html
+study_geometry:
+    basis: Approximate driver clearance box; 16 contact relief markers are illustrative
+        and not physical copper. Capacitors and loose headers omitted.
+    boxes:
+    -   - Driver
+        - charcoal
+        - 10.16
+        - 10.16
+        - 0
+        - 6
+        - 6
+        - 1.5
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-23'
+    evidence:
+    - Selected option image shows red TB6612FNG board and separate header strips.
+        Reverse photograph reads VM VCC GND A1 A2 B2 B1 GND and PWMA AIN2 AIN1 STBY
+        BIN1 BIN2 PWMB GND on the two rows, in their shown top-to-bottom directions.
+    - Rear mirrored once to the component view places VM row on left and PWMA row
+        on right, with text at bottom.
+    - Seller TB6612 description states 0.8 inch square and 0.1 inch row pitch. Other
+        dimensions in DRV8833 section apply to a different option.
+    option: TB6612FNG, red
+    uncertainty: Confirm mirrored orientation, actual PCB and contact geometry, connectivity
+        of the three GND-labelled contacts, fitted chip and operating limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: motor
+taxonomy_4_capital: Motor
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moto
+taxonomy_4_length_5: motor
+taxonomy_4_upper: MOTOR
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTO
+taxonomy_4_upper_length_5: MOTOR
+taxonomy_5: dc
+taxonomy_5_capital: Dc
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: dc
+taxonomy_5_length_3: dc
+taxonomy_5_length_4: dc
+taxonomy_5_length_5: dc
+taxonomy_5_upper: DC
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DC
+taxonomy_5_upper_length_3: DC
+taxonomy_5_upper_length_4: DC
+taxonomy_5_upper_length_5: DC
+taxonomy_6: driver
+taxonomy_6_capital: Driver
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dr
+taxonomy_6_length_3: dri
+taxonomy_6_length_4: driv
+taxonomy_6_length_5: drive
+taxonomy_6_upper: DRIVER
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DR
+taxonomy_6_upper_length_3: DRI
+taxonomy_6_upper_length_4: DRIV
+taxonomy_6_upper_length_5: DRIVE
+taxonomy_7: tb6612fng
+taxonomy_7_capital: Tb6612Fng
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: tb
+taxonomy_7_length_3: tb6
+taxonomy_7_length_4: tb66
+taxonomy_7_length_5: tb661
+taxonomy_7_upper: TB6612FNG
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TB
+taxonomy_7_upper_length_3: TB6
+taxonomy_7_upper_length_4: TB66
+taxonomy_7_upper_length_5: TB661
+taxonomy_8: dual_channel
+taxonomy_8_capital: Dual Channel
+taxonomy_8_first_letter: d
+taxonomy_8_first_letter_upper: D
+taxonomy_8_length_1: d
+taxonomy_8_length_2: du
+taxonomy_8_length_3: dua
+taxonomy_8_length_4: dual
+taxonomy_8_length_5: dual_
+taxonomy_8_upper: DUAL_CHANNEL
+taxonomy_8_upper_length_1: D
+taxonomy_8_upper_length_2: DU
+taxonomy_8_upper_length_3: DUA
+taxonomy_8_upper_length_4: DUAL
+taxonomy_8_upper_length_5: DUAL_
+taxonomy_9: red_pcb
+taxonomy_9_capital: Red Pcb
+taxonomy_9_first_letter: r
+taxonomy_9_first_letter_upper: R
+taxonomy_9_length_1: r
+taxonomy_9_length_2: re
+taxonomy_9_length_3: red
+taxonomy_9_length_4: red_
+taxonomy_9_length_5: red_p
+taxonomy_9_upper: RED_PCB
+taxonomy_9_upper_length_1: R
+taxonomy_9_upper_length_2: RE
+taxonomy_9_upper_length_3: RED
+taxonomy_9_upper_length_4: RED_
+taxonomy_9_upper_length_5: RED_P
+thickness_mm: 1.6
+title: TB6612FNG dual motor driver carrier
+url_chat: ''
+variant: TB6612FNG option, red PCB
+webpage_aliexpress: https://www.aliexpress.com/item/1005009106533265.html

@@ -1,0 +1,348 @@
+breakout_pcb_height: 15.2
+breakout_pcb_width: 37.1
+components:
+- item: Bent header
+  marking: Six pins from STATE to EN
+  quantity: 1
+  status: unmatched
+- item: Radio
+  marking: Green module with printed antenna
+  quantity: 1
+  status: unmatched
+- item: Push button
+  marking: Beside EN
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: LED function claimed by seller
+  status: unmatched
+- item: Pitch candidate
+  marking: Grid comparison only
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_6_pin
+  status: candidate
+coordinate_system: Radio face. Millimetres from top left, positive right and down.
+corner_radius_mm: 0
+description: Bluetooth serial module on a six-pin carrier with a small push button
+  and printed antenna.
+electronics:
+  function: Bluetooth serial carrier with six external positions and a push button.
+  matching_notes: OOMP right-angle short and long six-pin headers have six pads on
+    a 2.54 mm grid. Upright alternatives conflict with the projecting leads. Pin length,
+    spacing, bend offsets, plastic body, drill and copper are unverified. No accepted
+    connector.
+  placement_assumption: Radio face with antenna to the right, pins at left and button
+    by EN.
+  unknowns: Verify device, firmware, supply and UART levels before wiring. Seller
+    KEY naming conflicts with physical EN silk. Check connection to switch, mode input
+    and STATE.
+geometry_evidence:
+  connectors: Six bent pins extend about 6 mm beyond the carrier from the March front
+    view (roughly 42 px versus a 248 px board). Check actual projection, button access,
+    plug insertion, heat shrink, module height and antenna keepout on the selected
+    sample.
+  registration: Antenna left on raw rear. Reflect horizontally once to show the radio
+    face with antenna right and pins left. Printed EN is next to the button end. J1
+    spans 16.5, 17, 17.5, 17 and 17 px intervals. Set a regular study row around the
+    observed joints. Error exceeds the left, top and bottom edge margins. No separate
+    mounting holes identified. Do not infer drill or copper dimensions.
+  scale: March lower rear. Left and right edges near x120 and 368, top and bottom
+    near y215 and 316.5 px. Three px allowance covers soft edges and small perspective.
+    Assuming 2.54 mm on the bent header, 12.7 mm over 85 px gives 0.1494 mm/px. Estimated
+    37.05 by 15.17 mm. Use 37.1 by 15.2 mm. Reading allowances 3.78 by 2.12 mm exclude
+    pitch uncertainty. A 2 mm grid scales all lengths by 2/2.54. The seller quotes
+    35.7 by 15.2 mm beside sleeve details without identifying endpoints. This is broadly
+    plausible but cannot calibrate the bare board. Panel 1 describes a 27 by 13 by
+    2 mm module. Exclude from carrier geometry. Square corners estimated. 1.6 mm thickness
+    for display. Material and tolerances unknown.
+identity_evidence: Selected HC-05 option image shows a six-pin blue carrier, push
+  button and green radio board with printed antenna.
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Bent header
+    location_basis: Six joints on the six-pin ZS-040 reverse. Copper and drills unknown.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 1.55
+    - 1.27
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - STATE
+    - RXD
+    - TXD
+    - GND
+    - VCC
+    - EN
+  kind: mixed
+  mask: Blue
+  model_note: Six markers only. Bodies, sleeve, copper and drills omitted.
+  mounting_note: No mounting holes seen. Check all edge margins.
+  numbering: From STATE at the top down to EN by the button.
+  orientation: Radio side. Antenna right, button at lower left.
+  pin_descriptions:
+    EN: Marked EN. Check KEY claim.
+    GND: Ground marking.
+    RXD: Serial data input.
+    STATE: Link status output. Verify.
+    TXD: Serial data output.
+    VCC: Supply input. Check limits.
+  pinout_note: Estimated centres. Check EN, logic and supply before wiring.
+  placement: Rear joints reflected into radio view. Pins project left.
+  row_order: Single six-way row on the left.
+  survey:
+  - - Header
+    - Six joints from STATE to EN.
+  - - Button
+    - Check EN and switch wiring.
+  - - Antenna
+    - Verify keepout on the right.
+  - - Sleeve
+    - Measure bare edges and height.
+listing_review:
+  checked: '2026-12-22'
+  conflicts:
+  - Listing title mentions RS232 while seller description describes 3.3 V logic and
+    excludes an RS232 interface; confirm actual electrical interface.
+  item: '1005006153672271'
+  observations:
+  - Selected option image shows six-pin header, small push button, blue carrier and
+    green radio module with printed antenna.
+  - Another gallery image shows a four-pin variant; it must not be substituted for
+    the selected six-pin option.
+  - Seller description identifies VCC, GND, TXD, RXD, KEY and STATE and claims 3.6
+    to 6 V board input with 3.3 V interface.
+  - Seller claims overall size 35.7 by 15.2 mm, but packaging and board boundaries
+    are unclear; verify dimensions physically.
+  selected_variant: HC-05
+  source: Exact AliExpress item in visible in-app browser, selected option, gallery,
+    specifications and expanded seller description.
+  store: KaiHang Electron Store
+mounting_holes: []
+open_questions:
+- Measure carrier PCB, radio-module height, button clearance, header pitch and antenna
+  keepout.
+- Verify six-pin physical order, button function and actual logic and supply voltage
+  limits.
+- Confirm module identity and firmware behavior on the selected board.
+part_number_aliexpress: '1005006153672271'
+photo_metrology:
+  provisional:
+    basis: Fitted six-way bent strip. Compare all five gaps on the March ZS-040 underside
+      with the local six-pad grid.
+    limits: Pitch unmeasured. A 2 mm strip would scale all estimates by 2/2.54. Verify
+      pitch, bare size and clearance on a sample.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_6_pin
+    pitch_mm: 2.54
+  views:
+  - axis: y
+    bounds_px:
+    - 120
+    - 215
+    - 368
+    - 316.5
+    error_px: 3
+    face: rear
+    image: March HC-05 review rear 510 by 383 px
+    option: HC-05
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    - J1.6
+    points_px:
+      J1.1:
+      - 357
+      - 223.5
+      J1.2:
+      - 357.5
+      - 240
+      J1.3:
+      - 357.5
+      - 257
+      J1.4:
+      - 358
+      - 274.5
+      J1.5:
+      - 358
+      - 291.5
+      J1.6:
+      - 358
+      - 308.5
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+    source: Lower six-joint PCB. Mid-edge blue boundaries excluding sleeve and leads.
+      Antenna left before reflection.
+    straight_on: true
+previous_study_review:
+  blocker: Obtain straight-on front/rear images and measurements of selected six-pin
+    carrier, including board outline, actual six pin order, fitted header and button/antenna
+    clearances; verify logic levels and interface.
+  checked: '2026-12-23'
+  evidence:
+  - Selected HC-05 image shows green radio board on a blue carrier with push button
+    and six fitted header pins.
+  - Another gallery front and reverse image show a different four-pin populated carrier,
+    with six positions and legends STATE RXD TXD GND VCC EN; those labels cannot establish
+    the selected six-pin carrier pin order or shape.
+  - Description lists VCC, GND, TXD, RXD, KEY, STATE and claims 35.7 x 15.2 mm with
+    heat shrink; the selected PCB dimensions are not established. Seller claims 3.6–6
+    V carrier input and 3.3 V interface while listing title also says RS232.
+  option: HC-05
+recovery_attempts:
+- checked: '2026-12-23'
+  images: Exact configured listing selected HC-05 image and reverse gallery image.
+  limits: The quoted 35.7 x 15.2 mm includes heat shrink and does not identify the
+    bare PCB boundary; no selected-variant independent scale or unambiguous six-joint
+    reverse is available.
+  needed: Measured bare carrier outline and clear reverse of the selected six-pin
+    version, including six joint centres and physical labels.
+  observations: The selected carrier has six projecting contacts and a push button.
+    The legible ZS-040 reverse artwork shows only four fitted pins even though six
+    positions are labelled, so its apparent order and dimensions cannot be attributed
+    to the selected six-pin carrier.
+  option: HC-05
+shortlist_rank: 36
+sources:
+  listing: https://www.aliexpress.com/item/1005006153672271.html
+study_geometry:
+  basis: Six 1.2 mm location markers with relief for display only.
+  contact_relief_mm: 0.05
+study_review:
+  cache: web_aliexpress/20261227T140330585100Z
+  checked: '2026-12-27'
+  evidence:
+  - KaiHang Electron Store item 1005006153672271. Changed HC-06 to HC-05 and verified
+    the selection throughout.
+  - Gallery 1 compares both. Gallery 2 to 6 show four populated pins including ZS-040
+    underside in 5. Gallery 7 shows six posts, switch, blue carrier and green radio
+    with yellow marking.
+  - Expanded specs list a module. Description lists KEY, 3.3 V interface, 3.6 to 6
+    V input and 35.7 by 15.2 mm without bare endpoints. Title mentions RS232.
+  - Nine description images. Panel 1 module specs, 2 operating data, 3 BT04-E05 and
+    E06 radio circuits, 4 to 6 commands, 7 to 9 four-pin photos. No six-pin dimension
+    drawing.
+  - Two dated HC-05 review pairs show six rear joints and EN silk. Supersedes the
+    earlier missing-view block for provisional study only.
+  option: HC-05
+  uncertainty: Check actual pitch, sleeve and button clearance, pin functions, module
+    revision and all ratings.
+supplementary_reviews:
+- checked: '2026-12-27'
+  next_check: Measure the bare carrier and six-way pitch. Check EN continuity, switch
+    behaviour and logic levels.
+  option: HC-05
+  primary: https://www.aliexpress.com/item/1005006153672271.html
+  question: Do six populated joints and the bare carrier edges appear together?
+  sources:
+  - cache: web_aliexpress/20261227_supplementary
+    finding: Lower rear reads ZS-040, LEVEL 3.3V, Power 3.6 to 6V and STATE RXD TXD
+      GND VCC EN. See all six joints in one line. The blue laminate extends past the
+      sleeve at the antenna.
+    images:
+    - asset: A498cb48b1b24402f9dd16f29c4bb39a7G.jpg
+      file: front.avif
+      sha256: 4669aefa5bf776b795920bb402f86215e11a190ca58373ccd7fae36929e836b2
+    - asset: Ae9643e93c4ac473684f976786126fee3b.jpg
+      file: rear.avif
+      sha256: 34367e24cb4cbf618cb07d78e124a8edf9f5300a10fa6b35d147957705e2c8f4
+    match: HC-05 photo review of 29 March 2026. Lower carrier shows the six fitted
+      positions, printed antenna, diagonal yellow mark on green daughterboard, blue
+      base and switch on the EN side. Upper carrier has only four posts. Match lower
+      to lower by fitted count on both faces.
+    status: matched
+    url: https://www.aliexpress.com/item/1005006153672271.html#nav-review
+    use: Use lower rear for order and provisional scale only. No electrical validation.
+  - cache: web_aliexpress/20261227_supplementary
+    finding: Matching STATE to EN order. Red background rear photograph has appreciable
+      skew.
+    images:
+    - asset: Ab62867f8ce0e462a821f89f7fd16c714r.jpg
+      file: redfront.avif
+      sha256: 41a42b8656dd7f10a25d7104d17eccf11ca48078a0432618d8067b102a0e0d46
+    - asset: A22af921752514fcfa9e7f6791a76ced1k.jpg
+      file: redrear.avif
+      sha256: f0303e25687df0e238a9f92cd25f10e696aa4107f2495b414d70c4bfab874298
+    match: HC-05 review of 7 July 2026. Six posts, yellow mark, button and ZS-040
+      rear.
+    rejected_view:
+      corners_px:
+      - - 38
+        - 337
+      - - 334
+        - 343
+      - - 328
+        - 470
+      - - 29
+        - 457
+      error_px: 3
+      frame: 412 by 960 px, reverse with antenna left
+      joint_centres_px:
+      - - 322
+        - 353
+      - - 321
+        - 373
+      - - 320
+        - 394
+      - - 320
+        - 415
+      - - 319
+        - 436
+      - - 318
+        - 456
+    status: matched
+    url: https://www.aliexpress.com/item/1005006153672271.html#nav-review
+    use: Confirm sequence and count only. Exclude from scale after face-on test failed.
+  - finding: AT mode notes distinguish the EN marking from KEY and flag uncertain
+      behaviour.
+    match: ZS-040 family, switch adjacent to EN and same six names. Radio revision
+      unconfirmed.
+    status: candidate
+    url: https://www.hadex.cz/navody/m432a.pdf
+    use: Flag EN and switch checks. No size, wiring or firmware transfer.
+  - finding: No verified carrier drawing.
+    match: Unverified. Product page inaccessible.
+    status: candidate
+    url: https://indianrobostore.com/product/hc-05-zs-040-6pin-bluetooth-module-with-button
+    use: None.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: wireless
+taxonomy_4: bluetooth
+taxonomy_5: serial
+taxonomy_6: hc_05
+taxonomy_7: blue_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-05 Bluetooth serial carrier, blue PCB
+variant: HC-05 selected option, blue carrier with mounted green radio module; HC-06
+  is a separate listing option.
+webpage_aliexpress: https://www.aliexpress.com/item/1005006153672271.html
