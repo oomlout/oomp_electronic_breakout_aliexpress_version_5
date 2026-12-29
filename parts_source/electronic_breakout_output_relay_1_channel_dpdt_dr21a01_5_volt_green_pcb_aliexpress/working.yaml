@@ -1,0 +1,142 @@
+coil_evidence: G1 orange HUI KE case appears HK19F-DC 5V-SHG, suffix tentative. G2
+  partially watermarked. G3 black mark at 5V and empty box by 12V. One coil, two contact
+  groups. Delivered voltage unverified.
+components:
+- item: Relay
+  marking: G1 HUI KE HK19F, DC 5V. G3 DPDT legend.
+  quantity: 1
+  status: unmatched
+- item: Straight male header
+  marking: G1 G2 nine upright positions. Pitch unconfirmed.
+  oomp: electronic_connector_header_2_54_mm_pitch_through_hole_9_pin
+  quantity: 1
+  status: candidate
+- item: Chip resistors
+  marking: G2 472 visible. Count, package and other codes uncertain.
+  status: unmatched
+- item: Red glass package
+  marking: G1 between case and header, partly hidden. Function and band unclear.
+  status: unmatched
+description: Green controller with one orange relay and a single nine-position header
+  for two changeover groups, trigger and supply.
+electronics:
+  matching_notes: Local nine-pin straight 2.54 mm symbol, footprint and model exist.
+    Right-angle excluded, long pins unsupported. No local HK19F 5 V DPDT. Local 12
+    V HFD23 SPDT incompatible. 472 suggests 4700 ohm, electronic_resistor_0805_4700_ohm
+    and other packages not confirmed.
+  unknowns: No screw terminals. No jumper, shunt, indicator function, optocoupler
+    or Q and D references confirmed. Verify other hidden parts, isolation, contact
+    ratings and switching on a sample.
+geometry_evidence: Only module size 22.86 x 18 x 14 mm given, no bare-board arrows
+  or tolerance. All views oblique. G3 shows nine solder bases, no visible mounting
+  bores. G1 and G2 obscure board corners and the control strip. No shared through
+  features for independent alignment or ring pair to recover aspect. No independent
+  in-plane span. D1–3 repeat G1–3.
+identity_evidence: Single pictured DR21A01. G3 rear DPDT text, two COM labels and
+  5V mark. Unlike the EARU one-way module this has a single row of nine pins and no
+  screw terminals.
+intake_queue_id: N211
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Title refers to polarity reversal. No wiring, continuity, isolation or safe load
+    confirmed.
+  item: '1005012761154644'
+  observations:
+  - G1 G2 show nine straight pins, one orange case, partly hidden components and a
+    472 marking. G3 confirms nine solder joints and all legends.
+  - Description identifies DC 5 V, high-level actuation and module dimensions. D1
+    to D3 repeat gallery views.
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: HESUI GLOBAL Store
+listing_selection:
+  single: Single pictured module
+observed_interface:
+  pin_descriptions:
+    COM1: Moving common for pole 1. Confirm transfer between NC1 and NO1.
+    COM2: Moving common for pole 2. Confirm transfer between NC2 and NO2.
+    GND: Control supply return. Do not infer a tie to either common.
+    IN: Control input, high trigger per seller. Verify thresholds.
+    NC1: Printed normally closed contact, pole 1. Verify connection to COM1 at rest.
+    NC2: Printed normally closed contact, pole 2. Verify connection to COM2 at rest.
+    NO1: Printed normally open contact, pole 1. Verify closure to COM1 when energised.
+    NO2: Printed normally open contact, pole 2. Verify closure to COM2 when energised.
+    VCC: Supply for module, seller states DC 5 V.
+  reference: Component side, header along top, relay below. Mirror G3 once from the
+    rear row with GND on left. No established local pad numbering.
+  row:
+  - NO2
+  - NO1
+  - NC2
+  - NC1
+  - COM2
+  - COM1
+  - IN
+  - VCC
+  - GND
+open_questions:
+- Obtain a perpendicular rear photo with scale or a dimensioned drawing showing bare
+  outline and all nine centres. Check actual coil, pitch, switching, control and clearance
+  on sample.
+part_number_aliexpress: '1005012761154644'
+photo_alignment:
+  check: Conditional projection to seller module size 22.86 x 18 gives 20.96 mm across
+    eight intervals versus 20.32 mm for proposed 2.54 mm header. Pitch assumption
+    cannot establish perpendicular extent. No scale accepted.
+  corners_px:
+  - - 366
+    - 169
+  - - 644
+    - 332
+  - - 418
+    - 477
+  - - 142
+    - 297
+  image: G3 original 800 x 800 rear. Tentative corners from top clockwise, joints
+    GND through NO2. About ±5 px due to solder, watermark and edge ambiguity.
+  joint_estimates_px:
+  - - 362
+    - 184
+  - - 392
+    - 201
+  - - 422
+    - 222
+  - - 453
+    - 238
+  - - 486
+    - 255
+  - - 518
+    - 274
+  - - 552
+    - 293
+  - - 585
+    - 313
+  - - 619
+    - 333
+relay_count: 1
+selector_evidence: After verification, the complete item had no Size, Current Range
+  or other SKU controls. Title DR21A01, specifications Relay and seller DC 5V text
+  agree with a single pictured module. Three gallery photos, three repeated panels,
+  no video.
+sources:
+  listing: https://www.aliexpress.com/item/1005012761154644.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: relay
+taxonomy_5: 1_channel
+taxonomy_6: dpdt
+taxonomy_7: dr21a01
+taxonomy_8: 5_volt
+taxonomy_9: green_pcb
+title: DR21A01 single DPDT relay module
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012761154644.html

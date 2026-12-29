@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Sixteen-channel relay module · 5 V selection](../../../../../../../config/part_details/electronic_breakout_output_relay_16_channel_5_volt_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Sixteen-channel relay module · 5 V selection](../../../../../../../config/part_details/electronic_breakout_output_relay_16_channel_5_volt_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

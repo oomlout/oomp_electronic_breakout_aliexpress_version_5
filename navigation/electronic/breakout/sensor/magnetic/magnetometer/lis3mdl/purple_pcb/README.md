@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LIS3MDL three-axis magnetometer](../../../../../../../../config/part_details/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress/working.yaml)<br>25.4 × 17.8 mm · [Record](aliexpress) | Listing only |
+|  | [LIS3MDL three-axis magnetometer](../../../../../../../../config/part_details/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress/working.yaml)<br>25.4 × 17.8 mm · [Record](aliexpress/) | Listing only |

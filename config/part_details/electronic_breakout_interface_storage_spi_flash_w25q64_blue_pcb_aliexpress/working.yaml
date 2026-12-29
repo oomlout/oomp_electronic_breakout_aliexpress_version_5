@@ -14,28 +14,25 @@ sources:
 title: W25Q64 SPI flash breakout
 description: Six-pin serial flash carrier sold with 64 Mbit (8 MB) storage.
 variant: As Shown
-identity_evidence: As Shown ten-pack selected. Gallery 4 labels W25Q64 and shows W25QXX
-  silkscreen, one eight-lead chip and six-pin strip. Distinct from CH341A programmer
-  and microSD carrier.
+identity_evidence: As Shown ten-pack selected. Gallery 4 labels W25Q64 and shows W25QXX silkscreen, one
+  eight-lead chip and six-pin strip. Distinct from CH341A programmer and microSD carrier.
 listing_review:
   checked: '2026-12-29'
   item: '1005013801627555'
   store: Claire's Tech Store
   selected_variant: As Shown
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Gallery 3 reverse confirms pad order. Gallery 4 shows a 202 resistor, indicator\
-    \ package and capacitor. No mounting holes visible. Seller lists 1.1 g, 2.7\u2013\
-    3.6 V and up to 104 MHz."
+  - Gallery 3 reverse confirms pad order. Gallery 4 shows a 202 resistor, indicator package and capacitor.
+    No mounting holes visible. Seller lists 1.1 g, 2.7–3.6 V and up to 104 MHz.
   conflicts:
-  - Title lists BV and FV and the carrier legend is generic. Exact memory suffix not
-    established. Photo dimension directions need checking against physical proportions.
+  - Title lists BV and FV and the carrier legend is generic. Exact memory suffix not established. Photo
+    dimension directions need checking against physical proportions.
 breakout_pcb_width: 14
 breakout_pcb_height: 15
-geometry_evidence: Gallery 4 nominal mm dimensions as labelled, contacts at left.
-  No usable machining tolerance.
+geometry_evidence: Gallery 4 nominal mm dimensions as labelled, contacts at left. No usable machining
+  tolerance.
 observed_interface:
   reference: Gallery 4 top to bottom, component face header left
   row: VCC CS DO GND CLK DI
@@ -44,5 +41,39 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S5cf3c99f88b2410996dcff58d1378cb1L.pdf
   status: Unverified listing link.
 open_questions:
-- Verify JEDEC ID, chip suffix, pin pitch, pad offsets and outline against a sample.
-  Confirm chip-select polarity and write-protect and hold nets.
+- Verify JEDEC ID, chip suffix, pin pitch, pad offsets and outline against a sample. Confirm chip-select
+  polarity and write-protect and hold nets.
+study_review:
+  checked: '2026-12-29'
+  option: As Shown
+  evidence: Claire's Tech Store As Shown ten-pack; gallery dimensioned component face shows W25QXX carrier,
+    six contacts and 14 mm horizontal by 15 mm vertical annotation; reverse shows VCC CS DO GND CLK DI.
+electronics:
+  function: W25Q64 serial NOR flash breakout, 64 Mbit per listing.
+  matching_notes: Blue W25QXX carrier, 8-lead flash, 202 resistor, indicator and capacitor; exact chip
+    suffix unverified.
+  unknowns: Chip revision, write-protect and hold nets, valid operating limits and true physical outline
+    need confirmation.
+components:
+- item: Six header contacts
+  quantity: 6
+  marking: VCC CS DO GND CLK DI
+  status: unmatched
+- item: Serial flash
+  quantity: 1
+  marking: W25Q64 per listing, suffix unclear
+  status: unmatched
+- item: Loose six-pin header
+  quantity: 1
+  marking: Six contacts
+  status: unmatched
+- item: Indicator and passives
+  marking: LED, 202 resistor, capacitor
+  status: unmatched
+supplementary_research:
+  url: https://manuals.plus/winbond/w25q-series-serial-nor-flash-memory-module-manual
+  checked: '2026-12-29'
+  result: Generic W25Q module guide repeats 14 x 15 mm and signal functions; potentially same catalogue
+    data, not independent geometric confirmation. Gallery 4 pixels show approximately 245 px board width
+    and 179 px for five contact intervals. At assumed 2.54 mm pitch this suggests roughly 17.4 mm width,
+    in tension with the printed 14 mm; image distortion or wrong dimension possible.

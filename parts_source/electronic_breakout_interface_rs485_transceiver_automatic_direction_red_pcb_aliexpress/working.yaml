@@ -1,5 +1,31 @@
+components:
+- item: Host contacts
+  marking: VCC TXD RXD GND
+  quantity: 4
+  status: unmatched
+- item: Bus terminal contacts
+  marking: GND D-/B D+/A
+  quantity: 3
+  status: unmatched
+- item: Alternate bus pads
+  marking: 2.54 mm per seller
+  quantity: 3
+  status: unmatched
+- item: Automatic control IC
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Termination link
+  marking: '120'
+  quantity: 1
+  status: unmatched
 description: Red UART converter with a four-pin logic header, three bus terminals
   and an optional termination link.
+electronics:
+  function: TTL UART to RS485 converter with automatic direction control per seller.
+  matching_notes: Red variant has VCC TXD RXD GND and bus labels GND D-/B D+/A.
+  unknowns: Controller identity, logic levels, switching timing, polarity conventions
+    and termination state require checking.
 identity_evidence: Red board in gallery 10 explicitly annotates a new automatic control
   chip and VCC TXD RXD GND with no separate enable lines. Gallery 7 RS485 instead
   exposes DI DE RE RO like the registered blue MAX485.
@@ -29,6 +55,16 @@ open_questions:
 part_number_aliexpress: '1005003954816954'
 sources:
   listing: https://www.aliexpress.com/item/1005003954816954.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live TianShiKai listing selected Red board; selected image shows automatic-direction
+    carrier with four host pins, three bus terminal contacts, three alternate bus
+    pads and four M3-marked holes.
+  option: Red board
+supplementary_research:
+  result: Photo-derived 44 × 15 mm model is a different blue carrier without the selected
+    red board's terminal block and mounting-hole pattern; do not transfer dimensions.
+  url: https://grabcad.com/library/uart-ttl-to-rs485-v2-module-max485-auto-direction-1
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

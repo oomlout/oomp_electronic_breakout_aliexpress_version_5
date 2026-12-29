@@ -32,7 +32,9 @@ def schedule_only(b, k):
             diameter = b.hole_diameter*k
             if (margin < max(9, diameter/2+2.5) or
                     (max(xs)-min(xs))*k < diameter+45 or
-                    (max(ys)-min(ys))*k < diameter+20):
+                    (max(ys)-min(ys))*k < diameter+20 or
+                    min(abs(u-b.width/2) for u in xs)*k < diameter/2+21 or
+                    min(abs(v-b.height/2) for v in ys)*k < diameter/2+8):
                 return True
     if len(b.holes) == 4:
         xs, ys = {p[0] for p in b.holes}, {p[1] for p in b.holes}
@@ -148,13 +150,24 @@ def plan(s, b, x, y, k):
                 # Put identifiers beyond the local rim on projecting ears.
                 direction = -1 if u < b.width/2 else 1
                 tx = cx+direction*(r+7)
-                if tx+3 >= right+6 and y+4 <= cy <= y+18+5*len(b.holes):
-                    # The coordinate schedule occupies this lane. Move the
-                    # label inward only if it clears the contour and all bores.
-                    tx = cx-r-7
-                    b.profile.check(((tx-x)/k,v), size=(6/k,5/k), name=f"H{n} label")
-                    if any(hypot(x+i*k-tx,y+j*k-cy)<r+6 for i,j in b.holes):
-                        raise ValueError(f"Check H{n} clearance from adjacent holes")
+                schedule = tx+3 >= right+6 and y+4 <= cy <= y+18+5*len(b.holes)
+                if schedule or b.profile.crosses_boundary(((tx-x)/k,v), (7/k,5/k)):
+                    # Avoid the outline as well as the schedule. Check the
+                    # inward label against the actual profile and all bores.
+                    tx = cx-direction*(r+7)
+                    try:
+                        b.profile.check(((tx-x)/k,v), size=(7/k,5/k), name=f"H{n} label")
+                        if any(hypot(x+i*k-tx,y+j*k-cy)<r+6 for i,j in b.holes):
+                            raise ValueError(f"Check H{n} clearance from adjacent holes")
+                    except ValueError:
+                        # A recess can remove the inward lane. Outside the
+                        # bounding box, reserve space for arrows and schedule.
+                        if direction < 0 and cy >= y+5:
+                            tx = x-5
+                        elif direction > 0 and cy > y+18+5*len(b.holes) and len(b.profile.loops)==1:
+                            tx = right+5
+                        else:
+                            raise
                 s.text(tx,cy+1.2,f"H{n}",3.4,mono=True,anchor="middle")
             else:
                 s.text(cx, cy+(r+6 if v < b.height/2 else -r-3.5), f"H{n}", 3.4, mono=True, anchor="middle")

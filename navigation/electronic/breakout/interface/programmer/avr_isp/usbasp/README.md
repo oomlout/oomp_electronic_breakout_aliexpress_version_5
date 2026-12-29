@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [USBasp AVR ISP programmer in a black shell](../../../../../../../config/part_details/electronic_breakout_interface_programmer_avr_isp_usbasp_enclosed_black_shell_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/black_shell/aliexpress) | Listing only |
+|  | [USBasp AVR ISP programmer in a black shell](../../../../../../../config/part_details/electronic_breakout_interface_programmer_avr_isp_usbasp_enclosed_black_shell_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/black_shell/aliexpress/) | Listing only |

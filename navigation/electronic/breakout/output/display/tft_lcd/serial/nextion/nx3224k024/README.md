@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Nextion Enhanced NX3224K024 resistive HMI](../../../../../../../../../config/part_details/electronic_breakout_output_display_tft_lcd_serial_nextion_nx3224k024_320x240_resistive_touch_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](320x240/resistive_touch/black_pcb/aliexpress) | Listing only |
+|  | [Nextion Enhanced NX3224K024 resistive HMI](../../../../../../../../../config/part_details/electronic_breakout_output_display_tft_lcd_serial_nextion_nx3224k024_320x240_resistive_touch_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](320x240/resistive_touch/black_pcb/aliexpress/) | Listing only |

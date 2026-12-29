@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SIM800L GSM and GPRS carrier](../../../../../../../../config/part_details/electronic_breakout_wireless_cellular_gsm_gprs_sim800l_red_pcb_aliexpress/working.yaml)<br>25 × 23 mm · [Record](aliexpress) | Listing only |
+|  | [SIM800L GSM and GPRS carrier](../../../../../../../../config/part_details/electronic_breakout_wireless_cellular_gsm_gprs_sim800l_red_pcb_aliexpress/working.yaml)<br>25 × 23 mm · [Record](aliexpress/) | Listing only |

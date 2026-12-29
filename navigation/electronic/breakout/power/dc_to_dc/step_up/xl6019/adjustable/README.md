@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [XL6019 adjustable boost converter · Model B](../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_up_xl6019_adjustable_model_b_orange_pcb_aliexpress/working.yaml)<br>50 × 28 mm · [Record](model_b/orange_pcb/aliexpress) | Listing only |
+|  | [XL6019 adjustable boost converter · Model B](../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_up_xl6019_adjustable_model_b_orange_pcb_aliexpress/working.yaml)<br>50 × 28 mm · [Record](model_b/orange_pcb/aliexpress/) | Listing only |

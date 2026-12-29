@@ -1,5 +1,39 @@
+components:
+- item: Host contacts
+  marking: VIN GND RX TX; SCL SDA NC PS
+  quantity: 8
+  status: unmatched
+- item: Thermal sensor
+  marking: MLX90640BAA per selected option
+  quantity: 1
+  status: unmatched
+- item: Microcontroller
+  marking: Unread reverse
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Either side of lens
+  quantity: 2
+  status: unmatched
+- item: Slots
+  marking: Two longitudinal and one transverse
+  quantity: 3
+  status: unmatched
+- item: Passives and link
+  marking: 222 resistors and SET I2C link visible
+  status: unmatched
 description: 32 × 24 infrared array module with the short wide-angle lens and two
   four-pad rows.
+electronics:
+  function: Thermal infrared array with serial and I2C-labelled contacts on MCU carrier.
+  unknowns: Verify MCU, interface mode selection, PS contact, voltage and thermal
+    limits.
+  variant: BAA short wide-angle sensor; seller lists typical 110 x 75 degree field.
+geometry_evidence:
+  basis: Seller lens package drawing gives 9.3 mm diameter and 5.7 mm body height
+    with stated tolerances; this is not the PCB outline.
+  uncertainty: Carrier outline, two mounting-hole centres and the slots require a
+    matched dimensioned carrier view. Do not use generic shipping package dimensions.
 identity_evidence: MLX90640BAA selected. Gallery 2 shows short black lens on MLX90640
   carrier and loose strip. Gallery 3 is long BAB lens. ESF options show bare devices.
   Gallery 6 back reads GY-MCU90640.
@@ -37,6 +71,17 @@ sensor_package:
     tolerances.
 sources:
   listing: https://www.aliexpress.com/item/1005008953270500.html
+study_review:
+  checked: '2026-12-29'
+  evidence: 'MLX90640BAA option selected: black GY-MCU90640 carrier, short wide-angle
+    lens, two four-contact rows, two large holes and visible slots; seller drawing
+    covers sensor package only.'
+  option: MLX90640BAA
+supplementary_research:
+  candidate_manual: https://github.com/vvkuryshev/GY-MCU90640-RPI-Python/blob/master/GY_MCU9064%20user%20manual%20v1.pdf
+  query: GY-MCU90640 board size dimensions mounting
+  result: Found a candidate user manual but did not establish PCB outline and all
+    slot locations from matching scaled views.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

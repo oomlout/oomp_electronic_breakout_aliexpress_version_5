@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Automatic-direction TTL to RS485 converter](../../../../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_automatic_direction_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [Automatic-direction TTL to RS485 converter](../../../../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_automatic_direction_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |

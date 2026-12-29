@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[I2c](i2c/) (1)
+[I2c](i2c/) (1) · [Spi](spi/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
 | <a href="../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/"><img width="150" alt="ADS1115 HW-198 I2C ADC carrier, blue PCB" src="../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [ADS1115 HW-198 I2C ADC carrier, blue PCB](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/)<br>17.9 × 28.2 mm · [Record](i2c/ads1115/hw_198/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_interface_adc_i2c_ads1115_hw_198_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [ADS1220 converter on ADS1X20 V3.0](../../../../../config/part_details/electronic_breakout_interface_adc_spi_ads1220_ads1x20_v3_0_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](spi/ads1220/ads1x20_v3_0/black_pcb/aliexpress/) | Listing only |

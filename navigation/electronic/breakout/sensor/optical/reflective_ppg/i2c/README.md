@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MAX30102 reflective optical sensor](../../../../../../../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml)<br>20 × 15 mm · [Record](max30102/black_pcb/aliexpress) | Listing only |
+|  | [MAX30102 reflective optical sensor](../../../../../../../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml)<br>20 × 15 mm · [Record](max30102/black_pcb/aliexpress/) | Listing only |

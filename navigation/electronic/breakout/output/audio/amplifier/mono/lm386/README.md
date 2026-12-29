@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LM386 mono amplifier module](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_lm386_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [LM386 mono amplifier module](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_lm386_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

@@ -14,41 +14,74 @@ webpage_aliexpress: https://www.aliexpress.com/item/1005008258017183.html
 part_number_aliexpress: '1005008258017183'
 sources:
   listing: https://www.aliexpress.com/item/1005008258017183.html
+  manufacturer_guide: https://arduino-shield.readthedocs.io/en/latest/KS0256.html
 title: Keyestudio KS0256 LCD1602 keypad shield
-description: "Black Uno shield with a green 16\xD72 LCD board, blue screen, five navigation\
-  \ buttons and reset."
+description: Black Uno shield with a green 16×2 LCD board, blue screen, five navigation buttons and reset.
 variant: Keyestudio 1602 LCD Keypad Shield
-identity_evidence: "Single KS0256. Gallery 3 shows LCD Keypad Shield, ICSP header\
-  \ and six switches. Gallery 6 confirms black Keyestudio carrier with underside stacking\
-  \ pins. Distinct from the existing LCD1602 I\xB2C module."
+identity_evidence: Single KS0256. Gallery 3 shows LCD Keypad Shield, ICSP header and six switches. Gallery
+  6 confirms black Keyestudio carrier with underside stacking pins. Distinct from the existing LCD1602
+  I²C module.
 listing_review:
   checked: '2026-12-29'
   item: '1005008258017183'
   store: keyestudio Official Store
   selected_variant: Keyestudio 1602 LCD Keypad Shield
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 3 specifies 22 mm assembly height and 51.5 g. Seller describes 4-bit default
-    with five buttons on A0, single-key use only.
-  - "A0 counts in panel 2 by inclusive lower and exclusive upper limit: Right 0\u2013\
-    50, Up 50\u2013150, Down 150\u2013300, Left 300\u2013500, Select 500\u2013750."
+  - Gallery 3 specifies 22 mm assembly height and 51.5 g. Seller describes 4-bit default with five buttons
+    on A0, single-key use only.
+  - 'A0 counts in panel 2 by inclusive lower and exclusive upper limit: Right 0–50, Up 50–150, Down 150–300,
+    Left 300–500, Select 500–750.'
   conflicts:
-  - Diagram calls the VO potentiometer a backlight adjustment while also showing A
-    and K tied to supply. Verify contrast function. Separate the green LCD mounting
-    holes from carrier fixings.
-breakout_pcb_width: 80
-breakout_pcb_height: 58
-geometry_evidence: Gallery 3 and description 5 front with keys at bottom. Nominal
-  outer dimensions, tolerance unspecified.
+  - Diagram calls the VO potentiometer a backlight adjustment while also showing A and K tied to supply.
+    Verify contrast function. Separate the green LCD mounting holes from carrier fixings.
+geometry_evidence: Manufacturer guide gives assembled dimensions 80 × 58 × 22 mm; LCD daughterboard overhangs
+  carrier. Bare carrier dimensions and hole centres not established. Do not use overall size as carrier
+  PCB size.
 observed_interface:
   reference: Gallery 3 seller tables.
-  lcd: "RS to D8, E to D9, RW grounded, LCD D4\u2013D7 to host D4\u2013D7. D0\u2013\
-    D3 unused. VSS and K ground, VDD and A 5V, VO trimmer."
+  lcd: RS to D8, E to D9, RW grounded, LCD D4–D7 to host D4–D7. D0–D3 unused. VSS and K ground, VDD and
+    A 5V, VO trimmer.
   icsp: 1 MISO D12, 2 5V, 3 SCK D13, 4 MOSI D11, 5 RST, 6 GND
 seller_manual:
   url: https://fs.keyestudio.com/KS0256
   status: Unverified listing tutorial link.
 open_questions:
-- Verify the pin table, button limits, stacked heights, header offsets, corner cuts,
-  bores, display window and potentiometer function from matching KS0256 evidence.
+- Verify the pin table, button limits, stacked heights, header offsets, corner cuts, bores, display window
+  and potentiometer function from matching KS0256 evidence.
+study_review:
+  checked: '2026-12-29'
+  option: Keyestudio 1602 LCD Keypad Shield
+  evidence: Live Keyestudio official single listing shows black KS0256 shield, blue 1602 display, five
+    keys and reset. ReadTheDocs KS0256 guide matches and describes UNO stacking.
+assembly_dimensions_mm:
+  width: 80
+  height: 58
+  depth: 22
+  evidence: KS0256 manufacturer's guide, assembled unit.
+electronics:
+  function: UNO LCD1602 shield with five analog buttons and reset.
+  matching_notes: Manufacturer example confirms RS D8, E D9, LCD D4–D7 on host D4–D7, buttons A0.
+  unknowns: Guide calls potentiometer backlight adjustment while its example connects wiper to VO; confirm
+    function.
+components:
+- item: LCD1602 daughterboard
+  quantity: 1
+  marking: 16×2 blue display
+  status: unmatched
+- item: Navigation switches
+  quantity: 5
+  marking: Select Up Down Left Right
+  status: unmatched
+- item: Reset switch
+  quantity: 1
+  marking: Reset
+  status: unmatched
+- item: Uno shield pins
+  quantity: 1
+  marking: Multiple rows
+  status: unmatched
+- item: ICSP header
+  quantity: 1
+  marking: 2×3
+  status: unmatched

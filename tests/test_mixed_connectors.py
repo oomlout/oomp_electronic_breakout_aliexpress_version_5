@@ -14,6 +14,22 @@ ROOT = Path(__file__).resolve().parents[1]
 PART = 'electronic_breakout_output_relay_2_channel_black_pcb_aliexpress'
 
 class MixedConnectorTests(unittest.TestCase):
+    def test_uneven_contact_tiers_protect_neighbouring_labels(self):
+        from breakout_mixed import contact_tiers
+        sizes = [10,8,8,6,3,3,2,2,3,3,2,2,2,2,1,2,2]
+        ys = contact_tiers(sizes)
+        self.assertEqual(len(ys), 5)
+        centres = [round(y/2.54) for y in ys]
+        radii = [(max(sizes[i:i+4])+3)/2 for i in range(0,len(sizes),4)]
+        for i,y in enumerate(ys):
+            self.assertAlmostEqual(y, centres[i]*2.54)
+            if i:
+                self.assertGreaterEqual(centres[i]-centres[i-1]-radii[i]-radii[i-1],1)
+        self.assertLess(ys[-1]+radii[-1]*2.54,168)
+        self.assertEqual(contact_tiers([1]*13),[55.88,86.36,116.84,147.32])
+        with self.assertRaisesRegex(ValueError,"Too many"):
+            contact_tiers([10]*21)
+
     def setUp(self):
         self.board = yaml.safe_load((ROOT/'config/part_details'/PART/'working.yaml').read_bytes())
         self.board['id'] = PART

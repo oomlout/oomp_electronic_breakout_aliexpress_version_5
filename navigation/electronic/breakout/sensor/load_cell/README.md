@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [NAU7802 I²C bridge ADC](../../../../../config/part_details/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress/working.yaml)<br>25.5 × 22.8 mm · [Record](amplifier/nau7802/black_pcb/aliexpress) | Listing only |
+|  | [NAU7802 I²C bridge ADC](../../../../../config/part_details/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress/working.yaml)<br>25.5 × 22.8 mm · [Record](amplifier/nau7802/black_pcb/aliexpress/) | Listing only |

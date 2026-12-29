@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Bno055](bno055/) (1)
+[Bno055](bno055/) (1) · [Bno085](bno085/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [BNO055 nine-axis orientation sensor](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bno055/blue_pcb/aliexpress) | Listing only |
+|  | [BNO055 nine-axis orientation sensor](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bno055/blue_pcb/aliexpress/) | Listing only |
+|  | [GY-BNO08X BNO085 orientation module](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bno085/gy_bno08x/purple_pcb/aliexpress/) | Listing only |

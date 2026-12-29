@@ -1,7 +1,34 @@
 breakout_pcb_height: 15
 breakout_pcb_width: 44
+components:
+- item: Four-position socket
+  marking: Seller cable option 1.5 mm pitch
+  quantity: 1
+  status: unmatched
+- item: Double-row pin block
+  marking: Contact count and physical order unverified
+  quantity: 1
+  status: unmatched
+- item: Test pads
+  marking: GND PA9 RX TX DP DM
+  quantity: 6
+  status: unmatched
+- item: Radar controller
+  marking: HLK-LD2450 module
+  quantity: 1
+  status: unmatched
+- item: PCB antennas
+  marking: Printed antenna groups
+  quantity: 3
+  status: unmatched
 description: 24 GHz FMCW module with serial position reporting for up to three moving
   targets.
+electronics:
+  function: 24 GHz motion tracking radar reporting target positions over UART.
+  matching_notes: Hi-Link V1.00 instruction manual describes 5 V supply, 3.3 V I/O
+    and 256000 baud UART; module PCB reverse marked V1.0 in listing.
+  unknowns: Physical mapping of all pins on both connectors and the nearby test pads,
+    antenna keepout and exact connector positions need confirmation.
 geometry_evidence: Gallery 3 reverse and gallery 6 front arrows, long edge horizontal,
   nominal mm. Tolerances unknown. No enclosed mounting holes evident.
 identity_evidence: Without line selected. Gallery 7 marked HLK-LD2450 with three printed
@@ -32,6 +59,19 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sfe4b24c12a394e32ab10bb9bd4855eb5s.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005006053111325.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Touchlink Tools Store selected Without line. Live listing shows HLK-LD2450
+    blue board with three antenna groups; gallery shows 44 x 15 mm and reverse socket
+    and double-row header.
+  option: Without line
+supplementary_research:
+  checked: '2026-12-29'
+  result: Hi-Link V1.00 manual describes socket and pin interfaces carrying 5V, GND,
+    Tx and Rx and shows 1.5 mm socket pitch. Manual states 6 m maximum tracking distance
+    versus listing title 8 m. Physical association with all selected board header
+    contacts and test pads still requires matching.
+  url: https://www.manualslib.com/manual/3439736/Hi-Link-Hlk-Ld2450.html?page=9
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

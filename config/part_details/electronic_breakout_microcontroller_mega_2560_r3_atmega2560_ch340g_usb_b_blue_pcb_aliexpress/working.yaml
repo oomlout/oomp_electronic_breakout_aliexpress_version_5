@@ -13,26 +13,60 @@ part_number_aliexpress: '1005008973924627'
 sources:
   listing: https://www.aliexpress.com/item/1005008973924627.html
 title: Mega 2560 R3 with CH340G and USB-B
-description: Full-length Mega development board with USB-B serial interface, barrel
-  input and shield sockets along three sides.
+description: Full-length Mega development board with USB-B serial interface, barrel input and shield sockets
+  along three sides.
 variant: Mega2560 CH340g
-identity_evidence: Mega2560 CH340g selected, gallery 8. MEGA 2560, Atmel logo, AVR
-  package, red reset and USB-B. Exclude the default green expansion kit matching the
-  shield category at N050, Pro boards, WiFi models and cables.
+identity_evidence: Mega2560 CH340g selected, gallery 8. MEGA 2560, Atmel logo, AVR package, red reset
+  and USB-B. Exclude the default green expansion kit matching the shield category at N050, Pro boards,
+  WiFi models and cables.
 listing_review:
   checked: '2026-12-29'
   item: '1005008973924627'
   store: Good Luck Electronic Products Store
   selected_variant: Mega2560 CH340g
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Seller describes ATmega2560 at 16 MHz with CH340G replacing ATmega16U2, 54 digital
-    I/O and 16 analog inputs. Photo shows narrow serial IC beside a metal crystal.
+  - Seller describes ATmega2560 at 16 MHz with CH340G replacing ATmega16U2, 54 digital I/O and 16 analog
+    inputs. Photo shows narrow serial IC beside a metal crystal.
   conflicts:
-  - "38 \xD7 55 mm refers to the compact Pro and 120 \xD7 78 mm to a shield. Neither\
-    \ describes the full-size host. Chip suffixes are indistinct in the option image."
+  - 38 × 55 mm refers to the compact Pro and 120 × 78 mm to a shield. Neither describes the full-size
+    host. Chip suffixes are indistinct in the option image.
 open_questions:
-- Obtain matching reverse and dimensions for the CH340G revision. Verify IC suffixes,
-  mounting positions, shield contacts and USB and barrel jack offsets.
+- Obtain matching reverse and dimensions for the CH340G revision. Verify IC suffixes, mounting positions,
+  shield contacts and USB and barrel jack offsets.
+study_review:
+  checked: '2026-12-29'
+  option: Mega2560 CH340g
+  evidence: 'Live Good Luck listing: selected Mega2560 CH340g shows blue full-length board with USB-B,
+    barrel jack and three banks of shield sockets. The default extended DIY kit and other options are
+    different.'
+electronics:
+  function: ATmega2560 development board with USB serial.
+  matching_notes: Seller identifies ATmega2560-16AU and CH340G; markings need verification.
+  unknowns: Exact revision, shield contact geometry and mounting geometry.
+components:
+- item: MCU
+  quantity: 1
+  marking: ATmega2560 per seller
+  status: unmatched
+- item: USB serial IC
+  quantity: 1
+  marking: CH340G per seller
+  status: unmatched
+- item: USB-B connector
+  quantity: 1
+  marking: USB-B
+  status: unmatched
+- item: Barrel power connector
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+- item: Shield socket banks
+  quantity: 1
+  marking: Multiple rows
+  status: unmatched
+supplementary_research:
+  query: mega 2560 CH340G USB B board dimensions mounting hole diagram
+  result: Focused search found general Mega references and mounts but no dimensioned rear view positively
+    matched to selected CH340G revision. Pro and shield sizes in listing do not establish this PCB.

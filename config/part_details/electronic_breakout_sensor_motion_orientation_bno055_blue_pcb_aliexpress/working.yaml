@@ -12,26 +12,22 @@ part_number_aliexpress: '1005011877767338'
 sources:
   listing: https://www.aliexpress.com/item/1005011877767338.html
 title: BNO055 nine-axis orientation sensor
-description: "Combines accelerometer, gyroscope and magnetometer data for absolute\
-  \ orientation over I\xB2C."
+description: Combines accelerometer, gyroscope and magnetometer data for absolute orientation over I²C.
 variant: Blue
-identity_evidence: "Blue selected. Gallery 1\u20136 show BNO055 and 9-Axis Abs. Orientation\
-  \ with four plated corner holes and unequal header rows. Distinct from the GY-521\
-  \ and GY-291."
+identity_evidence: Blue selected. Gallery 1–6 show BNO055 and 9-Axis Abs. Orientation with four plated
+  corner holes and unequal header rows. Distinct from the GY-521 and GY-291.
 listing_review:
   checked: '2026-12-29'
   item: '1005011877767338'
   store: Victory daily Store
   selected_variant: Blue
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery 4 includes a loose ten-pin strip. Gallery 6 reverse describes quaternion,
-    Euler and I2C output with Vin 3-5V and 3V logic.
+  - Gallery 4 includes a loose ten-pin strip. Gallery 6 reverse describes quaternion, Euler and I2C output
+    with Vin 3-5V and 3V logic.
   conflicts:
-  - Bluetooth-Compatible attribute unsupported by the visible PCB or description.
-    AS95 is title text only.
+  - Bluetooth-Compatible attribute unsupported by the visible PCB or description. AS95 is title text only.
 observed_interface:
   reference: Gallery 1 component side, BNO055 at left, both rows left to right
   top: PS0 PS1 INT ADR
@@ -40,5 +36,147 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd8e0a46f3b82402496b63447f351e53dD.pdf
   status: Unverified listing link.
 open_questions:
-- Check outline, hole centres, pad pitch and row spacing. Identify support parts,
-  strap defaults and signal levels.
+- Check outline, hole centres, pad pitch and row spacing. Identify support parts, strap defaults and signal
+  levels.
+study_review:
+  checked: '2026-12-29'
+  option: Blue
+  evidence: Live Victory daily listing Blue option shows BNO055 9-Axis Abs. Orientation carrier, four
+    corner holes, four top contacts and six bottom contacts, with loose ten-pin strip.
+breakout_pcb_width: 26.5
+breakout_pcb_height: 20.4
+thickness_mm: 1.6
+corner_radius_mm: 2.0
+mounting_holes:
+- - -10.9
+  - 7.9
+- - 10.9
+  - 7.9
+- - -10.9
+  - -7.9
+- - 10.9
+  - -7.9
+hole_diameter_mm: 2.5
+coordinate_system: Component face, four contacts top and six bottom; contacts top-left origin, holes centre-origin
+  X right Y up.
+geometry_evidence: 'Provisional photo estimate from gallery 1: assume 2.54 mm lower header pitch; about
+  27 px per interval, board roughly 278 × 214 px, yielding about 26.5 × 20.4 mm. Hole centres and 2.5
+  mm diameter estimated from the same image; rounding and perspective unquantified. Thickness and corner
+  radius illustrative. Check actual part before fit.'
+electronics:
+  function: Nine-axis fused orientation sensor with I2C interface.
+  matching_notes: BNO055 and 9-Axis Abs. Orientation printed; seller claims 3–5 V Vin and 3 V logic.
+  unknowns: Logic limits, strap defaults and support component identities need verification.
+components:
+- item: Top header contacts
+  quantity: 4
+  marking: PS0 PS1 INT ADR
+  status: unmatched
+- item: Bottom header contacts
+  quantity: 6
+  marking: Vin 3vo GND SDA SCL RST
+  status: unmatched
+- item: Orientation sensor
+  quantity: 1
+  marking: BNO055
+  status: unmatched
+- item: Support ICs
+  quantity: 2
+  marking: Unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Component side with short row top, long row bottom.
+  numbering: Both rows left to right.
+  row_order: Top four, bottom six.
+  placement: Location markers only.
+  mounting_note: Four corner holes provisionally estimated from gallery image.
+  model_note: Outline and bore sizes are photo estimates, not manufacturing measurements.
+  pinout_note: Confirm logic voltage and mode straps on the actual board.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Top header contacts
+    location_only: true
+    location_basis: Assumed 2.54 mm pitch and positions estimated from gallery 1; verify measurements.
+    face: front
+    pad1_mm:
+    - 9.3
+    - 1.2
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - PS0
+    - PS1
+    - INT
+    - ADR
+    label_edge: top
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Bottom header contacts
+    location_only: true
+    location_basis: Assumed 2.54 mm pitch and positions estimated from gallery 1; verify measurements.
+    face: front
+    pad1_mm:
+    - 6.8
+    - 19.2
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    signals:
+    - VIN
+    - V3O
+    - GND
+    - SDA
+    - SCL
+    - RST
+    label_edge: bottom
+  pin_names:
+    PS0: PS0
+    PS1: PS1
+    INT: INT
+    ADR: ADR
+    VIN: Vin
+    V3O: 3vo
+    GND: GND
+    SDA: SDA
+    SCL: SCL
+    RST: RST
+  pin_descriptions:
+    PS0: Protocol selection pin; default unverified.
+    PS1: Protocol selection pin; default unverified.
+    INT: Interrupt signal.
+    ADR: Address selection; default unverified.
+    VIN: Supply input; seller claims 3–5 V.
+    V3O: 3 V output label; limits unverified.
+    GND: Ground return.
+    SDA: I2C data.
+    SCL: I2C clock.
+    RST: Reset control; polarity and pull-up unverified.
+  survey:
+  - - Sensor
+    - BNO055
+  - - Outputs
+    - Fused orientation per seller
+  - - Interface
+    - I2C plus mode pins
+  - - Geometry
+    - Photo estimate

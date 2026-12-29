@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TCS3200 colour-to-frequency module](../../../../../../../config/part_details/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](tcs3200/black_pcb/aliexpress) | Listing only |
+|  | [TCS3200 colour-to-frequency module](../../../../../../../config/part_details/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](tcs3200/black_pcb/aliexpress/) | Listing only |

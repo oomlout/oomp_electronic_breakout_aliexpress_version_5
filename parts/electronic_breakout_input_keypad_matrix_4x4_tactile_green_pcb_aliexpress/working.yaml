@@ -1,0 +1,4164 @@
+bip_39_2_word_array:
+- lift
+- labor
+bip_39_2_word_no_space: liftlabor
+bip_39_2_word_space: lift labor
+bip_39_2_word_underscore: lift_labor
+bip_39_3_word_array:
+- lift
+- labor
+- security
+bip_39_3_word_no_space: liftlaborsecurity
+bip_39_3_word_space: lift labor security
+bip_39_3_word_underscore: lift_labor_security
+bip_39_4_word_array:
+- lift
+- labor
+- security
+- chair
+bip_39_4_word_no_space: liftlaborsecuritychair
+bip_39_4_word_space: lift labor security chair
+bip_39_4_word_underscore: lift_labor_security_chair
+bip_39_full_array:
+- lift
+- labor
+- security
+- chair
+- animal
+- process
+- online
+- swap
+- mix
+- hybrid
+- must
+- amount
+bip_39_full_no_space: liftlaborsecuritychairanimalprocessonlineswapmixhybridmustamount
+bip_39_full_space: lift labor security chair animal process online swap mix hybrid
+    must amount
+bip_39_full_underscore: lift_labor_security_chair_animal_process_online_swap_mix_hybrid_must_amount
+breakout_pcb_height: 41.3
+breakout_pcb_width: 39.2
+components:
+-   item: Straight header
+    marking: 1 to 8
+    quantity: 1
+    status: unmatched
+-   item: Tactile pushbutton
+    marking: S1 to S16
+    quantity: 16
+    status: unmatched
+coordinate_system: D2 keys facing up, numbers upright. mm from top left, Y down. Holes
+    from centre Y up. Rear D1 reflected in X.
+corner_radius_mm: 2
+description: Rigid green keypad with sixteen tactile switches, eight header pins and
+    two mounting holes along the top.
+directory: parts/electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+electronics:
+    function: Passive four by four switch matrix. Candidate eight scan lines.
+    matching_notes: "Eight pin OOMP straight candidate has square 1 and round 2\u2013\
+        8 as D1. Through-hole switch candidate compared in geometry evidence. No positive\
+        \ identification."
+    placement_assumption: Headers and pushbutton plungers extend up.
+    unknowns: Check key force, height and travel, pitch, lead sizes, isolation, continuity,
+        bounce and simultaneous key behaviour.
+geometry_evidence:
+    holes: "D2 inner spans 3.57 \xD7 3.47 mm conditional. Use 3.5 diameter, D1 projected\
+        \ centres 3.32,3.16 and 36.06,3.06. Plating, clearance and usable fastener\
+        \ size unknown."
+    registration: null
+    scale: "D2 straight within edge reading uncertainty, small residual tilt near\
+        \ S13. D1 widths 308 and 317 px. Rear corners projected into D2 aspect then\
+        \ scaled using J1.1 to J1.8. Conditional 39.16 \xD7 41.30. Compare full header\
+        \ to local 17.78 mm row. Worst of ten independent checks 0.614 mm at S13.1.\
+        \ No seller dimensions, material or tolerances. D2 corner extent about 20\
+        \ px, radius 2 illustrative. Assume 1.6 thickness."
+    switches: "Rear top joint spans 6.58\u20136.95 mm. Left joint spans 4.21\u2013\
+        4.51 mm. OOMP electronic_switch_tactile_through_hole_omron_b3f_1000 machine\
+        \ footprint 6.5 \xD7 4.5, two pairs of same-number pins across. Broadly compatible,\
+        \ whereas 2 mm header would imply spans of about 5.3 and 3.5 mm. Neither proves\
+        \ scale or manufacturer. D1 average centres used for regularized grid, X 9.66\
+        \ and Y 8.77. D2 cases about 60 px and buttons 36 px. Height and lead protrusion\
+        \ illustrative."
+hole_diameter_mm: 3.5
+id: electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+id_no_class: electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+id_no_size: electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+id_no_type: electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+identity_evidence: Galleries 1 and 2 show physical plungers and S1 through S16 in
+    four rows. Gallery 3 confirms through-hole joints and a square pad behind pin
+    1. No membrane tail.
+intake_queue_id: N025
+interface:
+    body_rgb:
+    - 0.06
+    - 0.39
+    - 0.29
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Straight header
+        label_edge: top
+        location_basis: D1 joints and D2 numbering. Assumed strip pitch. Trace interpretation
+            provisional.
+        location_only: true
+        marker_mm: 1.22
+        pad1_mm:
+        - 10.72
+        - 1.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - R1
+        - R2
+        - R3
+        - R4
+        - C1
+        - C2
+        - C3
+        - C4
+    kind: mixed
+    mask: Green
+    model_note: Eight position markers. No contact drills or switch copper.
+    mounting_note: Top holes only. Check cap and screw clearance.
+    numbering: J1 from 1 at left to 8 at right.
+    orientation: Buttons up. S1 upper left.
+    pin_descriptions:
+        C1: Col? S1, 5, 9, 13
+        C2: Col? S2, 6, 10, 14
+        C3: Col? S3, 7, 11, 15
+        C4: Col? S4, 8, 12, 16
+        R1: Row? S1 to S4
+        R2: Row? S5 to S8
+        R3: Row? S9 to S12
+        R4: Row? S13 to S16
+    pinout_note: Row and column assignments inferred from rear traces. Check all 16
+        keys unpowered.
+    placement: Upright strip between two holes.
+    row_order: Keys S1 to S16 in reading order.
+    survey:
+    -   - Keys
+        - S1 to S16
+    -   - Rows
+        - Pins 1 to 4 likely
+    -   - Columns
+        - Pins 5 to 8 likely
+    -   - Header
+        - Check 2.54 mm
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005011765155077'
+    observations:
+    - Panels 1 and 2 repeat the back and front views. Two large holes flank the straight
+        eight-way header. No separate controller visible. Seller ships the matrix
+        without leads.
+    - Description refers to an external archive. Its contents have not been verified.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Manufacturer of Module Store
+matrix_hypothesis:
+    source: D1 rear, coordinates in original pixels. Follow square pad on right to
+        S1 top pair, pin 2 bends near 417,342 to S5 top pair. Pins 3 and 4 step farther
+        left before descending to S9 and S13 upper pairs. Pin 5 descends to lower
+        S13 joint via 392,488. Pins 6,7,8 turn to lower contacts of S2,S3,S4, respectively.
+        Assume internal switch bridges across each pair. Front copper obscured. Interpret
+        as candidate only.
+    unverified_pairs:
+        S1:
+        - 1
+        - 5
+        S10:
+        - 3
+        - 6
+        S11:
+        - 3
+        - 7
+        S12:
+        - 3
+        - 8
+        S13:
+        - 4
+        - 5
+        S14:
+        - 4
+        - 6
+        S15:
+        - 4
+        - 7
+        S16:
+        - 4
+        - 8
+        S2:
+        - 1
+        - 6
+        S3:
+        - 1
+        - 7
+        S4:
+        - 1
+        - 8
+        S5:
+        - 2
+        - 5
+        S6:
+        - 2
+        - 6
+        S7:
+        - 2
+        - 7
+        S8:
+        - 2
+        - 8
+        S9:
+        - 3
+        - 5
+md5: 816f8b0b12e0915726beda8e0e024804
+md5_10: 816f8b0b12
+md5_10_upper: 816F8B0B12
+md5_5: 816f8
+md5_5_upper: 816F8
+md5_6: 816f8b
+md5_6_alpha: 51taju
+md5_6_alpha_legacy: 51taj
+md5_6_alpha_upper: 51TAJU
+md5_6_upper: 816F8B
+mounting_holes:
+-   - -16.28
+    - 17.49
+-   - 16.46
+    - 17.59
+name: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green Pcb Aliexpress
+name_no_class: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green Pcb Aliexpress
+name_no_size: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green Pcb Aliexpress
+name_no_type: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green Pcb Aliexpress
+name_proper: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green Pcb Aliexpress
+name_space: electronic breakout input keypad matrix 4x4 tactile green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT KEYPAD MATRIX 4X4 TACTILE GREEN PCB ALIEXPRESS
+observed_interface:
+    keys:
+    - S1 S2 S3 S4
+    - S5 S6 S7 S8
+    - S9 S10 S11 S12
+    - S13 S14 S15 S16
+    reference: Gallery 2 facing buttons, header along top. Read left to right. Gallery
+        3 rear viewed with header still up has square pad on right.
+    row: 1 2 3 4 5 6 7 8
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: lift labor security chair
+            bip_39_4_word_underscore: lift_labor_security_chair
+            breakout_pcb_height: 41.3
+            breakout_pcb_width: 39.2
+            components:
+            -   item: Straight header
+                marking: 1 to 8
+                quantity: 1
+                status: unmatched
+            -   item: Tactile pushbutton
+                marking: S1 to S16
+                quantity: 16
+                status: unmatched
+            coordinate_system: D2 keys facing up, numbers upright. mm from top left,
+                Y down. Holes from centre Y up. Rear D1 reflected in X.
+            corner_radius_mm: 2
+            description: Rigid green keypad with sixteen tactile switches, eight header
+                pins and two mounting holes along the top.
+            directory: parts\electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+            electronics:
+                function: Passive four by four switch matrix. Candidate eight scan
+                    lines.
+                matching_notes: "Eight pin OOMP straight candidate has square 1 and\
+                    \ round 2\u20138 as D1. Through-hole switch candidate compared\
+                    \ in geometry evidence. No positive identification."
+                placement_assumption: Headers and pushbutton plungers extend up.
+                unknowns: Check key force, height and travel, pitch, lead sizes, isolation,
+                    continuity, bounce and simultaneous key behaviour.
+            geometry_evidence:
+                holes: "D2 inner spans 3.57 \xD7 3.47 mm conditional. Use 3.5 diameter,\
+                    \ D1 projected centres 3.32,3.16 and 36.06,3.06. Plating, clearance\
+                    \ and usable fastener size unknown."
+                registration: null
+                scale: "D2 straight within edge reading uncertainty, small residual\
+                    \ tilt near S13. D1 widths 308 and 317 px. Rear corners projected\
+                    \ into D2 aspect then scaled using J1.1 to J1.8. Conditional 39.16\
+                    \ \xD7 41.30. Compare full header to local 17.78 mm row. Worst\
+                    \ of ten independent checks 0.614 mm at S13.1. No seller dimensions,\
+                    \ material or tolerances. D2 corner extent about 20 px, radius\
+                    \ 2 illustrative. Assume 1.6 thickness."
+                switches: "Rear top joint spans 6.58\u20136.95 mm. Left joint spans\
+                    \ 4.21\u20134.51 mm. OOMP electronic_switch_tactile_through_hole_omron_b3f_1000\
+                    \ machine footprint 6.5 \xD7 4.5, two pairs of same-number pins\
+                    \ across. Broadly compatible, whereas 2 mm header would imply\
+                    \ spans of about 5.3 and 3.5 mm. Neither proves scale or manufacturer.\
+                    \ D1 average centres used for regularized grid, X 9.66 and Y 8.77.\
+                    \ D2 cases about 60 px and buttons 36 px. Height and lead protrusion\
+                    \ illustrative."
+            hole_diameter_mm: 3.5
+            identity_evidence: Galleries 1 and 2 show physical plungers and S1 through
+                S16 in four rows. Gallery 3 confirms through-hole joints and a square
+                pad behind pin 1. No membrane tail.
+            intake_queue_id: N025
+            interface:
+                body_rgb:
+                - 0.06
+                - 0.39
+                - 0.29
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Straight header
+                    label_edge: top
+                    location_basis: D1 joints and D2 numbering. Assumed strip pitch.
+                        Trace interpretation provisional.
+                    location_only: true
+                    marker_mm: 1.22
+                    pad1_mm:
+                    - 10.72
+                    - 1.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - R1
+                    - R2
+                    - R3
+                    - R4
+                    - C1
+                    - C2
+                    - C3
+                    - C4
+                kind: mixed
+                mask: Green
+                model_note: Eight position markers. No contact drills or switch copper.
+                mounting_note: Top holes only. Check cap and screw clearance.
+                numbering: J1 from 1 at left to 8 at right.
+                orientation: Buttons up. S1 upper left.
+                pin_descriptions:
+                    C1: Col? S1, 5, 9, 13
+                    C2: Col? S2, 6, 10, 14
+                    C3: Col? S3, 7, 11, 15
+                    C4: Col? S4, 8, 12, 16
+                    R1: Row? S1 to S4
+                    R2: Row? S5 to S8
+                    R3: Row? S9 to S12
+                    R4: Row? S13 to S16
+                pinout_note: Row and column assignments inferred from rear traces.
+                    Check all 16 keys unpowered.
+                placement: Upright strip between two holes.
+                row_order: Keys S1 to S16 in reading order.
+                survey:
+                -   - Keys
+                    - S1 to S16
+                -   - Rows
+                    - Pins 1 to 4 likely
+                -   - Columns
+                    - Pins 5 to 8 likely
+                -   - Header
+                    - Check 2.54 mm
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005011765155077'
+                observations:
+                - Panels 1 and 2 repeat the back and front views. Two large holes
+                    flank the straight eight-way header. No separate controller visible.
+                    Seller ships the matrix without leads.
+                - Description refers to an external archive. Its contents have not
+                    been verified.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Manufacturer of Module Store
+            matrix_hypothesis:
+                source: D1 rear, coordinates in original pixels. Follow square pad
+                    on right to S1 top pair, pin 2 bends near 417,342 to S5 top pair.
+                    Pins 3 and 4 step farther left before descending to S9 and S13
+                    upper pairs. Pin 5 descends to lower S13 joint via 392,488. Pins
+                    6,7,8 turn to lower contacts of S2,S3,S4, respectively. Assume
+                    internal switch bridges across each pair. Front copper obscured.
+                    Interpret as candidate only.
+                unverified_pairs:
+                    S1:
+                    - 1
+                    - 5
+                    S10:
+                    - 3
+                    - 6
+                    S11:
+                    - 3
+                    - 7
+                    S12:
+                    - 3
+                    - 8
+                    S13:
+                    - 4
+                    - 5
+                    S14:
+                    - 4
+                    - 6
+                    S15:
+                    - 4
+                    - 7
+                    S16:
+                    - 4
+                    - 8
+                    S2:
+                    - 1
+                    - 6
+                    S3:
+                    - 1
+                    - 7
+                    S4:
+                    - 1
+                    - 8
+                    S5:
+                    - 2
+                    - 5
+                    S6:
+                    - 2
+                    - 6
+                    S7:
+                    - 2
+                    - 7
+                    S8:
+                    - 2
+                    - 8
+                    S9:
+                    - 3
+                    - 5
+            md5: 816f8b0b12e0915726beda8e0e024804
+            md5_6_alpha: 51taju
+            md5_6_alpha_legacy: 51taj
+            md5_6_alpha_upper: 51TAJU
+            mounting_holes:
+            -   - -16.28
+                - 17.49
+            -   - 16.46
+                - 17.59
+            name: electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+            name_proper: Electronic Breakout Input Keypad Matrix 4X4 Tactile Green
+                Pcb Aliexpress
+            name_space: electronic breakout input keypad matrix 4x4 tactile green
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT KEYPAD MATRIX 4X4 TACTILE GREEN
+                PCB ALIEXPRESS
+            observed_interface:
+                keys:
+                - S1 S2 S3 S4
+                - S5 S6 S7 S8
+                - S9 S10 S11 S12
+                - S13 S14 S15 S16
+                reference: Gallery 2 facing buttons, header along top. Read left to
+                    right. Gallery 3 rear viewed with header still up has square pad
+                    on right.
+                row: 1 2 3 4 5 6 7 8
+            open_questions:
+            - Trace or check continuity for each row and column before assigning signals.
+                Establish board edges, mounting geometry, key pitch, cap clearance,
+                header pitch and height.
+            part_number_aliexpress: '1005011765155077'
+            photo_metrology:
+                provisional:
+                    basis: G1 shows eight straight posts. D1 square land then seven
+                        round joints. Four-leg switch spans independently compared.
+                    limits: 2 mm alternative would reduce all lengths by 2/2.54. Verify
+                        socket fit, hole offsets and all pitches physically.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+                    pitch_mm: 2.54
+                views:
+                -   aspect_pair:
+                        corners_px:
+                        -   - 221
+                            - 230
+                        -   - 529
+                            - 247
+                        -   - 518
+                            - 562
+                        -   - 201
+                            - 544
+                        front:
+                            bores_px:
+                                H1:
+                                - 196
+                                - 224
+                                - 231
+                                - 258
+                                H2:
+                                - 517
+                                - 228
+                                - 552
+                                - 262
+                            bounds_px:
+                            - 181
+                            - 213
+                            - 565
+                            - 618
+                            error_px: 3
+                            image: D2 description-02 750 square
+                            option: Single pictured module
+                            straight_on: true
+                            through_joints_px:
+                                S1.1:
+                                - 199
+                                - 278
+                                S1.3:
+                                - 199
+                                - 321
+                                S13.1:
+                                - 196
+                                - 535
+                                S13.3:
+                                - 196
+                                - 579
+                                S16.2:
+                                - 553
+                                - 539
+                                S16.4:
+                                - 553
+                                - 583
+                                S4.2:
+                                - 550
+                                - 282
+                                S4.4:
+                                - 550
+                                - 325
+                        max_error_mm: 0.65
+                        reflect: x
+                    axis: x
+                    error_px: 2
+                    face: rear
+                    image: D1 description-01 750 square
+                    option: Single pictured module
+                    pitch_points: &id001
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    points_px:
+                        H1:
+                        - 502
+                        - 269
+                        H2:
+                        - 244
+                        - 254
+                        J1.1:
+                        - 444
+                        - 256
+                        J1.2:
+                        - 424
+                        - 255
+                        J1.3:
+                        - 404
+                        - 253
+                        J1.4:
+                        - 384
+                        - 252
+                        J1.5:
+                        - 363
+                        - 251
+                        J1.6:
+                        - 344
+                        - 250
+                        J1.7:
+                        - 324
+                        - 249
+                        J1.8:
+                        - 304
+                        - 248
+                        S1.1:
+                        - 513
+                        - 298
+                        S1.2:
+                        - 458
+                        - 295
+                        S1.3:
+                        - 511
+                        - 331
+                        S1.4:
+                        - 457
+                        - 328
+                        S10.1:
+                        - 430
+                        - 426
+                        S10.2:
+                        - 376
+                        - 423
+                        S10.3:
+                        - 427
+                        - 459
+                        S10.4:
+                        - 374
+                        - 457
+                        S11.1:
+                        - 352
+                        - 421
+                        S11.2:
+                        - 298
+                        - 418
+                        S11.3:
+                        - 350
+                        - 455
+                        S11.4:
+                        - 296
+                        - 452
+                        S12.1:
+                        - 275
+                        - 417
+                        S12.2:
+                        - 222
+                        - 414
+                        S12.3:
+                        - 273
+                        - 451
+                        S12.4:
+                        - 219
+                        - 448
+                        S13.1:
+                        - 504
+                        - 498
+                        S13.2:
+                        - 451
+                        - 495
+                        S13.3:
+                        - 503
+                        - 533
+                        S13.4:
+                        - 449
+                        - 530
+                        S14.1:
+                        - 426
+                        - 494
+                        S14.2:
+                        - 372
+                        - 490
+                        S14.3:
+                        - 424
+                        - 528
+                        S14.4:
+                        - 370
+                        - 525
+                        S15.1:
+                        - 348
+                        - 489
+                        S15.2:
+                        - 295
+                        - 487
+                        S15.3:
+                        - 346
+                        - 524
+                        S15.4:
+                        - 293
+                        - 521
+                        S16.1:
+                        - 271
+                        - 485
+                        S16.2:
+                        - 217
+                        - 482
+                        S16.3:
+                        - 269
+                        - 519
+                        S16.4:
+                        - 215
+                        - 517
+                        S2.1:
+                        - 435
+                        - 293
+                        S2.2:
+                        - 382
+                        - 291
+                        S2.3:
+                        - 434
+                        - 326
+                        S2.4:
+                        - 381
+                        - 324
+                        S3.1:
+                        - 359
+                        - 290
+                        S3.2:
+                        - 306
+                        - 287
+                        S3.3:
+                        - 357
+                        - 322
+                        S3.4:
+                        - 304
+                        - 319
+                        S4.1:
+                        - 283
+                        - 285
+                        S4.2:
+                        - 230
+                        - 281
+                        S4.3:
+                        - 281
+                        - 318
+                        S4.4:
+                        - 228
+                        - 315
+                        S5.1:
+                        - 510
+                        - 364
+                        S5.2:
+                        - 456
+                        - 361
+                        S5.3:
+                        - 508
+                        - 397
+                        S5.4:
+                        - 455
+                        - 394
+                        S6.1:
+                        - 432
+                        - 360
+                        S6.2:
+                        - 379
+                        - 357
+                        S6.3:
+                        - 431
+                        - 392
+                        S6.4:
+                        - 377
+                        - 390
+                        S7.1:
+                        - 356
+                        - 355
+                        S7.2:
+                        - 302
+                        - 352
+                        S7.3:
+                        - 354
+                        - 388
+                        S7.4:
+                        - 301
+                        - 386
+                        S8.1:
+                        - 280
+                        - 351
+                        S8.2:
+                        - 226
+                        - 348
+                        S8.3:
+                        - 278
+                        - 384
+                        S8.4:
+                        - 224
+                        - 381
+                        S9.1:
+                        - 507
+                        - 430
+                        S9.2:
+                        - 453
+                        - 427
+                        S9.3:
+                        - 506
+                        - 464
+                        S9.4:
+                        - 452
+                        - 461
+                    rows:
+                        J1:
+                            axis: x
+                            points: *id001
+                    source: Original rear with header along top. Project bare corners.
+                        Reserve two top bores and eight switch lead solder centres
+                        on D2. Switch indices are front reading order, joints top
+                        left through lower right in reading order, not lead numbers.
+            seller_reference: http://down.qiannao.com/space/file/zsmcu/share/2011/9/15/-77e9-9635-952e-76d8-8d44-6599.rar/.page
+            sources:
+                listing: https://www.aliexpress.com/item/1005011765155077.html
+            study_geometry:
+                basis: Estimated static switch bodies, buttons, cover fastenings,
+                    header and solder ends from D1 and D2. Heights arbitrary for illustration,
+                    no travel, switch leads or contact model.
+                boxes:
+                -   - Header
+                    - charcoal
+                    - 19.61
+                    - 1.8
+                    - 0
+                    - 20.32
+                    - 2.5
+                    - 2.5
+                -   - Pin0
+                    - silver
+                    - 10.72
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel0
+                    - silver
+                    - 10.72
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin1
+                    - silver
+                    - 13.26
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel1
+                    - silver
+                    - 13.26
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin2
+                    - silver
+                    - 15.8
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel2
+                    - silver
+                    - 15.8
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin3
+                    - silver
+                    - 18.34
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel3
+                    - silver
+                    - 18.34
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin4
+                    - silver
+                    - 20.88
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel4
+                    - silver
+                    - 20.88
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin5
+                    - silver
+                    - 23.42
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel5
+                    - silver
+                    - 23.42
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin6
+                    - silver
+                    - 25.96
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel6
+                    - silver
+                    - 25.96
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin7
+                    - silver
+                    - 28.5
+                    - 1.8
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel7
+                    - silver
+                    - 28.5
+                    - 1.8
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Base0
+                    - charcoal
+                    - 5.27
+                    - 9.14
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover0
+                    - silver
+                    - 5.27
+                    - 9.14
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base1
+                    - charcoal
+                    - 14.93
+                    - 9.14
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover1
+                    - silver
+                    - 14.93
+                    - 9.14
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base2
+                    - charcoal
+                    - 24.59
+                    - 9.14
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover2
+                    - silver
+                    - 24.59
+                    - 9.14
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base3
+                    - charcoal
+                    - 34.25
+                    - 9.14
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover3
+                    - silver
+                    - 34.25
+                    - 9.14
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base4
+                    - charcoal
+                    - 5.27
+                    - 17.91
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover4
+                    - silver
+                    - 5.27
+                    - 17.91
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base5
+                    - charcoal
+                    - 14.93
+                    - 17.91
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover5
+                    - silver
+                    - 14.93
+                    - 17.91
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base6
+                    - charcoal
+                    - 24.59
+                    - 17.91
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover6
+                    - silver
+                    - 24.59
+                    - 17.91
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base7
+                    - charcoal
+                    - 34.25
+                    - 17.91
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover7
+                    - silver
+                    - 34.25
+                    - 17.91
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base8
+                    - charcoal
+                    - 5.27
+                    - 26.68
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover8
+                    - silver
+                    - 5.27
+                    - 26.68
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base9
+                    - charcoal
+                    - 14.93
+                    - 26.68
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover9
+                    - silver
+                    - 14.93
+                    - 26.68
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base10
+                    - charcoal
+                    - 24.59
+                    - 26.68
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover10
+                    - silver
+                    - 24.59
+                    - 26.68
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base11
+                    - charcoal
+                    - 34.25
+                    - 26.68
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover11
+                    - silver
+                    - 34.25
+                    - 26.68
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base12
+                    - charcoal
+                    - 5.27
+                    - 35.45
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover12
+                    - silver
+                    - 5.27
+                    - 35.45
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base13
+                    - charcoal
+                    - 14.93
+                    - 35.45
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover13
+                    - silver
+                    - 14.93
+                    - 35.45
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base14
+                    - charcoal
+                    - 24.59
+                    - 35.45
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover14
+                    - silver
+                    - 24.59
+                    - 35.45
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                -   - Base15
+                    - charcoal
+                    - 34.25
+                    - 35.45
+                    - 0
+                    - 6.12
+                    - 6.12
+                    - 3.1
+                -   - Cover15
+                    - silver
+                    - 34.25
+                    - 35.45
+                    - 3.1
+                    - 6
+                    - 6
+                    - 0.32
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Button0
+                    - charcoal
+                    - 5.27
+                    - 9.14
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint0_0
+                    - silver
+                    - 1.79
+                    - 6.96
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet0_0
+                    - charcoal
+                    - 3.09
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint0_1
+                    - silver
+                    - 8.74
+                    - 6.96
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet0_1
+                    - charcoal
+                    - 7.45
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint0_2
+                    - silver
+                    - 1.89
+                    - 11.36
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet0_2
+                    - charcoal
+                    - 3.09
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint0_3
+                    - silver
+                    - 8.7
+                    - 11.36
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet0_3
+                    - charcoal
+                    - 7.45
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button1
+                    - charcoal
+                    - 14.93
+                    - 9.14
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint1_0
+                    - silver
+                    - 11.66
+                    - 6.87
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet1_0
+                    - charcoal
+                    - 12.75
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint1_1
+                    - silver
+                    - 18.36
+                    - 6.99
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet1_1
+                    - charcoal
+                    - 17.11
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint1_2
+                    - silver
+                    - 11.6
+                    - 11.27
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet1_2
+                    - charcoal
+                    - 12.75
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint1_3
+                    - silver
+                    - 18.28
+                    - 11.39
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet1_3
+                    - charcoal
+                    - 17.11
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button2
+                    - charcoal
+                    - 24.59
+                    - 9.14
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint2_0
+                    - silver
+                    - 21.26
+                    - 7.03
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet2_0
+                    - charcoal
+                    - 22.41
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint2_1
+                    - silver
+                    - 27.97
+                    - 7.02
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet2_1
+                    - charcoal
+                    - 26.77
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint2_2
+                    - silver
+                    - 21.31
+                    - 11.3
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet2_2
+                    - charcoal
+                    - 22.41
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint2_3
+                    - silver
+                    - 28.0
+                    - 11.3
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet2_3
+                    - charcoal
+                    - 26.77
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button3
+                    - charcoal
+                    - 34.25
+                    - 9.14
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint3_0
+                    - silver
+                    - 30.89
+                    - 6.92
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet3_0
+                    - charcoal
+                    - 32.07
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint3_1
+                    - silver
+                    - 37.61
+                    - 6.78
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet3_1
+                    - charcoal
+                    - 36.43
+                    - 6.96
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint3_2
+                    - silver
+                    - 30.9
+                    - 11.33
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet3_2
+                    - charcoal
+                    - 32.07
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint3_3
+                    - silver
+                    - 37.6
+                    - 11.33
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet3_3
+                    - charcoal
+                    - 36.43
+                    - 11.32
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button4
+                    - charcoal
+                    - 5.27
+                    - 17.91
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint4_0
+                    - silver
+                    - 1.87
+                    - 15.73
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet4_0
+                    - charcoal
+                    - 3.09
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint4_1
+                    - silver
+                    - 8.65
+                    - 15.73
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet4_1
+                    - charcoal
+                    - 7.45
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint4_2
+                    - silver
+                    - 1.97
+                    - 20.08
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet4_2
+                    - charcoal
+                    - 3.09
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint4_3
+                    - silver
+                    - 8.61
+                    - 20.08
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet4_3
+                    - charcoal
+                    - 7.45
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button5
+                    - charcoal
+                    - 14.93
+                    - 17.91
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint5_0
+                    - silver
+                    - 11.67
+                    - 15.78
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet5_0
+                    - charcoal
+                    - 12.75
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint5_1
+                    - silver
+                    - 18.33
+                    - 15.77
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet5_1
+                    - charcoal
+                    - 17.11
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint5_2
+                    - silver
+                    - 11.62
+                    - 19.99
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet5_2
+                    - charcoal
+                    - 12.75
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint5_3
+                    - silver
+                    - 18.38
+                    - 20.12
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet5_3
+                    - charcoal
+                    - 17.11
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button6
+                    - charcoal
+                    - 24.59
+                    - 17.91
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint6_0
+                    - silver
+                    - 21.23
+                    - 15.68
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet6_0
+                    - charcoal
+                    - 22.41
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint6_1
+                    - silver
+                    - 28.02
+                    - 15.68
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet6_1
+                    - charcoal
+                    - 26.77
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint6_2
+                    - silver
+                    - 21.27
+                    - 20.03
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet6_2
+                    - charcoal
+                    - 22.41
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint6_3
+                    - silver
+                    - 27.91
+                    - 20.16
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet6_3
+                    - charcoal
+                    - 26.77
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button7
+                    - charcoal
+                    - 34.25
+                    - 17.91
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint7_0
+                    - silver
+                    - 30.79
+                    - 15.71
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet7_0
+                    - charcoal
+                    - 32.07
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint7_1
+                    - silver
+                    - 37.59
+                    - 15.71
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet7_1
+                    - charcoal
+                    - 36.43
+                    - 15.73
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint7_2
+                    - silver
+                    - 30.8
+                    - 20.06
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet7_2
+                    - charcoal
+                    - 32.07
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint7_3
+                    - silver
+                    - 37.58
+                    - 20.07
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet7_3
+                    - charcoal
+                    - 36.43
+                    - 20.09
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button8
+                    - charcoal
+                    - 5.27
+                    - 26.68
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint8_0
+                    - silver
+                    - 1.94
+                    - 24.4
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet8_0
+                    - charcoal
+                    - 3.09
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint8_1
+                    - silver
+                    - 8.69
+                    - 24.4
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet8_1
+                    - charcoal
+                    - 7.45
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint8_2
+                    - silver
+                    - 1.92
+                    - 28.82
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet8_2
+                    - charcoal
+                    - 3.09
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint8_3
+                    - silver
+                    - 8.64
+                    - 28.83
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet8_3
+                    - charcoal
+                    - 7.45
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button9
+                    - charcoal
+                    - 14.93
+                    - 26.68
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint9_0
+                    - silver
+                    - 11.56
+                    - 24.44
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet9_0
+                    - charcoal
+                    - 12.75
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint9_1
+                    - silver
+                    - 18.31
+                    - 24.44
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet9_1
+                    - charcoal
+                    - 17.11
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint9_2
+                    - silver
+                    - 11.75
+                    - 28.75
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet9_2
+                    - charcoal
+                    - 12.75
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint9_3
+                    - silver
+                    - 18.35
+                    - 28.88
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet9_3
+                    - charcoal
+                    - 17.11
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button10
+                    - charcoal
+                    - 24.59
+                    - 26.68
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint10_0
+                    - silver
+                    - 21.31
+                    - 24.36
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet10_0
+                    - charcoal
+                    - 22.41
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint10_1
+                    - silver
+                    - 28.07
+                    - 24.36
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet10_1
+                    - charcoal
+                    - 26.77
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint10_2
+                    - silver
+                    - 21.35
+                    - 28.79
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet10_2
+                    - charcoal
+                    - 22.41
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint10_3
+                    - silver
+                    - 28.08
+                    - 28.8
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet10_3
+                    - charcoal
+                    - 26.77
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button11
+                    - charcoal
+                    - 34.25
+                    - 26.68
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint11_0
+                    - silver
+                    - 30.94
+                    - 24.4
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet11_0
+                    - charcoal
+                    - 32.07
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint11_1
+                    - silver
+                    - 37.57
+                    - 24.4
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet11_1
+                    - charcoal
+                    - 36.43
+                    - 24.5
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint11_2
+                    - silver
+                    - 30.95
+                    - 28.84
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet11_2
+                    - charcoal
+                    - 32.07
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint11_3
+                    - silver
+                    - 37.68
+                    - 28.84
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet11_3
+                    - charcoal
+                    - 36.43
+                    - 28.86
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button12
+                    - charcoal
+                    - 5.27
+                    - 35.45
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint12_0
+                    - silver
+                    - 2.01
+                    - 33.22
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet12_0
+                    - charcoal
+                    - 3.09
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint12_1
+                    - silver
+                    - 8.59
+                    - 33.22
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet12_1
+                    - charcoal
+                    - 7.45
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint12_2
+                    - silver
+                    - 1.98
+                    - 37.72
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet12_2
+                    - charcoal
+                    - 3.09
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint12_3
+                    - silver
+                    - 8.66
+                    - 37.72
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet12_3
+                    - charcoal
+                    - 7.45
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button13
+                    - charcoal
+                    - 14.93
+                    - 35.45
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint13_0
+                    - silver
+                    - 11.69
+                    - 33.27
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet13_0
+                    - charcoal
+                    - 12.75
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint13_1
+                    - silver
+                    - 18.4
+                    - 33.15
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet13_1
+                    - charcoal
+                    - 17.11
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint13_2
+                    - silver
+                    - 11.75
+                    - 37.65
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet13_2
+                    - charcoal
+                    - 12.75
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint13_3
+                    - silver
+                    - 18.44
+                    - 37.66
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet13_3
+                    - charcoal
+                    - 17.11
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button14
+                    - charcoal
+                    - 24.59
+                    - 35.45
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint14_0
+                    - silver
+                    - 21.38
+                    - 33.2
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet14_0
+                    - charcoal
+                    - 22.41
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint14_1
+                    - silver
+                    - 27.96
+                    - 33.32
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet14_1
+                    - charcoal
+                    - 26.77
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint14_2
+                    - silver
+                    - 21.41
+                    - 37.7
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet14_2
+                    - charcoal
+                    - 22.41
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint14_3
+                    - silver
+                    - 27.98
+                    - 37.7
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet14_3
+                    - charcoal
+                    - 26.77
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Button15
+                    - charcoal
+                    - 34.25
+                    - 35.45
+                    - 3.42
+                    - 1.8
+                    - 1.3
+                -   - Joint15_0
+                    - silver
+                    - 30.95
+                    - 33.24
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet15_0
+                    - charcoal
+                    - 32.07
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint15_1
+                    - silver
+                    - 37.67
+                    - 33.25
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet15_1
+                    - charcoal
+                    - 36.43
+                    - 33.27
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint15_2
+                    - silver
+                    - 30.96
+                    - 37.62
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet15_2
+                    - charcoal
+                    - 32.07
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+                -   - Joint15_3
+                    - silver
+                    - 37.64
+                    - 37.76
+                    - -2.25
+                    - 0.73
+                    - 0.65
+                -   - Rivet15_3
+                    - charcoal
+                    - 36.43
+                    - 37.63
+                    - 3.42
+                    - 0.47
+                    - 0.18
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Manufacturer of Module Store, single module. G1 zoom shows\
+                    \ fitted straight posts. G2 front and G3 rear agree with D2 and\
+                    \ D1 at 750 square, archive 20261229T013747136135Z. Header numbers\
+                    \ 1\u20138, S1\u2013S16 in reading order. No signal silk. Expanded\
+                    \ specs and description give no measured outline. Unverified archive\
+                    \ link only, no seller PDF."
+                option: Single pictured module
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Measure header, switch pitch, PCB edges, bores and travel.
+                    Meter all sixteen single presses on the isolated board, verify
+                    releases and test for shared nets before assigning scan directions.
+                option: Single pictured module
+                primary: https://www.aliexpress.com/item/1005011765155077.html
+                question: "Is the 43 \xD7 39 keypad the same layout and can it supply\
+                    \ a pinout?"
+                sources:
+                -   finding: "43 \xD7 39 mm and columns in reverse before rows. Rear\
+                        \ routing differs."
+                    match: "S1\u2013S16, green, four by four tactile switches. Connections-1\
+                        \ photo puts the header left of upright legends. Bottom photo\
+                        \ lacks fixing holes."
+                    status: conflict
+                    url: https://protosupplies.com/product/tactile-keypad-4x4-matrix/
+                    use: Exclude dimensions, pin order and switching diagram. Matrix
+                        principle only.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: keypad
+            taxonomy_5: matrix
+            taxonomy_6: 4x4
+            taxonomy_7: tactile
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: 4 by 4 tactile matrix keypad
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005011765155077.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress
+open_questions:
+- Trace or check continuity for each row and column before assigning signals. Establish
+    board edges, mounting geometry, key pitch, cap clearance, header pitch and height.
+part_number_aliexpress: '1005011765155077'
+photo_metrology:
+    provisional:
+        basis: G1 shows eight straight posts. D1 square land then seven round joints.
+            Four-leg switch spans independently compared.
+        limits: 2 mm alternative would reduce all lengths by 2/2.54. Verify socket
+            fit, hole offsets and all pitches physically.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+        pitch_mm: 2.54
+    views:
+    -   aspect_pair:
+            corners_px:
+            -   - 221
+                - 230
+            -   - 529
+                - 247
+            -   - 518
+                - 562
+            -   - 201
+                - 544
+            front:
+                bores_px:
+                    H1:
+                    - 196
+                    - 224
+                    - 231
+                    - 258
+                    H2:
+                    - 517
+                    - 228
+                    - 552
+                    - 262
+                bounds_px:
+                - 181
+                - 213
+                - 565
+                - 618
+                error_px: 3
+                image: D2 description-02 750 square
+                option: Single pictured module
+                straight_on: true
+                through_joints_px:
+                    S1.1:
+                    - 199
+                    - 278
+                    S1.3:
+                    - 199
+                    - 321
+                    S13.1:
+                    - 196
+                    - 535
+                    S13.3:
+                    - 196
+                    - 579
+                    S16.2:
+                    - 553
+                    - 539
+                    S16.4:
+                    - 553
+                    - 583
+                    S4.2:
+                    - 550
+                    - 282
+                    S4.4:
+                    - 550
+                    - 325
+            max_error_mm: 0.65
+            reflect: x
+        axis: x
+        error_px: 2
+        face: rear
+        image: D1 description-01 750 square
+        option: Single pictured module
+        pitch_points: &id002
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        points_px:
+            H1:
+            - 502
+            - 269
+            H2:
+            - 244
+            - 254
+            J1.1:
+            - 444
+            - 256
+            J1.2:
+            - 424
+            - 255
+            J1.3:
+            - 404
+            - 253
+            J1.4:
+            - 384
+            - 252
+            J1.5:
+            - 363
+            - 251
+            J1.6:
+            - 344
+            - 250
+            J1.7:
+            - 324
+            - 249
+            J1.8:
+            - 304
+            - 248
+            S1.1:
+            - 513
+            - 298
+            S1.2:
+            - 458
+            - 295
+            S1.3:
+            - 511
+            - 331
+            S1.4:
+            - 457
+            - 328
+            S10.1:
+            - 430
+            - 426
+            S10.2:
+            - 376
+            - 423
+            S10.3:
+            - 427
+            - 459
+            S10.4:
+            - 374
+            - 457
+            S11.1:
+            - 352
+            - 421
+            S11.2:
+            - 298
+            - 418
+            S11.3:
+            - 350
+            - 455
+            S11.4:
+            - 296
+            - 452
+            S12.1:
+            - 275
+            - 417
+            S12.2:
+            - 222
+            - 414
+            S12.3:
+            - 273
+            - 451
+            S12.4:
+            - 219
+            - 448
+            S13.1:
+            - 504
+            - 498
+            S13.2:
+            - 451
+            - 495
+            S13.3:
+            - 503
+            - 533
+            S13.4:
+            - 449
+            - 530
+            S14.1:
+            - 426
+            - 494
+            S14.2:
+            - 372
+            - 490
+            S14.3:
+            - 424
+            - 528
+            S14.4:
+            - 370
+            - 525
+            S15.1:
+            - 348
+            - 489
+            S15.2:
+            - 295
+            - 487
+            S15.3:
+            - 346
+            - 524
+            S15.4:
+            - 293
+            - 521
+            S16.1:
+            - 271
+            - 485
+            S16.2:
+            - 217
+            - 482
+            S16.3:
+            - 269
+            - 519
+            S16.4:
+            - 215
+            - 517
+            S2.1:
+            - 435
+            - 293
+            S2.2:
+            - 382
+            - 291
+            S2.3:
+            - 434
+            - 326
+            S2.4:
+            - 381
+            - 324
+            S3.1:
+            - 359
+            - 290
+            S3.2:
+            - 306
+            - 287
+            S3.3:
+            - 357
+            - 322
+            S3.4:
+            - 304
+            - 319
+            S4.1:
+            - 283
+            - 285
+            S4.2:
+            - 230
+            - 281
+            S4.3:
+            - 281
+            - 318
+            S4.4:
+            - 228
+            - 315
+            S5.1:
+            - 510
+            - 364
+            S5.2:
+            - 456
+            - 361
+            S5.3:
+            - 508
+            - 397
+            S5.4:
+            - 455
+            - 394
+            S6.1:
+            - 432
+            - 360
+            S6.2:
+            - 379
+            - 357
+            S6.3:
+            - 431
+            - 392
+            S6.4:
+            - 377
+            - 390
+            S7.1:
+            - 356
+            - 355
+            S7.2:
+            - 302
+            - 352
+            S7.3:
+            - 354
+            - 388
+            S7.4:
+            - 301
+            - 386
+            S8.1:
+            - 280
+            - 351
+            S8.2:
+            - 226
+            - 348
+            S8.3:
+            - 278
+            - 384
+            S8.4:
+            - 224
+            - 381
+            S9.1:
+            - 507
+            - 430
+            S9.2:
+            - 453
+            - 427
+            S9.3:
+            - 506
+            - 464
+            S9.4:
+            - 452
+            - 461
+        rows:
+            J1:
+                axis: x
+                points: *id002
+        source: Original rear with header along top. Project bare corners. Reserve
+            two top bores and eight switch lead solder centres on D2. Switch indices
+            are front reading order, joints top left through lower right in reading
+            order, not lead numbers.
+seller_reference: http://down.qiannao.com/space/file/zsmcu/share/2011/9/15/-77e9-9635-952e-76d8-8d44-6599.rar/.page
+sources:
+    listing: https://www.aliexpress.com/item/1005011765155077.html
+study_geometry:
+    basis: Estimated static switch bodies, buttons, cover fastenings, header and solder
+        ends from D1 and D2. Heights arbitrary for illustration, no travel, switch
+        leads or contact model.
+    boxes:
+    -   - Header
+        - charcoal
+        - 19.61
+        - 1.8
+        - 0
+        - 20.32
+        - 2.5
+        - 2.5
+    -   - Pin0
+        - silver
+        - 10.72
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel0
+        - silver
+        - 10.72
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin1
+        - silver
+        - 13.26
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel1
+        - silver
+        - 13.26
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin2
+        - silver
+        - 15.8
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel2
+        - silver
+        - 15.8
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin3
+        - silver
+        - 18.34
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel3
+        - silver
+        - 18.34
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin4
+        - silver
+        - 20.88
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel4
+        - silver
+        - 20.88
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin5
+        - silver
+        - 23.42
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel5
+        - silver
+        - 23.42
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin6
+        - silver
+        - 25.96
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel6
+        - silver
+        - 25.96
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin7
+        - silver
+        - 28.5
+        - 1.8
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel7
+        - silver
+        - 28.5
+        - 1.8
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Base0
+        - charcoal
+        - 5.27
+        - 9.14
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover0
+        - silver
+        - 5.27
+        - 9.14
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base1
+        - charcoal
+        - 14.93
+        - 9.14
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover1
+        - silver
+        - 14.93
+        - 9.14
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base2
+        - charcoal
+        - 24.59
+        - 9.14
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover2
+        - silver
+        - 24.59
+        - 9.14
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base3
+        - charcoal
+        - 34.25
+        - 9.14
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover3
+        - silver
+        - 34.25
+        - 9.14
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base4
+        - charcoal
+        - 5.27
+        - 17.91
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover4
+        - silver
+        - 5.27
+        - 17.91
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base5
+        - charcoal
+        - 14.93
+        - 17.91
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover5
+        - silver
+        - 14.93
+        - 17.91
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base6
+        - charcoal
+        - 24.59
+        - 17.91
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover6
+        - silver
+        - 24.59
+        - 17.91
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base7
+        - charcoal
+        - 34.25
+        - 17.91
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover7
+        - silver
+        - 34.25
+        - 17.91
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base8
+        - charcoal
+        - 5.27
+        - 26.68
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover8
+        - silver
+        - 5.27
+        - 26.68
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base9
+        - charcoal
+        - 14.93
+        - 26.68
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover9
+        - silver
+        - 14.93
+        - 26.68
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base10
+        - charcoal
+        - 24.59
+        - 26.68
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover10
+        - silver
+        - 24.59
+        - 26.68
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base11
+        - charcoal
+        - 34.25
+        - 26.68
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover11
+        - silver
+        - 34.25
+        - 26.68
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base12
+        - charcoal
+        - 5.27
+        - 35.45
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover12
+        - silver
+        - 5.27
+        - 35.45
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base13
+        - charcoal
+        - 14.93
+        - 35.45
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover13
+        - silver
+        - 14.93
+        - 35.45
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base14
+        - charcoal
+        - 24.59
+        - 35.45
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover14
+        - silver
+        - 24.59
+        - 35.45
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    -   - Base15
+        - charcoal
+        - 34.25
+        - 35.45
+        - 0
+        - 6.12
+        - 6.12
+        - 3.1
+    -   - Cover15
+        - silver
+        - 34.25
+        - 35.45
+        - 3.1
+        - 6
+        - 6
+        - 0.32
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Button0
+        - charcoal
+        - 5.27
+        - 9.14
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint0_0
+        - silver
+        - 1.79
+        - 6.96
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet0_0
+        - charcoal
+        - 3.09
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint0_1
+        - silver
+        - 8.74
+        - 6.96
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet0_1
+        - charcoal
+        - 7.45
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint0_2
+        - silver
+        - 1.89
+        - 11.36
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet0_2
+        - charcoal
+        - 3.09
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint0_3
+        - silver
+        - 8.7
+        - 11.36
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet0_3
+        - charcoal
+        - 7.45
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button1
+        - charcoal
+        - 14.93
+        - 9.14
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint1_0
+        - silver
+        - 11.66
+        - 6.87
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet1_0
+        - charcoal
+        - 12.75
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint1_1
+        - silver
+        - 18.36
+        - 6.99
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet1_1
+        - charcoal
+        - 17.11
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint1_2
+        - silver
+        - 11.6
+        - 11.27
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet1_2
+        - charcoal
+        - 12.75
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint1_3
+        - silver
+        - 18.28
+        - 11.39
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet1_3
+        - charcoal
+        - 17.11
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button2
+        - charcoal
+        - 24.59
+        - 9.14
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint2_0
+        - silver
+        - 21.26
+        - 7.03
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet2_0
+        - charcoal
+        - 22.41
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint2_1
+        - silver
+        - 27.97
+        - 7.02
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet2_1
+        - charcoal
+        - 26.77
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint2_2
+        - silver
+        - 21.31
+        - 11.3
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet2_2
+        - charcoal
+        - 22.41
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint2_3
+        - silver
+        - 28.0
+        - 11.3
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet2_3
+        - charcoal
+        - 26.77
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button3
+        - charcoal
+        - 34.25
+        - 9.14
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint3_0
+        - silver
+        - 30.89
+        - 6.92
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet3_0
+        - charcoal
+        - 32.07
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint3_1
+        - silver
+        - 37.61
+        - 6.78
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet3_1
+        - charcoal
+        - 36.43
+        - 6.96
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint3_2
+        - silver
+        - 30.9
+        - 11.33
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet3_2
+        - charcoal
+        - 32.07
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint3_3
+        - silver
+        - 37.6
+        - 11.33
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet3_3
+        - charcoal
+        - 36.43
+        - 11.32
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button4
+        - charcoal
+        - 5.27
+        - 17.91
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint4_0
+        - silver
+        - 1.87
+        - 15.73
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet4_0
+        - charcoal
+        - 3.09
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint4_1
+        - silver
+        - 8.65
+        - 15.73
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet4_1
+        - charcoal
+        - 7.45
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint4_2
+        - silver
+        - 1.97
+        - 20.08
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet4_2
+        - charcoal
+        - 3.09
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint4_3
+        - silver
+        - 8.61
+        - 20.08
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet4_3
+        - charcoal
+        - 7.45
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button5
+        - charcoal
+        - 14.93
+        - 17.91
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint5_0
+        - silver
+        - 11.67
+        - 15.78
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet5_0
+        - charcoal
+        - 12.75
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint5_1
+        - silver
+        - 18.33
+        - 15.77
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet5_1
+        - charcoal
+        - 17.11
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint5_2
+        - silver
+        - 11.62
+        - 19.99
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet5_2
+        - charcoal
+        - 12.75
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint5_3
+        - silver
+        - 18.38
+        - 20.12
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet5_3
+        - charcoal
+        - 17.11
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button6
+        - charcoal
+        - 24.59
+        - 17.91
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint6_0
+        - silver
+        - 21.23
+        - 15.68
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet6_0
+        - charcoal
+        - 22.41
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint6_1
+        - silver
+        - 28.02
+        - 15.68
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet6_1
+        - charcoal
+        - 26.77
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint6_2
+        - silver
+        - 21.27
+        - 20.03
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet6_2
+        - charcoal
+        - 22.41
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint6_3
+        - silver
+        - 27.91
+        - 20.16
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet6_3
+        - charcoal
+        - 26.77
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button7
+        - charcoal
+        - 34.25
+        - 17.91
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint7_0
+        - silver
+        - 30.79
+        - 15.71
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet7_0
+        - charcoal
+        - 32.07
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint7_1
+        - silver
+        - 37.59
+        - 15.71
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet7_1
+        - charcoal
+        - 36.43
+        - 15.73
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint7_2
+        - silver
+        - 30.8
+        - 20.06
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet7_2
+        - charcoal
+        - 32.07
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint7_3
+        - silver
+        - 37.58
+        - 20.07
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet7_3
+        - charcoal
+        - 36.43
+        - 20.09
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button8
+        - charcoal
+        - 5.27
+        - 26.68
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint8_0
+        - silver
+        - 1.94
+        - 24.4
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet8_0
+        - charcoal
+        - 3.09
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint8_1
+        - silver
+        - 8.69
+        - 24.4
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet8_1
+        - charcoal
+        - 7.45
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint8_2
+        - silver
+        - 1.92
+        - 28.82
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet8_2
+        - charcoal
+        - 3.09
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint8_3
+        - silver
+        - 8.64
+        - 28.83
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet8_3
+        - charcoal
+        - 7.45
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button9
+        - charcoal
+        - 14.93
+        - 26.68
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint9_0
+        - silver
+        - 11.56
+        - 24.44
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet9_0
+        - charcoal
+        - 12.75
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint9_1
+        - silver
+        - 18.31
+        - 24.44
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet9_1
+        - charcoal
+        - 17.11
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint9_2
+        - silver
+        - 11.75
+        - 28.75
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet9_2
+        - charcoal
+        - 12.75
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint9_3
+        - silver
+        - 18.35
+        - 28.88
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet9_3
+        - charcoal
+        - 17.11
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button10
+        - charcoal
+        - 24.59
+        - 26.68
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint10_0
+        - silver
+        - 21.31
+        - 24.36
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet10_0
+        - charcoal
+        - 22.41
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint10_1
+        - silver
+        - 28.07
+        - 24.36
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet10_1
+        - charcoal
+        - 26.77
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint10_2
+        - silver
+        - 21.35
+        - 28.79
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet10_2
+        - charcoal
+        - 22.41
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint10_3
+        - silver
+        - 28.08
+        - 28.8
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet10_3
+        - charcoal
+        - 26.77
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button11
+        - charcoal
+        - 34.25
+        - 26.68
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint11_0
+        - silver
+        - 30.94
+        - 24.4
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet11_0
+        - charcoal
+        - 32.07
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint11_1
+        - silver
+        - 37.57
+        - 24.4
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet11_1
+        - charcoal
+        - 36.43
+        - 24.5
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint11_2
+        - silver
+        - 30.95
+        - 28.84
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet11_2
+        - charcoal
+        - 32.07
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint11_3
+        - silver
+        - 37.68
+        - 28.84
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet11_3
+        - charcoal
+        - 36.43
+        - 28.86
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button12
+        - charcoal
+        - 5.27
+        - 35.45
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint12_0
+        - silver
+        - 2.01
+        - 33.22
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet12_0
+        - charcoal
+        - 3.09
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint12_1
+        - silver
+        - 8.59
+        - 33.22
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet12_1
+        - charcoal
+        - 7.45
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint12_2
+        - silver
+        - 1.98
+        - 37.72
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet12_2
+        - charcoal
+        - 3.09
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint12_3
+        - silver
+        - 8.66
+        - 37.72
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet12_3
+        - charcoal
+        - 7.45
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button13
+        - charcoal
+        - 14.93
+        - 35.45
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint13_0
+        - silver
+        - 11.69
+        - 33.27
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet13_0
+        - charcoal
+        - 12.75
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint13_1
+        - silver
+        - 18.4
+        - 33.15
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet13_1
+        - charcoal
+        - 17.11
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint13_2
+        - silver
+        - 11.75
+        - 37.65
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet13_2
+        - charcoal
+        - 12.75
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint13_3
+        - silver
+        - 18.44
+        - 37.66
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet13_3
+        - charcoal
+        - 17.11
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button14
+        - charcoal
+        - 24.59
+        - 35.45
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint14_0
+        - silver
+        - 21.38
+        - 33.2
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet14_0
+        - charcoal
+        - 22.41
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint14_1
+        - silver
+        - 27.96
+        - 33.32
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet14_1
+        - charcoal
+        - 26.77
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint14_2
+        - silver
+        - 21.41
+        - 37.7
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet14_2
+        - charcoal
+        - 22.41
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint14_3
+        - silver
+        - 27.98
+        - 37.7
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet14_3
+        - charcoal
+        - 26.77
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Button15
+        - charcoal
+        - 34.25
+        - 35.45
+        - 3.42
+        - 1.8
+        - 1.3
+    -   - Joint15_0
+        - silver
+        - 30.95
+        - 33.24
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet15_0
+        - charcoal
+        - 32.07
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint15_1
+        - silver
+        - 37.67
+        - 33.25
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet15_1
+        - charcoal
+        - 36.43
+        - 33.27
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint15_2
+        - silver
+        - 30.96
+        - 37.62
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet15_2
+        - charcoal
+        - 32.07
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+    -   - Joint15_3
+        - silver
+        - 37.64
+        - 37.76
+        - -2.25
+        - 0.73
+        - 0.65
+    -   - Rivet15_3
+        - charcoal
+        - 36.43
+        - 37.63
+        - 3.42
+        - 0.47
+        - 0.18
+study_review:
+    checked: '2026-12-29'
+    evidence: "Manufacturer of Module Store, single module. G1 zoom shows fitted straight\
+        \ posts. G2 front and G3 rear agree with D2 and D1 at 750 square, archive\
+        \ 20261229T013747136135Z. Header numbers 1\u20138, S1\u2013S16 in reading\
+        \ order. No signal silk. Expanded specs and description give no measured outline.\
+        \ Unverified archive link only, no seller PDF."
+    option: Single pictured module
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Measure header, switch pitch, PCB edges, bores and travel. Meter all
+        sixteen single presses on the isolated board, verify releases and test for
+        shared nets before assigning scan directions.
+    option: Single pictured module
+    primary: https://www.aliexpress.com/item/1005011765155077.html
+    question: "Is the 43 \xD7 39 keypad the same layout and can it supply a pinout?"
+    sources:
+    -   finding: "43 \xD7 39 mm and columns in reverse before rows. Rear routing differs."
+        match: "S1\u2013S16, green, four by four tactile switches. Connections-1 photo\
+            \ puts the header left of upright legends. Bottom photo lacks fixing holes."
+        status: conflict
+        url: https://protosupplies.com/product/tactile-keypad-4x4-matrix/
+        use: Exclude dimensions, pin order and switching diagram. Matrix principle
+            only.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: keypad
+taxonomy_4_capital: Keypad
+taxonomy_4_first_letter: k
+taxonomy_4_first_letter_upper: K
+taxonomy_4_length_1: k
+taxonomy_4_length_2: ke
+taxonomy_4_length_3: key
+taxonomy_4_length_4: keyp
+taxonomy_4_length_5: keypa
+taxonomy_4_upper: KEYPAD
+taxonomy_4_upper_length_1: K
+taxonomy_4_upper_length_2: KE
+taxonomy_4_upper_length_3: KEY
+taxonomy_4_upper_length_4: KEYP
+taxonomy_4_upper_length_5: KEYPA
+taxonomy_5: matrix
+taxonomy_5_capital: Matrix
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: ma
+taxonomy_5_length_3: mat
+taxonomy_5_length_4: matr
+taxonomy_5_length_5: matri
+taxonomy_5_upper: MATRIX
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MA
+taxonomy_5_upper_length_3: MAT
+taxonomy_5_upper_length_4: MATR
+taxonomy_5_upper_length_5: MATRI
+taxonomy_6: 4x4
+taxonomy_6_capital: 4X4
+taxonomy_6_first_letter: '4'
+taxonomy_6_first_letter_upper: '4'
+taxonomy_6_length_1: '4'
+taxonomy_6_length_2: 4x
+taxonomy_6_length_3: 4x4
+taxonomy_6_length_4: 4x4
+taxonomy_6_length_5: 4x4
+taxonomy_6_upper: 4X4
+taxonomy_6_upper_length_1: '4'
+taxonomy_6_upper_length_2: 4X
+taxonomy_6_upper_length_3: 4X4
+taxonomy_6_upper_length_4: 4X4
+taxonomy_6_upper_length_5: 4X4
+taxonomy_7: tactile
+taxonomy_7_capital: Tactile
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: ta
+taxonomy_7_length_3: tac
+taxonomy_7_length_4: tact
+taxonomy_7_length_5: tacti
+taxonomy_7_upper: TACTILE
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TA
+taxonomy_7_upper_length_3: TAC
+taxonomy_7_upper_length_4: TACT
+taxonomy_7_upper_length_5: TACTI
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: 4 by 4 tactile matrix keypad
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005011765155077.html

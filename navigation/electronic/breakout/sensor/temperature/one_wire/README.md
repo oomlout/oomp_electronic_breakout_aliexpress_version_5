@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-001 DS18B20 temperature sensor](../../../../../../config/part_details/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress/working.yaml)<br>15 × 18.8 mm · [Record](ds18b20/ky_001/black_pcb/aliexpress) | Listing only |
+|  | [KY-001 DS18B20 temperature sensor](../../../../../../config/part_details/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress/working.yaml)<br>15 × 18.8 mm · [Record](ds18b20/ky_001/black_pcb/aliexpress/) | Listing only |

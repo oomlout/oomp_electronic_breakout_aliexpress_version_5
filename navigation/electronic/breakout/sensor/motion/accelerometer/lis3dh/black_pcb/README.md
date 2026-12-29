@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [WAVGAT LIS3DH three-axis accelerometer](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress/working.yaml)<br>28 × 8.8 mm · [Record](aliexpress) | Listing only |
+|  | [WAVGAT LIS3DH three-axis accelerometer](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress/working.yaml)<br>28 × 8.8 mm · [Record](aliexpress/) | Listing only |

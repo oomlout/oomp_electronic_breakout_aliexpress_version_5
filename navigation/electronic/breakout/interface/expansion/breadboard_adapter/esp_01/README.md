@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ESP-01 breadboard adapter](../../../../../../../config/part_details/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress/working.yaml)<br>15.4 × 18.9 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [ESP-01 breadboard adapter](../../../../../../../config/part_details/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress/working.yaml)<br>15.4 × 18.9 mm · [Record](black_pcb/aliexpress/) | Listing only |

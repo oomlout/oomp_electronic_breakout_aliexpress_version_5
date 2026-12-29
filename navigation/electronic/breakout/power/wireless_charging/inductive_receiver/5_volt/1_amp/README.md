@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [5 V 1 A inductive receiver board](../../../../../../../../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml)<br>23.5 × 10 mm · [Record](green_pcb/aliexpress) | Listing only |
+|  | [5 V 1 A inductive receiver board](../../../../../../../../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml)<br>23.5 × 10 mm · [Record](green_pcb/aliexpress/) | Listing only |

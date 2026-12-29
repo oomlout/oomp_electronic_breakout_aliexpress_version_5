@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Mega 2560 R3 with CH340G and USB-B](../../../../../../../config/part_details/electronic_breakout_microcontroller_mega_2560_r3_atmega2560_ch340g_usb_b_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_b/blue_pcb/aliexpress) | Listing only |
+|  | [Mega 2560 R3 with CH340G and USB-B](../../../../../../../config/part_details/electronic_breakout_microcontroller_mega_2560_r3_atmega2560_ch340g_usb_b_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_b/blue_pcb/aliexpress/) | Listing only |

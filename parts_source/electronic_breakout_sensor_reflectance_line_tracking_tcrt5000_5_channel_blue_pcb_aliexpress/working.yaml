@@ -1,6 +1,33 @@
 breakout_pcb_height: 20.5
 breakout_pcb_width: 96.5
+components:
+- item: Output header
+  marking: Five output labels plus 5V and GND; supply order to verify
+  quantity: 7
+  status: unmatched
+- item: IR reflective sensor pairs
+  marking: TCRT5000 per listing
+  quantity: 5
+  status: unmatched
+- item: Schmitt trigger IC
+  marking: 74HC14D
+  quantity: 1
+  status: unmatched
+- item: Mounting slots
+  marking: Oblong
+  quantity: 2
+  status: unmatched
+- item: Status indicators
+  marking: Five channels and power
+  quantity: 6
+  status: unmatched
 description: Linear array of five infrared reflectance sensors with per-channel indicators.
+electronics:
+  function: Five-channel IR reflectance line-tracking sensor array.
+  matching_notes: Seller schematic shows five 74HC14 stages and digital output channels;
+    text also claims analogue outputs.
+  unknowns: Supply order conflicts between seller pin diagram and schematic; output
+    type, polarity and supply limits need confirmation.
 geometry_evidence:
   slot_count: 2
   slot_inner_gap_mm: 45.5
@@ -37,6 +64,15 @@ open_questions:
 part_number_aliexpress: '1005012056969863'
 sources:
   listing: https://www.aliexpress.com/item/1005012056969863.html
+study_review:
+  checked: '2026-12-29'
+  evidence: WAVGAT single five-channel array; gallery shows five IR sensor pairs,
+    two mounting slots, central seven-pin right-angle header, 74HC14D and indicators.
+  option: Five-channel TCRT5000 array
+supplementary_research:
+  query: 96.5 20.5 TCRT5000 74HC14 five tracking pinout
+  result: Focused search did not return a matched pinout; selected listing includes
+    conflicting supply-pin labels and unclear exact slot endpoints.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

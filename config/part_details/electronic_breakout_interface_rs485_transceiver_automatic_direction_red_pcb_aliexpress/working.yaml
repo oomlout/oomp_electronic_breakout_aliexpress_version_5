@@ -12,31 +12,64 @@ part_number_aliexpress: '1005003954816954'
 sources:
   listing: https://www.aliexpress.com/item/1005003954816954.html
 title: Automatic-direction TTL to RS485 converter
-description: Red UART converter with a four-pin logic header, three bus terminals
-  and an optional termination link.
+description: Red UART converter with a four-pin logic header, three bus terminals and an optional termination
+  link.
 variant: Red board
-identity_evidence: Red board in gallery 10 explicitly annotates a new automatic control
-  chip and VCC TXD RXD GND with no separate enable lines. Gallery 7 RS485 instead
-  exposes DI DE RE RO like the registered blue MAX485.
+identity_evidence: Red board in gallery 10 explicitly annotates a new automatic control chip and VCC TXD
+  RXD GND with no separate enable lines. Gallery 7 RS485 instead exposes DI DE RE RO like the registered
+  blue MAX485.
 listing_review:
   checked: '2026-12-29'
   item: '1005003954816954'
   store: TianShiKai Store
   selected_variant: Red board
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Four fixing holes labelled M3, blue three-way screw terminal, adjacent three-pad
-    row labelled 2.54 mm and optional 120 ohm termination link marked 120. POWER,
-    TXD and RXD indicator positions.
+  - Four fixing holes labelled M3, blue three-way screw terminal, adjacent three-pad row labelled 2.54
+    mm and optional 120 ohm termination link marked 120. POWER, TXD and RXD indicator positions.
   conflicts:
-  - Seller advertises automatic control. Controller top marking, switching timing
-    and electrical levels unverified. Exclude dimensions and ratings of the blue alternatives.
+  - Seller advertises automatic control. Controller top marking, switching timing and electrical levels
+    unverified. Exclude dimensions and ratings of the blue alternatives.
 observed_interface:
   reference: Selected gallery 10 zoom, component face with blue terminal at right.
   left_top_down: VCC TXD RXD GND
   right_top_down: GND D-/B D+/A
 open_questions:
-- Identify automatic IC and bus polarity, verify actual direction switching, termination
-  state, host voltage, outline, bores, terminal and pin pitch and alternate pads.
+- Identify automatic IC and bus polarity, verify actual direction switching, termination state, host voltage,
+  outline, bores, terminal and pin pitch and alternate pads.
+study_review:
+  checked: '2026-12-29'
+  option: Red board
+  evidence: Live TianShiKai listing selected Red board; selected image shows automatic-direction carrier
+    with four host pins, three bus terminal contacts, three alternate bus pads and four M3-marked holes.
+electronics:
+  function: TTL UART to RS485 converter with automatic direction control per seller.
+  matching_notes: Red variant has VCC TXD RXD GND and bus labels GND D-/B D+/A.
+  unknowns: Controller identity, logic levels, switching timing, polarity conventions and termination
+    state require checking.
+components:
+- item: Host contacts
+  quantity: 4
+  marking: VCC TXD RXD GND
+  status: unmatched
+- item: Bus terminal contacts
+  quantity: 3
+  marking: GND D-/B D+/A
+  status: unmatched
+- item: Alternate bus pads
+  quantity: 3
+  marking: 2.54 mm per seller
+  status: unmatched
+- item: Automatic control IC
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+- item: Termination link
+  quantity: 1
+  marking: '120'
+  status: unmatched
+supplementary_research:
+  url: https://grabcad.com/library/uart-ttl-to-rs485-v2-module-max485-auto-direction-1
+  result: Photo-derived 44 × 15 mm model is a different blue carrier without the selected red board's
+    terminal block and mounting-hole pattern; do not transfer dimensions.

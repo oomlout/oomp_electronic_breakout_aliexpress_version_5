@@ -10,38 +10,72 @@ taxonomy_14: aliexpress
 intake_queue_id: N015
 webpage_aliexpress: https://www.aliexpress.com/item/1005013298820470.html
 part_number_aliexpress: '1005013298820470'
-sources:
-  listing: https://www.aliexpress.com/item/1005013298820470.html
+sources: {listing: 'https://www.aliexpress.com/item/1005013298820470.html'}
 title: Eight-channel USB logic analyser
-description: Enclosed USB logic analyser with shrouded two by five input header and
-  detachable jumper harness.
+description: Enclosed USB logic analyser with shrouded two by five input header and detachable jumper harness.
 variant: 1pc
-identity_evidence: Selected 1pc in galleries 3 and 7. Black case and keyed header
-  with USB cable and multicolour leads. Galleries 1, 2, 4-6 show the 24MHz 8CH label.
+identity_evidence: Selected 1pc in galleries 3 and 7. Black case and keyed header with USB cable and multicolour
+  leads. Galleries 1, 2, 4-6 show the 24MHz 8CH label.
 listing_review:
   checked: '2026-12-29'
   item: '1005013298820470'
   store: Active Choice Store
   selected_variant: 1pc
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
-  observations:
-  - Gallery 2 shows a Mini-USB style connection. Gallery 4 shows the keyed end. No
-    internal PCB colour, controller mark or mounting details visible.
-  - Description claims eight channels, maximum 24 MS/s, 0 to 5 V inputs, low below
-    0.8 V and high above 1.4 V. Unverified. Software examples do not establish silicon
-    or firmware.
-  conflicts:
-  - Gallery 1 prints CH0 through CH7 and two GND contacts. Gallery 5 and description
-    panel 4 instead show CH1 through CH8, CLK and GND. Do not assign the disputed
-    contact.
-geometry_evidence: Gallery 5 arrows give a 50 x 28 x 14 mm outer housing with a protruding
-  shroud. These are not PCB dimensions.
-seller_manual:
-  url: https://ae-pic-a1.aliexpress-media.com/kf/S452cd978637a4011a12a3250775a61a1f.pdf
-  status: Listing link only, unverified.
-open_questions:
-- Obtain both sides of the PCB and a matching end view or continuity map. Confirm
-  ground versus clock, channel numbering, supply and input limits, USB style, internal
-  dimensions and clearance.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description. Partial
+    browser export. Recheck missing images and linked documents before using for CAD.
+  observations: ['Gallery 2 shows a Mini-USB style connection. Gallery 4 shows the keyed end. No internal PCB
+      colour, controller mark or mounting details visible.', 'Description claims eight channels, maximum 24
+      MS/s, 0 to 5 V inputs, low below 0.8 V and high above 1.4 V. Unverified. Software examples do not establish
+      silicon or firmware.']
+  conflicts: ['Gallery 1 prints CH0 through CH7 and two GND contacts. Gallery 5 and description panel 4 instead
+      show CH1 through CH8, CLK and GND. Do not assign the disputed contact.']
+geometry_evidence: Gallery 5 arrows give a 50 x 28 x 14 mm outer housing with a protruding shroud. These are
+  not PCB dimensions.
+seller_manual: {url: 'https://ae-pic-a1.aliexpress-media.com/kf/S452cd978637a4011a12a3250775a61a1f.pdf', status: HK12-0001
+    daily necessities template. No analyser data.}
+open_questions: ['Obtain both sides of the PCB and a matching end view or continuity map. Confirm ground versus
+    clock, channel numbering, supply and input limits, USB style, internal dimensions and clearance.']
+study_review: {checked: '2026-12-29', option: 1pc, evidence: 'Active Choice Store 1005013298820470. Re-selected
+    1pc G7 same as G3. Zoom, all seven gallery panels and expanded specifications and description checked. Capture
+    20261229T150647619957Z. D7 (105 × 77) and D12 (355 × 65) rejected by capture size filter, inspected originals
+    separately. Both software crops. D1–3 and D5–12 software-only. D14 cable. D4 repeats G5. D13 redemonstrates
+    CLK. No internal views.'}
+supplementary_reviews:
+- checked: '2026-12-29'
+  primary: https://www.aliexpress.com/item/1005013298820470.html
+  option: 1pc
+  question: Can a published teardown establish the input row, controller or PCB outline of this exact unit?
+  sources:
+  - {url: 'https://qiita.com/o2tomo/items/2c12aff222fcfc0efa09', status: conflict, match: Comparable black 24
+      MHz eight-channel unit from another seller., finding: Reported case differed from shop photo and contact
+      9 showed CLK in place of GND., use: Do not resolve mixed labels by majority or assume interchangeability.}
+  - {url: 'https://sigrok.org/wiki/AZDelivery_Logic_Analyzer', status: candidate, match: 'Eight-channel 24 MHz
+      instrument, similar claimed thresholds. No revision or interior linking the configured item.', finding: FX2LP
+      controller and EEPROM in that example., use: 'No chip, case, input or geometry transfer.'}
+  - {url: 'https://sigrok.org/wiki/VKTECH_saleae_clone', status: candidate, match: Same function and label family.
+      No matching PCB code., finding: Teardown identifies an alternative with transceiver., use: No transfer.
+      Hidden internals cannot be determined from the shell.}
+  next_check: Obtain marked, scaled front and rear PCB photos of the supplied 1pc version, a keyed connector
+    end view and verified continuity identifying the disputed CLK or ground and channel order.
+enclosure_observations: {source: G5 and duplicate D4 housing arrows. Exclude projecting connector. Not bare
+    dimensions., length_mm: 50, width_mm: 28, height_mm: 14, tolerance: unknown}
+observed_interface:
+  orientation: Printed diagram columns read with USB below, shroud above. No correspondence to physical pin
+    numbers asserted.
+  G1: [CH0 CH2 CH4 CH6 GND, CH1 CH3 CH5 CH7 GND]
+  G5_D4_D13: [CH1 CH3 CH5 CH7 CLK, CH2 CH4 CH6 CH8 GND]
+  G3_G7: Blank case back. A rectangular keyed two-row mouth and harness. No decisive legible legend for 1pc.
+  host: Mini USB appearance in G1, G2, D13. Actual part and solder tails not visible.
+  scope: Eight digital inputs advertised. CLK versus ground unresolved. Do not use the seller shorting procedure
+    or infer input limits.
+recovery_attempts:
+- checked: '2026-12-29'
+  option: 1pc
+  images: ['G1–7, D1–14']
+  observations: Active Choice Store 1005013298820470. Re-selected 1pc G7 same as G3. Zoom, all seven gallery
+    panels and expanded specifications and description checked. Capture 20261229T150647619957Z. D7 (105 × 77)
+    and D12 (355 × 65) rejected by capture size filter, inspected originals separately. Both software crops.
+    D1–3 and D5–12 software-only. D14 cable. D4 repeats G5. D13 redemonstrates CLK. No internal views.
+  limits: Housing conceals PCB. Conflicting CLK and GND labelling.
+  needed: Obtain marked, scaled front and rear PCB photos of the supplied 1pc version, a keyed connector end
+    view and verified continuity identifying the disputed CLK or ground and channel order.

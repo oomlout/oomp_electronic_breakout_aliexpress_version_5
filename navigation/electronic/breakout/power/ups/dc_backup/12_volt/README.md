@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [12 V DC battery backup module](../../../../../../../config/part_details/electronic_breakout_power_ups_dc_backup_12_volt_green_pcb_aliexpress/working.yaml)<br>50 × 20 mm · [Record](green_pcb/aliexpress) | Listing only |
+|  | [12 V DC battery backup module](../../../../../../../config/part_details/electronic_breakout_power_ups_dc_backup_12_volt_green_pcb_aliexpress/working.yaml)<br>50 × 20 mm · [Record](green_pcb/aliexpress/) | Listing only |

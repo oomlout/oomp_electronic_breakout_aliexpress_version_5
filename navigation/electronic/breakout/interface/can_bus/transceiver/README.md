@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Sn65hvd230](sn65hvd230/) (1)
+[Sn65hvd230](sn65hvd230/) (1) · [Tja1050](tja1050/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SN65HVD230 CAN transceiver](../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sn65hvd230/vp230/blue_pcb/aliexpress) | Listing only |
+|  | [SN65HVD230 CAN transceiver](../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sn65hvd230/vp230/blue_pcb/aliexpress/) | Listing only |
+|  | [TJA1050 standalone CAN transceiver](../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress/working.yaml)<br>29.1 × 11.1 mm · [Record](tja1050/green_pcb/aliexpress/) | Listing only |

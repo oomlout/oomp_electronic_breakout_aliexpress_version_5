@@ -1,9 +1,94 @@
+breakout_pcb_height: 70
+breakout_pcb_width: 20
+components:
+- item: Header contacts
+  marking: S + -
+  quantity: 3
+  status: unmatched
+- item: Electrodes
+  marking: Parallel exposed tracks
+  status: unmatched
+- item: Indicator
+  marking: Power LED
+  quantity: 1
+  status: unmatched
+coordinate_system: Component face up, header at top, electrodes down; +X right and
+  +Y down.
+corner_radius_mm: 0
 description: Red liquid-level sensor with exposed tracks, a power indicator and a
   bent three-pin connection.
+electronics:
+  function: Conductive water level sensing using exposed PCB tracks.
+  matching_notes: Gallery shows Power LED and three-lead device. Exact component markings
+    not established.
+  placement_assumption: Header at top, electrode tracks on front.
+  unknowns: Operating voltage, sensor circuit, electrode finish, corrosion behaviour
+    and mounting holes unverified.
+geometry_evidence:
+  estimate: Approximately 20 by 70 mm inferred from the selected listing angled photo
+    and a candidate 2.54 mm three-pin header. This rough scale and rectangular bounding
+    outline omit the neck and are illustrative. The 1.6 mm thickness and square corners
+    are assumptions. Verify dimensions, header pitch, mounting openings and electrode
+    area on a physical board.
 identity_evidence: 3 pcs read back. One sensor per definition. Gallery 2 and 4 show
   Water Sensor on both faces, a necked outline and two holes either side of the header.
   Distinct from separate probe and comparator boards.
 intake_queue_id: N045
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    label_edge: top
+    location_basis: Photo estimate from candidate 2.54 mm right-angle header. Verify
+      pitch and position.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 7.46
+    - 2
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - S
+    - PLUS
+    - MINUS
+  kind: mixed
+  mask: Red
+  model_note: Provisional rectangular bounding outline, no actual neck, copper, electrode
+    geometry or drills.
+  mounting_note: Two openings near header are visible; their size and positions are
+    unverified and omitted.
+  numbering: Header left to right.
+  orientation: Component face up, header at top.
+  pin_descriptions:
+    MINUS: Negative supply label. Verify polarity.
+    PLUS: Positive supply label. Voltage unverified.
+    S: Signal label. Output characteristics unverified.
+  pin_names:
+    MINUS: '-'
+    PLUS: +
+    S: S
+  pinout_note: Supply voltage and output circuit are unverified. Confirm polarity
+    before wiring.
+  placement: Right-angle header shown as contact markers.
+  row_order: S + -
+  survey:
+  - - Orientation
+    - Header at top
+  - - Electrodes
+    - Parallel exposed tracks
+  - - Scale
+    - Estimated from header
+  - - Scope
+    - Bounding outline only
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -17,6 +102,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: VancomNotion Store
+mounting_holes: []
 observed_interface:
   left_to_right: S + -
   reference: Gallery 2, components facing viewer with pins up.
@@ -26,6 +112,13 @@ open_questions:
 part_number_aliexpress: '1005009887964542'
 sources:
   listing: https://www.aliexpress.com/item/1005009887964542.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live VancomNotion listing has the 3 pcs option selected. The pictured
+    red modules have long exposed conductive traces and a right-angle three-pin connection.
+    The selected option specifies pack quantity, while the catalogue definition represents
+    one board.
+  option: 3 pcs
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -41,6 +134,7 @@ taxonomy_6: conductive_trace
 taxonomy_7: red_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: Water Sensor conductive level board
 variant: 3 pcs
 webpage_aliexpress: https://www.aliexpress.com/item/1005009887964542.html

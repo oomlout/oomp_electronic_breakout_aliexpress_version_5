@@ -45,3 +45,19 @@ observed_interface:
 open_questions:
 - Obtain matching open-shell views and board outline, cable polarity, target supply
   and controller evidence. Check the linked manual for this variant.
+study_review:
+  checked: '2026-12-29'
+  option: USBASP Black Shell
+  evidence: The live Your Cee listing shows the selected black-shell programmer and a separate ribbon cable. The case obscures the internal PCB and its mounting points. The housing's existing pin key is recorded in observed_interface; verify orientation at the physical connector.
+supplementary_reviews:
+- checked: '2026-12-29'
+  primary: https://www.aliexpress.com/item/4000631663299.html
+  option: USBASP Black Shell
+  question: Find the bare PCB outline and component layout for this specific shell.
+  sources:
+  - url: https://store.siqma.com/usbasp-isp-programmer-module.html
+    status: candidate
+    match: Similar USBasp function and ten-pin connector, but the pictured exposed blue PCB cannot be matched to the hidden board in the selected black case.
+    finding: Exposed blue carrier with USB plug, controller and shrouded connector.
+    use: Comparison lead only; do not transfer PCB dimensions or circuitry.
+  next_check: Obtain a scaled open-shell image matching the selected revision and establish board edges and connector positions.

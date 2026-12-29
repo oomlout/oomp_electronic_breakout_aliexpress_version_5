@@ -13,34 +13,70 @@ part_number_aliexpress: '1005006053111325'
 sources:
   listing: https://www.aliexpress.com/item/1005006053111325.html
 title: HLK-LD2450 V1.0 motion tracking radar
-description: 24 GHz FMCW module with serial position reporting for up to three moving
-  targets.
+description: 24 GHz FMCW module with serial position reporting for up to three moving targets.
 variant: Without line
-identity_evidence: Without line selected. Gallery 7 marked HLK-LD2450 with three printed
-  antenna groups. Gallery 3 reverse marked 230329 and V1.0. Distinct from LD2410C.
+identity_evidence: Without line selected. Gallery 7 marked HLK-LD2450 with three printed antenna groups.
+  Gallery 3 reverse marked 230329 and V1.0. Distinct from LD2410C.
 listing_review:
   checked: '2026-12-29'
   item: '1005006053111325'
   store: Touchlink Tools Store
   selected_variant: Without line
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Reverse has a four-contact socket at left and double-row pin block opposite. Pads
-    along lower right read GND PA9 RX TX DP DM. Cable option says 1.5 mm four-pin.
-  - Seller claims 5 V, 120 mA average, 10 Hz updates. Gallery 6 states UART 256000
-    baud, one stop bit, no parity.
+  - Reverse has a four-contact socket at left and double-row pin block opposite. Pads along lower right
+    read GND PA9 RX TX DP DM. Cable option says 1.5 mm four-pin.
+  - Seller claims 5 V, 120 mA average, 10 Hz updates. Gallery 6 states UART 256000 baud, one stop bit,
+    no parity.
   conflicts:
-  - 8 m in title and selection, 6 m in description. Drawing has rounded corners while
-    photos show opposite reliefs. Header pins not identified by nearby test pads alone.
+  - 8 m in title and selection, 6 m in description. Drawing has rounded corners while photos show opposite
+    reliefs. Header pins not identified by nearby test pads alone.
 breakout_pcb_width: 44
 breakout_pcb_height: 15
-geometry_evidence: Gallery 3 reverse and gallery 6 front arrows, long edge horizontal,
-  nominal mm. Tolerances unknown. No enclosed mounting holes evident.
+geometry_evidence: Gallery 3 reverse and gallery 6 front arrows, long edge horizontal, nominal mm. Tolerances
+  unknown. No enclosed mounting holes evident.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sfe4b24c12a394e32ab10bb9bd4855eb5s.pdf
   status: Unverified listing link.
 open_questions:
-- Verify exact revision, connector pinouts and levels, header dimensions and positions,
-  antenna clearance and radii of reliefs.
+- Verify exact revision, connector pinouts and levels, header dimensions and positions, antenna clearance
+  and radii of reliefs.
+study_review:
+  checked: '2026-12-29'
+  option: Without line
+  evidence: Touchlink Tools Store selected Without line. Live listing shows HLK-LD2450 blue board with
+    three antenna groups; gallery shows 44 x 15 mm and reverse socket and double-row header.
+electronics:
+  function: 24 GHz motion tracking radar reporting target positions over UART.
+  matching_notes: Hi-Link V1.00 instruction manual describes 5 V supply, 3.3 V I/O and 256000 baud UART;
+    module PCB reverse marked V1.0 in listing.
+  unknowns: Physical mapping of all pins on both connectors and the nearby test pads, antenna keepout
+    and exact connector positions need confirmation.
+components:
+- item: Four-position socket
+  quantity: 1
+  marking: Seller cable option 1.5 mm pitch
+  status: unmatched
+- item: Double-row pin block
+  quantity: 1
+  marking: Contact count and physical order unverified
+  status: unmatched
+- item: Test pads
+  quantity: 6
+  marking: GND PA9 RX TX DP DM
+  status: unmatched
+- item: Radar controller
+  quantity: 1
+  marking: HLK-LD2450 module
+  status: unmatched
+- item: PCB antennas
+  quantity: 3
+  marking: Printed antenna groups
+  status: unmatched
+supplementary_research:
+  url: https://www.manualslib.com/manual/3439736/Hi-Link-Hlk-Ld2450.html?page=9
+  checked: '2026-12-29'
+  result: Hi-Link V1.00 manual describes socket and pin interfaces carrying 5V, GND, Tx and Rx and shows
+    1.5 mm socket pitch. Manual states 6 m maximum tracking distance versus listing title 8 m. Physical
+    association with all selected board header contacts and test pads still requires matching.

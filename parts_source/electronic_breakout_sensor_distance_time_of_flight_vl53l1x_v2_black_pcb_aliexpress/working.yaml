@@ -1,13 +1,77 @@
+breakout_outline:
+  outer:
+  - - 4.5
+    - 0
+  - - 20.5
+    - 0
+  - - 20.5
+    - 2.85
+  - - 22.5
+    - 2.85
+  - to:
+    - 22.5
+    - 7.85
+    via:
+    - 25
+    - 5.35
+  - - 20.5
+    - 7.85
+  - - 20.5
+    - 10.7
+  - - 4.5
+    - 10.7
+  - - 4.5
+    - 7.85
+  - - 2.5
+    - 7.85
+  - to:
+    - 2.5
+    - 2.85
+    via:
+    - 0
+    - 5.35
+  - - 4.5
+    - 2.85
 breakout_pcb_height: 10.7
 breakout_pcb_width: 25
+components:
+- item: Header contacts
+  marking: VIN GND SCL SDA GPIO1 XSHUT
+  quantity: 6
+  status: unmatched
+- item: Optical ranging sensor
+  marking: VL53L1X per listing; shared carrier silk
+  quantity: 1
+  status: unmatched
+- item: Loose header strip
+  marking: Six pins
+  quantity: 1
+  status: unmatched
+- item: Support ICs and passives
+  marking: Reverse components, values unverified
+  status: unmatched
+- item: Mounting holes
+  marking: Seller nominal 3 mm
+  quantity: 2
+  status: unmatched
 coordinate_system: PCB bounding box centre in mm, +X right, +Y up, optical side with
   pads below.
+corner_radius_mm: 0.0
 description: I²C distance sensor sold with programmable region of interest and interrupt
   and shutdown pins.
+electronics:
+  function: Time-of-flight distance sensor with I2C, interrupt and shutdown.
+  matching_notes: Seller selected VL53L1 and title VL53L1X; shared L0/1 silkscreen
+    does not establish device identity.
+  unknowns: Verify device ID, regulator, power limits, optical keepout and actual
+    ear geometry.
 geometry_evidence:
   assumption: Hole centres at ±10 on midline by visible symmetry. Explicit 20 mm spacing
     and 3 mm bore. Check centring before use.
   body_width_mm: 16
+  estimate: Front gallery 6 proportions indicate a 16 mm central body, rounded ears,
+    header first centre x about 6.2 mm, y 8.7 mm; 2.54 mm pitch assumed. Ear outline
+    is illustrative from photo, thickness 1.6 mm assumed; measure sample before fit.
   hole_spacing_mm: 20
   source: Description 1 dimension drawing, nominal mm, tolerance unknown.
 hole_diameter_mm: 3
@@ -15,6 +79,69 @@ identity_evidence: VL53L1 selected without lid. Title and description 1 specify 
   and programmable ROI. Gallery 6 and 8 show black two-ear VL53L0/1XV2 carrier. Historical
   VL53L0X is purple with different nominal short dimension.
 intake_queue_id: N107
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header contacts
+    label_edge: bottom
+    location_basis: Gallery 6 centre estimates and assumed 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 6.2
+    - 8.7
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VIN
+    - GND
+    - SCL
+    - SDA
+    - GPIO1
+    - XSHUT
+  kind: mixed
+  mask: Black
+  model_note: Illustrative outline and thickness; confirm before fit.
+  mounting_note: Two 3 mm bores, 20 mm apart per seller; ear shape estimated.
+  numbering: Header left to right.
+  orientation: Optical component face, contacts bottom.
+  pin_descriptions:
+    GND: Ground return.
+    GPIO1: Sensor interrupt or GPIO output; configuration dependent.
+    SCL: I2C clock.
+    SDA: I2C data.
+    VIN: Supply input; module operating range unverified.
+    XSHUT: Sensor shutdown input; polarity and levels to verify.
+  pin_names:
+    GND: GND
+    GPIO1: GPIO1
+    SCL: SCL
+    SDA: SDA
+    VIN: VIN
+    XSHUT: XSHUT
+  pinout_note: VL53L1 selected but confirm sensor identity and voltage limits.
+  placement: Contact locations only; loose strip omitted.
+  row_order: VIN GND SCL SDA GPIO1 XSHUT.
+  survey:
+  - - Sensor
+    - VL53L1X per selected option
+  - - Interface
+    - I2C and control pins
+  - - Mounting
+    - Two ears, 20 mm centres
+  - - Geometry
+    - Seller dimensions and photo outline
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -46,6 +173,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S088b667c9a6d4962831ab91f0bf96a714.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005007564138333.html
+study_review:
+  checked: '2026-12-29'
+  evidence: ZC Technology selected VL53L1 option without lid. Front gallery shows
+    black VL53L0/1XV2 carrier with two rounded ears, six-contact row, two optical
+    windows and matching reverse component photo.
+  option: VL53L1
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -61,6 +194,7 @@ taxonomy_6: vl53l1x
 taxonomy_7: v2
 taxonomy_8: black_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: VL53L1X V2 time-of-flight ranger
 variant: VL53L1
 webpage_aliexpress: https://www.aliexpress.com/item/1005007564138333.html

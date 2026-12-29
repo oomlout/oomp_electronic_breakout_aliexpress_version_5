@@ -1,5 +1,9 @@
 # Full breakout ingestion for Terra
 
+When asked to prepare N-series YAML and leave questions for Astra, follow
+[Terra drafts](TERRA_250.md) for the queue, minor differences and stopping point.
+Use the study techniques below and leave rendering and sign-off for the later pass.
+
 Use this pass for **registered** boards. Start in the AliExpress checkout.
 Read [AGENTS.md](../AGENTS.md) and [AGENT_INGEST.md](../AGENT_INGEST.md).
 The shortlist, registration queue and report drafts are historical context.
@@ -81,16 +85,24 @@ Where scale is missing, test the [provisional route](GEOMETRY.md#provisional-con
 before blocking. State the assumption explicitly and check the actual
 candidate footprint against the observed row. Use a second connector for
 corroboration when available. Preserve the uncertainty on all outputs.
+If the header row is hidden but several DIP-4 parts have visible lands,
+check the [repeated package method](GEOMETRY.md#repeated-dip-4-packages-on-an-undimensioned-board).
 For a straight-on face with an angled reverse, try the
 [four-edge transfer](GEOMETRY.md#angled-opposite-face-with-four-exposed-edges)
 when the same solder joints are visible across both axes.
 If the entire pitch row is visible only on the oblique underside, check
 whether a perpendicular front and four shared round bores support the
 [aspect and pitch comparison](GEOMETRY.md#straight-front-aspect-and-angled-rear-pitch).
+For a board with two bores, also check for at least eight distinct visible
+through-hole joints distributed across both faces as in N025.
 For two angled rectangular faces with a complete header row, two
 round rings and a separate asymmetric via, check the
 [two rim method](GEOMETRY.md#two-oblique-faces-with-circular-rims).
 Require both faces to pass independently before comparing them.
+For a fitted rear adapter with its own dimensions and a common row,
+use the [rear adapter procedure](GEOMETRY.md#rear-adapters-on-a-shared-row).
+Check the connector and shunt on the actual assembly before comparing
+a loose adapter. Keep their projected markers at the appropriate height.
 
 Decide what the selected item's photos and dimension lines establish before
 requesting measurements. Work to the scope of an interface study.
@@ -302,6 +314,11 @@ Use their structure only. Obtain all new values from the current board.
   cylinders use [name, colour, x, y, base Z, radius, height]. Z = 0 is
   the top surface. Use negative Z for rear components. Keep all board
   values in YAML. Leave sample verification and unperformed checks open.
+  Use `rotated_boxes` for an oblique rectangular package. Append the
+  clockwise angle in degrees to the normal box fields. The centre stays
+  fixed and width and depth refer to the package before rotation. Inspect
+  the result against the front view. The STEP check verifies the enclosing
+  bounds and solid volume, which alone cannot distinguish opposite angles.
   For a seven-segment display, `segment_windows` takes a list of mappings
   with name, colour, centres (X positions), y, z, digit width, height,
   stroke and relief, all dimensions in mm. Use `width` for the digit width.
@@ -443,6 +460,90 @@ This expands the drawing horizontally within the page while keeping
 the scale equal on both axes. It leaves the clearance checks in place.
 Inspect the gap to the first table, the numbered circles and both
 ends of each group in the finished PDF.
+
+For long surveyed rows set `key_columns: 1` and `key_wrap: 10` under
+`interface` with `guide_layout: indexed_rows`. This wraps the printed key
+after ten positions, repeating the same connector reference on the next
+line. The width can be 2 to 12. Short groups can share one line. Check
+the contacts on both sides of each break, the adjacent table and the
+original pad order. Keep the physical rows intact. The key must fit in
+nine lines and the ordinary outline and table clearance checks still apply.
+
+When one fine-pitch connector cannot fit numbered circles on a tall
+outline, keep its groups last in physical order. With a single wrapped
+key of up to six lines, set `detail_refs` to those final references in
+order and `detail_title` to a short description. See the
+[ESP32 Type-C example](../config/part_details/electronic_breakout_microcontroller_esp32_devkitc_v4_32d_usb_c_38_pin_black_pcb_aliexpress/working.yaml).
+The guide shows position dots on the main outline and the corresponding
+numbers in an enlarged view without rotation. Inspect both views, the
+boxed locator, the key and table. The study check compares each location
+at both scales. A numbered solder tail does not identify its mating pin.
+Keep shell retention features and routing uncertainty separate.
+
+For boards with many short groups and a few long banks, try
+`compact_key: true` with one wrapped key column and a projected outline.
+The [Uno Rev3e study](../config/part_details/electronic_breakout_microcontroller_arduino_uno_rev3_atmega328p_usb_b_teal_pcb_aliexpress/working.yaml)
+places 17 groups on eight lines. Check the closest pairs on the A4 guide,
+including the two solder links. At most eight lines fit. Use a separate
+detail layout if the numbers cannot be distinguished. For more than
+twelve marker groups the schematic allows extra height for the longest
+symbol in each row. Inspect the reference and value spacing between rows.
+
+For two consecutive horizontal details following the main rows, use
+`adjacent_details: true`. The [Pro Micro example](../config/part_details/electronic_breakout_microcontroller_arduino_pro_micro_atmega32u4_5_volt_usb_c_blue_pcb_aliexpress/working.yaml)
+keeps the two jumper pads in detail A and the USB-C tails in detail B.
+Keep both groups contiguous and in physical order. Check the locator
+letters against the outline, especially for a link near the top edge.
+
+For wide boards with two perpendicular fine-pitch rows, see the
+[ESP32 display](../config/part_details/electronic_breakout_microcontroller_esp32_2432s028r_resistive_touch_yellow_pcb_aliexpress/working.yaml).
+Use `indexed_rows`, `landscape_details: true`, `single_table: true`,
+`key_columns: 1` and `key_wrap`. Reserve the final two groups for
+`detail_refs` (A, left to right) and `second_detail_refs` (B, top to
+bottom), one group each. Check both enlarged endpoints against the
+photo and the table. Include switch contacts in the physical sequence
+if visible. A card socket's solder order can differ from card numbering.
+
+For two banks of split pads, the same layout can instead use the last
+four groups. Give A the first pair of rows and B the second pair.
+Each bank must have two horizontal rows in top to bottom order with
+the same number of contacts (two to four per row). Keep any lateral
+offset between them. See the [LCD2004A example](../config/part_details/electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress/working.yaml).
+Check the two halves of each split independently, including the reversal
+of the address labels when looking through the LCD toward the rear.
+
+For a tall column of close contacts on a wide board, see the
+[e-paper HAT example](../config/part_details/electronic_breakout_output_display_e_paper_spi_waveshare_hat_250x122_monochrome_blue_pcb_aliexpress/working.yaml).
+Use `side_detail: true` with `indexed_rows`, a single wrapped key column
+and two signal tables. Give `detail_refs` only the final group, running
+down the board. Use a short `detail_title` above the enlargement.
+Check both endpoints, all locator dots and the physical row spacing.
+Use physical indices when pin 1 is hidden. Keep the electrical sequence
+from any supporting schematic separate until orientation is verified.
+
+For two vertical details, use `vertical_details: true` with
+`detail_refs` and `second_detail_refs` on the wrapped indexed layout.
+The [ILI9341 study](../config/part_details/electronic_breakout_output_display_tft_lcd_spi_ili9341_240x320_resistive_touch_v1_2_red_pcb_aliexpress/working.yaml)
+uses one column for two runs of SD tails and another for the supply link.
+Each column must run top to bottom at one X coordinate after reflection.
+Keep the real groups in order. The second detail may immediately follow
+the first. Check A and B against both locators, the key and the schedule.
+Each enlargement uses its own scale. An observed rear straight strip can
+use the standard single-row 2.54 mm OOMP header with its model. Preserve
+its actual candidate pads and inspect the rear placement and DRC.
+
+For two sockets with identical group counts, put each bank next to
+its own socket in the inventory. Use `guide_layout: indexed_rows`,
+`key_columns: 1` and `key_wrap: 12` for two long banks with twelve
+tails per socket. In the [dual Type-C example](../config/part_details/electronic_breakout_microcontroller_esp32_s3_n16r8_dual_usb_c_44_pin_black_pcb_aliexpress/working.yaml),
+`detail_refs: [J3, J4, J5]` and `second_detail_refs: [J6, J7, J8]`
+select the two views. Check both locator boxes, printed pin ranges
+and the space between schematic rows. A verified pitch alone cannot
+establish land size or drill diameter. If the proposed copper fails
+clearance and the photos do not support its shape, record the measured
+centres, candidate, failed clearance and required measurements. Use
+surveyed rows for the supported positions and retain the clearance rule.
+
 The [USB-C PD trigger](../config/part_details/electronic_breakout_power_usb_c_pd_trigger_selectable_voltage_black_pcb_aliexpress/working.yaml)
 uses three groups for the twelve solder tails on one socket. Look
 along the back edge of the metal cover in the enlarged side-on and
@@ -508,6 +609,9 @@ the geometry or supplier access. Retain the log and check the failed tool
 before repeating a build. Never run two builds for the same ID at once.
 The 3200 px isometric view and high-quality renders allow 360 seconds.
 Smaller ordinary views allow 180 seconds. A timeout ends the render.
+If KiCad exits successfully without an image or returns an empty file,
+the build logs the tool output and retries once at the same zoom. A second
+missing image fails that view. A damaged image still fails decoding.
 An image that renders but clips the part can trigger a wider camera view.
 KiCad parity checks have 360 seconds per attempt. A timeout triggers
 one fresh attempt. Wait for the command to exit. A second
@@ -553,13 +657,50 @@ For a mixed study with drawing-only contacts, also inspect the
 exported solids with `py -3.12 -m kicad_agents.check_marker_step $id`
 when `cadquery-ocp` is installed or available in `build/cadlib`.
 This compares the two exported cores, checks topology and matches every
-marker by face, XY, size, relief and volume. KiCad can export the core
+marker by face, XY, size, relief and volume. For each mounting hole it
+checks the cylindrical wall on both exported cores against the specified
+centre, diameter and full depth. For semicircular recesses opening on a
+straight outside edge, check the reported wall count against the photo
+and the projected outline. The wall check covers centre, diameter and
+depth. Verify the arc direction visually. These recesses do not establish
+copper or drilling details. A missing wall or off-centre bore needs
+inspection even when the total volume agrees. KiCad can export the core
 without the copper and masks and place the markers at a separate Z.
 Use the stackup to check overall nominal thickness. For custom outlines the
 check also compares the STEP volume divided by core thickness with the
 profile area after cutouts and mounting bores. This catches a missing
 acoustic opening even if both STEP exports omit it. Verify the position of
 each feature separately. The check also matches boxes, cylinders, simple shafts and matrix lenses by position, size and volume. Inspect ribbed shafts and segment windows separately.
+
+For an upright transistor with a tab facing along Y, use a separate box
+for the exposed metal. In `study_geometry.tab_bores` add a row
+`[box_name, diameter_mm, centre_below_top_mm]` for a centred round
+opening through its depth. For a tab facing along X append `x` as the
+fourth entry. The hole then crosses the box width and is centred on Y.
+See the two orientations on the [adjustable regulator](../config/part_details/electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress/working.yaml).
+Keep measured or candidate package dimensions
+in the board definition. See the [IRF520 module](../config/part_details/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/working.yaml).
+The STEP audit checks the remaining volume and the transverse wall on
+that solid. Keep this feature out of the PCB mounting hole list.
+
+The same check supports standard OOMP 2.54 mm single-row straight strips
+with 1.7 mm lands and 1 mm drills, with or without markers. It checks each
+bore, both pad faces and each plated barrel. Fitted strips are compared
+with the local STEP by position, face, extents and volume. An empty row
+must have no fitted solid. These checks concern the exported candidate.
+Verify actual post length, copper and drilling on hardware. Check the
+Z range of each body, particularly the mouth of a rear socket. The tool
+flags bodies centred in an unbroken part of a plain rectangular board
+when their envelope enters the stack. Inspect overhangs, routed outlines,
+openings and other connector families separately.
+
+For a reversed empty row, compare the square pad with the connector
+numbering in the schematic. In the [round display study](../config/part_details/electronic_breakout_output_display_tft_lcd_spi_gc9a01_240x240_round_blue_pcb_aliexpress/working.yaml)
+the row reads from pad 7 to pad 1 in front view. Use `angle: 270`,
+`direction: -1`, descending `pads` and `pad1_mm` at the right end.
+Use `pads_only: true` when the listing supplies a loose strip. Explain
+the difference between the drawing index and the pad number in the guide.
+Check that the square land appears on the correct end in both views.
 
 After drawing changes run `.\action_documentation_regenerate.bat` or the
 `_all` variant for a featured board. Check the dimension book, gallery and

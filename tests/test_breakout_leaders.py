@@ -181,6 +181,42 @@ def test_indexed_key_uses_shallow_column_for_spare_width(counts):
     assert min(b-a for a,b in zip(xs,xs[1:]))>=45
 
 
+def test_compact_key_limits_and_projection():
+    from breakout_pinout import indexed_frame
+    scale,cy,extra=indexed_frame(68.58,53.34,8,key_columns=1,wide_outline=True,compact_key=True)
+    assert scale*53.34==pytest.approx(520)
+    assert cy-260==186 and extra==254
+    for opts in [dict(key_columns=2),dict(split_faces=True),dict(single_table=True),dict(row_count=9)]:
+        with pytest.raises(ValueError, match="Compact key"):
+            indexed_frame(68.58,53.34,**(dict(row_count=8,key_columns=1,compact_key=True)|opts))
+
+
+@pytest.mark.parametrize("compact", [False, True])
+def test_wrapped_index_keeps_long_physical_rows_and_order(compact):
+    from breakout_pinout import inventory, svg, wrapped_key
+    from kicad_agents.check_breakout_study import check_guide
+    groups=[dict(ref=f"J{i+1}", family="contact_row", id=f"study_contact_row_{n}",
+                 pad1_mm=[2,2+i*5], pitch_mm=2.54, angle=90, direction=1, location_only=True,
+                 inventory_item="Test", location_basis="Test", marker_mm=.7,
+                 signals=[f"T{i}{j}" for j in range(n)], pads=list(range(1,n+1)))
+            for i,n in enumerate((20,20,3,2,2))]
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=52,
+               breakout_pcb_height=24,interface=dict(kind="mixed",guide_layout="indexed_rows",
+               orientation="Top",connectors=groups,key_columns=1,key_wrap=10,compact_key=compact))
+    pins=inventory(board)
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,pins,board)
+    keys=tree.findall('.//{*}g[@class="index-label"]')
+    assert len(keys)==47 and keys[10].get("data-ref")=="J1.11"
+    assert float(keys[9][0].get("y")) < float(keys[10][0].get("y"))
+    assert keys[-1][0].get("y")==keys[-7][0].get("y")
+    assert inventory(board)==pins
+    with pytest.raises(ValueError,match="nine lines"):
+        wrapped_key([list(range(20))]*5,10)
+    with pytest.raises(ValueError,match="wrap width"):
+        wrapped_key([[1,2]],13)
+
+
 def test_indexed_faces_keep_coincident_contacts_on_separate_outlines():
     from breakout_pinout import inventory, svg
     from kicad_agents.check_breakout_study import check_guide
@@ -318,6 +354,253 @@ def test_indexed_array_with_single_table():
     tree.findall('.//{*}text[@x="1330"]')[-1].text = "wrong"
     with pytest.raises(ValueError):
         check_guide(tree,pins,board)
+
+
+def test_detail_keeps_physical_positions_and_checks_both_print_scales():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups = []
+    desc = {}
+    for ref,x,y,n,angle,pitch in [
+            ("J1",1.1,1.1,19,0,2.54), ("J2",26.5,1.1,19,0,2.54),
+            ("J3",11,40,2,90,.8), ("J4",12.5,40,8,90,.5), ("J5",16.7,40,2,90,.8)]:
+        signals = [f"{ref}_{i}" for i in range(n)]
+        groups.append(dict(ref=ref,family="contact_row",id=f"study_contact_row_{n}",
+            pad1_mm=[x,y],pitch_mm=pitch,angle=angle,direction=1,location_only=True,
+            inventory_item="Contact",location_basis="Test",marker_mm=.25,
+            signals=signals,pads=list(range(1,n+1))))
+        desc.update({s:"Test contact" for s in signals})
+    spec = dict(kind="mixed",guide_layout="indexed_rows",orientation="Top",connectors=groups,
+                key_columns=1,key_wrap=12,detail_title="Tail positions",detail_refs=["J3","J4","J5"],
+                pin_descriptions=desc)
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=27.6,
+                 breakout_pcb_height=48,interface=spec)
+    pins = inventory(board)
+    data = svg(board)
+    tree = ET.ElementTree(ET.fromstring(data))
+    check_guide(tree,pins,board)
+    assert len(tree.findall('.//{*}circle[@class="detail-point"]')) == 12
+    for pattern,attr in [('.//{*}circle[@class="detail-point"]','cx'),
+                         ('.//{*}circle[@fill="white"]','cy')]:
+        tree = ET.ElementTree(ET.fromstring(data))
+        tree.findall(pattern)[-1].set(attr,'0')
+        with pytest.raises(ValueError,match='position'):
+            check_guide(tree,pins,board)
+    tree = ET.ElementTree(ET.fromstring(data))
+    tree.findall('.//{*}g[@class="index-label"]')[-1][1].text = 'wrong'
+    with pytest.raises(ValueError,match="key"):
+        check_guide(tree,pins,board)
+    spec["detail_refs"].reverse()
+    with pytest.raises(ValueError,match="in order"):
+        svg(board)
+
+
+def test_adjacent_link_and_port_details_leave_top_outline_clear():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups=[]
+    for i,(x,y,n,angle,pitch) in enumerate([(1.5,3.5,12,0,2.54),(16.5,3.5,12,0,2.54),
+                                           (1,1,2,90,.85),(7,4.6,8,90,.4)],1):
+        groups.append(dict(ref=f"J{i}",family="contact_row",id=f"study_contact_row_{n}",
+                           signals=[f"T{i}{j}" for j in range(n)],pads=list(range(1,n+1)),
+                           location_only=True,location_basis="Test",inventory_item="Port",marker_mm=.23,
+                           pitch_mm=pitch,direction=1,pad1_mm=[x,y],angle=angle))
+    spec=dict(kind="mixed",guide_layout="indexed_rows",orientation="Top",connectors=groups,
+              key_columns=1,key_wrap=12,detail_title="Link and USB",detail_refs=["J3"],
+              second_detail_refs=["J4"],adjacent_details=True)
+    board=dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=18,
+               breakout_pcb_height=33,interface=spec)
+    tree=ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,inventory(board),board)
+    assert len(tree.findall('.//{*}circle[@class="detail-point"]'))==10
+    assert min(float(t.get("y")) for t in tree.findall(".//{*}text") if t.text=="A")<188
+    spec["adjacent_details"]=False
+    with pytest.raises(ValueError,match="own bank"):
+        svg(board)
+    spec.update(adjacent_details=True,detail_refs=["J2"])
+    with pytest.raises(ValueError,match="intervening"):
+        svg(board)
+
+
+def test_two_usb_details_keep_independent_rows_and_candidate_headers():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups = []
+    descriptions = {}
+    for j,origin in enumerate([5.2,16.2]):
+        for index,(x,count) in enumerate([(1.27+25.4*j,22),(origin,2),(origin+1.6,8),(origin+5.8,2)]):
+            ref = "J"+str(1+j if not index else 2+index+3*j)
+            signals = [f"{ref}_{i}" for i in range(count)]
+            group = dict(ref=ref,pad1_mm=[x,50 if index else 1.905],angle=90 if index else 0,
+                         signals=signals,pads=list(range(1,count+1)),direction=1)
+            if index:
+                group.update(family="contact_row",id=f"study_contact_row_{count}",location_only=True,
+                             pitch_mm=.5 if count==8 else .8,marker_mm=.25,inventory_item="Socket",
+                             location_basis="Test")
+            else:
+                group.update(family="header",id="test_header",pads_only=True,pitch_mm=2.54)
+            groups.append(group)
+            descriptions.update({signal:"Test contact" for signal in signals})
+    spec = dict(kind="mixed",guide_layout="indexed_rows",orientation="Top",connectors=groups,
+                key_columns=1,key_wrap=12,detail_title="Tails",detail_refs=["J3","J4","J5"],
+                second_detail_refs=["J6","J7","J8"],pin_descriptions=descriptions)
+    board = dict(id="electronic_breakout_test",title="Test",breakout_pcb_width=27.94,
+                 breakout_pcb_height=57.15,interface=spec)
+    pins = inventory(board)
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,pins,board)
+    assert len(pins)==68
+    assert len(tree.findall('.//{*}circle[@class="detail-point"]'))==24
+    groups[-1]["pad1_mm"][1] += .1
+    with pytest.raises(ValueError,match="horizontal"):
+        svg(board)
+    groups[-1]["pad1_mm"][1] -= .1
+    groups[0]["pads_only"] = False
+    with pytest.raises(ValueError,match="Indexed"):
+        svg(board)
+
+
+def test_vertical_detail_pair_on_board_with_rear_strip():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups = []
+    desc = {}
+    for num, (xy, count, step) in enumerate([([7, 78], 12, 2.54), ([17, 27], 7, 2.5),
+                                             ([17, 44], 3, 1.25), ([24, 60], 2, 1.1)], 1):
+        signals = [f"P{num}{i}" for i in range(count)]
+        g = dict(ref=f"J{num}", pad1_mm=xy, signals=signals, direction=1, face="rear",
+                 pads=list(range(1,count+1)), pitch_mm=step)
+        if num == 1:
+            g.update(family="header", id="electronic_connector_header_2_54_mm_pitch_through_hole_12_pin",
+                     angle=90)
+        else:
+            g.update(family="contact_row", angle=0, location_only=True, id=f"study_contact_row_{count}",
+                     inventory_item="Socket", location_basis="Test", marker_mm=.5)
+        groups.append(g)
+        desc.update({s:"Test contact" for s in signals})
+    spec = dict(kind="mixed", guide_layout="indexed_rows", orientation="Top", connectors=groups,
+                key_columns=1, key_wrap=10, detail_title="Tails", detail_refs=["J2","J3"],
+                second_detail_refs=["J4"], vertical_details=True, pin_descriptions=desc)
+    board = dict(id="electronic_breakout_test", title="Test", breakout_pcb_width=45,
+                 breakout_pcb_height=80, interface=spec)
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree,inventory(board),board)
+    dots = tree.findall('.//{*}circle[@class="detail-point"]')
+    assert len(dots) == 12
+    dots[-1].set("cy", "0")
+    with pytest.raises(ValueError):
+        check_guide(tree,inventory(board),board)
+    groups[2]["pad1_mm"][0] += .2
+    with pytest.raises(ValueError, match="one column"):
+        svg(board)
+    groups[2]["pad1_mm"][0] -= .2
+    groups[0]["id"] += "_different"
+    with pytest.raises(ValueError, match="Indexed"):
+        svg(board)
+
+
+def test_landscape_details_follow_card_then_usb_tails():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+    groups, desc = [], {}
+    for i, (xy, count, step, angle) in enumerate(
+            [([53, 42], 4, 1.25, 90), ([28, 34], 9, 1.075, 90), ([6, 30], 5, .66, 0)], 1):
+        signals = [f"P{i}{j}" for j in range(count)]
+        groups.append(dict(ref=f"J{i}", pad1_mm=xy, signals=signals, direction=1, face="front",
+                           pads=list(range(1, count+1)), pitch_mm=step, family="contact_row",
+                           angle=angle, location_only=True, id=f"study_contact_row_{count}",
+                           inventory_item="Socket", location_basis="Test", marker_mm=.35))
+        desc.update({s: "Test contact" for s in signals})
+    spec = dict(kind="mixed", guide_layout="indexed_rows", orientation="Top", connectors=groups,
+                key_columns=1, key_wrap=11, detail_title="Tails", detail_refs=["J2"],
+                second_detail_refs=["J3"], landscape_details=True, single_table=True,
+                pin_descriptions=desc)
+    board = dict(id="electronic_breakout_test", title="Test", breakout_pcb_width=80,
+                 breakout_pcb_height=48, interface=spec)
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree, inventory(board), board)
+    dots = tree.findall('.//{*}circle[@class="detail-point"]')
+    assert len(dots) == 14
+    dots[9].set("cy", dots[10].get("cy"))
+    with pytest.raises(ValueError):
+        check_guide(tree, inventory(board), board)
+    spec["detail_refs"] = ["J1"]
+    with pytest.raises(ValueError, match="last two"):
+        svg(board)
+    spec["detail_refs"] = ["J2"]
+    groups[2]["angle"] = 90
+    with pytest.raises(ValueError, match="horizontal then one vertical"):
+        svg(board)
+
+
+def test_landscape_details_preserve_two_banks_of_split_pads():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+
+    groups, desc = [], {}
+    for i, (xy, count, pitch) in enumerate([
+            ([10, 3], 16, 2.54), ([8.7, 52], 2, .88), ([8, 54], 2, .88),
+            ([15, 16], 3, 2.4), ([15, 17.5], 3, 2.4)], 1):
+        signals = [f"P{i}{j}" for j in range(count)]
+        groups.append(dict(ref=f"J{i}", pad1_mm=xy, signals=signals, direction=1,
+                           face="rear" if i > 1 else "front", angle=90,
+                           pads=list(range(1, count+1)), pitch_mm=pitch, family="contact_row",
+                           location_only=True, id=f"study_contact_row_{count}",
+                           inventory_item="Link", location_basis="Test", marker_mm=.5))
+        desc.update({s: "Test contact" for s in signals})
+    spec = dict(kind="mixed", guide_layout="indexed_rows", orientation="Top", connectors=groups,
+                key_columns=1, key_wrap=11, detail_title="Links", detail_refs=["J2","J3"],
+                second_detail_refs=["J4","J5"], landscape_details=True, single_table=True,
+                pin_descriptions=desc)
+    board = dict(id="electronic_breakout_test", title="Test", breakout_pcb_width=98,
+                 breakout_pcb_height=60, interface=spec)
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree, inventory(board), board)
+    dots = tree.findall('.//{*}circle[@class="detail-point"]')
+    assert len(dots) == 10
+    assert float(dots[2].get("cx")) < float(dots[0].get("cx"))
+    groups[2]["pad1_mm"][1] = 49
+    with pytest.raises(ValueError, match="top to bottom"):
+        svg(board)
+    groups[2]["pad1_mm"][1] = 54
+    groups[4]["angle"] = 0
+    with pytest.raises(ValueError, match="horizontal rows"):
+        svg(board)
+
+
+def test_side_detail_keeps_flex_order_beside_two_tables():
+    from breakout_pinout import inventory, svg
+    from kicad_agents.check_breakout_study import check_guide
+
+    groups, desc = [], {}
+    for i, (xy, count, pitch) in enumerate([
+            ([8.65, 24.76], 20, 2.54), ([8.65, 27.3], 20, 2.54),
+            ([25, 8], 8, 2), ([12, 4], 3, 1.69), ([2.45, 9.16], 24, .5)], 1):
+        signals = [f"P{i}{j}" for j in range(count)]
+        groups.append(dict(ref=f"J{i}", pad1_mm=xy, signals=signals, direction=1,
+                           face="front", angle=0 if i == 5 else 90,
+                           pads=list(range(1, count+1)), pitch_mm=pitch, family="contact_row",
+                           location_only=True, id=f"study_contact_row_{count}",
+                           inventory_item="Contact", location_basis="Test", marker_mm=.3))
+        desc.update({s: "Test contact" for s in signals})
+    spec = dict(kind="mixed", guide_layout="indexed_rows", orientation="Top", connectors=groups,
+                key_columns=1, key_wrap=12, detail_title="Flex", detail_refs=["J5"],
+                side_detail=True, pin_descriptions=desc)
+    board = dict(id="electronic_breakout_test", title="Test", breakout_pcb_width=65,
+                 breakout_pcb_height=30.2, interface=spec)
+    tree = ET.ElementTree(ET.fromstring(svg(board)))
+    check_guide(tree, inventory(board), board)
+    dots = tree.findall('.//{*}circle[@class="detail-point"]')
+    assert len(dots) == 24
+    dots[-1].set("cy", dots[0].get("cy"))
+    with pytest.raises(ValueError, match="locator"):
+        check_guide(tree, inventory(board), board)
+    groups[-1]["angle"] = 90
+    with pytest.raises(ValueError, match="one column"):
+        svg(board)
+    spec["detail_refs"] = ["J4"]
+    with pytest.raises(ValueError, match="final row"):
+        svg(board)
 
 
 def test_matrix_windows_fit_their_body():

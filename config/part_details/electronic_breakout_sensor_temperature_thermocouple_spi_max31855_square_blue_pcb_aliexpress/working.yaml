@@ -1,0 +1,56 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: thermocouple
+taxonomy_6: spi
+taxonomy_7: max31855
+taxonomy_8: square
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N203
+webpage_aliexpress: https://www.aliexpress.com/item/1005006209059594.html
+part_number_aliexpress: '1005006209059594'
+sources:
+  listing: https://www.aliexpress.com/item/1005006209059594.html
+title: Square MAX31855 K-type thermocouple carrier
+description: Square blue thermocouple board with a five-pad digital interface and
+  a separate two-pole terminal block.
+variant: Square MAX31855
+identity_evidence: Selected and read back Square MAX31855. G8 matches G5 and upper
+  G7. Four holes, unlike the single central bore and fitted connectors of the catalogue
+  MAX6675. Excluded the rectangle and both probe bundles.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006209059594'
+  store: DIY-Victor Store
+  selected_variant: Square MAX31855
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G8 shows MAX6675 and MAX31855 legends, eight leads and one chip passive. Green
+    block and five-pin header supplied loose in photo.
+  - G7 resolves Red minus and Yellow plus at right, GND through CLK at left. D1 describes
+    SPI and unsoldered accessories.
+  conflicts:
+  - Dual silk and faint IC top code cannot confirm the populated part. D1 claims regulation
+    and level conversion without clear evidence in G5 or G8. Title and seller temperature
+    ranges differ.
+open_questions:
+- Verify fitted chip suffix, logic levels, polarity and range, corner profile, bores,
+  terminal pitch and connector fit.
+breakout_pcb_width: 20.1
+breakout_pcb_height: 20.1
+geometry_evidence: G7 upper square and D1, arrows between opposite outer edges with
+  header on left. Millimetres, tolerance unstated. Lower drawing belongs to rectangle.
+observed_interface:
+  reference: G7 upper component view, each side top to bottom
+  left:
+  - GND
+  - VCC
+  - DO
+  - CS
+  - CLK
+  right:
+  - Red -
+  - Yellow +

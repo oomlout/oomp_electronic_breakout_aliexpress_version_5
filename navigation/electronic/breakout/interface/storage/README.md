@@ -4,12 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Fram](fram/) (1) · [Microsd](microsd/) (1) · [Spi flash](spi_flash/) (1)
+[Fram](fram/) (1) · [Microsd](microsd/) (1) · [Spi flash](spi_flash/) (1) · [Usb host](usb_host/) (1)
 
-3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+4 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MB85RC256V I²C FRAM breakout](../../../../../config/part_details/electronic_breakout_interface_storage_fram_i2c_mb85rc256v_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](fram/i2c/mb85rc256v/blue_pcb/aliexpress) | Listing only |
+|  | [MB85RC256V I²C FRAM breakout](../../../../../config/part_details/electronic_breakout_interface_storage_fram_i2c_mb85rc256v_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](fram/i2c/mb85rc256v/blue_pcb/aliexpress/) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/"><img width="150" alt="microSD SPI reader with level conversion" src="../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [microSD SPI reader with level conversion](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/)<br>24.2 × 42 mm · [Record](microsd/spi/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_interface_storage_microsd_spi_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
-|  | [W25Q64 SPI flash breakout](../../../../../config/part_details/electronic_breakout_interface_storage_spi_flash_w25q64_blue_pcb_aliexpress/working.yaml)<br>14 × 15 mm · [Record](spi_flash/w25q64/blue_pcb/aliexpress) | Listing only |
+|  | [W25Q64 SPI flash breakout](../../../../../config/part_details/electronic_breakout_interface_storage_spi_flash_w25q64_blue_pcb_aliexpress/working.yaml)<br>14 × 15 mm · [Record](spi_flash/w25q64/blue_pcb/aliexpress/) | Listing only |
+|  | [CH376S USB host module](../../../../../config/part_details/electronic_breakout_interface_storage_usb_host_ch376s_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_host/ch376s/blue_pcb/aliexpress/) | Listing only |

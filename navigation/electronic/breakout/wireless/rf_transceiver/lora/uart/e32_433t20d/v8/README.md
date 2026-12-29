@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Ebyte E32-433T20D V8 UART LoRa radio](../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml)<br>21 × 36 mm · [Record](green_pcb/aliexpress) | Listing only |
+|  | [Ebyte E32-433T20D V8 UART LoRa radio](../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml)<br>21 × 36 mm · [Record](green_pcb/aliexpress/) | Listing only |

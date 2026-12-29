@@ -1,0 +1,47 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: environmental
+taxonomy_5: temperature_humidity
+taxonomy_6: sht40
+taxonomy_7: lcd
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N208
+webpage_aliexpress: https://www.aliexpress.com/item/1005012865543976.html
+part_number_aliexpress: '1005012865543976'
+sources:
+  listing: https://www.aliexpress.com/item/1005012865543976.html
+title: SHT40 LCD temperature and humidity module
+description: Standalone black temperature and humidity display board with a coin-cell
+  clip and an exposed sensor island.
+variant: SHT40 Module
+identity_evidence: Changed Color from Acrylic accessories to SHT40 Module and read
+  back. G2 and G8 explicitly caption SHT40. G3 and G7 specify SHT45. The display,
+  coin-cell clip and 136 legend distinguish it from the smaller SHT31 carrier.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012865543976'
+  store: YUXINJIE Store
+  selected_variant: SHT40 Module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G2 front shows four corner holes, a four-pad group below sensor and two pads above
+    the LCD at right. Square pad at right of both groups.
+  - D4 specifies CR2032. D5 locates sensor, LCD and battery. G4 through G6 include
+    acrylic parts outside the chosen option.
+  conflicts:
+  - Both sensor choices reuse the board photograph. Choice verified by SKU and caption
+    only. D5 calls the part SHT4X. No labelled host interface or verified I2C access.
+open_questions:
+- Confirm actual sensor grade, purpose of the pad groups, rear geometry, battery clearance
+  and mounting pattern.
+breakout_pcb_width: 75
+breakout_pcb_height: 31
+geometry_evidence: "D4 LCD upright, battery to right. Arrows across the board. Seller\
+  \ warns of 1\u20132 cm manual error. Nominal only, check with a sample."
+observed_interface:
+  reference: G2 LCD readable
+  lower_left: Four unlabelled pads
+  upper_right: Two unlabelled pads

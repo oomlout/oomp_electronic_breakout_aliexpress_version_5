@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [WeAct STM32F411CEU6 Black Pill V3.1](../../../../../../config/part_details/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/working.yaml)<br>52.81 × 20.78 mm · [Record](stm32f411ceu6/25mhz/usb_c/black_pcb/aliexpress) | Listing only |
+|  | [WeAct STM32F411CEU6 Black Pill V3.1](../../../../../../config/part_details/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/working.yaml)<br>52.81 × 20.78 mm · [Record](stm32f411ceu6/25mhz/usb_c/black_pcb/aliexpress/) | Listing only |

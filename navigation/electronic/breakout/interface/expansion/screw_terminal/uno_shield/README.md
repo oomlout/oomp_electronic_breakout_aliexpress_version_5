@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Keyes Screw Shield V2 for Uno, paired strips](../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_uno_shield_keyes_v2_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](keyes_v2/red_pcb/aliexpress) | Listing only |
+|  | [Keyes Screw Shield V2 for Uno, paired strips](../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_uno_shield_keyes_v2_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](keyes_v2/red_pcb/aliexpress/) | Listing only |

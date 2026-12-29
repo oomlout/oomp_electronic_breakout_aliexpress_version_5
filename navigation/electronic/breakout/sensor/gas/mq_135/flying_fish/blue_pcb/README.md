@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MQ-135 Flying-Fish sensor module](../../../../../../../../config/part_details/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress/working.yaml)<br>20 × 32 mm · [Record](aliexpress) | Listing only |
+|  | [MQ-135 Flying-Fish sensor module](../../../../../../../../config/part_details/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress/working.yaml)<br>20 × 32 mm · [Record](aliexpress/) | Listing only |

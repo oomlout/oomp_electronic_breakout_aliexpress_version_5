@@ -10,5 +10,5 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [AMG8833 8 × 8 infrared array](../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml)<br>18 × 18 mm · [Record](amg8833/blue_pcb/aliexpress) | Listing only |
-|  | [GY-MCU90640 thermal array with BAA lens](../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_mlx90640_baa_gy_mcu90640_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](mlx90640/baa/gy_mcu90640/black_pcb/aliexpress) | Listing only |
+|  | [AMG8833 8 × 8 infrared array](../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml)<br>18 × 18 mm · [Record](amg8833/blue_pcb/aliexpress/) | Listing only |
+|  | [GY-MCU90640 thermal array with BAA lens](../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_mlx90640_baa_gy_mcu90640_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](mlx90640/baa/gy_mcu90640/black_pcb/aliexpress/) | Listing only |

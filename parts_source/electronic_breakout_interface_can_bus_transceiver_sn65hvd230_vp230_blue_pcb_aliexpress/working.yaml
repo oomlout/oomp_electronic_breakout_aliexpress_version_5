@@ -1,13 +1,162 @@
+breakout_pcb_height: 8.7
 breakout_pcb_width: 23.24
+components:
+- item: Host contacts
+  marking: 3.3V GND RX TX
+  quantity: 4
+  status: unmatched
+- item: Terminal contacts
+  marking: CANH CANL
+  quantity: 2
+  status: unmatched
+- item: Yellow pin pair
+  marking: Yellow upright contacts
+  quantity: 2
+  status: unmatched
+- item: Transceiver
+  marking: VP230
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: '121'
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, host header left and terminal right; +X right and
+  +Y down.
+corner_radius_mm: 0
 description: Blue CAN transceiver breakout with a right-angle logic header, two upright
   bus pins and a two-position screw terminal.
-geometry_evidence: Gallery 3 dimension arrows with host left and screw terminal right.
-  Width 23.24 mm excludes protruding host pins. Height 10.24 mm appears to extend
-  below PCB to terminal and cannot yet define board height. No tolerance.
+electronics:
+  function: CAN bus transceiver breakout, without a CAN controller.
+  matching_notes: Listing identifies SN65HVD230 and photographs VP230 marking and
+    121 resistor.
+  placement_assumption: Right angle host header, upright yellow pins and terminal
+    present.
+  unknowns: Terminal pitch, termination circuitry, yellow-pin continuity and actual
+    supply limits unverified.
+geometry_evidence:
+  estimate: 23.24 mm seller overall width is used as a provisional PCB width. Short
+    edge estimated at 8.7 mm using the rear image aspect ratio with host at left.
+    Contact positions and pitch estimated from the same view, without confirmed connector
+    models. Actual board edge, terminal overhang, thickness and drill sizes require
+    verification. Thickness 1.6 mm and square corners are illustrative.
+  registration: Gallery 3 dimension arrows with host left and screw terminal right.
+    Width 23.24 mm excludes protruding host pins. Height 10.24 mm appears to extend
+    below PCB to terminal and cannot yet define board height. No tolerance.
 identity_evidence: Single item. Gallery 2 shows VP230 and plain CAN reverse legend.
   Four host contacts and one eight-lead IC distinguish it from the SPI MCP2515 controller
   module.
 intake_queue_id: N043
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Host contacts
+    label_edge: left
+    location_basis: Estimated from selected listing photograph and provisional outline;
+      verify actual centre positions and pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.2
+    - 1.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.0
+    ref: J1
+    signals:
+    - V33
+    - GND
+    - RX
+    - TX
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Terminal contacts
+    label_edge: right
+    location_basis: Estimated from selected listing photograph and provisional outline;
+      verify actual centre positions and pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 20.7
+    - 2.4
+    pads:
+    - 1
+    - 2
+    pitch_mm: 4.1
+    ref: J2
+    signals:
+    - CANH
+    - CANL
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Yellow pin pair
+    label_edge: bottom
+    location_basis: Estimated from selected listing photograph and provisional outline;
+      verify actual centre positions and pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 15.0
+    - 3.3
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.0
+    ref: J3
+    signals:
+    - Y1
+    - Y2
+  kind: mixed
+  mask: Blue
+  model_note: Provisional outline and contact locations. No fitted footprint, electrical
+    connection or drill sizes established.
+  mounting_note: No separate mounting holes observed.
+  numbering: Each row top to bottom.
+  orientation: Host header left, terminal right, component side.
+  pin_descriptions:
+    CANH: CAN high label; verify terminal position.
+    CANL: CAN low label; verify terminal position.
+    GND: Ground return label.
+    RX: Receive label; confirm host direction.
+    TX: Transmit label; confirm host direction.
+    V33: 3.3 V supply label; verify voltage range.
+    Y1: Upper yellow pin; continuity unverified.
+    Y2: Lower yellow pin; continuity unverified.
+  pin_names:
+    CANH: CANH
+    CANL: CANL
+    GND: GND
+    RX: RX
+    TX: TX
+    V33: 3.3V
+    Y1: Y1
+    Y2: Y2
+  pinout_note: Confirm yellow pins, CAN termination and contact pitch before wiring
+    or fabrication.
+  placement: Location markers only.
+  row_order: Host, terminal, yellow pair.
+  survey:
+  - - Orientation
+    - Host left
+  - - Terminal
+    - CANH and CANL
+  - - Yellow pins
+    - Connectivity unverified
+  - - Scope
+    - Provisional contacts
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +172,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: EGBO Store
+mounting_holes: []
 observed_interface:
   left_top_down: 3.3V GND RX TX
   reference: Gallery 2 component side, screw terminal at right.
@@ -33,6 +183,12 @@ open_questions:
 part_number_aliexpress: '1005012588695876'
 sources:
   listing: https://www.aliexpress.com/item/1005012588695876.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live EGBO listing shows the single blue VP230 board, right-angle host
+    header, yellow upright pair and blue two-position terminal. The front image labels
+    host pins 3.3V GND RX TX and bus contacts CANH CANL.
+  option: Single SN65HVD230 CAN transceiver
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -48,6 +204,7 @@ taxonomy_6: sn65hvd230
 taxonomy_7: vp230
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: SN65HVD230 CAN transceiver
 variant: Single SN65HVD230 CAN transceiver
 webpage_aliexpress: https://www.aliexpress.com/item/1005012588695876.html

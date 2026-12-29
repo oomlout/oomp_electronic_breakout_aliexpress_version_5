@@ -1,7 +1,26 @@
 breakout_pcb_height: 63
 breakout_pcb_width: 78
+components:
+- item: Screw terminal banks
+  marking: 19 ways each, GPIO legends
+  quantity: 2
+  status: unmatched
+- item: Female socket rows
+  marking: Long rows, individual pin count to verify
+  quantity: 4
+  status: unmatched
+- item: Mounting holes
+  marking: Corner holes
+  quantity: 4
+  status: unmatched
 description: Passive carrier brings a narrow ESP32 development board to two banks
   of terminals and additional sockets.
+electronics:
+  function: Passive 38-pin ESP32 carrier with screw terminals and duplicate sockets.
+  matching_notes: Selected adapter has no ESP32 supplied. Seller limits fit to narrow
+    38-pin boards.
+  unknowns: Exact correspondence and continuity between each of the four sockets and
+    two screw banks, connector pitch and mounting offsets need verification.
 geometry_evidence:
   layers: 2
   material: FR-4
@@ -40,6 +59,17 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S86d87f36684c43329a2c159de62725bel.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013492119171.html
+study_review:
+  checked: '2026-12-29'
+  evidence: EstarDyn single ESP32 38-pin terminal adapter listing, carrier only. Gallery
+    1 shows FOR ESP32/V4/Goouuu legend, two 19-way green screw banks, four long sockets,
+    four corner holes.
+  option: ESP32 38Pin terminal adapter only
+supplementary_research:
+  query: FOR ESP32/V4/Goouuu terminal adapter 38 78 63 pinout
+  result: Search returned ESP32 V4 Goouuu carriers and a manual, including other colours
+    and variants; precise socket-to-terminal continuity and compatible bare-board
+    dimensions were not established from the search.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

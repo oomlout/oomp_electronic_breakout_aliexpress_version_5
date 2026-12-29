@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Keyestudio KS0153 joystick shield V1.A](../../../../../../../../config/part_details/electronic_breakout_input_joystick_dual_axis_ps2_uno_shield_keyestudio_ks0153_v1_a_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](keyestudio/ks0153/v1_a/black_pcb/aliexpress) | Listing only |
+|  | [Keyestudio KS0153 joystick shield V1.A](../../../../../../../../config/part_details/electronic_breakout_input_joystick_dual_axis_ps2_uno_shield_keyestudio_ks0153_v1_a_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](keyestudio/ks0153/v1_a/black_pcb/aliexpress/) | Listing only |

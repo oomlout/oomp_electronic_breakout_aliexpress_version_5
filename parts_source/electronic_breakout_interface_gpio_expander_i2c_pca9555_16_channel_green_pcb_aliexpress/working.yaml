@@ -1,0 +1,81 @@
+breakout_pcb_height: 23.5
+breakout_pcb_width: 32.5
+description: Green carrier with two fitted twelve-pin headers, address links and two
+  banks of eight indicators.
+geometry_evidence: G2 and G4 rear silk PCB Size 32.5×23.5, interpreted as mm, longer
+  axis along twelve pins. 800 mil row separation equals 20.32 mm. No tolerance provided.
+  Back views shared across selector family. Verify before fabrication.
+identity_evidence: Shop1105568004 Store. Changed TCA9555 to PCA9555. Selected G7 caption
+  and enlarged U1 both read PCA9555. G2 and G4 show a matching carrier with yellow
+  insulators and mirrored endpoint legends. Different chip and layout from the blue
+  MCP23017 and PCF8574 assemblies.
+intake_queue_id: N238
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Seller title uses PCA9555A. Exact selected option and IC read PCA9555. Do not
+    transfer the A suffix or TCA specifications.
+  item: '1005012952698485'
+  observations:
+  - Back silkscreen G2 and G4 marks PCB Size 32.5×23.5, 800mil row spacing and I2C
+    to GPIO. G7 shows square nINT and supply lands. No additional mounting holes visible.
+  - Component side in landscape with U1 at left, J2 above J1. VDD is legible on the
+    reverse. Port 1 runs in descending order and port 0 in ascending order from the
+    address end.
+  selected_variant: PCA9555
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shop1105568004 Store
+observed_interface:
+  J1:
+  - nINT
+  - A1
+  - A2
+  - P00
+  - P01
+  - P02
+  - P03
+  - P04
+  - P05
+  - P06
+  - P07
+  - GND
+  J2:
+  - VDD
+  - SDA
+  - SCL
+  - A0
+  - P17
+  - P16
+  - P15
+  - P14
+  - P13
+  - P12
+  - P11
+  - P10
+  reference: G7 top face with U1 left, rows left to right. G2 and G4 for reverse legends.
+  row_spacing_mm: 20.32
+open_questions:
+- Verify carrier revision against shared back photos, end margins, pin pitch, drill
+  sizes, thickness, link defaults and indicator wiring.
+part_number_aliexpress: '1005012952698485'
+sources:
+  listing: https://www.aliexpress.com/item/1005012952698485.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: gpio_expander
+taxonomy_5: i2c
+taxonomy_6: pca9555
+taxonomy_7: 16_channel
+taxonomy_8: green_pcb
+taxonomy_9: ''
+title: PCA9555 16-channel I²C GPIO expander
+variant: PCA9555
+webpage_aliexpress: https://www.aliexpress.com/item/1005012952698485.html

@@ -13,36 +13,71 @@ part_number_aliexpress: '1005008697781906'
 sources:
   listing: https://www.aliexpress.com/item/1005008697781906.html
 title: IRF540 four-channel MOSFET switch
-description: Four DC switching channels with separate control headers and paired load
-  terminals.
+description: Four DC switching channels with separate control headers and paired load terminals.
 variant: Four-channel IRF540 V4.0+ module
-identity_evidence: Only pictured module. Gallery 4 shows MOSFET4 marking, four flat
-  tabbed transistors and four shrouded inputs. IRF540 visible in gallery 5. Distinct
-  from IRF520 and XY-MOS switches.
+identity_evidence: Only pictured module. Gallery 4 shows MOSFET4 marking, four flat tabbed transistors
+  and four shrouded inputs. IRF540 visible in gallery 5. Distinct from IRF520 and XY-MOS switches.
 listing_review:
   checked: '2026-12-29'
   item: '1005008697781906'
   store: Module Maker Space Co., Ltd Store
   selected_variant: Four-channel IRF540 V4.0+ module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery 3 reverse has four corner holes and four holes beneath the transistor
-    tabs. Each control header has three pins. Gallery 5 shows LED1 through LED4.
+  - Gallery 3 reverse has four corner holes and four holes beneath the transistor tabs. Each control header
+    has three pins. Gallery 5 shows LED1 through LED4.
   conflicts:
-  - Title claims isolation, no verified barrier or continuous board current rating.
-    V4.0+ in title, exact revision suffix unclear on PCB.
+  - Title claims isolation, no verified barrier or continuous board current rating. V4.0+ in title, exact
+    revision suffix unclear on PCB.
 breakout_pcb_width: 66
 breakout_pcb_height: 66
-geometry_evidence: Gallery 4 dimension arrows, terminals left, nominal mm both axes.
-  Tolerance unknown.
+geometry_evidence: Gallery 4 dimension arrows, terminals left, nominal mm both axes. Tolerance unknown.
 observed_interface:
   reference: Gallery 5 terminals at bottom, left to right
-  terminals: "POWER + \u2212, CH1 + \u2212, CH2 + \u2212, CH3 + \u2212, CH4 + \u2212"
+  terminals: POWER + −, CH1 + −, CH2 + −, CH3 + −, CH4 + −
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S6c7ec81ba013420a8dcff7c8447e5366a.pdf
   status: Unverified listing link.
 open_questions:
-- Measure eight holes, terminal and header pitches and offsets. Identify control IC,
-  control pin order, common nets, switching polarity and electrical limits.
+- Measure eight holes, terminal and header pitches and offsets. Identify control IC, control pin order,
+  common nets, switching polarity and electrical limits.
+study_review:
+  checked: '2026-12-29'
+  option: Four-channel IRF540 V4.0+ module
+  evidence: Reopened Module Maker Space listing, only pictured option; enlarged front dimension image
+    shows MOSFET4 U04, four transistors, four shrouded control connectors and five two-position load/power
+    terminals on nominal 66 x 66 mm PCB.
+electronics:
+  function: Four-channel MOSFET switching carrier.
+  matching_notes: IRF540 in listing; MOSFET4 U04 marking visible. Schematik lists PS2801-4 as candidate
+    optocoupler but physical board chip marking is unverified.
+  unknowns: Shrouded input physical pin positions and connectivity, switching topology, isolation barrier,
+    current and voltage limits remain unverified.
+components:
+- item: MOSFETs
+  quantity: 4
+  marking: IRF540 per seller
+  status: unmatched
+- item: Shrouded control connectors
+  quantity: 4
+  marking: Three contacts per channel
+  status: unmatched
+- item: Screw terminals
+  quantity: 5
+  marking: POWER, CH1 through CH4, plus and minus
+  status: unmatched
+- item: Control IC
+  quantity: 1
+  marking: Unread; candidate PS2801-4
+  status: unmatched
+- item: Mounting holes
+  quantity: 8
+  marking: Four corners plus four under transistor tabs
+  status: unmatched
+supplementary_research:
+  url: https://www.schematik.io/parts/4-channel-irf540-mosfet-switch-module-mosfet4-u04
+  checked: '2026-12-29'
+  result: MOSFET4 U04 reference lists control connector GND, VCC, signal and a PS2801-4 candidate but
+    explicitly says physical placement not verified; no photo provided to match revision. Retain as candidate,
+    not proof of control pin order or isolation.

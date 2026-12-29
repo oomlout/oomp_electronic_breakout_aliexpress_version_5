@@ -1,5 +1,12 @@
 description: Enclosed USB logic analyser with shrouded two by five input header and
   detachable jumper harness.
+enclosure_observations:
+  height_mm: 14
+  length_mm: 50
+  source: G5 and duplicate D4 housing arrows. Exclude projecting connector. Not bare
+    dimensions.
+  tolerance: unknown
+  width_mm: 28
 geometry_evidence: Gallery 5 arrows give a 50 x 28 x 14 mm outer housing with a protruding
   shroud. These are not PCB dimensions.
 identity_evidence: Selected 1pc in galleries 3 and 7. Black case and keyed header
@@ -23,16 +30,79 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Active Choice Store
+observed_interface:
+  G1:
+  - CH0 CH2 CH4 CH6 GND
+  - CH1 CH3 CH5 CH7 GND
+  G3_G7: Blank case back. A rectangular keyed two-row mouth and harness. No decisive
+    legible legend for 1pc.
+  G5_D4_D13:
+  - CH1 CH3 CH5 CH7 CLK
+  - CH2 CH4 CH6 CH8 GND
+  host: Mini USB appearance in G1, G2, D13. Actual part and solder tails not visible.
+  orientation: Printed diagram columns read with USB below, shroud above. No correspondence
+    to physical pin numbers asserted.
+  scope: Eight digital inputs advertised. CLK versus ground unresolved. Do not use
+    the seller shorting procedure or infer input limits.
 open_questions:
 - Obtain both sides of the PCB and a matching end view or continuity map. Confirm
   ground versus clock, channel numbering, supply and input limits, USB style, internal
   dimensions and clearance.
 part_number_aliexpress: '1005013298820470'
+recovery_attempts:
+- checked: '2026-12-29'
+  images:
+  - G1–7, D1–14
+  limits: Housing conceals PCB. Conflicting CLK and GND labelling.
+  needed: Obtain marked, scaled front and rear PCB photos of the supplied 1pc version,
+    a keyed connector end view and verified continuity identifying the disputed CLK
+    or ground and channel order.
+  observations: Active Choice Store 1005013298820470. Re-selected 1pc G7 same as G3.
+    Zoom, all seven gallery panels and expanded specifications and description checked.
+    Capture 20261229T150647619957Z. D7 (105 × 77) and D12 (355 × 65) rejected by capture
+    size filter, inspected originals separately. Both software crops. D1–3 and D5–12
+    software-only. D14 cable. D4 repeats G5. D13 redemonstrates CLK. No internal views.
+  option: 1pc
 seller_manual:
-  status: Listing link only, unverified.
+  status: HK12-0001 daily necessities template. No analyser data.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S452cd978637a4011a12a3250775a61a1f.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013298820470.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Active Choice Store 1005013298820470. Re-selected 1pc G7 same as G3. Zoom,
+    all seven gallery panels and expanded specifications and description checked.
+    Capture 20261229T150647619957Z. D7 (105 × 77) and D12 (355 × 65) rejected by capture
+    size filter, inspected originals separately. Both software crops. D1–3 and D5–12
+    software-only. D14 cable. D4 repeats G5. D13 redemonstrates CLK. No internal views.
+  option: 1pc
+supplementary_reviews:
+- checked: '2026-12-29'
+  next_check: Obtain marked, scaled front and rear PCB photos of the supplied 1pc
+    version, a keyed connector end view and verified continuity identifying the disputed
+    CLK or ground and channel order.
+  option: 1pc
+  primary: https://www.aliexpress.com/item/1005013298820470.html
+  question: Can a published teardown establish the input row, controller or PCB outline
+    of this exact unit?
+  sources:
+  - finding: Reported case differed from shop photo and contact 9 showed CLK in place
+      of GND.
+    match: Comparable black 24 MHz eight-channel unit from another seller.
+    status: conflict
+    url: https://qiita.com/o2tomo/items/2c12aff222fcfc0efa09
+    use: Do not resolve mixed labels by majority or assume interchangeability.
+  - finding: FX2LP controller and EEPROM in that example.
+    match: Eight-channel 24 MHz instrument, similar claimed thresholds. No revision
+      or interior linking the configured item.
+    status: candidate
+    url: https://sigrok.org/wiki/AZDelivery_Logic_Analyzer
+    use: No chip, case, input or geometry transfer.
+  - finding: Teardown identifies an alternative with transceiver.
+    match: Same function and label family. No matching PCB code.
+    status: candidate
+    url: https://sigrok.org/wiki/VKTECH_saleae_clone
+    use: No transfer. Hidden internals cannot be determined from the shell.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

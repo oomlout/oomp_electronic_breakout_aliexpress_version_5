@@ -14,32 +14,64 @@ part_number_aliexpress: '1005006389719750'
 sources:
   listing: https://www.aliexpress.com/item/1005006389719750.html
 title: Pro Mini ATmega328P 3.3 V 8 MHz
-description: Compact AVR development board with a six-pad programming edge, two long
-  rows and extra analog pads.
+description: Compact AVR development board with a six-pad programming edge, two long rows and extra analog
+  pads.
 variant: 3.3V 8MHZ
-identity_evidence: 3.3V 8MHZ selected. Gallery 8 and description 4 explicitly read
-  ATMEGA328P 3.3V/8M and show MEGA328P marking, red reset button and three loose header
-  strips. Distinct from USB Pro Micro and Nano boards.
+identity_evidence: 3.3V 8MHZ selected. Gallery 8 and description 4 explicitly read ATMEGA328P 3.3V/8M
+  and show MEGA328P marking, red reset button and three loose header strips. Distinct from USB Pro Micro
+  and Nano boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005006389719750'
   store: Miss Cai&#39;s Robot Shop Store
   selected_variant: 3.3V 8MHZ
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 8 shows A4 and A5 inset, A6 A7 and GND at reset end, and two twelve-way
-    side rows. No USB connector.
+  - Gallery 8 shows A4 and A5 inset, A6 A7 and GND at reset end, and two twelve-way side rows. No USB
+    connector.
   conflicts:
-  - "Gallery 6 labels 18 \xD7 33.3 mm but shows a different oscillator and reset area.\
-    \ Gallery 5 Deek-Robot reverse has unticked boxes. Seller reuses imagery for 16\
-    \ MHz."
+  - Gallery 6 labels 18 × 33.3 mm but shows a different oscillator and reset area. Gallery 5 Deek-Robot
+    reverse has unticked boxes. Seller reuses imagery for 16 MHz.
 observed_interface:
-  reference: Gallery 8, component face, programming edge up. Check partially hidden
-    labels.
+  reference: Gallery 8, component face, programming edge up. Check partially hidden labels.
   left_top_down: TXO RXI RST GND 2 3 4 5 6 7 8 9
   right_top_down: RAW GND RST VCC A3 A2 A1 A0 13 12 11 10
   programming_left_to_right: DTR TXO RXI VCC GND GND
 open_questions:
-- Verify actual oscillator and regulator, matched rear and dimensions, pitch, reset
-  clearance, second programming ground and analog contact positions.
+- Verify actual oscillator and regulator, matched rear and dimensions, pitch, reset clearance, second
+  programming ground and analog contact positions.
+study_review:
+  checked: '2026-12-29'
+  option: 3.3V 8MHZ
+  evidence: Live Miss Cai's Robot Shop listing has 3.3V 8MHZ selected. Blue board has red reset switch,
+    two twelve-pad rows, six programming pads and additional analog pads.
+electronics:
+  function: ATmega328P Pro Mini development board, 3.3 V 8 MHz option.
+  matching_notes: Selected image and seller identify 3.3 V / 8 MHz; no USB connector.
+  unknowns: Oscillator marking, regulator, programming pin labels, analog pad locations and voltage limits
+    unverified.
+components:
+- item: Main side contacts
+  quantity: 24
+  marking: Printed digital, analog and power labels
+  status: unmatched
+- item: Programming contacts
+  quantity: 6
+  marking: DTR TXO RXI VCC GND GND as read
+  status: unmatched
+- item: Additional analog contacts
+  quantity: 5
+  marking: A4 A5 A6 A7 and GND
+  status: unmatched
+- item: Microcontroller
+  quantity: 1
+  marking: MEGA328P
+  status: unmatched
+- item: Reset button
+  quantity: 1
+  marking: Red button
+  status: unmatched
+supplementary_research:
+  query: pro mini 3.3v 8mhz red reset button 18 33 dimensions board pinout
+  result: General Pro Mini references report 18 × 33 mm but do not establish a positive physical revision
+    match; seller's dimensioned gallery depicts a different oscillator and reset area.

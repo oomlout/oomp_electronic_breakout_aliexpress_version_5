@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Pro Mini ATmega328P 3.3 V 8 MHz](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_pro_mini_atmega328p_3_3_volt_8_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Pro Mini ATmega328P 3.3 V 8 MHz](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_pro_mini_atmega328p_3_3_volt_8_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

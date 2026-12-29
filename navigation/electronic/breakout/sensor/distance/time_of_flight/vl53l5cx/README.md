@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [VL53L5CX Qwiic depth array](../../../../../../../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l5cx_qwiic_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](qwiic/red_pcb/aliexpress) | Listing only |
+|  | [VL53L5CX Qwiic depth array](../../../../../../../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l5cx_qwiic_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](qwiic/red_pcb/aliexpress/) | Listing only |

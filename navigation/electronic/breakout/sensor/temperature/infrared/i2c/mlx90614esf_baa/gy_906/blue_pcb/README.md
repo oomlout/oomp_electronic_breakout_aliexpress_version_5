@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-906 BAA infrared temperature sensor](../../../../../../../../../../config/part_details/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/working.yaml)<br>11.7 × 16.7 mm · [Record](aliexpress) | Listing only |
+|  | [GY-906 BAA infrared temperature sensor](../../../../../../../../../../config/part_details/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/working.yaml)<br>11.7 × 16.7 mm · [Record](aliexpress/) | Listing only |

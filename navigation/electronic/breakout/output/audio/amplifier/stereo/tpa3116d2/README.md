@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [XY-502 TPA3116D2 stereo amplifier](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](xy_502/blue_pcb/aliexpress) | Listing only |
+|  | [XY-502 TPA3116D2 stereo amplifier](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](xy_502/blue_pcb/aliexpress/) | Listing only |

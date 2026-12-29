@@ -10,6 +10,27 @@ def front():
                 bounds_px=[10,20,210,170], points_px={"J1.1":[30,50],"H1":[190,150]})
 
 
+def test_rear_adapter_uses_only_translation_after_reflection():
+    names = [f"J1.{i}" for i in range(1, 5)]
+    rows = dict(J1=dict(axis="x", points=names))
+    a = dict(front(), points_px=dict(zip(names, [[60,50],[85,50],[110,50],[135,50]])), rows=rows)
+    b = dict(image="Adapter", option="Blue", source="Adapter dimensions", error_px=.5,
+             face="rear", straight_on=True, size_mm=[10,6], bounds_px=[0,0,100,60],
+             points_px=dict(zip(names+["J2.1"], [[90,10],[65,10],[40,10],[15,10],[80,35]])),
+             rows=rows, daughterboard=dict(shared_row="J1", max_error_mm=.4))
+    result = measure(dict(views=[a,b]))[1]
+    assert result["size_mm"] == [20,15]
+    assert result["calibration"]["translation_mm"] == pytest.approx([4,2])
+    assert result["calibration"]["anchors"] == ["J1.2","J1.3"]
+    assert result["points_mm"]["J2.1"] == pytest.approx([6,5.5])
+    for change in (dict(face="front"), dict(rows={}), dict(straight_on=False),
+                   dict(daughterboard=dict(shared_row="J1", max_error_mm=1.3)),
+                   dict(points_px={**b["points_px"],"J1.4":[21,10]}),
+                   dict(points_px=dict(zip(names, [[15,10],[40,10],[65,10],[90,10]])))):
+        with pytest.raises(ValueError):
+            measure(dict(views=[a,dict(b,**change)]))
+
+
 def test_pitch_span_and_reverse():
     a=front()
     b=dict(a,image="Reverse",face="rear",span_mm=5,reference_px=[[30,90],[80,90]],
@@ -92,6 +113,21 @@ def test_quarter_turn_precedes_rear_mirror():
                    dict(bounds_px=[210,20,10,170])):
         with pytest.raises(ValueError):
             measure(dict(views=[dict(view,**change)]))
+
+
+def test_circular_cutout_observations_use_top_left_frame():
+    view = front()
+    view["points_px"]["C2"] = [80, 60]
+    board = dict(photo_metrology=dict(views=[view]), study_review=dict(option="Blue"),
+                 breakout_pcb_width=20, breakout_pcb_height=15, mounting_holes=[[8,-5.5]],
+                 interface=dict(kind="mixed",connectors=[]),
+                 breakout_outline=dict(cutouts=[[[1,1],[2,1],[2,2],[1,1]],
+                                                dict(center=[7,4], diameter=1)]))
+    reports = check_board(board)
+    assert "2/2 modelled centres" in next(view_coverage(board, reports))
+    board["breakout_outline"]["cutouts"][1]["center"] = [7,11]
+    with pytest.raises(ValueError, match="C2"):
+        check_board(board)
 
 
 def test_study_validation():
@@ -360,3 +396,16 @@ def test_perspective_with_check():
         invalid["plane"].update(change)
         with pytest.raises(ValueError):
             measure(dict(views=[invalid]))
+
+
+def test_profile_web_uses_cutout_and_combined_reading_error():
+    board = dict(breakout_pcb_width=20,breakout_pcb_height=12,hole_diameter_mm=2,
+                 mounting_holes=[[-3,2],[7,-1]],breakout_outline=dict(
+                     outer=[[0,0],[20,0],[20,12],[0,12],[0,0]],
+                     cutouts=[dict(center=[9.4,4],diameter=2)]))
+    reports = [dict(image='face',points_mm={'H1':[7,4],'H2':[17,7]},reading_error_mm=[.3,.3])]
+    warnings = list(mounting_warnings(board,reports))
+    assert len(warnings)==3
+    assert "H1 nominal profile web 0.40" in warnings[0]
+    assert "within 0.42" in warnings[1]
+    assert "H2 nominal profile web 2.00" in warnings[2]

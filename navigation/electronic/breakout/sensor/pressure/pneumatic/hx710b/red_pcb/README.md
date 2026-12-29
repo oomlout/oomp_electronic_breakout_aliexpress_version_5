@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HX710B pneumatic pressure sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_pressure_pneumatic_hx710b_red_pcb_aliexpress/working.yaml)<br>19 × 18 mm · [Record](aliexpress) | Listing only |
+|  | [HX710B pneumatic pressure sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_pressure_pneumatic_hx710b_red_pcb_aliexpress/working.yaml)<br>19 × 18 mm · [Record](aliexpress/) | Listing only |

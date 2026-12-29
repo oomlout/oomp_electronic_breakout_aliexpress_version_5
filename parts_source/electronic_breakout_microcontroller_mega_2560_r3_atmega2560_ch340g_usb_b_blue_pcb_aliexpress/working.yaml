@@ -1,5 +1,30 @@
+components:
+- item: MCU
+  marking: ATmega2560 per seller
+  quantity: 1
+  status: unmatched
+- item: USB serial IC
+  marking: CH340G per seller
+  quantity: 1
+  status: unmatched
+- item: USB-B connector
+  marking: USB-B
+  quantity: 1
+  status: unmatched
+- item: Barrel power connector
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Shield socket banks
+  marking: Multiple rows
+  quantity: 1
+  status: unmatched
 description: Full-length Mega development board with USB-B serial interface, barrel
   input and shield sockets along three sides.
+electronics:
+  function: ATmega2560 development board with USB serial.
+  matching_notes: Seller identifies ATmega2560-16AU and CH340G; markings need verification.
+  unknowns: Exact revision, shield contact geometry and mounting geometry.
 identity_evidence: Mega2560 CH340g selected, gallery 8. MEGA 2560, Atmel logo, AVR
   package, red reset and USB-B. Exclude the default green expansion kit matching the
   shield category at N050, Pro boards, WiFi models and cables.
@@ -24,6 +49,17 @@ open_questions:
 part_number_aliexpress: '1005008973924627'
 sources:
   listing: https://www.aliexpress.com/item/1005008973924627.html
+study_review:
+  checked: '2026-12-29'
+  evidence: 'Live Good Luck listing: selected Mega2560 CH340g shows blue full-length
+    board with USB-B, barrel jack and three banks of shield sockets. The default extended
+    DIY kit and other options are different.'
+  option: Mega2560 CH340g
+supplementary_research:
+  query: mega 2560 CH340G USB B board dimensions mounting hole diagram
+  result: Focused search found general Mega references and mounts but no dimensioned
+    rear view positively matched to selected CH340G revision. Pro and shield sizes
+    in listing do not establish this PCB.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

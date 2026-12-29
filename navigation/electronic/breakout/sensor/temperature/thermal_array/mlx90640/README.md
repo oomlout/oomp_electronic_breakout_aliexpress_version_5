@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-MCU90640 thermal array with BAA lens](../../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_mlx90640_baa_gy_mcu90640_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](baa/gy_mcu90640/black_pcb/aliexpress) | Listing only |
+|  | [GY-MCU90640 thermal array with BAA lens](../../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_mlx90640_baa_gy_mcu90640_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](baa/gy_mcu90640/black_pcb/aliexpress/) | Listing only |

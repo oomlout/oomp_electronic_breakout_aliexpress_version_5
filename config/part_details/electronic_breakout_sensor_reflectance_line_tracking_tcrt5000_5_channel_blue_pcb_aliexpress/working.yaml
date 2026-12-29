@@ -15,38 +15,69 @@ sources:
 title: Five-channel TCRT5000 line sensor
 description: Linear array of five infrared reflectance sensors with per-channel indicators.
 variant: Five-channel TCRT5000 array
-identity_evidence: "Sole five-channel variant. Gallery 2\u20136 show five optical\
-  \ pairs, two oblong slots and central seven-pin angled header. Gallery 1 IC marked\
-  \ 74HC14D. Distinct from single-channel reflectance modules."
+identity_evidence: Sole five-channel variant. Gallery 2–6 show five optical pairs, two oblong slots and
+  central seven-pin angled header. Gallery 1 IC marked 74HC14D. Distinct from single-channel reflectance
+  modules.
 listing_review:
   checked: '2026-12-29'
   item: '1005012056969863'
   store: WAVGAT authorization Store
   selected_variant: Five-channel TCRT5000 array
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Description 3 schematic shows 100 \u03A9 emitter resistors, 10 k\u03A9 pull-ups\
-    \ and five 74HC14 sections between AOUT and DOUT. Five output indicators and one\
-    \ power indicator."
+  - Description 3 schematic shows 100 Ω emitter resistors, 10 kΩ pull-ups and five 74HC14 sections between
+    AOUT and DOUT. Five output indicators and one power indicator.
   conflicts:
-  - Text claims analogue outputs but schematic feeds DOUT to P1. P1 names VCC then
-    GND while square pad is labelled GND in panel 2. Specs mention 3.3 V and 5 V,
-    silk says 5V.
+  - Text claims analogue outputs but schematic feeds DOUT to P1. P1 names VCC then GND while square pad
+    is labelled GND in panel 2. Specs mention 3.3 V and 5 V, silk says 5V.
 breakout_pcb_width: 96.5
 breakout_pcb_height: 20.5
 geometry_evidence:
-  source: Description 2 dimension view, sensor face with pins down. Nominal mm, no
-    tolerance.
+  source: Description 2 dimension view, sensor face with pins down. Nominal mm, no tolerance.
   slot_count: 2
   slot_width_mm: 3.6
   slot_outer_span_mm: 86.5
   slot_inner_gap_mm: 45.5
   slot_length_if_symmetric_mm: 20.5
 observed_interface:
-  reference: Description 2 optical face with header below, left to right. Verify against
-    physical unit.
+  reference: Description 2 optical face with header below, left to right. Verify against physical unit.
   row: OUT5 OUT4 OUT3 OUT2 OUT1 5V GND
 open_questions:
-- Trace supply order and output polarity before connecting. Verify slot end centres,
-  sensor spacing, optical height, pin pitch and header overhang.
+- Trace supply order and output polarity before connecting. Verify slot end centres, sensor spacing, optical
+  height, pin pitch and header overhang.
+study_review:
+  checked: '2026-12-29'
+  option: Five-channel TCRT5000 array
+  evidence: WAVGAT single five-channel array; gallery shows five IR sensor pairs, two mounting slots,
+    central seven-pin right-angle header, 74HC14D and indicators.
+electronics:
+  function: Five-channel IR reflectance line-tracking sensor array.
+  matching_notes: Seller schematic shows five 74HC14 stages and digital output channels; text also claims
+    analogue outputs.
+  unknowns: Supply order conflicts between seller pin diagram and schematic; output type, polarity and
+    supply limits need confirmation.
+components:
+- item: Output header
+  quantity: 7
+  marking: Five output labels plus 5V and GND; supply order to verify
+  status: unmatched
+- item: IR reflective sensor pairs
+  quantity: 5
+  marking: TCRT5000 per listing
+  status: unmatched
+- item: Schmitt trigger IC
+  quantity: 1
+  marking: 74HC14D
+  status: unmatched
+- item: Mounting slots
+  quantity: 2
+  marking: Oblong
+  status: unmatched
+- item: Status indicators
+  quantity: 6
+  marking: Five channels and power
+  status: unmatched
+supplementary_research:
+  query: 96.5 20.5 TCRT5000 74HC14 five tracking pinout
+  result: Focused search did not return a matched pinout; selected listing includes conflicting supply-pin
+    labels and unclear exact slot endpoints.

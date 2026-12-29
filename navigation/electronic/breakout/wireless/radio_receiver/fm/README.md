@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TEA5767 stereo FM receiver](../../../../../../config/part_details/electronic_breakout_wireless_radio_receiver_fm_i2c_tea5767_blue_pcb_aliexpress/working.yaml)<br>30 × 30 mm · [Record](i2c/tea5767/blue_pcb/aliexpress) | Listing only |
+|  | [TEA5767 stereo FM receiver](../../../../../../config/part_details/electronic_breakout_wireless_radio_receiver_fm_i2c_tea5767_blue_pcb_aliexpress/working.yaml)<br>30 × 30 mm · [Record](i2c/tea5767/blue_pcb/aliexpress/) | Listing only |

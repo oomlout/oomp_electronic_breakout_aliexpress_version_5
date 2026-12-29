@@ -1,0 +1,53 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: timekeeping
+taxonomy_5: rtc
+taxonomy_6: ds1302
+taxonomy_7: mh_real_time_clock_modules_2
+taxonomy_8: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N224
+webpage_aliexpress: https://www.aliexpress.com/item/1005006627321251.html
+part_number_aliexpress: '1005006627321251'
+sources:
+  listing: https://www.aliexpress.com/item/1005006627321251.html
+title: DS1302 three-wire clock module
+description: Green MH-Real-Time Clock Modules - 2 carrier with an eight-pin socket,
+  backup cell holder and single five-pin row.
+variant: 1pc DS1302
+identity_evidence: 1pc DS1302 read back. G7 explicitly identifies the rectangular
+  green board. G2 and D2 show the rear. Exclude blue Tiny RTC DS1307 and multipacks.
+  Unlike DS3231 and HW-689 this has CLK DAT RST.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006627321251'
+  store: TENSTAR ROBOT Store
+  selected_variant: 1pc DS1302
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G7 shows empty holder at right, horizontal crystal, four bores and socketed eight-lead
+    device. Seller describes a three-wire interface.
+  - G6 in-hand image has same MH legend. Title says without battery.
+  conflicts:
+  - G7 and G9 arrows give approximately 43 by 23 mm. Prose gives 42 by 24 by 12 mm
+    maximum and mentions CR2032. Prefer option arrows pending measurement. DS1307
+    I2C text is for another design.
+open_questions:
+- Check PCB size against bore and header spans, holder clearance, exact chip and battery
+  circuitry.
+breakout_pcb_width: 43
+breakout_pcb_height: 23
+hole_diameter_mm: 3.1
+geometry_evidence: G7 approximate bare-board arrows with holder at right. Prose differs
+  by 1 mm along each axis and reports four holes about 3.1 mm diameter. No specified
+  tolerance.
+observed_interface:
+  reference: G7 component side, left header from top
+  row:
+  - VCC
+  - GND
+  - CLK
+  - DAT
+  - RST

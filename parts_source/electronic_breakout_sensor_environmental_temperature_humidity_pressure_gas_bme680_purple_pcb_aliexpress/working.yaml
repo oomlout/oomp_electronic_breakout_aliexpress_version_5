@@ -1,14 +1,168 @@
+breakout_outline:
+  outer:
+  - - 0
+    - 0
+  - - 12.5
+    - 0
+  - - 14
+    - 1.5
+  - - 14
+    - 4.45
+  - to:
+    - 15.05
+    - 5.5
+    via:
+    - 14.307538
+    - 5.192462
+  - - 18.5
+    - 5.5
+  - - 18.5
+    - 10.5
+  - - 15.05
+    - 10.5
+  - to:
+    - 14
+    - 11.55
+    via:
+    - 14.307538
+    - 10.807538
+  - - 14
+    - 14.5
+  - - 12.5
+    - 16
+  - - 0
+    - 16
+  - - 0
+    - 0
 breakout_pcb_height: 16
 breakout_pcb_width: 18.5
+components:
+- item: Header
+  marking: Six loose pins
+  quantity: 1
+  status: unmatched
+- item: Sensor
+  marking: BME680 rear silk
+  oomp: electronic_ic_sensor_gas_humidity_pressure_temperature_lga_8_bosch_sensortec_bme680
+  quantity: 1
+  status: candidate
+- item: Regulator candidate
+  marking: Possible 662K
+  quantity: 1
+  status: unmatched
+- item: Small IC
+  marking: Six terminals
+  quantity: 1
+  status: unmatched
+- item: Resistor network
+  marking: '103'
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: '103'
+  quantity: 2
+  status: unmatched
+- item: Capacitors
+  marking: Tan, value unknown
+  quantity: 3
+  status: unmatched
+coordinate_system: G3 component face up. Header left, tongue right. Millimetres from
+  upper left X right Y down. Mounting offsets from centre Y up.
+corner_radius_mm: 0
 description: Purple I2C and SPI breakout with a vented sensor on a narrow projection
   and a loose six-way header.
-geometry_evidence: Gallery 3 and identical panel 3. Sensor face up, header left, projection
-  right. Overall 18.50 x 16.0 mm, main body extends 14.0 mm to shoulder and projection
-  is 5.0 mm across. Seller nominal, no tolerance given.
+electronics:
+  function: Environmental sensor for temperature, humidity, pressure and gas response.
+  matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    conflicts with first pad and edge web. OOMP BME680 LGA8 consistent with carrier
+    label. No exposed underside. Three-lead body could match XC6206, code inconclusive.
+  placement_assumption: Sensor side up, six bare holes, loose header omitted.
+  unknowns: Bore fit, package codes, address, voltage and translation, passives and
+    signal routing.
+geometry_evidence:
+  header: G2 five gaps average 2.579 front, 2.586 rear. About 0.19 mm reading error
+    on extents per face. Use 2.58 estimated for drawing only. 2.54 remains plausible.
+    VCC interior 20–22 px about 1 mm and round outer near 1.6 mm. Local straight 6-way
+    2.54 has first square and 1.70 lands, would leave about 0.31 mm to edge at x1.16
+    against 0.50 target. Reject copper. Strip shown loose.
+  holes: G2 front white interior x 67 to 112 at y343 and x316 to 361 at y342 about
+    46 pixels or 2.13 mm. Rear openings about 45 to 48 px. Tentative 2.15 mm. Ring
+    outer diameter about 3.1. Plating, ground connection and fastener head clearance
+    unverified. Average front and mirrored rear centres. Check tip, airflow and mounting
+    strain.
+  parts: G2 silver square about 66 px at (211,227). Vent near (197,242) in G2 and
+    toward top left in G3. Unreadable code. Three tan parts, three-terminal near VCC,
+    six-terminal package and eight-terminal 103 plus two separate 103. 10 k interpretation
+    provisional. Do not infer level shifter or pull-up nets.
+  registration: Gallery 3 and identical panel 3. Sensor face up, header left, projection
+    right. Overall 18.50 x 16.0 mm, main body extends 14.0 mm to shoulder and projection
+    is 5.0 mm across. Seller nominal, no tolerance given.
+  shape: G3 arrows nominal, tolerances and laminate unspecified. Thickness assumed.
+    G2 400 px wide and 345 high after rotation, projection about 106 px across. Main
+    shoulder near pixel y 289 implies 13.74 mm versus 14.0 arrow. Retain G3. Side
+    clips estimated 1.50 and inner radii 1.05. Thickness shadow excluded.
+hole_diameter_mm: 2.15
 identity_evidence: Selected BME680 Board. Gallery 2 and 6 rear read BME680, matching
   the two-hole carrier with a sensor tongue in gallery 1. Different outline and model
   from GY-BME280-3.3.
 intake_queue_id: N018
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header
+    label_edge: left
+    location_basis: G2 front and reflected rear. Bare row, round VCC. Strip separate.
+    location_only: true
+    marker_mm: 1.3
+    pad1_mm:
+    - 1.16
+    - 1.65
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.58
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - SCL
+    - SDA
+    - SDO
+    - CS
+  kind: mixed
+  mask: Purple
+  model_note: Six positions only, no copper or header drills.
+  mounting_note: Two estimated 2.15 mm holes. Leave the gas port clear.
+  numbering: Read down the left edge from VCC.
+  orientation: Sensor at right. Component side.
+  pin_descriptions:
+    CS: SPI select, low
+    GND: Ground return
+    SCL: I2C or SPI clock
+    SDA: I2C data or SPI SDI
+    SDO: SPI out or address
+    VCC: Supply, verify level
+  pinout_note: Verify supply and logic levels. Check SDO address strap and CS state
+    before use.
+  placement: Loose strip omitted.
+  row_order: VCC to CS. Local numbers.
+  survey:
+  - - Sensor
+    - Air port on tongue
+  - - I2C
+    - SDO sets address
+  - - SPI
+    - CS active low
+  - - Scope
+    - Header positions only
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -24,6 +178,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Goodsinzone Store
+mounting_holes:
+- - 2.03
+  - 5.65
+- - 2.1
+  - -5.86
 observed_interface:
   reference: Panel 3 left edge top to bottom, mirrored rear corroboration gallery
     6.
@@ -32,11 +191,469 @@ open_questions:
 - Confirm bore pattern, chamfers, header pitch, gas port clearance, sensor ID, voltage
   translation and I2C address straps.
 part_number_aliexpress: '1005010502150748'
+photo_metrology:
+  corroboration:
+  - error_mm: 0.01
+    independent: false
+    mm: 12.7
+    option: BME680 Board
+    source: OOMP straight six-position candidate at 2.54 mm, G2 loose strip. Comparison
+      only.
+    span:
+    - J1.1
+    - J1.6
+  views:
+  - bounds_px:
+    - 40.5
+    - 186
+    - 385.5
+    - 586
+    error_px: 2
+    face: front
+    image: G2 gallery-02.avif 800 square, front
+    option: BME680 Board
+    points_px:
+      H1:
+      - 90
+      - 343
+      H2:
+      - 339
+      - 342
+      J1.1:
+      - 76
+      - 561
+      J1.2:
+      - 132
+      - 561
+      J1.3:
+      - 187
+      - 561
+      J1.4:
+      - 243
+      - 561
+      J1.5:
+      - 298
+      - 561
+      J1.6:
+      - 354
+      - 561
+    rotate_cw: 90
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+    size_mm:
+    - 18.5
+    - 16
+    source: G3 18.50 overall including sensor projection by 16 mm along the header.
+      Manual pages 3 and 4 repeat views.
+    straight_on: true
+  - bounds_px:
+    - 415.5
+    - 46.5
+    - 759.5
+    - 445
+    error_px: 2
+    face: rear
+    image: G2 gallery-02.avif 800 square, rear
+    option: BME680 Board
+    points_px:
+      H1:
+      - 708
+      - 201
+      H2:
+      - 461
+      - 199
+      J1.1:
+      - 724
+      - 420
+      J1.2:
+      - 668
+      - 420
+      J1.3:
+      - 613
+      - 420
+      J1.4:
+      - 557
+      - 420
+      J1.5:
+      - 502
+      - 420
+      J1.6:
+      - 446
+      - 420
+    rotate_cw: 270
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+    size_mm:
+    - 18.5
+    - 16
+    source: G3 18.50 overall including sensor projection by 16 mm along the header.
+      Manual pages 3 and 4 repeat views.
+    straight_on: true
 seller_manual:
-  status: Unverified listing link.
+  status: Eight pages checked. BME680 name and both protocols, G2 and G3 repeated
+    on pages 3 and 4. Page 7 lists 3.3 to 5 V supply and interface speed claims, no
+    circuit or tolerance.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Saa9e90f635e04cdb88ea68ed429c7ed12.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010502150748.html
+study_geometry:
+  basis: G2 front projected package centres. Heights illustrative. Port shown as a
+    dark surface mark per G3, no airflow simulation. No rear packages visible. Confirm
+    adhesive, screws and enclosure clearance.
+  boxes:
+  - - Carrier
+    - graphite
+    - 16.6
+    - 7.92
+    - 0
+    - 3
+    - 3
+    - 0.21
+  - - Can
+    - silver
+    - 16.6
+    - 7.92
+    - 0.21
+    - 2.86
+    - 2.86
+    - 0.72
+  - - Reg
+    - charcoal
+    - 7.3
+    - 4.37
+    - 0.11
+    - 2.93
+    - 1.28
+    - 1.02
+  - - Six
+    - charcoal
+    - 10.03
+    - 7.98
+    - 0.11
+    - 2.06
+    - 1.35
+    - 0.78
+  - - Network
+    - charcoal
+    - 6.74
+    - 8.67
+    - 0.06
+    - 0.94
+    - 3.16
+    - 0.55
+  - - Leg0
+    - silver
+    - 6.35
+    - 5.51
+    - 0
+    - 0.46
+    - 1
+    - 0.28
+  - - Leg1
+    - silver
+    - 8.25
+    - 5.51
+    - 0
+    - 0.46
+    - 1
+    - 0.28
+  - - Leg2
+    - silver
+    - 7.3
+    - 3.23
+    - 0
+    - 0.46
+    - 1
+    - 0.28
+  - - Pin-1_0
+    - silver
+    - 9.23
+    - 6.95
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - Pin-1_1
+    - silver
+    - 10.03
+    - 6.95
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - Pin-1_2
+    - silver
+    - 10.83
+    - 6.95
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - R-1_0
+    - silver
+    - 5.87
+    - 7.47
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R-1_1
+    - silver
+    - 5.87
+    - 8.27
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R-1_2
+    - silver
+    - 5.87
+    - 9.07
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R-1_3
+    - silver
+    - 5.87
+    - 9.87
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - Pin1_0
+    - silver
+    - 9.23
+    - 9.01
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - Pin1_1
+    - silver
+    - 10.03
+    - 9.01
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - Pin1_2
+    - silver
+    - 10.83
+    - 9.01
+    - 0
+    - 0.34
+    - 0.72
+    - 0.28
+  - - R1_0
+    - silver
+    - 7.61
+    - 7.47
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R1_1
+    - silver
+    - 7.61
+    - 8.27
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R1_2
+    - silver
+    - 7.61
+    - 9.07
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - R1_3
+    - silver
+    - 7.61
+    - 9.87
+    - 0
+    - 0.8
+    - 0.4
+    - 0.2
+  - - Chip0
+    - ivory
+    - 6.9
+    - 1.5
+    - 0
+    - 1.58
+    - 0.87
+    - 0.58
+  - - End0_-1
+    - silver
+    - 5.91
+    - 1.5
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - End0_1
+    - silver
+    - 7.89
+    - 1.5
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - Chip1
+    - charcoal
+    - 6.9
+    - 11.94
+    - 0
+    - 1.58
+    - 0.87
+    - 0.58
+  - - End1_-1
+    - silver
+    - 5.91
+    - 11.94
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - End1_1
+    - silver
+    - 7.89
+    - 11.94
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - Chip2
+    - charcoal
+    - 6.9
+    - 14.54
+    - 0
+    - 1.58
+    - 0.87
+    - 0.58
+  - - End2_-1
+    - silver
+    - 5.91
+    - 14.54
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - End2_1
+    - silver
+    - 7.89
+    - 14.54
+    - 0
+    - 0.4
+    - 0.87
+    - 0.58
+  - - Chip3
+    - ivory
+    - 12.07
+    - 7.9
+    - 0
+    - 0.87
+    - 1.58
+    - 0.58
+  - - End3_-1
+    - silver
+    - 12.07
+    - 6.91
+    - 0
+    - 0.87
+    - 0.4
+    - 0.58
+  - - End3_1
+    - silver
+    - 12.07
+    - 8.89
+    - 0
+    - 0.87
+    - 0.4
+    - 0.58
+  - - Chip4
+    - ivory
+    - 13.69
+    - 7.9
+    - 0
+    - 0.87
+    - 1.58
+    - 0.58
+  - - End4_-1
+    - silver
+    - 13.69
+    - 6.91
+    - 0
+    - 0.87
+    - 0.4
+    - 0.58
+  - - End4_1
+    - silver
+    - 13.69
+    - 8.89
+    - 0
+    - 0.87
+    - 0.4
+    - 0.58
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Vent
+    - charcoal
+    - 15.92
+    - 7.27
+    - 0.93
+    - 0.18
+    - 0.02
+study_review:
+  checked: '2026-12-29'
+  evidence: Goodsinzone Store 1005010502150748 BME680 Board only. Rechecked selected
+    G1 zoom, all seven gallery views, specifications and eight description panels.
+    Capture 20261229T151916328444Z. G7 repeats G1, D1–6 repeat corresponding gallery
+    and D7–8 store information. Manual repeats same photographs. Vented metal can
+    with dark hole and faint code, tongue right, mounting rings yellow-white in glare.
+    G2 and G6 BME680 rear silk. G3 apparent 662K or similar, unreadable six-terminal
+    part.
+  option: BME680 Board
+supplementary_reviews:
+- checked: '2026-12-29'
+  next_check: Check bore and ring diameters, row pitch, sensor identification, level
+    translation, supply limits and CS and SDO resistor connections. Keep port exposed.
+  option: BME680 Board
+  primary: https://www.aliexpress.com/item/1005010502150748.html
+  question: What bus roles and mounting dimensions can be established for this six-pin
+    carrier?
+  sources:
+  - finding: Pages 38 and 44. CSB high selects I2C, SDO selects address 0x76 low or
+      0x77 high. Four wire SPI uses SDO as data out, three wire uses SDI bidirectionally.
+      Sensor VDD and VDDIO maximum operating voltage 3.6 V.
+    match: BME680 sensor family per rear silk and manual. No carrier schematic.
+    status: matched
+    url: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme680-ds001.pdf
+    use: Reference only. Check actual regulator and level conversion before applying
+      power. Seller supply wording cannot establish 5 V logic compatibility.
+  - finding: Central sensor and two white easyC sockets.
+    match: Also purple with two holes, different carrier.
+    status: conflict
+    url: https://www.mouser.com/catalog/specsheets/Soldered_333035.pdf
+    use: Reject mounting pattern, voltage and pinout transfer.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -52,6 +669,7 @@ taxonomy_6: bme680
 taxonomy_7: purple_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: BME680 temperature, humidity, pressure and gas module
 variant: BME680 Board
 webpage_aliexpress: https://www.aliexpress.com/item/1005010502150748.html

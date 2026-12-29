@@ -4,12 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Rmii](rmii/) (1) · [Spi](spi/) (2)
+[Rmii](rmii/) (1) · [Spi](spi/) (3)
 
-3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+4 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LAN8720 RMII Ethernet PHY](../../../../../config/part_details/electronic_breakout_interface_ethernet_rmii_lan8720_straight_header_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](rmii/lan8720/straight_header/black_pcb/aliexpress) | Listing only |
-|  | [W5100 Ethernet and microSD shield](../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.8 × 53.4 mm · [Record](spi/w5100/uno_shield/blue_pcb/aliexpress) | Listing only |
+|  | [LAN8720 RMII Ethernet PHY](../../../../../config/part_details/electronic_breakout_interface_ethernet_rmii_lan8720_straight_header_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](rmii/lan8720/straight_header/black_pcb/aliexpress/) | Listing only |
+|  | [Mini ENC28J60 Ethernet module](../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](spi/enc28j60/mini/blue_pcb/aliexpress/) | Listing only |
+|  | [W5100 Ethernet and microSD shield](../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.8 × 53.4 mm · [Record](spi/w5100/uno_shield/blue_pcb/aliexpress/) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/"><img width="150" alt="W5500 Ethernet module with RJ45 socket" src="../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [W5500 Ethernet module with RJ45 socket](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/)<br>25 × 23 mm · [Record](spi/w5500/rj45/green_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

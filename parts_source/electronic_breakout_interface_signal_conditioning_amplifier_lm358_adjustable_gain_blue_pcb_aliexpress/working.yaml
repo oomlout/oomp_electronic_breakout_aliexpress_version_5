@@ -1,12 +1,96 @@
 breakout_pcb_height: 13.3
 breakout_pcb_width: 32.7
+components:
+- item: Header contacts
+  marking: GND OUT IN VCC
+  quantity: 4
+  status: unmatched
+- item: Operational amplifier
+  marking: LM358 per listing
+  quantity: 1
+  status: unmatched
+- item: Adjustable trimmer
+  marking: '103'
+  quantity: 1
+  status: unmatched
+- item: Indicator LED
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Passive components
+  marking: Values partly visible; verify
+  status: unmatched
+coordinate_system: Component face, header left, trimmer right. X right and Y down
+  from upper-left in mm.
+corner_radius_mm: 0.2
 description: Conditions a weak analogue signal using an adjustable DC amplifier.
-geometry_evidence: Description property 7, nominal mm with trimmer right, no tolerance
-  supplied.
+electronics:
+  function: Adjustable-gain weak analogue signal amplifier.
+  matching_notes: LM358 per listing, trimmer 103; seller describes 100x design.
+  unknowns: Seller cites both 3.3–12 V and 5–12 V; operating limits, gain range and
+    actual component markings unverified.
+geometry_evidence: Seller description nominal 32.7 x 13.3 mm. Gallery top view suggests
+  first contact x about 0.8 mm and y about 3.0 mm, 2.54 mm pitch assumed. Thickness
+  and corner radius illustrative; socket height and actual dimensions require measurement.
 identity_evidence: Single LIZAO LM358 board. Gallery 1 shows eight-lead IC, four-pin
   header beside LED and blue screw trimmer opposite. Different from LM386 audio and
   microphone amplifier layouts.
 intake_queue_id: N097
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    label_edge: left
+    location_basis: Gallery top view; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 0.8
+    - 3.0
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    - OUT
+    - IN
+    - VCC
+  kind: mixed
+  mask: Blue
+  model_note: Dimensions seller nominal and contact offsets photo-estimated.
+  mounting_note: No separate mounting holes visible.
+  numbering: Header top to bottom.
+  orientation: Component face, trimmer right, header left.
+  pin_descriptions:
+    GND: Ground return.
+    IN: Amplifier analogue input; input range unverified.
+    OUT: Amplifier analogue output; voltage limits unverified.
+    VCC: Supply input; conflicting seller ranges require verification.
+  pin_names:
+    GND: GND
+    IN: IN
+    OUT: OUT
+    VCC: VCC
+  pinout_note: Verify supply and signal limits before use.
+  placement: Contact locations only.
+  row_order: GND OUT IN VCC.
+  survey:
+  - - Amplifier
+    - LM358 per listing
+  - - Adjustment
+    - 103 trimmer
+  - - Contact row
+    - Four pins
+  - - Geometry
+    - Seller nominal and photo offsets
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -20,6 +104,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: WAVGAT authorization Store
+mounting_holes: []
 observed_interface:
   reference: Gallery 1, component face with header at top left to right
   row: VCC IN OUT GND
@@ -29,6 +114,12 @@ open_questions:
 part_number_aliexpress: '1005012276373029'
 sources:
   listing: https://www.aliexpress.com/item/1005012276373029.html
+study_review:
+  checked: '2026-12-29'
+  evidence: WAVGAT single LIZAO LM358 module. Front gallery with trimmer right shows
+    four-contact row at left, GND OUT IN VCC from top to bottom; 103 trimmer and eight-pin
+    IC. Reverse gallery shows no separate mounting holes.
+  option: LM358 100x adjustable gain module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -44,6 +135,7 @@ taxonomy_6: lm358
 taxonomy_7: adjustable_gain
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: LM358 adjustable gain module
 variant: LM358 100x adjustable gain module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012276373029.html

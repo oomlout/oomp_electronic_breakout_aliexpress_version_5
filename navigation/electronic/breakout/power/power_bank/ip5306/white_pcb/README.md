@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [IP5306 charge and boost module](../../../../../../../config/part_details/electronic_breakout_power_power_bank_ip5306_white_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [IP5306 charge and boost module](../../../../../../../config/part_details/electronic_breakout_power_power_bank_ip5306_white_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |

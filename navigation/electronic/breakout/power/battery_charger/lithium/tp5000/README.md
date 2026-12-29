@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TP5000 selectable chemistry charger](../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5000_selectable_green_pcb_aliexpress/working.yaml)<br>26 × 19 mm · [Record](selectable/green_pcb/aliexpress) | Listing only |
+|  | [TP5000 selectable chemistry charger](../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5000_selectable_green_pcb_aliexpress/working.yaml)<br>26 × 19 mm · [Record](selectable/green_pcb/aliexpress/) | Listing only |

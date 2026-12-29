@@ -13,33 +13,58 @@ part_number_aliexpress: '1005009533049057'
 sources:
   listing: https://www.aliexpress.com/item/1005009533049057.html
 title: Keyes Screw Shield V2 for Uno, paired strips
-description: Two red extension strips with green screw terminals and stacking sockets
-  for the digital and power/analog sides of an Uno.
+description: Two red extension strips with green screw terminals and stacking sockets for the digital
+  and power/analog sides of an Uno.
 variant: Uno R3 Screw Shield V2 pair
-identity_evidence: Single paired product. Panel 4 reads keyes Screw Shield V2. Separate
-  18-terminal strips with black socket rows and yellow spacer strips, distinct from
-  the one-piece Mega board. Host excluded.
+identity_evidence: Single paired product. Panel 4 reads keyes Screw Shield V2. Separate 18-terminal strips
+  with black socket rows and yellow spacer strips, distinct from the one-piece Mega board. Host excluded.
 listing_review:
   checked: '2026-12-29'
   item: '1005009533049057'
   store: WAVGAT authorization Store
   selected_variant: Uno R3 Screw Shield V2 pair
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Panels 4\u20135 show digital strip with 8+10 sockets, terminal groups 8+8+2 and\
-    \ an open edge cutout. Power strip has 8+6 sockets, terminal groups 4+8+6 and\
-    \ a circular hole."
+  - Panels 4–5 show digital strip with 8+10 sockets, terminal groups 8+8+2 and an open edge cutout. Power
+    strip has 8+6 sockets, terminal groups 4+8+6 and a circular hole.
   conflicts:
-  - "Extra digital terminals are printed GND GND. Check routing before assigning any\
-    \ R3 I\xB2C functions. Apparent ARFF and NOLL labels need verification."
+  - Extra digital terminals are printed GND GND. Check routing before assigning any R3 I²C functions.
+    Apparent ARFF and NOLL labels need verification.
 observed_interface:
-  reference: Panel 4 as pictured, two individual strips facing viewer with sockets
-    above terminals. Left to right as printed.
+  reference: Panel 4 as pictured, two individual strips facing viewer with sockets above terminals. Left
+    to right as printed.
   digital: RX TX 2 3 4 5 6 7 | 8 9 10 11 12 13 GND ARFF | GND GND
-  power_analog: VIN GND 5V GND | NOLL IOREF RESET 3V3 5V GND GND VIN | A0 A1 A2 A3
-    A4 A5
+  power_analog: VIN GND 5V GND | NOLL IOREF RESET 3V3 5V GND GND VIN | A0 A1 A2 A3 A4 A5
 open_questions:
-- Measure both outlines, header offset and separation on host, terminal pitch, drill
-  and cutout centres. Confirm every extension net. Model two physical strips without
-  a fictitious bridge.
+- Measure both outlines, header offset and separation on host, terminal pitch, drill and cutout centres.
+  Confirm every extension net. Model two physical strips without a fictitious bridge.
+study_review:
+  checked: '2026-12-29'
+  option: Uno R3 Screw Shield V2 pair
+  evidence: Live WAVGAT listing shows two separate red terminal strips with green terminal blocks and
+    black stacking sockets, for Uno R3.
+electronics:
+  function: Two-piece Uno connector fan-out to screw terminals.
+  matching_notes: Keyes Screw Shield V2 pictured as two separate red boards.
+  unknowns: All terminal continuity and extra GND positions require checking.
+components:
+- item: Digital strip
+  quantity: 1
+  marking: Keyes Screw Shield V2
+  status: unmatched
+- item: Power and analog strip
+  quantity: 1
+  marking: Keyes Screw Shield V2
+  status: unmatched
+- item: Screw terminal positions
+  quantity: 36
+  marking: Separate rows, labels in observed_interface
+  status: unmatched
+- item: Stacking socket groups
+  quantity: 4
+  marking: 18 and 14 contacts total
+  status: unmatched
+supplementary_research:
+  query: keyes screw shield v2 uno two strip pcb dimensions
+  result: Search found Switch Electronics 27 × 71 mm claim for a similar shield, but scope and match to
+    each separate PCB are unclear. Do not treat it as either strip outline.

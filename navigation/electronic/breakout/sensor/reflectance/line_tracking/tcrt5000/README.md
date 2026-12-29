@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Five-channel TCRT5000 line sensor](../../../../../../../config/part_details/electronic_breakout_sensor_reflectance_line_tracking_tcrt5000_5_channel_blue_pcb_aliexpress/working.yaml)<br>96.5 × 20.5 mm · [Record](5_channel/blue_pcb/aliexpress) | Listing only |
+|  | [Five-channel TCRT5000 line sensor](../../../../../../../config/part_details/electronic_breakout_sensor_reflectance_line_tracking_tcrt5000_5_channel_blue_pcb_aliexpress/working.yaml)<br>96.5 × 20.5 mm · [Record](5_channel/blue_pcb/aliexpress/) | Listing only |

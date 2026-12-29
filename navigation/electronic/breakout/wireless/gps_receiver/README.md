@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Neo 6m](neo_6m/) (1)
+[Bn 220](bn_220/) (1) · [Neo 6m](neo_6m/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [BN-220 GNSS receiver](../../../../../config/part_details/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bn_220/integrated_antenna/blue_pcb/aliexpress/) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/"><img width="150" alt="NEO-6M GPS receiver carrier with ceramic antenna" src="../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [NEO-6M GPS receiver carrier with ceramic antenna](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/)<br>25 × 35 mm · [Record](neo_6m/gy_neo6mv2/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_wireless_gps_receiver_neo_6m_gy_neo6mv2_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

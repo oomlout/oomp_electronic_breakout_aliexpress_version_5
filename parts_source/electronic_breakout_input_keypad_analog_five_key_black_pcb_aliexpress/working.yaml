@@ -1,8 +1,98 @@
+breakout_pcb_height: 45.9
+breakout_pcb_width: 22.9
+components:
+- item: Three-way connector contacts
+  marking: G V S
+  quantity: 3
+  status: unmatched
+- item: Tactile switches
+  marking: Five buttons
+  quantity: 5
+  status: unmatched
+- item: Resistors
+  marking: Values unread
+  quantity: 5
+  status: unmatched
+- item: Three-conductor cable
+  marking: Loose, red black yellow
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Plated
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face, connector bottom; contacts use upper-left origin
+  X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 2.5
 description: Five tactile switches share one analogue signal on a three-wire cable.
+electronics:
+  function: Five tactile buttons share an analogue output via resistor network.
+  matching_notes: Selected bare-board option includes 3-wire cable; connector labels
+    G V S visible in front image.
+  unknowns: Resistor values, ADC thresholds, supply limits, connector series and actual
+    2.5 mm pitch need confirmation.
+geometry_evidence: 'Provisional gallery 5 estimate: PCB approximately 206 x 413 pixels;
+  connector contacts approximately 22.5 pixels apart, assumed seller 2.5 mm pitch,
+  yielding approximately 22.9 x 45.9 mm. Hole centres and diameter estimated from
+  same view; raised contacts, cropping and perspective introduce uncertainty. Thickness
+  and corner radius illustrative. Measure sample before fit.'
+hole_diameter_mm: 4.5
 identity_evidence: Selected 3P Wire w o Housing. Gallery 8 shows the AD Key marking,
   cross of four switches with a fifth alongside, green three-way connector and loose
   cable. Unlike the 4×4 matrix and LCD keypad shields.
 intake_queue_id: N094
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Three-way connector contacts
+    label_edge: bottom
+    location_basis: Gallery 5 contact centres, 2.5 mm pitch assumed from seller connector
+      description.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 8.8
+    - 39.4
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.5
+    ref: J1
+    signals:
+    - G
+    - V
+    - S
+  kind: mixed
+  mask: Black
+  model_note: Photo-estimated dimensions and connector pitch require physical confirmation.
+  mounting_note: Two hole centres estimated from gallery image.
+  numbering: Connector left to right.
+  orientation: Component face, connector bottom.
+  pin_descriptions:
+    G: Ground return label; verify wiring.
+    S: Analogue key signal; resistor thresholds unverified.
+    V: Supply label; seller claims 5 V, verify limits.
+  pin_names:
+    G: G
+    S: S
+    V: V
+  pinout_note: G V S read from silk; confirm supply voltage and resistor thresholds.
+  placement: Location markers only; cable omitted.
+  row_order: G V S.
+  survey:
+  - - Switches
+    - Five tactile keys
+  - - Connector
+    - Three positions G V S
+  - - Scale
+    - Assumed 2.5 mm connector pitch
+  - - Geometry
+    - Photo estimate
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -16,6 +106,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: SNVI Snvi Store Official Store
+mounting_holes:
+- - -7.8
+  - -10.3
+- - 7.7
+  - -10.3
 open_questions:
 - Check connector family, pitch and ground, supply and signal order. Establish resistor
   values and key voltage thresholds. Verify outline, hole centres, switch travel and
@@ -26,6 +121,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S84297191279a45038364307bb7d079189.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010181873599.html
+study_review:
+  checked: '2026-12-29'
+  evidence: SNVI selected 3P Wire w o Housing; enlarged gallery 5 bare black board
+    shows five switches, AD Key marking, two holes and green connector labelled G
+    V S left to right.
+  option: 3P Wire w o Housing
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -41,6 +142,7 @@ taxonomy_6: five_key
 taxonomy_7: black_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: Five-button analogue keypad
 variant: 3P Wire w o Housing
 webpage_aliexpress: https://www.aliexpress.com/item/1005010181873599.html

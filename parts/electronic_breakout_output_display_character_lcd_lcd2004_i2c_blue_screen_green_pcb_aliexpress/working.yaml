@@ -1,0 +1,2706 @@
+bip_39_2_word_array:
+- oven
+- crucial
+bip_39_2_word_no_space: ovencrucial
+bip_39_2_word_space: oven crucial
+bip_39_2_word_underscore: oven_crucial
+bip_39_3_word_array:
+- oven
+- crucial
+- face
+bip_39_3_word_no_space: ovencrucialface
+bip_39_3_word_space: oven crucial face
+bip_39_3_word_underscore: oven_crucial_face
+bip_39_4_word_array:
+- oven
+- crucial
+- face
+- fossil
+bip_39_4_word_no_space: ovencrucialfacefossil
+bip_39_4_word_space: oven crucial face fossil
+bip_39_4_word_underscore: oven_crucial_face_fossil
+bip_39_full_array:
+- oven
+- crucial
+- face
+- fossil
+- spatial
+- make
+- badge
+- script
+- giggle
+- tunnel
+- wrong
+- clip
+bip_39_full_no_space: ovencrucialfacefossilspatialmakebadgescriptgiggletunnelwrongclip
+bip_39_full_space: oven crucial face fossil spatial make badge script giggle tunnel
+    wrong clip
+bip_39_full_underscore: oven_crucial_face_fossil_spatial_make_badge_script_giggle_tunnel_wrong_clip
+breakout_pcb_height: 60
+breakout_pcb_width: 98
+components:
+-   item: LCD strip
+    marking: 16 joined
+    quantity: 1
+    status: unmatched
+-   item: Host header
+    marking: 4 bent posts
+    quantity: 1
+    status: unmatched
+-   item: Backlight link
+    marking: LED shunt
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Lamp tails
+    quantity: 2
+    status: unmatched
+-   item: LCD links
+    marking: J1 J2
+    quantity: 2
+    status: unmatched
+-   item: Address links
+    marking: A0 A1 A2
+    quantity: 3
+    status: unmatched
+-   item: Display
+    marking: 2004A
+    quantity: 1
+    status: unmatched
+-   item: Resin packages
+    marking: U1 to U5
+    quantity: 5
+    status: unmatched
+-   item: Adapter
+    marking: MH
+    quantity: 1
+    status: unmatched
+-   item: Expander
+    marking: PCF8574 family candidate
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: POWER
+    quantity: 1
+    status: unmatched
+-   item: Transistor
+    marking: '8050'
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: Blue
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: C and R references
+    status: unmatched
+coordinate_system: D9 Blue up with 16 joints at top left. X right Y down from upper
+    left in mm. Hole offsets from centre with Y up. Mirror rear horizontally.
+corner_radius_mm: 0
+description: Green 20 by 4 character display with blue screen, black bezel and fitted
+    MH serial adapter.
+directory: parts/electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+electronics:
+    function: "Blue 20 \xD7 4 display with I2C adapter."
+    matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+        span 38.1, 4 and 2 pin equivalents 7.62 and 2.54. No bare holes for drill
+        confirmation, host and shunt right angle and raised on second PCB. Use locations
+        only.
+    placement_assumption: Backpack at top left behind display, 16 joined positions.
+    unknowns: Link assignments, address, controller, drill and clearance unknown.
+geometry_evidence:
+    adapter: "Rear matching MH proxy, not an exact identity. D4 inset checked independently\
+        \ on 41.5 \xD7 19 frame at 392,230 660,115 743,201 461,338. Left joint at\
+        \ 408,230 maps 1.74,1.04. A0 to A2 near 657,216 673,209 689,201 map x30.29\
+        \ 32.77 35.39 near y15.4, compared G7 x30.29 32.77 35.09 near y15.9. Host\
+        \ posts raised, trimmer masks several joints. G7 to D9 maximum joint discrepancy\
+        \ 0.405 mm. D8 J1/J2 centres roughly 9.22,52.05 and 8.47,54.42 after reflection.\
+        \ Each appears bisected so two estimated halves per disc. Unknown connection\
+        \ and function. D8 lamp tails on right. Polarity unresolved."
+    holes: D9 connected white openings near four hole centres (all RGB >233 in 800
+        square, start 3 px below centres), projected horizontal extents 3.14,2.60,2.99,2.20
+        mm. D8 3.00,2.26,3.25,2.45. Obliquity hides part of each opening. Estimate
+        3.0 mm, not a drill specification. Check plating, rim, edge clearance and
+        tab slots before mounting.
+    parts: "D4 MH address pairs A0, A1, A2. Expander logo visible, suffix too soft.\
+        \ POWER indicator, 8050, 3362 style trimmer and 16 leads. D8 J1 J2 test or\
+        \ solder links, U1\u20135 resin, R1\u20138 and RF sites, C1\u20134 positions\
+        \ and vacant IC pattern. Confirm values, population and internal links."
+    registration: null
+    scale: "98 \xD7 60 conditional on common 2004A outline in both reference drawings.\
+        \ D9 span 38.218 vs 38.1 and D8 left bore span within 0.292 of 55. Four 2.5\
+        \ margins consistent. Front mean 2.548 over 15. First solder projection 9.65,2.69\
+        \ and last 47.87,2.56. Use 9.7,2.6 and 2.54 pitch. 1.6 illustrative. PCB material\
+        \ and tolerances unknown."
+hole_diameter_mm: 3
+id: electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+identity_evidence: Selected Blue. Galleries 3 and 5 show the blue assembly. Gallery
+    4 and panel 6 show 2004A with five resin covers and rear adapter. Distinct from
+    the 1602 and loose backpack.
+intake_queue_id: N022
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_16
+        inventory_item: LCD strip
+        label_edge: top
+        location_basis: D9 solder centres only.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 9.7
+        - 2.6
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VSS
+        - VDD
+        - VO
+        - RS
+        - RW
+        - E
+        - D0
+        - D1
+        - D2
+        - D3
+        - D4
+        - D5
+        - D6
+        - D7
+        - A
+        - K
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Host header
+        label_edge: left
+        location_basis: Matching MH layout G7 projected through D9. D4 and D8 confirm
+            arrangement. Not drilled positions.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 9.55
+        - 7.01
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.55
+        rear_offset_mm: 6.6
+        ref: J2
+        signals:
+        - GND
+        - VCC
+        - SDA
+        - SCL
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Backlight link
+        label_edge: right
+        location_basis: Matching MH layout G7 projected through D9. D4 and D8 confirm
+            arrangement. Not drilled positions.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 48.65
+        - 8.63
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.7
+        rear_offset_mm: 6.6
+        ref: J3
+        signals:
+        - LK1
+        - LK2
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 96.55
+        - 21.94
+        pads:
+        - 1
+        pitch_mm: 2.5
+        ref: J4
+        signals:
+        - LT
+        size_mm:
+        - 1.4
+        - 2.5
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 96.37
+        - 37.71
+        pads:
+        - 1
+        pitch_mm: 2.5
+        ref: J5
+        signals:
+        - LB
+        size_mm:
+        - 1.4
+        - 2.5
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: LCD links
+        label_edge: bottom
+        location_basis: D8 visible bisected disc. Left then right in front projection.
+            Function unknown.
+        location_only: true
+        marker_mm: 0.54
+        pad1_mm:
+        - 8.73
+        - 52.1
+        pads:
+        - 1
+        - 2
+        pitch_mm: 0.89
+        ref: J6
+        signals:
+        - X1
+        - X2
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: LCD links
+        label_edge: bottom
+        location_basis: D8 visible bisected disc. Left then right in front projection.
+            Function unknown.
+        location_only: true
+        marker_mm: 0.54
+        pad1_mm:
+        - 8.07
+        - 54.36
+        pads:
+        - 1
+        - 2
+        pitch_mm: 0.88
+        ref: J7
+        signals:
+        - Y1
+        - Y2
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Address links
+        label_edge: top
+        location_basis: Matching MH layout G7 projected through D9. D4 and D8 confirm
+            arrangement. Not drilled positions.
+        location_only: true
+        marker_mm: 0.78
+        pad1_mm:
+        - 14.88
+        - 16.35
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.4
+        rear_offset_mm: 4
+        ref: J8
+        signals:
+        - A2T
+        - A1T
+        - A0T
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Address links
+        label_edge: bottom
+        location_basis: Matching MH layout G7 projected through D9. D4 and D8 confirm
+            arrangement. Not drilled positions.
+        location_only: true
+        marker_mm: 0.78
+        pad1_mm:
+        - 14.88
+        - 17.82
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.4
+        rear_offset_mm: 4
+        ref: J9
+        signals:
+        - A2B
+        - A1B
+        - A0B
+    detail_refs:
+    - J6
+    - J7
+    detail_title: A LCD links / B Address
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 11
+    kind: mixed
+    land_location_note: "D8 lamp tails estimated at 1.4 \xD7 2.5 mm on rear. Copper\
+        \ shape and polarity not established."
+    landscape_details: true
+    mask: Green
+    model_note: 34 markers only. Copper and contact drills unknown.
+    mounting_note: Four estimated bores. Allow for tabs and rear shunt.
+    numbering: Across from left and down. Rear mirrored.
+    orientation: Blue screen up. Rear contacts seen through the display.
+    pin_descriptions:
+        A: Backlight anode label
+        A0B: A0 lower link pad
+        A0T: A0 upper link pad
+        A1B: A1 lower link pad
+        A1T: A1 upper link pad
+        A2B: A2 lower link pad
+        A2T: A2 upper link pad
+        D0: LCD data bit 0
+        D1: LCD data bit 1
+        D2: LCD data bit 2
+        D3: LCD data bit 3
+        D4: LCD data bit 4
+        D5: LCD data bit 5
+        D6: LCD data bit 6
+        D7: LCD data bit 7
+        E: Enable strobe
+        GND: Adapter ground
+        K: Backlight cathode label
+        LB: Lower lamp lead
+        LK1: LED link upper post
+        LK2: LED link lower post
+        LT: Upper lamp lead
+        RS: Register select
+        RW: Read or write
+        SCL: I2C serial clock
+        SDA: I2C serial data
+        VCC: Adapter supply
+        VDD: Logic supply label
+        VO: Contrast input
+        VSS: Logic ground label
+        X1: LCD J1 left half
+        X2: LCD J1 right half
+        Y1: LCD J2 left half
+        Y2: LCD J2 right half
+    pinout_note: Verify LCD functions, link halves, address and supply on sample.
+        Rear projected through front.
+    placement: Host points left.
+    row_order: LCD, host, shunt, light leads, links then address.
+    second_detail_refs:
+    - J8
+    - J9
+    single_table: true
+    survey:
+    -   - LCD
+        - 16 joined positions
+    -   - Rear
+        - MH, host left
+    -   - Scope
+        - 34 markers only
+    -   - Check
+        - Bores and stack
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1873368596'
+    observations:
+    - Galleries 1-2 compare colours, gallery 6 shows the rear and 7 is Yellow Green.
+        Four corner bores, long solder row, black adapter, jumper, 16-lead device,
+        blue trimmer and right-angle four-pin connector.
+    - Seller specifies 5 V, address 0x27, adjustable contrast, jumper or software
+        backlight control. Verify actual address and chip. Header appears to read
+        GND VCC SDA SCL from the solder row outward.
+    selected_variant: Blue
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: RoarKit Store
+md5: 9dc68d462dfd090d045e0d61fd53fa95
+md5_10: 9dc68d462d
+md5_10_upper: 9DC68D462D
+md5_5: 9dc68
+md5_5_upper: 9DC68
+md5_6: 9dc68d
+md5_6_alpha: 65mdpz
+md5_6_alpha_legacy: 65mdp
+md5_6_alpha_upper: 65MDPZ
+md5_6_upper: 9DC68D
+mounting_holes:
+-   - -46.5
+    - 27.5
+-   - 46.5
+    - 27.5
+-   - -46.5
+    - -27.5
+-   - 46.5
+    - -27.5
+name: Electronic Breakout Output Display Character Lcd Lcd2004 I2C Blue Screen Green
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display Character Lcd Lcd2004 I2C Blue Screen
+    Green Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Character Lcd Lcd2004 I2C Blue Screen
+    Green Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Character Lcd Lcd2004 I2C Blue Screen
+    Green Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Character Lcd Lcd2004 I2C Blue Screen
+    Green Pcb Aliexpress
+name_space: electronic breakout output display character lcd lcd2004 i2c blue screen
+    green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY CHARACTER LCD LCD2004 I2C BLUE SCREEN
+    GREEN PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: oven crucial face fossil
+            bip_39_4_word_underscore: oven_crucial_face_fossil
+            breakout_pcb_height: 60
+            breakout_pcb_width: 98
+            components:
+            -   item: LCD strip
+                marking: 16 joined
+                quantity: 1
+                status: unmatched
+            -   item: Host header
+                marking: 4 bent posts
+                quantity: 1
+                status: unmatched
+            -   item: Backlight link
+                marking: LED shunt
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Lamp tails
+                quantity: 2
+                status: unmatched
+            -   item: LCD links
+                marking: J1 J2
+                quantity: 2
+                status: unmatched
+            -   item: Address links
+                marking: A0 A1 A2
+                quantity: 3
+                status: unmatched
+            -   item: Display
+                marking: 2004A
+                quantity: 1
+                status: unmatched
+            -   item: Resin packages
+                marking: U1 to U5
+                quantity: 5
+                status: unmatched
+            -   item: Adapter
+                marking: MH
+                quantity: 1
+                status: unmatched
+            -   item: Expander
+                marking: PCF8574 family candidate
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: POWER
+                quantity: 1
+                status: unmatched
+            -   item: Transistor
+                marking: '8050'
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: Blue
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: C and R references
+                status: unmatched
+            coordinate_system: D9 Blue up with 16 joints at top left. X right Y down
+                from upper left in mm. Hole offsets from centre with Y up. Mirror
+                rear horizontally.
+            corner_radius_mm: 0
+            description: Green 20 by 4 character display with blue screen, black bezel
+                and fitted MH serial adapter.
+            directory: parts\electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+            electronics:
+                function: "Blue 20 \xD7 4 display with I2C adapter."
+                matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+                    span 38.1, 4 and 2 pin equivalents 7.62 and 2.54. No bare holes
+                    for drill confirmation, host and shunt right angle and raised
+                    on second PCB. Use locations only.
+                placement_assumption: Backpack at top left behind display, 16 joined
+                    positions.
+                unknowns: Link assignments, address, controller, drill and clearance
+                    unknown.
+            geometry_evidence:
+                adapter: "Rear matching MH proxy, not an exact identity. D4 inset\
+                    \ checked independently on 41.5 \xD7 19 frame at 392,230 660,115\
+                    \ 743,201 461,338. Left joint at 408,230 maps 1.74,1.04. A0 to\
+                    \ A2 near 657,216 673,209 689,201 map x30.29 32.77 35.39 near\
+                    \ y15.4, compared G7 x30.29 32.77 35.09 near y15.9. Host posts\
+                    \ raised, trimmer masks several joints. G7 to D9 maximum joint\
+                    \ discrepancy 0.405 mm. D8 J1/J2 centres roughly 9.22,52.05 and\
+                    \ 8.47,54.42 after reflection. Each appears bisected so two estimated\
+                    \ halves per disc. Unknown connection and function. D8 lamp tails\
+                    \ on right. Polarity unresolved."
+                holes: D9 connected white openings near four hole centres (all RGB
+                    >233 in 800 square, start 3 px below centres), projected horizontal
+                    extents 3.14,2.60,2.99,2.20 mm. D8 3.00,2.26,3.25,2.45. Obliquity
+                    hides part of each opening. Estimate 3.0 mm, not a drill specification.
+                    Check plating, rim, edge clearance and tab slots before mounting.
+                parts: "D4 MH address pairs A0, A1, A2. Expander logo visible, suffix\
+                    \ too soft. POWER indicator, 8050, 3362 style trimmer and 16 leads.\
+                    \ D8 J1 J2 test or solder links, U1\u20135 resin, R1\u20138 and\
+                    \ RF sites, C1\u20134 positions and vacant IC pattern. Confirm\
+                    \ values, population and internal links."
+                registration: null
+                scale: "98 \xD7 60 conditional on common 2004A outline in both reference\
+                    \ drawings. D9 span 38.218 vs 38.1 and D8 left bore span within\
+                    \ 0.292 of 55. Four 2.5 margins consistent. Front mean 2.548 over\
+                    \ 15. First solder projection 9.65,2.69 and last 47.87,2.56. Use\
+                    \ 9.7,2.6 and 2.54 pitch. 1.6 illustrative. PCB material and tolerances\
+                    \ unknown."
+            hole_diameter_mm: 3
+            identity_evidence: Selected Blue. Galleries 3 and 5 show the blue assembly.
+                Gallery 4 and panel 6 show 2004A with five resin covers and rear adapter.
+                Distinct from the 1602 and loose backpack.
+            intake_queue_id: N022
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_16
+                    inventory_item: LCD strip
+                    label_edge: top
+                    location_basis: D9 solder centres only.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 9.7
+                    - 2.6
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    - 16
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VSS
+                    - VDD
+                    - VO
+                    - RS
+                    - RW
+                    - E
+                    - D0
+                    - D1
+                    - D2
+                    - D3
+                    - D4
+                    - D5
+                    - D6
+                    - D7
+                    - A
+                    - K
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Host header
+                    label_edge: left
+                    location_basis: Matching MH layout G7 projected through D9. D4
+                        and D8 confirm arrangement. Not drilled positions.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 9.55
+                    - 7.01
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.55
+                    rear_offset_mm: 6.6
+                    ref: J2
+                    signals:
+                    - GND
+                    - VCC
+                    - SDA
+                    - SCL
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Backlight link
+                    label_edge: right
+                    location_basis: Matching MH layout G7 projected through D9. D4
+                        and D8 confirm arrangement. Not drilled positions.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 48.65
+                    - 8.63
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.7
+                    rear_offset_mm: 6.6
+                    ref: J3
+                    signals:
+                    - LK1
+                    - LK2
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 96.55
+                    - 21.94
+                    pads:
+                    - 1
+                    pitch_mm: 2.5
+                    ref: J4
+                    signals:
+                    - LT
+                    size_mm:
+                    - 1.4
+                    - 2.5
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 96.37
+                    - 37.71
+                    pads:
+                    - 1
+                    pitch_mm: 2.5
+                    ref: J5
+                    signals:
+                    - LB
+                    size_mm:
+                    - 1.4
+                    - 2.5
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: LCD links
+                    label_edge: bottom
+                    location_basis: D8 visible bisected disc. Left then right in front
+                        projection. Function unknown.
+                    location_only: true
+                    marker_mm: 0.54
+                    pad1_mm:
+                    - 8.73
+                    - 52.1
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 0.89
+                    ref: J6
+                    signals:
+                    - X1
+                    - X2
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: LCD links
+                    label_edge: bottom
+                    location_basis: D8 visible bisected disc. Left then right in front
+                        projection. Function unknown.
+                    location_only: true
+                    marker_mm: 0.54
+                    pad1_mm:
+                    - 8.07
+                    - 54.36
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 0.88
+                    ref: J7
+                    signals:
+                    - Y1
+                    - Y2
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Address links
+                    label_edge: top
+                    location_basis: Matching MH layout G7 projected through D9. D4
+                        and D8 confirm arrangement. Not drilled positions.
+                    location_only: true
+                    marker_mm: 0.78
+                    pad1_mm:
+                    - 14.88
+                    - 16.35
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.4
+                    rear_offset_mm: 4
+                    ref: J8
+                    signals:
+                    - A2T
+                    - A1T
+                    - A0T
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Address links
+                    label_edge: bottom
+                    location_basis: Matching MH layout G7 projected through D9. D4
+                        and D8 confirm arrangement. Not drilled positions.
+                    location_only: true
+                    marker_mm: 0.78
+                    pad1_mm:
+                    - 14.88
+                    - 17.82
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.4
+                    rear_offset_mm: 4
+                    ref: J9
+                    signals:
+                    - A2B
+                    - A1B
+                    - A0B
+                detail_refs:
+                - J6
+                - J7
+                detail_title: A LCD links / B Address
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 11
+                kind: mixed
+                land_location_note: "D8 lamp tails estimated at 1.4 \xD7 2.5 mm on\
+                    \ rear. Copper shape and polarity not established."
+                landscape_details: true
+                mask: Green
+                model_note: 34 markers only. Copper and contact drills unknown.
+                mounting_note: Four estimated bores. Allow for tabs and rear shunt.
+                numbering: Across from left and down. Rear mirrored.
+                orientation: Blue screen up. Rear contacts seen through the display.
+                pin_descriptions:
+                    A: Backlight anode label
+                    A0B: A0 lower link pad
+                    A0T: A0 upper link pad
+                    A1B: A1 lower link pad
+                    A1T: A1 upper link pad
+                    A2B: A2 lower link pad
+                    A2T: A2 upper link pad
+                    D0: LCD data bit 0
+                    D1: LCD data bit 1
+                    D2: LCD data bit 2
+                    D3: LCD data bit 3
+                    D4: LCD data bit 4
+                    D5: LCD data bit 5
+                    D6: LCD data bit 6
+                    D7: LCD data bit 7
+                    E: Enable strobe
+                    GND: Adapter ground
+                    K: Backlight cathode label
+                    LB: Lower lamp lead
+                    LK1: LED link upper post
+                    LK2: LED link lower post
+                    LT: Upper lamp lead
+                    RS: Register select
+                    RW: Read or write
+                    SCL: I2C serial clock
+                    SDA: I2C serial data
+                    VCC: Adapter supply
+                    VDD: Logic supply label
+                    VO: Contrast input
+                    VSS: Logic ground label
+                    X1: LCD J1 left half
+                    X2: LCD J1 right half
+                    Y1: LCD J2 left half
+                    Y2: LCD J2 right half
+                pinout_note: Verify LCD functions, link halves, address and supply
+                    on sample. Rear projected through front.
+                placement: Host points left.
+                row_order: LCD, host, shunt, light leads, links then address.
+                second_detail_refs:
+                - J8
+                - J9
+                single_table: true
+                survey:
+                -   - LCD
+                    - 16 joined positions
+                -   - Rear
+                    - MH, host left
+                -   - Scope
+                    - 34 markers only
+                -   - Check
+                    - Bores and stack
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1873368596'
+                observations:
+                - Galleries 1-2 compare colours, gallery 6 shows the rear and 7 is
+                    Yellow Green. Four corner bores, long solder row, black adapter,
+                    jumper, 16-lead device, blue trimmer and right-angle four-pin
+                    connector.
+                - Seller specifies 5 V, address 0x27, adjustable contrast, jumper
+                    or software backlight control. Verify actual address and chip.
+                    Header appears to read GND VCC SDA SCL from the solder row outward.
+                selected_variant: Blue
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: RoarKit Store
+            md5: 9dc68d462dfd090d045e0d61fd53fa95
+            md5_6_alpha: 65mdpz
+            md5_6_alpha_legacy: 65mdp
+            md5_6_alpha_upper: 65MDPZ
+            mounting_holes:
+            -   - -46.5
+                - 27.5
+            -   - 46.5
+                - 27.5
+            -   - -46.5
+                - -27.5
+            -   - 46.5
+                - -27.5
+            name: electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Character Lcd Lcd2004
+                I2C Blue Screen Green Pcb Aliexpress
+            name_space: electronic breakout output display character lcd lcd2004 i2c
+                blue screen green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY CHARACTER LCD LCD2004 I2C
+                BLUE SCREEN GREEN PCB ALIEXPRESS
+            open_questions:
+            - Check substrate and bezel edges, mounting pattern, adapter offset and
+                stacking clearance. Confirm pin order, address links and expander
+                marking.
+            part_number_aliexpress: '1873368596'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 23
+                        - 416
+                    -   - 553
+                        - 238
+                    -   - 755
+                        - 504
+                    -   - 198
+                        - 762
+                    error_px: 2
+                    face: front
+                    image: D9 Blue display 800 square
+                    option: Blue
+                    plane:
+                        check_span_mm: 38.1
+                        check_span_px:
+                        - &id002
+                            - 91
+                            - 409
+                        - &id003
+                            - 312
+                            - 333
+                        max_error_mm: 1.1
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 98
+                            - 0
+                        -   - 98
+                            - 60
+                        -   - 0
+                            - 60
+                        px: *id001
+                    points_px:
+                        H1:
+                        - 44
+                        - 424
+                        H2:
+                        - 548
+                        - 250
+                        H3:
+                        - 207
+                        - 736
+                        H4:
+                        - 736
+                        - 497
+                        J1.1: *id002
+                        J1.10:
+                        - 227
+                        - 362
+                        J1.11:
+                        - 242
+                        - 357
+                        J1.12:
+                        - 256
+                        - 352
+                        J1.13:
+                        - 270
+                        - 347
+                        J1.14:
+                        - 284
+                        - 342
+                        J1.15:
+                        - 298
+                        - 338
+                        J1.16: *id003
+                        J1.2:
+                        - 107
+                        - 404
+                        J1.3:
+                        - 122
+                        - 399
+                        J1.4:
+                        - 137
+                        - 393
+                        J1.5:
+                        - 153
+                        - 388
+                        J1.6:
+                        - 168
+                        - 382
+                        J1.7:
+                        - 184
+                        - 377
+                        J1.8:
+                        - 198
+                        - 372
+                        J1.9:
+                        - 213
+                        - 367
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                            - J1.9
+                            - J1.10
+                            - J1.11
+                            - J1.12
+                            - J1.13
+                            - J1.14
+                            - J1.15
+                            - J1.16
+                    source: HandsOnTec p2 outline, check EONE p3 first to last 16-pin
+                        joint span. Project only PCB plane.
+                -   bounds_px:
+                    - 133
+                    - 293
+                    - 670
+                    - 539
+                    daughterboard:
+                        max_error_mm: 0.7
+                        shared_row: J1
+                    error_px: 3
+                    face: rear
+                    image: N004 supplementary MH G7 expanded at 800 square
+                    option: Blue
+                    points_px:
+                        J1.1:
+                        - 653
+                        - 313
+                        J1.10:
+                        - 357
+                        - 312
+                        J1.11:
+                        - 324
+                        - 312
+                        J1.12:
+                        - 290
+                        - 312
+                        J1.13:
+                        - 256
+                        - 312
+                        J1.14:
+                        - 223
+                        - 312
+                        J1.15:
+                        - 189
+                        - 312
+                        J1.16:
+                        - 155
+                        - 311
+                        J1.2:
+                        - 621
+                        - 313
+                        J1.3:
+                        - 588
+                        - 313
+                        J1.4:
+                        - 555
+                        - 313
+                        J1.5:
+                        - 523
+                        - 313
+                        J1.6:
+                        - 491
+                        - 313
+                        J1.7:
+                        - 457
+                        - 313
+                        J1.8:
+                        - 424
+                        - 312
+                        J1.9:
+                        - 390
+                        - 312
+                        J2.1:
+                        - 656
+                        - 369
+                        J2.2:
+                        - 656
+                        - 403
+                        J2.3:
+                        - 656
+                        - 436
+                        J2.4:
+                        - 656
+                        - 468
+                        J3.1:
+                        - 150
+                        - 390
+                        J3.2:
+                        - 150
+                        - 425
+                        J8.1:
+                        - 587
+                        - 490
+                        J8.2:
+                        - 557
+                        - 490
+                        J8.3:
+                        - 525
+                        - 490
+                        J9.1:
+                        - 587
+                        - 509
+                        J9.2:
+                        - 557
+                        - 509
+                        J9.3:
+                        - 525
+                        - 509
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                            - J1.9
+                            - J1.10
+                            - J1.11
+                            - J1.12
+                            - J1.13
+                            - J1.14
+                            - J1.15
+                            - J1.16
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                        J8:
+                            axis: x
+                            points:
+                            - J8.1
+                            - J8.2
+                            - J8.3
+                        J9:
+                            axis: x
+                            points:
+                            - J9.1
+                            - J9.2
+                            - J9.3
+                    size_mm:
+                    - 41.5
+                    - 19
+                    source: "Conditional D4 and D8 matching MH layout only. WAVGAT\
+                        \ G7 aligned to RoarKit D9 at J1. 41.5 \xD7 19 per WAVGAT\
+                        \ D2. Verify projection and chip variant on physical stack."
+                    straight_on: true
+                -   bounds_px: &id004
+                    -   - 280
+                        - 158
+                    -   - 765
+                        - 393
+                    -   - 554
+                        - 695
+                    -   - 44
+                        - 358
+                    error_px: 2
+                    face: rear
+                    image: D8 green rear 800 square
+                    option: Blue
+                    plane:
+                        check_span_mm: 55
+                        check_span_px:
+                        -   - 282
+                            - 169
+                        -   - 64
+                            - 354
+                        max_error_mm: 1.1
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 98
+                            - 0
+                        -   - 98
+                            - 60
+                        -   - 0
+                            - 60
+                        px: *id004
+                    points_px:
+                        H1:
+                        - 743
+                        - 397
+                        H2:
+                        - 282
+                        - 169
+                        H3:
+                        - 549
+                        - 671
+                        H4:
+                        - 64
+                        - 354
+                        J4.1:
+                        - 207
+                        - 228
+                        J5.1:
+                        - 146
+                        - 281
+                        J6.1:
+                        - 530
+                        - 613
+                        J6.2:
+                        - 524
+                        - 610
+                        J7.1:
+                        - 525
+                        - 628
+                        J7.2:
+                        - 519
+                        - 625
+                    rows:
+                        J6:
+                            axis: x
+                            points:
+                            - J6.1
+                            - J6.2
+                        J7:
+                            axis: x
+                            points:
+                            - J7.1
+                            - J7.2
+                    source: LCD corners only. Check EONE 55 mm bore spacing. MH at
+                        top right.
+            sources:
+                listing: https://www.aliexpress.com/item/1873368596.html
+            study_geometry:
+                basis: D8 projected resin and tab sites. D9 black bezel and light
+                    guide approximate. Window per reference family. MH board at Z
+                    -5.6 to -4.1. Host projects left, shunt to right. Adapter heights
+                    and component bodies illustrative, passives sampled. Confirm protrusions,
+                    tab slots, angle, Z spacing and insertion clearance before enclosure
+                    design.
+                boxes:
+                -   - Guide
+                    - ivory
+                    - 49
+                    - 30
+                    - 0
+                    - 95
+                    - 34
+                    - 4.1
+                -   - Bezel
+                    - charcoal
+                    - 49
+                    - 30
+                    - 4.1
+                    - 96
+                    - 38.4
+                    - 4.8
+                -   - Window
+                    - blue
+                    - 49
+                    - 30
+                    - 8.9
+                    - 76
+                    - 25.2
+                    - 0.16
+                -   - Spacer
+                    - graphite
+                    - 28.75
+                    - 2.6
+                    - -4.1
+                    - 40.5
+                    - 2.35
+                    - 2.5
+                -   - Adapter
+                    - charcoal
+                    - 29.22
+                    - 10.64
+                    - -5.6
+                    - 41.5
+                    - 19
+                    - 1.5
+                -   - Expander
+                    - graphite
+                    - 29.2
+                    - 10.6
+                    - -7.2
+                    - 8
+                    - 10
+                    - 1.6
+                -   - Trim
+                    - blue
+                    - 16.7
+                    - 9.5
+                    - -12
+                    - 7.4
+                    - 7.4
+                    - 6.4
+                -   - Shunt
+                    - graphite
+                    - 51
+                    - 10
+                    - -8.2
+                    - 7.2
+                    - 5
+                    - 2.6
+                -   - Host
+                    - graphite
+                    - 9.55
+                    - 10.84
+                    - -8.2
+                    - 2.55
+                    - 10.2
+                    - 2.6
+                -   - Power
+                    - ivory
+                    - 45.2
+                    - 13.45
+                    - -6.55
+                    - 1.6
+                    - 3
+                    - 0.95
+                -   - Post0
+                    - silver
+                    - 5.25
+                    - 7.01
+                    - -7.3
+                    - 6.3
+                    - 0.6
+                    - 0.6
+                -   - Post1
+                    - silver
+                    - 5.25
+                    - 9.56
+                    - -7.3
+                    - 6.3
+                    - 0.6
+                    - 0.6
+                -   - Post2
+                    - silver
+                    - 5.25
+                    - 12.11
+                    - -7.3
+                    - 6.3
+                    - 0.6
+                    - 0.6
+                -   - Post3
+                    - silver
+                    - 5.25
+                    - 14.66
+                    - -7.3
+                    - 6.3
+                    - 0.6
+                    - 0.6
+                -   - Leg0_0
+                    - silver
+                    - 24.52
+                    - 6.15
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg0_1
+                    - silver
+                    - 33.88
+                    - 6.15
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg1_0
+                    - silver
+                    - 24.52
+                    - 7.42
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg1_1
+                    - silver
+                    - 33.88
+                    - 7.42
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg2_0
+                    - silver
+                    - 24.52
+                    - 8.69
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg2_1
+                    - silver
+                    - 33.88
+                    - 8.69
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg3_0
+                    - silver
+                    - 24.52
+                    - 9.96
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg3_1
+                    - silver
+                    - 33.88
+                    - 9.96
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg4_0
+                    - silver
+                    - 24.52
+                    - 11.23
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg4_1
+                    - silver
+                    - 33.88
+                    - 11.23
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg5_0
+                    - silver
+                    - 24.52
+                    - 12.5
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg5_1
+                    - silver
+                    - 33.88
+                    - 12.5
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg6_0
+                    - silver
+                    - 24.52
+                    - 13.77
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg6_1
+                    - silver
+                    - 33.88
+                    - 13.77
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg7_0
+                    - silver
+                    - 24.52
+                    - 15.04
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Leg7_1
+                    - silver
+                    - 33.88
+                    - 15.04
+                    - -5.85
+                    - 1.59
+                    - 0.48
+                    - 0.25
+                -   - Tab0
+                    - charcoal
+                    - 93.7
+                    - 11.7
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - Tab1
+                    - charcoal
+                    - 64.7
+                    - 11.7
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - Tab2
+                    - charcoal
+                    - 4.46
+                    - 47.85
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - Tab3
+                    - charcoal
+                    - 32.7
+                    - 47.6
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - Tab4
+                    - charcoal
+                    - 65.26
+                    - 48.1
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - Tab5
+                    - charcoal
+                    - 93.7
+                    - 48.49
+                    - -3.1
+                    - 4.3
+                    - 1.08
+                    - 1.5
+                -   - R0
+                    - charcoal
+                    - 12.2
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                -   - R1
+                    - charcoal
+                    - 14.7
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                -   - R2
+                    - charcoal
+                    - 17.2
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                -   - R3
+                    - charcoal
+                    - 19.7
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                -   - R4
+                    - charcoal
+                    - 22.2
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                -   - R5
+                    - charcoal
+                    - 24.7
+                    - 26.1
+                    - -2.23
+                    - 1.3
+                    - 2
+                    - 0.63
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - TrimScrew
+                    - silver
+                    - 16.7
+                    - 9.5
+                    - -12.1
+                    - 1.8
+                    - 0.1
+                -   - U1
+                    - graphite
+                    - 31.39
+                    - 22.56
+                    - -3.6
+                    - 5.4
+                    - 2
+                -   - U2
+                    - graphite
+                    - 55.35
+                    - 25.03
+                    - -3.6
+                    - 5.4
+                    - 2
+                -   - U3
+                    - graphite
+                    - 23.5
+                    - 39.5
+                    - -3.6
+                    - 5.4
+                    - 2
+                -   - U4
+                    - graphite
+                    - 53.72
+                    - 38.76
+                    - -3.6
+                    - 5.4
+                    - 2
+                -   - U5
+                    - graphite
+                    - 77.53
+                    - 29.85
+                    - -3.6
+                    - 5.4
+                    - 2
+            study_review:
+                checked: '2026-12-29'
+                evidence: "RoarKit Store 1873368596. Switched Yellow Green to Blue.\
+                    \ Checked gallery 1 video (20 s at 2 s steps, repeats display\
+                    \ images), G2\u20137, G4 zoom, expanded specifications and description,\
+                    \ D1\u201311. Capture 20261229T154538706335Z. D1 short banner\
+                    \ checked separately. D2 D5 D7 D9 Blue, D3 alternate colour, D4\
+                    \ comparison with close MH, D6 D8 rear green 2004A, D10\u2013\
+                    11 store terms. D9 and G3 match. Four bores, 16 joined pins, five\
+                    \ black encapsulations. D8 shows MH, 4 posts, shunt, blue trim,\
+                    \ 3 address pairs, two circular split pads at PCB J1 and J2 and\
+                    \ 2 lamp connections. No linked PDF. Seller says address 0x27\
+                    \ and 5V."
+                option: Blue
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Measure mounting openings, tab cutouts and stack. Check
+                    LED leads and link state, J1 and J2 splits, header, actual expander
+                    and pull-ups before connection.
+                option: Blue
+                primary: https://www.aliexpress.com/item/1873368596.html
+                question: What PCB size, hole pattern and MH pin assignment are consistent
+                    with the chosen panel?
+                sources:
+                -   finding: "Page 2 shows 98 \xD7 60, 93 \xD7 55 fixing grid, 2.50\
+                        \ diameter, header starts at x10, 38.1 span, 1.5 laminate,\
+                        \ 76 \xD7 25.2 opening."
+                    match: LCM2004A blue, same corner pattern and 16 upper left joints.
+                        Bare panel with different backlight leads.
+                    status: candidate
+                    url: https://www.handsontec.com/dataspecs/display/LCM2004-Blue.pdf#page=2
+                    use: Use conditional outline and grid after seller photo checks.
+                        Different bores and no backpack.
+                -   finding: "Page 3 has 98 \xD7 60 laminate, 1.6 thick, centres on\
+                        \ 93 \xD7 55 with 2.5 margins. 3 mm bore, x10 row and VSS\
+                        \ to BLK."
+                    match: Shenzhen EONE 2004A, matches rear marking and parallel
+                        layout, yellow green instead of blue.
+                    status: candidate
+                    url: https://cdn.velleman.eu/downloads/29/infosheets/lcd2004a_specs.pdf#page=3
+                    use: Compare strip and fixing spans. Use 3 mm as provisional opening.
+                        Pin functions indicative. Do not transfer driver, tolerance
+                        or contrast.
+                -   finding: "D2 41.5 \xD7 19. G7 GND VCC SDA SCL running away from\
+                        \ solder row and A0 A1 A2 from IC to host. D4 SDA SCL, D8\
+                        \ VCC and link positions corroborate. G7 chip includes A suffix.\
+                        \ D4 appears PCF8574T, indistinct."
+                    match: Previously verified WAVGAT N004 D2 and full G7 Ha11e6be7f4594bb590d74b28846f3bf7a.
+                        Compare MH adapter only, no display geometry. Same MH, POWER,
+                        8050, trim, address pads, end shunt and host direction, same
+                        16-pin row.
+                    status: candidate
+                    url: https://www.aliexpress.com/item/32763867041.html
+                    use: Conditional projection onto D9 via shared row. Chip revision
+                        may differ. Do not transfer address or driver.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: character_lcd
+            taxonomy_6: lcd2004
+            taxonomy_7: i2c
+            taxonomy_8: blue_screen
+            taxonomy_9: green_pcb
+            thickness_mm: 1.6
+            title: LCD2004A blue display with I2C backpack
+            url_chat: ''
+            variant: Blue
+            webpage_aliexpress: https://www.aliexpress.com/item/1873368596.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_character_lcd_lcd2004_i2c_blue_screen_green_pcb_aliexpress
+open_questions:
+- Check substrate and bezel edges, mounting pattern, adapter offset and stacking clearance.
+    Confirm pin order, address links and expander marking.
+part_number_aliexpress: '1873368596'
+photo_metrology:
+    views:
+    -   bounds_px: &id005
+        -   - 23
+            - 416
+        -   - 553
+            - 238
+        -   - 755
+            - 504
+        -   - 198
+            - 762
+        error_px: 2
+        face: front
+        image: D9 Blue display 800 square
+        option: Blue
+        plane:
+            check_span_mm: 38.1
+            check_span_px:
+            - &id006
+                - 91
+                - 409
+            - &id007
+                - 312
+                - 333
+            max_error_mm: 1.1
+            mm:
+            -   - 0
+                - 0
+            -   - 98
+                - 0
+            -   - 98
+                - 60
+            -   - 0
+                - 60
+            px: *id005
+        points_px:
+            H1:
+            - 44
+            - 424
+            H2:
+            - 548
+            - 250
+            H3:
+            - 207
+            - 736
+            H4:
+            - 736
+            - 497
+            J1.1: *id006
+            J1.10:
+            - 227
+            - 362
+            J1.11:
+            - 242
+            - 357
+            J1.12:
+            - 256
+            - 352
+            J1.13:
+            - 270
+            - 347
+            J1.14:
+            - 284
+            - 342
+            J1.15:
+            - 298
+            - 338
+            J1.16: *id007
+            J1.2:
+            - 107
+            - 404
+            J1.3:
+            - 122
+            - 399
+            J1.4:
+            - 137
+            - 393
+            J1.5:
+            - 153
+            - 388
+            J1.6:
+            - 168
+            - 382
+            J1.7:
+            - 184
+            - 377
+            J1.8:
+            - 198
+            - 372
+            J1.9:
+            - 213
+            - 367
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+                - J1.9
+                - J1.10
+                - J1.11
+                - J1.12
+                - J1.13
+                - J1.14
+                - J1.15
+                - J1.16
+        source: HandsOnTec p2 outline, check EONE p3 first to last 16-pin joint span.
+            Project only PCB plane.
+    -   bounds_px:
+        - 133
+        - 293
+        - 670
+        - 539
+        daughterboard:
+            max_error_mm: 0.7
+            shared_row: J1
+        error_px: 3
+        face: rear
+        image: N004 supplementary MH G7 expanded at 800 square
+        option: Blue
+        points_px:
+            J1.1:
+            - 653
+            - 313
+            J1.10:
+            - 357
+            - 312
+            J1.11:
+            - 324
+            - 312
+            J1.12:
+            - 290
+            - 312
+            J1.13:
+            - 256
+            - 312
+            J1.14:
+            - 223
+            - 312
+            J1.15:
+            - 189
+            - 312
+            J1.16:
+            - 155
+            - 311
+            J1.2:
+            - 621
+            - 313
+            J1.3:
+            - 588
+            - 313
+            J1.4:
+            - 555
+            - 313
+            J1.5:
+            - 523
+            - 313
+            J1.6:
+            - 491
+            - 313
+            J1.7:
+            - 457
+            - 313
+            J1.8:
+            - 424
+            - 312
+            J1.9:
+            - 390
+            - 312
+            J2.1:
+            - 656
+            - 369
+            J2.2:
+            - 656
+            - 403
+            J2.3:
+            - 656
+            - 436
+            J2.4:
+            - 656
+            - 468
+            J3.1:
+            - 150
+            - 390
+            J3.2:
+            - 150
+            - 425
+            J8.1:
+            - 587
+            - 490
+            J8.2:
+            - 557
+            - 490
+            J8.3:
+            - 525
+            - 490
+            J9.1:
+            - 587
+            - 509
+            J9.2:
+            - 557
+            - 509
+            J9.3:
+            - 525
+            - 509
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+                - J1.9
+                - J1.10
+                - J1.11
+                - J1.12
+                - J1.13
+                - J1.14
+                - J1.15
+                - J1.16
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+            J8:
+                axis: x
+                points:
+                - J8.1
+                - J8.2
+                - J8.3
+            J9:
+                axis: x
+                points:
+                - J9.1
+                - J9.2
+                - J9.3
+        size_mm:
+        - 41.5
+        - 19
+        source: "Conditional D4 and D8 matching MH layout only. WAVGAT G7 aligned\
+            \ to RoarKit D9 at J1. 41.5 \xD7 19 per WAVGAT D2. Verify projection and\
+            \ chip variant on physical stack."
+        straight_on: true
+    -   bounds_px: &id008
+        -   - 280
+            - 158
+        -   - 765
+            - 393
+        -   - 554
+            - 695
+        -   - 44
+            - 358
+        error_px: 2
+        face: rear
+        image: D8 green rear 800 square
+        option: Blue
+        plane:
+            check_span_mm: 55
+            check_span_px:
+            -   - 282
+                - 169
+            -   - 64
+                - 354
+            max_error_mm: 1.1
+            mm:
+            -   - 0
+                - 0
+            -   - 98
+                - 0
+            -   - 98
+                - 60
+            -   - 0
+                - 60
+            px: *id008
+        points_px:
+            H1:
+            - 743
+            - 397
+            H2:
+            - 282
+            - 169
+            H3:
+            - 549
+            - 671
+            H4:
+            - 64
+            - 354
+            J4.1:
+            - 207
+            - 228
+            J5.1:
+            - 146
+            - 281
+            J6.1:
+            - 530
+            - 613
+            J6.2:
+            - 524
+            - 610
+            J7.1:
+            - 525
+            - 628
+            J7.2:
+            - 519
+            - 625
+        rows:
+            J6:
+                axis: x
+                points:
+                - J6.1
+                - J6.2
+            J7:
+                axis: x
+                points:
+                - J7.1
+                - J7.2
+        source: LCD corners only. Check EONE 55 mm bore spacing. MH at top right.
+sources:
+    listing: https://www.aliexpress.com/item/1873368596.html
+study_geometry:
+    basis: D8 projected resin and tab sites. D9 black bezel and light guide approximate.
+        Window per reference family. MH board at Z -5.6 to -4.1. Host projects left,
+        shunt to right. Adapter heights and component bodies illustrative, passives
+        sampled. Confirm protrusions, tab slots, angle, Z spacing and insertion clearance
+        before enclosure design.
+    boxes:
+    -   - Guide
+        - ivory
+        - 49
+        - 30
+        - 0
+        - 95
+        - 34
+        - 4.1
+    -   - Bezel
+        - charcoal
+        - 49
+        - 30
+        - 4.1
+        - 96
+        - 38.4
+        - 4.8
+    -   - Window
+        - blue
+        - 49
+        - 30
+        - 8.9
+        - 76
+        - 25.2
+        - 0.16
+    -   - Spacer
+        - graphite
+        - 28.75
+        - 2.6
+        - -4.1
+        - 40.5
+        - 2.35
+        - 2.5
+    -   - Adapter
+        - charcoal
+        - 29.22
+        - 10.64
+        - -5.6
+        - 41.5
+        - 19
+        - 1.5
+    -   - Expander
+        - graphite
+        - 29.2
+        - 10.6
+        - -7.2
+        - 8
+        - 10
+        - 1.6
+    -   - Trim
+        - blue
+        - 16.7
+        - 9.5
+        - -12
+        - 7.4
+        - 7.4
+        - 6.4
+    -   - Shunt
+        - graphite
+        - 51
+        - 10
+        - -8.2
+        - 7.2
+        - 5
+        - 2.6
+    -   - Host
+        - graphite
+        - 9.55
+        - 10.84
+        - -8.2
+        - 2.55
+        - 10.2
+        - 2.6
+    -   - Power
+        - ivory
+        - 45.2
+        - 13.45
+        - -6.55
+        - 1.6
+        - 3
+        - 0.95
+    -   - Post0
+        - silver
+        - 5.25
+        - 7.01
+        - -7.3
+        - 6.3
+        - 0.6
+        - 0.6
+    -   - Post1
+        - silver
+        - 5.25
+        - 9.56
+        - -7.3
+        - 6.3
+        - 0.6
+        - 0.6
+    -   - Post2
+        - silver
+        - 5.25
+        - 12.11
+        - -7.3
+        - 6.3
+        - 0.6
+        - 0.6
+    -   - Post3
+        - silver
+        - 5.25
+        - 14.66
+        - -7.3
+        - 6.3
+        - 0.6
+        - 0.6
+    -   - Leg0_0
+        - silver
+        - 24.52
+        - 6.15
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg0_1
+        - silver
+        - 33.88
+        - 6.15
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg1_0
+        - silver
+        - 24.52
+        - 7.42
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg1_1
+        - silver
+        - 33.88
+        - 7.42
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg2_0
+        - silver
+        - 24.52
+        - 8.69
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg2_1
+        - silver
+        - 33.88
+        - 8.69
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg3_0
+        - silver
+        - 24.52
+        - 9.96
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg3_1
+        - silver
+        - 33.88
+        - 9.96
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg4_0
+        - silver
+        - 24.52
+        - 11.23
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg4_1
+        - silver
+        - 33.88
+        - 11.23
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg5_0
+        - silver
+        - 24.52
+        - 12.5
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg5_1
+        - silver
+        - 33.88
+        - 12.5
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg6_0
+        - silver
+        - 24.52
+        - 13.77
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg6_1
+        - silver
+        - 33.88
+        - 13.77
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg7_0
+        - silver
+        - 24.52
+        - 15.04
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Leg7_1
+        - silver
+        - 33.88
+        - 15.04
+        - -5.85
+        - 1.59
+        - 0.48
+        - 0.25
+    -   - Tab0
+        - charcoal
+        - 93.7
+        - 11.7
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - Tab1
+        - charcoal
+        - 64.7
+        - 11.7
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - Tab2
+        - charcoal
+        - 4.46
+        - 47.85
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - Tab3
+        - charcoal
+        - 32.7
+        - 47.6
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - Tab4
+        - charcoal
+        - 65.26
+        - 48.1
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - Tab5
+        - charcoal
+        - 93.7
+        - 48.49
+        - -3.1
+        - 4.3
+        - 1.08
+        - 1.5
+    -   - R0
+        - charcoal
+        - 12.2
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    -   - R1
+        - charcoal
+        - 14.7
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    -   - R2
+        - charcoal
+        - 17.2
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    -   - R3
+        - charcoal
+        - 19.7
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    -   - R4
+        - charcoal
+        - 22.2
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    -   - R5
+        - charcoal
+        - 24.7
+        - 26.1
+        - -2.23
+        - 1.3
+        - 2
+        - 0.63
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - TrimScrew
+        - silver
+        - 16.7
+        - 9.5
+        - -12.1
+        - 1.8
+        - 0.1
+    -   - U1
+        - graphite
+        - 31.39
+        - 22.56
+        - -3.6
+        - 5.4
+        - 2
+    -   - U2
+        - graphite
+        - 55.35
+        - 25.03
+        - -3.6
+        - 5.4
+        - 2
+    -   - U3
+        - graphite
+        - 23.5
+        - 39.5
+        - -3.6
+        - 5.4
+        - 2
+    -   - U4
+        - graphite
+        - 53.72
+        - 38.76
+        - -3.6
+        - 5.4
+        - 2
+    -   - U5
+        - graphite
+        - 77.53
+        - 29.85
+        - -3.6
+        - 5.4
+        - 2
+study_review:
+    checked: '2026-12-29'
+    evidence: "RoarKit Store 1873368596. Switched Yellow Green to Blue. Checked gallery\
+        \ 1 video (20 s at 2 s steps, repeats display images), G2\u20137, G4 zoom,\
+        \ expanded specifications and description, D1\u201311. Capture 20261229T154538706335Z.\
+        \ D1 short banner checked separately. D2 D5 D7 D9 Blue, D3 alternate colour,\
+        \ D4 comparison with close MH, D6 D8 rear green 2004A, D10\u201311 store terms.\
+        \ D9 and G3 match. Four bores, 16 joined pins, five black encapsulations.\
+        \ D8 shows MH, 4 posts, shunt, blue trim, 3 address pairs, two circular split\
+        \ pads at PCB J1 and J2 and 2 lamp connections. No linked PDF. Seller says\
+        \ address 0x27 and 5V."
+    option: Blue
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Measure mounting openings, tab cutouts and stack. Check LED leads
+        and link state, J1 and J2 splits, header, actual expander and pull-ups before
+        connection.
+    option: Blue
+    primary: https://www.aliexpress.com/item/1873368596.html
+    question: What PCB size, hole pattern and MH pin assignment are consistent with
+        the chosen panel?
+    sources:
+    -   finding: "Page 2 shows 98 \xD7 60, 93 \xD7 55 fixing grid, 2.50 diameter,\
+            \ header starts at x10, 38.1 span, 1.5 laminate, 76 \xD7 25.2 opening."
+        match: LCM2004A blue, same corner pattern and 16 upper left joints. Bare panel
+            with different backlight leads.
+        status: candidate
+        url: https://www.handsontec.com/dataspecs/display/LCM2004-Blue.pdf#page=2
+        use: Use conditional outline and grid after seller photo checks. Different
+            bores and no backpack.
+    -   finding: "Page 3 has 98 \xD7 60 laminate, 1.6 thick, centres on 93 \xD7 55\
+            \ with 2.5 margins. 3 mm bore, x10 row and VSS to BLK."
+        match: Shenzhen EONE 2004A, matches rear marking and parallel layout, yellow
+            green instead of blue.
+        status: candidate
+        url: https://cdn.velleman.eu/downloads/29/infosheets/lcd2004a_specs.pdf#page=3
+        use: Compare strip and fixing spans. Use 3 mm as provisional opening. Pin
+            functions indicative. Do not transfer driver, tolerance or contrast.
+    -   finding: "D2 41.5 \xD7 19. G7 GND VCC SDA SCL running away from solder row\
+            \ and A0 A1 A2 from IC to host. D4 SDA SCL, D8 VCC and link positions\
+            \ corroborate. G7 chip includes A suffix. D4 appears PCF8574T, indistinct."
+        match: Previously verified WAVGAT N004 D2 and full G7 Ha11e6be7f4594bb590d74b28846f3bf7a.
+            Compare MH adapter only, no display geometry. Same MH, POWER, 8050, trim,
+            address pads, end shunt and host direction, same 16-pin row.
+        status: candidate
+        url: https://www.aliexpress.com/item/32763867041.html
+        use: Conditional projection onto D9 via shared row. Chip revision may differ.
+            Do not transfer address or driver.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: character_lcd
+taxonomy_5_capital: Character Lcd
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: ch
+taxonomy_5_length_3: cha
+taxonomy_5_length_4: char
+taxonomy_5_length_5: chara
+taxonomy_5_upper: CHARACTER_LCD
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CH
+taxonomy_5_upper_length_3: CHA
+taxonomy_5_upper_length_4: CHAR
+taxonomy_5_upper_length_5: CHARA
+taxonomy_6: lcd2004
+taxonomy_6_capital: Lcd2004
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: lc
+taxonomy_6_length_3: lcd
+taxonomy_6_length_4: lcd2
+taxonomy_6_length_5: lcd20
+taxonomy_6_upper: LCD2004
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LC
+taxonomy_6_upper_length_3: LCD
+taxonomy_6_upper_length_4: LCD2
+taxonomy_6_upper_length_5: LCD20
+taxonomy_7: i2c
+taxonomy_7_capital: I2C
+taxonomy_7_first_letter: i
+taxonomy_7_first_letter_upper: I
+taxonomy_7_length_1: i
+taxonomy_7_length_2: i2
+taxonomy_7_length_3: i2c
+taxonomy_7_length_4: i2c
+taxonomy_7_length_5: i2c
+taxonomy_7_upper: I2C
+taxonomy_7_upper_length_1: I
+taxonomy_7_upper_length_2: I2
+taxonomy_7_upper_length_3: I2C
+taxonomy_7_upper_length_4: I2C
+taxonomy_7_upper_length_5: I2C
+taxonomy_8: blue_screen
+taxonomy_8_capital: Blue Screen
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_SCREEN
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: green_pcb
+taxonomy_9_capital: Green Pcb
+taxonomy_9_first_letter: g
+taxonomy_9_first_letter_upper: G
+taxonomy_9_length_1: g
+taxonomy_9_length_2: gr
+taxonomy_9_length_3: gre
+taxonomy_9_length_4: gree
+taxonomy_9_length_5: green
+taxonomy_9_upper: GREEN_PCB
+taxonomy_9_upper_length_1: G
+taxonomy_9_upper_length_2: GR
+taxonomy_9_upper_length_3: GRE
+taxonomy_9_upper_length_4: GREE
+taxonomy_9_upper_length_5: GREEN
+thickness_mm: 1.6
+title: LCD2004A blue display with I2C backpack
+url_chat: ''
+variant: Blue
+webpage_aliexpress: https://www.aliexpress.com/item/1873368596.html

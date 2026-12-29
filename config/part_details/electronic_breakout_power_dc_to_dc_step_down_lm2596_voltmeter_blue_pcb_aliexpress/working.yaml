@@ -13,32 +13,62 @@ part_number_aliexpress: '1005012316923687'
 sources:
   listing: https://www.aliexpress.com/item/1005012316923687.html
 title: LM2596 adjustable converter with voltmeter
-description: Blue step-down converter with integrated three-digit meter, display selector,
-  screw terminals and parallel solder contacts.
+description: Blue step-down converter with integrated three-digit meter, display selector, screw terminals
+  and parallel solder contacts.
 variant: 1pcs
-identity_evidence: "1pcs option in gallery 5\u20139. LM2596S-ADJ marking, display,\
-  \ two blue terminals, MH and four corner holes distinguish it from the existing\
-  \ direct-solder LM2596 and galleries 10\u201312."
+identity_evidence: 1pcs option in gallery 5–9. LM2596S-ADJ marking, display, two blue terminals, MH and
+  four corner holes distinguish it from the existing direct-solder LM2596 and galleries 10–12.
 listing_review:
   checked: '2026-12-29'
   item: '1005012316923687'
   store: Shop Great Value0002 Store
   selected_variant: 1pcs
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 5 shows 470 inductor, 220 35V cans, D882, SS34, M7, trimmer, S1 and IN/OUT
-    indicators. Gallery 4 reverse carries a DC-DC arrow.
+  - Gallery 5 shows 470 inductor, 220 35V cans, D882, SS34, M7, trimmer, S1 and IN/OUT indicators. Gallery
+    4 reverse carries a DC-DC arrow.
   conflicts:
-  - Output lower bound differs between title and illustration. Advertised 40 V input
-    and 37 V output exceed photographed capacitor voltage markings. Do not assign
-    these as operating limits.
+  - Output lower bound differs between title and illustration. Advertised 40 V input and 37 V output exceed
+    photographed capacitor voltage markings. Do not assign these as operating limits.
 observed_interface:
-  reference: Selected front, display below inductor. Separate through-pads beside
-    each terminal.
+  reference: Selected front, display below inductor. Separate through-pads beside each terminal.
   left_top_down: VIN+ VIN-
   right_top_down: VOUT+ VOUT-
   S1: Seller describes input or output display selection.
 open_questions:
-- Confirm measured ratings, board dimensions, mounting centres, terminal pitch, display
-  and control ICs, height and projection.
+- Confirm measured ratings, board dimensions, mounting centres, terminal pitch, display and control ICs,
+  height and projection.
+study_review:
+  checked: '2026-12-29'
+  option: 1pcs
+  evidence: Live Shop Great Value0002 listing has 1pcs selected, showing voltmeter, MH marking, terminal
+    blocks and four corner holes. No-display options show a different board.
+electronics:
+  function: Adjustable buck converter with integrated voltmeter.
+  matching_notes: Listing identifies LM2596; 470 inductor, display and selection button visible.
+  unknowns: Component ratings conflict with advertised supply range; actual safe limits unverified.
+components:
+- item: Input screw terminal
+  quantity: 1
+  marking: VIN+ VIN−
+  status: unmatched
+- item: Output screw terminal
+  quantity: 1
+  marking: VOUT+ VOUT−
+  status: unmatched
+- item: Display
+  quantity: 1
+  marking: Three digit
+  status: unmatched
+- item: Buck regulator
+  quantity: 1
+  marking: LM2596S-ADJ
+  status: unmatched
+- item: Inductor
+  quantity: 1
+  marking: '470'
+  status: unmatched
+supplementary_research:
+  query: LM2596 voltmeter display MH four mounting holes screw terminal board dimensions
+  result: Focused search yielded generic converter studies and similar modules, but no positively matched
+    scaled image of the selected MH terminal version.

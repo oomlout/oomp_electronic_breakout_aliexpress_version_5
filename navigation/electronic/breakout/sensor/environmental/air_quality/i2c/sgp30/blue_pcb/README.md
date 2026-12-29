@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SGP30 eCO2 and TVOC module](../../../../../../../../../config/part_details/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [SGP30 eCO2 and TVOC module](../../../../../../../../../config/part_details/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |

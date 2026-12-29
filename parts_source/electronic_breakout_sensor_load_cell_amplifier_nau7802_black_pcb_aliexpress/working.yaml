@@ -1,13 +1,224 @@
 breakout_pcb_height: 22.8
 breakout_pcb_width: 25.5
+components:
+- item: Bridge contacts
+  marking: A+ A− E− E+
+  quantity: 4
+  status: unmatched
+- item: Host contacts
+  marking: VIN AV GND SCL SDA DRDY
+  quantity: 6
+  status: unmatched
+- item: Left socket contacts
+  marking: I2C socket; order unverified
+  quantity: 4
+  status: unmatched
+- item: Right socket contacts
+  marking: I2C socket; order unverified
+  quantity: 4
+  status: unmatched
+- item: I2C sockets
+  marking: Qwiic compatible per seller
+  quantity: 2
+  status: unmatched
+- item: ADC IC
+  marking: NAU7802
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: At corners
+  quantity: 4
+  status: unmatched
+- item: Loose connectors
+  marking: Two 2-way terminal blocks and 6-pin strip
+  status: unmatched
+coordinate_system: Component face bridge terminals at top, header bottom. Contacts
+  use top-left origin X right Y down; mounting holes use centre origin X right Y up.
+corner_radius_mm: 1.5
 description: 24-bit bridge sensor converter with programmable gain and two side I²C
   sockets.
-geometry_evidence: Gallery 5 arrows and seller text, bridge row on top. Nominal mm,
-  no stated tolerance.
+electronics:
+  function: NAU7802 24-bit bridge ADC with I2C host interface.
+  unknowns: AV function, signal polarity, side-socket contact order and supply limits
+    need confirmation; seller claims 2.7–5.5 V but rear says 3–5 V logic.
+geometry_evidence:
+  basis: Gallery 5 gives 25.5 x 22.8 mm. Hole centres approximately x 2.45,23.05 y
+    2.5,20.3 and bores about 3 mm; bridge row x 7 y 3.8 with approximately 3.5 mm
+    spacing; header x 6.4 y 20.4 with 2.54 mm assumed pitch. Side socket solder contacts
+    estimated x 4 and 21.5, first y 9.3, 1 mm pitch.
+  uncertainty: All positions, hole diameter, pitch and socket dimensions are photo
+    estimates; measure hardware. Thickness and corner radii illustrative.
+hole_diameter_mm: 3.0
 identity_evidence: Sole option. Gallery 4 shows Nuvoton NAU7802 marking, two loose
   two-pole terminals and six-pin strip. Gallery 3 confirms NAU7802 and 0x2A. Different
   from HX711.
 intake_queue_id: N133
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Bridge contacts
+    label_edge: top
+    location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 7
+    - 3.8
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 3.5
+    ref: J1
+    signals:
+    - A_POS
+    - A_NEG
+    - E_NEG
+    - E_POS
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Host contacts
+    label_edge: bottom
+    location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 6.4
+    - 20.4
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - VIN
+    - AV
+    - GND
+    - SCL
+    - SDA
+    - DRDY
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Left socket contacts
+    label_edge: left
+    location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 4
+    - 9.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 1
+    ref: J3
+    signals:
+    - L1
+    - L2
+    - L3
+    - L4
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Right socket contacts
+    label_edge: right
+    location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 21.5
+    - 9.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 1
+    ref: J4
+    signals:
+    - R1
+    - R2
+    - R3
+    - R4
+  kind: mixed
+  mask: Black
+  model_note: Socket envelopes approximate; contact markers do not establish mating
+    pinout.
+  mounting_note: Four photo-estimated mounting bores.
+  numbering: Both rows left to right; side contacts top to bottom.
+  orientation: Component face, bridge row top, host row bottom.
+  pin_descriptions:
+    AV: Analogue-voltage label; function and direction unverified.
+    A_NEG: Bridge negative signal per marking.
+    A_POS: Bridge positive signal per marking.
+    DRDY: Data-ready signal; mode unverified.
+    E_NEG: Bridge excitation negative per marking.
+    E_POS: Bridge excitation positive per marking.
+    GND: Ground reference.
+    L1: Socket contact location only; verify physical pin and signal order.
+    L2: Socket contact location only; verify physical pin and signal order.
+    L3: Socket contact location only; verify physical pin and signal order.
+    L4: Socket contact location only; verify physical pin and signal order.
+    R1: Socket contact location only; verify physical pin and signal order.
+    R2: Socket contact location only; verify physical pin and signal order.
+    R3: Socket contact location only; verify physical pin and signal order.
+    R4: Socket contact location only; verify physical pin and signal order.
+    SCL: I2C clock.
+    SDA: I2C data.
+    VIN: Module supply; limits unverified.
+  pin_names:
+    AV: AV
+    A_NEG: A−
+    A_POS: A+
+    DRDY: DRDY
+    E_NEG: E−
+    E_POS: E+
+    GND: GND
+    L1: L1
+    L2: L2
+    L3: L3
+    L4: L4
+    R1: R1
+    R2: R2
+    R3: R3
+    R4: R4
+    SCL: SCL
+    SDA: SDA
+    VIN: VIN
+  pinout_note: Verify bridge polarity, AV and both socket contact orders before use.
+  placement: Approximate contact markers only; loose terminal blocks and header omitted.
+  row_order: Bridge A+ A− E− E+; host VIN AV GND SCL SDA DRDY; side socket assignments
+    unverified.
+  survey:
+  - - ADC
+    - NAU7802
+  - - Bridge
+    - Four contacts
+  - - Host
+    - I2C and DRDY
+  - - Sockets
+    - Two; individual signals unverified
+  - - Geometry
+    - Seller outline; positions estimated
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +234,15 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Shenzhen Module Studio Co., Ltd Store
+mounting_holes:
+- - -10.3
+  - 8.9
+- - 10.3
+  - 8.9
+- - -10.3
+  - -8.9
+- - 10.3
+  - -8.9
 observed_interface:
   bottom: VIN AV GND SCL SDA DRDY
   reference: Galleries 4 and 7 component face from left
@@ -36,6 +256,32 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S73c460f000ba42c89ff350dd19c016deG.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005011531954896.html
+study_geometry:
+  basis: Two approximate side socket envelopes from gallery; openings and true pin
+    placement unverified.
+  boxes:
+  - - SocketLeft
+    - white
+    - 2.2
+    - 10.8
+    - 0
+    - 4.4
+    - 6
+    - 3
+  - - SocketRight
+    - white
+    - 23.3
+    - 10.8
+    - 0
+    - 4.4
+    - 6
+    - 3
+study_review:
+  checked: '2026-12-29'
+  evidence: Single NAU7802 option with loose two-pole terminal blocks and six-pin
+    strip. Dimensioned gallery 5 shows 25.5 x 22.8 mm PCB, four corner holes, bridge
+    and header rows, and two side I2C sockets.
+  option: NAU7802 ADC with loose terminals
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -51,6 +297,7 @@ taxonomy_6: nau7802
 taxonomy_7: black_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: NAU7802 I²C bridge ADC
 variant: NAU7802 ADC with loose terminals
 webpage_aliexpress: https://www.aliexpress.com/item/1005011531954896.html

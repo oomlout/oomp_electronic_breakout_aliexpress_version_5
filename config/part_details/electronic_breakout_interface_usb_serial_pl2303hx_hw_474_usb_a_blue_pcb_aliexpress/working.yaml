@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: usb_serial
+taxonomy_5: pl2303hx
+taxonomy_6: hw_474
+taxonomy_7: usb_a
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N250
+webpage_aliexpress: https://www.aliexpress.com/item/1005001935278011.html
+part_number_aliexpress: '1005001935278011'
+sources:
+  listing: https://www.aliexpress.com/item/1005001935278011.html
+title: HW-474 PL2303HX USB to TTL adapter
+description: Blue USB-A adapter with a five-pin right-angle header, metal crystal
+  and three indicator packages.
+variant: PL2303 Blue 1PCS
+identity_evidence: IBUW Official Store switched CP2102 5P to PL2303 Blue 1PCS. Selected
+  G10 shows HW-474, CON5 and an exposed five-pin row. G5 rear reads USB-TTL and USB-STC-ISP.
+  PL2303 section names HX. Distinct from the red CP2102, black CH340G and USB-C FT232RL
+  adapters.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005001935278011'
+  store: IBUW Official Store
+  selected_variant: PL2303 Blue 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Linked PDF saved separately through the listing.
+  observations:
+  - G5 solder face with header at left reads 3.3V, 5.0V, TXD, RXD, GND from top to
+    bottom. G10 and D6 show bare PCB and three indicator packages. D3 shows a transparent
+    sleeve.
+  - Gallery images 6 to 8 concern other variants. Their larger description photographs
+    are excluded from this design.
+  conflicts:
+  - IC face unreadable. HX is the seller identification. Two data indicators are mentioned
+    but the role of the third package needs confirmation. Seller mentions a sleeve,
+    selected view is uncovered.
+  - "The 26.5 \xD7 15.6 mm dimensions are in the CP2102 section and do not establish\
+    \ HW-474 geometry."
+open_questions:
+- Verify chip revision, logic levels and supply directions, sleeve, board dimensions,
+  header pitch, USB retention holes and crystal clearance.
+observed_interface:
+  reference: G5 solder face, USB at right, five header contacts from top down
+  row:
+  - 3.3V
+  - 5.0V
+  - TXD
+  - RXD
+  - GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sd7fdc3e8c0e34070a828ea134f33cf82D.pdf
+  status: Generic electronic component cautions. No PL2303-specific data.

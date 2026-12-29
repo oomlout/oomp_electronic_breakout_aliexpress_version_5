@@ -16,32 +16,79 @@ sources:
 title: Dual USB-A QC3.0 step-down board
 description: Two USB charging outlets with a DC barrel jack and separate input pads.
 variant: QC3.0 two-channel USB-A step-down board
-identity_evidence: Single two-channel option. Gallery 4 shows two USB-A sockets, two
-  inductors marked 220, two eight-lead ICs and four corner holes. Distinct from single-port
-  USB-C PD sources.
+identity_evidence: Single two-channel option. Gallery 4 shows two USB-A sockets, two inductors marked
+  220, two eight-lead ICs and four corner holes. Distinct from single-port USB-C PD sources.
 listing_review:
   checked: '2026-12-29'
   item: '1005006849723085'
   store: Relax Goal DIY Electronic Store
   selected_variant: QC3.0 two-channel USB-A step-down board
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Description 4 shows central SS54, two 100 35V and two 220 16V capacitors, LED1\
-    \ and LED2. Seller lists 19.5 g, 6\u201332 V input, QC2.0/3.0, 5 V default output."
+  - Description 4 shows central SS54, two 100 35V and two 220 16V capacitors, LED1 and LED2. Seller lists
+    19.5 g, 6–32 V input, QC2.0/3.0, 5 V default output.
   conflicts:
   - 24 W claims do not establish simultaneous or continuous output per port.
 breakout_pcb_width: 50
 breakout_pcb_height: 40
-geometry_evidence: Gallery 4 and seller dimensions, nominal mm, USB outlets along
-  bottom. No tolerance.
+geometry_evidence:
+  basis: Gallery 4 dimensioned view gives 50 x 40 mm. Four holes estimated near x=2.3 and 47.7 mm, y=2.4
+    and 37.6 mm from top left; diameters and exact centres require verification. USB outlets at bottom,
+    barrel jack at top.
+  uncertainty: Hole diameter, jack footprint, USB terminal mapping and actual connector bodies need further
+    evidence.
 observed_interface:
   reference: Description 4 component face USB-A below
-  top: "IN+ left of jack, IN\u2212 right of jack"
+  top: IN+ left of jack, IN− right of jack
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S90afa2cb689a4ceba9d66220ec6cd61ac.pdf
   status: Unverified listing link.
 open_questions:
-- Establish barrel diameter and polarity, PCB cutouts, mounting holes, connector offsets
-  and overhangs. Identify controllers, negotiation circuitry and limits.
+- Establish barrel diameter and polarity, PCB cutouts, mounting holes, connector offsets and overhangs.
+  Identify controllers, negotiation circuitry and limits.
+study_review:
+  checked: '2026-12-29'
+  option: QC3.0 two-channel USB-A step-down board
+  evidence: Single-option seller listing, gallery 4 component view dimensioned 50 x 40 mm; gallery 6 shows
+    rear with input terminals and two groups of four USB solder tails. Board has four corner holes, two
+    USB-A outlets and central barrel jack.
+electronics:
+  function: Two independent advertised QC2/QC3 USB charging outputs from a DC input.
+  seller_claims: 6–32 V input and 24 W appear in listing; continuous rating and negotiation limits not
+    confirmed.
+  unknowns: Barrel polarity, USB solder-tail physical assignment, IC identities and maximum ratings remain
+    unverified.
+components:
+- item: USB-A receptacles
+  quantity: 2
+  marking: Outputs
+  status: unmatched
+- item: DC barrel jack
+  quantity: 1
+  marking: Input; polarity unverified
+  status: unmatched
+- item: Input solder lands
+  quantity: 2
+  marking: IN+ IN−
+  status: unmatched
+- item: Inductors
+  quantity: 2
+  marking: '220'
+  status: unmatched
+- item: Eight-pin ICs
+  quantity: 2
+  marking: Unread
+  status: unmatched
+- item: Electrolytic capacitors
+  quantity: 4
+  marking: 100 35V and 220 16V, two each
+  status: unmatched
+- item: Mounting holes
+  quantity: 4
+  marking: At corners
+  status: unmatched
+supplementary_research:
+  query: QC3.0 two 50 40 usb board 6-32v barrel polarity
+  result: Search returned similar sales listings but did not establish barrel polarity or physically map
+    rear USB contacts.

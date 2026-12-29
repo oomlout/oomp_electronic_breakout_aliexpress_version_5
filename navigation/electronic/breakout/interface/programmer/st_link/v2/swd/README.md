@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ST-LINK/V2 enclosed SWD and SWIM probe](../../../../../../../../config/part_details/electronic_breakout_interface_programmer_st_link_v2_swd_enclosed_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/green_pcb/aliexpress) | Listing only |
+|  | [ST-LINK/V2 enclosed SWD and SWIM probe](../../../../../../../../config/part_details/electronic_breakout_interface_programmer_st_link_v2_swd_enclosed_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/green_pcb/aliexpress/) | Listing only |

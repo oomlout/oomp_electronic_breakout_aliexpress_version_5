@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LAN8720 RMII Ethernet PHY](../../../../../../../config/part_details/electronic_breakout_interface_ethernet_rmii_lan8720_straight_header_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](straight_header/black_pcb/aliexpress) | Listing only |
+|  | [LAN8720 RMII Ethernet PHY](../../../../../../../config/part_details/electronic_breakout_interface_ethernet_rmii_lan8720_straight_header_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](straight_header/black_pcb/aliexpress/) | Listing only |

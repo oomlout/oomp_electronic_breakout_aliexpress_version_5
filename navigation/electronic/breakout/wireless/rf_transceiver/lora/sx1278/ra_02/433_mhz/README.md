@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Ra-02 SX1278 LoRa carrier](../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_sx1278_ra_02_433_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Ra-02 SX1278 LoRa carrier](../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_sx1278_ra_02_433_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

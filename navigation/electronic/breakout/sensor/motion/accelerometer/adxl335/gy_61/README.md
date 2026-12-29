@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-61 ADXL335 analogue accelerometer](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_accelerometer_adxl335_gy_61_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [GY-61 ADXL335 analogue accelerometer](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_accelerometer_adxl335_gy_61_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HJduino turbidity sensor interface](../../../../../../../../../config/part_details/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress/working.yaml)<br>41 × 24 mm · [Record](aliexpress) | Listing only |
+|  | [HJduino turbidity sensor interface](../../../../../../../../../config/part_details/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress/working.yaml)<br>41 × 24 mm · [Record](aliexpress/) | Listing only |

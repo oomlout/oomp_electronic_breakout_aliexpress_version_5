@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [WT32-ETH01 ESP32 Ethernet module](../../../../../../../../config/part_details/electronic_breakout_microcontroller_esp32_wt32_eth01_ethernet_black_pcb_aliexpress/working.yaml)<br>55.2 × 24.5 mm · [Record](aliexpress) | Listing only |
+|  | [WT32-ETH01 ESP32 Ethernet module](../../../../../../../../config/part_details/electronic_breakout_microcontroller_esp32_wt32_eth01_ethernet_black_pcb_aliexpress/working.yaml)<br>55.2 × 24.5 mm · [Record](aliexpress/) | Listing only |

@@ -1,0 +1,59 @@
+description: Purple nine-axis sensor carrier with ten interface positions, two corner
+  holes and a pair of protocol selection bridges.
+identity_evidence: BNO085 Sensor read back. G7 selected image and G5 show GY-BNO08X
+  above the IC, one ten-hole row and a separate small contact. N086 BNO055 has four
+  holes and unequal rows.
+intake_queue_id: N215
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - BNO085 is the option and listing designation. GY-BNO08X silk identifies a family.
+    The package code alone does not establish the exact device.
+  item: '1005009898088463'
+  observations:
+  - G1 to G4 show the loose ten-pin strip. G5 has 472 resistors and an additional
+    round pad beside an arrow. G6 shows axes and two unbridged PS1 and PS0 pairs.
+  - G6 rear labels VCC_3V3, SCL/SCK/RX, SDA/MISO/TX and ADO/MOSI. Description claims
+    3.3 V, a 32 kHz crystal and I2C, SPI and UART support.
+  selected_variant: BNO085 Sensor
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: TENSTAR 02 Store
+observed_interface:
+  reference: G5 front GY-BNO08X upright. Read bottom edge left to right. Check O versus
+    zero in ADO.
+  row:
+  - VCC
+  - GND
+  - SCL
+  - SDA
+  - ADO
+  - CS
+  - INT
+  - RST
+  - PS1
+  - PS0
+open_questions:
+- Check chip ID and separate arrow pad function, confirm physical scale, header pitch,
+  mounting holes and mode selection.
+part_number_aliexpress: '1005009898088463'
+sources:
+  listing: https://www.aliexpress.com/item/1005009898088463.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: orientation
+taxonomy_6: bno085
+taxonomy_7: gy_bno08x
+taxonomy_8: purple_pcb
+taxonomy_9: ''
+title: GY-BNO08X BNO085 orientation module
+variant: BNO085 Sensor
+webpage_aliexpress: https://www.aliexpress.com/item/1005009898088463.html

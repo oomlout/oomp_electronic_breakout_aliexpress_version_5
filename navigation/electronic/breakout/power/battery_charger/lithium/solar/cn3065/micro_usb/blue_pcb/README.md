@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [CN3065 Solar Charger V1.0](../../../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress/working.yaml)<br>39.8 × 20 mm · [Record](aliexpress) | Listing only |
+|  | [CN3065 Solar Charger V1.0](../../../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress/working.yaml)<br>39.8 × 20 mm · [Record](aliexpress/) | Listing only |

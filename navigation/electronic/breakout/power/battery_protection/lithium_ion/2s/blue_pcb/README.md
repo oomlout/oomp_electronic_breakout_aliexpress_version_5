@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Two-cell lithium protection board](../../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress/working.yaml)<br>40.5 × 15.7 mm · [Record](aliexpress) | Listing only |
+|  | [Two-cell lithium protection board](../../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress/working.yaml)<br>40.5 × 15.7 mm · [Record](aliexpress/) | Listing only |

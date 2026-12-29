@@ -14,39 +14,170 @@ sources:
 title: MH-M18 Bluetooth stereo audio receiver
 description: Compact wireless receiver with stereo outputs for an external amplifier.
 variant: M18
-identity_evidence: Selected M18. Gallery 7 IC reads MH-M18 1826 and description 19
-  reverse reads MH-M18. Six castellations, four auxiliary pads and printed antenna
-  distinguish the M18 from USB M28/M38 boards and serial radio modules.
+identity_evidence: Selected M18. Gallery 7 IC reads MH-M18 1826 and description 19 reverse reads MH-M18.
+  Six castellations, four auxiliary pads and printed antenna distinguish the M18 from USB M28/M38 boards
+  and serial radio modules.
 listing_review:
   checked: '2026-12-29'
   item: '1005012967387276'
   store: WAVGAT authorization Store
   selected_variant: M18
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Description 4\u20136 give a six-pin table and external key network. No mechanical\
-    \ holes visible. Gallery 7 states 0.9 g."
+  - Description 4–6 give a six-pin table and external key network. No mechanical holes visible. Gallery
+    7 states 0.9 g.
   conflicts:
-  - Family power and amplifier claims cover multiple products. M18 diagram shows external
-    amplification. Verify the unusual 2.45 mm annotation independently.
+  - Family power and amplifier claims cover multiple products. M18 diagram shows external amplification.
+    Verify the unusual 2.45 mm annotation independently.
 breakout_pcb_width: 16
 breakout_pcb_height: 23
 geometry_evidence:
-  source: Gallery 7 and description 5 dimension arrows, antenna up, mm, no tolerance.
-  indicated_pad_pitch_mm: 2.45
-  indicated_pad_diameter_mm: 0.9
+  source: Seller gallery 7 gives nominal 16 x 23 mm, contact pitch 2.45 mm and indicated hole diameter
+    0.9 mm.
+  estimate: Bottom contact first centre about x 1.5 mm and y 22.5 mm. Right-side four pad centres about
+    x 15.3 mm, starting y 13.4 mm at approximately 2.45 mm spacing, estimated from angled photo. Thickness
+    and corner radius illustrative. Verify pitch, castellation profiles and side-pad positions on a sample.
 observed_interface:
-  reference: Panel 19 underside, pins across top from left. Numbering from panels
-    4 and 5.
+  reference: Panel 19 underside, pins across top from left. Numbering from panels 4 and 5.
   row: 6 R, 5 L, 4 GND, 3 VCC, 2 MUTE, 1 KEY
-  signals: Right and left audio outputs, supply return, 5 V input, mute status (3.3
-    V muted, low playing), resistor-key input.
+  signals: Right and left audio outputs, supply return, 5 V input, mute status (3.3 V muted, low playing),
+    resistor-key input.
   seller_key_resistors_kohm:
     pause: 51
     next: 33
     previous: 91
     power: 9
 open_questions:
-- Establish actual castellation spacing, end offsets, side-pad functions, PCB thickness,
-  RF keepout, output levels and mute behaviour.
+- Establish actual castellation spacing, end offsets, side-pad functions, PCB thickness, RF keepout, output
+  levels and mute behaviour.
+study_review:
+  checked: '2026-12-29'
+  option: M18
+  evidence: WAVGAT M18 selected; enlarged gallery 7 shows MH-M18 marking, 16 x 23 mm outline, six lower-edge
+    contacts and four unlabelled pads along right side. Excludes USB M28/M38 variants.
+thickness_mm: 1.0
+corner_radius_mm: 0.2
+mounting_holes: []
+coordinate_system: Component face, antenna up and six-contact edge down; X right Y down from upper left.
+electronics:
+  function: Bluetooth stereo line-level audio receiver for an external amplifier.
+  matching_notes: Selected MH-M18 with printed antenna; family 5 W claims are not established for this
+    option.
+  unknowns: Four side pad functions, RF keepout, supply range, output levels and mute logic remain unverified.
+components:
+- item: Six edge contacts
+  quantity: 6
+  marking: KEY MUTE VCC GND L R, front view
+  status: unmatched
+- item: Four side contacts
+  quantity: 4
+  marking: Unlabelled
+  status: unmatched
+- item: Bluetooth receiver IC
+  quantity: 1
+  marking: MH-M18 1826
+  status: unmatched
+- item: Crystal or oscillator
+  quantity: 1
+  marking: Unread
+  status: unmatched
+- item: Printed antenna
+  quantity: 1
+  marking: Copper meander
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Component face with antenna up and six contacts at bottom.
+  numbering: Bottom left to right and right side top to bottom; bottom row mirrors labelled underside.
+  row_order: KEY MUTE VCC GND L R; four unidentified side contacts.
+  placement: Location markers only, no contact copper or castellated profile.
+  mounting_note: No separate mounting holes observed.
+  model_note: Castellations and side pads estimated from oblique seller photo.
+  pinout_note: Do not assume function or electrical continuity of unlabelled pads; verify supply limits.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Six edge contacts
+    location_only: true
+    location_basis: Seller photo and nominal 2.45 mm pitch; positions estimated, verify actual board.
+    face: front
+    pad1_mm:
+    - 1.5
+    - 22.5
+    pitch_mm: 2.45
+    marker_mm: 0.7
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    signals:
+    - KEY
+    - MUTE
+    - VCC
+    - GND
+    - L
+    - R
+    label_edge: bottom
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Four side contacts
+    location_only: true
+    location_basis: Seller photo and nominal 2.45 mm pitch; positions estimated, verify actual board.
+    face: front
+    pad1_mm:
+    - 15.3
+    - 13.4
+    pitch_mm: 2.45
+    marker_mm: 0.7
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - P1
+    - P2
+    - P3
+    - P4
+    label_edge: right
+  pin_names:
+    KEY: KEY
+    MUTE: MUTE
+    VCC: VCC
+    GND: GND
+    L: L
+    R: R
+    P1: P1
+    P2: P2
+    P3: P3
+    P4: P4
+  pin_descriptions:
+    KEY: Resistor-key input; network values and behavior to verify.
+    MUTE: Mute or playback status per seller; levels to verify.
+    VCC: Supply input; seller family range varies, verify selected module.
+    GND: Ground return.
+    L: Left line-level audio output; load and level unverified.
+    R: Right line-level audio output; load and level unverified.
+    P1: Unlabelled side contact; function and continuity unknown.
+    P2: Unlabelled side contact; function and continuity unknown.
+    P3: Unlabelled side contact; function and continuity unknown.
+    P4: Unlabelled side contact; function and continuity unknown.
+  survey:
+  - - Module
+    - MH-M18 Bluetooth audio receiver
+  - - Antenna
+    - Printed PCB
+  - - Contacts
+    - Six edge, four unknown side pads
+  - - Geometry
+    - Seller dimensions and photo estimate

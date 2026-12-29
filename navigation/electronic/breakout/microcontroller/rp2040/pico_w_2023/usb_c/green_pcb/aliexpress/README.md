@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
-**[RP2040 Pico W-2023 with USB-C](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+**[RP2040 Pico W-2023 with USB-C](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/)**<br>
+20.75 × 50.8 mm · Provisional scale · 2.54 mm pitch assumed · Interface study
 
-Listing only
+<a href="../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/"><img width="330" alt="RP2040 Pico W-2023 with USB-C" src="../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/working.yaml) · `electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../parts/electronic_breakout_microcontroller_rp2040_pico_w_2023_usb_c_green_pcb_aliexpress/README_AI.md)

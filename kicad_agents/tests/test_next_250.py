@@ -20,6 +20,35 @@ def run(root, rows, command, rank, **values):
     return queue.read_log(root, rows)
 
 
+def test_snapshot_links(tmp_path, rows):
+    report = tmp_path / queue.REPORT
+    pdf = report.with_name("next_250_N001_N006.pdf")
+    pdf.touch()
+    report.with_name("next_250_Nnotes.pdf").touch()
+    queue.report(tmp_path, rows, {})
+    text = report.read_text(encoding="utf-8")
+    assert pdf.name in text and "Nnotes" not in text and "[Preview]" not in text
+    pdf.with_suffix(".png").touch()
+    queue.report(tmp_path, rows, {})
+    assert "[Preview](next_250_N001_N006.png)" in report.read_text(encoding="utf-8")
+
+
+def test_recovery_summary(rows):
+    assert not queue.recovery_summary(rows, {})
+    log = {
+        "N005": dict(status="blocked", phase="study", stage="DRC"),
+        "N004": dict(status="blocked", phase="registration", stage="Registration - regional availability"),
+        "N003": dict(status="registered"),
+        "N002": dict(status="blocked", phase="registration", stage="Registration - variant"),
+        "N001": dict(status="blocked", phase="registration", stage="Registration - primary listing"),
+        "N006": dict(status="blocked", phase="study", stage="Relay geometry"),
+    }
+    text = "\n".join(queue.recovery_summary(rows, log))
+    assert "| 2 | N001, N004 |" in text
+    assert "N003" not in text and text.count("| 1 |") == 3
+    assert "study failure | 1 | N005" in text and "dimensions | 1 | N006" in text
+
+
 def test_csv_guard(tmp_path, rows):
     assert rows[0]["rank"] == "N001" and rows[-1]["rank"] == "N250"
     text = (queue.ROOT / queue.QUEUE).read_text(encoding="utf-8-sig")
@@ -140,6 +169,14 @@ def test_review_stamp(tmp_path, rows):
     (folder / "generated.json").write_text("{}")
     entry["stamp"] = queue.studies.stamp(tmp_path, "test")
     assert queue.status(tmp_path, entry) == "reviewed"
+    entry.update(registered_at="fixture", phase="study")
+    queue.report(tmp_path, rows[:2], {"N001":entry})
+    report = (tmp_path/queue.REPORT).read_text(encoding="utf-8")
+    assert "1 (100.0%) have reviewed studies" in report
+    assert "images/pinout.pdf" in report and "images/dimensions_a4.pdf" in report
     src.write_text("changed")
     assert queue.status(tmp_path, entry) == "registered"
+    queue.report(tmp_path, rows[:2], {"N001":entry})
+    report = (tmp_path/queue.REPORT).read_text(encoding="utf-8")
+    assert "0 (0.0%) have reviewed studies" in report and "images/pinout.pdf" not in report
 

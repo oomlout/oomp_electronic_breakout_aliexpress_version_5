@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [XL4016 twin-heatsink step-down converter](../../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_xl4016_dual_heatsink_blue_pcb_aliexpress/working.yaml)<br>60 × 37 mm · [Record](aliexpress) | Listing only |
+|  | [XL4016 twin-heatsink step-down converter](../../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_xl4016_dual_heatsink_blue_pcb_aliexpress/working.yaml)<br>60 × 37 mm · [Record](aliexpress/) | Listing only |

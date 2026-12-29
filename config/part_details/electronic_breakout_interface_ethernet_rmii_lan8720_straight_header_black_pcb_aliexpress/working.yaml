@@ -13,29 +13,25 @@ part_number_aliexpress: '1005012551427168'
 sources:
   listing: https://www.aliexpress.com/item/1005012551427168.html
 title: LAN8720 RMII Ethernet PHY
-description: Ethernet physical-layer interface with RJ45 jack and upright dual-row
-  header.
+description: Ethernet physical-layer interface with RJ45 jack and upright dual-row header.
 variant: Straight needle
-identity_evidence: "Straight needle selected. Galleries 2 and 3 show metal oscillator\
-  \ on component face, black PCB and 2\xD77 vertical pins. Separate from SPI W5500\
-  \ and WT32-ETH01 controller."
+identity_evidence: Straight needle selected. Galleries 2 and 3 show metal oscillator on component face,
+  black PCB and 2×7 vertical pins. Separate from SPI W5500 and WT32-ETH01 controller.
 listing_review:
   checked: '2026-12-29'
   item: '1005012551427168'
   store: Shengtian Technology Co., Ltd. Store
   selected_variant: Straight needle
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Printed RMII table between a line of passives and header. At least one corner
-    bore visible alongside RJ45.
+  - Printed RMII table between a line of passives and header. At least one corner bore visible alongside
+    RJ45.
   conflicts:
-  - "Bent variant in gallery 4\u20135 has different silkscreen and no top oscillator.\
-    \ Gallery 6 underside with metal oscillator cannot be taken as the reverse of\
-    \ the straight board."
+  - Bent variant in gallery 4–5 has different silkscreen and no top oscillator. Gallery 6 underside with
+    metal oscillator cannot be taken as the reverse of the straight board.
 observed_interface:
-  reference: Gallery 2 straight version, jack left. Read paired legends from top.
-    Lower two labels span columns, verify mapping.
+  reference: Gallery 2 straight version, jack left. Read paired legends from top. Lower two labels span
+    columns, verify mapping.
   pairs:
   - TX1 / NC
   - TX-EN / TX0
@@ -45,5 +41,50 @@ observed_interface:
   - GND
   - VCC
 open_questions:
-- Verify LAN8720 and magnetics markings, RMII clock configuration, duplicated power
-  pads, pin order, supply, socket envelope, second hole and full geometry.
+- Verify LAN8720 and magnetics markings, RMII clock configuration, duplicated power pads, pin order, supply,
+  socket envelope, second hole and full geometry.
+study_review:
+  checked: '2026-12-29'
+  option: Straight needle
+  evidence: 'Selected Straight needle, matched component-side gallery 2–3: black PCB, RJ45 jack, oscillator
+    and upright double row. A similar V1142 reference from Tindie shows matching printed table and quotes
+    56 x 27 mm, but its described 12-pin mapping conflicts with the apparent 14-pin listing header.'
+geometry_evidence:
+  reference_url: https://www.tindie.com/products/cypheriot/lan8720-network-module-rmii-ethernet-transceiver/
+  basis: Supplementary V1142 listing claims 56 x 27 mm PCB; similar oscillator, outline and legend. Its
+    carrier equivalence is not established because its stated contact count disagrees with the AliExpress
+    variant.
+  uncertainty: Do not transfer dimensions or header layout until the selected revision and count are matched.
+electronics:
+  function: LAN8720 Ethernet PHY with RMII host interface and RJ45 socket.
+  matching_notes: Selected board silkscreen lists TX1, NC, TX-EN, TX0, RX0, RX1, nINT/RETCLK, CRS, MDIO,
+    MDC, GND and VCC; layout of GND and VCC over header positions is unclear.
+  unknowns: Clock strapping, supply and RJ45 magnetics identity require independent verification.
+components:
+- item: RMII header
+  marking: Straight dual row; apparent 14 pins, count and paired power contacts need confirmation
+  status: unmatched
+- item: RJ45 socket
+  quantity: 1
+  marking: Metal shell; magnetics unconfirmed
+  status: unmatched
+- item: Ethernet PHY
+  quantity: 1
+  marking: LAN8720 per listing
+  status: unmatched
+- item: Oscillator
+  quantity: 1
+  marking: Metal package, value unread
+  status: unmatched
+- item: Mounting hole
+  quantity: 1
+  marking: Visible beside jack; other hole may be obscured
+  status: unmatched
+- item: Small passives
+  marking: Values unread
+  status: unmatched
+supplementary_research:
+  url: https://www.tindie.com/products/cypheriot/lan8720-network-module-rmii-ethernet-transceiver/
+  result: Reference claims 56 x 27 mm and V1142, but calls header 12-pin and puts GND/VCC on one final
+    pair. AliExpress photo appears to show separate rows spanning both columns; verify count and photo
+    projection before adopting.

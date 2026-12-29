@@ -14,33 +14,31 @@ part_number_aliexpress: '1005006099414855'
 sources:
   listing: https://www.aliexpress.com/item/1005006099414855.html
 title: SH1106 1.3 inch blue OLED display
-description: "Monochrome 128\xD764 I\xB2C display with four mounting holes, rear address\
-  \ selector and recessed flex connection."
+description: Monochrome 128×64 I²C display with four mounting holes, rear address selector and recessed
+  flex connection.
 variant: 1.3 inch Blue OLED
-identity_evidence: 1.3 inch Blue OLED, gallery 8. SH1106 named in specifications and
-  panel 2. VCC first on the front photo and larger carrier distinguish this from the
-  existing 0.96 inch SSD1306.
+identity_evidence: 1.3 inch Blue OLED, gallery 8. SH1106 named in specifications and panel 2. VCC first
+  on the front photo and larger carrier distinguish this from the existing 0.96 inch SSD1306.
 listing_review:
   checked: '2026-12-29'
   item: '1005006099414855'
   store: Funkeydo Store
   selected_variant: 1.3 inch Blue OLED
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Rear reads 1.3 OLED IIC V1.0, with 0x78 and 0x7A selection labels. Confirm address\
-    \ notation. Panel 2 lists MC130VW/MC130VB and 29.42 \xD7 14.7 mm active area."
+  - Rear reads 1.3 OLED IIC V1.0, with 0x78 and 0x7A selection labels. Confirm address notation. Panel
+    2 lists MC130VW/MC130VB and 29.42 × 14.7 mm active area.
   conflicts:
-  - Panel 8 drawing swaps VCC and GND compared with selected photo and interface table.
-    Use the photo order. Mechanical drawing may represent a related revision.
+  - Panel 8 drawing swaps VCC and GND compared with selected photo and interface table. Use the photo
+    order. Mechanical drawing may represent a related revision.
 breakout_pcb_width: 35.4
 breakout_pcb_height: 33.5
-geometry_evidence: Panel 8 dimension drawing, consistent with panel 2 size after orientation.
-  Display face up, pins along top. Provisional pending revision match. No carrier
-  tolerances.
+geometry_evidence: Panel 8 dimension drawing, consistent with panel 2 size after orientation. Display
+  face up, pins along top. Provisional pending revision match. No carrier tolerances. Four holes and 3
+  mm diameter from related drawing, provisionally applied; compare selected carrier before fabrication.
+  Thickness and square corners illustrative; lower flex recess remains an open geometry check.
 outline_observations:
-  reference: Panel 8 in mm, top-left origin, +x right +y down. Mechanical reference
-    only.
+  reference: Panel 8 in mm, top-left origin, +x right +y down. Mechanical reference only.
   holes_xy_mm:
   - - 2.5
     - 2.5
@@ -66,8 +64,103 @@ observed_interface:
   signals:
     VCC: Supply
     GND: Ground
-    SCL: "I\xB2C clock"
-    SDA: "I\xB2C data"
+    SCL: I²C clock
+    SDA: I²C data
 open_questions:
-- Confirm mechanical drawing matches selected board, actual address, power polarity,
-  thickness, pin projection, OLED stack and flex clearances.
+- Confirm mechanical drawing matches selected board, actual address, power polarity, thickness, pin projection,
+  OLED stack and flex clearances.
+study_review:
+  checked: '2026-12-29'
+  option: 1.3 inch Blue OLED
+  evidence: Live Funkeydo listing has 1.3 inch Blue OLED selected. Front image shows VCC GND SCL SDA,
+    four corner holes and bottom flex recess.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes:
+- - -15.2
+  - 14.25
+- - 15.2
+  - 14.25
+- - -15.2
+  - -14.25
+- - 15.2
+  - -14.25
+hole_diameter_mm: 3.0
+coordinate_system: Display side, header at top; contact coordinates top-left origin, holes centre-origin
+  X right Y up.
+electronics:
+  function: 128 × 64 monochrome OLED display with I2C interface.
+  matching_notes: Selected blue variant; seller identifies SH1106.
+  unknowns: Voltage range, 7-bit address and rear selector mapping unverified.
+components:
+- item: Header contacts
+  quantity: 4
+  marking: VCC GND SCL SDA
+  status: unmatched
+- item: OLED panel
+  quantity: 1
+  marking: 1.3 inch blue
+  status: unmatched
+- item: OLED controller
+  quantity: 1
+  marking: SH1106 per seller
+  status: unmatched
+- item: Address selector
+  quantity: 1
+  marking: 0x78 and 0x7A
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Display face up, header top.
+  numbering: Header left to right per selected photo.
+  row_order: Four-contact header.
+  placement: Location markers only.
+  mounting_note: Four 3 mm holes positioned from seller drawing, revision match provisional.
+  model_note: Bottom recess and OLED stack are not modelled in this draft; verify before fit.
+  pinout_note: Selected photo VCC first; related dimension drawing swaps power pins. Verify actual module.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Drawing states 2.54 mm pitch and 2 mm top inset; row centred provisionally.
+    face: front
+    pad1_mm:
+    - 13.89
+    - 2
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - VCC
+    - GND
+    - SCL
+    - SDA
+    label_edge: top
+  pin_names:
+    VCC: VCC
+    GND: GND
+    SCL: SCL
+    SDA: SDA
+  pin_descriptions:
+    VCC: Supply input; polarity and voltage range require checking.
+    GND: Ground return; selected photo order differs from a related drawing.
+    SCL: I2C clock.
+    SDA: I2C data.
+  survey:
+  - - Display
+    - 1.3 inch blue 128 × 64
+  - - Controller
+    - SH1106 per seller
+  - - Address
+    - Rear selector; notation unverified
+  - - Outline
+    - Bottom recess not yet modelled

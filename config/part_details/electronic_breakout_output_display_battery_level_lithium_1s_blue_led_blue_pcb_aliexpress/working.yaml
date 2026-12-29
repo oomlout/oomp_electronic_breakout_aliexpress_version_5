@@ -14,37 +14,110 @@ part_number_aliexpress: '1005012418318503'
 sources:
   listing: https://www.aliexpress.com/item/1005012418318503.html
 title: 1S four-bar lithium battery indicator
-description: Fixed single-cell battery level display with a red battery outline and
-  four blue bars.
+description: Fixed single-cell battery level display with a red battery outline and four blue bars.
 variant: 1S 3.7V blue
-identity_evidence: 1S 3.7V blue in gallery 8 explicitly labelled 3.7 V and 4.2 V.
-  Blue PCB with two end tabs and a black rectangular display differs from the adjustable
-  green PCB option.
+identity_evidence: 1S 3.7V blue in gallery 8 explicitly labelled 3.7 V and 4.2 V. Blue PCB with two end
+  tabs and a black rectangular display differs from the adjustable green PCB option.
 listing_review:
   checked: '2026-12-29'
   item: '1005012418318503'
   store: Shop1105387042 Store
   selected_variant: 1S 3.7V blue
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Gallery 5 and description 5\u20136 show 36 mm between M2 fixing centres, two\
-    \ holes and 31.3 \xD7 20 \xD7 8 mm display. Plus and minus pads are marked at\
-    \ one end."
-  - Seller lists one through four bars above 3.3, 3.5, 3.7 and 3.9 V respectively
-    for one cell. Voltage indication is not a measured capacity.
+  - Gallery 5 and description 5–6 show 36 mm between M2 fixing centres, two holes and 31.3 × 20 × 8 mm
+    display. Plus and minus pads are marked at one end.
+  - Seller lists one through four bars above 3.3, 3.5, 3.7 and 3.9 V respectively for one cell. Voltage
+    indication is not a measured capacity.
   conflicts:
-  - Both 41.5 and 43.5 mm labels appear on the stepped PCB dimension line. Confirm
-    the tab extent before CAD.
+  - Both 41.5 and 43.5 mm labels appear on the stepped PCB dimension line. Confirm the tab extent before
+    CAD.
 breakout_pcb_width: 43.5
 breakout_pcb_height: 17
-geometry_evidence: "Gallery 5 and panels 5\u20136. Interpret longer dimension as overall\
-  \ including tabs, 41.5 mm as shoulder length, short edge 17 mm. Provisional, no\
-  \ tolerances. Display overhangs PCB."
+geometry_evidence: Gallery 5 and panels 5–6. Interpret longer dimension as overall including tabs, 41.5
+  mm as shoulder length, short edge 17 mm. Provisional, no tolerances. Display overhangs PCB. Thickness
+  1.6 mm and square rectangular outline are illustrative; actual tabs and display overhang require checking.
 outline_observations:
   mounting_spacing_mm: 36
   fastener_label: M2
   reference: Gallery 5 along long axis.
 open_questions:
-- Check end tabs, drill diameter, absolute fixing offsets, pad roles and unmarked
-  IC. Verify thresholds for the blue 1S revision.
+- Check end tabs, drill diameter, absolute fixing offsets, pad roles and unmarked IC. Verify thresholds
+  for the blue 1S revision.
+study_review:
+  checked: '2026-12-29'
+  option: 1S 3.7V blue
+  evidence: Live Shop1105387042 listing has 1S 3.7V blue selected. Its selected image shows the blue two-tab
+    board and four-bar battery display, distinct from the green adjustable version.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Display facing up, solder pads to the left; X right and Y down.
+electronics:
+  function: Four-bar 1S lithium battery voltage indicator.
+  matching_notes: Seller describes 3.7 V nominal and 4.2 V charged.
+  unknowns: Controller identity, pad polarity order and exact thresholds unverified.
+components:
+- item: Battery input pads
+  quantity: 2
+  marking: Plus and minus, order unverified
+  status: unmatched
+- item: Four-bar display
+  quantity: 1
+  marking: Blue display
+  status: unmatched
+- item: Indicator controller
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Display facing up, battery pads to the left.
+  numbering: Input pads top to bottom; polarity order unverified.
+  row_order: Input pad pair.
+  placement: Location markers only.
+  mounting_note: Two end mounting tabs with 36 mm between M2 fixing centres reported by seller. Hole diameter
+    and absolute centres are unverified and omitted.
+  model_note: Rectangular envelope and contact positions are provisional. The display overhangs the PCB;
+    end tabs and drill geometry need verification.
+  pinout_note: One input pad is positive and one is negative; verify their order on the physical board
+    before wiring.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Battery input pads
+    location_only: true
+    location_basis: Estimated from selected listing photograph; dimensions, pitch and orientation require
+      confirmation.
+    face: front
+    pad1_mm:
+    - 2.5
+    - 6.0
+    pitch_mm: 5.0
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - P1
+    - P2
+    label_edge: left
+  pin_names:
+    P1: P1
+    P2: P2
+  pin_descriptions:
+    P1: Battery input pad; positive or negative assignment unverified.
+    P2: Other battery input pad; positive or negative assignment unverified.
+  survey:
+  - - Battery
+    - 1S lithium, 3.7 V nominal
+  - - Display
+    - Four blue bars
+  - - Mounting
+    - 36 mm reported centres
+  - - Polarity
+    - Verify before wiring

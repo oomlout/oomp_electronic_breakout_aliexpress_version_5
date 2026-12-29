@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [1S four-bar lithium battery indicator](../../../../../../../config/part_details/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress/working.yaml)<br>43.5 × 17 mm · [Record](1s/blue_led/blue_pcb/aliexpress) | Listing only |
+|  | [1S four-bar lithium battery indicator](../../../../../../../config/part_details/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress/working.yaml)<br>43.5 × 17 mm · [Record](1s/blue_led/blue_pcb/aliexpress/) | Listing only |

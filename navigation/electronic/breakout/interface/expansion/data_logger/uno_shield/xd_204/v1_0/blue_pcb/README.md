@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [XD-204 V1.0 Uno data logging shield](../../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_data_logger_uno_shield_xd_204_v1_0_blue_pcb_aliexpress/working.yaml)<br>68.6 × 53.5 mm · [Record](aliexpress) | Listing only |
+|  | [XD-204 V1.0 Uno data logging shield](../../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_data_logger_uno_shield_xd_204_v1_0_blue_pcb_aliexpress/working.yaml)<br>68.6 × 53.5 mm · [Record](aliexpress/) | Listing only |

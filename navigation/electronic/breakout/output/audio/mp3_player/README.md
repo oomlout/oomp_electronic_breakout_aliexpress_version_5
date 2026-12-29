@@ -4,10 +4,12 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Dfplayer mini](dfplayer_mini/) (1)
+[Dfplayer mini](dfplayer_mini/) (1) · [Dy sv5w](dy_sv5w/) (1) · [Jq6500](jq6500/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
 | <a href="../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/"><img width="150" alt="DFPlayer Mini MP3 player module, black PCB" src="../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [DFPlayer Mini MP3 player module, black PCB](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/)<br>20.6 × 20.2 mm · [Record](dfplayer_mini/black_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_output_audio_mp3_player_dfplayer_mini_black_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [DY-SV5W voice playback module](../../../../../../config/part_details/electronic_breakout_output_audio_mp3_player_dy_sv5w_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](dy_sv5w/blue_pcb/aliexpress/) | Listing only |
+|  | [JQ6500 USB MP3 voice player, 16 Mbit](../../../../../../config/part_details/electronic_breakout_output_audio_mp3_player_jq6500_16mbit_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](jq6500/16mbit/blue_pcb/aliexpress/) | Listing only |

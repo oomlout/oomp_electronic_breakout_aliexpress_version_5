@@ -12,38 +12,75 @@ part_number_aliexpress: '1005012805967999'
 sources:
   listing: https://www.aliexpress.com/item/1005012805967999.html
 title: 12 V DC battery backup module
-description: Compact boost and charging board sold for a single lithium cell and a
-  12 V output.
+description: Compact boost and charging board sold for a single lithium cell and a 12 V output.
 variant: 12V
-identity_evidence: 12V selected. Gallery 7 shows solder on JP1 near OUT+, consistent
-  with gallery 2 short = 12 V versus open = 9 V. Two inductors, three eight-lead ICs
-  and input-side LED pads. Distinct from IP5306 carrier.
+identity_evidence: 12V selected. Gallery 7 shows solder on JP1 near OUT+, consistent with gallery 2 short
+  = 12 V versus open = 9 V. Two inductors, three eight-lead ICs and input-side LED pads. Distinct from
+  IP5306 carrier.
 listing_review:
   checked: '2026-12-29'
   item: '1005012805967999'
   store: Shenzhen Chip Store
   selected_variant: 12V
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Gallery 7 input end at left, output end right, B+ mid-edge and B\u2212 at lower\
-    \ right. Gallery 3 gives JP2 selection open 0.5 A or short 1 A. No mechanical\
-    \ holes identified."
+  - Gallery 7 input end at left, output end right, B+ mid-edge and B− at lower right. Gallery 3 gives
+    JP2 selection open 0.5 A or short 1 A. No mechanical holes identified.
   conflicts:
-  - Gallery 1 graphic changes pad order and labels across views. Gallery 4 advertises
-    9 V. Retain gallery 7 as primary for 12 V. No charging or output limits verified.
+  - Gallery 1 graphic changes pad order and labels across views. Gallery 4 advertises 9 V. Retain gallery
+    7 as primary for 12 V. No charging or output limits verified.
 breakout_pcb_width: 50
 breakout_pcb_height: 20
-geometry_evidence: Gallery 7 dimension arrows with output right, nominal mm. Gallery
-  6 claims 6.3 mm overall, datum and tolerance unverified.
+geometry_evidence:
+  basis: Gallery 7 and dimension illustration give 50 x 20 mm outline, with 6.3 mm stated overall height.
+    No dedicated mechanical holes apparent; three small holes near input are LED-related and not assumed
+    to mount.
+  uncertainty: Pad centres, drilled sizes, input pad labeling and rear-image matching need confirmation.
 observed_interface:
   reference: Selected gallery 7 with output right, top to bottom
-  right: "OUT+ OUT\u2212 B\u2212"
+  right: OUT+ OUT− B−
   bottom: B+ near 3R3 inductor
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sb0647126e34149f68de3c3dde7cfc79e9.pdf
   status: Unverified listing link.
 open_questions:
-- Verify both link states, input and LED legends, pad pitch, rear thermal clearances,
-  controller markings, battery requirements and protection.
+- Verify both link states, input and LED legends, pad pitch, rear thermal clearances, controller markings,
+  battery requirements and protection.
+study_review:
+  checked: '2026-12-29'
+  option: 12V
+  evidence: 12V selected and product option photo inspected under zoom. Gallery 7 has output right, B+
+    mid lower edge, B− at right, IN− lower left and output labels; JP1 appears bridged. Gallery 6 states
+    50 x 20 x 6.3 mm. Gallery 1 graphic depicts a different pad order.
+electronics:
+  function: Seller describes 1-cell lithium battery UPS with 12 V boost output and charging.
+  configuration: Selected image shows JP1 bridged; seller associates bridged JP1 with 12 V and open with
+    9 V. JP2 charge-current options claimed in gallery.
+  unknowns: Do not infer input polarity from conflicting graphics; verify protection, currents, battery
+    and thermal limits independently.
+components:
+- item: Inductors
+  quantity: 2
+  marking: 3R3 visible on one
+  status: unmatched
+- item: Eight-pin controllers
+  quantity: 3
+  marking: Unread
+  status: unmatched
+- item: Input, battery and output pads
+  marking: IN− B+ B− OUT+ OUT−; other legends unclear
+  status: unmatched
+- item: LED contacts
+  marking: Near input side
+  status: unmatched
+- item: Solder links
+  quantity: 2
+  marking: JP1 JP2
+  status: unmatched
+- item: Diodes and passives
+  marking: Unread
+  status: unmatched
+supplementary_research:
+  query: ups board 50 20 3R3 JP1 JP2 IN+ B- 12v
+  result: Results did not reliably identify a matching board or resolve the conflicting power-pad order.

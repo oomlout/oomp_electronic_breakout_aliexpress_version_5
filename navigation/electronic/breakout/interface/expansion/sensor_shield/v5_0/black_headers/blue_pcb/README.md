@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Sensor Shield V5.0 with black headers](../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_sensor_shield_v5_0_black_headers_blue_pcb_aliexpress/working.yaml)<br>56 × 56 mm · [Record](aliexpress) | Listing only |
+|  | [Sensor Shield V5.0 with black headers](../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_sensor_shield_v5_0_black_headers_blue_pcb_aliexpress/working.yaml)<br>56 × 56 mm · [Record](aliexpress/) | Listing only |

@@ -1,14 +1,233 @@
 breakout_pcb_height: 38
 breakout_pcb_width: 32
+components:
+- item: Channel contacts
+  marking: CH1 CH2 CH3
+  quantity: 6
+  status: unmatched
+- item: Header contacts
+  marking: Eight positions
+  quantity: 8
+  status: unmatched
+- item: Supply contacts
+  marking: GND GND VPU
+  quantity: 3
+  status: unmatched
+- item: Shunt resistors
+  marking: R100
+  quantity: 3
+  status: unmatched
+- item: Monitor IC
+  marking: INA3221 seller identification
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side up, CH1 top left and small header at right; +X right,
+  +Y down.
+corner_radius_mm: 0
 description: Triple-shunt black I²C monitor with three pairs of load pads, a separate
   supply group and an eight-way header.
-geometry_evidence: Seller PCB size 38 × 32 mm, oriented as gallery 7 with CH1 upper
-  left and header right. Shared listing size, aspect matches selected option. Tolerance
-  unknown.
+electronics:
+  function: Three-channel shunt current and voltage monitoring over I2C.
+  matching_notes: Three R100 markings visible. Seller identifies INA3221.
+  placement_assumption: Loose header excluded.
+  unknowns: Channel polarity, power wiring, header functions and resistor ratings
+    require verification.
+geometry_evidence:
+  estimate: Coordinates approximated from the black option photograph using the 32
+    by 38 mm seller outline and candidate 2.54 mm loose header pitch. Connector centres
+    and larger contact pitches are approximate and require checking. The 1.6 mm thickness
+    and square corners are illustrative. Visible round openings are omitted pending
+    identification and measurement.
+  registration: Seller PCB size 38 × 32 mm, oriented as gallery 7 with CH1 upper left
+    and header right. Shared listing size, aspect matches selected option. Tolerance
+    unknown.
 identity_evidence: INA3221 Black, 1PCS in gallery 7 and 9. Three R100 shunts with
   CH1–CH3 and three unplated-looking holes distinguish this from the INA219 and INA226
   boards.
 intake_queue_id: N040
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Channel contacts
+    label_edge: left
+    location_basis: Black selected-option photograph; approximate projected centres.
+      Verify actual pitch and drill sizes.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2.5
+    - 4.3
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5.1
+    ref: J1
+    signals:
+    - CH1A
+    - CH1B
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Channel contacts
+    label_edge: left
+    location_basis: Black selected-option photograph; approximate projected centres.
+      Verify actual pitch and drill sizes.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2.5
+    - 16.4
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5.1
+    ref: J2
+    signals:
+    - CH2A
+    - CH2B
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Channel contacts
+    label_edge: left
+    location_basis: Black selected-option photograph; approximate projected centres.
+      Verify actual pitch and drill sizes.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2.5
+    - 28.7
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5.1
+    ref: J3
+    signals:
+    - CH3A
+    - CH3B
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Header contacts
+    label_edge: right
+    location_basis: Black selected-option photograph; approximate projected centres.
+      Verify actual pitch and drill sizes.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 30
+    - 8.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - H1
+    - H2
+    - H3
+    - H4
+    - H5
+    - H6
+    - H7
+    - H8
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Supply contacts
+    label_edge: bottom
+    location_basis: Black selected-option photograph; approximate projected centres.
+      Verify actual pitch and drill sizes.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 18.2
+    - 34.5
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 5.15
+    ref: J5
+    signals:
+    - GND1
+    - GND2
+    - VPU
+  kind: mixed
+  mask: Black
+  model_note: Approximate contact positions only. No copper, drill, mounting or load
+    rating established.
+  mounting_note: Three large circular openings are visible. Their exact function,
+    dimensions and centres are not established and they are omitted.
+  numbering: Each vertical group top to bottom, lower row left to right.
+  orientation: Component face up, channels left, header right.
+  pin_descriptions:
+    CH1A: Channel 1 contact position. Polarity and shared nets require verification.
+    CH1B: Channel 1 contact position. Polarity and shared nets require verification.
+    CH2A: Channel 2 contact position. Polarity and shared nets require verification.
+    CH2B: Channel 2 contact position. Polarity and shared nets require verification.
+    CH3A: Channel 3 contact position. Polarity and shared nets require verification.
+    CH3B: Channel 3 contact position. Polarity and shared nets require verification.
+    GND1: Printed GND label; continuity unverified.
+    GND2: Printed GND label; continuity unverified.
+    H1: Header position 1 from top. Function and polarity unverified.
+    H2: Header position 2 from top. Function and polarity unverified.
+    H3: Header position 3 from top. Function and polarity unverified.
+    H4: Header position 4 from top. Function and polarity unverified.
+    H5: Header position 5 from top. Function and polarity unverified.
+    H6: Header position 6 from top. Function and polarity unverified.
+    H7: Header position 7 from top. Function and polarity unverified.
+    H8: Header position 8 from top. Function and polarity unverified.
+    VPU: Printed VPU label; voltage and function require verification.
+  pin_names:
+    CH1A: CH1A
+    CH1B: CH1B
+    CH2A: CH2A
+    CH2B: CH2B
+    CH3A: CH3A
+    CH3B: CH3B
+    GND1: GND
+    GND2: GND
+    H1: H1
+    H2: H2
+    H3: H3
+    H4: H4
+    H5: H5
+    H6: H6
+    H7: H7
+    H8: H8
+    VPU: VPU
+  pinout_note: Channel polarity, header functions, voltage and shared nets are unknown.
+    Verify before wiring.
+  placement: Loose header excluded.
+  row_order: CH1, CH2, CH3, header, lower supply.
+  survey:
+  - - Orientation
+    - Channels left
+  - - Header
+    - Eight positions
+  - - Shunts
+    - Three R100 markings
+  - - Scope
+    - Provisional contacts
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -26,6 +245,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: SZHAD Technology Store
+mounting_holes: []
 open_questions:
 - Obtain matching reverse for eight-way order, channel polarity and shared nets. Verify
   hole centres, sizes, shunt specifications and manual.
@@ -35,6 +255,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/A45bc0dcd7e31421c835e229351b5d6829.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005006386402576.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live SZHAD listing was set to INA3221 Black and 1PCS. The selected image
+    shows three R100 shunts, three pairs of channel connections, an eight-position
+    header row and a separate three-position group. The header is pictured loose.
+  option: INA3221 Black, 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -50,6 +276,7 @@ taxonomy_6: ina3221
 taxonomy_7: 3_channel
 taxonomy_8: black_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: INA3221 three-channel current and voltage monitor
 variant: INA3221 Black, 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005006386402576.html

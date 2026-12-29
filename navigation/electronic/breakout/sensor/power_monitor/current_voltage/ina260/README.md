@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [INA260 MRS150A power monitor](../../../../../../../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina260_mrs150a_black_pcb_aliexpress/working.yaml)<br>23 × 23 mm · [Record](mrs150a/black_pcb/aliexpress) | Listing only |
+|  | [INA260 MRS150A power monitor](../../../../../../../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina260_mrs150a_black_pcb_aliexpress/working.yaml)<br>23 × 23 mm · [Record](mrs150a/black_pcb/aliexpress/) | Listing only |

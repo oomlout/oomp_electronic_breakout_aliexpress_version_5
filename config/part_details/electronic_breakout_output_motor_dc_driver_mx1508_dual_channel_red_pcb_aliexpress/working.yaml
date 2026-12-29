@@ -1,0 +1,54 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: motor
+taxonomy_5: dc
+taxonomy_6: driver
+taxonomy_7: mx1508
+taxonomy_8: dual_channel
+taxonomy_9: red_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N207
+webpage_aliexpress: https://www.aliexpress.com/item/1005005881688848.html
+part_number_aliexpress: '1005005881688848'
+sources:
+  listing: https://www.aliexpress.com/item/1005005881688848.html
+title: MX1508 dual motor driver
+description: Red dual H-bridge module with four input pads, two motor pairs and two
+  electrolytic capacitors.
+variant: Single pictured module
+identity_evidence: Single pictured module. G3 and D3 show a 16-lead package marked
+  1508S and two 100 16V cans. Distinct from the large L298N carrier, two-chip L9110S
+  and TB6612FNG header layout.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005005881688848'
+  store: BAIHUIWEIYE IC Store
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Linked PDF saved separately through the listing.
+  observations:
+  - G3 with capacitors at top shows supply pair above a larger opening, INT1 through
+    INT4 and MOTOR-A above MOTOR-B. D1 and R1 by right capacitor.
+  - G4 reverse confirms ten connection holes and one larger opening. D3 rotated 90
+    degrees counterclockwise reads 1508S.
+  conflicts:
+  - Seller title includes L298N. Description compares to L298N and photos show a 1508S
+    marking. Exact manufacturer, suffix equivalence and current limits remain unconfirmed.
+open_questions:
+- Establish board scale and purpose of the opening. Check supply polarity, input mapping,
+  motor order and driver specifications.
+observed_interface:
+  reference: G3 component side, capacitors above IC, groups top to bottom
+  inputs:
+  - INT1
+  - INT2
+  - INT3
+  - INT4
+  outputs:
+  - MOTOR-A pair
+  - MOTOR-B pair
+  supply: Upper left pair. Plus above a short vertical stroke.
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S83095c3c564342ee9b7e65d5a0c58573H.pdf
+  status: Generic component instructions. No model-specific evidence used.

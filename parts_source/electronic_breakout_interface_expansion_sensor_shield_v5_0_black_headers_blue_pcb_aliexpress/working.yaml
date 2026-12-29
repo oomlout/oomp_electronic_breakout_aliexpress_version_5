@@ -1,7 +1,29 @@
 breakout_pcb_height: 56
 breakout_pcb_width: 56
+components:
+- item: Sensor header arrays
+  marking: G V S groups
+  quantity: 1
+  status: unmatched
+- item: LCD headers
+  marking: LCD
+  quantity: 2
+  status: unmatched
+- item: Power terminal
+  marking: GND VCC
+  quantity: 1
+  status: unmatched
+- item: Reset switch
+  marking: RESET
+  quantity: 1
+  status: unmatched
 description: Uno sensor fan-out shield with ground, supply and signal rows, two LCD
   connectors, reset button and power terminal.
+electronics:
+  function: Uno sensor fan-out shield with power and interface headers.
+  matching_notes: Black-header V5.0 option; seller image shows multiple triplet rows,
+    two LCD headers, power terminal and reset.
+  unknowns: Exact pin routing, COM electrical level and SEL operation require confirmation.
 geometry_evidence: Gallery 2 lower drawing and panel 2 both label 56 × 56 mm. Exclude
   multicolour 55 × 58 mm. No tolerances given.
 identity_evidence: Only option black, gallery 7 reads Sensor Shield v5.0. Panel 6
@@ -35,6 +57,16 @@ open_questions:
 part_number_aliexpress: '1005009288638202'
 sources:
   listing: https://www.aliexpress.com/item/1005009288638202.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Keshy listing selected black option; its option thumbnail shows the
+    blue sensor shield with black header blocks. The main gallery also shows a separate
+    multi-coloured version.
+  option: black
+supplementary_research:
+  query: sensor shield v5 black headers 56mm mounting holes pinout
+  result: Focused search surfaced generic V5 guides but no scaled geometry clearly
+    matched to the selected black-header revision.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

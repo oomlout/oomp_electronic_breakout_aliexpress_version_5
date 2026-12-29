@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [PCM5102A I²S stereo DAC](../../../../../../config/part_details/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress/working.yaml)<br>31.9 × 16.9 mm · [Record](i2s/pcm5102a/purple_pcb/aliexpress) | Listing only |
+|  | [PCM5102A I²S stereo DAC](../../../../../../config/part_details/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress/working.yaml)<br>31.9 × 16.9 mm · [Record](i2s/pcm5102a/purple_pcb/aliexpress/) | Listing only |

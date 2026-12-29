@@ -1,0 +1,63 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: dc_to_dc
+taxonomy_5: step_up
+taxonomy_6: tps61088
+taxonomy_7: 9_volt
+taxonomy_8: v1_10
+taxonomy_9: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N249
+webpage_aliexpress: https://www.aliexpress.com/item/1005012956781508.html
+part_number_aliexpress: '1005012956781508'
+sources:
+  listing: https://www.aliexpress.com/item/1005012956781508.html
+title: TPS61088 step-up board, 9 V option
+description: Black boost converter with a 1R0 inductor, solder-selectable output and
+  four corner power pads.
+variant: 9V
+identity_evidence: Make you surprise Store 9V selection. G7 shows a solder bridge
+  at 9V between the open 5V and 12V pairs. D5 reads V1.10 and DC-DC. Preset bank and
+  pad arrangement distinguish the trimmer-based MT3608, SX1308 and XL6019 boards.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012956781508'
+  store: Make you surprise Store
+  selected_variant: 9V
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Linked PDF saved separately through the listing. Enlarged gallery
+    photographs saved individually via browser.
+  observations:
+  - G7 with 1R0 at left and presets along top. VIN and GND left, VOUT and GND right.
+    PWM pair near output, ADJ pair near presets. No separate mounting bores visible.
+  - Seller specifies FR-4. Rear VIN markings and performance claims remain unverified.
+    Main IC identified by listing, package code indistinct.
+  conflicts:
+  - D1 and recovered D2 are shared images showing the 5V bridge. Preserve the selected
+    G7 9V link state.
+open_questions:
+- Check controller code and preset continuity, feedback and PWM functions, pads, board
+  thickness and inductor clearance.
+breakout_pcb_width: 40
+breakout_pcb_height: 22
+geometry_evidence: "D1 approximate 4 \xD7 2.2 cm edges, long side horizontal, 1R0\
+  \ at left. 0.55 cm height annotation ambiguous and excluded from substrate thickness.\
+  \ No tolerance stated."
+observed_interface:
+  reference: G7 top face with preset row at top
+  left:
+  - VIN
+  - GND
+  right:
+  - VOUT
+  - GND
+  presets:
+  - 5V
+  - 9V
+  - 12V
+  bridged: 9V
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sc19474eb1e5446289ec60276580eb375y.pdf
+  status: Generic single page mentioning preset selection. No model, mechanical data
+    or validated pinout.

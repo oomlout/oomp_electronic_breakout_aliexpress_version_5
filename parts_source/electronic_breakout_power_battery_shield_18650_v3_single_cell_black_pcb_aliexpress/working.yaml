@@ -1,7 +1,38 @@
 breakout_pcb_height: 29
 breakout_pcb_width: 98
+components:
+- item: 18650 battery holder
+  marking: Single cell
+  quantity: 1
+  status: unmatched
+- item: USB-A socket
+  marking: Output per seller
+  quantity: 1
+  status: unmatched
+- item: Micro-USB socket
+  marking: Input per seller
+  quantity: 1
+  status: unmatched
+- item: Slide switch
+  marking: On/off
+  quantity: 1
+  status: unmatched
+- item: Output pad pairs
+  marking: Three 5V/GND and three 3V/GND claimed
+  quantity: 6
+  status: unmatched
+- item: Inductor
+  marking: 3R3
+  quantity: 1
+  status: unmatched
 description: Holds one removable 18650 cell and provides switched USB output and auxiliary
   supply pads.
+electronics:
+  function: Single-cell battery holder with charge and regulated output circuitry.
+  matching_notes: Seller calls it 18650 Shield V3; other channel counts are separate
+    products.
+  unknowns: Power routing, electrical protection, actual ratings and exact output
+    pad positions unverified.
 geometry_evidence: Nominal seller 9.8 × 2.9 cm in first block before two-cell details,
   USB-A left. Tolerance unknown.
 identity_evidence: Selected 1 Channel Module. Gallery 9 and 5 show one holder, slide
@@ -30,6 +61,16 @@ open_questions:
 part_number_aliexpress: '1005006626726176'
 sources:
   listing: https://www.aliexpress.com/item/1005006626726176.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live ICGOICIC listing selected 1 Channel Module. Single black 18650 holder,
+    USB-A and Micro-USB connectors, switch and edge pad pairs visible.
+  option: 1 Channel Module
+supplementary_research:
+  result: AZ-Delivery V3 guide describes three 3V and three 5V outputs, but quotes
+    105 × 30 × 20 mm assembled dimensions versus primary 98 × 29 cm-converted nominal
+    PCB dimensions; revision and endpoints not matched.
+  url: https://manuals.plus/m/67a711ecacb1a2f92a5d932efbe9de56c628c747ca8da761ca6cbc7b99e14d68
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

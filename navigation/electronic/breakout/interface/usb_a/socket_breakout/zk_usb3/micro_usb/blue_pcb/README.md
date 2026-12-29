@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ZK-USB3 USB-A female breakout with Micro-USB](../../../../../../../../../config/part_details/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress/working.yaml)<br>25 × 16.5 mm · [Record](aliexpress) | Listing only |
+|  | [ZK-USB3 USB-A female breakout with Micro-USB](../../../../../../../../../config/part_details/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress/working.yaml)<br>25 × 16.5 mm · [Record](aliexpress/) | Listing only |

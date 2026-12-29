@@ -14,25 +14,117 @@ sources:
 title: TEMT6000 analogue ambient light sensor
 description: Phototransistor breakout with an analogue output for visible-light sensing.
 variant: TEMT6000 single pictured sensor with header
-identity_evidence: "Single option. Title and reverse TEMT6000 legend match a small\
-  \ purple board with transparent optical package, R1 and one large hole. Three contacts\
-  \ unlike I\xB2C GY-302."
+identity_evidence: Single option. Title and reverse TEMT6000 legend match a small purple board with transparent
+  optical package, R1 and one large hole. Three contacts unlike I²C GY-302.
 listing_review:
   checked: '2026-12-29'
   item: '1005012756987059'
   store: HESUI GLOBAL Store
   selected_variant: TEMT6000 single pictured sensor with header
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Gallery 1 shows a loose three-pin strip, gallery 2 shows CJMCU reverse and VCC\
-    \ GND OUT. Seller states NPN phototransistor and \xB160\xB0 half sensitivity."
+  - Gallery 1 shows a loose three-pin strip, gallery 2 shows CJMCU reverse and VCC GND OUT. Seller states
+    NPN phototransistor and ±60° half sensitivity.
   conflicts: []
 observed_interface:
-  reference: Gallery 1 face with hole below header, left to right, confirmed by gallery
-    2 back.
+  reference: Gallery 1 face with hole below header, left to right, confirmed by gallery 2 back.
   row: V G S
   signals: VCC, ground, analogue output
 open_questions:
-- Check board and hole geometry, pin pitch, light path and package height. Verify
-  R1 value, output response and voltage limits.
+- Check board and hole geometry, pin pitch, light path and package height. Verify R1 value, output response
+  and voltage limits.
+study_review:
+  checked: '2026-12-29'
+  option: TEMT6000 single pictured sensor with header
+  evidence: HESUI GLOBAL single pictured purple TEMT6000 board with loose three-pin strip, one lower hole,
+    optical package and R1; front marked V G S, reverse VCC GND OUT.
+breakout_pcb_width: 7.6
+breakout_pcb_height: 13.9
+thickness_mm: 1.6
+corner_radius_mm: 0.1
+mounting_holes:
+- - 0
+  - -4.55
+hole_diameter_mm: 3.4
+coordinate_system: Component face, header top, hole bottom; contacts upper-left origin X right Y down,
+  hole centre-origin X right Y up.
+geometry_evidence: 'Gallery 1 face estimate using assumed 2.54 mm header pitch: three contact centres
+  approximately 43 pixels apart, outline approximately 129 x 235 pixels, giving about 7.6 x 13.9 mm. Hole
+  centre approximately x 3.8, y 11.5 mm and bore 3.4 mm. Header first centre approx x 1.2 y 1.5 mm. Image
+  and bore edges have unquantified error; thickness and corners illustrative, verify sample.'
+electronics:
+  function: TEMT6000 phototransistor ambient-light breakout with analogue signal.
+  matching_notes: Selected purple CJMCU-style carrier; V G S front and VCC GND OUT reverse.
+  unknowns: R1 value, output response, operating voltage and optical package height need verification.
+components:
+- item: Header contacts
+  quantity: 3
+  marking: V G S
+  status: unmatched
+- item: Phototransistor
+  quantity: 1
+  marking: TEMT6000 per listing
+  status: unmatched
+- item: Resistor
+  quantity: 1
+  marking: R1, value unread
+  status: unmatched
+- item: Loose header strip
+  quantity: 1
+  marking: Three pins
+  status: unmatched
+- item: Mounting hole
+  quantity: 1
+  marking: Lower end
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Purple
+  orientation: Component face, header at top, hole below.
+  numbering: Header left to right.
+  row_order: V G S.
+  placement: Location markers only; loose strip omitted.
+  mounting_note: Single bore estimated from image.
+  model_note: Outline, hole and contact offsets estimated assuming header pitch.
+  pinout_note: Verify supply range and output response before use.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Gallery 1 centres; assumed 2.54 mm pitch.
+    face: front
+    pad1_mm:
+    - 1.2
+    - 1.5
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - V
+    - G
+    - S
+    label_edge: top
+  pin_names:
+    V: V
+    G: G
+    S: S
+  pin_descriptions:
+    V: Supply input; permitted voltage unverified.
+    G: Ground return.
+    S: Analogue phototransistor output; response and range unverified.
+  survey:
+  - - Sensor
+    - TEMT6000 per listing
+  - - Output
+    - Analogue
+  - - Mounting
+    - One hole
+  - - Geometry
+    - Photo estimate using header pitch

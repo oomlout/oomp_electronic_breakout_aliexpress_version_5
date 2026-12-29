@@ -1,8 +1,47 @@
 breakout_pcb_height: 40
 breakout_pcb_width: 50
+components:
+- item: USB-A receptacles
+  marking: Outputs
+  quantity: 2
+  status: unmatched
+- item: DC barrel jack
+  marking: Input; polarity unverified
+  quantity: 1
+  status: unmatched
+- item: Input solder lands
+  marking: IN+ IN−
+  quantity: 2
+  status: unmatched
+- item: Inductors
+  marking: '220'
+  quantity: 2
+  status: unmatched
+- item: Eight-pin ICs
+  marking: Unread
+  quantity: 2
+  status: unmatched
+- item: Electrolytic capacitors
+  marking: 100 35V and 220 16V, two each
+  quantity: 4
+  status: unmatched
+- item: Mounting holes
+  marking: At corners
+  quantity: 4
+  status: unmatched
 description: Two USB charging outlets with a DC barrel jack and separate input pads.
-geometry_evidence: Gallery 4 and seller dimensions, nominal mm, USB outlets along
-  bottom. No tolerance.
+electronics:
+  function: Two independent advertised QC2/QC3 USB charging outputs from a DC input.
+  seller_claims: 6–32 V input and 24 W appear in listing; continuous rating and negotiation
+    limits not confirmed.
+  unknowns: Barrel polarity, USB solder-tail physical assignment, IC identities and
+    maximum ratings remain unverified.
+geometry_evidence:
+  basis: Gallery 4 dimensioned view gives 50 x 40 mm. Four holes estimated near x=2.3
+    and 47.7 mm, y=2.4 and 37.6 mm from top left; diameters and exact centres require
+    verification. USB outlets at bottom, barrel jack at top.
+  uncertainty: Hole diameter, jack footprint, USB terminal mapping and actual connector
+    bodies need further evidence.
 identity_evidence: Single two-channel option. Gallery 4 shows two USB-A sockets, two
   inductors marked 220, two eight-lead ICs and four corner holes. Distinct from single-port
   USB-C PD sources.
@@ -32,6 +71,17 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S90afa2cb689a4ceba9d66220ec6cd61ac.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005006849723085.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Single-option seller listing, gallery 4 component view dimensioned 50
+    x 40 mm; gallery 6 shows rear with input terminals and two groups of four USB
+    solder tails. Board has four corner holes, two USB-A outlets and central barrel
+    jack.
+  option: QC3.0 two-channel USB-A step-down board
+supplementary_research:
+  query: QC3.0 two 50 40 usb board 6-32v barrel polarity
+  result: Search returned similar sales listings but did not establish barrel polarity
+    or physically map rear USB contacts.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

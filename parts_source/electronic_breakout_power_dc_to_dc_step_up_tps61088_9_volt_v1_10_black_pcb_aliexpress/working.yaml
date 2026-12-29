@@ -1,0 +1,68 @@
+breakout_pcb_height: 22
+breakout_pcb_width: 40
+description: Black boost converter with a 1R0 inductor, solder-selectable output and
+  four corner power pads.
+geometry_evidence: D1 approximate 4 × 2.2 cm edges, long side horizontal, 1R0 at left.
+  0.55 cm height annotation ambiguous and excluded from substrate thickness. No tolerance
+  stated.
+identity_evidence: Make you surprise Store 9V selection. G7 shows a solder bridge
+  at 9V between the open 5V and 12V pairs. D5 reads V1.10 and DC-DC. Preset bank and
+  pad arrangement distinguish the trimmer-based MT3608, SX1308 and XL6019 boards.
+intake_queue_id: N249
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - D1 and recovered D2 are shared images showing the 5V bridge. Preserve the selected
+    G7 9V link state.
+  item: '1005012956781508'
+  observations:
+  - G7 with 1R0 at left and presets along top. VIN and GND left, VOUT and GND right.
+    PWM pair near output, ADJ pair near presets. No separate mounting bores visible.
+  - Seller specifies FR-4. Rear VIN markings and performance claims remain unverified.
+    Main IC identified by listing, package code indistinct.
+  selected_variant: 9V
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Linked PDF saved separately through the listing. Enlarged gallery
+    photographs saved individually via browser.
+  store: Make you surprise Store
+observed_interface:
+  bridged: 9V
+  left:
+  - VIN
+  - GND
+  presets:
+  - 5V
+  - 9V
+  - 12V
+  reference: G7 top face with preset row at top
+  right:
+  - VOUT
+  - GND
+open_questions:
+- Check controller code and preset continuity, feedback and PWM functions, pads, board
+  thickness and inductor clearance.
+part_number_aliexpress: '1005012956781508'
+seller_manual:
+  status: Generic single page mentioning preset selection. No model, mechanical data
+    or validated pinout.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sc19474eb1e5446289ec60276580eb375y.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005012956781508.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: dc_to_dc
+taxonomy_5: step_up
+taxonomy_6: tps61088
+taxonomy_7: 9_volt
+taxonomy_8: v1_10
+taxonomy_9: black_pcb
+title: TPS61088 step-up board, 9 V option
+variant: 9V
+webpage_aliexpress: https://www.aliexpress.com/item/1005012956781508.html

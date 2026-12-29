@@ -43,6 +43,43 @@ def board(tmp_path, monkeypatch):
                                pin_descriptions={f"P{i}":"Unverified position" for i in range(1,6)}))
 
 
+def test_dip4_reference_validates_package_and_all_other_centres(board,tmp_path):
+    name = "electronic_ic_test_dip_4_synthetic"
+    path = tmp_path/name/"data/kicad/machine_solder"
+    path.mkdir(parents=True)
+    shape = [(0,0),(0,2.54),(7.62,2.54),(7.62,0)]
+    pads = ' '.join(f'(pad "{i}" thru_hole oval (at {x} {y}))'
+                    for i,(x,y) in enumerate(shape,1))
+    (path/(name+'.kicad_mod')).write_text(f"(footprint {pads})")
+    reference = dict(oomp=name,pitch_mm=2.54,dip4_span_mm=7.62,basis="Package",limits="Unknown")
+    front = board["photo_metrology"]["views"][0]
+    data = dict(views=[front],provisional=reference)
+    for field in ("pitch_points","axis","corners_px"):
+        del front[field]
+    front.update(bounds_px=[0,0,500,600],dip4_groups=[])
+    for j,top in enumerate((50,310)):
+        names = [f"U{j}.{i}" for i in range(1,5)]
+        front["dip4_groups"].append(names)
+        for key,(x,y) in zip(names,shape):
+            front["points_px"][key]=[50+50*x,top+50*y]
+    board["photo_metrology"] = data
+    result, = check_board(board)
+    assert result["size_mm"] == pytest.approx([10,12])
+    assert "7.62 mm DIP span assumed" in provisional_label(board)
+    for invalid in (dict(dip4_groups=front["dip4_groups"][:1]),
+                    dict(points_px=dict(front["points_px"],**{"U1.4":[400,310]})),
+                    dict(points_px={k:v for k,v in front["points_px"].items() if k!="J1.1"}),
+                    dict(points_px=dict(front["points_px"],**{"J2.1":[50,310]})),
+                    dict(face="rear"),dict(plane={}),dict(size_mm=[10,12])):
+        data["views"]=[dict(front,**invalid)]
+        with pytest.raises(ValueError):
+            check_board(board)
+    data["views"]=[front]
+    reference["dip4_span_mm"]=10.16
+    with pytest.raises(ValueError,match="footprint"):
+        check_board(board)
+
+
 def test_matching_faces_and_secondary_connector(board):
     original = deepcopy(board)
     a,b = check_board(board)
@@ -261,6 +298,34 @@ def test_rear_pitch_with_front_aspect_and_reserved_bores(board,reflection):
         data["views"]=[dict(rear,aspect_pair=dict(fit,**bad))]
         with pytest.raises(ValueError):
             check_board(board)
+
+
+def test_two_bore_aspect_requires_distinct_distributed_through_joints(board):
+    data = board["photo_metrology"]
+    del data["provisional"]["cross_check"]
+    _, rear = data["views"]
+    corners = rear.pop("corners_px")
+    del rear["straight_on"]
+    bores = dict(H1=[30,30,70,70], H2=[430,30,470,70])
+    joints = {f"S{x}_{y}":[x,y] for x in (40,460) for y in (150,200,400,450)}
+    rear["points_px"].update(H1=[450,50],H2=[50,50])
+    rear["points_px"].update({k:[500-x,y] for k,(x,y) in joints.items()})
+    front = dict(image="A",option="Red",straight_on=True,error_px=2,
+                 bounds_px=[0,0,500,600],bores_px=bores,through_joints_px=joints)
+    fit = dict(front=front,reflect="x",max_error_mm=.2,corners_px=corners)
+    data["views"] = [dict(rear,aspect_pair=fit)]
+    result, = check_board(board)
+    assert len(result["calibration"]["held_out_errors_mm"]) == 10
+    for changed in ({},dict(list(joints.items())[1:]),dict(joints,S40_150=[40,200]),
+                    dict(joints,S40_150=[40,179]),dict(joints,H2=[100,150]),
+                    dict(joints,**{"J1.1":[100,500]}),dict(joints,S460_450=[501,450])):
+        front["through_joints_px"] = changed
+        with pytest.raises(ValueError):
+            check_board(board)
+    front["through_joints_px"] = joints
+    rear["points_px"]["S40_150"] = rear["points_px"]["J1.1"]
+    with pytest.raises(ValueError,match="reference row"):
+        check_board(board)
 
 
 def test_oblique_opposite_face_preserves_scale_and_tests_four_quadrants(board):

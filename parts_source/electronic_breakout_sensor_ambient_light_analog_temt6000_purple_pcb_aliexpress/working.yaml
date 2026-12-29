@@ -1,8 +1,97 @@
+breakout_pcb_height: 13.9
+breakout_pcb_width: 7.6
+components:
+- item: Header contacts
+  marking: V G S
+  quantity: 3
+  status: unmatched
+- item: Phototransistor
+  marking: TEMT6000 per listing
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: R1, value unread
+  quantity: 1
+  status: unmatched
+- item: Loose header strip
+  marking: Three pins
+  quantity: 1
+  status: unmatched
+- item: Mounting hole
+  marking: Lower end
+  quantity: 1
+  status: unmatched
+coordinate_system: Component face, header top, hole bottom; contacts upper-left origin
+  X right Y down, hole centre-origin X right Y up.
+corner_radius_mm: 0.1
 description: Phototransistor breakout with an analogue output for visible-light sensing.
+electronics:
+  function: TEMT6000 phototransistor ambient-light breakout with analogue signal.
+  matching_notes: Selected purple CJMCU-style carrier; V G S front and VCC GND OUT
+    reverse.
+  unknowns: R1 value, output response, operating voltage and optical package height
+    need verification.
+geometry_evidence: 'Gallery 1 face estimate using assumed 2.54 mm header pitch: three
+  contact centres approximately 43 pixels apart, outline approximately 129 x 235 pixels,
+  giving about 7.6 x 13.9 mm. Hole centre approximately x 3.8, y 11.5 mm and bore
+  3.4 mm. Header first centre approx x 1.2 y 1.5 mm. Image and bore edges have unquantified
+  error; thickness and corners illustrative, verify sample.'
+hole_diameter_mm: 3.4
 identity_evidence: Single option. Title and reverse TEMT6000 legend match a small
   purple board with transparent optical package, R1 and one large hole. Three contacts
   unlike I²C GY-302.
 intake_queue_id: N103
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    label_edge: top
+    location_basis: Gallery 1 centres; assumed 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.2
+    - 1.5
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - V
+    - G
+    - S
+  kind: mixed
+  mask: Purple
+  model_note: Outline, hole and contact offsets estimated assuming header pitch.
+  mounting_note: Single bore estimated from image.
+  numbering: Header left to right.
+  orientation: Component face, header at top, hole below.
+  pin_descriptions:
+    G: Ground return.
+    S: Analogue phototransistor output; response and range unverified.
+    V: Supply input; permitted voltage unverified.
+  pin_names:
+    G: G
+    S: S
+    V: V
+  pinout_note: Verify supply range and output response before use.
+  placement: Location markers only; loose strip omitted.
+  row_order: V G S.
+  survey:
+  - - Sensor
+    - TEMT6000 per listing
+  - - Output
+    - Analogue
+  - - Mounting
+    - One hole
+  - - Geometry
+    - Photo estimate using header pitch
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -14,6 +103,9 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: HESUI GLOBAL Store
+mounting_holes:
+- - 0
+  - -4.55
 observed_interface:
   reference: Gallery 1 face with hole below header, left to right, confirmed by gallery
     2 back.
@@ -25,6 +117,12 @@ open_questions:
 part_number_aliexpress: '1005012756987059'
 sources:
   listing: https://www.aliexpress.com/item/1005012756987059.html
+study_review:
+  checked: '2026-12-29'
+  evidence: HESUI GLOBAL single pictured purple TEMT6000 board with loose three-pin
+    strip, one lower hole, optical package and R1; front marked V G S, reverse VCC
+    GND OUT.
+  option: TEMT6000 single pictured sensor with header
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -40,6 +138,7 @@ taxonomy_6: temt6000
 taxonomy_7: purple_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: TEMT6000 analogue ambient light sensor
 variant: TEMT6000 single pictured sensor with header
 webpage_aliexpress: https://www.aliexpress.com/item/1005012756987059.html

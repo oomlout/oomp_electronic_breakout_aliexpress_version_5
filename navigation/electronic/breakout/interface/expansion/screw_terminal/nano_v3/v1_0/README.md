@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Nano V3 terminal adapter V1.0](../../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_nano_v3_v1_0_blue_pcb_aliexpress/working.yaml)<br>36.1 × 54.6 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Nano V3 terminal adapter V1.0](../../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_nano_v3_v1_0_blue_pcb_aliexpress/working.yaml)<br>36.1 × 54.6 mm · [Record](blue_pcb/aliexpress/) | Listing only |

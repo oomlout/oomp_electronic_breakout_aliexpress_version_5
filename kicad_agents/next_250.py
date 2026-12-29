@@ -97,6 +97,35 @@ def source(root, row, identity):
     return record.data
 
 
+def recovery_summary(rows, log):
+    """Group blocked IDs for triage without changing their individual instructions."""
+    primary = {"Registration - " + s for s in (
+        "primary listing", "primary listing unavailable", "primary relay listing", "relay primary",
+        "regional availability", "regional unavailability")}
+    groups = {}
+    for row in rows:
+        key = row["rank"]
+        entry = log.get(key, {})
+        if entry.get("status") != "blocked":
+            continue
+        if entry["phase"] == "registration":
+            task = ("Check access to the original item and option" if entry["stage"] in primary
+                    else "Resolve registration evidence for the requested board")
+        elif "geometry" in entry["stage"].casefold():
+            task = "Obtain the missing board views or dimensions"
+        else:
+            task = "Resolve the recorded study failure"
+        groups.setdefault(task, []).append(key)
+    if not groups:
+        return []
+    lines = ["", "## Recovery priorities", "",
+             "Each blocked board appears once. The board table gives the exact evidence needed.", "",
+             "| Recovery work | Count | Queue IDs |", "| --- | ---: | --- |"]
+    for task, keys in sorted(groups.items(), key=lambda pair: -len(pair[1])):
+        lines.append(f"| {task} | {len(keys)} | {', '.join(keys)} |")
+    return lines
+
+
 def report(root, rows, log):
     outcomes = [status(root, log.get(r["rank"])) for r in rows]
     total = len(rows)
@@ -115,10 +144,27 @@ def report(root, rows, log):
                          ("Final outcomes", total-outcomes.count("registered")-outcomes.count("pending"))]:
         lines.append(f"| {label} | {count}/{total} | {count/total:.1%} |")
     phase, row = pending(root, rows, log)
+    if registered:
+        done = outcomes.count("reviewed")
+        held = sum(e["phase"] == "study" for e in blocked)
+        lines.extend(["", f"Of {registered} registered boards, {done} ({done/registered:.1%}) "
+                      f"have reviewed studies, {held} are blocked during study and "
+                      f"{outcomes.count('registered')} await review."])
     lines.extend(["", "Registration totals include later reviews and study blocks. "
                   "Final outcomes include explicit blocks and duplicates.", "",
-                  f"Next **{row['rank']}** · {phase}" if row else "Run the final catalogue audit.", "",
-                  "## Boards", "", "| Target | Status | Definition | Findings and next steps |",
+                  f"Next **{row['rank']}** · {phase}" if row else "Run the final catalogue audit."])
+    lines.extend(recovery_summary(rows, log))
+    snapshots = []
+    for pdf in sorted((root / REPORT).parent.glob("next_250_N*.pdf")):
+        if re.fullmatch(r"next_250_N[0-9]{3}_N[0-9]{3}\.pdf", pdf.name) and pdf.is_file():
+            links = f"- [{pdf.stem.removeprefix('next_250_').replace('_', ' / ')} PDF]({pdf.name})"
+            if pdf.with_suffix(".png").is_file():
+                links += f" · [Preview]({pdf.stem}.png)"
+            snapshots.append(links)
+    if snapshots:
+        lines.extend(["", "## Contact sheets", "", "These snapshots show provisional drawings. "
+                      "Use the board links below for current files.", "", *snapshots])
+    lines.extend(["", "## Boards", "", "| Target | Status | Definition | Findings and next steps |",
                   "| --- | --- | --- | --- |"])
     for r, state in zip(rows, outcomes):
         key = r["rank"]
@@ -126,7 +172,10 @@ def report(root, rows, log):
         identity = entry.get("id")
         link = f"[{identity}](../{SOURCE.as_posix()}/{identity}/working.yaml)" if identity else "—"
         if state == "reviewed":
-            link += f" · [Survey](../parts/{identity}/oomp_normalized/presentation/survey.png)"
+            base = f"../parts/{identity}/oomp_normalized/presentation"
+            link += (f" · [README](../parts/{identity}/README.md)"
+                     f" · [Survey]({base}/survey.png) · [Pinout]({base}/images/pinout.pdf)"
+                     f" · [Dimensions]({base}/images/dimensions_a4.pdf)")
         note = " · ".join(entry[k] for k in ("phase", "stage", "reason", "evidence", "needed", "review")
                           if entry.get(k))
         if state == "registered" and entry["status"] == "reviewed":

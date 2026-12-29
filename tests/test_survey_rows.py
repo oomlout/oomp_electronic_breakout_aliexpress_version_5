@@ -1,5 +1,6 @@
 """Surveyed rows are location drawings. No real part definitions are needed."""
 import json
+import re
 from pathlib import Path
 import subprocess
 from xml.etree import ElementTree as ET
@@ -10,7 +11,7 @@ import action_generate_breakout as make
 from breakout_mixed import build
 from breakout_pinout import inventory, svg
 from kicad_agents.check_breakout_study import (
-    check_guide, check_layout, check_matches, check_pad_map, location_contacts,
+    check_guide, check_label_spacing, check_layout, check_matches, check_pad_map, location_contacts,
 )
 
 
@@ -51,6 +52,43 @@ def test_tab_text_follows_drawing_face(tmp_path,monkeypatch,face):
     check_layout(board,pcb)
     field=pcb.split('(property "Contact 1" "TAB"',1)[1].split("(attr board_only",1)[0]
     assert ("(justify mirror)" in field)==(face=="rear")
+
+
+def test_long_rows_in_separate_schematic_tiers(tmp_path, monkeypatch):
+    board = sample()
+    board.update(breakout_pcb_width=80, breakout_pcb_height=60)
+    spec = board["interface"]
+    template = spec["connectors"][0]
+    spec.update(connectors=[], pin_descriptions={})
+    for n, count in enumerate([22, 2, 8, 2, 22, 2, 8, 2], 1):
+        signals = [f"B{n}_{i}" for i in range(1, count+1)]
+        spec["connectors"].append(dict(template, ref=f"J{n}", id=f"study_contact_row_{count}",
+                                       pad1_mm=[3, 6*n], pads=list(range(1, count+1)), signals=signals))
+        spec["pin_descriptions"].update({s: f"Position {s}, function unknown." for s in signals})
+    monkeypatch.setattr("breakout_envelopes.write_step", lambda *args: None)
+    build(board, tmp_path, tmp_path, tmp_path)
+    sch = (tmp_path/"working.kicad_sch").read_text()
+    positions = re.findall(r'\(label "[^"]+" \(at ([-.\d]+) ([-.\d]+)', sch)
+    assert len(positions) == len(set(positions)) == 68
+    check_label_spacing(sch)
+    x, y = positions[0]
+    with pytest.raises(ValueError, match="Overlapping schematic labels"):
+        check_label_spacing(sch + f'(label "COLLISION" (at {float(x)} {float(y)} 180))')
+
+
+def test_backpack_offset_is_only_for_rear_markers(tmp_path, monkeypatch):
+    board = sample()
+    solid = {}
+    monkeypatch.setattr("breakout_envelopes.write_step", lambda geometry, path: solid.update(geometry))
+    row = board["interface"]["connectors"][0]
+    row.update(face="rear", rear_offset_mm=4)
+    build(board, tmp_path, tmp_path, tmp_path)
+    assert solid["cylinders"][0][4] == pytest.approx(-5.64)
+    assert solid["cylinders"][4][4] == 0
+    for face, offset in [("front",4), ("rear",0), ("rear",-2), ("rear",float("nan"))]:
+        row.update(face=face, rear_offset_mm=offset)
+        with pytest.raises(ValueError, match="rear_offset_mm"):
+            build(board, tmp_path, tmp_path, tmp_path)
 
 
 def test_contact_rows(tmp_path, monkeypatch):
@@ -104,6 +142,32 @@ def test_render_has_one_bounded_attempt(monkeypatch, option, value, limit):
     with pytest.raises(subprocess.TimeoutExpired):
         make.run(make.CLI, "pcb", "render", option, value, "-o", "test.png")
     assert calls == [limit]
+
+
+@pytest.mark.parametrize("recover", [True, False])
+def test_missing_render_retries_once_and_checks_fresh_file(monkeypatch, tmp_path, capsys, recover):
+    from PIL import Image
+    calls = []
+    def render(cmd, **kw):
+        dest = cmd[cmd.index("-o")+1]
+        calls.append(dest)
+        if recover and len(calls)==2:
+            im = Image.new("RGBA", (32,32))
+            im.putpixel((15,15), (0,0,0,255))
+            im.save(dest)
+        return subprocess.CompletedProcess(cmd, 0, b"", b"test diagnostic")
+    monkeypatch.setattr(make.subprocess, "run", render)
+    out = tmp_path/"front.png"
+    args = (tmp_path/"test.kicad_pcb",out,"32","32","top","0,0,0",[])
+    if recover:
+        make.render(*args)
+        assert out.is_file()
+    else:
+        with pytest.raises(RuntimeError, match="Missing KiCad render"):
+            make.render(*args)
+        assert not out.exists()
+    assert len(set(calls))==len(calls)==2
+    assert "test diagnostic" in capsys.readouterr().out
 
 
 def test_timing_groups_views_and_resets_on_reprint(monkeypatch, capsys):

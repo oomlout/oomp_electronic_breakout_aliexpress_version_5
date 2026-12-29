@@ -12,31 +12,28 @@ part_number_aliexpress: '1005012636085678'
 sources:
   listing: https://www.aliexpress.com/item/1005012636085678.html
 title: MAX17048 battery fuel gauge
-description: "Single-cell charge monitor with I\xB2C, paired battery connectors and\
-  \ a six-pad control interface."
+description: Single-cell charge monitor with I²C, paired battery connectors and a six-pad control interface.
 variant: Single MAX17048 fuel gauge module
-identity_evidence: Single module. Gallery 6 front MAX17048 with IC marked 7048 and
-  gallery 3 back MAX17048 i2c addr 0x36. Two top two-pin sockets, two side four-way
-  sockets and four corner holes. Distinct from charge and boost modules.
+identity_evidence: Single module. Gallery 6 front MAX17048 with IC marked 7048 and gallery 3 back MAX17048
+  i2c addr 0x36. Two top two-pin sockets, two side four-way sockets and four corner holes. Distinct from
+  charge and boost modules.
 listing_review:
   checked: '2026-12-29'
   item: '1005012636085678'
   store: JIE XIN Co.,LTD
   selected_variant: Single MAX17048 fuel gauge module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Rear states Either JST 2 PH for Batt/Load and VLogic/Vcc 3\u20135VDC. Rear LED\
-    \ and VDD links, GND and Bat pads. Front socket polarity symbols minus left and\
-    \ plus right in dimension image."
+  - Rear states Either JST 2 PH for Batt/Load and VLogic/Vcc 3–5VDC. Rear LED and VDD links, GND and Bat
+    pads. Front socket polarity symbols minus left and plus right in dimension image.
   conflicts:
-  - Text mentions a four-pin header and BAT/ALRT. The separate control row actually
-    shows six pads including INT and QStart. Verify supplied strip length.
+  - Text mentions a four-pin header and BAT/ALRT. The separate control row actually shows six pads including
+    INT and QStart. Verify supplied strip length.
 breakout_pcb_width: 25.3
 breakout_pcb_height: 20.2
-geometry_evidence: Gallery 6 and description 1 arrows at PCB edges with paired two-pin
-  connectors up, nominal mm, tolerance unknown.
+geometry_evidence: Gallery 6 and description 1 arrows at PCB edges with paired two-pin connectors up,
+  nominal mm, tolerance unknown.
 observed_interface:
   reference: Description 1 face, long row below, from left
   row: VIN GND SCL SDA INT QStart
@@ -44,5 +41,43 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S86ab9b979b3542a2b374586d2435e4c1g.pdf
   status: Unverified listing link.
 open_questions:
-- Check connector type, mating polarity, offsets, bore centres and diameters, castellations
-  if any, control pin behaviour and link states.
+- Check connector type, mating polarity, offsets, bore centres and diameters, castellations if any, control
+  pin behaviour and link states.
+study_review:
+  checked: '2026-12-29'
+  option: Single MAX17048 fuel gauge module
+  evidence: JIE XIN single black MAX17048 listing shows paired two-pin battery connectors, two four-pin
+    side connectors, six-pin control row and four corner holes; 25.3 x 20.2 mm seller dimensions.
+electronics:
+  function: Single-cell fuel gauge reporting battery state via I2C.
+  matching_notes: Front MAX17048 and 7048 marking, reverse 0x36 and either JST PH for battery/load. Adafruit
+    guide describes similar board but selected clone equivalence is unverified.
+  unknowns: Each socket physical pin order and connector pitch, battery polarity, solder-jumper defaults
+    and exact board revision need confirmation.
+components:
+- item: Battery connectors
+  quantity: 2
+  marking: Two-pin, battery/load; minus and plus shown
+  status: unmatched
+- item: Side data connectors
+  quantity: 2
+  marking: Four contacts each; mapping unverified
+  status: unmatched
+- item: Control contacts
+  quantity: 6
+  marking: VIN GND SCL SDA INT QStart
+  status: unmatched
+- item: Fuel gauge IC
+  quantity: 1
+  marking: '7048'
+  status: unmatched
+- item: Mounting holes
+  quantity: 4
+  marking: Corner bores
+  status: unmatched
+supplementary_research:
+  url: https://learn.adafruit.com/adafruit-max17048-lipoly-liion-fuel-gauge-and-battery-monitor/pinouts
+  checked: '2026-12-29'
+  result: Adafruit guide describes similar module with equivalent battery ports, STEMMA QT data ports,
+    VIN/GND/SCL/SDA/INT/QStart and warns battery polarity matters. Selected seller board looks similar,
+    but exact connector orientation and layout equivalence not verified.

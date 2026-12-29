@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [INA3221 three-channel current and voltage monitor](../../../../../../../../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina3221_3_channel_black_pcb_aliexpress/working.yaml)<br>32 × 38 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [INA3221 three-channel current and voltage monitor](../../../../../../../../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina3221_3_channel_black_pcb_aliexpress/working.yaml)<br>32 × 38 mm · [Record](black_pcb/aliexpress/) | Listing only |

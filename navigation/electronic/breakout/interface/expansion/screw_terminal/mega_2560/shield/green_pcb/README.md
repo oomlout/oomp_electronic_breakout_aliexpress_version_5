@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Mega 2560 prototyping screw shield](../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_mega_2560_shield_green_pcb_aliexpress/working.yaml)<br>77.2 × 119.4 mm · [Record](aliexpress) | Listing only |
+|  | [Mega 2560 prototyping screw shield](../../../../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_mega_2560_shield_green_pcb_aliexpress/working.yaml)<br>77.2 × 119.4 mm · [Record](aliexpress/) | Listing only |

@@ -10,5 +10,5 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [RV09 rotary potentiometer module](../../../../../config/part_details/electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress/working.yaml)<br>23.9 × 21.3 mm · [Record](rotary/rv09/black_pcb/aliexpress) | Listing only |
-|  | [HW-233 dual slide potentiometer](../../../../../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml)<br>91 × 21 mm · [Record](slide/dual_channel/hw_233/red_pcb/aliexpress) | Listing only |
+|  | [RV09 rotary potentiometer module](../../../../../config/part_details/electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress/working.yaml)<br>23.9 × 21.3 mm · [Record](rotary/rv09/black_pcb/aliexpress/) | Listing only |
+|  | [HW-233 dual slide potentiometer](../../../../../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml)<br>91 × 21 mm · [Record](slide/dual_channel/hw_233/red_pcb/aliexpress/) | Listing only |

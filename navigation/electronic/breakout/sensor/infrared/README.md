@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Receiver](receiver/) (1)
+[Flame detector](flame_detector/) (1) · [Receiver](receiver/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [KY-026 infrared detector on HW-484 carrier](../../../../../config/part_details/electronic_breakout_sensor_infrared_flame_detector_ky_026_hw_484_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](flame_detector/ky_026/hw_484/red_pcb/aliexpress/) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/"><img width="150" alt="KY-022 infrared receiver module" src="../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [KY-022 infrared receiver module](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/)<br>14 × 17.9 mm · [Record](receiver/ky_022/black_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_sensor_infrared_receiver_ky_022_black_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

@@ -1,13 +1,96 @@
 breakout_pcb_height: 27.4
 breakout_pcb_width: 13.2
+components:
+- item: Host contacts
+  marking: VCC GND RXD TXD SET
+  quantity: 5
+  status: unmatched
+- item: Antenna socket
+  marking: ANT1
+  quantity: 1
+  status: unmatched
+- item: Radio and control ICs
+  marking: Unverified
+  quantity: 2
+  status: unmatched
+coordinate_system: Component side, antenna up and host contacts down; X right and
+  Y down.
+corner_radius_mm: 0
 description: Sub-GHz serial transceiver with five host contacts, a miniature antenna
   socket and an alternative spring antenna pad.
+electronics:
+  function: 433 MHz UART radio transceiver module.
+  matching_notes: Seller reports HC-12. Five contacts and antenna socket match listing.
+  unknowns: Radio IC marking, antenna socket model and supply range require confirmation.
 geometry_evidence: Gallery 2 and description 10 drawing, corroborated by panel 5.
-  Antenna up, host row down. Tolerances unknown.
+  Antenna up, host row down. Tolerances unknown. Thickness 1.6 mm, square corners
+  and 2.54 mm host pitch are provisional; pad positions are estimated.
 identity_evidence: HC-12 5PCS. Panel 1 reverse reads HC-12 and www.hc01.com. Five
   castellated contacts, HC logo and ANT1 socket match the gallery, distinct from the
   SPI CC1101 board. One module modelled per pack.
 intake_queue_id: N054
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Host contacts
+    label_edge: bottom
+    location_basis: Estimated from seller geometry and a provisional 2.54 mm pitch,
+      not measured.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.52
+    - 26.0
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - RXD
+    - TXD
+    - SET
+  kind: mixed
+  mask: Blue
+  model_note: Approximate host locations. Castellations, antenna socket, spring pad
+    and keepout need verification before CAD.
+  mounting_note: No dedicated mounting holes apparent; seller drawing mentions a separate
+    NC fixing pad.
+  numbering: Host row left to right.
+  orientation: Antenna at top, host contacts bottom.
+  pin_descriptions:
+    GND: Common ground.
+    RXD: UART data input.
+    SET: Low selects AT command mode.
+    TXD: UART data output.
+    VCC: Supply input; seller voltage ranges conflict.
+  pin_names:
+    GND: GND
+    RXD: RXD
+    SET: SET
+    TXD: TXD
+    VCC: VCC
+  pinout_note: Verify power range and pad order against the actual module.
+  placement: Location markers only.
+  row_order: Host row.
+  survey:
+  - - Radio
+    - 433 MHz nominal
+  - - Host
+    - Five UART and control pads
+  - - Antenna
+    - Socket and alternative spring pad
+  - - Scope
+    - Locations provisional
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +107,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: RJD Tech Store
+mounting_holes: []
 observed_interface:
   left_to_right: VCC GND RXD TXD SET
   reference: Panel 11 component side, bottom edge from left.
@@ -42,6 +126,11 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S4f6550bcbefb4d4b89009ba3305a79b3U.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012000106568.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live RJD Tech Store listing shows HC-12 5PCS selected and the blue five-contact
+    module with miniature antenna socket. One module represents the pack.
+  option: HC-12 5PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -57,6 +146,7 @@ taxonomy_6: hc_12
 taxonomy_7: 433_mhz
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HC-12 UART radio module
 variant: HC-12 5PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005012000106568.html

@@ -4,11 +4,12 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Sh1106](sh1106/) (1) · [Ssd1306](ssd1306/) (1)
+[Sh1106](sh1106/) (1) · [Ssd1306](ssd1306/) (1) · [Ssd1351](ssd1351/) (1)
 
-2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SH1106 1.3 inch blue OLED display](../../../../../../config/part_details/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress/working.yaml)<br>35.4 × 33.5 mm · [Record](sh1106/i2c/blue_screen/blue_pcb/aliexpress) | Listing only |
+|  | [SH1106 1.3 inch blue OLED display](../../../../../../config/part_details/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress/working.yaml)<br>35.4 × 33.5 mm · [Record](sh1106/i2c/blue_screen/blue_pcb/aliexpress/) | Listing only |
 | <a href="../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/"><img width="150" alt="SSD1306 I2C white OLED module" src="../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [SSD1306 I2C white OLED module](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/)<br>27.5 × 27.8 mm · [Record](ssd1306/i2c/blue_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_output_display_oled_ssd1306_i2c_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [SSD1351 128 × 128 RGB OLED module](../../../../../../config/part_details/electronic_breakout_output_display_oled_ssd1351_spi_rgb_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](ssd1351/spi/rgb/blue_pcb/aliexpress/) | Listing only |

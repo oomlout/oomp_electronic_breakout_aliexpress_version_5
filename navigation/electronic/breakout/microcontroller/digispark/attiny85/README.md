@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Digispark Rev3 ATtiny85 with USB edge plug](../../../../../../config/part_details/electronic_breakout_microcontroller_digispark_attiny85_sop_usb_a_edge_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sop/usb_a_edge/black_pcb/aliexpress) | Listing only |
+|  | [Digispark Rev3 ATtiny85 with USB edge plug](../../../../../../config/part_details/electronic_breakout_microcontroller_digispark_attiny85_sop_usb_a_edge_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sop/usb_a_edge/black_pcb/aliexpress/) | Listing only |

@@ -1,9 +1,140 @@
+breakout_pcb_height: 20.4
+breakout_pcb_width: 26.5
+components:
+- item: Top header contacts
+  marking: PS0 PS1 INT ADR
+  quantity: 4
+  status: unmatched
+- item: Bottom header contacts
+  marking: Vin 3vo GND SDA SCL RST
+  quantity: 6
+  status: unmatched
+- item: Orientation sensor
+  marking: BNO055
+  quantity: 1
+  status: unmatched
+- item: Support ICs
+  marking: Unverified
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face, four contacts top and six bottom; contacts top-left
+  origin, holes centre-origin X right Y up.
+corner_radius_mm: 2.0
 description: Combines accelerometer, gyroscope and magnetometer data for absolute
   orientation over I²C.
+electronics:
+  function: Nine-axis fused orientation sensor with I2C interface.
+  matching_notes: BNO055 and 9-Axis Abs. Orientation printed; seller claims 3–5 V
+    Vin and 3 V logic.
+  unknowns: Logic limits, strap defaults and support component identities need verification.
+geometry_evidence: 'Provisional photo estimate from gallery 1: assume 2.54 mm lower
+  header pitch; about 27 px per interval, board roughly 278 × 214 px, yielding about
+  26.5 × 20.4 mm. Hole centres and 2.5 mm diameter estimated from the same image;
+  rounding and perspective unquantified. Thickness and corner radius illustrative.
+  Check actual part before fit.'
+hole_diameter_mm: 2.5
 identity_evidence: Blue selected. Gallery 1–6 show BNO055 and 9-Axis Abs. Orientation
   with four plated corner holes and unequal header rows. Distinct from the GY-521
   and GY-291.
 intake_queue_id: N086
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Top header contacts
+    label_edge: top
+    location_basis: Assumed 2.54 mm pitch and positions estimated from gallery 1;
+      verify measurements.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 9.3
+    - 1.2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - PS0
+    - PS1
+    - INT
+    - ADR
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Bottom header contacts
+    label_edge: bottom
+    location_basis: Assumed 2.54 mm pitch and positions estimated from gallery 1;
+      verify measurements.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 6.8
+    - 19.2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - VIN
+    - V3O
+    - GND
+    - SDA
+    - SCL
+    - RST
+  kind: mixed
+  mask: Blue
+  model_note: Outline and bore sizes are photo estimates, not manufacturing measurements.
+  mounting_note: Four corner holes provisionally estimated from gallery image.
+  numbering: Both rows left to right.
+  orientation: Component side with short row top, long row bottom.
+  pin_descriptions:
+    ADR: Address selection; default unverified.
+    GND: Ground return.
+    INT: Interrupt signal.
+    PS0: Protocol selection pin; default unverified.
+    PS1: Protocol selection pin; default unverified.
+    RST: Reset control; polarity and pull-up unverified.
+    SCL: I2C clock.
+    SDA: I2C data.
+    V3O: 3 V output label; limits unverified.
+    VIN: Supply input; seller claims 3–5 V.
+  pin_names:
+    ADR: ADR
+    GND: GND
+    INT: INT
+    PS0: PS0
+    PS1: PS1
+    RST: RST
+    SCL: SCL
+    SDA: SDA
+    V3O: 3vo
+    VIN: Vin
+  pinout_note: Confirm logic voltage and mode straps on the actual board.
+  placement: Location markers only.
+  row_order: Top four, bottom six.
+  survey:
+  - - Sensor
+    - BNO055
+  - - Outputs
+    - Fused orientation per seller
+  - - Interface
+    - I2C plus mode pins
+  - - Geometry
+    - Photo estimate
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -18,6 +149,15 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Victory daily Store
+mounting_holes:
+- - -10.9
+  - 7.9
+- - 10.9
+  - 7.9
+- - -10.9
+  - -7.9
+- - 10.9
+  - -7.9
 observed_interface:
   bottom: Vin 3vo GND SDA SCL RST
   reference: Gallery 1 component side, BNO055 at left, both rows left to right
@@ -31,6 +171,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd8e0a46f3b82402496b63447f351e53dD.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005011877767338.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Victory daily listing Blue option shows BNO055 9-Axis Abs. Orientation
+    carrier, four corner holes, four top contacts and six bottom contacts, with loose
+    ten-pin strip.
+  option: Blue
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -46,6 +192,7 @@ taxonomy_6: bno055
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: BNO055 nine-axis orientation sensor
 variant: Blue
 webpage_aliexpress: https://www.aliexpress.com/item/1005011877767338.html

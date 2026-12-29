@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MAX7219 eight-digit serial LED display](../../../../../../../../config/part_details/electronic_breakout_output_display_seven_segment_max7219_8_digit_blue_pcb_aliexpress/working.yaml)<br>83 × 15 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [MAX7219 eight-digit serial LED display](../../../../../../../../config/part_details/electronic_breakout_output_display_seven_segment_max7219_8_digit_blue_pcb_aliexpress/working.yaml)<br>83 × 15 mm · [Record](blue_pcb/aliexpress/) | Listing only |

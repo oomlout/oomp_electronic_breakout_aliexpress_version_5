@@ -1,0 +1,1747 @@
+bip_39_2_word_array:
+- sunset
+- vocal
+bip_39_2_word_no_space: sunsetvocal
+bip_39_2_word_space: sunset vocal
+bip_39_2_word_underscore: sunset_vocal
+bip_39_3_word_array:
+- sunset
+- vocal
+- always
+bip_39_3_word_no_space: sunsetvocalalways
+bip_39_3_word_space: sunset vocal always
+bip_39_3_word_underscore: sunset_vocal_always
+bip_39_4_word_array:
+- sunset
+- vocal
+- always
+- search
+bip_39_4_word_no_space: sunsetvocalalwayssearch
+bip_39_4_word_space: sunset vocal always search
+bip_39_4_word_underscore: sunset_vocal_always_search
+bip_39_full_array:
+- sunset
+- vocal
+- always
+- search
+- cash
+- dress
+- reason
+- famous
+- riot
+- elite
+- expand
+- summer
+bip_39_full_no_space: sunsetvocalalwayssearchcashdressreasonfamousrioteliteexpandsummer
+bip_39_full_space: sunset vocal always search cash dress reason famous riot elite
+    expand summer
+bip_39_full_underscore: sunset_vocal_always_search_cash_dress_reason_famous_riot_elite_expand_summer
+breakout_pcb_height: 25.6
+breakout_pcb_width: 33.4
+components:
+-   item: Two way terminal
+    marking: V+ V- and VIN GND per D1
+    quantity: 2
+    status: unmatched
+-   item: Bent header
+    marking: SIG VCC GND
+    quantity: 1
+    status: unmatched
+-   item: Power MOSFET
+    marking: IRF520
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: "102 nominal 1 k\u03A9"
+    quantity: 2
+    status: unmatched
+-   item: Indicator
+    marking: LED-like, polarity unknown
+    quantity: 1
+    status: unmatched
+coordinate_system: D1 component side up, terminals at top. XY mm right and down from
+    top left. H offsets from centre with Y up.
+corner_radius_mm: 1.4
+description: Red switch board with an upright tabbed IRF520, two blue screw terminal
+    pairs and a three-way right-angle control header.
+directory: parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+electronics:
+    function: Probable low-side MOSFET switch. Seller PWM behaviour unverified.
+    matching_notes: OOMP electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+        is close, 5 or 5.08 unresolved. Right angle 3-pin short and long pin 2.54
+        candidates exist. No rear evidence of drills, reach or pin numbering. OOMP
+        electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_100_volt_9_2_amp_vishay_intertech_irf520pbf
+        package candidate only. No maker match.
+    placement_assumption: Screw access from above. Printed face of transistor towards
+        bottom edge.
+    unknowns: Verify gate drive, board netlist, VCC, rated current and terminal markings.
+        No protection assumed. Do not infer continuity or power capability from legends.
+geometry_evidence:
+    connectors: "D1 external contact zones. Terminal bodies x257\u2013483 and 550\u2013\
+        774, y79\u2013259, divided into equal bays per G2 paired screws. G2 left base\
+        \ x247,y469 to 302,574 projects x5.34\u20135.37, y2.35\u201310.60 vs D1 x5.14\
+        \ y2.76\u201310.90. Right base at 650,432 projects 28.72,10.83 vs D1 28.44,10.90.\
+        \ G2 three post housing lower corners 628,678 and 737,629 give x19.84\u2013\
+        27.18 vs D1 19.43\u201327.09. No raised screw or lead tip used as a board-plane\
+        \ joint. D1 markers locate access, not drilled pins. 5.08 and 2.54 display\
+        \ intervals. Terminal depth, post length, overhang and height need measurements."
+    holes: "D1 diagram omits holes. G2 near rim H1 x240\u2013296 y597\u2013645, H2\
+        \ x677\u2013731 y416\u2013462. Projected diameters near 3.3 mm. Estimated\
+        \ H1 at 2.24,12.66 and H2 at 31.49,12.75. Nominal webs 0.59 and 0.26 inside\
+        \ image uncertainty. Verify both positions and plating. Do not size screws\
+        \ from study. No third hole established."
+    registration: Description and panel 1 arrows. Component side with terminals at
+        top, 33.4 mm across, 25.6 mm high. Excludes protruding control pins. Tolerances
+        unknown.
+    scale: D1 independent scales 0.04507 and 0.04523 mm per px, seller outline arrows
+        and text. G2 fitted four exposed straight sections. Check G2 outer IRF520
+        solder joints against OOMP TO-220 5.08 mm span at 0.45 limit for two four-pixel
+        readings. Observed 5.19 mm. Q1 locations local only. Smaller radius than D1
+        schematic based on G2 roughly 22 px transitions. Thickness 1.6 illustrative.
+        Verify board dimensions, laminate and tolerances.
+hole_diameter_mm: 3.3
+id: electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+id_no_class: electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+id_no_size: electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+id_no_type: electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+identity_evidence: Gallery 1 enlarged reads IRF520 and gallery 2 shows MH and MOS
+    Module. Two side bores and one tabbed transistor distinguish this board from XY-MOS
+    V921.
+intake_queue_id: N026
+interface:
+    body_rgb:
+    - 0.83
+    - 0.06
+    - 0.07
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Two way terminal
+        label_edge: top
+        location_basis: D1 external bays over left housing, G2 confirms two screws.
+        location_only: true
+        marker_mm: 1.85
+        pad1_mm:
+        - 7.67
+        - 6.83
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.08
+        ref: J1
+        signals:
+        - LOADP
+        - LOADN
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Two way terminal
+        label_edge: top
+        location_basis: D1 external bays over right housing, G2 confirms two screws.
+        location_only: true
+        marker_mm: 1.85
+        pad1_mm:
+        - 20.85
+        - 6.83
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.08
+        ref: J2
+        signals:
+        - VIN
+        - PGND
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Bent header
+        label_edge: bottom
+        location_basis: D1 header cell centres. G2 shows three bent posts.
+        location_only: true
+        marker_mm: 1.25
+        pad1_mm:
+        - 20.75
+        - 23.75
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SIG
+        - VCC
+        - GND
+    kind: mixed
+    mask: Red
+    model_note: Seven access markers. Tail positions and drills unknown.
+    mounting_note: Check thin hole webs and tab clearance before use.
+    numbering: Left to right in each group.
+    orientation: Parts up. Screw blocks at top.
+    pin_descriptions:
+        GND: Control return
+        LOADN: Likely switched low
+        LOADP: Load positive
+        PGND: Power return
+        SIG: Control, high per seller
+        VCC: Function disputed
+        VIN: Load supply input
+    pin_names:
+        LOADN: V-
+        LOADP: V+
+        PGND: GND
+    pinout_note: Verify VCC, polarity and drive. Full switching at 3.3 or 5 V is unconfirmed.
+    placement: Posts point down the page.
+    row_order: J1 load, J2 supply, J3 control.
+    survey:
+    -   - Switch
+        - IRF520 marking
+    -   - VCC
+        - Check continuity
+    -   - Drive
+        - Verify gate voltage
+    -   - Mounts
+        - Check edge webs
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Panel 1 omits the side bores visible on the board. Gate drive, thermal performance
+        and VCC wiring need independent checks.
+    item: '4001177031942'
+    observations:
+    - Gallery 2 shows an indicator between two resistors that appear marked 102. Gallery
+        3 shows the packaged module. Panel 1 gives the terminal layout.
+    - Seller advertises active high PWM, 3.3 or 5 V control, 0-24 V load and below
+        5 A with heatsink above 1 A. These are unverified claims, not design limits.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Stlxy Official Store
+md5: d99ea81e610234856cc295ba290140ec
+md5_10: d99ea81e61
+md5_10_upper: D99EA81E61
+md5_5: d99ea
+md5_5_upper: D99EA
+md5_6: d99ea8
+md5_6_alpha: 8hokog
+md5_6_alpha_legacy: 8hoko
+md5_6_alpha_upper: 8HOKOG
+md5_6_upper: D99EA8
+mounting_holes:
+-   - -14.46
+    - 0.14
+-   - 14.79
+    - 0.05
+name: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+name_no_class: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+name_no_size: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+name_no_type: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+name_proper: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+name_space: electronic breakout output switch mosfet irf520 red pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT SWITCH MOSFET IRF520 RED PCB ALIEXPRESS
+observed_interface:
+    bottom: SIG VCC GND
+    reference: Description panel 1 with terminal screws along top, left to right.
+        Gallery 2 confirms the lower row.
+    top: V+ V- | VIN GND
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: sunset vocal always search
+            bip_39_4_word_underscore: sunset_vocal_always_search
+            breakout_pcb_height: 25.6
+            breakout_pcb_width: 33.4
+            components:
+            -   item: Two way terminal
+                marking: V+ V- and VIN GND per D1
+                quantity: 2
+                status: unmatched
+            -   item: Bent header
+                marking: SIG VCC GND
+                quantity: 1
+                status: unmatched
+            -   item: Power MOSFET
+                marking: IRF520
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: "102 nominal 1 k\u03A9"
+                quantity: 2
+                status: unmatched
+            -   item: Indicator
+                marking: LED-like, polarity unknown
+                quantity: 1
+                status: unmatched
+            coordinate_system: D1 component side up, terminals at top. XY mm right
+                and down from top left. H offsets from centre with Y up.
+            corner_radius_mm: 1.4
+            description: Red switch board with an upright tabbed IRF520, two blue
+                screw terminal pairs and a three-way right-angle control header.
+            directory: parts\electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+            electronics:
+                function: Probable low-side MOSFET switch. Seller PWM behaviour unverified.
+                matching_notes: OOMP electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+                    is close, 5 or 5.08 unresolved. Right angle 3-pin short and long
+                    pin 2.54 candidates exist. No rear evidence of drills, reach or
+                    pin numbering. OOMP electronic_transistor_to_220ab_mosfet_n_channel_enhancement_mode_100_volt_9_2_amp_vishay_intertech_irf520pbf
+                    package candidate only. No maker match.
+                placement_assumption: Screw access from above. Printed face of transistor
+                    towards bottom edge.
+                unknowns: Verify gate drive, board netlist, VCC, rated current and
+                    terminal markings. No protection assumed. Do not infer continuity
+                    or power capability from legends.
+            geometry_evidence:
+                connectors: "D1 external contact zones. Terminal bodies x257\u2013\
+                    483 and 550\u2013774, y79\u2013259, divided into equal bays per\
+                    \ G2 paired screws. G2 left base x247,y469 to 302,574 projects\
+                    \ x5.34\u20135.37, y2.35\u201310.60 vs D1 x5.14 y2.76\u201310.90.\
+                    \ Right base at 650,432 projects 28.72,10.83 vs D1 28.44,10.90.\
+                    \ G2 three post housing lower corners 628,678 and 737,629 give\
+                    \ x19.84\u201327.18 vs D1 19.43\u201327.09. No raised screw or\
+                    \ lead tip used as a board-plane joint. D1 markers locate access,\
+                    \ not drilled pins. 5.08 and 2.54 display intervals. Terminal\
+                    \ depth, post length, overhang and height need measurements."
+                holes: "D1 diagram omits holes. G2 near rim H1 x240\u2013296 y597\u2013\
+                    645, H2 x677\u2013731 y416\u2013462. Projected diameters near\
+                    \ 3.3 mm. Estimated H1 at 2.24,12.66 and H2 at 31.49,12.75. Nominal\
+                    \ webs 0.59 and 0.26 inside image uncertainty. Verify both positions\
+                    \ and plating. Do not size screws from study. No third hole established."
+                registration: Description and panel 1 arrows. Component side with
+                    terminals at top, 33.4 mm across, 25.6 mm high. Excludes protruding
+                    control pins. Tolerances unknown.
+                scale: D1 independent scales 0.04507 and 0.04523 mm per px, seller
+                    outline arrows and text. G2 fitted four exposed straight sections.
+                    Check G2 outer IRF520 solder joints against OOMP TO-220 5.08 mm
+                    span at 0.45 limit for two four-pixel readings. Observed 5.19
+                    mm. Q1 locations local only. Smaller radius than D1 schematic
+                    based on G2 roughly 22 px transitions. Thickness 1.6 illustrative.
+                    Verify board dimensions, laminate and tolerances.
+            hole_diameter_mm: 3.3
+            identity_evidence: Gallery 1 enlarged reads IRF520 and gallery 2 shows
+                MH and MOS Module. Two side bores and one tabbed transistor distinguish
+                this board from XY-MOS V921.
+            intake_queue_id: N026
+            interface:
+                body_rgb:
+                - 0.83
+                - 0.06
+                - 0.07
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Two way terminal
+                    label_edge: top
+                    location_basis: D1 external bays over left housing, G2 confirms
+                        two screws.
+                    location_only: true
+                    marker_mm: 1.85
+                    pad1_mm:
+                    - 7.67
+                    - 6.83
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.08
+                    ref: J1
+                    signals:
+                    - LOADP
+                    - LOADN
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Two way terminal
+                    label_edge: top
+                    location_basis: D1 external bays over right housing, G2 confirms
+                        two screws.
+                    location_only: true
+                    marker_mm: 1.85
+                    pad1_mm:
+                    - 20.85
+                    - 6.83
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.08
+                    ref: J2
+                    signals:
+                    - VIN
+                    - PGND
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Bent header
+                    label_edge: bottom
+                    location_basis: D1 header cell centres. G2 shows three bent posts.
+                    location_only: true
+                    marker_mm: 1.25
+                    pad1_mm:
+                    - 20.75
+                    - 23.75
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SIG
+                    - VCC
+                    - GND
+                kind: mixed
+                mask: Red
+                model_note: Seven access markers. Tail positions and drills unknown.
+                mounting_note: Check thin hole webs and tab clearance before use.
+                numbering: Left to right in each group.
+                orientation: Parts up. Screw blocks at top.
+                pin_descriptions:
+                    GND: Control return
+                    LOADN: Likely switched low
+                    LOADP: Load positive
+                    PGND: Power return
+                    SIG: Control, high per seller
+                    VCC: Function disputed
+                    VIN: Load supply input
+                pin_names:
+                    LOADN: V-
+                    LOADP: V+
+                    PGND: GND
+                pinout_note: Verify VCC, polarity and drive. Full switching at 3.3
+                    or 5 V is unconfirmed.
+                placement: Posts point down the page.
+                row_order: J1 load, J2 supply, J3 control.
+                survey:
+                -   - Switch
+                    - IRF520 marking
+                -   - VCC
+                    - Check continuity
+                -   - Drive
+                    - Verify gate voltage
+                -   - Mounts
+                    - Check edge webs
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Panel 1 omits the side bores visible on the board. Gate drive, thermal
+                    performance and VCC wiring need independent checks.
+                item: '4001177031942'
+                observations:
+                - Gallery 2 shows an indicator between two resistors that appear marked
+                    102. Gallery 3 shows the packaged module. Panel 1 gives the terminal
+                    layout.
+                - Seller advertises active high PWM, 3.3 or 5 V control, 0-24 V load
+                    and below 5 A with heatsink above 1 A. These are unverified claims,
+                    not design limits.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Stlxy Official Store
+            md5: d99ea81e610234856cc295ba290140ec
+            md5_6_alpha: 8hokog
+            md5_6_alpha_legacy: 8hoko
+            md5_6_alpha_upper: 8HOKOG
+            mounting_holes:
+            -   - -14.46
+                - 0.14
+            -   - 14.79
+                - 0.05
+            name: electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+            name_proper: Electronic Breakout Output Switch Mosfet Irf520 Red Pcb Aliexpress
+            name_space: electronic breakout output switch mosfet irf520 red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT SWITCH MOSFET IRF520 RED PCB ALIEXPRESS
+            observed_interface:
+                bottom: SIG VCC GND
+                reference: Description panel 1 with terminal screws along top, left
+                    to right. Gallery 2 confirms the lower row.
+                top: V+ V- | VIN GND
+            open_questions:
+            - Check terminal pitch and orientation, bore centres and diameters, tab
+                height, control routing, on resistance at actual gate drive and thermal
+                limits.
+            part_number_aliexpress: '4001177031942'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 143
+                    - 18
+                    - 884
+                    - 584
+                    error_px: 7
+                    face: front
+                    image: D1 description-01.avif 954 by 704
+                    option: Single pictured module
+                    points_px:
+                        J1.1:
+                        - 313
+                        - 169
+                        J1.2:
+                        - 426
+                        - 169
+                        J2.1:
+                        - 606
+                        - 169
+                        J2.2:
+                        - 718
+                        - 169
+                        J3.1:
+                        - 603
+                        - 543
+                        J3.2:
+                        - 660
+                        - 543
+                        J3.3:
+                        - 716
+                        - 543
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                    size_mm:
+                    - 33.4
+                    - 25.6
+                    source: Dimension arrows to the outline. Each screw axis estimated
+                        at the centre of its half of the two-way body below its legend.
+                        J3 individual header cells. External access centres only.
+                        G2 confirms both block boundaries and pitch class. No PCB
+                        tail positions implied.
+                    straight_on: true
+                -   error_px: 4
+                    face: front
+                    image: G2 gallery-02.avif 960 square
+                    option: Single pictured module
+                    plane:
+                        check_span_mm: 5.08
+                        check_span_px:
+                        -   - 400
+                            - 663
+                        -   - 480
+                            - 631
+                        edge_samples_px:
+                            bottom:
+                            -   - 354
+                                - 798
+                            -   - 481
+                                - 742
+                            -   - 600
+                                - 689
+                            -   - 771
+                                - 616
+                            -   - 800
+                                - 603
+                            left:
+                            -   - 166
+                                - 500
+                            -   - 207
+                                - 585
+                            -   - 267
+                                - 703
+                            -   - 303
+                                - 773
+                            right:
+                            -   - 659
+                                - 306
+                            -   - 708
+                                - 389
+                            -   - 749
+                                - 458
+                            -   - 810
+                                - 557
+                            top:
+                            -   - 178
+                                - 462
+                            -   - 241
+                                - 436
+                            -   - 426
+                                - 360
+                            -   - 440
+                                - 355
+                            -   - 624
+                                - 281
+                        max_error_mm: 0.45
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 33.4
+                            - 0
+                        -   - 33.4
+                            - 25.6
+                        -   - 0
+                            - 25.6
+                    points_px:
+                        H1:
+                        - 268
+                        - 621
+                        H2:
+                        - 704
+                        - 439
+                        Q1.1:
+                        - 400
+                        - 663
+                        Q1.2:
+                        - 440
+                        - 647
+                        Q1.3:
+                        - 480
+                        - 631
+                    rows: {}
+                    source: D1 seller dimensions on G2 laminate. Use transistor solder
+                        span to test the projected plane independently against the
+                        TO-220 candidate.
+            seller_manual:
+                status: Browser returned ERR_INVALID_RESPONSE for the linked PDF.
+                    No manual content assumed.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S06b00808f9044a08b0a33f710b90836aO.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/4001177031942.html
+            study_geometry:
+                basis: "J1\u20133 marker diameter and relief for visibility only.\
+                    \ G2 left IRF520 envelope uses machine-solder OOMP candidate referencing\
+                    \ KiCad TO-220-3_Vertical.step. Measured model 10.25 wide, top\
+                    \ Z 18.775, 1.27 thick upper tab with 3.735 bore 2.77 below top.\
+                    \ G2 projected lead locations. No tab rating implied. Blue bodies\
+                    \ per D1 and G2. Wire entry away from transistor assumed. Screws\
+                    \ represented by raised discs. Bent posts projecting past edge.\
+                    \ No underside model. Passives per G2. Heights, exact housing\
+                    \ shapes, pitch and fit unverified."
+                boxes:
+                -   - Plastic
+                    - charcoal
+                    - 10.72
+                    - 18.32
+                    - 3
+                    - 10.25
+                    - 4.44
+                    - 9.95
+                -   - Tab
+                    - silver
+                    - 10.72
+                    - 16.74
+                    - 12.95
+                    - 10.25
+                    - 1.27
+                    - 5.825
+                -   - Strip
+                    - charcoal
+                    - 23.29
+                    - 23.75
+                    - 0
+                    - 7.62
+                    - 2.54
+                    - 2.54
+                -   - Lead0
+                    - silver
+                    - 8.13
+                    - 18.79
+                    - 0
+                    - 1
+                    - 0.53
+                    - 3
+                -   - Lead1
+                    - silver
+                    - 10.72
+                    - 18.79
+                    - 0
+                    - 1
+                    - 0.53
+                    - 3
+                -   - Lead2
+                    - silver
+                    - 13.32
+                    - 18.79
+                    - 0
+                    - 1
+                    - 0.53
+                    - 3
+                -   - Bent0
+                    - silver
+                    - 20.75
+                    - 28.19
+                    - 0.96
+                    - 0.64
+                    - 6.34
+                    - 0.64
+                -   - Bent1
+                    - silver
+                    - 23.29
+                    - 28.19
+                    - 0.96
+                    - 0.64
+                    - 6.34
+                    - 0.64
+                -   - Bent2
+                    - silver
+                    - 25.83
+                    - 28.19
+                    - 0.96
+                    - 0.64
+                    - 6.34
+                    - 0.64
+                -   - Block0
+                    - blue
+                    - 10.21
+                    - 6.83
+                    - 0
+                    - 10.15
+                    - 8.1
+                    - 8.25
+                -   - Lip0
+                    - blue
+                    - 10.21
+                    - 10.63
+                    - 8.25
+                    - 10.15
+                    - 0.5
+                    - 1.25
+                -   - Divider0
+                    - blue
+                    - 10.21
+                    - 6.58
+                    - 8.25
+                    - 0.52
+                    - 7.6
+                    - 1.25
+                -   - Port0
+                    - graphite
+                    - 7.67
+                    - 2.74
+                    - 1.32
+                    - 3.68
+                    - 0.08
+                    - 4.31
+                -   - Slot0
+                    - charcoal
+                    - 7.67
+                    - 6.83
+                    - 9.06
+                    - 2.7
+                    - 0.32
+                    - 0.05
+                -   - Port1
+                    - graphite
+                    - 12.75
+                    - 2.74
+                    - 1.32
+                    - 3.68
+                    - 0.08
+                    - 4.31
+                -   - Slot1
+                    - charcoal
+                    - 12.75
+                    - 6.83
+                    - 9.06
+                    - 2.7
+                    - 0.32
+                    - 0.05
+                -   - Block1
+                    - blue
+                    - 23.39
+                    - 6.83
+                    - 0
+                    - 10.15
+                    - 8.1
+                    - 8.25
+                -   - Lip1
+                    - blue
+                    - 23.39
+                    - 10.63
+                    - 8.25
+                    - 10.15
+                    - 0.5
+                    - 1.25
+                -   - Divider1
+                    - blue
+                    - 23.39
+                    - 6.58
+                    - 8.25
+                    - 0.52
+                    - 7.6
+                    - 1.25
+                -   - Port2
+                    - graphite
+                    - 20.85
+                    - 2.74
+                    - 1.32
+                    - 3.68
+                    - 0.08
+                    - 4.31
+                -   - Slot2
+                    - charcoal
+                    - 20.85
+                    - 6.83
+                    - 9.06
+                    - 2.7
+                    - 0.32
+                    - 0.05
+                -   - Port3
+                    - graphite
+                    - 25.93
+                    - 2.74
+                    - 1.32
+                    - 3.68
+                    - 0.08
+                    - 4.31
+                -   - Slot3
+                    - charcoal
+                    - 25.93
+                    - 6.83
+                    - 9.06
+                    - 2.7
+                    - 0.32
+                    - 0.05
+                -   - Chip0
+                    - charcoal
+                    - 19.82
+                    - 15.5
+                    - 0
+                    - 1.68
+                    - 3.2
+                    - 0.71
+                -   - End0_0
+                    - silver
+                    - 19.82
+                    - 14.15
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                -   - End0_1
+                    - silver
+                    - 19.82
+                    - 16.85
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                -   - Chip1
+                    - ivory
+                    - 23.28
+                    - 15.5
+                    - 0
+                    - 1.68
+                    - 3.2
+                    - 0.71
+                -   - End1_0
+                    - silver
+                    - 23.28
+                    - 14.15
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                -   - End1_1
+                    - silver
+                    - 23.28
+                    - 16.85
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                -   - Chip2
+                    - charcoal
+                    - 26.76
+                    - 15.5
+                    - 0
+                    - 1.68
+                    - 3.2
+                    - 0.71
+                -   - End2_0
+                    - silver
+                    - 26.76
+                    - 14.15
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                -   - End2_1
+                    - silver
+                    - 26.76
+                    - 16.85
+                    - 0
+                    - 1.7
+                    - 0.49
+                    - 0.73
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Rim0
+                    - blue
+                    - 7.67
+                    - 6.83
+                    - 8.25
+                    - 2.12
+                    - 0.47
+                -   - Well0
+                    - charcoal
+                    - 7.67
+                    - 6.83
+                    - 8.72
+                    - 1.88
+                    - 0.12
+                -   - Head0
+                    - silver
+                    - 7.67
+                    - 6.83
+                    - 8.84
+                    - 1.56
+                    - 0.22
+                -   - Rim1
+                    - blue
+                    - 12.75
+                    - 6.83
+                    - 8.25
+                    - 2.12
+                    - 0.47
+                -   - Well1
+                    - charcoal
+                    - 12.75
+                    - 6.83
+                    - 8.72
+                    - 1.88
+                    - 0.12
+                -   - Head1
+                    - silver
+                    - 12.75
+                    - 6.83
+                    - 8.84
+                    - 1.56
+                    - 0.22
+                -   - Rim2
+                    - blue
+                    - 20.85
+                    - 6.83
+                    - 8.25
+                    - 2.12
+                    - 0.47
+                -   - Well2
+                    - charcoal
+                    - 20.85
+                    - 6.83
+                    - 8.72
+                    - 1.88
+                    - 0.12
+                -   - Head2
+                    - silver
+                    - 20.85
+                    - 6.83
+                    - 8.84
+                    - 1.56
+                    - 0.22
+                -   - Rim3
+                    - blue
+                    - 25.93
+                    - 6.83
+                    - 8.25
+                    - 2.12
+                    - 0.47
+                -   - Well3
+                    - charcoal
+                    - 25.93
+                    - 6.83
+                    - 8.72
+                    - 1.88
+                    - 0.12
+                -   - Head3
+                    - silver
+                    - 25.93
+                    - 6.83
+                    - 8.84
+                    - 1.56
+                    - 0.22
+                tab_bores:
+                -   - Tab
+                    - 3.735
+                    - 2.77
+            study_review:
+                checked: '2026-12-29'
+                evidence: Stlxy Official Store, 4001177031942, no selector. Expanded
+                    description and specifications checked. G1 composite and G2 magnifier
+                    show IRF520, lower lines appear 332C and BR, two 102 parts, an
+                    indicator and right angle SIG VCC GND header. G3 bag obscures
+                    terminals. D1 same legend order but omits side holes and MH. D2
+                    and D3 repeat G2 and G3. Capture 20261229T013901987576Z, no underside.
+                    Grey arc near base of transistor obscured, no confirmed through
+                    opening there.
+                option: Single pictured module
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Check VCC and both grounds for continuity, load polarity,
+                    protection, actual gate signal, fitted part, thermal design, wire
+                    entry, rear joints, tab clearance and hole webs before use.
+                option: Single pictured module
+                primary: https://www.aliexpress.com/item/4001177031942.html
+                question: Can a similar board confirm VCC and the two bores, and does
+                    the transistor marking establish a logic drive rating?
+                sources:
+                -   finding: VCC described as open, schematic shows high-side common
+                        positive and a switched negative.
+                    match: Same terminal layout and side holes. Keyes 140C07, IRF520N
+                        and different print, not MH.
+                    status: conflict
+                    url: https://protosupplies.com/product/irf520-n-ch-mosfet-module/
+                    use: Position and likely function comparison only. Do not assume
+                        centre pin open or copy wiring.
+                -   finding: Calls VCC a logic supply, unlike Keyes.
+                    match: "DollaTek module diagram for similar 33.4 \xD7 25.6 board,\
+                        \ same labels. No proven revision."
+                    status: candidate
+                    url: https://manuals.plus/asin/B07DK7T997.pdf#page=4
+                    use: Leave VCC unresolved. No rating or circuit transfer.
+                -   finding: "33 \xD7 24 instead of 33.4 \xD7 25.6. Fritzing graphic."
+                    match: AZ Delivery MH illustration has the same two side bores
+                        and connector groupings after rotating counterclockwise.
+                    status: conflict
+                    url: https://xplore-dna.net/pluginfile.php/15813/mod_folder/content/0/datenblatt_mos_modul.pdf?forcedownload=1#page=7
+                    use: Supports placement only. Use seller dimensions, check before
+                        fit.
+                -   finding: "Tables pages 1\u20132. Maximum 0.27 ohm on resistance\
+                        \ specified for VGS 10 V and ID 5.5 A. Threshold 2\u20134\
+                        \ V at 250 microamps."
+                    match: IRF520 family, TO-220AB shape. Actual maker unknown.
+                    status: matched
+                    url: https://www.vishay.com/docs/91017/irf520.pdf
+                    use: Does not establish full enhancement at 3.3 or 5 V, a safe
+                        module current or heat dissipation.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: switch
+            taxonomy_5: mosfet
+            taxonomy_6: irf520
+            taxonomy_7: red_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: IRF520 MOS driver module
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/4001177031942.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress
+open_questions:
+- Check terminal pitch and orientation, bore centres and diameters, tab height, control
+    routing, on resistance at actual gate drive and thermal limits.
+part_number_aliexpress: '4001177031942'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 143
+        - 18
+        - 884
+        - 584
+        error_px: 7
+        face: front
+        image: D1 description-01.avif 954 by 704
+        option: Single pictured module
+        points_px:
+            J1.1:
+            - 313
+            - 169
+            J1.2:
+            - 426
+            - 169
+            J2.1:
+            - 606
+            - 169
+            J2.2:
+            - 718
+            - 169
+            J3.1:
+            - 603
+            - 543
+            J3.2:
+            - 660
+            - 543
+            J3.3:
+            - 716
+            - 543
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+        size_mm:
+        - 33.4
+        - 25.6
+        source: Dimension arrows to the outline. Each screw axis estimated at the
+            centre of its half of the two-way body below its legend. J3 individual
+            header cells. External access centres only. G2 confirms both block boundaries
+            and pitch class. No PCB tail positions implied.
+        straight_on: true
+    -   error_px: 4
+        face: front
+        image: G2 gallery-02.avif 960 square
+        option: Single pictured module
+        plane:
+            check_span_mm: 5.08
+            check_span_px:
+            -   - 400
+                - 663
+            -   - 480
+                - 631
+            edge_samples_px:
+                bottom:
+                -   - 354
+                    - 798
+                -   - 481
+                    - 742
+                -   - 600
+                    - 689
+                -   - 771
+                    - 616
+                -   - 800
+                    - 603
+                left:
+                -   - 166
+                    - 500
+                -   - 207
+                    - 585
+                -   - 267
+                    - 703
+                -   - 303
+                    - 773
+                right:
+                -   - 659
+                    - 306
+                -   - 708
+                    - 389
+                -   - 749
+                    - 458
+                -   - 810
+                    - 557
+                top:
+                -   - 178
+                    - 462
+                -   - 241
+                    - 436
+                -   - 426
+                    - 360
+                -   - 440
+                    - 355
+                -   - 624
+                    - 281
+            max_error_mm: 0.45
+            mm:
+            -   - 0
+                - 0
+            -   - 33.4
+                - 0
+            -   - 33.4
+                - 25.6
+            -   - 0
+                - 25.6
+        points_px:
+            H1:
+            - 268
+            - 621
+            H2:
+            - 704
+            - 439
+            Q1.1:
+            - 400
+            - 663
+            Q1.2:
+            - 440
+            - 647
+            Q1.3:
+            - 480
+            - 631
+        rows: {}
+        source: D1 seller dimensions on G2 laminate. Use transistor solder span to
+            test the projected plane independently against the TO-220 candidate.
+seller_manual:
+    status: Browser returned ERR_INVALID_RESPONSE for the linked PDF. No manual content
+        assumed.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S06b00808f9044a08b0a33f710b90836aO.pdf
+sources:
+    listing: https://www.aliexpress.com/item/4001177031942.html
+study_geometry:
+    basis: "J1\u20133 marker diameter and relief for visibility only. G2 left IRF520\
+        \ envelope uses machine-solder OOMP candidate referencing KiCad TO-220-3_Vertical.step.\
+        \ Measured model 10.25 wide, top Z 18.775, 1.27 thick upper tab with 3.735\
+        \ bore 2.77 below top. G2 projected lead locations. No tab rating implied.\
+        \ Blue bodies per D1 and G2. Wire entry away from transistor assumed. Screws\
+        \ represented by raised discs. Bent posts projecting past edge. No underside\
+        \ model. Passives per G2. Heights, exact housing shapes, pitch and fit unverified."
+    boxes:
+    -   - Plastic
+        - charcoal
+        - 10.72
+        - 18.32
+        - 3
+        - 10.25
+        - 4.44
+        - 9.95
+    -   - Tab
+        - silver
+        - 10.72
+        - 16.74
+        - 12.95
+        - 10.25
+        - 1.27
+        - 5.825
+    -   - Strip
+        - charcoal
+        - 23.29
+        - 23.75
+        - 0
+        - 7.62
+        - 2.54
+        - 2.54
+    -   - Lead0
+        - silver
+        - 8.13
+        - 18.79
+        - 0
+        - 1
+        - 0.53
+        - 3
+    -   - Lead1
+        - silver
+        - 10.72
+        - 18.79
+        - 0
+        - 1
+        - 0.53
+        - 3
+    -   - Lead2
+        - silver
+        - 13.32
+        - 18.79
+        - 0
+        - 1
+        - 0.53
+        - 3
+    -   - Bent0
+        - silver
+        - 20.75
+        - 28.19
+        - 0.96
+        - 0.64
+        - 6.34
+        - 0.64
+    -   - Bent1
+        - silver
+        - 23.29
+        - 28.19
+        - 0.96
+        - 0.64
+        - 6.34
+        - 0.64
+    -   - Bent2
+        - silver
+        - 25.83
+        - 28.19
+        - 0.96
+        - 0.64
+        - 6.34
+        - 0.64
+    -   - Block0
+        - blue
+        - 10.21
+        - 6.83
+        - 0
+        - 10.15
+        - 8.1
+        - 8.25
+    -   - Lip0
+        - blue
+        - 10.21
+        - 10.63
+        - 8.25
+        - 10.15
+        - 0.5
+        - 1.25
+    -   - Divider0
+        - blue
+        - 10.21
+        - 6.58
+        - 8.25
+        - 0.52
+        - 7.6
+        - 1.25
+    -   - Port0
+        - graphite
+        - 7.67
+        - 2.74
+        - 1.32
+        - 3.68
+        - 0.08
+        - 4.31
+    -   - Slot0
+        - charcoal
+        - 7.67
+        - 6.83
+        - 9.06
+        - 2.7
+        - 0.32
+        - 0.05
+    -   - Port1
+        - graphite
+        - 12.75
+        - 2.74
+        - 1.32
+        - 3.68
+        - 0.08
+        - 4.31
+    -   - Slot1
+        - charcoal
+        - 12.75
+        - 6.83
+        - 9.06
+        - 2.7
+        - 0.32
+        - 0.05
+    -   - Block1
+        - blue
+        - 23.39
+        - 6.83
+        - 0
+        - 10.15
+        - 8.1
+        - 8.25
+    -   - Lip1
+        - blue
+        - 23.39
+        - 10.63
+        - 8.25
+        - 10.15
+        - 0.5
+        - 1.25
+    -   - Divider1
+        - blue
+        - 23.39
+        - 6.58
+        - 8.25
+        - 0.52
+        - 7.6
+        - 1.25
+    -   - Port2
+        - graphite
+        - 20.85
+        - 2.74
+        - 1.32
+        - 3.68
+        - 0.08
+        - 4.31
+    -   - Slot2
+        - charcoal
+        - 20.85
+        - 6.83
+        - 9.06
+        - 2.7
+        - 0.32
+        - 0.05
+    -   - Port3
+        - graphite
+        - 25.93
+        - 2.74
+        - 1.32
+        - 3.68
+        - 0.08
+        - 4.31
+    -   - Slot3
+        - charcoal
+        - 25.93
+        - 6.83
+        - 9.06
+        - 2.7
+        - 0.32
+        - 0.05
+    -   - Chip0
+        - charcoal
+        - 19.82
+        - 15.5
+        - 0
+        - 1.68
+        - 3.2
+        - 0.71
+    -   - End0_0
+        - silver
+        - 19.82
+        - 14.15
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    -   - End0_1
+        - silver
+        - 19.82
+        - 16.85
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    -   - Chip1
+        - ivory
+        - 23.28
+        - 15.5
+        - 0
+        - 1.68
+        - 3.2
+        - 0.71
+    -   - End1_0
+        - silver
+        - 23.28
+        - 14.15
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    -   - End1_1
+        - silver
+        - 23.28
+        - 16.85
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    -   - Chip2
+        - charcoal
+        - 26.76
+        - 15.5
+        - 0
+        - 1.68
+        - 3.2
+        - 0.71
+    -   - End2_0
+        - silver
+        - 26.76
+        - 14.15
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    -   - End2_1
+        - silver
+        - 26.76
+        - 16.85
+        - 0
+        - 1.7
+        - 0.49
+        - 0.73
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Rim0
+        - blue
+        - 7.67
+        - 6.83
+        - 8.25
+        - 2.12
+        - 0.47
+    -   - Well0
+        - charcoal
+        - 7.67
+        - 6.83
+        - 8.72
+        - 1.88
+        - 0.12
+    -   - Head0
+        - silver
+        - 7.67
+        - 6.83
+        - 8.84
+        - 1.56
+        - 0.22
+    -   - Rim1
+        - blue
+        - 12.75
+        - 6.83
+        - 8.25
+        - 2.12
+        - 0.47
+    -   - Well1
+        - charcoal
+        - 12.75
+        - 6.83
+        - 8.72
+        - 1.88
+        - 0.12
+    -   - Head1
+        - silver
+        - 12.75
+        - 6.83
+        - 8.84
+        - 1.56
+        - 0.22
+    -   - Rim2
+        - blue
+        - 20.85
+        - 6.83
+        - 8.25
+        - 2.12
+        - 0.47
+    -   - Well2
+        - charcoal
+        - 20.85
+        - 6.83
+        - 8.72
+        - 1.88
+        - 0.12
+    -   - Head2
+        - silver
+        - 20.85
+        - 6.83
+        - 8.84
+        - 1.56
+        - 0.22
+    -   - Rim3
+        - blue
+        - 25.93
+        - 6.83
+        - 8.25
+        - 2.12
+        - 0.47
+    -   - Well3
+        - charcoal
+        - 25.93
+        - 6.83
+        - 8.72
+        - 1.88
+        - 0.12
+    -   - Head3
+        - silver
+        - 25.93
+        - 6.83
+        - 8.84
+        - 1.56
+        - 0.22
+    tab_bores:
+    -   - Tab
+        - 3.735
+        - 2.77
+study_review:
+    checked: '2026-12-29'
+    evidence: Stlxy Official Store, 4001177031942, no selector. Expanded description
+        and specifications checked. G1 composite and G2 magnifier show IRF520, lower
+        lines appear 332C and BR, two 102 parts, an indicator and right angle SIG
+        VCC GND header. G3 bag obscures terminals. D1 same legend order but omits
+        side holes and MH. D2 and D3 repeat G2 and G3. Capture 20261229T013901987576Z,
+        no underside. Grey arc near base of transistor obscured, no confirmed through
+        opening there.
+    option: Single pictured module
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Check VCC and both grounds for continuity, load polarity, protection,
+        actual gate signal, fitted part, thermal design, wire entry, rear joints,
+        tab clearance and hole webs before use.
+    option: Single pictured module
+    primary: https://www.aliexpress.com/item/4001177031942.html
+    question: Can a similar board confirm VCC and the two bores, and does the transistor
+        marking establish a logic drive rating?
+    sources:
+    -   finding: VCC described as open, schematic shows high-side common positive
+            and a switched negative.
+        match: Same terminal layout and side holes. Keyes 140C07, IRF520N and different
+            print, not MH.
+        status: conflict
+        url: https://protosupplies.com/product/irf520-n-ch-mosfet-module/
+        use: Position and likely function comparison only. Do not assume centre pin
+            open or copy wiring.
+    -   finding: Calls VCC a logic supply, unlike Keyes.
+        match: "DollaTek module diagram for similar 33.4 \xD7 25.6 board, same labels.\
+            \ No proven revision."
+        status: candidate
+        url: https://manuals.plus/asin/B07DK7T997.pdf#page=4
+        use: Leave VCC unresolved. No rating or circuit transfer.
+    -   finding: "33 \xD7 24 instead of 33.4 \xD7 25.6. Fritzing graphic."
+        match: AZ Delivery MH illustration has the same two side bores and connector
+            groupings after rotating counterclockwise.
+        status: conflict
+        url: https://xplore-dna.net/pluginfile.php/15813/mod_folder/content/0/datenblatt_mos_modul.pdf?forcedownload=1#page=7
+        use: Supports placement only. Use seller dimensions, check before fit.
+    -   finding: "Tables pages 1\u20132. Maximum 0.27 ohm on resistance specified\
+            \ for VGS 10 V and ID 5.5 A. Threshold 2\u20134 V at 250 microamps."
+        match: IRF520 family, TO-220AB shape. Actual maker unknown.
+        status: matched
+        url: https://www.vishay.com/docs/91017/irf520.pdf
+        use: Does not establish full enhancement at 3.3 or 5 V, a safe module current
+            or heat dissipation.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: switch
+taxonomy_4_capital: Switch
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sw
+taxonomy_4_length_3: swi
+taxonomy_4_length_4: swit
+taxonomy_4_length_5: switc
+taxonomy_4_upper: SWITCH
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SW
+taxonomy_4_upper_length_3: SWI
+taxonomy_4_upper_length_4: SWIT
+taxonomy_4_upper_length_5: SWITC
+taxonomy_5: mosfet
+taxonomy_5_capital: Mosfet
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mo
+taxonomy_5_length_3: mos
+taxonomy_5_length_4: mosf
+taxonomy_5_length_5: mosfe
+taxonomy_5_upper: MOSFET
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MO
+taxonomy_5_upper_length_3: MOS
+taxonomy_5_upper_length_4: MOSF
+taxonomy_5_upper_length_5: MOSFE
+taxonomy_6: irf520
+taxonomy_6_capital: Irf520
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: ir
+taxonomy_6_length_3: irf
+taxonomy_6_length_4: irf5
+taxonomy_6_length_5: irf52
+taxonomy_6_upper: IRF520
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: IR
+taxonomy_6_upper_length_3: IRF
+taxonomy_6_upper_length_4: IRF5
+taxonomy_6_upper_length_5: IRF52
+taxonomy_7: red_pcb
+taxonomy_7_capital: Red Pcb
+taxonomy_7_first_letter: r
+taxonomy_7_first_letter_upper: R
+taxonomy_7_length_1: r
+taxonomy_7_length_2: re
+taxonomy_7_length_3: red
+taxonomy_7_length_4: red_
+taxonomy_7_length_5: red_p
+taxonomy_7_upper: RED_PCB
+taxonomy_7_upper_length_1: R
+taxonomy_7_upper_length_2: RE
+taxonomy_7_upper_length_3: RED
+taxonomy_7_upper_length_4: RED_
+taxonomy_7_upper_length_5: RED_P
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: IRF520 MOS driver module
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/4001177031942.html

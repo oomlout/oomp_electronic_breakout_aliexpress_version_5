@@ -14,30 +14,137 @@ sources:
 title: KY-004 tactile push button
 description: Momentary switch input with a three-pin header and bias resistor.
 variant: KY-004 single tactile button board
-identity_evidence: Single KY-004 option. Gallery 5 shows S1 tactile switch, R1 marked
-  103, two large side holes and three angled pins. Distinct from endstop and multi-key
-  boards.
+identity_evidence: Single KY-004 option. Gallery 5 shows S1 tactile switch, R1 marked 103, two large side
+  holes and three angled pins. Distinct from endstop and multi-key boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005012773377383'
   store: Shop1105357502 Store
   selected_variant: KY-004 single tactile button board
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Seller states 6 \xD7 6 switch, 2.54 mm contact pitch, 3.3 V or 5 V operation\
-    \ and provision for debounce. Gallery 2 shows rear pads."
+  - Seller states 6 × 6 switch, 2.54 mm contact pitch, 3.3 V or 5 V operation and provision for debounce.
+    Gallery 2 shows rear pads.
   conflicts:
-  - Seller warns pin order varies by batch. Gallery 6 dimension photo reads HW-483
-    and differs in legends from gallery 5. Verify exact carrier.
+  - Seller warns pin order varies by batch. Gallery 6 dimension photo reads HW-483 and differs in legends
+    from gallery 5. Verify exact carrier.
 breakout_pcb_width: 18.7
 breakout_pcb_height: 14.7
-geometry_evidence: Description and gallery 6 nominal mm, header at left. Seller notes
-  manual measurement error without tolerance.
+geometry_evidence: Seller nominal 18.7 x 14.7 mm and 2.54 mm pitch; photo front estimates hole centres
+  x 13.8 mm, y 1.4 and 13.3 mm, bore about 2.7 mm; header first centre x 1.5 y 4.8 mm. Switch centre about
+  x 10.7 y 7.4 mm. Thickness and component heights illustrative; verify mounting and actuator clearances.
 observed_interface:
   reference: Gallery 5 component face, pins left from top
-  row: "\u2212, unlabelled, S"
+  row: −, unlabelled, S
   pitch_mm: 2.54
 open_questions:
-- Measure clearance around the two near-edge holes, pitch offsets, actuator height
-  and header overhang. Trace switch, bias and centre pin on selected revision.
+- Measure clearance around the two near-edge holes, pitch offsets, actuator height and header overhang.
+  Trace switch, bias and centre pin on selected revision.
+study_review:
+  checked: '2026-12-29'
+  option: KY-004 single tactile button board
+  evidence: Shop1105357502 single KY-004 option; front image shows HW-483, 6 x 6 tactile switch, R1 103,
+    two holes and three right-angle contacts with minus and S labels.
+thickness_mm: 1.6
+corner_radius_mm: 0.1
+mounting_holes:
+- - 4.45
+  - 5.95
+- - 4.45
+  - -5.95
+hole_diameter_mm: 2.7
+coordinate_system: Component face, header left. Contacts upper-left origin X right Y down; holes centre-origin
+  X right Y up.
+electronics:
+  function: Momentary tactile push-button input with 103 resistor.
+  matching_notes: Seller notes pin assignments may vary by batch; only minus and S are visible.
+  unknowns: Unlabelled middle pin function, contact topology, switch polarity and fit dimensions require
+    verification.
+components:
+- item: Header contacts
+  quantity: 3
+  marking: Minus, unlabelled, S
+  status: unmatched
+- item: Tactile switch
+  quantity: 1
+  marking: S1, seller 6 x 6 mm
+  status: unmatched
+- item: Resistor
+  quantity: 1
+  marking: R1 103
+  status: unmatched
+- item: Mounting holes
+  quantity: 2
+  marking: Near right edge
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Component face, header left, switch right.
+  numbering: Header top to bottom.
+  row_order: Minus, unlabelled, S.
+  placement: Contact locations only.
+  mounting_note: Two near-edge holes estimated from photo.
+  model_note: Switch envelope illustrative; verify actuator height and hole clearances.
+  pinout_note: Seller warns pin order varies; trace switch and centre contact before use.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Seller 2.54 mm pitch and estimated first centre from front image.
+    face: front
+    pad1_mm:
+    - 1.5
+    - 4.8
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - GND
+    - MID
+    - S
+    label_edge: left
+  pin_names:
+    GND: −
+    MID: '?'
+    S: S
+  pin_descriptions:
+    GND: Minus-labelled contact; verify ground.
+    MID: Unlabelled centre contact; function unverified.
+    S: Switch signal; active level and bias unverified.
+  survey:
+  - - Switch
+    - 6 x 6 mm tactile
+  - - Resistor
+    - 103 marked
+  - - Holes
+    - Two near edge
+  - - Geometry
+    - Seller nominal and photo estimate
+study_geometry:
+  basis: Illustrative switch envelope at photo-estimated centre, 6 x 6 mm per seller; height and button
+    cap provisional.
+  boxes:
+  - - Switch
+    - silver
+    - 10.7
+    - 7.4
+    - 0
+    - 6
+    - 6
+    - 3.0
+  cylinders:
+  - - Cap
+    - graphite
+    - 10.7
+    - 7.4
+    - 3.0
+    - 1.8
+    - 1.0

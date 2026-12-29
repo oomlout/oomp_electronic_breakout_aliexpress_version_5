@@ -14,34 +14,29 @@ part_number_aliexpress: '1005008953270500'
 sources:
   listing: https://www.aliexpress.com/item/1005008953270500.html
 title: GY-MCU90640 thermal array with BAA lens
-description: "32 \xD7 24 infrared array module with the short wide-angle lens and\
-  \ two four-pad rows."
+description: 32 × 24 infrared array module with the short wide-angle lens and two four-pad rows.
 variant: MLX90640BAA
-identity_evidence: MLX90640BAA selected. Gallery 2 shows short black lens on MLX90640
-  carrier and loose strip. Gallery 3 is long BAB lens. ESF options show bare devices.
-  Gallery 6 back reads GY-MCU90640.
+identity_evidence: MLX90640BAA selected. Gallery 2 shows short black lens on MLX90640 carrier and loose
+  strip. Gallery 3 is long BAB lens. ESF options show bare devices. Gallery 6 back reads GY-MCU90640.
 listing_review:
   checked: '2026-12-29'
   item: '1005008953270500'
   store: Often Come Store
   selected_variant: MLX90640BAA
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Two large mounting holes, two long slots and one short transverse slot, microcontroller
-    and two 222 resistors on reverse. SET I2C link on front.
-  - "Panels 6 and 11 specify BAA 110\xB0 \xD7 75\xB0 typical versus BAB 55\xB0 \xD7\
-    \ 35\xB0."
+  - Two large mounting holes, two long slots and one short transverse slot, microcontroller and two 222
+    resistors on reverse. SET I2C link on front.
+  - Panels 6 and 11 specify BAA 110° × 75° typical versus BAB 55° × 35°.
   conflicts:
-  - Generic 360 detection angle conflicts with specific lens table. Panel 12 drawing
-    covers the package only.
+  - Generic 360 detection angle conflicts with specific lens table. Panel 12 drawing covers the package
+    only.
 observed_interface:
   reference: Selected front with lens above, rows from top
   left: VIN GND RX TX
   right: SCL SDA NC PS
 sensor_package:
-  reference: Panel 12 right drawing 15.2, BAA sensor only. Nominal mm and symmetric
-    tolerances.
+  reference: Panel 12 right drawing 15.2, BAA sensor only. Nominal mm and symmetric tolerances.
   diameter_mm: 9.3
   diameter_tolerance_mm: 0.15
   body_height_mm: 5.7
@@ -49,5 +44,48 @@ sensor_package:
   aperture_diameter_mm: 2.6
   aperture_tolerance_mm: 0.1
 open_questions:
-- "Verify carrier dimensions, aperture and slot offsets, pin pitch, MCU marking, serial\
-  \ versus I\xB2C mode and PS function. Confirm lens mounting height and field clearance."
+- Verify carrier dimensions, aperture and slot offsets, pin pitch, MCU marking, serial versus I²C mode
+  and PS function. Confirm lens mounting height and field clearance.
+study_review:
+  checked: '2026-12-29'
+  option: MLX90640BAA
+  evidence: 'MLX90640BAA option selected: black GY-MCU90640 carrier, short wide-angle lens, two four-contact
+    rows, two large holes and visible slots; seller drawing covers sensor package only.'
+geometry_evidence:
+  basis: Seller lens package drawing gives 9.3 mm diameter and 5.7 mm body height with stated tolerances;
+    this is not the PCB outline.
+  uncertainty: Carrier outline, two mounting-hole centres and the slots require a matched dimensioned
+    carrier view. Do not use generic shipping package dimensions.
+electronics:
+  function: Thermal infrared array with serial and I2C-labelled contacts on MCU carrier.
+  variant: BAA short wide-angle sensor; seller lists typical 110 x 75 degree field.
+  unknowns: Verify MCU, interface mode selection, PS contact, voltage and thermal limits.
+components:
+- item: Host contacts
+  quantity: 8
+  marking: VIN GND RX TX; SCL SDA NC PS
+  status: unmatched
+- item: Thermal sensor
+  quantity: 1
+  marking: MLX90640BAA per selected option
+  status: unmatched
+- item: Microcontroller
+  quantity: 1
+  marking: Unread reverse
+  status: unmatched
+- item: Mounting holes
+  quantity: 2
+  marking: Either side of lens
+  status: unmatched
+- item: Slots
+  quantity: 3
+  marking: Two longitudinal and one transverse
+  status: unmatched
+- item: Passives and link
+  marking: 222 resistors and SET I2C link visible
+  status: unmatched
+supplementary_research:
+  query: GY-MCU90640 board size dimensions mounting
+  candidate_manual: https://github.com/vvkuryshev/GY-MCU90640-RPI-Python/blob/master/GY_MCU9064%20user%20manual%20v1.pdf
+  result: Found a candidate user manual but did not establish PCB outline and all slot locations from
+    matching scaled views.

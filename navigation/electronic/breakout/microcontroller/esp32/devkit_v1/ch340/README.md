@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ESP32 DevKit V1 30-pin USB-C board](../../../../../../../config/part_details/electronic_breakout_microcontroller_esp32_devkit_v1_ch340_usb_c_30_pin_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_c/30_pin/black_pcb/aliexpress) | Listing only |
+|  | [ESP32 DevKit V1 30-pin USB-C board](../../../../../../../config/part_details/electronic_breakout_microcontroller_esp32_devkit_v1_ch340_usb_c_30_pin_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_c/30_pin/black_pcb/aliexpress/) | Listing only |

@@ -14,32 +14,28 @@ part_number_aliexpress: '1005008722238555'
 sources:
   listing: https://www.aliexpress.com/item/1005008722238555.html
 title: L298P Uno motor shield
-description: Stackable two-channel motor driver with a six-way screw terminal and
-  auxiliary headers.
+description: Stackable two-channel motor driver with a six-way screw terminal and auxiliary headers.
 variant: L298P
-identity_evidence: L298P selected. Gallery 2 matches description 1, ST L298P, Deek-Robot
-  MOTOR SHIELD and Uno stacking connectors. Gallery 1 reverse reads MOTOR R3. Distinct
-  from red standalone L298N.
+identity_evidence: L298P selected. Gallery 2 matches description 1, ST L298P, Deek-Robot MOTOR SHIELD
+  and Uno stacking connectors. Gallery 1 reverse reads MOTOR R3. Distinct from red standalone L298N.
 listing_review:
   checked: '2026-12-29'
   item: '1005008722238555'
   store: Diymore ElectroHub Store
   selected_variant: L298P
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Four mounting holes, reset button, six auxiliary headers, terminal groups A and
-    B, SS14 rectifiers and R150 resistors. No electromechanical relay evident.
+  - Four mounting holes, reset button, six auxiliary headers, terminal groups A and B, SS14 rectifiers
+    and R150 resistors. No electromechanical relay evident.
   - Description 1 shows LM358 and CD4077BM markings.
   conflicts:
-  - Seller claims D5/D4 and D6/D7 PWM/direction with no current detection. Photo shows
-    different digital assignments, shunts and reverse disable links. Verify before
-    use.
+  - Seller claims D5/D4 and D6/D7 PWM/direction with no current detection. Photo shows different digital
+    assignments, shunts and reverse disable links. Verify before use.
 breakout_pcb_width: 68.5
 breakout_pcb_height: 53.4
-geometry_evidence: Gallery 1 drawing with terminal block left, nominal PCB spans in
-  mm. 19.5 mm vertical annotation has unclear datum. Tolerance unknown.
+geometry_evidence: Gallery 1 drawing with terminal block left, nominal PCB spans in mm. 19.5 mm vertical
+  annotation has unclear datum. Tolerance unknown.
 observed_interface:
   reference: Description 1 digital header silkscreen, rotated to read.
   motor_a: D3 PWMA, D9 BRAKEA, D12 DIRA
@@ -48,5 +44,38 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S09664ec973ac4eed8ddd3af71658d91dj.pdf
   status: Unverified listing link.
 open_questions:
-- Trace control pins, current sensing, power isolation and terminal polarities. Establish
-  mounting and stacking offsets, component heights and outline steps.
+- Trace control pins, current sensing, power isolation and terminal polarities. Establish mounting and
+  stacking offsets, component heights and outline steps.
+study_review:
+  checked: '2026-12-29'
+  option: L298P
+  evidence: Reopened selected L298P primary listing. Photograph labels the blue shield 68.5 by 53.4 mm,
+    with green terminal, stacking sockets, four mounting holes and L298P.
+electronics:
+  function: Dual DC motor driver Arduino form-factor shield.
+  observed_controls: 'Listing photograph: A D3 PWM, D9 brake, D12 direction; B D11 PWM, D8 brake, D13
+    direction.'
+  manual_conflict: Supplementary Diymore guide states D5/D4 and D6/D7 without current sensing, conflicting
+    with printed labels. Do not assume either mapping without revision confirmation.
+components:
+- item: L298P motor driver
+  quantity: 1
+  marking: L298P
+  status: unmatched
+- item: Motor and supply screw terminal
+  quantity: 1
+  marking: Motor A, supply, motor B; exact pin order to verify
+  status: unmatched
+- item: Arduino stacking headers
+  quantity: 4
+  marking: Arduino shield arrangement
+  status: unmatched
+- item: Reset button
+  quantity: 1
+  marking: RESET
+  status: unmatched
+supplementary_research:
+  url: https://manuals.plus/m/ee809edf837955e123e439404d7e089e65493a4ac42d9c8746c4333c7c9dcbba
+  checked: '2026-12-29'
+  result: Diymore Deek-Robot L298P guide says D5/D4 and D6/D7; conflicts with photographed R3 shield silkscreen.
+    Listing PDF failed to open in browser; supplementary copy may describe a different revision.

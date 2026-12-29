@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [RAMPS 1.4 Mega printer shield](../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_ramps_1_4_5_channel_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](5_channel/red_pcb/aliexpress) | Listing only |
+|  | [RAMPS 1.4 Mega printer shield](../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_ramps_1_4_5_channel_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](5_channel/red_pcb/aliexpress/) | Listing only |

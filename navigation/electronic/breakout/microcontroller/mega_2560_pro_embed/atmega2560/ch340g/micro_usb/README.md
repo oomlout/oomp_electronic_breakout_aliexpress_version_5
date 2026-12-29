@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Mega 2560 Pro Embed with loose headers](../../../../../../../../config/part_details/electronic_breakout_microcontroller_mega_2560_pro_embed_atmega2560_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)<br>38 × 55 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [Mega 2560 Pro Embed with loose headers](../../../../../../../../config/part_details/electronic_breakout_microcontroller_mega_2560_pro_embed_atmega2560_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)<br>38 × 55 mm · [Record](black_pcb/aliexpress/) | Listing only |

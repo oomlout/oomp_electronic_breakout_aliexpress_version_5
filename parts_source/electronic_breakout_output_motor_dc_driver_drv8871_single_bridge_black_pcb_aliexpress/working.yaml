@@ -1,12 +1,137 @@
 breakout_pcb_height: 25.2
 breakout_pcb_width: 21.7
+components:
+- item: Motor and power terminal contacts
+  marking: OUT2 OUT1 VM GND
+  quantity: 4
+  status: unmatched
+- item: Control header contacts
+  marking: IN2 IN1 VM GND
+  quantity: 4
+  status: unmatched
+- item: Motor driver IC
+  marking: '8871'
+  quantity: 1
+  status: unmatched
+- item: Capacitor
+  marking: 47 50V
+  quantity: 1
+  status: unmatched
+- item: Terminal blocks
+  marking: Two-pole green, supplied loose
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face, motor and power terminals above, four control contacts
+  below; X right and Y down.
+corner_radius_mm: 0
 description: Black brushed motor controller supplied with two loose two-pole screw
   blocks and a four-pin header.
+electronics:
+  function: Single brushed DC motor H-bridge driver.
+  matching_notes: DRV8871 silk and TI 8871 marking; seller current and voltage claims
+    not independently established.
+  unknowns: Current limit, thermal performance, repeated VM/GND continuity and rated
+    operating conditions.
 geometry_evidence: Panel 6, motor and power terminals at top. Tolerance not stated.
+  PCB thickness and square corners are illustrative. Terminal 5.08 mm pitch and row
+  positions estimated; control pitch 2.54 mm per seller.
 identity_evidence: 1PCS in galleries 3 and 9. DRV8871 silk, TI 8871 marking, MOTOR
   and POWER terminal groups, two holes and four control pads. Distinct from existing
   high-current drivers and stepper carriers.
 intake_queue_id: N077
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Motor and power terminal contacts
+    label_edge: top
+    location_basis: Position estimated from selected photograph; terminal pitch provisional,
+      header 2.54 mm per seller.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 3.2
+    - 2.5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 5.08
+    ref: J1
+    signals:
+    - OUT2
+    - OUT1
+    - VM_T
+    - GND_T
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Control header contacts
+    label_edge: bottom
+    location_basis: Position estimated from selected photograph; terminal pitch provisional,
+      header 2.54 mm per seller.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 7.04
+    - 23.5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - IN2
+    - IN1
+    - VM_H
+    - GND_H
+  kind: mixed
+  mask: Black
+  model_note: Terminal contacts shown as locations only; two separate loose blocks
+    in supplied kit.
+  mounting_note: Two bottom holes visible; diameters and centres unmeasured and omitted.
+  numbering: Both rows left to right.
+  orientation: Power and motor terminals top, control header bottom.
+  pin_descriptions:
+    GND_H: GND-labelled header contact; customer reports common with terminal GND,
+      verify.
+    GND_T: Motor supply ground terminal.
+    IN1: Control input 1.
+    IN2: Control input 2.
+    OUT1: Motor output 1.
+    OUT2: Motor output 2.
+    VM_H: VM-labelled header contact; customer reports common with terminal VM, verify.
+    VM_T: Motor supply terminal; verify polarity and rating.
+  pin_names:
+    GND_H: GND
+    GND_T: GND
+    IN1: IN1
+    IN2: IN2
+    OUT1: OUT1
+    OUT2: OUT2
+    VM_H: VM
+    VM_T: VM
+  pinout_note: One customer reports VM and GND are shared between terminal and header.
+    Verify continuity and wiring before powering.
+  placement: Approximate location markers.
+  row_order: Terminal contacts, control header.
+  survey:
+  - - Driver
+    - DRV8871 single bridge
+  - - Power
+    - VM and GND
+  - - Control
+    - IN1 and IN2
+  - - Assembly
+    - Terminals supplied loose
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +148,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Electronic Components Global Store
+mounting_holes: []
 observed_interface:
   bottom: IN2 IN1 VM GND
   reference: Gallery 3 and 4 plus panel 3 reverse reflected into component view, left
@@ -44,6 +170,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S9900c59800834355b7057d6e8d0900eer.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010191916956.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Electronic Components Global 1PCS option shows black DRV8871 carrier
+    with two loose green terminal blocks and four-pin header. One customer reports
+    VM and GND terminal-to-header continuity; not independently checked.
+  option: 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -59,6 +191,7 @@ taxonomy_6: driver
 taxonomy_7: drv8871
 taxonomy_8: single_bridge
 taxonomy_9: black_pcb
+thickness_mm: 1.6
 title: DRV8871 single H-bridge motor driver
 variant: 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005010191916956.html

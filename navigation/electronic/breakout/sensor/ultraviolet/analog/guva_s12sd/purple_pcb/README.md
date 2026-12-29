@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GUVA-S12SD UV sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress/working.yaml)<br>27 × 11 mm · [Record](aliexpress) | Listing only |
+|  | [GUVA-S12SD UV sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress/working.yaml)<br>27 × 11 mm · [Record](aliexpress/) | Listing only |

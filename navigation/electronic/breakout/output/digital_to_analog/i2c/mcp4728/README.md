@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-MCP4728 quad 12-bit DAC](../../../../../../../config/part_details/electronic_breakout_output_digital_to_analog_i2c_mcp4728_gy_mcp4728_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](gy_mcp4728/black_pcb/aliexpress) | Listing only |
+|  | [GY-MCP4728 quad 12-bit DAC](../../../../../../../config/part_details/electronic_breakout_output_digital_to_analog_i2c_mcp4728_gy_mcp4728_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](gy_mcp4728/black_pcb/aliexpress/) | Listing only |

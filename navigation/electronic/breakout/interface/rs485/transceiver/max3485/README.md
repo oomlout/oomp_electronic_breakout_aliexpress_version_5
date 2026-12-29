@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MAX3485 RS485 V2.05 transceiver](../../../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](v2_05/blue_pcb/aliexpress) | Listing only |
+|  | [MAX3485 RS485 V2.05 transceiver](../../../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](v2_05/blue_pcb/aliexpress/) | Listing only |

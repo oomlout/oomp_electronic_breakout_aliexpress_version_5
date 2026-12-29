@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [RDM6300 125 kHz UART reader](../../../../../../../../config/part_details/electronic_breakout_interface_rfid_reader_rdm6300_uart_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](green_pcb/aliexpress) | Listing only |
+|  | [RDM6300 125 kHz UART reader](../../../../../../../../config/part_details/electronic_breakout_interface_rfid_reader_rdm6300_uart_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](green_pcb/aliexpress/) | Listing only |

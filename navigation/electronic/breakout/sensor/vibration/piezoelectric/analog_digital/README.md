@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Piezoelectric vibration sensor with wired disc](../../../../../../../config/part_details/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress/working.yaml)<br>21 × 20 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Piezoelectric vibration sensor with wired disc](../../../../../../../config/part_details/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress/working.yaml)<br>21 × 20 mm · [Record](blue_pcb/aliexpress/) | Listing only |

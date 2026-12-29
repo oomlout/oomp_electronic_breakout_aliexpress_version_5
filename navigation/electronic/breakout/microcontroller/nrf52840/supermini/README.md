@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [nRF52840 SuperMini USB-C controller](../../../../../../config/part_details/electronic_breakout_microcontroller_nrf52840_supermini_usb_c_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_c/black_pcb/aliexpress) | Listing only |
+|  | [nRF52840 SuperMini USB-C controller](../../../../../../config/part_details/electronic_breakout_microcontroller_nrf52840_supermini_usb_c_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_c/black_pcb/aliexpress/) | Listing only |

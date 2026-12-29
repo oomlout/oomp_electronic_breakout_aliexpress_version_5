@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [DRV8871 single H-bridge motor driver](../../../../../../../../../config/part_details/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress/working.yaml)<br>21.7 × 25.2 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [DRV8871 single H-bridge motor driver](../../../../../../../../../config/part_details/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress/working.yaml)<br>21.7 × 25.2 mm · [Record](black_pcb/aliexpress/) | Listing only |

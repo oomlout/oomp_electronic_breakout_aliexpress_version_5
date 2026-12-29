@@ -1,0 +1,61 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_protection
+taxonomy_5: lifepo4
+taxonomy_6: 4s
+taxonomy_7: 40_amp
+taxonomy_8: turmera
+taxonomy_9: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N248
+webpage_aliexpress: https://www.aliexpress.com/item/1005004409373463.html
+part_number_aliexpress: '1005004409373463'
+sources:
+  listing: https://www.aliexpress.com/item/1005004409373463.html
+title: Turmera 4S LiFePO4 protection board, 40 A seller option
+description: "Green four-cell protection carrier with balance circuitry, a five-way\
+  \ harness and large P\u2212 and B\u2212 pads."
+variant: 4S 12.8V 40A BMS
+identity_evidence: Shop911349052 Store 4S 12.8V 40A BMS. Selected G5 and D4 show ten
+  large switching packages, four 101 resistors and GNE-3/4S-T-45x67 silkscreen. Four
+  populated groups and LiFePO4 option distinguish the existing 1S and 2S lithium-ion
+  boards.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005004409373463'
+  store: Shop911349052 Store
+  selected_variant: 4S 12.8V 40A BMS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - "D4 viewed with socket to left gives NC, B3, B2, B1, B\u2212 down the connector.\
+    \ Large P\u2212 above and B\u2212 below at right. No separate mounting holes apparent."
+  - "D1 table gives 45 \xD7 67 \xD7 7 mm assembly. Current and chemistry are seller\
+    \ option identifiers only. No operating rating or connection sequence validated."
+  conflicts:
+  - G6 draws a connection at the NC end. The top cell connection and actual socket
+    circuit are unresolved. Do not use that diagram for wiring.
+  - The general battery-included field conflicts with the explicit board-only notice.
+    D8 shows a different current rating and is excluded.
+open_questions:
+- Obtain a revision-specific schematic and verify each balance contact, particularly
+  NC, before any connection. Check protection ICs, thresholds, thermal rating, socket
+  pitch and pad locations.
+breakout_pcb_width: 67
+breakout_pcb_height: 45
+geometry_evidence: "GNE-3/4S-T-45x67 silkscreen and D1 45 \xD7 67 \xD7 7 mm table.\
+  \ Nominal PCB in landscape, socket left. 7 mm is assembled height, no board thickness\
+  \ or tolerance established."
+observed_interface:
+  reference: D4 as pictured, socket left from top down. Literal markings only. NC
+    conflicts with diagram.
+  row:
+  - NC
+  - B3
+  - B2
+  - B1
+  - B-
+  power_pads:
+  - P-
+  - B-

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [RV09 rotary potentiometer module](../../../../../../config/part_details/electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress/working.yaml)<br>23.9 × 21.3 mm · [Record](rv09/black_pcb/aliexpress) | Listing only |
+|  | [RV09 rotary potentiometer module](../../../../../../config/part_details/electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress/working.yaml)<br>23.9 × 21.3 mm · [Record](rv09/black_pcb/aliexpress/) | Listing only |

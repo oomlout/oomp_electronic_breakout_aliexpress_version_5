@@ -1,0 +1,1379 @@
+bip_39_2_word_array:
+- charge
+- gloom
+bip_39_2_word_no_space: chargegloom
+bip_39_2_word_space: charge gloom
+bip_39_2_word_underscore: charge_gloom
+bip_39_3_word_array:
+- charge
+- gloom
+- unable
+bip_39_3_word_no_space: chargegloomunable
+bip_39_3_word_space: charge gloom unable
+bip_39_3_word_underscore: charge_gloom_unable
+bip_39_4_word_array:
+- charge
+- gloom
+- unable
+- reason
+bip_39_4_word_no_space: chargegloomunablereason
+bip_39_4_word_space: charge gloom unable reason
+bip_39_4_word_underscore: charge_gloom_unable_reason
+bip_39_full_array:
+- charge
+- gloom
+- unable
+- reason
+- predict
+- harvest
+- wild
+- unit
+- retire
+- negative
+- stereo
+- blossom
+bip_39_full_no_space: chargegloomunablereasonpredictharvestwildunitretirenegativestereoblossom
+bip_39_full_space: charge gloom unable reason predict harvest wild unit retire negative
+    stereo blossom
+bip_39_full_underscore: charge_gloom_unable_reason_predict_harvest_wild_unit_retire_negative_stereo_blossom
+breakout_outline:
+    cutouts:
+    -   center:
+        - 14.01
+        - 3.77
+        diameter: 0.95
+    -   center:
+        - 15.94
+        - 4.61
+        diameter: 0.95
+    -   center:
+        - 15.91
+        - 8.44
+        diameter: 0.95
+    -   center:
+        - 14.04
+        - 9.26
+        diameter: 0.95
+    -   center:
+        - 12.12
+        - 8.44
+        diameter: 0.95
+    -   center:
+        - 12.06
+        - 4.61
+        diameter: 0.95
+    outer:
+    -   - 0
+        - 0
+    -   - 27
+        - 0
+    -   - 27
+        - 13.2
+    -   - 0
+        - 13.2
+    -   - 0
+        - 0
+breakout_pcb_height: 13.2
+breakout_pcb_width: 27
+components:
+-   item: Screw terminal
+    marking: GND VCC
+    quantity: 1
+    status: unmatched
+-   item: Vertical header
+    marking: S + -
+    quantity: 1
+    status: unmatched
+-   item: Upper resistor
+    marking: '3002'
+    quantity: 1
+    status: unmatched
+-   item: Lower resistor
+    marking: '7501'
+    quantity: 1
+    status: unmatched
+coordinate_system: G5 top, terminal left. mm from upper left, Y down. Rear G6 mirrored
+    horizontally. H1 offsets from centre Y up.
+corner_radius_mm: 0
+description: Passive two-resistor divider on a blue rectangular board with a two-way
+    terminal and three-pin header.
+directory: parts/electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+electronics:
+    function: Passive divider, ratio and loading to verify.
+    matching_notes: Local OOMP terminal and 3-pin header candidates only. Terminal
+        uses Phoenix PT library shape, same two-way grid but exact screw top, body
+        outline and height unconfirmed. G6 square lands on header differ from round
+        2 and 3. Candidate drills 1.3 and 1 mm not measured.
+    placement_assumption: Screw access upwards. Wire entry left. S at top of header.
+    unknowns: Check middle pin circuit, supply limits, contact numbers, terminal reach
+        and PCB apertures.
+geometry_evidence:
+    holes: "G6 H1 at 785,805 projects 14.01,6.48. White opening at RGB channels above\
+        \ 227 gives 115 \xD7 102 px, 3.36 \xD7 2.98. D3 114 \xD7 111 px conditional\
+        \ about 3.0 mm. Assume 3.1. Peripheral openings 33\u201334 \xD7 31\u201333\
+        \ in G6. Use 0.95 cutouts, not extra fixes. D6 and G6 show six, D3 eight.\
+        \ Omit disputed left and right pair. G7 cannot establish these. Thin webs\
+        \ and finish unconfirmed. Avoid assuming insulation, plating or hardware clearance."
+    parts: "D3 reads 3002 above and 7501 below. Nominal 30 k\u03A9 and 7.5 k\u03A9\
+        . If lower resistor to ground and no load, 0.2. No circuit confirmation. VCC<25V\
+        \ on board, conflicting description, not a rated input. Confirm polarity and\
+        \ divider output range. G6 solder bases. G5 screws and post tops are above\
+        \ the measuring plane."
+    registration: null
+    scale: "G6 1600 square. Header 174 px for 2 intervals. 27.035 \xD7 13.196 conditional\
+        \ on 2.54. Terminal repeat 5.168 mm under same scale, within image uncertainty\
+        \ for 5.00 or 5.08. Candidate centred within 0.09 each. Front D3 PCB x280\u2013\
+        1300 y536\u20131035 gives aspect 2.044 vs G6 2.049. Square corners. Thickness\
+        \ 1.6 illustrative, no material or tolerance specified."
+hole_diameter_mm: 3.1
+id: electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+identity_evidence: 1PCS in gallery 7. Gallery 5 reads Voltage Sensor and VCC<25V,
+    with a large central hole surrounded by eight smaller features. Rear gallery 6
+    reads MH-Electron.
+intake_queue_id: N024
+interface:
+    body_rgb:
+    - 0.09
+    - 0.39
+    - 0.78
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Screw terminal
+        label_edge: left
+        location_basis: G6 two solder bases, pitch conditional on J2.
+        location_only: true
+        marker_mm: 1.78
+        pad1_mm:
+        - 5.56
+        - 3.94
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.17
+        ref: J1
+        signals:
+        - GND
+        - VCC
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Vertical header
+        label_edge: right
+        location_basis: G6 three square joints, provisional grid.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 25.4
+        - 3.91
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - S
+        - PLUS
+        - MINUS
+    kind: mixed
+    mask: Blue
+    model_note: Five position markers only. No connector copper or drills.
+    mounting_note: H1 central. Six smaller openings provisional. Check webs.
+    numbering: Left then right, both top down.
+    orientation: Components up. Wire openings to the left.
+    pin_descriptions:
+        GND: Input return label
+        MINUS: Ground per seller
+        PLUS: Unverified function
+        S: Analogue output
+        VCC: Sense input, verify
+    pin_names:
+        MINUS: '-'
+        PLUS: +
+    pinout_note: Check polarity and + continuity. The printed voltage is not a verified
+        rating.
+    placement: J1 wire entry left. J2 upright.
+    row_order: Two screw inputs then three posts.
+    survey:
+    -   - Divider
+        - 3002 and 7501
+    -   - Header
+        - Check centre pin
+    -   - Terminal
+        - 5 mm candidate
+    -   - H1
+        - Verify surrounding ring
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Description claims 25 V range for a 5 V ADC and 16.5 V for 3.3 V ADC, while
+        PCB reads VCC<25V. No verified limit. Seller calls + a supply and uses ambiguous
+        input polarity language. Confirm continuity.
+    item: '1005010450692318'
+    observations:
+    - Gallery 3 and 5 top view with terminal left. Upper resistor 3002 and lower 7501
+        imply nominal 30 kOhm and 7.5 kOhm. Ratio 7.5/(30+7.5) = 0.2 matches seller
+        claim. Confirm connections and tolerances.
+    - Galleries 1-2 and 8-10 are multipacks. Gallery 4 perspective shows the fitted
+        terminal and straight pins. Panel 4 reverse reads 10123W150075.
+    selected_variant: 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: STEM Hub Store
+md5: 268c6fb1598a9ad2fec76db7f27f560c
+md5_10: 268c6fb159
+md5_10_upper: 268C6FB159
+md5_5: 268c6
+md5_5_upper: 268C6
+md5_6: 268c6f
+md5_6_alpha: 1i5bjs
+md5_6_alpha_legacy: 1i5bj
+md5_6_alpha_upper: 1I5BJS
+md5_6_upper: 268C6F
+mounting_holes:
+-   - 0.51
+    - 0.12
+name: Electronic Breakout Sensor Power Monitor Voltage Divider 25 Volt Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Power Monitor Voltage Divider 25 Volt Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Power Monitor Voltage Divider 25 Volt Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Power Monitor Voltage Divider 25 Volt Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Power Monitor Voltage Divider 25 Volt Blue
+    Pcb Aliexpress
+name_space: electronic breakout sensor power monitor voltage divider 25 volt blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR POWER MONITOR VOLTAGE DIVIDER 25 VOLT BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    functions: Seller identifies S as analogue output and - as ground. Check + and
+        terminal relationship.
+    header: S + -
+    reference: Gallery 5 component side terminal at left, both read top down.
+    terminal: GND VCC
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: charge gloom unable reason
+            bip_39_4_word_underscore: charge_gloom_unable_reason
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 14.01
+                    - 3.77
+                    diameter: 0.95
+                -   center:
+                    - 15.94
+                    - 4.61
+                    diameter: 0.95
+                -   center:
+                    - 15.91
+                    - 8.44
+                    diameter: 0.95
+                -   center:
+                    - 14.04
+                    - 9.26
+                    diameter: 0.95
+                -   center:
+                    - 12.12
+                    - 8.44
+                    diameter: 0.95
+                -   center:
+                    - 12.06
+                    - 4.61
+                    diameter: 0.95
+                outer:
+                -   - 0
+                    - 0
+                -   - 27
+                    - 0
+                -   - 27
+                    - 13.2
+                -   - 0
+                    - 13.2
+                -   - 0
+                    - 0
+            breakout_pcb_height: 13.2
+            breakout_pcb_width: 27
+            components:
+            -   item: Screw terminal
+                marking: GND VCC
+                quantity: 1
+                status: unmatched
+            -   item: Vertical header
+                marking: S + -
+                quantity: 1
+                status: unmatched
+            -   item: Upper resistor
+                marking: '3002'
+                quantity: 1
+                status: unmatched
+            -   item: Lower resistor
+                marking: '7501'
+                quantity: 1
+                status: unmatched
+            coordinate_system: G5 top, terminal left. mm from upper left, Y down.
+                Rear G6 mirrored horizontally. H1 offsets from centre Y up.
+            corner_radius_mm: 0
+            description: Passive two-resistor divider on a blue rectangular board
+                with a two-way terminal and three-pin header.
+            directory: parts\electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+            electronics:
+                function: Passive divider, ratio and loading to verify.
+                matching_notes: Local OOMP terminal and 3-pin header candidates only.
+                    Terminal uses Phoenix PT library shape, same two-way grid but
+                    exact screw top, body outline and height unconfirmed. G6 square
+                    lands on header differ from round 2 and 3. Candidate drills 1.3
+                    and 1 mm not measured.
+                placement_assumption: Screw access upwards. Wire entry left. S at
+                    top of header.
+                unknowns: Check middle pin circuit, supply limits, contact numbers,
+                    terminal reach and PCB apertures.
+            geometry_evidence:
+                holes: "G6 H1 at 785,805 projects 14.01,6.48. White opening at RGB\
+                    \ channels above 227 gives 115 \xD7 102 px, 3.36 \xD7 2.98. D3\
+                    \ 114 \xD7 111 px conditional about 3.0 mm. Assume 3.1. Peripheral\
+                    \ openings 33\u201334 \xD7 31\u201333 in G6. Use 0.95 cutouts,\
+                    \ not extra fixes. D6 and G6 show six, D3 eight. Omit disputed\
+                    \ left and right pair. G7 cannot establish these. Thin webs and\
+                    \ finish unconfirmed. Avoid assuming insulation, plating or hardware\
+                    \ clearance."
+                parts: "D3 reads 3002 above and 7501 below. Nominal 30 k\u03A9 and\
+                    \ 7.5 k\u03A9. If lower resistor to ground and no load, 0.2. No\
+                    \ circuit confirmation. VCC<25V on board, conflicting description,\
+                    \ not a rated input. Confirm polarity and divider output range.\
+                    \ G6 solder bases. G5 screws and post tops are above the measuring\
+                    \ plane."
+                registration: null
+                scale: "G6 1600 square. Header 174 px for 2 intervals. 27.035 \xD7\
+                    \ 13.196 conditional on 2.54. Terminal repeat 5.168 mm under same\
+                    \ scale, within image uncertainty for 5.00 or 5.08. Candidate\
+                    \ centred within 0.09 each. Front D3 PCB x280\u20131300 y536\u2013\
+                    1035 gives aspect 2.044 vs G6 2.049. Square corners. Thickness\
+                    \ 1.6 illustrative, no material or tolerance specified."
+            hole_diameter_mm: 3.1
+            identity_evidence: 1PCS in gallery 7. Gallery 5 reads Voltage Sensor and
+                VCC<25V, with a large central hole surrounded by eight smaller features.
+                Rear gallery 6 reads MH-Electron.
+            intake_queue_id: N024
+            interface:
+                body_rgb:
+                - 0.09
+                - 0.39
+                - 0.78
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Screw terminal
+                    label_edge: left
+                    location_basis: G6 two solder bases, pitch conditional on J2.
+                    location_only: true
+                    marker_mm: 1.78
+                    pad1_mm:
+                    - 5.56
+                    - 3.94
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.17
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Vertical header
+                    label_edge: right
+                    location_basis: G6 three square joints, provisional grid.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 25.4
+                    - 3.91
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - S
+                    - PLUS
+                    - MINUS
+                kind: mixed
+                mask: Blue
+                model_note: Five position markers only. No connector copper or drills.
+                mounting_note: H1 central. Six smaller openings provisional. Check
+                    webs.
+                numbering: Left then right, both top down.
+                orientation: Components up. Wire openings to the left.
+                pin_descriptions:
+                    GND: Input return label
+                    MINUS: Ground per seller
+                    PLUS: Unverified function
+                    S: Analogue output
+                    VCC: Sense input, verify
+                pin_names:
+                    MINUS: '-'
+                    PLUS: +
+                pinout_note: Check polarity and + continuity. The printed voltage
+                    is not a verified rating.
+                placement: J1 wire entry left. J2 upright.
+                row_order: Two screw inputs then three posts.
+                survey:
+                -   - Divider
+                    - 3002 and 7501
+                -   - Header
+                    - Check centre pin
+                -   - Terminal
+                    - 5 mm candidate
+                -   - H1
+                    - Verify surrounding ring
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Description claims 25 V range for a 5 V ADC and 16.5 V for 3.3 V
+                    ADC, while PCB reads VCC<25V. No verified limit. Seller calls
+                    + a supply and uses ambiguous input polarity language. Confirm
+                    continuity.
+                item: '1005010450692318'
+                observations:
+                - Gallery 3 and 5 top view with terminal left. Upper resistor 3002
+                    and lower 7501 imply nominal 30 kOhm and 7.5 kOhm. Ratio 7.5/(30+7.5)
+                    = 0.2 matches seller claim. Confirm connections and tolerances.
+                - Galleries 1-2 and 8-10 are multipacks. Gallery 4 perspective shows
+                    the fitted terminal and straight pins. Panel 4 reverse reads 10123W150075.
+                selected_variant: 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: STEM Hub Store
+            md5: 268c6fb1598a9ad2fec76db7f27f560c
+            md5_6_alpha: 1i5bjs
+            md5_6_alpha_legacy: 1i5bj
+            md5_6_alpha_upper: 1I5BJS
+            mounting_holes:
+            -   - 0.51
+                - 0.12
+            name: electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Power Monitor Voltage Divider
+                25 Volt Blue Pcb Aliexpress
+            name_space: electronic breakout sensor power monitor voltage divider 25
+                volt blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR POWER MONITOR VOLTAGE DIVIDER 25
+                VOLT BLUE PCB ALIEXPRESS
+            observed_interface:
+                functions: Seller identifies S as analogue output and - as ground.
+                    Check + and terminal relationship.
+                header: S + -
+                reference: Gallery 5 component side terminal at left, both read top
+                    down.
+                terminal: GND VCC
+            open_questions:
+            - Measure board, central bore and surrounding small features separately.
+                Verify terminal and header pitches, polarity, + connection and resistor
+                power limits.
+            part_number_aliexpress: '1005010450692318'
+            photo_metrology:
+                provisional:
+                    basis: Selected G7 shows straight three pin breakaway strip. G6
+                        has three square solder joints. A separate blue twin screw
+                        terminal gives independent candidate interval.
+                    cross_check:
+                        oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+                        pitch_mm: 5
+                        points:
+                        - J1.1
+                        - J1.2
+                    limits: A 2 mm header would rescale all inferred values by 2/2.54
+                        and suggest a 4.07 mm terminal. 5.08 instead of 5 also possible.
+                        Measure all before fit.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: y
+                    bounds_px:
+                    - 339
+                    - 583
+                    - 1265
+                    - 1035
+                    error_px: 3
+                    face: rear
+                    image: G6 gallery-06.avif also D4 original 1600 square
+                    option: 1PCS
+                    pitch_points:
+                    - J2.1
+                    - J2.2
+                    - J2.3
+                    points_px:
+                        C1:
+                        - 785
+                        - 712
+                        C2:
+                        - 719
+                        - 741
+                        C3:
+                        - 720
+                        - 872
+                        C4:
+                        - 784
+                        - 900
+                        C5:
+                        - 850
+                        - 872
+                        C6:
+                        - 852
+                        - 741
+                        H1:
+                        - 785
+                        - 805
+                        J1.1:
+                        - 1074
+                        - 718
+                        J1.2:
+                        - 1075
+                        - 895
+                        J2.1:
+                        - 395
+                        - 717
+                        J2.2:
+                        - 395
+                        - 804
+                        J2.3:
+                        - 395
+                        - 891
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                    source: Rear board plane only. Header at left. Terminal to right.
+                        No rotation. Use joint centres, not pin tips. Blue edges.
+                    straight_on: true
+            seller_manual:
+                status: Universal safety sheet only. No revision, connector or board
+                    geometry.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S5ddfe7f0704d451eac69e4cf3508f290H.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005010450692318.html
+            study_geometry:
+                basis: G7 and D3 illustrative two-screw block and rear ends. Raised
+                    screw and jaw shapes only. D3 approximate chip resistor bodies
+                    including silver ends. Unverified package, height, land size,
+                    resistance tolerance and power. No annulus or trace copper.
+                boxes:
+                -   - Block
+                    - blue
+                    - 5.32
+                    - 6.53
+                    - 0
+                    - 8.98
+                    - 10.56
+                    - 8.5
+                -   - Lip
+                    - blue
+                    - 8.4
+                    - 6.53
+                    - 8.5
+                    - 2.82
+                    - 10.45
+                    - 1.38
+                -   - Ridge
+                    - blue
+                    - 1.53
+                    - 6.53
+                    - 8.5
+                    - 1.39
+                    - 10.45
+                    - 0.57
+                -   - Divider
+                    - charcoal
+                    - 4.58
+                    - 6.53
+                    - 8.5
+                    - 4.38
+                    - 0.63
+                    - 0.1
+                -   - Strip
+                    - charcoal
+                    - 25.4
+                    - 6.45
+                    - 0
+                    - 2.5
+                    - 7.6
+                    - 2.5
+                -   - Port0
+                    - graphite
+                    - 0.78
+                    - 3.94
+                    - 1.26
+                    - 0.1
+                    - 3.82
+                    - 4.74
+                -   - Jaw0
+                    - silver
+                    - 0.67
+                    - 3.94
+                    - 4.53
+                    - 0.12
+                    - 3.39
+                    - 1.24
+                -   - Slot0
+                    - charcoal
+                    - 4.58
+                    - 3.94
+                    - 8.93
+                    - 2.31
+                    - 0.32
+                    - 0.07
+                -   - Port1
+                    - graphite
+                    - 0.78
+                    - 9.11
+                    - 1.26
+                    - 0.1
+                    - 3.82
+                    - 4.74
+                -   - Jaw1
+                    - silver
+                    - 0.67
+                    - 9.11
+                    - 4.53
+                    - 0.12
+                    - 3.39
+                    - 1.24
+                -   - Slot1
+                    - charcoal
+                    - 4.58
+                    - 9.11
+                    - 8.93
+                    - 2.31
+                    - 0.32
+                    - 0.07
+                -   - Pin0
+                    - silver
+                    - 25.4
+                    - 3.91
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel0
+                    - silver
+                    - 25.4
+                    - 3.91
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin1
+                    - silver
+                    - 25.4
+                    - 6.45
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel1
+                    - silver
+                    - 25.4
+                    - 6.45
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Pin2
+                    - silver
+                    - 25.4
+                    - 8.99
+                    - 2.5
+                    - 0.64
+                    - 0.64
+                    - 6
+                -   - Heel2
+                    - silver
+                    - 25.4
+                    - 8.99
+                    - -2.4
+                    - 0.68
+                    - 0.68
+                    - 0.8
+                -   - Joint0
+                    - silver
+                    - 5.56
+                    - 3.94
+                    - -2.6
+                    - 1
+                    - 1
+                    - 1
+                -   - Joint1
+                    - silver
+                    - 5.56
+                    - 9.11
+                    - -2.6
+                    - 1
+                    - 1
+                    - 1
+                -   - R0
+                    - charcoal
+                    - 19.1
+                    - 3.87
+                    - 0
+                    - 1.5
+                    - 3.08
+                    - 0.65
+                -   - End0_-1
+                    - silver
+                    - 19.1
+                    - 2.59
+                    - 0
+                    - 1.54
+                    - 0.59
+                    - 0.68
+                -   - End0_1
+                    - silver
+                    - 19.1
+                    - 5.15
+                    - 0
+                    - 1.54
+                    - 0.59
+                    - 0.68
+                -   - R1
+                    - charcoal
+                    - 19.1
+                    - 9.3
+                    - 0
+                    - 1.5
+                    - 3.08
+                    - 0.65
+                -   - End1_-1
+                    - silver
+                    - 19.1
+                    - 8.02
+                    - 0
+                    - 1.54
+                    - 0.59
+                    - 0.68
+                -   - End1_1
+                    - silver
+                    - 19.1
+                    - 10.58
+                    - 0
+                    - 1.54
+                    - 0.59
+                    - 0.68
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Black0
+                    - charcoal
+                    - 4.58
+                    - 3.94
+                    - 8.5
+                    - 1.96
+                    - 0.15
+                -   - Screw0
+                    - silver
+                    - 4.58
+                    - 3.94
+                    - 8.65
+                    - 1.32
+                    - 0.28
+                -   - Black1
+                    - charcoal
+                    - 4.58
+                    - 9.11
+                    - 8.5
+                    - 1.96
+                    - 0.15
+                -   - Screw1
+                    - silver
+                    - 4.58
+                    - 9.11
+                    - 8.65
+                    - 1.32
+                    - 0.28
+            study_review:
+                checked: '2026-12-29'
+                evidence: "STEM Hub Store 1005010450692318, 1PCS. G1 video sampled\
+                    \ every two seconds, supplier montage. G2\u201310 verified. G7\
+                    \ zoom GND VCC opening to left after rotating to G5 orientation,\
+                    \ three straight pins, only part of centre ring visible. G5 zoom\
+                    \ and D3 show eight open smaller features, D6 six. G6 also D4\
+                    \ rear MH-Electron, code 10123W150075, horizontal two side features\
+                    \ appear filled. G8\u201310 pack comparisons. D5 partially obscured\
+                    \ centre, D1 multipack, D2 angled. Archive 20261229T160437916624Z\
+                    \ plus direct 1600 square D3. Full description and universal manual\
+                    \ checked."
+                option: 1PCS
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Check actual module code, measure pitches, H1 plating,
+                    annulus side positions, board thickness and terminal body. Verify
+                    connections, plus pad and resistor ratings with board unpowered
+                    before assessing allowable voltage.
+                option: 1PCS
+                primary: https://www.aliexpress.com/item/1005010450692318.html
+                question: Can dimensions and the disputed middle header function be
+                    independently resolved?
+                sources:
+                -   finding: "28 \xD7 14 \xD7 13 mm, boundaries unspecified."
+                    match: Similar passive 5 to 1 divider and resistor pair, no confirmed
+                        MH code.
+                    status: candidate
+                    url: https://sparklablb.com/product-dc-voltage-sensor-906
+                    use: Order of magnitude check only, retain rear scale.
+                -   finding: "25 \xD7 13 \xD7 13 and one contact NC. Seller calls\
+                        \ plus a supply."
+                    match: Similar module, revision unconfirmed.
+                    status: conflict
+                    url: https://spark-e-shop.com/product/voltage-sensor-module-dc-0-25v-hd-version-2/
+                    use: Do not infer NC, supply or safe rating. No transfer of dimensions.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: power_monitor
+            taxonomy_5: voltage_divider
+            taxonomy_6: 25_volt
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Voltage Sensor 0-25 V divider
+            url_chat: ''
+            variant: 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010450692318.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress
+open_questions:
+- Measure board, central bore and surrounding small features separately. Verify terminal
+    and header pitches, polarity, + connection and resistor power limits.
+part_number_aliexpress: '1005010450692318'
+photo_metrology:
+    provisional:
+        basis: Selected G7 shows straight three pin breakaway strip. G6 has three
+            square solder joints. A separate blue twin screw terminal gives independent
+            candidate interval.
+        cross_check:
+            oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+            pitch_mm: 5
+            points:
+            - J1.1
+            - J1.2
+        limits: A 2 mm header would rescale all inferred values by 2/2.54 and suggest
+            a 4.07 mm terminal. 5.08 instead of 5 also possible. Measure all before
+            fit.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: y
+        bounds_px:
+        - 339
+        - 583
+        - 1265
+        - 1035
+        error_px: 3
+        face: rear
+        image: G6 gallery-06.avif also D4 original 1600 square
+        option: 1PCS
+        pitch_points:
+        - J2.1
+        - J2.2
+        - J2.3
+        points_px:
+            C1:
+            - 785
+            - 712
+            C2:
+            - 719
+            - 741
+            C3:
+            - 720
+            - 872
+            C4:
+            - 784
+            - 900
+            C5:
+            - 850
+            - 872
+            C6:
+            - 852
+            - 741
+            H1:
+            - 785
+            - 805
+            J1.1:
+            - 1074
+            - 718
+            J1.2:
+            - 1075
+            - 895
+            J2.1:
+            - 395
+            - 717
+            J2.2:
+            - 395
+            - 804
+            J2.3:
+            - 395
+            - 891
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+        source: Rear board plane only. Header at left. Terminal to right. No rotation.
+            Use joint centres, not pin tips. Blue edges.
+        straight_on: true
+seller_manual:
+    status: Universal safety sheet only. No revision, connector or board geometry.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S5ddfe7f0704d451eac69e4cf3508f290H.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005010450692318.html
+study_geometry:
+    basis: G7 and D3 illustrative two-screw block and rear ends. Raised screw and
+        jaw shapes only. D3 approximate chip resistor bodies including silver ends.
+        Unverified package, height, land size, resistance tolerance and power. No
+        annulus or trace copper.
+    boxes:
+    -   - Block
+        - blue
+        - 5.32
+        - 6.53
+        - 0
+        - 8.98
+        - 10.56
+        - 8.5
+    -   - Lip
+        - blue
+        - 8.4
+        - 6.53
+        - 8.5
+        - 2.82
+        - 10.45
+        - 1.38
+    -   - Ridge
+        - blue
+        - 1.53
+        - 6.53
+        - 8.5
+        - 1.39
+        - 10.45
+        - 0.57
+    -   - Divider
+        - charcoal
+        - 4.58
+        - 6.53
+        - 8.5
+        - 4.38
+        - 0.63
+        - 0.1
+    -   - Strip
+        - charcoal
+        - 25.4
+        - 6.45
+        - 0
+        - 2.5
+        - 7.6
+        - 2.5
+    -   - Port0
+        - graphite
+        - 0.78
+        - 3.94
+        - 1.26
+        - 0.1
+        - 3.82
+        - 4.74
+    -   - Jaw0
+        - silver
+        - 0.67
+        - 3.94
+        - 4.53
+        - 0.12
+        - 3.39
+        - 1.24
+    -   - Slot0
+        - charcoal
+        - 4.58
+        - 3.94
+        - 8.93
+        - 2.31
+        - 0.32
+        - 0.07
+    -   - Port1
+        - graphite
+        - 0.78
+        - 9.11
+        - 1.26
+        - 0.1
+        - 3.82
+        - 4.74
+    -   - Jaw1
+        - silver
+        - 0.67
+        - 9.11
+        - 4.53
+        - 0.12
+        - 3.39
+        - 1.24
+    -   - Slot1
+        - charcoal
+        - 4.58
+        - 9.11
+        - 8.93
+        - 2.31
+        - 0.32
+        - 0.07
+    -   - Pin0
+        - silver
+        - 25.4
+        - 3.91
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel0
+        - silver
+        - 25.4
+        - 3.91
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin1
+        - silver
+        - 25.4
+        - 6.45
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel1
+        - silver
+        - 25.4
+        - 6.45
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Pin2
+        - silver
+        - 25.4
+        - 8.99
+        - 2.5
+        - 0.64
+        - 0.64
+        - 6
+    -   - Heel2
+        - silver
+        - 25.4
+        - 8.99
+        - -2.4
+        - 0.68
+        - 0.68
+        - 0.8
+    -   - Joint0
+        - silver
+        - 5.56
+        - 3.94
+        - -2.6
+        - 1
+        - 1
+        - 1
+    -   - Joint1
+        - silver
+        - 5.56
+        - 9.11
+        - -2.6
+        - 1
+        - 1
+        - 1
+    -   - R0
+        - charcoal
+        - 19.1
+        - 3.87
+        - 0
+        - 1.5
+        - 3.08
+        - 0.65
+    -   - End0_-1
+        - silver
+        - 19.1
+        - 2.59
+        - 0
+        - 1.54
+        - 0.59
+        - 0.68
+    -   - End0_1
+        - silver
+        - 19.1
+        - 5.15
+        - 0
+        - 1.54
+        - 0.59
+        - 0.68
+    -   - R1
+        - charcoal
+        - 19.1
+        - 9.3
+        - 0
+        - 1.5
+        - 3.08
+        - 0.65
+    -   - End1_-1
+        - silver
+        - 19.1
+        - 8.02
+        - 0
+        - 1.54
+        - 0.59
+        - 0.68
+    -   - End1_1
+        - silver
+        - 19.1
+        - 10.58
+        - 0
+        - 1.54
+        - 0.59
+        - 0.68
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Black0
+        - charcoal
+        - 4.58
+        - 3.94
+        - 8.5
+        - 1.96
+        - 0.15
+    -   - Screw0
+        - silver
+        - 4.58
+        - 3.94
+        - 8.65
+        - 1.32
+        - 0.28
+    -   - Black1
+        - charcoal
+        - 4.58
+        - 9.11
+        - 8.5
+        - 1.96
+        - 0.15
+    -   - Screw1
+        - silver
+        - 4.58
+        - 9.11
+        - 8.65
+        - 1.32
+        - 0.28
+study_review:
+    checked: '2026-12-29'
+    evidence: "STEM Hub Store 1005010450692318, 1PCS. G1 video sampled every two seconds,\
+        \ supplier montage. G2\u201310 verified. G7 zoom GND VCC opening to left after\
+        \ rotating to G5 orientation, three straight pins, only part of centre ring\
+        \ visible. G5 zoom and D3 show eight open smaller features, D6 six. G6 also\
+        \ D4 rear MH-Electron, code 10123W150075, horizontal two side features appear\
+        \ filled. G8\u201310 pack comparisons. D5 partially obscured centre, D1 multipack,\
+        \ D2 angled. Archive 20261229T160437916624Z plus direct 1600 square D3. Full\
+        \ description and universal manual checked."
+    option: 1PCS
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Check actual module code, measure pitches, H1 plating, annulus side
+        positions, board thickness and terminal body. Verify connections, plus pad
+        and resistor ratings with board unpowered before assessing allowable voltage.
+    option: 1PCS
+    primary: https://www.aliexpress.com/item/1005010450692318.html
+    question: Can dimensions and the disputed middle header function be independently
+        resolved?
+    sources:
+    -   finding: "28 \xD7 14 \xD7 13 mm, boundaries unspecified."
+        match: Similar passive 5 to 1 divider and resistor pair, no confirmed MH code.
+        status: candidate
+        url: https://sparklablb.com/product-dc-voltage-sensor-906
+        use: Order of magnitude check only, retain rear scale.
+    -   finding: "25 \xD7 13 \xD7 13 and one contact NC. Seller calls plus a supply."
+        match: Similar module, revision unconfirmed.
+        status: conflict
+        url: https://spark-e-shop.com/product/voltage-sensor-module-dc-0-25v-hd-version-2/
+        use: Do not infer NC, supply or safe rating. No transfer of dimensions.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: power_monitor
+taxonomy_4_capital: Power Monitor
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: po
+taxonomy_4_length_3: pow
+taxonomy_4_length_4: powe
+taxonomy_4_length_5: power
+taxonomy_4_upper: POWER_MONITOR
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PO
+taxonomy_4_upper_length_3: POW
+taxonomy_4_upper_length_4: POWE
+taxonomy_4_upper_length_5: POWER
+taxonomy_5: voltage_divider
+taxonomy_5_capital: Voltage Divider
+taxonomy_5_first_letter: v
+taxonomy_5_first_letter_upper: V
+taxonomy_5_length_1: v
+taxonomy_5_length_2: vo
+taxonomy_5_length_3: vol
+taxonomy_5_length_4: volt
+taxonomy_5_length_5: volta
+taxonomy_5_upper: VOLTAGE_DIVIDER
+taxonomy_5_upper_length_1: V
+taxonomy_5_upper_length_2: VO
+taxonomy_5_upper_length_3: VOL
+taxonomy_5_upper_length_4: VOLT
+taxonomy_5_upper_length_5: VOLTA
+taxonomy_6: 25_volt
+taxonomy_6_capital: 25 Volt
+taxonomy_6_first_letter: '2'
+taxonomy_6_first_letter_upper: '2'
+taxonomy_6_length_1: '2'
+taxonomy_6_length_2: '25'
+taxonomy_6_length_3: '25_'
+taxonomy_6_length_4: 25_v
+taxonomy_6_length_5: 25_vo
+taxonomy_6_upper: 25_VOLT
+taxonomy_6_upper_length_1: '2'
+taxonomy_6_upper_length_2: '25'
+taxonomy_6_upper_length_3: '25_'
+taxonomy_6_upper_length_4: 25_V
+taxonomy_6_upper_length_5: 25_VO
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Voltage Sensor 0-25 V divider
+url_chat: ''
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005010450692318.html

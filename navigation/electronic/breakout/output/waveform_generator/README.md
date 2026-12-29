@@ -10,5 +10,5 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-9833 AD9833 waveform generator](../../../../../config/part_details/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress/working.yaml)<br>18.2 × 13.2 mm · [Record](dds/ad9833/gy_9833/blue_pcb/aliexpress) | Listing only |
-|  | [XY-LPWM LCD pulse generator](../../../../../config/part_details/electronic_breakout_output_waveform_generator_pwm_xy_lpwm_blue_pcb_aliexpress/working.yaml)<br>52 × 32 mm · [Record](pwm/xy_lpwm/blue_pcb/aliexpress) | Listing only |
+|  | [GY-9833 AD9833 waveform generator](../../../../../config/part_details/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress/working.yaml)<br>18.2 × 13.2 mm · [Record](dds/ad9833/gy_9833/blue_pcb/aliexpress/) | Listing only |
+|  | [XY-LPWM LCD pulse generator](../../../../../config/part_details/electronic_breakout_output_waveform_generator_pwm_xy_lpwm_blue_pcb_aliexpress/working.yaml)<br>52 × 32 mm · [Record](pwm/xy_lpwm/blue_pcb/aliexpress/) | Listing only |

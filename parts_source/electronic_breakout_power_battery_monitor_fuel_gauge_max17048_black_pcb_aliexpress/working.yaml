@@ -1,7 +1,35 @@
 breakout_pcb_height: 20.2
 breakout_pcb_width: 25.3
+components:
+- item: Battery connectors
+  marking: Two-pin, battery/load; minus and plus shown
+  quantity: 2
+  status: unmatched
+- item: Side data connectors
+  marking: Four contacts each; mapping unverified
+  quantity: 2
+  status: unmatched
+- item: Control contacts
+  marking: VIN GND SCL SDA INT QStart
+  quantity: 6
+  status: unmatched
+- item: Fuel gauge IC
+  marking: '7048'
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Corner bores
+  quantity: 4
+  status: unmatched
 description: Single-cell charge monitor with I²C, paired battery connectors and a
   six-pad control interface.
+electronics:
+  function: Single-cell fuel gauge reporting battery state via I2C.
+  matching_notes: Front MAX17048 and 7048 marking, reverse 0x36 and either JST PH
+    for battery/load. Adafruit guide describes similar board but selected clone equivalence
+    is unverified.
+  unknowns: Each socket physical pin order and connector pitch, battery polarity,
+    solder-jumper defaults and exact board revision need confirmation.
 geometry_evidence: Gallery 6 and description 1 arrows at PCB edges with paired two-pin
   connectors up, nominal mm, tolerance unknown.
 identity_evidence: Single module. Gallery 6 front MAX17048 with IC marked 7048 and
@@ -35,6 +63,19 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S86ab9b979b3542a2b374586d2435e4c1g.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012636085678.html
+study_review:
+  checked: '2026-12-29'
+  evidence: JIE XIN single black MAX17048 listing shows paired two-pin battery connectors,
+    two four-pin side connectors, six-pin control row and four corner holes; 25.3
+    x 20.2 mm seller dimensions.
+  option: Single MAX17048 fuel gauge module
+supplementary_research:
+  checked: '2026-12-29'
+  result: Adafruit guide describes similar module with equivalent battery ports, STEMMA
+    QT data ports, VIN/GND/SCL/SDA/INT/QStart and warns battery polarity matters.
+    Selected seller board looks similar, but exact connector orientation and layout
+    equivalence not verified.
+  url: https://learn.adafruit.com/adafruit-max17048-lipoly-liion-fuel-gauge-and-battery-monitor/pinouts
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

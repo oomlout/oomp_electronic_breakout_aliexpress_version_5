@@ -1,14 +1,96 @@
 breakout_pcb_height: 15
 breakout_pcb_width: 13.5
+components:
+- item: Breakout contacts
+  marking: GND IO D+ D- VBUS
+  quantity: 5
+  status: unmatched
+- item: Micro-USB receptacle
+  marking: Unverified connector part
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, socket at top; X right and Y down.
+corner_radius_mm: 0
 description: Micro-USB socket on a green board with two large holes and five labelled
   breakout contacts.
+electronics:
+  function: Micro-USB socket to five individual through contacts.
+  matching_notes: USB-01 micro chosen; separate B33 dimensional drawing is not confirmed
+    for this carrier.
+  unknowns: IO label likely denotes ID but continuity to socket ID is unverified;
+    shield routing and ratings unknown.
 geometry_evidence: Selected gallery 7 component view with socket up. Nominal photo
   labels with no tolerance. Separate B33 drawing shows 3 mm bores 9 mm apart, 9.30
   mm to axis and 4.81 mm from axis to header. Treat these as unconfirmed for USB-01.
+  PCB thickness and square corners are illustrative. Header pitch is seller-stated
+  2.54 mm; estimated row centre and socket envelope need checking.
 identity_evidence: 1pcs USB-01 micro in gallery 7 matches gallery 5 and panels 17–18.
   Five positions, Micro socket and green PCB distinguish it from the registered USB-C
   breakout and nine-pin USB-30 cover.
 intake_queue_id: N065
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Breakout contacts
+    label_edge: bottom
+    location_basis: Seller states 2.54 mm pitch; row position estimated from selected
+      photograph.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.67
+    - 13.6
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    - IO
+    - DP
+    - DM
+    - VBUS
+  kind: mixed
+  mask: Green
+  model_note: Socket envelope, shield tabs, notch and through-hole geometry are not
+    yet modelled.
+  mounting_note: Two large through-holes visible; diameters and centres not verified
+    for USB-01 and omitted.
+  numbering: Breakout row left to right.
+  orientation: Socket above contact row.
+  pin_descriptions:
+    DM: USB differential data minus.
+    DP: USB differential data plus.
+    GND: USB ground return.
+    IO: Photographed IO marking; likely USB ID, continuity unverified.
+    VBUS: USB bus power; verify connection and voltage.
+  pin_names:
+    DM: D−
+    DP: D+
+    GND: GND
+    IO: IO
+    VBUS: VBUS
+  pinout_note: IO label resembles ID on a related drawing; verify continuity to socket
+    before assigning the USB ID role.
+  placement: Contact markers only.
+  row_order: Five-pin row.
+  survey:
+  - - Socket
+    - Micro-USB receptacle
+  - - Header
+    - 5 contacts, 2.54 mm pitch
+  - - Holes
+    - Two, unmeasured
+  - - IO
+    - ID continuity unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +105,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Great BOBOT Store
+mounting_holes: []
 observed_interface:
   left_to_right: GND IO D+ D- VBUS
   pitch_mm: 2.54
@@ -36,6 +119,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S3f7563e5dc0f4f429dad40d1d63b8259w.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012459018419.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Great BOBOT listing has 1pcs USB-01 micro selected. Selected image
+    shows green 13.5 × 15 mm board, two large holes and GND IO D+ D- VBUS contacts,
+    with Micro-USB socket.
+  option: 1pcs USB-01 micro
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -51,6 +140,7 @@ taxonomy_6: usb_01
 taxonomy_7: green_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: USB-01 Micro-USB socket breakout
 variant: 1pcs USB-01 micro
 webpage_aliexpress: https://www.aliexpress.com/item/1005012459018419.html

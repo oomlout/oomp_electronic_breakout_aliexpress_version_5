@@ -13,31 +13,29 @@ part_number_aliexpress: '1005009048098261'
 sources:
   listing: https://www.aliexpress.com/item/1005009048098261.html
 title: TEA5767 stereo FM receiver
-description: Blue FM tuner breakout with separate sockets for an antenna and audio,
-  a radio daughterboard and four host contacts.
+description: Blue FM tuner breakout with separate sockets for an antenna and audio, a radio daughterboard
+  and four host contacts.
 variant: Single TEA5767 receiver with antenna
-identity_evidence: "Single TEA5767 listing. Gallery 6 reverse is marked TEA5767 and\
-  \ 170209933 with antenna and speaker symbols. Two jacks and an I\xB2C header distinguish\
-  \ this from serial radio boards. Exclude the separate telescopic antenna."
+identity_evidence: Single TEA5767 listing. Gallery 6 reverse is marked TEA5767 and 170209933 with antenna
+  and speaker symbols. Two jacks and an I²C header distinguish this from serial radio boards. Exclude
+  the separate telescopic antenna.
 listing_review:
   checked: '2026-12-29'
   item: '1005009048098261'
   store: Module Maker Space Co., Ltd Store
   selected_variant: Single TEA5767 receiver with antenna
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Gallery 1 shows 220 10V can, green tuner, two black sockets and four pins. Three\
-    \ large holes visible on reverse. Seller claims 76\u2013108 MHz tuning, 5 V supply\
-    \ and 3.5 mm audio port."
+  - Gallery 1 shows 220 10V can, green tuner, two black sockets and four pins. Three large holes visible
+    on reverse. Seller claims 76–108 MHz tuning, 5 V supply and 3.5 mm audio port.
   conflicts:
-  - "Reverse spells the clock SLC. Treat as likely I\xB2C clock pending confirmation.\
-    \ Final character after Y4. is unclear."
+  - Reverse spells the clock SLC. Treat as likely I²C clock pending confirmation. Final character after
+    Y4. is unclear.
 breakout_pcb_width: 30
 breakout_pcb_height: 30
-geometry_evidence: "Expanded seller text explicitly lists PCB size 30 \xD7 30 mm.\
-  \ No tolerance stated."
+geometry_evidence: Expanded seller text explicitly lists PCB size 30 × 30 mm. No tolerance stated. Thickness
+  and square corners illustrative; header centre and pitch estimated. Three visible holes are not measured.
 observed_interface:
   reference: Gallery 6 reverse with pins right, antenna symbol upper left.
   top_down: +5V SDA SLC GND
@@ -45,5 +43,94 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd52e1e4e7c1c408eb1072bc739f2ecb1W.pdf
   status: Unverified listing link.
 open_questions:
-- "Check hole centres and diameters, antenna and audio contact order, clock routing,\
-  \ I\xB2C levels, oscillator and connector heights."
+- Check hole centres and diameters, antenna and audio contact order, clock routing, I²C levels, oscillator
+  and connector heights.
+study_review:
+  checked: '2026-12-29'
+  option: Single TEA5767 receiver with antenna
+  evidence: Live Module Maker Space single listing shows blue TEA5767 board with antenna and audio sockets,
+    four contacts and included telescopic antenna. Gallery reverse marks +5V SDA SLC GND.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component side, host contacts left and jacks right; X right and Y down.
+electronics:
+  function: I2C-controlled stereo FM tuner with separate antenna and audio sockets.
+  matching_notes: Seller identifies TEA5767, claims 76–108 MHz and 5 V supply. Reverse uses SLC.
+  unknowns: I2C logic levels, SLC continuity, jack contact assignments and ratings unverified.
+components:
+- item: Host contacts
+  quantity: 4
+  marking: +5V SDA SLC GND
+  status: unmatched
+- item: Antenna socket
+  quantity: 1
+  marking: Antenna symbol
+  status: unmatched
+- item: Audio socket
+  quantity: 1
+  marking: Speaker symbol
+  status: unmatched
+- item: Tuner daughterboard
+  quantity: 1
+  marking: TEA5767 per seller
+  status: unmatched
+- item: Electrolytic capacitor
+  quantity: 1
+  marking: 220 10V
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Component side, header left, audio and antenna sockets right.
+  numbering: Header top to bottom, inferred from mirrored reverse photo.
+  row_order: Host header.
+  placement: Approximate contact markers.
+  mounting_note: Three holes visible on reverse, positions and diameters unmeasured and omitted.
+  model_note: Jack contact and socket geometry not modelled. Header location and pitch estimated.
+  pinout_note: SLC is printed; likely clock SCL but trace and logic levels need verification.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Host contacts
+    location_only: true
+    location_basis: Assumed 2.54 mm pitch, position estimated from selected listing image.
+    face: front
+    pad1_mm:
+    - 2
+    - 11
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - V5
+    - SDA
+    - SLC
+    - GND
+    label_edge: left
+  pin_names:
+    V5: +5V
+    SDA: SDA
+    SLC: SLC
+    GND: GND
+  pin_descriptions:
+    V5: Supply marked +5V; verify range.
+    SDA: I2C data label; verify logic level.
+    SLC: Printed SLC, likely I2C clock; verify routing.
+    GND: Ground return.
+  survey:
+  - - Radio
+    - FM stereo receiver
+  - - Control
+    - SDA and SLC labels
+  - - Sockets
+    - Separate antenna and audio
+  - - Supply
+    - 5 V per seller

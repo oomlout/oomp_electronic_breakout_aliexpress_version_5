@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-9833 AD9833 waveform generator](../../../../../../../../../config/part_details/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress/working.yaml)<br>18.2 × 13.2 mm · [Record](aliexpress) | Listing only |
+|  | [GY-9833 AD9833 waveform generator](../../../../../../../../../config/part_details/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress/working.yaml)<br>18.2 × 13.2 mm · [Record](aliexpress/) | Listing only |

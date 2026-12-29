@@ -1,13 +1,100 @@
 breakout_pcb_height: 32
 breakout_pcb_width: 20
+components:
+- item: Host contacts
+  marking: AO DO GND VCC on reverse
+  quantity: 4
+  status: unmatched
+- item: Gas sensor
+  marking: MQ-135
+  quantity: 1
+  status: unmatched
+- item: Comparator
+  marking: LM393 per reverse
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Status LEDs
+  marking: Power and DO
+  quantity: 2
+  status: unmatched
+coordinate_system: Sensor component side, header bottom; X right and Y down.
+corner_radius_mm: 0
 description: Blue gas sensor carrier with an MQ-135 can, four contacts, adjustable
   threshold and LM393 comparator.
+electronics:
+  function: MQ-135 gas-sensitive element with analog output and adjustable comparator
+    threshold.
+  matching_notes: Seller selected MQ-135 and reverse shows LM393.
+  unknowns: Supply and heater limits, calibration, sensitivity and threshold unverified.
 geometry_evidence: Selected photo, gallery 4 and panel 1. Header on short bottom edge,
-  pins excluded. No tolerance.
+  pins excluded. No tolerance. Thickness, square corners, row position and 2.54 mm
+  pitch are provisional estimates. Four mounting holes visible but centres and bores
+  are unmeasured.
 identity_evidence: 1PCS. Gallery 4 zoom reads MQ-135 and Flying-Fish. Although similar
   to the MQ-2 carrier, the populated sensor is different. Gallery 3 reverse shows
   FC-22 SBX and LM393.
 intake_queue_id: N064
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Host contacts
+    label_edge: bottom
+    location_basis: Estimated from seller image, assumed 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 6.19
+    - 30
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - DO
+    - AO
+  kind: mixed
+  mask: Blue
+  model_note: Sensor can and holes not modelled. Header geometry estimated.
+  mounting_note: Four corner holes visible, diameters and centres unverified and omitted.
+  numbering: Header left to right as mirrored from reverse view; verify on physical
+    unit.
+  orientation: Sensor side up, header bottom.
+  pin_descriptions:
+    AO: Analog sensor output; range unverified.
+    DO: Comparator digital output; level and polarity unverified.
+    GND: Common ground.
+    VCC: Supply input; check rated voltage.
+  pin_names:
+    AO: AO
+    DO: DO
+    GND: GND
+    VCC: VCC
+  pinout_note: Order inferred by mirroring rear-view labels, confirm actual silk and
+    supply voltage before connection.
+  placement: Estimated location markers.
+  row_order: Four-pin header.
+  survey:
+  - - Sensor
+    - MQ-135
+  - - Comparator
+    - LM393
+  - - Output
+    - Analog and digital
+  - - Calibration
+    - Unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +109,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1105788090 Store
+mounting_holes: []
 observed_interface:
   left_to_right: AO DO GND VCC
   reference: Gallery 3 reverse facing viewer with pins pointing down. Check obscured
@@ -32,6 +120,11 @@ open_questions:
 part_number_aliexpress: '1005012968399645'
 sources:
   listing: https://www.aliexpress.com/item/1005012968399645.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Shop1105788090 1PCS listing shows blue Flying-Fish carrier with MQ-135
+    can, four corner holes and four header pins. Gallery 3 shows FC-22 SBX reverse.
+  option: 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -47,6 +140,7 @@ taxonomy_6: flying_fish
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: MQ-135 Flying-Fish sensor module
 variant: 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005012968399645.html

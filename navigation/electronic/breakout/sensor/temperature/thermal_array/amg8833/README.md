@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [AMG8833 8 × 8 infrared array](../../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml)<br>18 × 18 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [AMG8833 8 × 8 infrared array](../../../../../../../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml)<br>18 × 18 mm · [Record](blue_pcb/aliexpress/) | Listing only |

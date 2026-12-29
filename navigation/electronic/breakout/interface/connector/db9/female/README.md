@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Female DB9 screw-terminal breakout](../../../../../../../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml)<br>33.5 × 26 mm · [Record](screw_terminal/green_pcb/aliexpress) | Listing only |
+|  | [Female DB9 screw-terminal breakout](../../../../../../../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml)<br>33.5 × 26 mm · [Record](screw_terminal/green_pcb/aliexpress/) | Listing only |

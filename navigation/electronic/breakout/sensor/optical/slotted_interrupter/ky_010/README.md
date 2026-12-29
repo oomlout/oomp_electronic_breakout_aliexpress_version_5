@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-010 slotted optical interrupter](../../../../../../../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress) | Listing only |
+|  | [KY-010 slotted optical interrupter](../../../../../../../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress/) | Listing only |

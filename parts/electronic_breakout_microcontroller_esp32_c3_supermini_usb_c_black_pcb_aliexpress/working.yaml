@@ -1,0 +1,1787 @@
+bip_39_2_word_array:
+- deputy
+- foil
+bip_39_2_word_no_space: deputyfoil
+bip_39_2_word_space: deputy foil
+bip_39_2_word_underscore: deputy_foil
+bip_39_3_word_array:
+- deputy
+- foil
+- suit
+bip_39_3_word_no_space: deputyfoilsuit
+bip_39_3_word_space: deputy foil suit
+bip_39_3_word_underscore: deputy_foil_suit
+bip_39_4_word_array:
+- deputy
+- foil
+- suit
+- danger
+bip_39_4_word_no_space: deputyfoilsuitdanger
+bip_39_4_word_space: deputy foil suit danger
+bip_39_4_word_underscore: deputy_foil_suit_danger
+bip_39_full_array:
+- deputy
+- foil
+- suit
+- danger
+- celery
+- ordinary
+- moral
+- sunset
+- drive
+- frozen
+- plunge
+- kind
+bip_39_full_no_space: deputyfoilsuitdangerceleryordinarymoralsunsetdrivefrozenplungekind
+bip_39_full_space: deputy foil suit danger celery ordinary moral sunset drive frozen
+    plunge kind
+bip_39_full_underscore: deputy_foil_suit_danger_celery_ordinary_moral_sunset_drive_frozen_plunge_kind
+breakout_outline:
+    outer:
+    -   - 0
+        - 0
+    -   - 18
+        - 0
+    -   - 18
+        - 2.64
+    -   to:
+        - 18
+        - 3.54
+        via:
+        - 17.55
+        - 3.09
+    -   - 18
+        - 5.18
+    -   to:
+        - 18
+        - 6.08
+        via:
+        - 17.55
+        - 5.63
+    -   - 18
+        - 7.72
+    -   to:
+        - 18
+        - 8.62
+        via:
+        - 17.55
+        - 8.17
+    -   - 18
+        - 10.26
+    -   to:
+        - 18
+        - 11.16
+        via:
+        - 17.55
+        - 10.71
+    -   - 18
+        - 12.8
+    -   to:
+        - 18
+        - 13.7
+        via:
+        - 17.55
+        - 13.25
+    -   - 18
+        - 15.34
+    -   to:
+        - 18
+        - 16.24
+        via:
+        - 17.55
+        - 15.79
+    -   - 18
+        - 17.88
+    -   to:
+        - 18
+        - 18.78
+        via:
+        - 17.55
+        - 18.33
+    -   - 18
+        - 20.42
+    -   to:
+        - 18
+        - 21.32
+        via:
+        - 17.55
+        - 20.87
+    -   - 18
+        - 22.5
+    -   - 0
+        - 22.5
+    -   - 0
+        - 21.18
+    -   to:
+        - 0
+        - 20.28
+        via:
+        - 0.45
+        - 20.73
+    -   - 0
+        - 18.64
+    -   to:
+        - 0
+        - 17.74
+        via:
+        - 0.45
+        - 18.19
+    -   - 0
+        - 16.1
+    -   to:
+        - 0
+        - 15.2
+        via:
+        - 0.45
+        - 15.65
+    -   - 0
+        - 13.56
+    -   to:
+        - 0
+        - 12.66
+        via:
+        - 0.45
+        - 13.11
+    -   - 0
+        - 11.02
+    -   to:
+        - 0
+        - 10.12
+        via:
+        - 0.45
+        - 10.57
+    -   - 0
+        - 8.48
+    -   to:
+        - 0
+        - 7.58
+        via:
+        - 0.45
+        - 8.03
+    -   - 0
+        - 5.94
+    -   to:
+        - 0
+        - 5.04
+        via:
+        - 0.45
+        - 5.49
+    -   - 0
+        - 3.4
+    -   to:
+        - 0
+        - 2.5
+        via:
+        - 0.45
+        - 2.95
+breakout_pcb_height: 22.5
+breakout_pcb_width: 18
+components:
+-   item: Edge rows
+    marking: 8 castellations per side
+    quantity: 2
+    status: unmatched
+-   item: Loose strips
+    marking: 8-way, omitted
+    quantity: 2
+    status: unmatched
+-   item: Controller
+    marking: ESP32-C3, suffix unclear
+    quantity: 1
+    status: unmatched
+-   item: Antenna
+    marking: C3 ceramic candidate
+    quantity: 1
+    status: unmatched
+-   item: USB-C socket
+    marking: Shell tabs visible
+    quantity: 1
+    status: unmatched
+-   item: Switches
+    marking: RST and BOOT
+    quantity: 2
+    status: unmatched
+-   item: Metal can
+    marking: Crystal candidate
+    quantity: 1
+    status: unmatched
+-   item: Regulator candidate
+    marking: Five leads
+    quantity: 1
+    status: unmatched
+-   item: Indicator candidates
+    marking: Near buttons
+    quantity: 2
+    status: unmatched
+-   item: SMD passives
+    marking: Values unknown
+    status: unmatched
+coordinate_system: Front component side. C3 antenna up, USB down. X right and Y down
+    from upper left, mm. D1 rear has USB up. Flip top to bottom once to obtain front
+    in this orientation.
+corner_radius_mm: 0
+description: Compact black ESP32-C3 board with USB-C, two switches, two eight-contact
+    castellated edges and loose pin strips.
+directory: parts/electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+electronics:
+    function: Compact ESP32-C3 development carrier with 13 labelled GPIOs and 3 power
+        contacts.
+    matching_notes: Local electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+        symbol, machine footprint and model exist but loose strips are separate. Survey
+        the centres only. No C3 controller match in local OOMP search. No supported
+        USB-C part number. No hidden tail, routing or through drill model.
+    placement_assumption: G3 bare castellations. No strips fitted. USB-C opens down.
+        D1 aliases are configurable.
+    unknowns: USB pads, antenna clearance, controller suffix, flash, switch and LED
+        assignments, supply protection, tolerance and castellated land geometry.
+geometry_evidence:
+    candidate_review: "OOMP electronic_connector_header_2_54_mm_pitch_through_hole_8_pin\
+        \ loose 8-way strip pitch plausible. Normal 1.7 mm lands and 1 mm drill with\
+        \ first pad square cannot represent castellations. With x0.98 and 16.68, 0.13\
+        \ and 0.47 mm to straight edges, approximately \u22120.32 and 0.02 to scallops\
+        \ rather than 0.50 required. No attempt to manufacture the header pattern."
+    checks: "Hold out the left row length on each front, allowed discrepancy 0.65\
+        \ mm. Allow \xB13 px at the substrate surface. G1 left 18.22 and right 18.30\
+        \ are longer, within photo uncertainty. G3 selected takes priority. D1 diagram\
+        \ rear with USB up. 305 by 387 px substrate and seven intervals about 305\
+        \ px agree in proportion. The schematic rear drawing is not a physical photograph.\
+        \ Omit its unlabelled dots. Top legends, RST, BOOT, red C3 antenna, metal\
+        \ can and 5V orientation agree across views."
+    profile: G3 16 side recesses. At right near pin 21 the edge is interrupted about
+        13 px along an interval of 34 px in X. Use illustrative 0.45 mm radius semicircles
+        aligned to plated holes. Left side opening and marker have about 0.11 mm nominal
+        gap, below image uncertainty. Top and bottom residual panel nubs omitted.
+        Width, relief, substrate thickness 1 mm, contact holes, shell wings, tolerances
+        and material require physical verification.
+    registration: Gallery 3 component side with USB-C down, 18 mm across antenna end
+        and 22.5 mm along castellated sides. Gallery 4 agrees. Seller nominal only.
+        Verify if USB projection is included. Thickness and tolerance unknown.
+    scale: "G3 dimension endpoints at projecting tabs are ambiguous. For 18 \xD7 22.5\
+        \ mm including tabs, corners (562,344) (801,495) (479,708) (235,550) give\
+        \ 16.322 and 16.333 mm over seven intervals. Reject that fit against 17.78\
+        \ mm. Project using visible perforation lines, which recover 17.746 and 17.784.\
+        \ G1 lower left unwelded board shows the corresponding edge after separation.\
+        \ Confirm trimmed size and corner finish. G3 projects tab tips to Y24.46 and\
+        \ 24.50, about 2 mm extra on both sides of socket. Exclude those panel remnants\
+        \ from the finished board."
+id: electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+id_no_class: electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+id_no_size: electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+id_no_type: electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+identity_evidence: Gallery 3 matches ESP32-C3 Unwelded, 1pcs. Red C3 part opposite
+    the USB-C socket, diagonal exposed controller, BOOT text and corner legends 0
+    and 21.
+intake_queue_id: N006
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Edge rows
+        label_edge: left
+        location_basis: G3 and G1 solder hole centres. Adjacent open edges, no verified
+            copper or through drill.
+        location_only: true
+        marker_mm: 0.84
+        pad1_mm:
+        - 0.98
+        - 2.95
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - P0
+        - P1
+        - P2
+        - P3
+        - P4
+        - V33
+        - GND
+        - V5
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Edge rows
+        label_edge: right
+        location_basis: G3 and G1 solder hole centres. Adjacent open edges, no verified
+            copper or through drill.
+        location_only: true
+        marker_mm: 0.84
+        pad1_mm:
+        - 16.68
+        - 3.09
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - P21
+        - P20
+        - P10
+        - P9
+        - P8
+        - P7
+        - P6
+        - P5
+    kind: mixed
+    mask: Black
+    model_note: 16 positions only. No contact copper or drills. Finished edge after
+        separation.
+    mounting_note: No separate mounting bores. Check scallops, breakaway tabs and
+        USB overhang.
+    numbering: Left then right, top to bottom.
+    orientation: Antenna up, USB-C down. Component side.
+    pin_descriptions:
+        GND: Ground return
+        P0: GPIO0 / A0
+        P1: GPIO1 / A1
+        P10: GPIO10 digital I/O
+        P2: GPIO2 / A2, strap
+        P20: GPIO20 / UART RX
+        P21: GPIO21 / UART TX
+        P3: GPIO3 / A3
+        P4: GPIO4 / A4 / SCK
+        P5: GPIO5 / A5 / MISO
+        P6: GPIO6 / MOSI
+        P7: GPIO7 / SS
+        P8: GPIO8 / SDA, strap
+        P9: GPIO9 / SCL, strap
+        V33: 3.3 V rail label
+        V5: 5 V rail label
+    pin_names:
+        GND: GND
+        P0: '0'
+        P1: '1'
+        P10: '10'
+        P2: '2'
+        P20: '20'
+        P21: '21'
+        P3: '3'
+        P4: '4'
+        P5: '5'
+        P6: '6'
+        P7: '7'
+        P8: '8'
+        P9: '9'
+        V33: 3V3
+        V5: 5V
+    pinout_note: 16 markers, no copper or drills. Check D1 aliases, straps and supply
+        path before use.
+    placement: Unwelded. Loose headers omitted.
+    row_order: GPIO0 to 5V then GPIO21 to GPIO5.
+    survey:
+    -   - Top
+        - Red C3 antenna
+    -   - Bottom
+        - USB-C projects outward
+    -   - Headers
+        - Loose pair, not fitted
+    -   - Scope
+        - 16 markers, no copper
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005012631245655'
+    observations:
+    - Galleries 1 and 2 compare assembly states. Gallery 4 is the fitted-header version.
+        No independent mounting bores visible on the selected face.
+    - Description panel 1 gives the reverse pin diagram. IC package marks too faint
+        to confirm memory variant.
+    selected_variant: ESP32-C3 Unwelded, 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Suzpng Limited Store
+md5: 3b4b4f641bb25138a3eecc434bb69bbd
+md5_10: 3b4b4f641b
+md5_10_upper: 3B4B4F641B
+md5_5: 3b4b4
+md5_5_upper: 3B4B4
+md5_6: 3b4b4f
+md5_6_alpha: 2badrh
+md5_6_alpha_legacy: 2badr
+md5_6_alpha_upper: 2BADRH
+md5_6_upper: 3B4B4F
+mounting_holes: []
+name: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb C Black Pcb Aliexpress
+name_no_class: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb C Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb C Black Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb C Black Pcb
+    Aliexpress
+name_proper: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb C Black Pcb
+    Aliexpress
+name_space: electronic breakout microcontroller esp32 c3 supermini usb c black pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 C3 SUPERMINI USB C BLACK PCB
+    ALIEXPRESS
+observed_interface:
+    claims: A0 to A5 on GPIO0 to GPIO5. SCK 4, MISO 5, MOSI 6, SS 7, SDA 8, SCL 9,
+        RX 20, TX 21.
+    left: 5V G 3.3 4 3 2 1 0
+    reference: Seller panel 1 rear with USB up. Top to bottom. Reorient before use.
+    right: 5 6 7 8 9 10 20 21
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: deputy foil suit danger
+            bip_39_4_word_underscore: deputy_foil_suit_danger
+            breakout_outline:
+                outer:
+                -   - 0
+                    - 0
+                -   - 18
+                    - 0
+                -   - 18
+                    - 2.64
+                -   to:
+                    - 18
+                    - 3.54
+                    via:
+                    - 17.55
+                    - 3.09
+                -   - 18
+                    - 5.18
+                -   to:
+                    - 18
+                    - 6.08
+                    via:
+                    - 17.55
+                    - 5.63
+                -   - 18
+                    - 7.72
+                -   to:
+                    - 18
+                    - 8.62
+                    via:
+                    - 17.55
+                    - 8.17
+                -   - 18
+                    - 10.26
+                -   to:
+                    - 18
+                    - 11.16
+                    via:
+                    - 17.55
+                    - 10.71
+                -   - 18
+                    - 12.8
+                -   to:
+                    - 18
+                    - 13.7
+                    via:
+                    - 17.55
+                    - 13.25
+                -   - 18
+                    - 15.34
+                -   to:
+                    - 18
+                    - 16.24
+                    via:
+                    - 17.55
+                    - 15.79
+                -   - 18
+                    - 17.88
+                -   to:
+                    - 18
+                    - 18.78
+                    via:
+                    - 17.55
+                    - 18.33
+                -   - 18
+                    - 20.42
+                -   to:
+                    - 18
+                    - 21.32
+                    via:
+                    - 17.55
+                    - 20.87
+                -   - 18
+                    - 22.5
+                -   - 0
+                    - 22.5
+                -   - 0
+                    - 21.18
+                -   to:
+                    - 0
+                    - 20.28
+                    via:
+                    - 0.45
+                    - 20.73
+                -   - 0
+                    - 18.64
+                -   to:
+                    - 0
+                    - 17.74
+                    via:
+                    - 0.45
+                    - 18.19
+                -   - 0
+                    - 16.1
+                -   to:
+                    - 0
+                    - 15.2
+                    via:
+                    - 0.45
+                    - 15.65
+                -   - 0
+                    - 13.56
+                -   to:
+                    - 0
+                    - 12.66
+                    via:
+                    - 0.45
+                    - 13.11
+                -   - 0
+                    - 11.02
+                -   to:
+                    - 0
+                    - 10.12
+                    via:
+                    - 0.45
+                    - 10.57
+                -   - 0
+                    - 8.48
+                -   to:
+                    - 0
+                    - 7.58
+                    via:
+                    - 0.45
+                    - 8.03
+                -   - 0
+                    - 5.94
+                -   to:
+                    - 0
+                    - 5.04
+                    via:
+                    - 0.45
+                    - 5.49
+                -   - 0
+                    - 3.4
+                -   to:
+                    - 0
+                    - 2.5
+                    via:
+                    - 0.45
+                    - 2.95
+            breakout_pcb_height: 22.5
+            breakout_pcb_width: 18
+            components:
+            -   item: Edge rows
+                marking: 8 castellations per side
+                quantity: 2
+                status: unmatched
+            -   item: Loose strips
+                marking: 8-way, omitted
+                quantity: 2
+                status: unmatched
+            -   item: Controller
+                marking: ESP32-C3, suffix unclear
+                quantity: 1
+                status: unmatched
+            -   item: Antenna
+                marking: C3 ceramic candidate
+                quantity: 1
+                status: unmatched
+            -   item: USB-C socket
+                marking: Shell tabs visible
+                quantity: 1
+                status: unmatched
+            -   item: Switches
+                marking: RST and BOOT
+                quantity: 2
+                status: unmatched
+            -   item: Metal can
+                marking: Crystal candidate
+                quantity: 1
+                status: unmatched
+            -   item: Regulator candidate
+                marking: Five leads
+                quantity: 1
+                status: unmatched
+            -   item: Indicator candidates
+                marking: Near buttons
+                quantity: 2
+                status: unmatched
+            -   item: SMD passives
+                marking: Values unknown
+                status: unmatched
+            coordinate_system: Front component side. C3 antenna up, USB down. X right
+                and Y down from upper left, mm. D1 rear has USB up. Flip top to bottom
+                once to obtain front in this orientation.
+            corner_radius_mm: 0
+            description: Compact black ESP32-C3 board with USB-C, two switches, two
+                eight-contact castellated edges and loose pin strips.
+            directory: parts\electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+            electronics:
+                function: Compact ESP32-C3 development carrier with 13 labelled GPIOs
+                    and 3 power contacts.
+                matching_notes: Local electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+                    symbol, machine footprint and model exist but loose strips are
+                    separate. Survey the centres only. No C3 controller match in local
+                    OOMP search. No supported USB-C part number. No hidden tail, routing
+                    or through drill model.
+                placement_assumption: G3 bare castellations. No strips fitted. USB-C
+                    opens down. D1 aliases are configurable.
+                unknowns: USB pads, antenna clearance, controller suffix, flash, switch
+                    and LED assignments, supply protection, tolerance and castellated
+                    land geometry.
+            geometry_evidence:
+                candidate_review: "OOMP electronic_connector_header_2_54_mm_pitch_through_hole_8_pin\
+                    \ loose 8-way strip pitch plausible. Normal 1.7 mm lands and 1\
+                    \ mm drill with first pad square cannot represent castellations.\
+                    \ With x0.98 and 16.68, 0.13 and 0.47 mm to straight edges, approximately\
+                    \ \u22120.32 and 0.02 to scallops rather than 0.50 required. No\
+                    \ attempt to manufacture the header pattern."
+                checks: "Hold out the left row length on each front, allowed discrepancy\
+                    \ 0.65 mm. Allow \xB13 px at the substrate surface. G1 left 18.22\
+                    \ and right 18.30 are longer, within photo uncertainty. G3 selected\
+                    \ takes priority. D1 diagram rear with USB up. 305 by 387 px substrate\
+                    \ and seven intervals about 305 px agree in proportion. The schematic\
+                    \ rear drawing is not a physical photograph. Omit its unlabelled\
+                    \ dots. Top legends, RST, BOOT, red C3 antenna, metal can and\
+                    \ 5V orientation agree across views."
+                profile: G3 16 side recesses. At right near pin 21 the edge is interrupted
+                    about 13 px along an interval of 34 px in X. Use illustrative
+                    0.45 mm radius semicircles aligned to plated holes. Left side
+                    opening and marker have about 0.11 mm nominal gap, below image
+                    uncertainty. Top and bottom residual panel nubs omitted. Width,
+                    relief, substrate thickness 1 mm, contact holes, shell wings,
+                    tolerances and material require physical verification.
+                registration: Gallery 3 component side with USB-C down, 18 mm across
+                    antenna end and 22.5 mm along castellated sides. Gallery 4 agrees.
+                    Seller nominal only. Verify if USB projection is included. Thickness
+                    and tolerance unknown.
+                scale: "G3 dimension endpoints at projecting tabs are ambiguous. For\
+                    \ 18 \xD7 22.5 mm including tabs, corners (562,344) (801,495)\
+                    \ (479,708) (235,550) give 16.322 and 16.333 mm over seven intervals.\
+                    \ Reject that fit against 17.78 mm. Project using visible perforation\
+                    \ lines, which recover 17.746 and 17.784. G1 lower left unwelded\
+                    \ board shows the corresponding edge after separation. Confirm\
+                    \ trimmed size and corner finish. G3 projects tab tips to Y24.46\
+                    \ and 24.50, about 2 mm extra on both sides of socket. Exclude\
+                    \ those panel remnants from the finished board."
+            identity_evidence: Gallery 3 matches ESP32-C3 Unwelded, 1pcs. Red C3 part
+                opposite the USB-C socket, diagonal exposed controller, BOOT text
+                and corner legends 0 and 21.
+            intake_queue_id: N006
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Edge rows
+                    label_edge: left
+                    location_basis: G3 and G1 solder hole centres. Adjacent open edges,
+                        no verified copper or through drill.
+                    location_only: true
+                    marker_mm: 0.84
+                    pad1_mm:
+                    - 0.98
+                    - 2.95
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - P0
+                    - P1
+                    - P2
+                    - P3
+                    - P4
+                    - V33
+                    - GND
+                    - V5
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Edge rows
+                    label_edge: right
+                    location_basis: G3 and G1 solder hole centres. Adjacent open edges,
+                        no verified copper or through drill.
+                    location_only: true
+                    marker_mm: 0.84
+                    pad1_mm:
+                    - 16.68
+                    - 3.09
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - P21
+                    - P20
+                    - P10
+                    - P9
+                    - P8
+                    - P7
+                    - P6
+                    - P5
+                kind: mixed
+                mask: Black
+                model_note: 16 positions only. No contact copper or drills. Finished
+                    edge after separation.
+                mounting_note: No separate mounting bores. Check scallops, breakaway
+                    tabs and USB overhang.
+                numbering: Left then right, top to bottom.
+                orientation: Antenna up, USB-C down. Component side.
+                pin_descriptions:
+                    GND: Ground return
+                    P0: GPIO0 / A0
+                    P1: GPIO1 / A1
+                    P10: GPIO10 digital I/O
+                    P2: GPIO2 / A2, strap
+                    P20: GPIO20 / UART RX
+                    P21: GPIO21 / UART TX
+                    P3: GPIO3 / A3
+                    P4: GPIO4 / A4 / SCK
+                    P5: GPIO5 / A5 / MISO
+                    P6: GPIO6 / MOSI
+                    P7: GPIO7 / SS
+                    P8: GPIO8 / SDA, strap
+                    P9: GPIO9 / SCL, strap
+                    V33: 3.3 V rail label
+                    V5: 5 V rail label
+                pin_names:
+                    GND: GND
+                    P0: '0'
+                    P1: '1'
+                    P10: '10'
+                    P2: '2'
+                    P20: '20'
+                    P21: '21'
+                    P3: '3'
+                    P4: '4'
+                    P5: '5'
+                    P6: '6'
+                    P7: '7'
+                    P8: '8'
+                    P9: '9'
+                    V33: 3V3
+                    V5: 5V
+                pinout_note: 16 markers, no copper or drills. Check D1 aliases, straps
+                    and supply path before use.
+                placement: Unwelded. Loose headers omitted.
+                row_order: GPIO0 to 5V then GPIO21 to GPIO5.
+                survey:
+                -   - Top
+                    - Red C3 antenna
+                -   - Bottom
+                    - USB-C projects outward
+                -   - Headers
+                    - Loose pair, not fitted
+                -   - Scope
+                    - 16 markers, no copper
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005012631245655'
+                observations:
+                - Galleries 1 and 2 compare assembly states. Gallery 4 is the fitted-header
+                    version. No independent mounting bores visible on the selected
+                    face.
+                - Description panel 1 gives the reverse pin diagram. IC package marks
+                    too faint to confirm memory variant.
+                selected_variant: ESP32-C3 Unwelded, 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Suzpng Limited Store
+            md5: 3b4b4f641bb25138a3eecc434bb69bbd
+            md5_6_alpha: 2badrh
+            md5_6_alpha_legacy: 2badr
+            md5_6_alpha_upper: 2BADRH
+            mounting_holes: []
+            name: electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+            name_proper: Electronic Breakout Microcontroller Esp32 C3 Supermini Usb
+                C Black Pcb Aliexpress
+            name_space: electronic breakout microcontroller esp32 c3 supermini usb
+                c black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP32 C3 SUPERMINI USB
+                C BLACK PCB ALIEXPRESS
+            observed_interface:
+                claims: A0 to A5 on GPIO0 to GPIO5. SCK 4, MISO 5, MOSI 6, SS 7, SDA
+                    8, SCL 9, RX 20, TX 21.
+                left: 5V G 3.3 4 3 2 1 0
+                reference: Seller panel 1 rear with USB up. Top to bottom. Reorient
+                    before use.
+                right: 5 6 7 8 9 10 20 21
+            open_questions:
+            - Confirm board edges, socket projection, pitch, underside and exact controller.
+                Check pin numbers and peripheral roles against the matching revision.
+            part_number_aliexpress: '1005012631245655'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 562
+                        - 344
+                    -   - 801
+                        - 495
+                    -   - 506
+                        - 690
+                    -   - 262
+                        - 533
+                    error_px: 3
+                    face: front
+                    image: G3 selected, across tab perforation line, 960 square
+                    option: ESP32-C3 Unwelded, 1pcs
+                    plane:
+                        check_span_mm: 17.78
+                        check_span_px:
+                        - &id002
+                            - 536
+                            - 376
+                        - &id003
+                            - 300
+                            - 526
+                        max_error_mm: 0.65
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 18
+                            - 0
+                        -   - 18
+                            - 22.5
+                        -   - 0
+                            - 22.5
+                        px: *id001
+                    points_px:
+                        J1.1: *id002
+                        J1.2:
+                        - 503
+                        - 398
+                        J1.3:
+                        - 470
+                        - 419
+                        J1.4:
+                        - 436
+                        - 439
+                        J1.5:
+                        - 403
+                        - 460
+                        J1.6:
+                        - 368
+                        - 483
+                        J1.7:
+                        - 335
+                        - 504
+                        J1.8: *id003
+                        J2.1:
+                        - 744
+                        - 510
+                        J2.2:
+                        - 710
+                        - 532
+                        J2.3:
+                        - 677
+                        - 553
+                        J2.4:
+                        - 644
+                        - 575
+                        J2.5:
+                        - 611
+                        - 597
+                        J2.6:
+                        - 578
+                        - 620
+                        J2.7:
+                        - 544
+                        - 642
+                        J2.8:
+                        - 510
+                        - 664
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                    source: G3 bare board arrows. Sigmdel standard board 0.1 inch
+                        header as comparison for seven intervals.
+                -   bounds_px: &id004
+                    -   - 57
+                        - 472
+                    -   - 351
+                        - 401
+                    -   - 500
+                        - 617
+                    -   - 193
+                        - 693
+                    error_px: 3
+                    face: front
+                    image: G1 lower left, unwelded, 960 square
+                    option: ESP32-C3 Unwelded, 1pcs
+                    plane:
+                        check_span_mm: 17.78
+                        check_span_px:
+                        - &id005
+                            - 94
+                            - 494
+                        - &id006
+                            - 206
+                            - 673
+                        max_error_mm: 0.65
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 18
+                            - 0
+                        -   - 18
+                            - 22.5
+                        -   - 0
+                            - 22.5
+                        px: *id004
+                    points_px:
+                        J1.1: *id005
+                        J1.2:
+                        - 109
+                        - 519
+                        J1.3:
+                        - 125
+                        - 544
+                        J1.4:
+                        - 140
+                        - 569
+                        J1.5:
+                        - 157
+                        - 594
+                        J1.6:
+                        - 173
+                        - 621
+                        J1.7:
+                        - 190
+                        - 647
+                        J1.8: *id006
+                        J2.1:
+                        - 352
+                        - 432
+                        J2.2:
+                        - 369
+                        - 457
+                        J2.3:
+                        - 385
+                        - 482
+                        J2.4:
+                        - 402
+                        - 508
+                        J2.5:
+                        - 419
+                        - 533
+                        J2.6:
+                        - 435
+                        - 558
+                        J2.7:
+                        - 453
+                        - 583
+                        J2.8:
+                        - 471
+                        - 609
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                    source: G3 bare board arrows. Sigmdel standard board 0.1 inch
+                        header as comparison for seven intervals.
+            seller_manual:
+                status: Checked all three pages. Generic electronic component instructions,
+                    no selected board data.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S65805a1965dd41c797e79340b688f5f6L.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012631245655.html
+            study_geometry:
+                basis: G3 and G1 component clearances estimated, perspective displaced
+                    by height. Assume 2 mm shell projection from finished edge. QFN
+                    envelope at 45 degrees. Marker discs 0.84 mm with 0.04 mm relief
+                    illustrative. Heights and USB slot illustrative. No antenna keepout
+                    claim.
+                boxes:
+                -   - Antenna
+                    - red
+                    - 8.9
+                    - 1.15
+                    - 0
+                    - 5.2
+                    - 2
+                    - 1.3
+                -   - Crystal
+                    - silver
+                    - 13.25
+                    - 3.9
+                    - 0
+                    - 3
+                    - 2.3
+                    - 0.75
+                -   - Regulator
+                    - charcoal
+                    - 13.3
+                    - 8.4
+                    - 0
+                    - 3
+                    - 1.55
+                    - 1.1
+                -   - Reset
+                    - silver
+                    - 4.93
+                    - 12.6
+                    - 0
+                    - 3.7
+                    - 2.8
+                    - 1.1
+                -   - Boot
+                    - silver
+                    - 10.8
+                    - 12.6
+                    - 0
+                    - 3.7
+                    - 2.8
+                    - 1.1
+                -   - USB
+                    - silver
+                    - 9
+                    - 19.75
+                    - 0
+                    - 8.9
+                    - 9.5
+                    - 3.15
+                -   - Mouth
+                    - charcoal
+                    - 9
+                    - 24.52
+                    - 1.575
+                    - 7.85
+                    - 0.04
+                    - 2.2
+                -   - Tongue
+                    - graphite
+                    - 9
+                    - 24.55
+                    - 1.575
+                    - 6.4
+                    - 0.025
+                    - 0.64
+                -   - LED1
+                    - ivory
+                    - 14.5
+                    - 16.9
+                    - 0
+                    - 1
+                    - 1.55
+                    - 0.7
+                -   - LED2
+                    - ivory
+                    - 3.5
+                    - 15.25
+                    - 0
+                    - 1
+                    - 1.55
+                    - 0.7
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - ResetCap
+                    - graphite
+                    - 4.93
+                    - 12.6
+                    - 1.1
+                    - 0.95
+                    - 0.65
+                -   - BootCap
+                    - graphite
+                    - 10.8
+                    - 12.6
+                    - 1.1
+                    - 0.95
+                    - 0.65
+                rotated_boxes:
+                -   - C3
+                    - charcoal
+                    - 7.65
+                    - 7.15
+                    - 0
+                    - 5
+                    - 5
+                    - 0.9
+                    - 45
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Suzpng Limited Store 1005012631245655. Both ESP32-C3 Unwelded\
+                    \ and 1pcs active. Rechecked repeated cover G1\u20132, G3 enlarged\
+                    \ and G4, expanded listing details and D1. Capture 20261229T135433428682Z.\
+                    \ G1 loose example shows 0 and 21 at the red chip antenna end,\
+                    \ RST on left, BOOT on right and 5V near USB. G3 shows two loose\
+                    \ 8-way strips, diagonal QFN, C3 ceramic package, metal can, five-lead\
+                    \ device, two switch bodies and USB-C with retention legs. G4\
+                    \ fitted version excluded. No exposed, countable USB solder row\
+                    \ behind the shell. D1 shows four shield anchors and two small\
+                    \ unlabelled dots, no confirmed additional terminals. Video samples\
+                    \ throughout 15 s show warehouse only. Three-page linked manual\
+                    \ has no board name, diagrams or GPIO identifiers. No ratings\
+                    \ transferred."
+                option: ESP32-C3 Unwelded, 1pcs
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Measure tab-free carrier, slots, side scallops and shell.
+                    Verify C3 suffix, flash, USB, power path, LED, BOOT and reset
+                    on actual hardware.
+                option: ESP32-C3 Unwelded, 1pcs
+                primary: https://www.aliexpress.com/item/1005012631245655.html
+                question: Which body dimension covers the finished substrate and which
+                    edge labels and aliases are supported?
+                sources:
+                -   finding: "Approximately 22.5 \xD7 18 mm substrate, roughly 2 mm\
+                        \ USB projection and 0.1 inch headers. Overall 24 mm given\
+                        \ as approximate."
+                    match: Standard 16-position C3 Super Mini, two eight-way strips,
+                        USB opposite C3 antenna. Reject the 0.42 inch OLED version.
+                        Multiple revisions documented.
+                    status: candidate
+                    url: https://michel.sigmdel.ca/ha/esp8266/super_mini_esp32c3_en.html
+                    use: Compare seven header intervals and distinguish projection
+                        from carrier. Not evidence of panel tabs or exact socket.
+                -   finding: "22 \xD7 18 bare and 24 \xD7 18 including connector,\
+                        \ 13 I/O plus three power pins."
+                    match: Same author and standard layout. Not an independent observation.
+                    status: candidate
+                    url: https://github.com/sigmdel/supermini_esp32c3_sketches
+                    use: Preserve 0.5 mm discrepancy. Keep seller dimensions for finished
+                        outline.
+                -   finding: TX21 RX20 SDA8 SCL9 SS7 SCK4 align with D1.
+                    match: Generic ESP32-C3 software variant, signal aliases only.
+                    status: matched
+                    url: https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/esp32c3/pins_arduino.h
+                    use: Software examples, not fixed wiring.
+                -   finding: GPIO2/8/9 straps. Default USB uses 18/19.
+                    match: C3 family GPIO restrictions only.
+                    status: matched
+                    url: https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/api-reference/peripherals/gpio.html
+                    use: Flag boot roles. No socket pin assignment.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: microcontroller
+            taxonomy_4: esp32
+            taxonomy_5: c3
+            taxonomy_6: supermini
+            taxonomy_7: usb_c
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.0
+            title: ESP32-C3 SuperMini with loose headers
+            url_chat: ''
+            variant: ESP32-C3 Unwelded, 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012631245655.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress
+open_questions:
+- Confirm board edges, socket projection, pitch, underside and exact controller. Check
+    pin numbers and peripheral roles against the matching revision.
+part_number_aliexpress: '1005012631245655'
+photo_metrology:
+    views:
+    -   bounds_px: &id007
+        -   - 562
+            - 344
+        -   - 801
+            - 495
+        -   - 506
+            - 690
+        -   - 262
+            - 533
+        error_px: 3
+        face: front
+        image: G3 selected, across tab perforation line, 960 square
+        option: ESP32-C3 Unwelded, 1pcs
+        plane:
+            check_span_mm: 17.78
+            check_span_px:
+            - &id008
+                - 536
+                - 376
+            - &id009
+                - 300
+                - 526
+            max_error_mm: 0.65
+            mm:
+            -   - 0
+                - 0
+            -   - 18
+                - 0
+            -   - 18
+                - 22.5
+            -   - 0
+                - 22.5
+            px: *id007
+        points_px:
+            J1.1: *id008
+            J1.2:
+            - 503
+            - 398
+            J1.3:
+            - 470
+            - 419
+            J1.4:
+            - 436
+            - 439
+            J1.5:
+            - 403
+            - 460
+            J1.6:
+            - 368
+            - 483
+            J1.7:
+            - 335
+            - 504
+            J1.8: *id009
+            J2.1:
+            - 744
+            - 510
+            J2.2:
+            - 710
+            - 532
+            J2.3:
+            - 677
+            - 553
+            J2.4:
+            - 644
+            - 575
+            J2.5:
+            - 611
+            - 597
+            J2.6:
+            - 578
+            - 620
+            J2.7:
+            - 544
+            - 642
+            J2.8:
+            - 510
+            - 664
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+        source: G3 bare board arrows. Sigmdel standard board 0.1 inch header as comparison
+            for seven intervals.
+    -   bounds_px: &id010
+        -   - 57
+            - 472
+        -   - 351
+            - 401
+        -   - 500
+            - 617
+        -   - 193
+            - 693
+        error_px: 3
+        face: front
+        image: G1 lower left, unwelded, 960 square
+        option: ESP32-C3 Unwelded, 1pcs
+        plane:
+            check_span_mm: 17.78
+            check_span_px:
+            - &id011
+                - 94
+                - 494
+            - &id012
+                - 206
+                - 673
+            max_error_mm: 0.65
+            mm:
+            -   - 0
+                - 0
+            -   - 18
+                - 0
+            -   - 18
+                - 22.5
+            -   - 0
+                - 22.5
+            px: *id010
+        points_px:
+            J1.1: *id011
+            J1.2:
+            - 109
+            - 519
+            J1.3:
+            - 125
+            - 544
+            J1.4:
+            - 140
+            - 569
+            J1.5:
+            - 157
+            - 594
+            J1.6:
+            - 173
+            - 621
+            J1.7:
+            - 190
+            - 647
+            J1.8: *id012
+            J2.1:
+            - 352
+            - 432
+            J2.2:
+            - 369
+            - 457
+            J2.3:
+            - 385
+            - 482
+            J2.4:
+            - 402
+            - 508
+            J2.5:
+            - 419
+            - 533
+            J2.6:
+            - 435
+            - 558
+            J2.7:
+            - 453
+            - 583
+            J2.8:
+            - 471
+            - 609
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+        source: G3 bare board arrows. Sigmdel standard board 0.1 inch header as comparison
+            for seven intervals.
+seller_manual:
+    status: Checked all three pages. Generic electronic component instructions, no
+        selected board data.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S65805a1965dd41c797e79340b688f5f6L.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012631245655.html
+study_geometry:
+    basis: G3 and G1 component clearances estimated, perspective displaced by height.
+        Assume 2 mm shell projection from finished edge. QFN envelope at 45 degrees.
+        Marker discs 0.84 mm with 0.04 mm relief illustrative. Heights and USB slot
+        illustrative. No antenna keepout claim.
+    boxes:
+    -   - Antenna
+        - red
+        - 8.9
+        - 1.15
+        - 0
+        - 5.2
+        - 2
+        - 1.3
+    -   - Crystal
+        - silver
+        - 13.25
+        - 3.9
+        - 0
+        - 3
+        - 2.3
+        - 0.75
+    -   - Regulator
+        - charcoal
+        - 13.3
+        - 8.4
+        - 0
+        - 3
+        - 1.55
+        - 1.1
+    -   - Reset
+        - silver
+        - 4.93
+        - 12.6
+        - 0
+        - 3.7
+        - 2.8
+        - 1.1
+    -   - Boot
+        - silver
+        - 10.8
+        - 12.6
+        - 0
+        - 3.7
+        - 2.8
+        - 1.1
+    -   - USB
+        - silver
+        - 9
+        - 19.75
+        - 0
+        - 8.9
+        - 9.5
+        - 3.15
+    -   - Mouth
+        - charcoal
+        - 9
+        - 24.52
+        - 1.575
+        - 7.85
+        - 0.04
+        - 2.2
+    -   - Tongue
+        - graphite
+        - 9
+        - 24.55
+        - 1.575
+        - 6.4
+        - 0.025
+        - 0.64
+    -   - LED1
+        - ivory
+        - 14.5
+        - 16.9
+        - 0
+        - 1
+        - 1.55
+        - 0.7
+    -   - LED2
+        - ivory
+        - 3.5
+        - 15.25
+        - 0
+        - 1
+        - 1.55
+        - 0.7
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - ResetCap
+        - graphite
+        - 4.93
+        - 12.6
+        - 1.1
+        - 0.95
+        - 0.65
+    -   - BootCap
+        - graphite
+        - 10.8
+        - 12.6
+        - 1.1
+        - 0.95
+        - 0.65
+    rotated_boxes:
+    -   - C3
+        - charcoal
+        - 7.65
+        - 7.15
+        - 0
+        - 5
+        - 5
+        - 0.9
+        - 45
+study_review:
+    checked: '2026-12-29'
+    evidence: "Suzpng Limited Store 1005012631245655. Both ESP32-C3 Unwelded and 1pcs\
+        \ active. Rechecked repeated cover G1\u20132, G3 enlarged and G4, expanded\
+        \ listing details and D1. Capture 20261229T135433428682Z. G1 loose example\
+        \ shows 0 and 21 at the red chip antenna end, RST on left, BOOT on right and\
+        \ 5V near USB. G3 shows two loose 8-way strips, diagonal QFN, C3 ceramic package,\
+        \ metal can, five-lead device, two switch bodies and USB-C with retention\
+        \ legs. G4 fitted version excluded. No exposed, countable USB solder row behind\
+        \ the shell. D1 shows four shield anchors and two small unlabelled dots, no\
+        \ confirmed additional terminals. Video samples throughout 15 s show warehouse\
+        \ only. Three-page linked manual has no board name, diagrams or GPIO identifiers.\
+        \ No ratings transferred."
+    option: ESP32-C3 Unwelded, 1pcs
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Measure tab-free carrier, slots, side scallops and shell. Verify C3
+        suffix, flash, USB, power path, LED, BOOT and reset on actual hardware.
+    option: ESP32-C3 Unwelded, 1pcs
+    primary: https://www.aliexpress.com/item/1005012631245655.html
+    question: Which body dimension covers the finished substrate and which edge labels
+        and aliases are supported?
+    sources:
+    -   finding: "Approximately 22.5 \xD7 18 mm substrate, roughly 2 mm USB projection\
+            \ and 0.1 inch headers. Overall 24 mm given as approximate."
+        match: Standard 16-position C3 Super Mini, two eight-way strips, USB opposite
+            C3 antenna. Reject the 0.42 inch OLED version. Multiple revisions documented.
+        status: candidate
+        url: https://michel.sigmdel.ca/ha/esp8266/super_mini_esp32c3_en.html
+        use: Compare seven header intervals and distinguish projection from carrier.
+            Not evidence of panel tabs or exact socket.
+    -   finding: "22 \xD7 18 bare and 24 \xD7 18 including connector, 13 I/O plus\
+            \ three power pins."
+        match: Same author and standard layout. Not an independent observation.
+        status: candidate
+        url: https://github.com/sigmdel/supermini_esp32c3_sketches
+        use: Preserve 0.5 mm discrepancy. Keep seller dimensions for finished outline.
+    -   finding: TX21 RX20 SDA8 SCL9 SS7 SCK4 align with D1.
+        match: Generic ESP32-C3 software variant, signal aliases only.
+        status: matched
+        url: https://raw.githubusercontent.com/espressif/arduino-esp32/master/variants/esp32c3/pins_arduino.h
+        use: Software examples, not fixed wiring.
+    -   finding: GPIO2/8/9 straps. Default USB uses 18/19.
+        match: C3 family GPIO restrictions only.
+        status: matched
+        url: https://docs.espressif.com/projects/esp-idf/en/stable/esp32c3/api-reference/peripherals/gpio.html
+        use: Flag boot roles. No socket pin assignment.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: esp32
+taxonomy_4_capital: Esp32
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: es
+taxonomy_4_length_3: esp
+taxonomy_4_length_4: esp3
+taxonomy_4_length_5: esp32
+taxonomy_4_upper: ESP32
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ES
+taxonomy_4_upper_length_3: ESP
+taxonomy_4_upper_length_4: ESP3
+taxonomy_4_upper_length_5: ESP32
+taxonomy_5: c3
+taxonomy_5_capital: C3
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: c3
+taxonomy_5_length_3: c3
+taxonomy_5_length_4: c3
+taxonomy_5_length_5: c3
+taxonomy_5_upper: C3
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: C3
+taxonomy_5_upper_length_3: C3
+taxonomy_5_upper_length_4: C3
+taxonomy_5_upper_length_5: C3
+taxonomy_6: supermini
+taxonomy_6_capital: Supermini
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: su
+taxonomy_6_length_3: sup
+taxonomy_6_length_4: supe
+taxonomy_6_length_5: super
+taxonomy_6_upper: SUPERMINI
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SU
+taxonomy_6_upper_length_3: SUP
+taxonomy_6_upper_length_4: SUPE
+taxonomy_6_upper_length_5: SUPER
+taxonomy_7: usb_c
+taxonomy_7_capital: Usb C
+taxonomy_7_first_letter: u
+taxonomy_7_first_letter_upper: U
+taxonomy_7_length_1: u
+taxonomy_7_length_2: us
+taxonomy_7_length_3: usb
+taxonomy_7_length_4: usb_
+taxonomy_7_length_5: usb_c
+taxonomy_7_upper: USB_C
+taxonomy_7_upper_length_1: U
+taxonomy_7_upper_length_2: US
+taxonomy_7_upper_length_3: USB
+taxonomy_7_upper_length_4: USB_
+taxonomy_7_upper_length_5: USB_C
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.0
+title: ESP32-C3 SuperMini with loose headers
+url_chat: ''
+variant: ESP32-C3 Unwelded, 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005012631245655.html

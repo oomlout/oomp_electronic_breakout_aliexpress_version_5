@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TDS Board V1.0 analogue interface](../../../../../../../../../config/part_details/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress/working.yaml)<br>42 × 31.2 mm · [Record](aliexpress) | Listing only |
+|  | [TDS Board V1.0 analogue interface](../../../../../../../../../config/part_details/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress/working.yaml)<br>42 × 31.2 mm · [Record](aliexpress/) | Listing only |

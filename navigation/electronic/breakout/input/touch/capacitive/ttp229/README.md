@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TTP229 sixteen-key capacitive touch panel](../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/working.yaml)<br>49.3 × 64.5 mm · [Record](16_key/blue_pcb/aliexpress) | Listing only |
+|  | [TTP229 sixteen-key capacitive touch panel](../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/working.yaml)<br>49.3 × 64.5 mm · [Record](16_key/blue_pcb/aliexpress/) | Listing only |

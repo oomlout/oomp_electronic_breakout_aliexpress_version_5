@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HW-773 USB-C PD source V0.0.0](../../../../../../../config/part_details/electronic_breakout_power_usb_c_pd_source_hw_773_black_pcb_aliexpress/working.yaml)<br>32.2 × 20.2 mm · [Record](aliexpress) | Listing only |
+|  | [HW-773 USB-C PD source V0.0.0](../../../../../../../config/part_details/electronic_breakout_power_usb_c_pd_source_hw_773_black_pcb_aliexpress/working.yaml)<br>32.2 × 20.2 mm · [Record](aliexpress/) | Listing only |

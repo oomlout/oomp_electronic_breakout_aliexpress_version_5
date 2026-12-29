@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TMC5160-BOB V1.2 stepper controller](../../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](white_pcb/aliexpress) | Listing only |
+|  | [TMC5160-BOB V1.2 stepper controller](../../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](white_pcb/aliexpress/) | Listing only |

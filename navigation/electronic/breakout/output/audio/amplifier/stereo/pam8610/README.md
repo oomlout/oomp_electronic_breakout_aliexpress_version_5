@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [PAM8610 stereo amplifier with volume control](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_stereo_pam8610_volume_control_black_pcb_aliexpress/working.yaml)<br>44.15 × 48 mm · [Record](volume_control/black_pcb/aliexpress) | Listing only |
+|  | [PAM8610 stereo amplifier with volume control](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_stereo_pam8610_volume_control_black_pcb_aliexpress/working.yaml)<br>44.15 × 48 mm · [Record](volume_control/black_pcb/aliexpress/) | Listing only |

@@ -86,6 +86,7 @@ def run(*args):
             times[stage] += elapsed
     if result.returncode:
         raise RuntimeError((result.stdout + result.stderr).decode(errors="replace")[-1700:])
+    return result
 
 
 def export_svg(svg, out, width=1520):
@@ -118,13 +119,30 @@ def render(pcb, output, width, height, side, rotation, args):
     from PIL import Image
     zoom = (0.52 if output.stem == "pcb_isometric" else 0.32) if "--quality" in args else 0.87
     print("Rendering", output.name, flush=True)
-    for _ in range(5):
-        run(CLI,"pcb","render","--width",width,"--height",height,"--side",side,"--rotate",rotation,
-            *args,"--zoom",str(round(zoom, 3)),"-o",output,pcb)
-        with Image.open(output) as image:
+    retried = False
+    for crop in range(5):
+        while True:
+            # Never let a previous clipped render satisfy a later attempt.
+            candidate = output.with_name(f"{output.stem}-{crop}-{int(retried)}.png")
+            if candidate.exists():
+                raise FileExistsError(candidate)
+            result = run(CLI,"pcb","render","--width",width,"--height",height,"--side",side,"--rotate",rotation,
+                         *args,"--zoom",str(round(zoom, 3)),"-o",candidate,pcb)
+            if candidate.is_file() and candidate.stat().st_size:
+                break
+            message = (result.stdout + result.stderr).decode(errors="replace")[-1700:]
+            candidate.unlink(missing_ok=True)
+            print(f"KiCad returned success without {candidate.name}. {message}", flush=True)
+            if retried:
+                raise RuntimeError(f"Missing KiCad render after retry: {output.name}")
+            retried = True
+        with Image.open(candidate) as image:
             bounds = image.convert("RGBA").getbbox()
-            if bounds and min(bounds[0], bounds[1], image.width-bounds[2], image.height-bounds[3]) > 1:
-                return
+            complete = bounds and min(bounds[0], bounds[1], image.width-bounds[2], image.height-bounds[3]) > 1
+        if complete:
+            candidate.replace(output)
+            return
+        candidate.unlink()
         zoom *= 0.75
     raise ValueError(f"Empty or cropped render {output.name}")
 

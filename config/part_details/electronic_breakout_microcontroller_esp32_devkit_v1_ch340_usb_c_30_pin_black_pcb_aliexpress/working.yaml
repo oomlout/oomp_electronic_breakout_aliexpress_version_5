@@ -14,39 +14,75 @@ part_number_aliexpress: '1005012049775045'
 sources:
   listing: https://www.aliexpress.com/item/1005012049775045.html
 title: ESP32 DevKit V1 30-pin USB-C board
-description: Two-row ESP32 development board with a USB serial bridge and onboard
-  antenna.
+description: Two-row ESP32 development board with a USB serial bridge and onboard antenna.
 variant: 30Pin Type C (last option S75470e469e8, 16-lead bridge)
-identity_evidence: "Last 30Pin Type C option S75470e469e8 selected. Gallery 12 has\
-  \ 15 soldered positions counted on each long side and 16-lead bridge corresponding\
-  \ to CH340C example in gallery 1. Other USB-C option uses a square bridge. Distinct\
-  \ from registered 2\xD719 DevKitC."
+identity_evidence: Last 30Pin Type C option S75470e469e8 selected. Gallery 12 has 15 soldered positions
+  counted on each long side and 16-lead bridge corresponding to CH340C example in gallery 1. Other USB-C
+  option uses a square bridge. Distinct from registered 2×19 DevKitC.
 listing_review:
   checked: '2026-12-29'
   item: '1005012049775045'
   store: PC Peripheral Store
   selected_variant: 30Pin Type C (last option S75470e469e8, 16-lead bridge)
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery 12 shield reads CS-32D. Four corner holes, USB-C between two switches,
-    BOOT and PWR/D2 labels, HW-394 near bridge.
+  - Gallery 12 shield reads CS-32D. Four corner holes, USB-C between two switches, BOOT and PWR/D2 labels,
+    HW-394 near bridge.
   conflicts:
-  - Seller calls family ESP-WROOM-32, selected shield CS-32D. Bridge top unreadable.
-    Do not apply mixed family pin diagram or dimensions without cross-checking variant.
+  - Seller calls family ESP-WROOM-32, selected shield CS-32D. Bridge top unreadable. Do not apply mixed
+    family pin diagram or dimensions without cross-checking variant.
 geometry_evidence:
-  source: "Seller family assembly size, approximate mm only. Unusable 1\u20132 cm\
-    \ general allowance. Not established as bare PCB dimensions."
+  source: Seller family assembly size, approximate mm only. Unusable 1–2 cm general allowance. Not established
+    as bare PCB dimensions.
   assembly_size_mm:
   - 54
   - 28
   - 10
 observed_interface:
-  reference: Gallery 12 with USB-C left, left to right. Question marks indicate obscured
-    legends.
+  reference: Gallery 12 with USB-C left, left to right. Question marks indicate obscured legends.
   upper: VIN GND D13 ? D14 D27 D26 D25 D33 D32 D35 D34 VN ? ?
   lower: 3V3 GND D15 D2 D4 D16 D17 D5 D18 D19 D21 RX0 TX0 D22 D23
 open_questions:
-- Verify bridge and radio markings, obscured header labels, hole centres, pitches,
-  PCB dimensions and antenna and USB overhang.
+- Verify bridge and radio markings, obscured header labels, hole centres, pitches, PCB dimensions and
+  antenna and USB overhang.
+study_review:
+  checked: '2026-12-29'
+  option: 30Pin Type C (last option S75470e469e8, 16-lead bridge)
+  evidence: PC Peripheral Store last 30Pin Type C option selected; enlarged option photo shows USB-C,
+    16-lead bridge, CS-32D shield, four mounting holes and two 15-contact rows.
+electronics:
+  function: ESP32-class Wi-Fi/Bluetooth development board with USB serial bridge.
+  matching_notes: Selected CS-32D shield and 16-lead bridge; seller lists CH340 family, exact bridge marking
+    unreadable.
+  unknowns: Three obscured upper-row labels, actual PCB outline and hole centres, bridge suffix and radio
+    revision require matching.
+components:
+- item: Header contacts
+  quantity: 30
+  marking: Two 15-way rows; upper row partly obscured
+  status: unmatched
+- item: Wireless module
+  quantity: 1
+  marking: CS-32D
+  status: unmatched
+- item: USB serial bridge
+  quantity: 1
+  marking: 16-lead, seller says CH340; suffix unreadable
+  status: unmatched
+- item: USB-C connector
+  quantity: 1
+  marking: USB-C
+  status: unmatched
+- item: Buttons
+  quantity: 2
+  marking: BOOT and reset candidate
+  status: unmatched
+- item: Mounting holes
+  quantity: 4
+  marking: Corners
+  status: unmatched
+supplementary_research:
+  query: HW-394 CS-32D ESP32 30 pin type c dimensions pinout
+  result: Focused search returned no matching dimensioned revision. Mixed-family seller dimensions include
+    connector projection and are not trustworthy as PCB outline.

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TPA3118 mono amplifier · HW-327A V0.0.2](../../../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress/working.yaml)<br>46.6 × 35.3 mm · [Record](aliexpress) | Listing only |
+|  | [TPA3118 mono amplifier · HW-327A V0.0.2](../../../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress/working.yaml)<br>46.6 × 35.3 mm · [Record](aliexpress/) | Listing only |

@@ -1,7 +1,34 @@
 breakout_pcb_height: 66
 breakout_pcb_width: 66
+components:
+- item: MOSFETs
+  marking: IRF540 per seller
+  quantity: 4
+  status: unmatched
+- item: Shrouded control connectors
+  marking: Three contacts per channel
+  quantity: 4
+  status: unmatched
+- item: Screw terminals
+  marking: POWER, CH1 through CH4, plus and minus
+  quantity: 5
+  status: unmatched
+- item: Control IC
+  marking: Unread; candidate PS2801-4
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Four corners plus four under transistor tabs
+  quantity: 8
+  status: unmatched
 description: Four DC switching channels with separate control headers and paired load
   terminals.
+electronics:
+  function: Four-channel MOSFET switching carrier.
+  matching_notes: IRF540 in listing; MOSFET4 U04 marking visible. Schematik lists
+    PS2801-4 as candidate optocoupler but physical board chip marking is unverified.
+  unknowns: Shrouded input physical pin positions and connectivity, switching topology,
+    isolation barrier, current and voltage limits remain unverified.
 geometry_evidence: Gallery 4 dimension arrows, terminals left, nominal mm both axes.
   Tolerance unknown.
 identity_evidence: Only pictured module. Gallery 4 shows MOSFET4 marking, four flat
@@ -34,6 +61,18 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S6c7ec81ba013420a8dcff7c8447e5366a.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005008697781906.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Reopened Module Maker Space listing, only pictured option; enlarged front
+    dimension image shows MOSFET4 U04, four transistors, four shrouded control connectors
+    and five two-position load/power terminals on nominal 66 x 66 mm PCB.
+  option: Four-channel IRF540 V4.0+ module
+supplementary_research:
+  checked: '2026-12-29'
+  result: MOSFET4 U04 reference lists control connector GND, VCC, signal and a PS2801-4
+    candidate but explicitly says physical placement not verified; no photo provided
+    to match revision. Retain as candidate, not proof of control pin order or isolation.
+  url: https://www.schematik.io/parts/4-channel-irf540-mosfet-switch-module-mosfet4-u04
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

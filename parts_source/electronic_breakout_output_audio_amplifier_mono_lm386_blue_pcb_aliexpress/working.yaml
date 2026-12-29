@@ -1,9 +1,122 @@
+breakout_pcb_height: 13.7
+breakout_pcb_width: 41.0
+components:
+- item: Header contacts
+  marking: Two GND legends visible; exact order unverified
+  quantity: 4
+  status: unmatched
+- item: Output terminal contacts
+  marking: Unverified
+  quantity: 2
+  status: unmatched
+- item: Amplifier IC
+  marking: LM386 per seller
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Electrolytic capacitor
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, header left and terminal right; X right and Y down.
+corner_radius_mm: 0
 description: Blue mono amplifier board with a trimmer, four-pin header and green two-way
   screw terminal.
+electronics:
+  function: Mono low-voltage audio amplifier.
+  matching_notes: LM386 and gain 200 are seller claims; chip code unreadable.
+  unknowns: Header order, terminal polarity, gain and supply limits require checking.
+geometry_evidence: Supplementary ROBODUINO listing quotes 41 × 13.7 mm for a visually
+  similar module. Provisional because selected AliExpress revision is not independently
+  dimensioned. Thickness, square corners, connector positions and pitches are estimates.
 identity_evidence: Single LM386 module advertised at gain 200. Sole gallery image
   shows one eight-lead surface-mount device, a blue trimmer and a single output terminal
   pair. Distinct from stereo PAM8403 and digital I²S amplifier designs.
 intake_queue_id: N063
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    label_edge: left
+    location_basis: Estimated from listing photograph; pitch and orientation unverified.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.5
+    - 3.0
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - H1
+    - H2
+    - H3
+    - H4
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Output terminal contacts
+    label_edge: right
+    location_basis: Estimated from seller photo, terminal pitch and polarity unverified.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 38
+    - 4.3
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5.0
+    ref: J2
+    signals:
+    - O1
+    - O2
+  kind: mixed
+  mask: Blue
+  model_note: Provisional outline and contact centres; terminal and header footprints
+    unverified.
+  mounting_note: No dedicated mounting holes visible in supplementary reverse photograph.
+  numbering: Each row top to bottom. Number labels are physical placeholders.
+  orientation: Header left, screw terminal right.
+  pin_descriptions:
+    H1: Header contact; precise function and order unverified.
+    H2: Header contact; precise function and order unverified.
+    H3: Header contact; precise function and order unverified.
+    H4: Header contact; precise function and order unverified.
+    O1: Speaker terminal; polarity unverified.
+    O2: Speaker terminal; polarity unverified.
+  pin_names:
+    H1: H1
+    H2: H2
+    H3: H3
+    H4: H4
+    O1: O1
+    O2: O2
+  pinout_note: Verify both GND legends, supply, input and output polarity before wiring.
+  placement: Location markers only.
+  row_order: Header, output terminal.
+  survey:
+  - - Amplifier
+    - LM386 per seller
+  - - Header
+    - Four contacts, order unverified
+  - - Output
+    - Two-position terminal
+  - - Dimensions
+    - Comparable board, provisional
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -18,12 +131,20 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1104660997 Store
+mounting_holes: []
 open_questions:
 - Obtain a matching reverse and legible chip and header markings. Verify pin order,
   gain, terminal polarity, outline, header pitch, trimmer type and mounting.
 part_number_aliexpress: '1005013036053599'
 sources:
   listing: https://www.aliexpress.com/item/1005013036053599.html
+  supplementary: https://www.amazon.in/dp/B0GHPLDYNT
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Shop1104660997 single-item listing shows blue board with four-pin
+    header, trimmer and green two-way terminal. Supplementary ROBODUINO image shows
+    similar component layout and reverse.
+  option: Single LM386 amplifier module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -39,6 +160,7 @@ taxonomy_6: mono
 taxonomy_7: lm386
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: LM386 mono amplifier module
 variant: Single LM386 amplifier module
 webpage_aliexpress: https://www.aliexpress.com/item/1005013036053599.html

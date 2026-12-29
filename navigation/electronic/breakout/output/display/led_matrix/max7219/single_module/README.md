@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MAX7219 single 8×8 LED matrix](../../../../../../../../config/part_details/electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](green_pcb/aliexpress) | Listing only |
+|  | [MAX7219 single 8×8 LED matrix](../../../../../../../../config/part_details/electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](green_pcb/aliexpress/) | Listing only |

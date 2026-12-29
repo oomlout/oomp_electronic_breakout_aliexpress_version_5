@@ -1,4 +1,31 @@
+components:
+- item: Edge contacts
+  marking: Unlabelled in seller photo
+  quantity: 6
+  status: unmatched
+- item: Charge controller
+  marking: IP5306 per seller; marking unread
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: 1R0
+  quantity: 1
+  status: unmatched
+- item: Key switch
+  marking: KEY
+  quantity: 1
+  status: unmatched
+- item: Level indicators
+  marking: 25 50 75 100 percent
+  quantity: 4
+  status: unmatched
 description: Compact power bank controller with a charge indicator and push button.
+electronics:
+  function: Lithium-ion charge and boost power-bank controller board per listing.
+  matching_notes: Seller identifies IP5306 and claims 5 V 2 A; controller marking
+    is not readable.
+  unknowns: Six-contact power, battery and ground mapping, protection circuitry, limits
+    and actual dimensions are not established.
 identity_evidence: Sole IP5306 item. Gallery 1 shows white board with eight-lead controller,
   1R0 inductor, side switch and six through pads. No holder or USB socket as on the
   V3 battery shield.
@@ -23,6 +50,16 @@ open_questions:
 part_number_aliexpress: '1005012994502719'
 sources:
   listing: https://www.aliexpress.com/item/1005012994502719.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Shop1104660997 sole listing shows a white carrier with six holes in a
+    single edge row, eight-lead IC, 1R0 inductor, button and four charge indicators;
+    no reverse view.
+  option: IP5306 charge-discharge board
+supplementary_research:
+  query: IP5306 white 1R0 25% KEY module 6 pin pinout
+  result: Focused search produced generic IP5306 information but no matched board
+    pinout, underside or reliable physical scale.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

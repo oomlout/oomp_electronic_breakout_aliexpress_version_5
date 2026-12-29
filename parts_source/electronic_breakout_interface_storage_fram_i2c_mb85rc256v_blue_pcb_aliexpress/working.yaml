@@ -1,4 +1,42 @@
+components:
+- item: Header contacts
+  marking: VCC GND WP SCL SDA A2 A1 A0
+  quantity: 8
+  status: unmatched
+- item: FRAM IC
+  marking: RC256V
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Opposite row
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: '103'
+  quantity: 2
+  status: unmatched
+- item: Chip capacitor
+  marking: Unread
+  quantity: 1
+  status: unmatched
+- item: Loose pin strip
+  marking: Eight pins
+  quantity: 1
+  status: unmatched
 description: Nonvolatile serial memory with hardware address and write-protect inputs.
+electronics:
+  conflict: Description claims 8KB at 20MHz, inconsistent with package and board markings.
+  function: I2C nonvolatile 32KB FRAM breakout; write-protect and address inputs brought
+    out.
+  unknowns: Verify allowed operating voltage, I2C timing, address and write-protect
+    bias independently.
+geometry_evidence:
+  basis: Angled front and rear photographs show rectangular PCB and eight contact
+    positions, likely standard 2.54 mm pitch. The seven-interval span would be 17.78
+    mm if pitch confirmed.
+  uncertainty: No orthogonal scale or board dimensions in listing; a single row in
+    an oblique image does not reliably establish width perpendicular to row, hole
+    offsets or bore diameter.
 identity_evidence: Single item, gallery 2 shows RC256V on eight-lead IC and I2C FRAM
   Breakout on PCB. Gallery 5–6 reverse states 32KB I2C and MB85RC256V. Different memory
   and row from W25Q64.
@@ -27,6 +65,15 @@ open_questions:
 part_number_aliexpress: '1005006166129846'
 sources:
   listing: https://www.aliexpress.com/item/1005006166129846.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Single listing, front and rear photographs show blue I2C FRAM Breakout,
+    RC256V IC, eight header locations, two mounting holes and loose eight-pin strip.
+    Reverse identifies 32KB MB85RC256V.
+  option: MB85RC256V 32KB FRAM breakout
+supplementary_research:
+  query: I2C FRAM Breakout RC256V size board dimensions
+  result: Returned IC datasheets but no reliably matching carrier drawing.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

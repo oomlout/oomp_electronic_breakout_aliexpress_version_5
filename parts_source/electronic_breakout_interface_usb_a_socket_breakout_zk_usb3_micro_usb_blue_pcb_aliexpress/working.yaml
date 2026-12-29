@@ -1,13 +1,94 @@
 breakout_pcb_height: 16.5
 breakout_pcb_width: 25
+components:
+- item: Breakout contacts
+  marking: 5V D- D+ GND
+  quantity: 4
+  status: unmatched
+- item: USB-A receptacle
+  marking: Orange insert
+  quantity: 1
+  status: unmatched
+- item: USB-A plug
+  marking: USB-A
+  quantity: 1
+  status: unmatched
+- item: Micro-USB socket
+  marking: Micro-USB
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, USB-A plug up, Micro-USB below; X right and Y down.
+corner_radius_mm: 0
 description: Multiport breakout with an orange USB-A receptacle, USB-A plug, Micro-USB
   socket and four exposed contacts.
+electronics:
+  function: Multiport USB-A and Micro-USB breakout board.
+  matching_notes: Selected orange socket ZK-USB3, not the Type-C version.
+  unknowns: Socket and shell net sharing, Micro-USB ID, power limits and SuperSpeed
+    capability unverified.
 geometry_evidence: Gallery 2 left-hand dimension arrows, USB-A plug pointing up, Micro-USB
-  below. Board only, no tolerance.
+  below. Board only, no tolerance. Thickness and square corners illustrative; header
+  centre estimated. USB connector protrusions not included.
 identity_evidence: First 1pcs control, identified by gallery 7 image stem S643356dbf28.
   Gallery 6 shows ZK-USB3, four holes and orange socket. Other 1pcs photo shows the
   wider ZK-USB4 with Type-C. Distinct from the green USB-01 board.
 intake_queue_id: N082
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Breakout contacts
+    label_edge: right
+    location_basis: 2.54 mm seller pitch, row position estimated from selected photo.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 23.2
+    - 4.45
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - V5
+    - DM
+    - DP
+    - GND
+  kind: mixed
+  mask: Blue
+  model_note: USB connector housings, shell anchors and pins inventoried but not modelled;
+    row position estimated.
+  mounting_note: No dedicated mounting holes apparent in selected photos.
+  numbering: Breakout row top to bottom.
+  orientation: USB-A plug up, Micro-USB down, breakout row right.
+  pin_descriptions:
+    DM: USB data minus label; port continuity unverified.
+    DP: USB data plus label; port continuity unverified.
+    GND: USB ground label; shell connection unverified.
+    V5: USB power label; port sharing and voltage require checking.
+  pin_names:
+    DM: D−
+    DP: D+
+    GND: GND
+    V5: 5V
+  pinout_note: Verify port-to-port continuity and Micro-USB ID before use.
+  placement: Location markers only.
+  row_order: Four-contact breakout row.
+  survey:
+  - - Ports
+    - USB-A plug and socket, Micro-USB
+  - - Header
+    - Four pins, 2.54 mm
+  - - Marking
+    - ZK-USB3
+  - - Sharing
+    - Unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +103,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1104111898 Store
+mounting_holes: []
 observed_interface:
   pitch_mm: 2.54
   reference: Gallery 7 front with USB-A plug up. Gallery 6 confirms labels.
@@ -32,6 +114,12 @@ open_questions:
 part_number_aliexpress: '1005013459574366'
 sources:
   listing: https://www.aliexpress.com/item/1005013459574366.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Shop1104111898 listing selected first 1pcs image. Orange USB-A receptacle,
+    USB-A plug, Micro-USB and ZK-USB3 marking distinguish it from the other 1pcs Type-C
+    option.
+  option: 1pcs (first option, orange USB-A receptacle)
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -47,6 +135,7 @@ taxonomy_6: zk_usb3
 taxonomy_7: micro_usb
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: ZK-USB3 USB-A female breakout with Micro-USB
 variant: 1pcs (first option, orange USB-A receptacle)
 webpage_aliexpress: https://www.aliexpress.com/item/1005013459574366.html

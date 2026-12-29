@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [CH340G Micro USB serial adapter](../../../../../../config/part_details/electronic_breakout_interface_usb_serial_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)<br>23 × 17.5 mm · [Record](micro_usb/black_pcb/aliexpress) | Listing only |
+|  | [CH340G Micro USB serial adapter](../../../../../../config/part_details/electronic_breakout_interface_usb_serial_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)<br>23 × 17.5 mm · [Record](micro_usb/black_pcb/aliexpress/) | Listing only |

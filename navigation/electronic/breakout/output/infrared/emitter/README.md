@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-005 infrared emitter](../../../../../../config/part_details/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress/working.yaml)<br>14.6 × 18.2 mm · [Record](ky_005/black_pcb/aliexpress) | Listing only |
+|  | [KY-005 infrared emitter](../../../../../../config/part_details/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress/working.yaml)<br>14.6 × 18.2 mm · [Record](ky_005/black_pcb/aliexpress/) | Listing only |

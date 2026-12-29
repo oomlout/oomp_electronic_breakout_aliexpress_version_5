@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [74HC595 three-stage 24-output shift register](../../../../../../config/part_details/electronic_breakout_interface_shift_register_serial_to_parallel_74hc595_24_output_purple_pcb_aliexpress/working.yaml)<br>61.4 × 19.4 mm · [Record](74hc595/24_output/purple_pcb/aliexpress) | Listing only |
+|  | [74HC595 three-stage 24-output shift register](../../../../../../config/part_details/electronic_breakout_interface_shift_register_serial_to_parallel_74hc595_24_output_purple_pcb_aliexpress/working.yaml)<br>61.4 × 19.4 mm · [Record](74hc595/24_output/purple_pcb/aliexpress/) | Listing only |

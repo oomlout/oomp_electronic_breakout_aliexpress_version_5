@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Eight-channel USB logic analyser](../../../../../../../../config/part_details/electronic_breakout_interface_logic_analyser_usb_8_channel_24_mhz_enclosed_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/aliexpress) | Listing only |
+|  | [Eight-channel USB logic analyser](../../../../../../../../config/part_details/electronic_breakout_interface_logic_analyser_usb_8_channel_24_mhz_enclosed_aliexpress/working.yaml)<br>Size unknown · [Record](enclosed/aliexpress/) | Listing only |

@@ -14,29 +14,67 @@ sources:
 title: SIM800L GSM and GPRS carrier
 description: Serial cellular modem with Micro SIM holder and coaxial antenna socket.
 variant: SIM800L
-identity_evidence: SIM800L selected. Gallery 7 shows SIMCom SIM800L metal shield,
-  red board, spring antenna and loose header. Separate With Antenna option adds a
-  cabled PCB antenna.
+identity_evidence: SIM800L selected. Gallery 7 shows SIMCom SIM800L metal shield, red board, spring antenna
+  and loose header. Separate With Antenna option adds a cabled PCB antenna.
 listing_review:
   checked: '2026-12-29'
   item: '1005004418116269'
   store: ZC Technology Store
   selected_variant: SIM800L
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Gallery 5 reverse shows SIM800L Core Board, card holder, two groups of six connections\
-    \ and printed legend lists. Seller specifies 3.7\u20134.2 V."
+  - Gallery 5 reverse shows SIM800L Core Board, card holder, two groups of six connections and printed
+    legend lists. Seller specifies 3.7–4.2 V.
   conflicts: []
 breakout_pcb_width: 25
 breakout_pcb_height: 23
-geometry_evidence: Gallery 4 arrows rotated with SIM800L text horizontal and coax
-  upper left, matched by description 1. Nominal mm, tolerance unknown.
+geometry_evidence: Gallery 4 arrows rotated with SIM800L text horizontal and coax upper left, matched
+  by description 1. Nominal mm, tolerance unknown.
 observed_interface:
   reference: Gallery 5 reverse printed lists. Pad assignment pending orientation check.
   first: NET VCC RST RXD TXD GND
   second: RING DTR MICP MICN SPKP SPKN
 open_questions:
-- Confirm row pitch, offsets and pin-one orientation, isolated corner feature, SIM
-  clearance, antenna connection, logic levels and supply requirements.
+- Confirm row pitch, offsets and pin-one orientation, isolated corner feature, SIM clearance, antenna
+  connection, logic levels and supply requirements.
+study_review:
+  checked: '2026-12-29'
+  option: SIM800L
+  evidence: ZC Technology SIM800L selected; red carrier front has SIMCom shield and IPX-style antenna
+    socket, reverse has micro-SIM holder and two six-position rows. Selected option shows spring antenna
+    and loose header.
+electronics:
+  function: SIM800L GSM/GPRS modem with serial control and audio contacts.
+  matching_notes: Seller says 3.7–4.2 V supply; module markings identify SIM800L.
+  unknowns: Physical ordering of printed pin lists at each row, supply and serial limits, coax details
+    and SIM-card insertion clearance.
+components:
+- item: Serial and power contacts
+  quantity: 6
+  marking: NET VCC RST RXD TXD GND; physical order unconfirmed
+  status: unmatched
+- item: Audio and control contacts
+  quantity: 6
+  marking: RING DTR MICP MICN SPKP SPKN; physical order unconfirmed
+  status: unmatched
+- item: SIM800L modem
+  quantity: 1
+  marking: SIMCom SIM800L
+  status: unmatched
+- item: Micro SIM holder
+  quantity: 1
+  marking: Rear face
+  status: unmatched
+- item: RF coax socket
+  quantity: 1
+  marking: IPX style
+  status: unmatched
+- item: Spring antenna
+  quantity: 1
+  marking: Loose
+  status: unmatched
+supplementary_research:
+  query: SIM800L Core Board RING MICP NET pinout red 25 23
+  result: Focused search produced generic SIM800L diagrams, not an independently verified matching rear-face
+    order for selected 25 x 23 mm carrier.

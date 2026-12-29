@@ -1,13 +1,111 @@
 breakout_pcb_height: 17.5
 breakout_pcb_width: 23
+components:
+- item: Serial socket contacts
+  marking: DTR RX TX VCC R/C GND
+  quantity: 6
+  status: unmatched
+- item: USB UART bridge
+  marking: CH340G
+  quantity: 1
+  status: unmatched
+- item: Micro USB connector
+  marking: Micro USB
+  quantity: 1
+  status: unmatched
+- item: Crystal
+  marking: Unread
+  quantity: 1
+  status: unmatched
+- item: Indicator LEDs
+  marking: Unverified
+  quantity: 2
+  status: unmatched
+- item: Regulator and links
+  marking: 5V 3V3 and R/C selection; defaults unknown
+  status: unmatched
+coordinate_system: Component face, Micro USB left and six-contact socket right; X
+  right Y down from upper left.
+corner_radius_mm: 0.2
 description: USB UART adapter with selectable supply and configurable handshake connection
   on a six-way socket.
-geometry_evidence: Gallery 4 arrows parallel to PCB edges. Micro USB left, nominal
-  mm. Verify limits and tolerance.
+electronics:
+  function: CH340G USB to asynchronous serial adapter with six-position connector.
+  matching_notes: WEMOS.CC rear and CH340G front identify selected carrier; HW-694
+    shown in description is a different revision.
+  unknowns: VCC selection, default R/C link, output logic voltage, socket and USB
+    dimensions, regulator marking and current limits require confirmation.
+geometry_evidence: Gallery 4 seller nominal 23 x 17.5 mm with USB left; socket first
+  contact approximately x 21.7 y 2.4 mm, assumed 2.54 mm pitch, based on six-way header
+  and image proportions. Thickness and corners illustrative. Verify connector overhang,
+  cutout, contact offsets and actual pitch.
 identity_evidence: Single option. Gallery 1 CH340G IC and Micro USB, gallery 2 CH340
   WEMOS.CC reverse with six-way socket. No ESP-01 socket, distinct from CH340G programmer
   and FT232RL/CP2102 adapters.
 intake_queue_id: N108
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Serial socket contacts
+    label_edge: right
+    location_basis: Image estimate and assumed 2.54 mm socket pitch; verify.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 21.7
+    - 2.4
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - DTR
+    - RX
+    - TX
+    - VCC
+    - RC
+    - GND
+  kind: mixed
+  mask: Black
+  model_note: Nominal seller outline; connector locations estimated.
+  mounting_note: No separate mounting holes visible.
+  numbering: Socket top to bottom.
+  orientation: Component face, Micro USB left, socket right.
+  pin_descriptions:
+    DTR: Data-terminal-ready control; polarity unverified.
+    GND: Ground return.
+    RC: RTS or CTS selectable by link; default unverified.
+    RX: UART receive input, logic level unverified.
+    TX: UART transmit output, logic level unverified.
+    VCC: Selectable power rail; selection and current limit unverified.
+  pin_names:
+    DTR: DTR
+    GND: GND
+    RC: R/C
+    RX: RX
+    TX: TX
+    VCC: VCC
+  pinout_note: Check VCC and UART logic levels and R/C link before use.
+  placement: Socket contact markers; hidden USB pins not modelled.
+  row_order: DTR RX TX VCC R/C GND.
+  survey:
+  - - Bridge
+    - CH340G
+  - - USB
+    - Micro USB
+  - - Socket
+    - Six contacts
+  - - Geometry
+    - Seller nominal and estimated socket
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +120,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: JIE XIN Co.,LTD
+mounting_holes: []
 observed_interface:
   reference: Gallery 1 component face USB left, socket right, top to bottom.
   row: DTR RX TX VCC R/C GND
@@ -36,6 +135,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S9186aae35b8149c2a79a0416f0850cbby.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012641462096.html
+study_review:
+  checked: '2026-12-29'
+  evidence: JIE XIN single pictured black CH340G Micro USB adapter. Front marks DTR
+    RX TX VCC R/C GND beside six-position socket; rear WEMOS.CC and supply selection.
+    Seller description also contains different HW-694 revision.
+  option: CH340G Micro USB adapter, sole pictured board
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -51,6 +156,7 @@ taxonomy_6: micro_usb
 taxonomy_7: black_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: CH340G Micro USB serial adapter
 variant: CH340G Micro USB adapter, sole pictured board
 webpage_aliexpress: https://www.aliexpress.com/item/1005012641462096.html

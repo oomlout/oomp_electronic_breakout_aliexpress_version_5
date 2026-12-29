@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MAX17048 battery fuel gauge](../../../../../../../config/part_details/electronic_breakout_power_battery_monitor_fuel_gauge_max17048_black_pcb_aliexpress/working.yaml)<br>25.3 × 20.2 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [MAX17048 battery fuel gauge](../../../../../../../config/part_details/electronic_breakout_power_battery_monitor_fuel_gauge_max17048_black_pcb_aliexpress/working.yaml)<br>25.3 × 20.2 mm · [Record](black_pcb/aliexpress/) | Listing only |

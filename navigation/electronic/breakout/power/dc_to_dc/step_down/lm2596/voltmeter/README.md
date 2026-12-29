@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LM2596 adjustable converter with voltmeter](../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_lm2596_voltmeter_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [LM2596 adjustable converter with voltmeter](../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_lm2596_voltmeter_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

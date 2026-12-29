@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-012 active buzzer module](../../../../../../../../config/part_details/electronic_breakout_output_audio_buzzer_active_ky_012_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress) | Listing only |
+|  | [KY-012 active buzzer module](../../../../../../../../config/part_details/electronic_breakout_output_audio_buzzer_active_ky_012_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress/) | Listing only |

@@ -1,9 +1,134 @@
+breakout_pcb_height: 11.3
+breakout_pcb_width: 23.6
+components:
+- item: Solder lands
+  marking: B+ B− C−
+  quantity: 3
+  status: unmatched
+- item: Power MOSFET
+  marking: KND2803A
+  quantity: 2
+  status: unmatched
+- item: Protection controller
+  marking: Unread six-lead package
+  quantity: 1
+  status: unmatched
+- item: Chip resistors and passives
+  marking: 101 and 102 visible
+  status: unmatched
+coordinate_system: Component face, control IC at top, B+ and B− left and C− right;
+  X right, Y down from upper left.
+corner_radius_mm: 0
 description: Single-series lithium battery protection module with solder pads and
   two power MOSFETs.
+electronics:
+  function: Single-series lithium-ion protection module.
+  matching_notes: Markings B+, B− and C− indicate battery positive, battery negative
+    and charger negative respectively according to supplementary listing.
+  unknowns: Actual controller marking, protection thresholds, continuous current,
+    heat dissipation, load connection and chemistry limits require independent verification.
+geometry_evidence:
+  basis: Supplementary same-marking listing gives 23.6 x 11.3 x 3.4 mm overall; PCB
+    outline taken as 23.6 x 11.3 mm provisionally. Pad centres estimated from gallery
+    relative to outline; simple markers do not represent copper geometry. PCB thickness
+    and component envelope illustrative.
+  source: https://www.bargainbasement.club/electronics-and-smart-devices/electronic-components/battery-charging-boards/1s-qs-b401anl-20a-high-current-ternary-polymer-lithium-battery-protection-board-10a-20a-generic-product-battery-charging-boards
+  uncertainty: Verify PCB edges, pad extents and position and overall height against
+    a physical sample.
 identity_evidence: 1S 1PCS selected. Gallery 6 and panel 3 match gallery 4. One B+
   pad, B− and C−, no midpoint. Seller names QS-B401ANL-20A for 1S. Gallery 7 is separate
   two-cell layout.
 intake_queue_id: N123
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 2.4
+    - 2.7
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J1
+    signals:
+    - B_POS
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 2.4
+    - 8.6
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J2
+    signals:
+    - B_NEG
+    size_mm:
+    - 1.5
+    - 1.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 21.2
+    - 2.7
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J3
+    signals:
+    - C_NEG
+    size_mm:
+    - 1.5
+    - 1.5
+  kind: mixed
+  land_location_note: Photos establish approximate three land locations but not exact
+    copper shapes or dimensions. Schematic contacts and drawing markers only.
+  mask: Red
+  model_note: Markers and MOSFET envelopes illustrative; no manufacturing copper.
+  mounting_note: No dedicated mounting holes observed.
+  numbering: Three individual lands; study numbering only.
+  orientation: Component face, control IC top; B+ and B− left, C− right.
+  pin_descriptions:
+    B_NEG: Battery negative pad per marking.
+    B_POS: Battery positive pad per marking; load positive connection requires verification.
+    C_NEG: Charger negative pad per marking; load negative connection requires verification.
+  pin_names:
+    B_NEG: B−
+    B_POS: B+
+    C_NEG: C−
+  pinout_note: Verify polarity, load connection and operating limits on actual board.
+  placement: Approximate locations from selected gallery; markers are not copper extents.
+  row_order: B+ B− C−.
+  survey:
+  - - Function
+    - 1S lithium battery protection
+  - - Contacts
+    - Three separate solder lands
+  - - Geometry
+    - Same-marking seller dimensions; contact centres estimated
+  - - Limits
+    - Current and protection thresholds unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -19,6 +144,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1105387042 Store
+mounting_holes: []
 observed_interface:
   labels: B+ upper left, B− lower left, C− upper right. Do not infer other nets.
   reference: Gallery 6 as shown, labels upside down, control IC at top
@@ -28,6 +154,33 @@ open_questions:
 part_number_aliexpress: '1005012683640316'
 sources:
   listing: https://www.aliexpress.com/item/1005012683640316.html
+study_geometry:
+  basis: Two MOSFET boxes estimated from photographs, height illustrative. Solder
+    land relief is only a display marker.
+  boxes:
+  - - MOSFET1
+    - charcoal
+    - 8
+    - 5.8
+    - 0
+    - 5
+    - 5
+    - 1.8
+  - - MOSFET2
+    - charcoal
+    - 15
+    - 5.8
+    - 0
+    - 5
+    - 5
+    - 1.8
+  contact_relief_mm: 0.05
+study_review:
+  checked: '2026-12-29'
+  evidence: Selected 1S 1PCS gallery shows red QS-B401ANL-20A board with three marked
+    pads and two KND2803A MOSFETs. Supplementary product photographs show the same
+    layout and board marking; its dimensions are 23.6 x 11.3 x 3.4 mm overall.
+  option: 1S 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -43,6 +196,7 @@ taxonomy_6: 1s
 taxonomy_7: qs_b401anl
 taxonomy_8: red_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: QS-B401ANL 1S Li-ion protection board
 variant: 1S 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005012683640316.html

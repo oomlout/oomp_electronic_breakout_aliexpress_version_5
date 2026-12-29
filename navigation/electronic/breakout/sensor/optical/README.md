@@ -10,6 +10,6 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-9960 APDS-9960 gesture sensor](../../../../../config/part_details/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](gesture/i2c/apds9960/gy_9960/purple_pcb/aliexpress) | Listing only |
-|  | [MAX30102 reflective optical sensor](../../../../../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml)<br>20 × 15 mm · [Record](reflective_ppg/i2c/max30102/black_pcb/aliexpress) | Listing only |
-|  | [KY-010 slotted optical interrupter](../../../../../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](slotted_interrupter/ky_010/black_pcb/aliexpress) | Listing only |
+|  | [GY-9960 APDS-9960 gesture sensor](../../../../../config/part_details/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](gesture/i2c/apds9960/gy_9960/purple_pcb/aliexpress/) | Listing only |
+|  | [MAX30102 reflective optical sensor](../../../../../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml)<br>20 × 15 mm · [Record](reflective_ppg/i2c/max30102/black_pcb/aliexpress/) | Listing only |
+|  | [KY-010 slotted optical interrupter](../../../../../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](slotted_interrupter/ky_010/black_pcb/aliexpress/) | Listing only |

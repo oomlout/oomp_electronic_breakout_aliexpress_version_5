@@ -499,6 +499,62 @@ def candidate_pitch(reference):
     return match[1]["pads"]
 
 
+def dip4_footprint(reference):
+    """Require local through-hole pins in canonical DIP order, including row span."""
+    import re
+    from kicad_agents.oomp_library import parts_path
+    part = reference["oomp"]
+    if (not re.fullmatch(r"electronic_ic_[a-z0-9_]+_dip_4_[a-z0-9_]+",part)
+            or "cross_check" in reference):
+        raise ValueError("Select one DIP-4 candidate for the repeated footprint check")
+    root = parts_path(Path(__file__).resolve().parents[1])
+    source = root/part/"data/kicad/machine_solder"/(part+".kicad_mod")
+    if not source.is_file():
+        raise ValueError("Missing DIP-4 machine footprint")
+    text = source.read_text("utf-8")
+    pads = re.findall(r'\(pad "(\d+)" thru_hole \w+\s+\(at ([-.\d]+) ([-.\d]+)',text)
+    pitch, span = map(positive,(reference["pitch_mm"],reference["dip4_span_mm"]))
+    if (text.count("(pad ")!=4 or len(pads)!=4 or span<=pitch
+            or {i:(float(x),float(y)) for i,x,y in pads} !=
+               {"1":(0,0),"2":(0,pitch),"3":(span,pitch),"4":(span,0)}):
+        raise ValueError("Check DIP-4 pin order, pitch and span against the local footprint")
+
+
+def dip4_view(view, reference, error):
+    """Use one long span and reserve every other lead pair for independent checks."""
+    if (view["face"]!="front" or view.get("straight_on") is not True
+            or set(view)-{"image","source","face","option","straight_on","error_px",
+                           "bounds_px","rotate_cw","points_px","rows","dip4_groups"}):
+        raise ValueError("Use an aligned component face for repeated DIP-4 observations")
+    bounds, coords = aligned(view, error)
+    points = dict(zip(view["points_px"],coords))
+    groups = view["dip4_groups"]
+    if (not isinstance(groups,list) or len(groups)<2
+            or any(not isinstance(g,list) or len(g)!=4 for g in groups)):
+        raise ValueError("Observe all four lands on at least two separate packages")
+    names = [name for group in groups for name in group]
+    if (len(set(names))!=len(names) or not set(names)<=points.keys()
+            or any(dist(points[a],points[b])<=4*error for a,b in combinations(names,2))):
+        raise ValueError("Require separate and resolved DIP-4 lands")
+    span,pitch = reference["dip4_span_mm"],reference["pitch_mm"]
+    refs = [points[groups[0][i]] for i in (0,3)]
+    size,coords,reading,cal = straight(dict(face="front",straight_on=True,bounds_px=bounds,
+        axis="x",span_mm=span,reference_px=refs,points_px=points),error)
+    factor = cal["mm_per_px"]
+    residuals = {}
+    for group in groups:
+        origin = points[group[0]]
+        for name, offset in zip(group,((0,0),(0,pitch),(span,pitch),(span,0))):
+            xy = tuple((v-base)*factor for v,base in zip(points[name],origin))
+            residuals[name] = dist(xy,offset)
+    limit = min(2*error*factor, .15*pitch)
+    if max(residuals.values())>limit or max(
+            dist(points[a[0]],points[b[0]])*factor for a,b in combinations(groups,2)) < size[1]/3:
+        raise ValueError("Check DIP-4 orientation, separation, pitch or row span")
+    cal.update(dip4_errors_mm=residuals,reference_lands=groups[0])
+    return size,coords,reading,cal
+
+
 def provisional_view(view, reference, count):
     """Scale from named, visible board-plane centres in component-side order."""
     if (view.get("straight_on") is not True or view.get("axis") not in ("x", "y")
@@ -608,11 +664,14 @@ def aspect_pair(view, reference, count):
     err,e = positive(view["error_px"]),positive(front["error_px"])
     if min(w,h) <= 20*e:
         raise ValueError("Resolve both front dimensions")
-    # The four bores are checks only. The fit uses the bare corners.
+    # Use only the bare corners for the fit. Hold the other observations out.
     bores = front["bores_px"]
-    if (len(bores)<4 or set(bores).intersection(view["pitch_points"])
-            or not set(bores)<=view["points_px"].keys()):
-        raise ValueError("Observe four shared bores separate from the pitch row")
+    joints = front.get("through_joints_px", {})
+    landmarks = set(bores) | set(joints)
+    if (len(bores)<(2 if joints else 4) or set(bores).intersection(joints)
+            or landmarks.intersection(view["pitch_points"])
+            or not landmarks<=view["points_px"].keys()):
+        raise ValueError("Keep shared bores and joints separate from the pitch row")
     centres = {}
     for key,box in bores.items():
         l,t,r,b = box
@@ -620,6 +679,21 @@ def aspect_pair(view, reference, count):
                 or abs((r-l)-(b-t))>2*e):
             raise ValueError("Use resolved round inner openings for the straight-on aspect check")
         centres[key] = ((l+r)/2-left,(t+b)/2-top)
+    if joints:
+        if len(bores)!=2 or dist(*centres.values())<min(w,h)/2:
+            raise ValueError("Reserve two well separated round bores for a joint check")
+        quadrants = [(x>left+w/2,y>top+h/2) for x,y in joints.values()]
+        if (len(set(quadrants))!=4 or min(map(quadrants.count, quadrants))<2
+                or any(not (left+e<x<right-e and top+e<y<bottom-e) for x,y in joints.values())):
+            raise ValueError("Measure at least two exposed through joints in each quadrant")
+        centres.update({k:(x-left,y-top) for k,(x,y) in joints.items()})
+        if any(dist(centres[a],centres[b])<=4*e or
+               dist(view["points_px"][a],view["points_px"][b])<=4*err
+               for a,b in combinations(landmarks,2)):
+            raise ValueError("Use distinct held-out locations on both faces")
+        if any(dist(view["points_px"][a],view["points_px"][b])<=4*err
+               for a in landmarks for b in view["pitch_points"]):
+            raise ValueError("Keep the reference row out of the joint check")
     if len({(x>w/2,y>h/2) for x,y in centres.values()})!=4 or any(
             max(p[i] for p in centres.values())-min(p[i] for p in centres.values())<d/2
             for i,d in enumerate((w,h))):
@@ -641,7 +715,7 @@ def aspect_pair(view, reference, count):
     errors = {key:dist(pts[key],p)*factor for key,p in centres.items()}
     residual = max(errors.values())
     if residual>min(positive(fit["max_error_mm"]),2*(jitter+e)*factor):
-        raise ValueError(f"Independent bore correspondence failed by {residual:.3f} mm")
+        raise ValueError(f"Independent landmark correspondence failed by {residual:.3f} mm")
     cal.update(aspect_image=front["image"],reflect=fit["reflect"],held_out_errors_mm=errors,
                rectified_error_px=jitter,inner_spans_mm={k:[(r-l)*factor,(b-t)*factor]
                    for k,(l,t,r,b) in bores.items()})
@@ -852,6 +926,41 @@ def corroborate(reports, checks):
             raise ValueError(f"Missing observed endpoints for corroboration of {span}")
 
 
+def daughterboard(view, error, parent):
+    """Translate a dimensioned rear adapter onto its parent via a shared row."""
+    if (parent["face"] != "front" or view["face"] != "rear" or
+            parent["method"] == "daughterboard" or view.get("straight_on") is not True):
+        raise ValueError("Use a front parent and an aligned, dimensioned rear adapter")
+    size, local, uncertainty, calibration = dimensioned(view, error)
+    points = dict(zip(view["points_px"], local))
+    ref = view["daughterboard"]["shared_row"]
+    if ref not in parent["rows"] or ref not in view.get("rows", {}):
+        raise ValueError("Supply the shared row in both views")
+    names = parent["rows"][ref]["points"]
+    if (len(names) < 4 or len(set(names)) != len(names) or
+            view["rows"][ref]["points"] != names or not set(names) <= points.keys()):
+        raise ValueError("Identify the same complete row of at least four joints")
+    # Use just the inner pair for translation. Both ends remain independent.
+    i = len(names)//2
+    anchors = names[i-1:i+1]
+    if view["rows"][ref]["axis"] not in ("x","y"):
+        raise ValueError("Identify shared row direction")
+    shifts = [[parent["points_mm"][n][j]-points[n][j] for j in (0,1)] for n in names]
+    dx,dy = [sum(x)/2 for x in zip(*shifts[i-1:i+1])]
+    worst = max(dist((dx,dy), delta) for delta in shifts)
+    limit = positive(view["daughterboard"]["max_error_mm"])
+    if worst > limit or 2*limit >= min(parent["rows"][ref]["gaps_mm"]):
+        raise ValueError("Adapter joints disagree or tolerance cannot distinguish adjacent pins")
+    coords = [[x+dx,y+dy] for x,y in local]
+    for x,y in coords:
+        if not (0 <= x <= parent["size_mm"][0] and 0 <= y <= parent["size_mm"][1]):
+            raise ValueError("Projected contact outside parent")
+    calibration.update(adapter_size_mm=size, translation_mm=[dx,dy], anchors=anchors,
+                       worst_joint_error_mm=worst)
+    return parent["size_mm"], coords, [a+b+worst for a,b in zip(
+            parent["reading_error_mm"], uncertainty)], calibration
+
+
 def measure(data):
     reports = []
     previous = None
@@ -860,7 +969,10 @@ def measure(data):
         if not isinstance(ref, dict) or not all(isinstance(ref.get(k),str) and ref[k].strip()
                                                 for k in ("basis","limits")):
             raise ValueError("Record the visual basis and limits of the provisional connector choice")
-        count = candidate_pitch(ref)
+        if "dip4_span_mm" in ref:
+            dip4_footprint(ref)
+        else:
+            count = candidate_pitch(ref)
         if "cross_check" in ref:
             check = ref["cross_check"]
             pair = check["points"]
@@ -878,7 +990,12 @@ def measure(data):
             raise ValueError("Independent views require different image identifiers")
         for p in view["points_px"].values():
             point(p)
-        if "ring_aspect" in view:
+        if "provisional" in data and "dip4_span_mm" in ref:
+            if "dip4_groups" not in view:
+                raise ValueError("Supply all repeated DIP-4 lands in each view")
+        elif "dip4_groups" in view:
+            raise ValueError("DIP-4 landmarks require provisional package evidence")
+        elif "ring_aspect" in view:
             if "provisional" not in data:
                 raise ValueError("Ring aspect needs a provisional pitch")
         elif "paired_bounds" in view:
@@ -899,7 +1016,17 @@ def measure(data):
         method = perspective if "plane" in view else straight
         if "size_mm" in view:
             method = dimensioned
-        if "ring_aspect" in view:
+        if "dip4_groups" in view:
+            method = dip4_view
+            size,coords,uncertainty,calibration = method(view,ref,positive(view["error_px"]))
+        elif "daughterboard" in view:
+            if (not reports or "provisional" in data or "size_mm" not in view or
+                    {"plane","ring_aspect","disk","registration","aspect_pair","paired_bounds",
+                     "affine_front","affine_rear"}.intersection(view)):
+                raise ValueError("Supply a measured parent first and a dimensioned adapter")
+            method = daughterboard
+            size,coords,uncertainty,calibration = method(view,positive(view["error_px"]),reports[-1])
+        elif "ring_aspect" in view:
             method = ring_aspect
             size,coords,uncertainty,calibration = method(view,ref,count)
         elif "paired_bounds" in view:
@@ -970,6 +1097,13 @@ def measure(data):
     return reports
 
 
+def circular_cutout_centres(board):
+    """C indices follow the full cutout list, including intervening slots."""
+    return {f"C{i}": cut["center"]
+            for i, cut in enumerate((board.get("breakout_outline") or {}).get("cutouts", []), 1)
+            if isinstance(cut, dict) and set(cut) == {"center", "diameter"}}
+
+
 def view_coverage(board, reports):
     """Explain which observed points the mixed study comparison could actually check."""
     observed = set().union(*(r["points_mm"] for r in reports))
@@ -989,6 +1123,7 @@ def view_coverage(board, reports):
     from breakout_mixed import connector_groups
     expected = {f"{g['ref']}.{pad}" for g in connector_groups(spec) for pad in g["pads"]}
     expected.update(f"H{i}" for i, _ in enumerate(board.get("mounting_holes", []), 1))
+    expected.update(circular_cutout_centres(board))
     yield f"{len(observed & expected)}/{len(expected)} modelled centres compared with image points."
     if expected - observed:
         yield "Modelled without same-name image points: " + ", ".join(sorted(expected - observed))
@@ -1022,16 +1157,27 @@ def check_board(board):
                      for pad,pos in zip(g["pads"],pad_positions(g))}
             for i, (x,y) in enumerate(board.get("mounting_holes",[]),1):
                 known[f"H{i}"] = [board["breakout_pcb_width"]/2+x,board["breakout_pcb_height"]/2-y]
+            # Preserve older calibrations that use named edge points instead.
+            cuts = circular_cutout_centres(board)
+            if any(cuts.keys() & report["points_mm"].keys() for report in reports):
+                known.update(cuts)
             if provisional:
                 if not all(g.get("location_only") for g in groups):
                     raise ValueError("Inferred geometry supports drawing-only connector locations")
-                if not set(view["calibration"]["pitch_points"]) <= {
+                if view["method"]=="dip4_view":
+                    lands = set(view["calibration"]["dip4_errors_mm"])
+                    if (known.keys() & lands or not known.keys() <= view["points_mm"].keys()
+                            or not any(k.startswith("J") for k in known)
+                            or any(dist(view["points_mm"][k],view["points_mm"][u])<.5
+                                   for k in known for u in lands)):
+                        raise ValueError("Keep the package check separate and observe every modelled centre")
+                elif not set(view["calibration"]["pitch_points"]) <= {
                         key for key in known if key.startswith("J")}:
                     raise ValueError("Match the candidate row to modelled contact names")
             for name,p in view["points_mm"].items():
                 if name in known and dist(known[name],p)>hypot(*view["reading_error_mm"])+.001:
                     raise ValueError(f"Check {name} against {view['image']}")
-                if provisional and name in known:
+                if (provisional or view["method"] == "daughterboard") and name in known:
                     # A short pitch span can make the overall size uncertainty
                     # larger than a pitch. Check the assignment independently
                     # in the common frame so a shifted row cannot pass on scale alone.
@@ -1075,11 +1221,25 @@ def mounting_warnings(board, reports):
     """Flag cases where photo readings cannot establish a positive edge web."""
     if not board.get("mounting_holes") or not board.get("hole_diameter_mm"):
         return
-    if board.get("breakout_outline") or board.get("corner_radius_mm"):
-        yield "Check bore webs against the actual profile. Bounding edges alone cannot prove fit."
-        return
     w, h = board["breakout_pcb_width"], board["breakout_pcb_height"]
     radius = board["hole_diameter_mm"]/2
+    if board.get("breakout_outline") or board.get("corner_radius_mm"):
+        from breakout_outline import Outline, rounded_rectangle
+        spec = board.get("breakout_outline") or rounded_rectangle(w,h,board["corner_radius_mm"])
+        profile = Outline(spec,w,h)
+        for i, (x, y) in enumerate(board["mounting_holes"], 1):
+            web = profile.edge_web((w/2+x,h/2-y),radius)
+            yield (f"H{i} nominal profile web {web:.2f} mm. Check bore webs against the actual profile. "
+                   "Bounding edges alone cannot prove fit.")
+            for report in reports:
+                if f"H{i}" in report["points_mm"]:
+                    # Orientation of the closest edge is arbitrary. Use both
+                    # error axes and allow for sampling of the curved profile.
+                    error = hypot(*report["reading_error_mm"])
+                    if web <= error + .001:
+                        yield (f"H{i} profile web {web:.2f} mm within {error:.2f} mm reading error "
+                               f"for {report['image']}. Verify before drilling.")
+        return
     for i, (x, y) in enumerate(board["mounting_holes"], 1):
         name = f"H{i}"
         margins = [w/2-abs(x)-radius, h/2-abs(y)-radius]
@@ -1106,7 +1266,7 @@ def main():
             residual = check_shared_via(board, args.via_reflection)
             print(f"Shared via residual {residual:.3f} mm. Registration only. Absolute scale unverified.")
         if "provisional" in evidence:
-            print("PROVISIONAL. All lengths depend on an assumed connector pitch. Absolute scale unknown.")
+            print("PROVISIONAL. All lengths depend on an assumed pitch. Absolute scale unknown.")
         print("PHOTO ESTIMATES ONLY. Reading errors exclude reference tolerances and lens distortion.")
         for row in reports:
             print(yaml.safe_dump(row,sort_keys=False,allow_unicode=True))

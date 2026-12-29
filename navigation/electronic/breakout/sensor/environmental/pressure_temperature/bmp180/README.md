@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-68 BMP180 double-hole pressure sensor](../../../../../../../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress/working.yaml)<br>13.5 × 15 mm · [Record](gy_68/double_hole/blue_pcb/aliexpress) | Listing only |
+|  | [GY-68 BMP180 double-hole pressure sensor](../../../../../../../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress/working.yaml)<br>13.5 × 15 mm · [Record](gy_68/double_hole/blue_pcb/aliexpress/) | Listing only |

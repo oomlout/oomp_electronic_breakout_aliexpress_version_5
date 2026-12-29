@@ -1,9 +1,40 @@
-breakout_pcb_height: 58
-breakout_pcb_width: 80
+assembly_dimensions_mm:
+  depth: 22
+  evidence: KS0256 manufacturer's guide, assembled unit.
+  height: 58
+  width: 80
+components:
+- item: LCD1602 daughterboard
+  marking: 16×2 blue display
+  quantity: 1
+  status: unmatched
+- item: Navigation switches
+  marking: Select Up Down Left Right
+  quantity: 5
+  status: unmatched
+- item: Reset switch
+  marking: Reset
+  quantity: 1
+  status: unmatched
+- item: Uno shield pins
+  marking: Multiple rows
+  quantity: 1
+  status: unmatched
+- item: ICSP header
+  marking: 2×3
+  quantity: 1
+  status: unmatched
 description: Black Uno shield with a green 16×2 LCD board, blue screen, five navigation
   buttons and reset.
-geometry_evidence: Gallery 3 and description 5 front with keys at bottom. Nominal
-  outer dimensions, tolerance unspecified.
+electronics:
+  function: UNO LCD1602 shield with five analog buttons and reset.
+  matching_notes: Manufacturer example confirms RS D8, E D9, LCD D4–D7 on host D4–D7,
+    buttons A0.
+  unknowns: Guide calls potentiometer backlight adjustment while its example connects
+    wiper to VO; confirm function.
+geometry_evidence: Manufacturer guide gives assembled dimensions 80 × 58 × 22 mm;
+  LCD daughterboard overhangs carrier. Bare carrier dimensions and hole centres not
+  established. Do not use overall size as carrier PCB size.
 identity_evidence: Single KS0256. Gallery 3 shows LCD Keypad Shield, ICSP header and
   six switches. Gallery 6 confirms black Keyestudio carrier with underside stacking
   pins. Distinct from the existing LCD1602 I²C module.
@@ -38,6 +69,13 @@ seller_manual:
   url: https://fs.keyestudio.com/KS0256
 sources:
   listing: https://www.aliexpress.com/item/1005008258017183.html
+  manufacturer_guide: https://arduino-shield.readthedocs.io/en/latest/KS0256.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Keyestudio official single listing shows black KS0256 shield, blue
+    1602 display, five keys and reset. ReadTheDocs KS0256 guide matches and describes
+    UNO stacking.
+  option: Keyestudio 1602 LCD Keypad Shield
 taxonomy_1: electronic
 taxonomy_10: black_pcb
 taxonomy_11: ''

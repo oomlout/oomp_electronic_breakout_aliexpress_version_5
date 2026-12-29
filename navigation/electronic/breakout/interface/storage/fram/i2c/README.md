@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MB85RC256V I²C FRAM breakout](../../../../../../../config/part_details/electronic_breakout_interface_storage_fram_i2c_mb85rc256v_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](mb85rc256v/blue_pcb/aliexpress) | Listing only |
+|  | [MB85RC256V I²C FRAM breakout](../../../../../../../config/part_details/electronic_breakout_interface_storage_fram_i2c_mb85rc256v_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](mb85rc256v/blue_pcb/aliexpress/) | Listing only |

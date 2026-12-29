@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: dc_to_dc
+taxonomy_5: step_up
+taxonomy_6: sx1308
+taxonomy_7: adjustable
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N206
+webpage_aliexpress: https://www.aliexpress.com/item/1005011973968747.html
+part_number_aliexpress: '1005011973968747'
+sources:
+  listing: https://www.aliexpress.com/item/1005011973968747.html
+title: SX1308 adjustable boost converter
+description: Compact adjustable step-up board with a blue upright trimmer, four corner
+  connections and a 4R7 inductor.
+variant: boost module
+identity_evidence: Color boost module selected and read back. G6 and G7 match D2.
+  Shorter than the MT3608 carrier with its 220 inductor and different trimmer position.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005011973968747'
+  store: Shop1105387042 Store
+  selected_variant: boost module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G3 and D6 show dimensions. G2 and G5 show rear GND pair, OUT and VIN beside four
+    pierced square pads. No separate mounting holes visible.
+  - Selected image shows SS34 at D1, 4R7, R1 marked 102, R2 trimmer, C1 C2 and six-lead
+    U1.
+  conflicts:
+  - Specification says XY-P15W Bluetooth 5.0, unrelated to pictured converter and
+    SX1308 title. U1 top code indistinct and seller current claim unverified.
+open_questions:
+- Confirm U1 identity, operating limits, pad centres, drill sizes and trimmer clearance.
+breakout_pcb_width: 23
+breakout_pcb_height: 16
+geometry_evidence: G3 and D6 arrows across board edges, trimmer at top. Nominal mm
+  without stated tolerance.
+observed_interface:
+  reference: G2 rear, short edge at top, top to bottom. Reflect before mapping.
+  left:
+  - GND
+  - GND
+  right:
+  - OUT
+  - VIN

@@ -1,5 +1,31 @@
+components:
+- item: Main side contacts
+  marking: Printed digital, analog and power labels
+  quantity: 24
+  status: unmatched
+- item: Programming contacts
+  marking: DTR TXO RXI VCC GND GND as read
+  quantity: 6
+  status: unmatched
+- item: Additional analog contacts
+  marking: A4 A5 A6 A7 and GND
+  quantity: 5
+  status: unmatched
+- item: Microcontroller
+  marking: MEGA328P
+  quantity: 1
+  status: unmatched
+- item: Reset button
+  marking: Red button
+  quantity: 1
+  status: unmatched
 description: Compact AVR development board with a six-pad programming edge, two long
   rows and extra analog pads.
+electronics:
+  function: ATmega328P Pro Mini development board, 3.3 V 8 MHz option.
+  matching_notes: Selected image and seller identify 3.3 V / 8 MHz; no USB connector.
+  unknowns: Oscillator marking, regulator, programming pin labels, analog pad locations
+    and voltage limits unverified.
 identity_evidence: 3.3V 8MHZ selected. Gallery 8 and description 4 explicitly read
   ATMEGA328P 3.3V/8M and show MEGA328P marking, red reset button and three loose header
   strips. Distinct from USB Pro Micro and Nano boards.
@@ -30,6 +56,17 @@ open_questions:
 part_number_aliexpress: '1005006389719750'
 sources:
   listing: https://www.aliexpress.com/item/1005006389719750.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Miss Cai's Robot Shop listing has 3.3V 8MHZ selected. Blue board
+    has red reset switch, two twelve-pad rows, six programming pads and additional
+    analog pads.
+  option: 3.3V 8MHZ
+supplementary_research:
+  query: pro mini 3.3v 8mhz red reset button 18 33 dimensions board pinout
+  result: General Pro Mini references report 18 × 33 mm but do not establish a positive
+    physical revision match; seller's dimensioned gallery depicts a different oscillator
+    and reset area.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

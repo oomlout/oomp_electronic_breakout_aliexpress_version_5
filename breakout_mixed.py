@@ -169,7 +169,8 @@ def survey_row(board, group, geometry):
         if not (radius <= x <= board["breakout_pcb_width"] - radius and
                 radius <= y <= board["breakout_pcb_height"] - radius):
             raise ValueError(f"{ref}.{i+1}: marker outside board")
-        z = -board["thickness_mm"]-relief if group.get("face") == "rear" else 0
+        z = (-board["thickness_mm"]-relief-group.get("rear_offset_mm",0)
+             if group.get("face") == "rear" else 0)
         geometry.setdefault("cylinders", []).append(
             [f"{ref}_{i+1}_location", "silver", x, y, z, radius, relief])
         offset = round(i * pitch, 6)
@@ -203,6 +204,23 @@ def check_land_inventory(board, groups):
             raise ValueError("Explain unknown copper dimensions in interface.land_location_note")
 
 
+def contact_tiers(pin_counts):
+    """Keep four symbols per line with room for references and values on A4."""
+    heights = [max(pin_counts[i:i+4]) for i in range(0,len(pin_counts),4)]
+    # A symbol's reference and value are 1.5 grid steps beyond each end.
+    # Leave at least one full step between the two labels on successive tiers.
+    gaps = [(a+b+1)//2+4 for a,b in zip(heights,heights[1:])]
+    step = min(12,38//len(gaps))
+    if step >= max(gaps) and heights[0] <= 14 and heights[-1] <= 8:
+        return [round((22+i*step)*2.54,2) for i in range(len(heights))]
+    first = 11+(heights[0]+4)//2
+    spare = 66-(heights[-1]+4)//2-first-sum(gaps)
+    if spare < 0:
+        raise ValueError('Too many independent contacts for the A4 schematic')
+    return [round(2.54*(first+sum(gaps[:i])+i*spare//len(gaps)),2)
+            for i in range(len(heights))]
+
+
 def build(board, target, catalog, share):
     from breakout_outline import for_board
     profile = for_board(board)
@@ -219,6 +237,11 @@ def build(board, target, catalog, share):
         part=group['id']; family=group['family']; pitch=group['pitch_mm']; angle=group['angle']
         if group.get("face","front") not in ("front","rear"):
             raise ValueError("Use front or rear for the connector face")
+        if "rear_offset_mm" in group:
+            offset = group["rear_offset_mm"]
+            if (group.get("face") != "rear" or family != "contact_row" or
+                    type(offset) not in (int,float) or not isfinite(offset) or offset <= 0):
+                raise ValueError("Use a positive rear_offset_mm for surveyed rear rows only")
         if group.get("face") == "rear" and not group.get("location_only"):
             if (family != "header" or "row_spacing_mm" in group or group.get("bank_faces")
                     or not re.fullmatch(r'electronic_connector_header_2_54_mm_pitch_through_hole_\d+_pin',part)):
@@ -338,7 +361,7 @@ def build(board, target, catalog, share):
         pcb[2] = pcb[2][:-1]+' (33 "B.Fab" user) (29 "B.CrtYd" user))'
     if profile:
         pcb[-1:] = profile.kicad(ox, oy)
-    if any(geometry.get(k) for k in ("boxes","cylinders","segment_windows","matrix_windows","ribs","shafts")):
+    if any(geometry.get(k) for k in ("boxes","rotated_boxes","cylinders","segment_windows","matrix_windows","ribs","shafts")):
         from breakout_envelopes import write_step
         write_step(geometry,libs/'envelopes.step')
         pcb.append(f'(footprint "Clearance" (layer "F.Cu") (at {ox} {oy}) (property "Reference" "G1" (at 0 0) (layer "F.Fab") (hide yes)) (attr board_only exclude_from_pos_files exclude_from_bom) (model "${{KIPRJMOD}}/libraries/envelopes.step" (offset (xyz 0 0 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0))))')
@@ -390,11 +413,14 @@ def build(board, target, catalog, share):
             pcb[-1] = pcb[-1].replace('(layer "F.', '(layer "B.')
         if len(prepared) > 12 and all(g.get('location_only') for g, *_ in prepared):
             # Keep independent contacts on-grid and above the A4 title block.
-            row_count = (len(prepared) + 3)//4
-            spacing = min(30.48, int(96.52/(row_count-1)/2.54)*2.54)
-            if spacing < 10.16:
-                raise ValueError('Too many independent contacts for the A4 schematic')
-            sx,sy=76.2+38.1*(j%4),55.88+spacing*(j//4)
+            tiers = contact_tiers([len(entry[1]) for entry in prepared])
+            sx,sy=76.2+38.1*(j%4),tiers[j//4]
+        elif 6 <= len(prepared) <= 8 and max(len(entry[1]) for entry in prepared)>12:
+            # Two tiers of long single-row symbols need more than 15 grid steps.
+            # Reserve the A4 title block below the second tier.
+            if max(len(entry[1]) for entry in prepared)>24:
+                raise ValueError("Long connector banks exceed the two-tier A4 layout")
+            sx,sy=76.2+38.1*(j%4),57.15+73.66*(j//4)
         elif len(prepared) > 5:
             sx,sy=76.2+38.1*(j%4),80.01+38.1*(j//4)
         else:

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-004 tactile push button](../../../../../../../../config/part_details/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress/working.yaml)<br>18.7 × 14.7 mm · [Record](aliexpress) | Listing only |
+|  | [KY-004 tactile push button](../../../../../../../../config/part_details/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress/working.yaml)<br>18.7 × 14.7 mm · [Record](aliexpress/) | Listing only |

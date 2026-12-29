@@ -13,32 +13,66 @@ part_number_aliexpress: '1005006626726176'
 sources:
   listing: https://www.aliexpress.com/item/1005006626726176.html
 title: 18650 single-cell battery shield V3
-description: Holds one removable 18650 cell and provides switched USB output and auxiliary
-  supply pads.
+description: Holds one removable 18650 cell and provides switched USB output and auxiliary supply pads.
 variant: 1 Channel Module
-identity_evidence: Selected 1 Channel Module. Gallery 9 and 5 show one holder, slide
-  switch and USB-A. Gallery 7 reverse reads 18650 Shield V3. Distinct from multi-cell
-  options and cable accessories.
+identity_evidence: Selected 1 Channel Module. Gallery 9 and 5 show one holder, slide switch and USB-A.
+  Gallery 7 reverse reads 18650 Shield V3. Distinct from multi-cell options and cable accessories.
 listing_review:
   checked: '2026-12-29'
   item: '1005006626726176'
   store: ICGOICIC Technology Store
   selected_variant: 1 Channel Module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
   - Black PCB, four corner holes, Micro USB on reverse opposite USB-A.
-  - Gallery 5 shows 5V/GND pairs along one edge. Seller describes three pairs each
-    for 5V and 3V. Gallery 7 shows 3V and a 3R3 inductor.
+  - Gallery 5 shows 5V/GND pairs along one edge. Seller describes three pairs each for 5V and 3V. Gallery
+    7 shows 3V and a 3R3 inductor.
   conflicts:
-  - Reverse advertises 5V 4A versus 2A in the single-cell text. Ratings and protection
-    unverified.
+  - Reverse advertises 5V 4A versus 2A in the single-cell text. Ratings and protection unverified.
 breakout_pcb_width: 98
 breakout_pcb_height: 29
-geometry_evidence: "Nominal seller 9.8 \xD7 2.9 cm in first block before two-cell\
-  \ details, USB-A left. Tolerance unknown."
+geometry_evidence: Nominal seller 9.8 × 2.9 cm in first block before two-cell details, USB-A left. Tolerance
+  unknown.
 open_questions:
-- Confirm board tolerances, hole locations, pad pitch, polarity, connector overhangs
-  and holder clearance.
-- Trace power paths and identify charger, converter and protection devices before
-  documenting electrical limits.
+- Confirm board tolerances, hole locations, pad pitch, polarity, connector overhangs and holder clearance.
+- Trace power paths and identify charger, converter and protection devices before documenting electrical
+  limits.
+study_review:
+  checked: '2026-12-29'
+  option: 1 Channel Module
+  evidence: Live ICGOICIC listing selected 1 Channel Module. Single black 18650 holder, USB-A and Micro-USB
+    connectors, switch and edge pad pairs visible.
+electronics:
+  function: Single-cell battery holder with charge and regulated output circuitry.
+  matching_notes: Seller calls it 18650 Shield V3; other channel counts are separate products.
+  unknowns: Power routing, electrical protection, actual ratings and exact output pad positions unverified.
+components:
+- item: 18650 battery holder
+  quantity: 1
+  marking: Single cell
+  status: unmatched
+- item: USB-A socket
+  quantity: 1
+  marking: Output per seller
+  status: unmatched
+- item: Micro-USB socket
+  quantity: 1
+  marking: Input per seller
+  status: unmatched
+- item: Slide switch
+  quantity: 1
+  marking: On/off
+  status: unmatched
+- item: Output pad pairs
+  quantity: 6
+  marking: Three 5V/GND and three 3V/GND claimed
+  status: unmatched
+- item: Inductor
+  quantity: 1
+  marking: 3R3
+  status: unmatched
+supplementary_research:
+  url: https://manuals.plus/m/67a711ecacb1a2f92a5d932efbe9de56c628c747ca8da761ca6cbc7b99e14d68
+  result: AZ-Delivery V3 guide describes three 3V and three 5V outputs, but quotes 105 × 30 × 20 mm assembled
+    dimensions versus primary 98 × 29 cm-converted nominal PCB dimensions; revision and endpoints not
+    matched.

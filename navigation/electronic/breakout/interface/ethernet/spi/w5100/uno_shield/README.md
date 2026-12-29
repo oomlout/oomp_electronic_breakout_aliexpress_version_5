@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [W5100 Ethernet and microSD shield](../../../../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.8 × 53.4 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [W5100 Ethernet and microSD shield](../../../../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.8 × 53.4 mm · [Record](blue_pcb/aliexpress/) | Listing only |

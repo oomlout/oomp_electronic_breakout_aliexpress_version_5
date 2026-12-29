@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HW-233 dual slide potentiometer](../../../../../../../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml)<br>91 × 21 mm · [Record](hw_233/red_pcb/aliexpress) | Listing only |
+|  | [HW-233 dual slide potentiometer](../../../../../../../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml)<br>91 × 21 mm · [Record](hw_233/red_pcb/aliexpress/) | Listing only |

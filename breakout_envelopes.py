@@ -34,10 +34,42 @@ def matrix_windows(spec):
                            y+(i-(rows-1)/2)*pitch, z+height, radius, relief)
 
 
+def rotated_boxes(spec):
+    """Centred rectangular bodies, clockwise degrees in the top drawing."""
+    for name, colour, x, y, z, width, depth, height, degrees in spec.get("rotated_boxes", []):
+        if (not all(type(v) in (float, int) and isfinite(v)
+                    for v in (x, y, z, width, depth, height, degrees))
+                or min(width, depth, height) <= 0):
+            raise ValueError(f"Check rotated box dimensions and angle for {name}")
+        a = degrees*tau/360
+        yield name, colour, x, y, z, width, depth, height, cos(a), sin(a)
+
+
+def tab_bores(spec):
+    """One centred transverse opening per upright tab, distinct from board drills."""
+    boxes = {row[0]:row for row in spec.get("boxes", [])}
+    holes = {}
+    for name, diameter, from_top, *orientation in spec.get("tab_bores", []):
+        if orientation not in ([],["x"],["y"]):
+            raise ValueError("Specify x or y for a transverse tab bore")
+        axis = orientation[0] if orientation else "y"
+        if name not in boxes or name in holes:
+            raise ValueError("Identify each drilled tab once by box name")
+        _, _, x, y, z, width, depth, height = boxes[name]
+        if (not all(type(n) in (int,float) and isfinite(n) and n>0
+                    for n in (width, depth, height, diameter, from_top))
+                or diameter >= (width if axis=="y" else depth)
+                or not diameter/2 < from_top < height-diameter/2):
+            raise ValueError(f"Tab bore outside {name}")
+        holes[name] = (diameter/2, z+height-from_top, axis)
+    return holes
+
+
 def write_step(spec, path):
     sys.path.append(str(Path(__file__).parent / "build/cadlib"))
     try:
         from OCP.BRepPrimAPI import BRepPrimAPI_MakeBox, BRepPrimAPI_MakeCylinder
+        from OCP.BRepAlgoAPI import BRepAlgoAPI_Cut
         from OCP.gp import gp_Ax2, gp_Dir, gp_Pnt
         from OCP.Message import Message, Message_Gravity
         from OCP.Quantity import Quantity_Color, Quantity_TOC_sRGB
@@ -63,8 +95,26 @@ def write_step(spec, path):
         axis = gp_Ax2(gp_Pnt(x, -y, z), gp_Dir(0, 1, 0))
         add(name, colour, BRepPrimAPI_MakeCylinder(axis, radius, length))
 
+    bores = tab_bores(spec)
     for name, colour, x, y, z, width, depth, height in spec.get("boxes", []):
-        add(name, colour, BRepPrimAPI_MakeBox(gp_Pnt(x-width/2, -y-depth/2, z), width, depth, height))
+        solid = BRepPrimAPI_MakeBox(gp_Pnt(x-width/2, -y-depth/2, z), width, depth, height)
+        if name in bores:
+            radius, centre, direction = bores[name]
+            if direction == "x":
+                axis = gp_Ax2(gp_Pnt(x-width/2-1, -y, centre), gp_Dir(1, 0, 0))
+                length = width
+            else:
+                axis = gp_Ax2(gp_Pnt(x, -y-depth/2-1, centre), gp_Dir(0, 1, 0))
+                length = depth
+            tool = BRepPrimAPI_MakeCylinder(axis, radius, length+2)
+            solid = BRepAlgoAPI_Cut(solid.Shape(), tool.Shape())
+            if not solid.IsDone():
+                raise ValueError(f"Failed to cut tab bore for {name}")
+        add(name, colour, solid)
+    for name, colour, x, y, z, w, d, h, c, s in rotated_boxes(spec):
+        origin = gp_Pnt(x-(c*w+s*d)/2, -y+(s*w-c*d)/2, z)
+        axes = gp_Ax2(origin, gp_Dir(0, 0, 1), gp_Dir(c, -s, 0))
+        add(name, colour, BRepPrimAPI_MakeBox(axes, w, d, h))
     for name, colour, x, y, z, radius, height in [*spec.get("cylinders", []), *matrix_windows(spec)]:
         axis = gp_Ax2(gp_Pnt(x, -y, z), gp_Dir(0, 0, 1))
         add(name, colour, BRepPrimAPI_MakeCylinder(axis, radius, height))

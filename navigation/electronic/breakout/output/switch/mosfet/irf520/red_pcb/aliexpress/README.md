@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
-**[IRF520 MOS driver module](../../../../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/working.yaml)**<br>
-33.4 × 25.6 mm · Listing only
+**[IRF520 MOS driver module](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/)**<br>
+33.4 × 25.6 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/"><img width="330" alt="IRF520 MOS driver module" src="../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/working.yaml) · `electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../parts/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/README_AI.md)

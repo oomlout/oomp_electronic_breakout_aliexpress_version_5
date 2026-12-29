@@ -1,0 +1,64 @@
+breakout_pcb_height: 11.1
+breakout_pcb_width: 29.1
+description: Narrow green CAN transceiver with a fitted blue terminal block and right-angle
+  four-pin logic header.
+geometry_evidence: G3 dimensions follow PCB edges excluding the projecting logic pins.
+  Landscape, terminal left. G5 and G6 show a rectangular carrier. Description gives
+  29 × 11 mm and logic pitch 2.54 mm. Tolerances unspecified.
+identity_evidence: Xinchengbei Store single module. G5 shows one NXP device with a
+  1050-family marking. No crystal, MCP2515 or SPI connector. G6 has only six solder
+  joints. The blue VP230 module has additional bus pins.
+intake_queue_id: N240
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - CHAN is the actual first terminal legend. CANH is a plausible interpretation pending
+    continuity. Generic regulator category conflicts with chip and connector markings.
+  - Description rounds the module to 29 × 11 mm. Use the more precise G3 dimension
+    lines provisionally.
+  item: '1005012979326190'
+  observations:
+  - G6 reverse with terminal at left reads CHAN and CANL down the left, TXD, GND,
+    VCC, RXD down the right. TXD has a square pad. No mounting bores. G5 R1 reads
+    121.
+  - Description specifies fitted 2.54 mm logic pins, a 301 terminal block and 4.75–5.25
+    V supply. Treat claimed 3.3 V compatibility as unverified.
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Xinchengbei Store
+observed_interface:
+  host:
+  - TXD
+  - GND
+  - VCC
+  - RXD
+  host_pitch_mm: 2.54
+  reference: G6 solder side, blue terminal left, both rows top down
+  terminal:
+  - CHAN
+  - CANL
+open_questions:
+- Verify CHAN, terminal pitch and offsets, termination and logic levels. Confirm dimensions,
+  thickness and drills on a sample.
+part_number_aliexpress: '1005012979326190'
+sources:
+  listing: https://www.aliexpress.com/item/1005012979326190.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: can_bus
+taxonomy_5: transceiver
+taxonomy_6: tja1050
+taxonomy_7: green_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: TJA1050 standalone CAN transceiver
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012979326190.html

@@ -1,13 +1,108 @@
 breakout_pcb_height: 38
 breakout_pcb_width: 89.5
+components:
+- item: Cable contacts
+  marking: BUSY RST DC CS CLK DIN GND VCC
+  quantity: 8
+  status: unmatched
+- item: Display
+  marking: Waveshare 2.9 inch 296x128
+  quantity: 1
+  status: unmatched
+- item: Driver board
+  marking: Rev2.1 in seller photograph
+  quantity: 1
+  status: unmatched
+coordinate_system: Display face up, flex recess left; +X right, +Y down. Rear image
+  mirrored to this view.
+corner_radius_mm: 0
 description: Blue 296×128 display module with a cable connection and selectable three-wire
   or four-wire SPI.
-geometry_evidence: Seller text and dimensioned panel 1, display face with flex recess
-  at left. Millimetres, tolerances unspecified.
+electronics:
+  function: Monochrome 296 by 128 e-paper display with SPI driver board.
+  matching_notes: Seller rear photograph shows Rev2.1; manufacturer documents multiple
+    panel generations.
+  placement_assumption: Display on front and cable connector on rear.
+  unknowns: Actual panel generation, cable pin polarity, mounting bores and exact
+    connector position require verification.
+geometry_evidence:
+  reference: Waveshare manual corroborates nominal 89.5 by 38 mm driver board. Rear
+    connector row position estimated from seller gallery 2 and mirrored to the front
+    view; pitch 2 mm from manufacturer connector description. Rectangular outline
+    omits the flex recess. 1.6 mm thickness and square corners are illustrative. Verify
+    holes, recess, actual connector positions and thickness.
+  registration: Seller text and dimensioned panel 1, display face with flex recess
+    at left. Millimetres, tolerances unspecified.
 identity_evidence: Single black and white module. Zoomed gallery 2 reads Waveshare,
   Rev2.1, 296×128 Pixel. Eight-position cable connector and no GPIO socket, unlike
   the registered 250×122 HAT.
 intake_queue_id: N046
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: back
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Cable contacts
+    label_edge: right
+    location_basis: Rear gallery photo and nominal 2 mm connector pitch. Projected
+      into display-face coordinates, actual joint centres require verification.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 87.5
+    - 11.4
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2
+    ref: J1
+    signals:
+    - BUSY
+    - RST
+    - DC
+    - CS
+    - CLK
+    - DIN
+    - GND
+    - VCC
+  kind: mixed
+  mask: Blue
+  model_note: Nominal rectangular outline and approximate connector positions. Flex
+    recess and mounting details omitted.
+  mounting_note: Four corner fasteners are visible. Bore sizes and all centre offsets
+    remain unverified, so holes are omitted.
+  numbering: Rear connector top to bottom, projected to front.
+  orientation: Display face up, flex recess left; connector is on rear near right
+    edge.
+  pin_descriptions:
+    BUSY: Busy status output. Confirm polarity for the screen revision.
+    CLK: SPI clock input.
+    CS: SPI chip select, active low.
+    DC: Data or command select.
+    DIN: SPI data input, MOSI.
+    GND: Ground return.
+    RST: External reset input, active low according to seller.
+    VCC: Module supply; verify board revision and supply compatibility.
+  pinout_note: Check connector orientation and panel generation before wiring.
+  placement: Contact markers only, no cable or socket body.
+  row_order: BUSY RST DC CS CLK DIN GND VCC
+  survey:
+  - - Orientation
+    - Flex at left
+  - - Screen
+    - 296 x 128
+  - - Rear cable
+    - Eight positions
+  - - Scope
+    - Approximate connector
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +119,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Raspberry Pi Store
+mounting_holes: []
 observed_interface:
   reference: Gallery 2 reverse, white plug left. Functions from seller table.
   signals:
@@ -54,6 +150,29 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S333e9ffd73b649e0b007ed91f687e476Q.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005007907871888.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Raspberry Pi Store listing shows the blue Waveshare 296 by 128 black-and-white
+    module, with display flex at left and four visible corner fasteners. The single
+    product has no variant selector.
+  option: 2.9inch e-Paper Module, black and white
+supplementary_reviews:
+- checked: '2026-12-29'
+  next_check: Check selected board revision and physical connector joints and mounting
+    holes against a sample.
+  option: 2.9inch e-Paper Module, black and white
+  primary: https://www.aliexpress.com/item/1005007907871888.html
+  question: Check outline, connector and pixel pitch against the manufacturer.
+  sources:
+  - finding: Manufacturer gives 89.5 by 38 mm board, 66.89 by 29.05 mm active area,
+      pixel pitch 0.227 by 0.226 mm and a 2 mm pitch eight-pin cable socket. Screen
+      and driver board revisions are separate.
+    match: 2.9 inch 296 by 128 monochrome module, 89.5 by 38 mm driver board and eight-pin
+      cable. The selected listing shows Rev2.1.
+    status: matched
+    url: https://www.waveshare.com/wiki/2.9inch_e-Paper_Module_Manual
+    use: Outline, cable connector pitch and display geometry corroboration. Retain
+      seller conflict about 0.138 mm pixel pitch.
 taxonomy_1: electronic
 taxonomy_10: monochrome
 taxonomy_11: blue_pcb
@@ -69,6 +188,7 @@ taxonomy_6: spi
 taxonomy_7: waveshare
 taxonomy_8: module
 taxonomy_9: 296x128
+thickness_mm: 1.6
 title: Waveshare 2.9 inch monochrome e-Paper Module Rev2.1
 variant: 2.9inch e-Paper Module, black and white
 webpage_aliexpress: https://www.aliexpress.com/item/1005007907871888.html

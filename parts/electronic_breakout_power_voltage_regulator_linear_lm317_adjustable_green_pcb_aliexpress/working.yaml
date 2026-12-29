@@ -1,0 +1,2898 @@
+bip_39_2_word_array:
+- lyrics
+- abuse
+bip_39_2_word_no_space: lyricsabuse
+bip_39_2_word_space: lyrics abuse
+bip_39_2_word_underscore: lyrics_abuse
+bip_39_3_word_array:
+- lyrics
+- abuse
+- elite
+bip_39_3_word_no_space: lyricsabuseelite
+bip_39_3_word_space: lyrics abuse elite
+bip_39_3_word_underscore: lyrics_abuse_elite
+bip_39_4_word_array:
+- lyrics
+- abuse
+- elite
+- dismiss
+bip_39_4_word_no_space: lyricsabuseelitedismiss
+bip_39_4_word_space: lyrics abuse elite dismiss
+bip_39_4_word_underscore: lyrics_abuse_elite_dismiss
+bip_39_full_array:
+- lyrics
+- abuse
+- elite
+- dismiss
+- planet
+- stem
+- buyer
+- load
+- cloud
+- dismiss
+- wrap
+- slot
+bip_39_full_no_space: lyricsabuseelitedismissplanetstembuyerloadclouddismisswrapslot
+bip_39_full_space: lyrics abuse elite dismiss planet stem buyer load cloud dismiss
+    wrap slot
+bip_39_full_underscore: lyrics_abuse_elite_dismiss_planet_stem_buyer_load_cloud_dismiss_wrap_slot
+breakout_pcb_height: 36
+breakout_pcb_width: 61.5
+components:
+-   item: Blue screw terminal
+    marking: JX02 and JX01
+    quantity: 2
+    status: unmatched
+-   item: Meter socket
+    marking: + - +9 per G3 callouts
+    quantity: 1
+    status: unmatched
+-   item: Adjustable regulator
+    marking: LM317 silk
+    quantity: 1
+    status: unmatched
+-   item: Fixed regulator
+    marking: 7809 silk
+    quantity: 1
+    status: unmatched
+-   item: Finned heatsink
+    marking: Black, screw mounting
+    quantity: 1
+    status: unmatched
+-   item: Rotary potentiometer
+    marking: Possible B50K
+    quantity: 1
+    status: unmatched
+-   item: Rectifier bridge
+    marking: 3 A annotation, part unknown
+    quantity: 1
+    status: unmatched
+-   item: Electrolytic C1
+    marking: "2200 \xB5F 50 V"
+    quantity: 1
+    status: unmatched
+-   item: Smaller electrolytics
+    marking: "One appears 10 \xB5F"
+    quantity: 2
+    status: unmatched
+-   item: Disc capacitor
+    marking: 104 silk
+    quantity: 1
+    status: unmatched
+-   item: Rectifier diode
+    marking: RL207 silk
+    quantity: 1
+    status: unmatched
+-   item: Small transistor
+    marking: Q1 silk
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: Red LED
+    quantity: 1
+    status: unmatched
+-   item: Axial resistor
+    marking: R1 R2 R3
+    quantity: 3
+    status: unmatched
+coordinate_system: G3 component side with knob at top and output left. mm right and
+    down from upper left. H offsets from centre Y up. G4 knob at upper right with
+    X reflected once.
+corner_radius_mm: 0
+description: Green regulator assembly with a finned heatsink, rotary control, two
+    screw terminal pairs and three-pin meter port.
+directory: parts/electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+electronics:
+    function: Adjustable linear supply with input bridge and meter interface.
+    matching_notes: OOMP electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+        close to observed screw pairs, 5 vs 5.08 and exact bodies unresolved. Upright
+        electronic_connector_jst_xh_2_5_mm_pitch_through_hole_3_pin_jst_b3b_xh_a possible
+        but keying and 2.50 vs 2.54 uncertain. OOMP L7809CV DG 2.54 grid and RL207
+        10.16 candidate, not maker matches. No local LM317 match.
+    placement_assumption: Knob projects above top outline. Output left. Input right.
+        Six heatsink fins behind regulator.
+    unknowns: Check meter order and supply capacity, terminal polarity, bridge type,
+        keying, transistor and adjustment behaviour, shaft and heatsink projections.
+geometry_evidence:
+    holes: "G4 H1 at 458,377 H2 at 125,349 project to 22.81,14.02 and 49.38,31.69.\
+        \ Approximate rim spans H1 x443\u2013476 y365\u2013390 H2 x109\u2013141 y336\u2013\
+        362. Estimated 2.88\u20133.14 mm. G3 component side under light perspective\
+        \ x118\u2013663 y325\u2013647 shows H1 324,450 H2 558,606 corresponding to\
+        \ 23.25,13.98 and 49.65,31.42. Use 3 mm and verify rims, plating and screw\
+        \ access. Soldered heatsink tabs excluded."
+    parts: Potentiometer centre X10, shaft above board. G3 knob diameter roughly 16
+        length 18 and neck roughly 6. From G2/G5 six fins including sides. Heatsink
+        feet X18.2 and 36.3 near Y30.2. REG leads and bridge contacts on G4. AUX contacts
+        run down page. D leads 10.08 mm span supports RL207 family. Confirm chip markings,
+        tab isolation and wiring. Resistor bands uncertain. No evidence for complete
+        protection circuit.
+    registration: Gallery 2 and panel 2 PCB edge arrows, component side knob at top
+        with heatsink below. Two bores confirmed on reverse panel 4. Assembly envelope
+        is separate. Tolerance unknown.
+    scale: "G2 arrows and G4 four bare corners. G6 62 \xD7 38 \xD7 30 assembled excluding\
+        \ handle distinct. G4 held out 7809 end pins project 5.123 versus 5.08 candidate,\
+        \ 0.55 mm threshold for three-pixel centre estimates. Other regulator 5.135\
+        \ mm. JX02 interval 5.186 and JX01 5.205. Meter span 5.088, individual X gaps\
+        \ 2.643 and 2.441. Regularize each row at measured mean, retain unknown drills.\
+        \ Square corners and assumed 1.6 thickness. No board material or tolerance\
+        \ confirmed."
+hole_diameter_mm: 3
+id: electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+id_no_class: electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+id_no_size: electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+id_no_type: electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+identity_evidence: Selected 1pcs. Galleries 1-5 and panels 2-4 show the same finned
+    board, LM317 silkscreen, two offset holes, output JX02 and input JX01.
+intake_queue_id: N027
+interface:
+    body_rgb:
+    - 0.06
+    - 0.41
+    - 0.25
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Blue screw terminal
+        label_edge: left
+        location_basis: G4 right pair reflected. JX02. G3 plus at top.
+        location_only: true
+        marker_mm: 1.85
+        pad1_mm:
+        - 3.93
+        - 27.94
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.19
+        ref: J1
+        signals:
+        - OUTP
+        - OUTN
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Blue screw terminal
+        label_edge: right
+        location_basis: G4 left pair reflected. JX01 adjacent bridge.
+        location_only: true
+        marker_mm: 1.85
+        pad1_mm:
+        - 57.16
+        - 27.9
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.2
+        ref: J2
+        ref_pin: 1
+        signals:
+        - IN1
+        - IN2
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Meter socket
+        label_edge: top
+        location_basis: G4 central top sockets mirrored. G3 annotations.
+        location_only: true
+        marker_mm: 1.23
+        pad1_mm:
+        - 24.39
+        - 4.78
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - SENSE
+        - RETURN
+        - AUX9
+    kind: mixed
+    mask: Green
+    model_note: Seven solder locations only. Drills, heat and clearance unverified.
+    mounting_note: Keep access to H1 and H2. Verify tab isolation.
+    numbering: Sides top down. Meter left to right.
+    orientation: Parts up. Adjustment knob at top.
+    pin_descriptions:
+        AUX9: Meter supply, verify
+        IN1: Bridge input, verify
+        IN2: Bridge input, verify
+        OUTN: DC output return
+        OUTP: DC output positive
+        RETURN: Meter return, check
+        SENSE: Meter sense, check
+    pin_names:
+        AUX9: '+9'
+        OUTN: OUT-
+        OUTP: OUT+
+        RETURN: '-'
+        SENSE: +
+    pinout_note: Verify supply type, polarity and meter pins. Seller ratings are unconfirmed.
+    placement: Side openings and top socket.
+    row_order: JX02 out, JX01 in, then meter.
+    survey:
+    -   - Output
+        - JX02 left
+    -   - Input
+        - JX01 right
+    -   - Meter
+        - Check +9 supply
+    -   - Control
+        - Appears B50K
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Panel 6 assembled size is 62 x 38 x 30 mm excluding handle. PCB arrows in gallery
+        2 give 61.5 x 36 mm. Panel 7 mentions both LM317 and LM117.
+    item: '1005013158374651'
+    observations:
+    - Gallery 1 capacitor reads 2200 uF 50 V. Panel 3 shows 7809, RL207, LED, Q1,
+        SKU:0115 and a bridge identified by seller as 3 A. Main regulator face hidden.
+        Panel 6 describes protection against loss of potentiometer wiper contact.
+    - Seller claims 1.25-37 V DC output and 3-40 V input. Panel 8 states 5 mA to 1.5
+        A recommended, 2.2 A maximum and 3-40 V differential. Do not treat as tested
+        limits.
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105813336 Store
+md5: 856025201faa5faa87dc172be7ebf866
+md5_10: 856025201f
+md5_10_upper: 856025201F
+md5_5: '85602'
+md5_5_upper: '85602'
+md5_6: '856025'
+md5_6_alpha: 57city
+md5_6_alpha_legacy: 57cit
+md5_6_alpha_upper: 57CITY
+md5_6_upper: '856025'
+mounting_holes:
+-   - -7.94
+    - 3.98
+-   - 18.63
+    - -13.69
+name: Electronic Breakout Power Voltage Regulator Linear Lm317 Adjustable Green Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Power Voltage Regulator Linear Lm317 Adjustable
+    Green Pcb Aliexpress
+name_no_size: Electronic Breakout Power Voltage Regulator Linear Lm317 Adjustable
+    Green Pcb Aliexpress
+name_no_type: Electronic Breakout Power Voltage Regulator Linear Lm317 Adjustable
+    Green Pcb Aliexpress
+name_proper: Electronic Breakout Power Voltage Regulator Linear Lm317 Adjustable Green
+    Pcb Aliexpress
+name_space: electronic breakout power voltage regulator linear lm317 adjustable green
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER VOLTAGE REGULATOR LINEAR LM317 ADJUSTABLE GREEN
+    PCB ALIEXPRESS
+observed_interface:
+    functions: JX02 DC output, JX01 seller AC/DC input. Verify input polarity and
+        meter return.
+    meter_left_to_right: + - +9
+    reference: Panel 3 knob up. JX02 left with upper +, JX01 right by bridge. Meter
+        connector across upper edge.
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: lyrics abuse elite dismiss
+            bip_39_4_word_underscore: lyrics_abuse_elite_dismiss
+            breakout_pcb_height: 36
+            breakout_pcb_width: 61.5
+            components:
+            -   item: Blue screw terminal
+                marking: JX02 and JX01
+                quantity: 2
+                status: unmatched
+            -   item: Meter socket
+                marking: + - +9 per G3 callouts
+                quantity: 1
+                status: unmatched
+            -   item: Adjustable regulator
+                marking: LM317 silk
+                quantity: 1
+                status: unmatched
+            -   item: Fixed regulator
+                marking: 7809 silk
+                quantity: 1
+                status: unmatched
+            -   item: Finned heatsink
+                marking: Black, screw mounting
+                quantity: 1
+                status: unmatched
+            -   item: Rotary potentiometer
+                marking: Possible B50K
+                quantity: 1
+                status: unmatched
+            -   item: Rectifier bridge
+                marking: 3 A annotation, part unknown
+                quantity: 1
+                status: unmatched
+            -   item: Electrolytic C1
+                marking: "2200 \xB5F 50 V"
+                quantity: 1
+                status: unmatched
+            -   item: Smaller electrolytics
+                marking: "One appears 10 \xB5F"
+                quantity: 2
+                status: unmatched
+            -   item: Disc capacitor
+                marking: 104 silk
+                quantity: 1
+                status: unmatched
+            -   item: Rectifier diode
+                marking: RL207 silk
+                quantity: 1
+                status: unmatched
+            -   item: Small transistor
+                marking: Q1 silk
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: Red LED
+                quantity: 1
+                status: unmatched
+            -   item: Axial resistor
+                marking: R1 R2 R3
+                quantity: 3
+                status: unmatched
+            coordinate_system: G3 component side with knob at top and output left.
+                mm right and down from upper left. H offsets from centre Y up. G4
+                knob at upper right with X reflected once.
+            corner_radius_mm: 0
+            description: Green regulator assembly with a finned heatsink, rotary control,
+                two screw terminal pairs and three-pin meter port.
+            directory: parts\electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+            electronics:
+                function: Adjustable linear supply with input bridge and meter interface.
+                matching_notes: OOMP electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+                    close to observed screw pairs, 5 vs 5.08 and exact bodies unresolved.
+                    Upright electronic_connector_jst_xh_2_5_mm_pitch_through_hole_3_pin_jst_b3b_xh_a
+                    possible but keying and 2.50 vs 2.54 uncertain. OOMP L7809CV DG
+                    2.54 grid and RL207 10.16 candidate, not maker matches. No local
+                    LM317 match.
+                placement_assumption: Knob projects above top outline. Output left.
+                    Input right. Six heatsink fins behind regulator.
+                unknowns: Check meter order and supply capacity, terminal polarity,
+                    bridge type, keying, transistor and adjustment behaviour, shaft
+                    and heatsink projections.
+            geometry_evidence:
+                holes: "G4 H1 at 458,377 H2 at 125,349 project to 22.81,14.02 and\
+                    \ 49.38,31.69. Approximate rim spans H1 x443\u2013476 y365\u2013\
+                    390 H2 x109\u2013141 y336\u2013362. Estimated 2.88\u20133.14 mm.\
+                    \ G3 component side under light perspective x118\u2013663 y325\u2013\
+                    647 shows H1 324,450 H2 558,606 corresponding to 23.25,13.98 and\
+                    \ 49.65,31.42. Use 3 mm and verify rims, plating and screw access.\
+                    \ Soldered heatsink tabs excluded."
+                parts: Potentiometer centre X10, shaft above board. G3 knob diameter
+                    roughly 16 length 18 and neck roughly 6. From G2/G5 six fins including
+                    sides. Heatsink feet X18.2 and 36.3 near Y30.2. REG leads and
+                    bridge contacts on G4. AUX contacts run down page. D leads 10.08
+                    mm span supports RL207 family. Confirm chip markings, tab isolation
+                    and wiring. Resistor bands uncertain. No evidence for complete
+                    protection circuit.
+                registration: Gallery 2 and panel 2 PCB edge arrows, component side
+                    knob at top with heatsink below. Two bores confirmed on reverse
+                    panel 4. Assembly envelope is separate. Tolerance unknown.
+                scale: "G2 arrows and G4 four bare corners. G6 62 \xD7 38 \xD7 30\
+                    \ assembled excluding handle distinct. G4 held out 7809 end pins\
+                    \ project 5.123 versus 5.08 candidate, 0.55 mm threshold for three-pixel\
+                    \ centre estimates. Other regulator 5.135 mm. JX02 interval 5.186\
+                    \ and JX01 5.205. Meter span 5.088, individual X gaps 2.643 and\
+                    \ 2.441. Regularize each row at measured mean, retain unknown\
+                    \ drills. Square corners and assumed 1.6 thickness. No board material\
+                    \ or tolerance confirmed."
+            hole_diameter_mm: 3
+            identity_evidence: Selected 1pcs. Galleries 1-5 and panels 2-4 show the
+                same finned board, LM317 silkscreen, two offset holes, output JX02
+                and input JX01.
+            intake_queue_id: N027
+            interface:
+                body_rgb:
+                - 0.06
+                - 0.41
+                - 0.25
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Blue screw terminal
+                    label_edge: left
+                    location_basis: G4 right pair reflected. JX02. G3 plus at top.
+                    location_only: true
+                    marker_mm: 1.85
+                    pad1_mm:
+                    - 3.93
+                    - 27.94
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.19
+                    ref: J1
+                    signals:
+                    - OUTP
+                    - OUTN
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Blue screw terminal
+                    label_edge: right
+                    location_basis: G4 left pair reflected. JX01 adjacent bridge.
+                    location_only: true
+                    marker_mm: 1.85
+                    pad1_mm:
+                    - 57.16
+                    - 27.9
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.2
+                    ref: J2
+                    ref_pin: 1
+                    signals:
+                    - IN1
+                    - IN2
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Meter socket
+                    label_edge: top
+                    location_basis: G4 central top sockets mirrored. G3 annotations.
+                    location_only: true
+                    marker_mm: 1.23
+                    pad1_mm:
+                    - 24.39
+                    - 4.78
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - SENSE
+                    - RETURN
+                    - AUX9
+                kind: mixed
+                mask: Green
+                model_note: Seven solder locations only. Drills, heat and clearance
+                    unverified.
+                mounting_note: Keep access to H1 and H2. Verify tab isolation.
+                numbering: Sides top down. Meter left to right.
+                orientation: Parts up. Adjustment knob at top.
+                pin_descriptions:
+                    AUX9: Meter supply, verify
+                    IN1: Bridge input, verify
+                    IN2: Bridge input, verify
+                    OUTN: DC output return
+                    OUTP: DC output positive
+                    RETURN: Meter return, check
+                    SENSE: Meter sense, check
+                pin_names:
+                    AUX9: '+9'
+                    OUTN: OUT-
+                    OUTP: OUT+
+                    RETURN: '-'
+                    SENSE: +
+                pinout_note: Verify supply type, polarity and meter pins. Seller ratings
+                    are unconfirmed.
+                placement: Side openings and top socket.
+                row_order: JX02 out, JX01 in, then meter.
+                survey:
+                -   - Output
+                    - JX02 left
+                -   - Input
+                    - JX01 right
+                -   - Meter
+                    - Check +9 supply
+                -   - Control
+                    - Appears B50K
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Panel 6 assembled size is 62 x 38 x 30 mm excluding handle. PCB
+                    arrows in gallery 2 give 61.5 x 36 mm. Panel 7 mentions both LM317
+                    and LM117.
+                item: '1005013158374651'
+                observations:
+                - Gallery 1 capacitor reads 2200 uF 50 V. Panel 3 shows 7809, RL207,
+                    LED, Q1, SKU:0115 and a bridge identified by seller as 3 A. Main
+                    regulator face hidden. Panel 6 describes protection against loss
+                    of potentiometer wiper contact.
+                - Seller claims 1.25-37 V DC output and 3-40 V input. Panel 8 states
+                    5 mA to 1.5 A recommended, 2.2 A maximum and 3-40 V differential.
+                    Do not treat as tested limits.
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105813336 Store
+            md5: 856025201faa5faa87dc172be7ebf866
+            md5_6_alpha: 57city
+            md5_6_alpha_legacy: 57cit
+            md5_6_alpha_upper: 57CITY
+            mounting_holes:
+            -   - -7.94
+                - 3.98
+            -   - 18.63
+                - -13.69
+            name: electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+            name_proper: Electronic Breakout Power Voltage Regulator Linear Lm317
+                Adjustable Green Pcb Aliexpress
+            name_space: electronic breakout power voltage regulator linear lm317 adjustable
+                green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER VOLTAGE REGULATOR LINEAR LM317 ADJUSTABLE
+                GREEN PCB ALIEXPRESS
+            observed_interface:
+                functions: JX02 DC output, JX01 seller AC/DC input. Verify input polarity
+                    and meter return.
+                meter_left_to_right: + - +9
+                reference: Panel 3 knob up. JX02 left with upper +, JX01 right by
+                    bridge. Meter connector across upper edge.
+            open_questions:
+            - Check bore centres, screw orientation, terminal and meter pitches, actual
+                regulator, input type and limits, heatsink and knob projections.
+            part_number_aliexpress: '1005013158374651'
+            photo_metrology:
+                corroboration:
+                -   error_mm: 0.05
+                    independent: false
+                    mm: 5
+                    option: 1pcs
+                    source: OOMP two-way blue 5 mm candidate, alternative 5.08
+                    span:
+                    - J1.1
+                    - J1.2
+                -   error_mm: 0.05
+                    independent: false
+                    mm: 5
+                    option: 1pcs
+                    source: OOMP two-way blue 5 mm candidate, alternative 5.08
+                    span:
+                    - J2.1
+                    - J2.2
+                -   error_mm: 0.05
+                    independent: false
+                    mm: 5
+                    option: 1pcs
+                    source: OOMP JST XH candidate, alternatively 2.54 pitch
+                    span:
+                    - J3.1
+                    - J3.3
+                -   error_mm: 0.05
+                    independent: false
+                    mm: 5.08
+                    option: 1pcs
+                    source: TO-220 shape versus 2.54 pitch candidate
+                    span:
+                    - REG.1
+                    - REG.3
+                views:
+                -   bounds_px:
+                    -   - 254
+                        - 104
+                    -   - 739
+                        - 409
+                    -   - 511
+                        - 686
+                    -   - 3
+                        - 312
+                    error_px: 3
+                    face: rear
+                    image: G4 gallery-04.avif also D4, 800 square
+                    option: 1pcs
+                    plane:
+                        check_span_mm: 5.08
+                        check_span_px:
+                        -   - 406
+                            - 222
+                        -   - 375
+                            - 253
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 61.5
+                            - 0
+                        -   - 61.5
+                            - 36
+                        -   - 0
+                            - 36
+                        px:
+                        -   - 254
+                            - 104
+                        -   - 739
+                            - 409
+                        -   - 511
+                            - 686
+                        -   - 3
+                            - 312
+                    points_px:
+                        AUX.1:
+                        - 406
+                        - 222
+                        AUX.2:
+                        - 390
+                        - 238
+                        AUX.3:
+                        - 375
+                        - 253
+                        BR.1:
+                        - 207
+                        - 294
+                        BR.2:
+                        - 179
+                        - 271
+                        BR.3:
+                        - 149
+                        - 254
+                        BR.4:
+                        - 120
+                        - 234
+                        C.1:
+                        - 231
+                        - 180
+                        C.2:
+                        - 292
+                        - 219
+                        C.3:
+                        - 539
+                        - 530
+                        C.4:
+                        - 584
+                        - 561
+                        D.1:
+                        - 252
+                        - 316
+                        D.2:
+                        - 178
+                        - 381
+                        H1:
+                        - 458
+                        - 377
+                        H2:
+                        - 125
+                        - 349
+                        HS.1:
+                        - 387
+                        - 520
+                        HS.2:
+                        - 238
+                        - 411
+                        J1.1:
+                        - 530
+                        - 592
+                        J1.2:
+                        - 495
+                        - 635
+                        J2.1:
+                        - 96
+                        - 284
+                        J2.2:
+                        - 56
+                        - 316
+                        J3.1:
+                        - 504
+                        - 308
+                        J3.2:
+                        - 482
+                        - 295
+                        J3.3:
+                        - 462
+                        - 283
+                        POT.1:
+                        - 678
+                        - 401
+                        POT.2:
+                        - 634
+                        - 372
+                        POT.3:
+                        - 592
+                        - 348
+                        POT.4:
+                        - 644
+                        - 444
+                        POT.5:
+                        - 599
+                        - 408
+                        POT.6:
+                        - 557
+                        - 387
+                        REG.1:
+                        - 363
+                        - 448
+                        REG.2:
+                        - 342
+                        - 434
+                        REG.3:
+                        - 319
+                        - 420
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                    source: G2 edges with knob uppermost. Start near capacitor at
+                        upper left of reverse. Compare the 7809 package outer leads
+                        against local candidate, independent of corners. JX02 appears
+                        on right of reverse.
+            sources:
+                listing: https://www.aliexpress.com/item/1005013158374651.html
+            study_geometry:
+                basis: "G1\u20135 envelopes only. Six fins, block openings and screw\
+                    \ discs, meter walls, smooth handle, capacitor cans, regulator\
+                    \ bodies and selected solder joints. TO-220-3_Vertical candidate\
+                    \ geometry including tab holes. Main hole covered by screw. Knob\
+                    \ length, screw profiles, shaft projection, component heights,\
+                    \ colours, lead details, remaining small parts and heat clearances\
+                    \ illustrative or omitted. Nominal case height near 30 including\
+                    \ rear ends. Marker size and relief for printing only."
+                boxes:
+                -   - Bridge
+                    - charcoal
+                    - 53.82
+                    - 21.78
+                    - 0
+                    - 15.1
+                    - 4.3
+                    - 14
+                -   - Reg
+                    - charcoal
+                    - 27.2
+                    - 25.47
+                    - 3
+                    - 10.25
+                    - 4.44
+                    - 9.95
+                -   - Tab
+                    - silver
+                    - 27.2
+                    - 27.05
+                    - 12.95
+                    - 10.25
+                    - 1.27
+                    - 5.825
+                -   - Reg9
+                    - charcoal
+                    - 38.25
+                    - 4.98
+                    - 3
+                    - 4.44
+                    - 10.25
+                    - 9.95
+                -   - Tab9
+                    - silver
+                    - 36.67
+                    - 4.98
+                    - 12.95
+                    - 1.27
+                    - 10.25
+                    - 5.825
+                -   - Web
+                    - charcoal
+                    - 27.25
+                    - 28.56
+                    - 0
+                    - 25.7
+                    - 1.7
+                    - 26
+                -   - PotWafer
+                    - amber
+                    - 10.1
+                    - 11.05
+                    - 1
+                    - 16
+                    - 1
+                    - 16
+                -   - LEDbase
+                    - red
+                    - 28.15
+                    - 12.82
+                    - 0
+                    - 3.35
+                    - 2
+                    - 1
+                -   - C2
+                    - yellow
+                    - 42.45
+                    - 3.49
+                    - 0
+                    - 1.52
+                    - 5.44
+                    - 6.24
+                -   - Transistor
+                    - charcoal
+                    - 19.1
+                    - 18.7
+                    - 1
+                    - 5.1
+                    - 3.8
+                    - 5
+                -   - MeterBase
+                    - ivory
+                    - 26.93
+                    - 4.78
+                    - 0
+                    - 10.3
+                    - 5.8
+                    - 1.6
+                -   - MeterWall
+                    - ivory
+                    - 26.93
+                    - 2.28
+                    - 1.6
+                    - 10.3
+                    - 0.8
+                    - 5.44
+                -   - Fin0
+                    - charcoal
+                    - 14.76
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Fin1
+                    - charcoal
+                    - 19.75
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Fin2
+                    - charcoal
+                    - 24.74
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Fin3
+                    - charcoal
+                    - 29.73
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Fin4
+                    - charcoal
+                    - 34.72
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Fin5
+                    - charcoal
+                    - 39.71
+                    - 33.32
+                    - 0
+                    - 0.72
+                    - 7.82
+                    - 26
+                -   - Side0
+                    - charcoal
+                    - 14.76
+                    - 23.62
+                    - 0
+                    - 0.72
+                    - 8.18
+                    - 26
+                -   - Side1
+                    - charcoal
+                    - 39.71
+                    - 23.62
+                    - 0
+                    - 0.72
+                    - 8.18
+                    - 26
+                -   - Vent0
+                    - graphite
+                    - 52.01
+                    - 9.45
+                    - 25.95
+                    - 14.0201
+                    - 0.18
+                    - 0.04
+                -   - Vent1
+                    - graphite
+                    - 4.54
+                    - 17.1
+                    - 12.75
+                    - 8.038400000000001
+                    - 0.18
+                    - 0.04
+                -   - Vent2
+                    - graphite
+                    - 27.2
+                    - 19.45
+                    - 9.05
+                    - 4.0977
+                    - 0.18
+                    - 0.04
+                -   - Wing0
+                    - ivory
+                    - 22.18
+                    - 5.18
+                    - 1.6
+                    - 0.8
+                    - 5
+                    - 5.44
+                -   - Latch0
+                    - ivory
+                    - 23.32
+                    - 7.3
+                    - 1.6
+                    - 1.48
+                    - 0.76
+                    - 4.54
+                -   - Wing1
+                    - ivory
+                    - 31.68
+                    - 5.18
+                    - 1.6
+                    - 0.8
+                    - 5
+                    - 5.44
+                -   - Latch1
+                    - ivory
+                    - 30.54
+                    - 7.3
+                    - 1.6
+                    - 1.48
+                    - 0.76
+                    - 4.54
+                -   - Meter0
+                    - silver
+                    - 24.39
+                    - 4.78
+                    - 1.6
+                    - 0.64
+                    - 0.64
+                    - 4.88
+                -   - MainLead0
+                    - silver
+                    - 24.67
+                    - 25.91
+                    - 0
+                    - 0.87
+                    - 0.56
+                    - 3
+                -   - AuxLead0
+                    - silver
+                    - 38.58
+                    - 2.4
+                    - 0
+                    - 0.56
+                    - 0.87
+                    - 3
+                -   - Meter1
+                    - silver
+                    - 26.93
+                    - 4.78
+                    - 1.6
+                    - 0.64
+                    - 0.64
+                    - 4.88
+                -   - MainLead1
+                    - silver
+                    - 27.21
+                    - 25.91
+                    - 0
+                    - 0.87
+                    - 0.56
+                    - 3
+                -   - AuxLead1
+                    - silver
+                    - 38.58
+                    - 4.94
+                    - 0
+                    - 0.56
+                    - 0.87
+                    - 3
+                -   - Meter2
+                    - silver
+                    - 29.47
+                    - 4.78
+                    - 1.6
+                    - 0.64
+                    - 0.64
+                    - 4.88
+                -   - MainLead2
+                    - silver
+                    - 29.75
+                    - 25.91
+                    - 0
+                    - 0.87
+                    - 0.56
+                    - 3
+                -   - AuxLead2
+                    - silver
+                    - 38.58
+                    - 7.48
+                    - 0
+                    - 0.56
+                    - 0.87
+                    - 3
+                -   - Block0
+                    - blue
+                    - 3.93
+                    - 30.5
+                    - 0
+                    - 8.54
+                    - 10.27
+                    - 9.12
+                -   - Port0
+                    - graphite
+                    - -0.38
+                    - 27.94
+                    - 1
+                    - 0.08
+                    - 3.7
+                    - 4.16
+                -   - Slot0
+                    - charcoal
+                    - 3.93
+                    - 27.94
+                    - 9.47
+                    - 2.25
+                    - 0.35
+                    - 0.05
+                -   - Port1
+                    - graphite
+                    - -0.38
+                    - 33.13
+                    - 1
+                    - 0.08
+                    - 3.7
+                    - 4.16
+                -   - Slot1
+                    - charcoal
+                    - 3.93
+                    - 33.13
+                    - 9.47
+                    - 2.25
+                    - 0.35
+                    - 0.05
+                -   - Block1
+                    - blue
+                    - 57.16
+                    - 30.5
+                    - 0
+                    - 8.54
+                    - 10.27
+                    - 9.12
+                -   - Port2
+                    - graphite
+                    - 61.47
+                    - 27.9
+                    - 1
+                    - 0.08
+                    - 3.7
+                    - 4.16
+                -   - Slot2
+                    - charcoal
+                    - 57.16
+                    - 27.9
+                    - 9.47
+                    - 2.25
+                    - 0.35
+                    - 0.05
+                -   - Port3
+                    - graphite
+                    - 61.47
+                    - 33.1
+                    - 1
+                    - 0.08
+                    - 3.7
+                    - 4.16
+                -   - Slot3
+                    - charcoal
+                    - 57.16
+                    - 33.1
+                    - 9.47
+                    - 2.25
+                    - 0.35
+                    - 0.05
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - LED
+                    - red
+                    - 28.15
+                    - 12.82
+                    - 1
+                    - 1.75
+                    - 5.15
+                -   - Cap0
+                    - charcoal
+                    - 52.01
+                    - 9.45
+                    - 0
+                    - 8.93
+                    - 25.7
+                -   - Top0
+                    - silver
+                    - 52.01
+                    - 9.45
+                    - 25.7
+                    - 7.41
+                    - 0.25
+                -   - Cap1
+                    - charcoal
+                    - 4.54
+                    - 17.1
+                    - 0
+                    - 5.12
+                    - 12.5
+                -   - Top1
+                    - silver
+                    - 4.54
+                    - 17.1
+                    - 12.5
+                    - 4.25
+                    - 0.25
+                -   - Cap2
+                    - charcoal
+                    - 27.2
+                    - 19.45
+                    - 0
+                    - 2.61
+                    - 8.8
+                -   - Top2
+                    - silver
+                    - 27.2
+                    - 19.45
+                    - 8.8
+                    - 2.17
+                    - 0.25
+                -   - Recess0
+                    - graphite
+                    - 3.93
+                    - 27.94
+                    - 9.12
+                    - 1.98
+                    - 0.08
+                -   - Screw0
+                    - silver
+                    - 3.93
+                    - 27.94
+                    - 9.2
+                    - 1.51
+                    - 0.27
+                -   - Recess1
+                    - graphite
+                    - 3.93
+                    - 33.13
+                    - 9.12
+                    - 1.98
+                    - 0.08
+                -   - Screw1
+                    - silver
+                    - 3.93
+                    - 33.13
+                    - 9.2
+                    - 1.51
+                    - 0.27
+                -   - Recess2
+                    - graphite
+                    - 57.16
+                    - 27.9
+                    - 9.12
+                    - 1.98
+                    - 0.08
+                -   - Screw2
+                    - silver
+                    - 57.16
+                    - 27.9
+                    - 9.2
+                    - 1.51
+                    - 0.27
+                -   - Recess3
+                    - graphite
+                    - 57.16
+                    - 33.1
+                    - 9.12
+                    - 1.98
+                    - 0.08
+                -   - Screw3
+                    - silver
+                    - 57.16
+                    - 33.1
+                    - 9.2
+                    - 1.51
+                    - 0.27
+                -   - Joint0
+                    - silver
+                    - 3.97
+                    - 27.94
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint1
+                    - silver
+                    - 3.88
+                    - 33.12
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint2
+                    - silver
+                    - 57.07
+                    - 27.9
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint3
+                    - silver
+                    - 57.24
+                    - 33.11
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint4
+                    - silver
+                    - 24.37
+                    - 4.68
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint5
+                    - silver
+                    - 27.01
+                    - 4.79
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint6
+                    - silver
+                    - 29.45
+                    - 4.87
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint7
+                    - silver
+                    - 38.66
+                    - 2.32
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint8
+                    - silver
+                    - 38.58
+                    - 4.98
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint9
+                    - silver
+                    - 38.51
+                    - 7.44
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint10
+                    - silver
+                    - 24.71
+                    - 25.83
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint11
+                    - silver
+                    - 27.19
+                    - 25.89
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint12
+                    - silver
+                    - 29.83
+                    - 26.07
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint13
+                    - silver
+                    - 47.89
+                    - 21.9
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint14
+                    - silver
+                    - 51.96
+                    - 21.57
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint15
+                    - silver
+                    - 55.73
+                    - 21.9
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint16
+                    - silver
+                    - 59.75
+                    - 21.9
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint17
+                    - silver
+                    - 4.99
+                    - 2.93
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint18
+                    - silver
+                    - 10.12
+                    - 2.83
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint19
+                    - silver
+                    - 14.88
+                    - 3.1
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint20
+                    - silver
+                    - 4.8
+                    - 8.97
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint21
+                    - silver
+                    - 10.35
+                    - 8.35
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint22
+                    - silver
+                    - 14.83
+                    - 8.94
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint23
+                    - silver
+                    - 42.7
+                    - 21.09
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint24
+                    - silver
+                    - 42.94
+                    - 31.17
+                    - -2.44
+                    - 0.75
+                    - 0.84
+                -   - Joint25
+                    - silver
+                    - 56.09
+                    - 9.51
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint26
+                    - silver
+                    - 47.81
+                    - 9.42
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint27
+                    - silver
+                    - 7.01
+                    - 22.48
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint28
+                    - silver
+                    - 2.06
+                    - 22.47
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint29
+                    - silver
+                    - 18.19
+                    - 30.28
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                -   - Joint30
+                    - silver
+                    - 36.31
+                    - 30.1
+                    - -2.44
+                    - 1.04
+                    - 0.84
+                shafts:
+                -   - Pot
+                    - amber
+                    - 10.1
+                    - 10.55
+                    - 9
+                    - 8.06
+                    - 10.45
+                -   - Ring
+                    - silver
+                    - 10.1
+                    - 0.1
+                    - 9
+                    - 5.42
+                    - 2.1
+                -   - Stem
+                    - silver
+                    - 10.1
+                    - -2
+                    - 9
+                    - 3.52
+                    - 4.22
+                -   - Knob
+                    - charcoal
+                    - 10.1
+                    - -6.22
+                    - 9
+                    - 7.51
+                    - 17.2
+                -   - Bolt
+                    - silver
+                    - 27.2
+                    - 26.4
+                    - 16
+                    - 2.55
+                    - 2.36
+                -   - Diode
+                    - charcoal
+                    - 42.83
+                    - 29.98
+                    - 2.1
+                    - 1.4
+                    - 7.36
+                -   - Band
+                    - silver
+                    - 42.83
+                    - 23.9
+                    - 2.1
+                    - 1.46
+                    - 0.46
+                -   - R0
+                    - blue
+                    - 11.6
+                    - 24.2
+                    - 1.6
+                    - 1.24
+                    - 6.52
+                -   - Code0_0
+                    - graphite
+                    - 11.6
+                    - 22.47
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code0_1
+                    - graphite
+                    - 11.6
+                    - 21.02
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code0_2
+                    - graphite
+                    - 11.6
+                    - 19.57
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - R1
+                    - blue
+                    - 34.36
+                    - 18.72
+                    - 1.6
+                    - 1.24
+                    - 6.52
+                -   - Code1_0
+                    - graphite
+                    - 34.36
+                    - 16.99
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code1_1
+                    - graphite
+                    - 34.36
+                    - 15.54
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code1_2
+                    - graphite
+                    - 34.36
+                    - 14.09
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - R2
+                    - blue
+                    - 42.41
+                    - 18.86
+                    - 1.6
+                    - 1.24
+                    - 6.52
+                -   - Code2_0
+                    - graphite
+                    - 42.41
+                    - 17.13
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code2_1
+                    - graphite
+                    - 42.41
+                    - 15.68
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                -   - Code2_2
+                    - graphite
+                    - 42.41
+                    - 14.23
+                    - 1.6
+                    - 1.29
+                    - 0.4
+                tab_bores:
+                -   - Tab
+                    - 3.735
+                    - 2.77
+                -   - Tab9
+                    - 3.735
+                    - 2.77
+                    - x
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Shop1105813336 Store. 1pcs selected, all six galleries,\
+                    \ zoom G1, G3 and G4, specs, full description D1 through D8. Archive\
+                    \ 20261229T014602675557Z, no manual. G1 C1 2200\xB5F 50 V. G2\
+                    \ potentiometer appears B50K. G3 meter + \u2212 +9, JX02 plus\
+                    \ upper, JX01 near bridge, LM317 and 7809 board legends. G4 reverse\
+                    \ has two fixing holes, six potentiometer joints, three meter\
+                    \ pins, two larger heatsink attachments and four bridge pins.\
+                    \ G5 small capacitor appears 10\xB5F, voltage unclear. D1 through\
+                    \ D6 repeat gallery. D7 LM317 and LM117 text, D8 differential.\
+                    \ Regulator faces obscured."
+                option: 1pcs
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Inspect actual ICs, meter voltage and return, input bridge
+                    and polarity, isolation, heat dissipation, clearances and mechanical
+                    fit. Verify regulator limits, capacitor ratings and protection
+                    before power. The advertised AC range cannot be assumed safe.
+                    Even ideal 40 V RMS sine peaks exceed the illustrated 50 V capacitor
+                    marking.
+                option: 1pcs
+                primary: https://www.aliexpress.com/item/1005013158374651.html
+                question: Can limits or package assignments be verified for this adjustable
+                    regulator?
+                sources:
+                -   finding: Rev Z page 6 separates 3 to 40 V differential from output
+                        current. Thermal and current limiting are chip features, conditional
+                        on operating conditions.
+                    match: LM317 silk, tabbed regulator. No verified maker or package
+                        marking.
+                    status: candidate
+                    url: https://www.ti.com/lit/ds/symlink/lm317.pdf
+                    use: Do not treat 40 V as an AC input rating or endorse 2.2 A.
+                        Unknown rectifier, protection, heatsinking and actual control
+                        circuit.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: voltage_regulator
+            taxonomy_5: linear
+            taxonomy_6: lm317
+            taxonomy_7: adjustable
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: LM317 adjustable regulator with heatsink
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013158374651.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_voltage_regulator_linear_lm317_adjustable_green_pcb_aliexpress
+open_questions:
+- Check bore centres, screw orientation, terminal and meter pitches, actual regulator,
+    input type and limits, heatsink and knob projections.
+part_number_aliexpress: '1005013158374651'
+photo_metrology:
+    corroboration:
+    -   error_mm: 0.05
+        independent: false
+        mm: 5
+        option: 1pcs
+        source: OOMP two-way blue 5 mm candidate, alternative 5.08
+        span:
+        - J1.1
+        - J1.2
+    -   error_mm: 0.05
+        independent: false
+        mm: 5
+        option: 1pcs
+        source: OOMP two-way blue 5 mm candidate, alternative 5.08
+        span:
+        - J2.1
+        - J2.2
+    -   error_mm: 0.05
+        independent: false
+        mm: 5
+        option: 1pcs
+        source: OOMP JST XH candidate, alternatively 2.54 pitch
+        span:
+        - J3.1
+        - J3.3
+    -   error_mm: 0.05
+        independent: false
+        mm: 5.08
+        option: 1pcs
+        source: TO-220 shape versus 2.54 pitch candidate
+        span:
+        - REG.1
+        - REG.3
+    views:
+    -   bounds_px:
+        -   - 254
+            - 104
+        -   - 739
+            - 409
+        -   - 511
+            - 686
+        -   - 3
+            - 312
+        error_px: 3
+        face: rear
+        image: G4 gallery-04.avif also D4, 800 square
+        option: 1pcs
+        plane:
+            check_span_mm: 5.08
+            check_span_px:
+            -   - 406
+                - 222
+            -   - 375
+                - 253
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 61.5
+                - 0
+            -   - 61.5
+                - 36
+            -   - 0
+                - 36
+            px:
+            -   - 254
+                - 104
+            -   - 739
+                - 409
+            -   - 511
+                - 686
+            -   - 3
+                - 312
+        points_px:
+            AUX.1:
+            - 406
+            - 222
+            AUX.2:
+            - 390
+            - 238
+            AUX.3:
+            - 375
+            - 253
+            BR.1:
+            - 207
+            - 294
+            BR.2:
+            - 179
+            - 271
+            BR.3:
+            - 149
+            - 254
+            BR.4:
+            - 120
+            - 234
+            C.1:
+            - 231
+            - 180
+            C.2:
+            - 292
+            - 219
+            C.3:
+            - 539
+            - 530
+            C.4:
+            - 584
+            - 561
+            D.1:
+            - 252
+            - 316
+            D.2:
+            - 178
+            - 381
+            H1:
+            - 458
+            - 377
+            H2:
+            - 125
+            - 349
+            HS.1:
+            - 387
+            - 520
+            HS.2:
+            - 238
+            - 411
+            J1.1:
+            - 530
+            - 592
+            J1.2:
+            - 495
+            - 635
+            J2.1:
+            - 96
+            - 284
+            J2.2:
+            - 56
+            - 316
+            J3.1:
+            - 504
+            - 308
+            J3.2:
+            - 482
+            - 295
+            J3.3:
+            - 462
+            - 283
+            POT.1:
+            - 678
+            - 401
+            POT.2:
+            - 634
+            - 372
+            POT.3:
+            - 592
+            - 348
+            POT.4:
+            - 644
+            - 444
+            POT.5:
+            - 599
+            - 408
+            POT.6:
+            - 557
+            - 387
+            REG.1:
+            - 363
+            - 448
+            REG.2:
+            - 342
+            - 434
+            REG.3:
+            - 319
+            - 420
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+        source: G2 edges with knob uppermost. Start near capacitor at upper left of
+            reverse. Compare the 7809 package outer leads against local candidate,
+            independent of corners. JX02 appears on right of reverse.
+sources:
+    listing: https://www.aliexpress.com/item/1005013158374651.html
+study_geometry:
+    basis: "G1\u20135 envelopes only. Six fins, block openings and screw discs, meter\
+        \ walls, smooth handle, capacitor cans, regulator bodies and selected solder\
+        \ joints. TO-220-3_Vertical candidate geometry including tab holes. Main hole\
+        \ covered by screw. Knob length, screw profiles, shaft projection, component\
+        \ heights, colours, lead details, remaining small parts and heat clearances\
+        \ illustrative or omitted. Nominal case height near 30 including rear ends.\
+        \ Marker size and relief for printing only."
+    boxes:
+    -   - Bridge
+        - charcoal
+        - 53.82
+        - 21.78
+        - 0
+        - 15.1
+        - 4.3
+        - 14
+    -   - Reg
+        - charcoal
+        - 27.2
+        - 25.47
+        - 3
+        - 10.25
+        - 4.44
+        - 9.95
+    -   - Tab
+        - silver
+        - 27.2
+        - 27.05
+        - 12.95
+        - 10.25
+        - 1.27
+        - 5.825
+    -   - Reg9
+        - charcoal
+        - 38.25
+        - 4.98
+        - 3
+        - 4.44
+        - 10.25
+        - 9.95
+    -   - Tab9
+        - silver
+        - 36.67
+        - 4.98
+        - 12.95
+        - 1.27
+        - 10.25
+        - 5.825
+    -   - Web
+        - charcoal
+        - 27.25
+        - 28.56
+        - 0
+        - 25.7
+        - 1.7
+        - 26
+    -   - PotWafer
+        - amber
+        - 10.1
+        - 11.05
+        - 1
+        - 16
+        - 1
+        - 16
+    -   - LEDbase
+        - red
+        - 28.15
+        - 12.82
+        - 0
+        - 3.35
+        - 2
+        - 1
+    -   - C2
+        - yellow
+        - 42.45
+        - 3.49
+        - 0
+        - 1.52
+        - 5.44
+        - 6.24
+    -   - Transistor
+        - charcoal
+        - 19.1
+        - 18.7
+        - 1
+        - 5.1
+        - 3.8
+        - 5
+    -   - MeterBase
+        - ivory
+        - 26.93
+        - 4.78
+        - 0
+        - 10.3
+        - 5.8
+        - 1.6
+    -   - MeterWall
+        - ivory
+        - 26.93
+        - 2.28
+        - 1.6
+        - 10.3
+        - 0.8
+        - 5.44
+    -   - Fin0
+        - charcoal
+        - 14.76
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Fin1
+        - charcoal
+        - 19.75
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Fin2
+        - charcoal
+        - 24.74
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Fin3
+        - charcoal
+        - 29.73
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Fin4
+        - charcoal
+        - 34.72
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Fin5
+        - charcoal
+        - 39.71
+        - 33.32
+        - 0
+        - 0.72
+        - 7.82
+        - 26
+    -   - Side0
+        - charcoal
+        - 14.76
+        - 23.62
+        - 0
+        - 0.72
+        - 8.18
+        - 26
+    -   - Side1
+        - charcoal
+        - 39.71
+        - 23.62
+        - 0
+        - 0.72
+        - 8.18
+        - 26
+    -   - Vent0
+        - graphite
+        - 52.01
+        - 9.45
+        - 25.95
+        - 14.0201
+        - 0.18
+        - 0.04
+    -   - Vent1
+        - graphite
+        - 4.54
+        - 17.1
+        - 12.75
+        - 8.038400000000001
+        - 0.18
+        - 0.04
+    -   - Vent2
+        - graphite
+        - 27.2
+        - 19.45
+        - 9.05
+        - 4.0977
+        - 0.18
+        - 0.04
+    -   - Wing0
+        - ivory
+        - 22.18
+        - 5.18
+        - 1.6
+        - 0.8
+        - 5
+        - 5.44
+    -   - Latch0
+        - ivory
+        - 23.32
+        - 7.3
+        - 1.6
+        - 1.48
+        - 0.76
+        - 4.54
+    -   - Wing1
+        - ivory
+        - 31.68
+        - 5.18
+        - 1.6
+        - 0.8
+        - 5
+        - 5.44
+    -   - Latch1
+        - ivory
+        - 30.54
+        - 7.3
+        - 1.6
+        - 1.48
+        - 0.76
+        - 4.54
+    -   - Meter0
+        - silver
+        - 24.39
+        - 4.78
+        - 1.6
+        - 0.64
+        - 0.64
+        - 4.88
+    -   - MainLead0
+        - silver
+        - 24.67
+        - 25.91
+        - 0
+        - 0.87
+        - 0.56
+        - 3
+    -   - AuxLead0
+        - silver
+        - 38.58
+        - 2.4
+        - 0
+        - 0.56
+        - 0.87
+        - 3
+    -   - Meter1
+        - silver
+        - 26.93
+        - 4.78
+        - 1.6
+        - 0.64
+        - 0.64
+        - 4.88
+    -   - MainLead1
+        - silver
+        - 27.21
+        - 25.91
+        - 0
+        - 0.87
+        - 0.56
+        - 3
+    -   - AuxLead1
+        - silver
+        - 38.58
+        - 4.94
+        - 0
+        - 0.56
+        - 0.87
+        - 3
+    -   - Meter2
+        - silver
+        - 29.47
+        - 4.78
+        - 1.6
+        - 0.64
+        - 0.64
+        - 4.88
+    -   - MainLead2
+        - silver
+        - 29.75
+        - 25.91
+        - 0
+        - 0.87
+        - 0.56
+        - 3
+    -   - AuxLead2
+        - silver
+        - 38.58
+        - 7.48
+        - 0
+        - 0.56
+        - 0.87
+        - 3
+    -   - Block0
+        - blue
+        - 3.93
+        - 30.5
+        - 0
+        - 8.54
+        - 10.27
+        - 9.12
+    -   - Port0
+        - graphite
+        - -0.38
+        - 27.94
+        - 1
+        - 0.08
+        - 3.7
+        - 4.16
+    -   - Slot0
+        - charcoal
+        - 3.93
+        - 27.94
+        - 9.47
+        - 2.25
+        - 0.35
+        - 0.05
+    -   - Port1
+        - graphite
+        - -0.38
+        - 33.13
+        - 1
+        - 0.08
+        - 3.7
+        - 4.16
+    -   - Slot1
+        - charcoal
+        - 3.93
+        - 33.13
+        - 9.47
+        - 2.25
+        - 0.35
+        - 0.05
+    -   - Block1
+        - blue
+        - 57.16
+        - 30.5
+        - 0
+        - 8.54
+        - 10.27
+        - 9.12
+    -   - Port2
+        - graphite
+        - 61.47
+        - 27.9
+        - 1
+        - 0.08
+        - 3.7
+        - 4.16
+    -   - Slot2
+        - charcoal
+        - 57.16
+        - 27.9
+        - 9.47
+        - 2.25
+        - 0.35
+        - 0.05
+    -   - Port3
+        - graphite
+        - 61.47
+        - 33.1
+        - 1
+        - 0.08
+        - 3.7
+        - 4.16
+    -   - Slot3
+        - charcoal
+        - 57.16
+        - 33.1
+        - 9.47
+        - 2.25
+        - 0.35
+        - 0.05
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - LED
+        - red
+        - 28.15
+        - 12.82
+        - 1
+        - 1.75
+        - 5.15
+    -   - Cap0
+        - charcoal
+        - 52.01
+        - 9.45
+        - 0
+        - 8.93
+        - 25.7
+    -   - Top0
+        - silver
+        - 52.01
+        - 9.45
+        - 25.7
+        - 7.41
+        - 0.25
+    -   - Cap1
+        - charcoal
+        - 4.54
+        - 17.1
+        - 0
+        - 5.12
+        - 12.5
+    -   - Top1
+        - silver
+        - 4.54
+        - 17.1
+        - 12.5
+        - 4.25
+        - 0.25
+    -   - Cap2
+        - charcoal
+        - 27.2
+        - 19.45
+        - 0
+        - 2.61
+        - 8.8
+    -   - Top2
+        - silver
+        - 27.2
+        - 19.45
+        - 8.8
+        - 2.17
+        - 0.25
+    -   - Recess0
+        - graphite
+        - 3.93
+        - 27.94
+        - 9.12
+        - 1.98
+        - 0.08
+    -   - Screw0
+        - silver
+        - 3.93
+        - 27.94
+        - 9.2
+        - 1.51
+        - 0.27
+    -   - Recess1
+        - graphite
+        - 3.93
+        - 33.13
+        - 9.12
+        - 1.98
+        - 0.08
+    -   - Screw1
+        - silver
+        - 3.93
+        - 33.13
+        - 9.2
+        - 1.51
+        - 0.27
+    -   - Recess2
+        - graphite
+        - 57.16
+        - 27.9
+        - 9.12
+        - 1.98
+        - 0.08
+    -   - Screw2
+        - silver
+        - 57.16
+        - 27.9
+        - 9.2
+        - 1.51
+        - 0.27
+    -   - Recess3
+        - graphite
+        - 57.16
+        - 33.1
+        - 9.12
+        - 1.98
+        - 0.08
+    -   - Screw3
+        - silver
+        - 57.16
+        - 33.1
+        - 9.2
+        - 1.51
+        - 0.27
+    -   - Joint0
+        - silver
+        - 3.97
+        - 27.94
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint1
+        - silver
+        - 3.88
+        - 33.12
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint2
+        - silver
+        - 57.07
+        - 27.9
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint3
+        - silver
+        - 57.24
+        - 33.11
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint4
+        - silver
+        - 24.37
+        - 4.68
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint5
+        - silver
+        - 27.01
+        - 4.79
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint6
+        - silver
+        - 29.45
+        - 4.87
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint7
+        - silver
+        - 38.66
+        - 2.32
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint8
+        - silver
+        - 38.58
+        - 4.98
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint9
+        - silver
+        - 38.51
+        - 7.44
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint10
+        - silver
+        - 24.71
+        - 25.83
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint11
+        - silver
+        - 27.19
+        - 25.89
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint12
+        - silver
+        - 29.83
+        - 26.07
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint13
+        - silver
+        - 47.89
+        - 21.9
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint14
+        - silver
+        - 51.96
+        - 21.57
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint15
+        - silver
+        - 55.73
+        - 21.9
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint16
+        - silver
+        - 59.75
+        - 21.9
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint17
+        - silver
+        - 4.99
+        - 2.93
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint18
+        - silver
+        - 10.12
+        - 2.83
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint19
+        - silver
+        - 14.88
+        - 3.1
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint20
+        - silver
+        - 4.8
+        - 8.97
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint21
+        - silver
+        - 10.35
+        - 8.35
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint22
+        - silver
+        - 14.83
+        - 8.94
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint23
+        - silver
+        - 42.7
+        - 21.09
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint24
+        - silver
+        - 42.94
+        - 31.17
+        - -2.44
+        - 0.75
+        - 0.84
+    -   - Joint25
+        - silver
+        - 56.09
+        - 9.51
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint26
+        - silver
+        - 47.81
+        - 9.42
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint27
+        - silver
+        - 7.01
+        - 22.48
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint28
+        - silver
+        - 2.06
+        - 22.47
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint29
+        - silver
+        - 18.19
+        - 30.28
+        - -2.44
+        - 1.04
+        - 0.84
+    -   - Joint30
+        - silver
+        - 36.31
+        - 30.1
+        - -2.44
+        - 1.04
+        - 0.84
+    shafts:
+    -   - Pot
+        - amber
+        - 10.1
+        - 10.55
+        - 9
+        - 8.06
+        - 10.45
+    -   - Ring
+        - silver
+        - 10.1
+        - 0.1
+        - 9
+        - 5.42
+        - 2.1
+    -   - Stem
+        - silver
+        - 10.1
+        - -2
+        - 9
+        - 3.52
+        - 4.22
+    -   - Knob
+        - charcoal
+        - 10.1
+        - -6.22
+        - 9
+        - 7.51
+        - 17.2
+    -   - Bolt
+        - silver
+        - 27.2
+        - 26.4
+        - 16
+        - 2.55
+        - 2.36
+    -   - Diode
+        - charcoal
+        - 42.83
+        - 29.98
+        - 2.1
+        - 1.4
+        - 7.36
+    -   - Band
+        - silver
+        - 42.83
+        - 23.9
+        - 2.1
+        - 1.46
+        - 0.46
+    -   - R0
+        - blue
+        - 11.6
+        - 24.2
+        - 1.6
+        - 1.24
+        - 6.52
+    -   - Code0_0
+        - graphite
+        - 11.6
+        - 22.47
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code0_1
+        - graphite
+        - 11.6
+        - 21.02
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code0_2
+        - graphite
+        - 11.6
+        - 19.57
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - R1
+        - blue
+        - 34.36
+        - 18.72
+        - 1.6
+        - 1.24
+        - 6.52
+    -   - Code1_0
+        - graphite
+        - 34.36
+        - 16.99
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code1_1
+        - graphite
+        - 34.36
+        - 15.54
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code1_2
+        - graphite
+        - 34.36
+        - 14.09
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - R2
+        - blue
+        - 42.41
+        - 18.86
+        - 1.6
+        - 1.24
+        - 6.52
+    -   - Code2_0
+        - graphite
+        - 42.41
+        - 17.13
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code2_1
+        - graphite
+        - 42.41
+        - 15.68
+        - 1.6
+        - 1.29
+        - 0.4
+    -   - Code2_2
+        - graphite
+        - 42.41
+        - 14.23
+        - 1.6
+        - 1.29
+        - 0.4
+    tab_bores:
+    -   - Tab
+        - 3.735
+        - 2.77
+    -   - Tab9
+        - 3.735
+        - 2.77
+        - x
+study_review:
+    checked: '2026-12-29'
+    evidence: "Shop1105813336 Store. 1pcs selected, all six galleries, zoom G1, G3\
+        \ and G4, specs, full description D1 through D8. Archive 20261229T014602675557Z,\
+        \ no manual. G1 C1 2200\xB5F 50 V. G2 potentiometer appears B50K. G3 meter\
+        \ + \u2212 +9, JX02 plus upper, JX01 near bridge, LM317 and 7809 board legends.\
+        \ G4 reverse has two fixing holes, six potentiometer joints, three meter pins,\
+        \ two larger heatsink attachments and four bridge pins. G5 small capacitor\
+        \ appears 10\xB5F, voltage unclear. D1 through D6 repeat gallery. D7 LM317\
+        \ and LM117 text, D8 differential. Regulator faces obscured."
+    option: 1pcs
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Inspect actual ICs, meter voltage and return, input bridge and polarity,
+        isolation, heat dissipation, clearances and mechanical fit. Verify regulator
+        limits, capacitor ratings and protection before power. The advertised AC range
+        cannot be assumed safe. Even ideal 40 V RMS sine peaks exceed the illustrated
+        50 V capacitor marking.
+    option: 1pcs
+    primary: https://www.aliexpress.com/item/1005013158374651.html
+    question: Can limits or package assignments be verified for this adjustable regulator?
+    sources:
+    -   finding: Rev Z page 6 separates 3 to 40 V differential from output current.
+            Thermal and current limiting are chip features, conditional on operating
+            conditions.
+        match: LM317 silk, tabbed regulator. No verified maker or package marking.
+        status: candidate
+        url: https://www.ti.com/lit/ds/symlink/lm317.pdf
+        use: Do not treat 40 V as an AC input rating or endorse 2.2 A. Unknown rectifier,
+            protection, heatsinking and actual control circuit.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: voltage_regulator
+taxonomy_4_capital: Voltage Regulator
+taxonomy_4_first_letter: v
+taxonomy_4_first_letter_upper: V
+taxonomy_4_length_1: v
+taxonomy_4_length_2: vo
+taxonomy_4_length_3: vol
+taxonomy_4_length_4: volt
+taxonomy_4_length_5: volta
+taxonomy_4_upper: VOLTAGE_REGULATOR
+taxonomy_4_upper_length_1: V
+taxonomy_4_upper_length_2: VO
+taxonomy_4_upper_length_3: VOL
+taxonomy_4_upper_length_4: VOLT
+taxonomy_4_upper_length_5: VOLTA
+taxonomy_5: linear
+taxonomy_5_capital: Linear
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lin
+taxonomy_5_length_4: line
+taxonomy_5_length_5: linea
+taxonomy_5_upper: LINEAR
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIN
+taxonomy_5_upper_length_4: LINE
+taxonomy_5_upper_length_5: LINEA
+taxonomy_6: lm317
+taxonomy_6_capital: Lm317
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: lm
+taxonomy_6_length_3: lm3
+taxonomy_6_length_4: lm31
+taxonomy_6_length_5: lm317
+taxonomy_6_upper: LM317
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LM
+taxonomy_6_upper_length_3: LM3
+taxonomy_6_upper_length_4: LM31
+taxonomy_6_upper_length_5: LM317
+taxonomy_7: adjustable
+taxonomy_7_capital: Adjustable
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: ad
+taxonomy_7_length_3: adj
+taxonomy_7_length_4: adju
+taxonomy_7_length_5: adjus
+taxonomy_7_upper: ADJUSTABLE
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AD
+taxonomy_7_upper_length_3: ADJ
+taxonomy_7_upper_length_4: ADJU
+taxonomy_7_upper_length_5: ADJUS
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: LM317 adjustable regulator with heatsink
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013158374651.html

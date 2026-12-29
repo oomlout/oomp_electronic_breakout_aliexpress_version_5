@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [18650 single-cell battery shield V3](../../../../../../../../config/part_details/electronic_breakout_power_battery_shield_18650_v3_single_cell_black_pcb_aliexpress/working.yaml)<br>98 × 29 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [18650 single-cell battery shield V3](../../../../../../../../config/part_details/electronic_breakout_power_battery_shield_18650_v3_single_cell_black_pcb_aliexpress/working.yaml)<br>98 × 29 mm · [Record](black_pcb/aliexpress/) | Listing only |

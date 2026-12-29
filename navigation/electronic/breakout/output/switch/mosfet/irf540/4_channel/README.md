@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [IRF540 four-channel MOSFET switch](../../../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf540_4_channel_red_pcb_aliexpress/working.yaml)<br>66 × 66 mm · [Record](red_pcb/aliexpress) | Listing only |
+|  | [IRF540 four-channel MOSFET switch](../../../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf540_4_channel_red_pcb_aliexpress/working.yaml)<br>66 × 66 mm · [Record](red_pcb/aliexpress/) | Listing only |

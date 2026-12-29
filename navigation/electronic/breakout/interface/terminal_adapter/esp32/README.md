@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ESP32 38-pin screw terminal adapter](../../../../../../config/part_details/electronic_breakout_interface_terminal_adapter_esp32_38_pin_screw_terminal_black_pcb_aliexpress/working.yaml)<br>78 × 63 mm · [Record](38_pin/screw_terminal/black_pcb/aliexpress) | Listing only |
+|  | [ESP32 38-pin screw terminal adapter](../../../../../../config/part_details/electronic_breakout_interface_terminal_adapter_esp32_38_pin_screw_terminal_black_pcb_aliexpress/working.yaml)<br>78 × 63 mm · [Record](38_pin/screw_terminal/black_pcb/aliexpress/) | Listing only |

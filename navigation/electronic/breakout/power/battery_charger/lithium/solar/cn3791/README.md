@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [CN3791 solar charger for a 9 V panel](../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress/working.yaml)<br>45 × 20 mm · [Record](9_volt/blue_pcb/aliexpress) | Listing only |
+|  | [CN3791 solar charger for a 9 V panel](../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress/working.yaml)<br>45 × 20 mm · [Record](9_volt/blue_pcb/aliexpress/) | Listing only |

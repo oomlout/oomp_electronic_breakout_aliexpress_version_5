@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HC-SR505 mini PIR motion sensor](../../../../../../../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml)<br>10 × 23 mm · [Record](mini/green_pcb/aliexpress) | Listing only |
+|  | [HC-SR505 mini PIR motion sensor](../../../../../../../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml)<br>10 × 23 mm · [Record](mini/green_pcb/aliexpress/) | Listing only |

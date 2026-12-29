@@ -1,5 +1,20 @@
 description: USB programming probe in a white enclosure with recessed 20-way and four-way
   connections.
+enclosure_observations:
+  bounds_px:
+  - 254
+  - 133
+  - 546
+  - 624
+  case_indicator: Lower right circular feature cannot establish a board mounting bore.
+  height_mm: 15.8
+  length_mm: 79.5
+  orientation: G5 800 square. Host USB end down. No PCB limits visible.
+  scale_check: Case implies 0.163 and 0.162 mm/px across X and Y. First to last visible
+    post 141 px, about 22.99 mm at case scale, close to nine 2.54 intervals. Different
+    planes. Exposed tips cannot locate board joints.
+  source: G2 and D3 duplicate, maximum external dimensions in mm. No tolerances.
+  width_mm: 47.6
 geometry_evidence: Gallery 2 dimensions 79.5 x 47.6 x 15.8 mm describe the external
   case only. Bare board dimensions unknown.
 identity_evidence: Single item. Gallery 5 shows green substrate visible at a two by
@@ -23,15 +38,65 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: China IC Sales Store
+observed_interface:
+  auxiliary: G5 four posts around X377 to 425 near Y382. TVCC reference, SWIM data,
+    GND return and RESET label are cable roles, not verified pin sequence.
+  header: G5 2 × 10, two visible rows Y228 and 245 about X329 to 470. Central key
+    toward four-way socket. No verified pin one.
+  host: G3 and G4 show USB at narrow end near indicator. Board attachment unknown.
 open_questions:
 - Obtain matching internal photos or drawings for the actual case revision. Confirm
   substrate profile, component marks, pin one, connectors, bores and interface levels.
 part_number_aliexpress: '1005009250090701'
+recovery_attempts:
+- checked: '2026-12-29'
+  images:
+  - G1–6, D1–7
+  limits: Case codes differ. No bare PCB edges or underside.
+  needed: Identify the delivered PCB revision. Obtain scaled top and bottom board
+    images out of the case or matching board CAD showing edges, bores, socket joints,
+    USB entry, markings and pin 1.
+  observations: China IC Sales Store, 1005009250090701, no variants. G1 zoom, G1–6
+    and expanded specifications and D1–7 verified. Archive 20261229T150444223919Z
+    with manual. G1 A2016 03, G6 A2020 02. D1 advert. D2 feature and software panels
+    only. D3–7 recycle enclosure views. No bare board visibility beyond header opening.
+  option: Single pictured module
 seller_manual:
-  status: Unverified listing link.
+  status: Generic 2 page electronic module information MK20251205. No relevant drawing
+    or identification.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sde50cf78100b42a089bc16965c1026e9W.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009250090701.html
+study_review:
+  checked: '2026-12-29'
+  evidence: China IC Sales Store, 1005009250090701, no variants. G1 zoom, G1–6 and
+    expanded specifications and D1–7 verified. Archive 20261229T150444223919Z with
+    manual. G1 A2016 03, G6 A2020 02. D1 advert. D2 feature and software panels only.
+    D3–7 recycle enclosure views. No bare board visibility beyond header opening.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-29'
+  next_check: Identify the delivered PCB revision. Obtain scaled top and bottom board
+    images out of the case or matching board CAD showing edges, bores, socket joints,
+    USB entry, markings and pin 1.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005009250090701.html
+  question: Can the enclosure and interfaces establish the internal revision and outline?
+  sources:
+  - finding: 20-pin ribbon for JTAG or SWD and four-wire SWIM accessories. Cable or
+      target footprint drawings do not locate the internal PCB edge.
+    match: UM1075 two connector arrangement and accessory family. No link to seller
+      case codes.
+    status: candidate
+    url: https://www.st.com/resource/en/user_manual/dm00026748-st-link-v2-in-circuit-debugger-programmer-for-stm8-and-stm32-stmicroelectronics.pdf
+    use: Use connector family for comparison only. No electrical, dimensions or key
+      orientation transfer.
+  - finding: 20-way IDC interface on standard probe. No matched internal image or
+      case code.
+    match: ST-LINK V2 connector count, also shows different probes.
+    status: candidate
+    url: https://stm32-base.org/guides/connecting-your-debugger
+    use: Do not infer internal shape from header pitch or substitute dongle board.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

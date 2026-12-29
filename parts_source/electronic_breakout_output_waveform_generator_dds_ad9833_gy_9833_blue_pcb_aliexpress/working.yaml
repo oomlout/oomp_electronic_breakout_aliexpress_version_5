@@ -1,13 +1,115 @@
 breakout_pcb_height: 13.2
 breakout_pcb_width: 18.2
+components:
+- item: Header contacts
+  marking: VCC DGND SDATA SCLK FSYNC AGND OUT on reverse
+  quantity: 7
+  status: unmatched
+- item: DDS generator IC
+  marking: AD9833 per listing
+  quantity: 1
+  status: unmatched
+- item: Oscillator
+  marking: T250
+  quantity: 1
+  status: unmatched
+- item: Loose header strip
+  marking: Seven contacts
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Unthreaded
+  quantity: 2
+  status: unmatched
+coordinate_system: Front component face, header along top. X right, Y down for contacts;
+  hole coordinates centre-origin X right, Y up.
+corner_radius_mm: 0.2
 description: Serially programmable waveform source with a seven-pin interface and
   onboard oscillator.
-geometry_evidence: Provisional nominal mm from dimension arrows in gallery 6 and description
-  2 with header along top. Verify against sample before CAD. Tolerance unknown.
+electronics:
+  function: Programmable serial DDS waveform generator, AD9833 per seller.
+  matching_notes: Front marked AD 9833/9837, reverse GY-9833/GY-9837; oscillator metal
+    can marked T250.
+  unknowns: Actual chip suffix and supply limits require confirmation; seller attributes
+    conflict with description.
+geometry_evidence: Seller dimensioned drawing gives 18.2 x 13.2 mm; text says 18.3
+  x 12.5 mm. Use dimensioned view as more specific. Photo estimates header x 1.5 mm
+  and y 1.3 mm, 2.54 mm assumed pitch; hole centres x 2.9 and 15.5 mm and y 10.4 mm,
+  bores about 3.4 mm. Thickness and corner radius illustrative; verify fit on sample.
+hole_diameter_mm: 3.4
 identity_evidence: 1PCS selected. Gallery 7 shows a blue ten-lead IC board with metal
   oscillator, two large holes and loose header. AD9833 in title, shared AD 9833/9837
   silkscreen on front and GY-9833/GY-9837 on reverse.
 intake_queue_id: N092
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_7
+    inventory_item: Header contacts
+    label_edge: top
+    location_basis: Seven contacts estimated from dimensioned front photo, assumed
+      2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.5
+    - 1.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - OUT
+    - AGND
+    - FSYNC
+    - SCLK
+    - SDATA
+    - DGND
+    - VCC
+  kind: mixed
+  mask: Blue
+  model_note: Physical dimensions and hole diameters need measurement.
+  mounting_note: Two lower corner holes estimated from dimensioned image.
+  numbering: Header left to right viewed from front; reverse-side labels are mirrored
+    to this view.
+  orientation: Front component side with contact row at top.
+  pin_descriptions:
+    AGND: Analogue ground label; verify relation to digital ground.
+    DGND: Digital ground label; verify relation to analogue ground.
+    FSYNC: Serial frame synchronisation input.
+    OUT: Waveform output; amplitude and load limits unverified.
+    SCLK: Serial clock input.
+    SDATA: Serial data input.
+    VCC: Supply label; allowable voltage is disputed by seller.
+  pin_names:
+    AGND: AGND
+    DGND: DGND
+    FSYNC: FSYNC
+    OUT: OUT
+    SCLK: SCLK
+    SDATA: SDATA
+    VCC: VCC
+  pinout_note: Verify supply limits and analogue and digital grounds before use.
+  placement: Location markers only; loose header omitted.
+  row_order: OUT to VCC.
+  survey:
+  - - DDS
+    - AD9833 per listing
+  - - Clock
+    - T250 marking
+  - - Header
+    - Seven contacts
+  - - Geometry
+    - Seller diagram; estimated holes
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +124,11 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Sincere Company Store
+mounting_holes:
+- - -6.2
+  - -3.8
+- - 6.4
+  - -3.8
 observed_interface:
   reference: Description 2 reverse, header at top left to right
   row: VCC DGND SDATA SCLK FSYNC AGND OUT
@@ -31,6 +138,12 @@ open_questions:
 part_number_aliexpress: '1005006690938965'
 sources:
   listing: https://www.aliexpress.com/item/1005006690938965.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Sincere Company Store selected 1PCS, gallery dimensioned front and reverse
+    show matching GY-9833/9837 carrier, seven contact holes and two large mounting
+    holes.
+  option: 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -46,6 +159,7 @@ taxonomy_6: ad9833
 taxonomy_7: gy_9833
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: GY-9833 AD9833 waveform generator
 variant: 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005006690938965.html

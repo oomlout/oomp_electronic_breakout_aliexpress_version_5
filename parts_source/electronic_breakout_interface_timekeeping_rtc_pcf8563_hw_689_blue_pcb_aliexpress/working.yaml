@@ -1,0 +1,58 @@
+breakout_pcb_height: 17.4
+breakout_pcb_width: 43
+description: Blue I²C clock module with an empty coin-cell holder, crystal, interrupt
+  and clock output pads.
+geometry_evidence: G2 and D1 dimension arrows across PCB, coin cell to right. Seller
+  warns of manual measurement error without numerical tolerance.
+identity_evidence: Selected RTC module and 1pcs, both confirmed. G7 shows HW-689 silk
+  and PCF8563 with an unsoldered yellow strip. Layout differs from the DS3231 and
+  AT24C32 carrier.
+intake_queue_id: N220
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - D1 cites 1.0–5.5 V in feature list and 3.3–5 V external supply in use notes. Verify
+    actual module requirements.
+  item: '1005013725741002'
+  observations:
+  - G2 gives dimensions and six labels. G6 confirms rear six-hole row with square
+    end and two larger bores opposite. G7 shows D7, D8, C23, Y1 and empty B1 holder.
+  - D1 identifies COT as clock output and INT as interrupt output. Header supplied
+    loose.
+  selected_variant: RTC module / 1pcs
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Omico Liludin Store
+observed_interface:
+  reference: G2 J1 down left edge. VCC is square.
+  row:
+  - INT
+  - COT
+  - SCL
+  - SDA
+  - GND
+  - VCC
+open_questions:
+- Verify battery type and polarity, oscillator and supply limits, header spacing and
+  bore centres.
+part_number_aliexpress: '1005013725741002'
+sources:
+  listing: https://www.aliexpress.com/item/1005013725741002.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: timekeeping
+taxonomy_5: rtc
+taxonomy_6: pcf8563
+taxonomy_7: hw_689
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: HW-689 PCF8563 real-time clock
+variant: RTC module / 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013725741002.html

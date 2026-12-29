@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-016 common-cathode RGB LED](../../../../../../../../../config/part_details/electronic_breakout_output_display_led_rgb_ky_016_black_pcb_aliexpress/working.yaml)<br>18.8 × 14.9 mm · [Record](aliexpress) | Listing only |
+|  | [KY-016 common-cathode RGB LED](../../../../../../../../../config/part_details/electronic_breakout_output_display_led_rgb_ky_016_black_pcb_aliexpress/working.yaml)<br>18.8 × 14.9 mm · [Record](aliexpress/) | Listing only |

@@ -1,0 +1,66 @@
+breakout_pcb_height: 45
+breakout_pcb_width: 67
+description: Green four-cell protection carrier with balance circuitry, a five-way
+  harness and large P− and B− pads.
+geometry_evidence: GNE-3/4S-T-45x67 silkscreen and D1 45 × 67 × 7 mm table. Nominal
+  PCB in landscape, socket left. 7 mm is assembled height, no board thickness or tolerance
+  established.
+identity_evidence: Shop911349052 Store 4S 12.8V 40A BMS. Selected G5 and D4 show ten
+  large switching packages, four 101 resistors and GNE-3/4S-T-45x67 silkscreen. Four
+  populated groups and LiFePO4 option distinguish the existing 1S and 2S lithium-ion
+  boards.
+intake_queue_id: N248
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - G6 draws a connection at the NC end. The top cell connection and actual socket
+    circuit are unresolved. Do not use that diagram for wiring.
+  - The general battery-included field conflicts with the explicit board-only notice.
+    D8 shows a different current rating and is excluded.
+  item: '1005004409373463'
+  observations:
+  - D4 viewed with socket to left gives NC, B3, B2, B1, B− down the connector. Large
+    P− above and B− below at right. No separate mounting holes apparent.
+  - D1 table gives 45 × 67 × 7 mm assembly. Current and chemistry are seller option
+    identifiers only. No operating rating or connection sequence validated.
+  selected_variant: 4S 12.8V 40A BMS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shop911349052 Store
+observed_interface:
+  power_pads:
+  - P-
+  - B-
+  reference: D4 as pictured, socket left from top down. Literal markings only. NC
+    conflicts with diagram.
+  row:
+  - NC
+  - B3
+  - B2
+  - B1
+  - B-
+open_questions:
+- Obtain a revision-specific schematic and verify each balance contact, particularly
+  NC, before any connection. Check protection ICs, thresholds, thermal rating, socket
+  pitch and pad locations.
+part_number_aliexpress: '1005004409373463'
+sources:
+  listing: https://www.aliexpress.com/item/1005004409373463.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_protection
+taxonomy_5: lifepo4
+taxonomy_6: 4s
+taxonomy_7: 40_amp
+taxonomy_8: turmera
+taxonomy_9: green_pcb
+title: Turmera 4S LiFePO4 protection board, 40 A seller option
+variant: 4S 12.8V 40A BMS
+webpage_aliexpress: https://www.aliexpress.com/item/1005004409373463.html

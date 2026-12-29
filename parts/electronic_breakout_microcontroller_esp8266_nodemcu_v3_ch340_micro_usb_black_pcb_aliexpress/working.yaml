@@ -1,0 +1,3609 @@
+bip_39_2_word_array:
+- region
+- ceiling
+bip_39_2_word_no_space: regionceiling
+bip_39_2_word_space: region ceiling
+bip_39_2_word_underscore: region_ceiling
+bip_39_3_word_array:
+- region
+- ceiling
+- wealth
+bip_39_3_word_no_space: regionceilingwealth
+bip_39_3_word_space: region ceiling wealth
+bip_39_3_word_underscore: region_ceiling_wealth
+bip_39_4_word_array:
+- region
+- ceiling
+- wealth
+- damage
+bip_39_4_word_no_space: regionceilingwealthdamage
+bip_39_4_word_space: region ceiling wealth damage
+bip_39_4_word_underscore: region_ceiling_wealth_damage
+bip_39_full_array:
+- region
+- ceiling
+- wealth
+- damage
+- local
+- resource
+- shy
+- embark
+- organ
+- educate
+- adjust
+- awkward
+bip_39_full_no_space: regionceilingwealthdamagelocalresourceshyembarkorganeducateadjustawkward
+bip_39_full_space: region ceiling wealth damage local resource shy embark organ educate
+    adjust awkward
+bip_39_full_underscore: region_ceiling_wealth_damage_local_resource_shy_embark_organ_educate_adjust_awkward
+breakout_pcb_height: 56.9
+breakout_pcb_width: 30.2
+components:
+-   item: Rear strips
+    marking: 15 positions each
+    quantity: 2
+    status: unmatched
+-   item: USB socket
+    marking: Micro-B
+    quantity: 1
+    status: unmatched
+-   item: Radio
+    marking: ESP8266MOD
+    quantity: 1
+    status: unmatched
+-   item: USB bridge
+    marking: CH340G
+    oomp: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+    quantity: 1
+    status: candidate
+-   item: Regulator
+    marking: AMS1117, likely 3.3 V
+    oomp: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3
+    quantity: 1
+    status: candidate
+-   item: Crystal
+    marking: 12.000 MHz
+    quantity: 1
+    status: unmatched
+-   item: Pushbuttons
+    marking: RST and FLASH
+    quantity: 2
+    status: unmatched
+-   item: Yellow capacitors
+    marking: 106 and 476 likely
+    quantity: 2
+    status: unmatched
+-   item: Three-lead parts
+    marking: J3Y candidate
+    quantity: 2
+    status: unmatched
+-   item: Other SMD
+    marking: 103 and small passives
+    status: unmatched
+coordinate_system: Antenna up, Micro USB down. Component view X right Y down from
+    bounding upper left in mm. G11 rotate 90 degrees clockwise.
+corner_radius_mm: 1
+description: Full-length ESP8266 development board with USB serial, two 15-pin rows
+    and FLASH and RST switches.
+directory: parts/electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+electronics:
+    function: ESP8266 Wi-Fi host with USB serial bridge.
+    matching_notes: CH340G and AMS1117 3.3 candidate OOMP entries. No ESP8266 match.
+        Header clearance prevents copper assignment.
+    placement_assumption: Antenna up. Fitted strips below. FLASH right and RST left.
+    unknowns: Power paths and actual ratings, flash capacity and antenna clearance.
+geometry_evidence:
+    bores: "Luma above 220 on G11 gives four inner areas 941 to 988 px\xB2 equivalent\
+        \ to 3.28 to 3.36 mm. D3 about 3.29 to 3.45. Use 3.3. Minimal nominal web\
+        \ at top about 0.65. Confirm rim and fastener clearance near radio."
+    contacts: "G11 solder dots. Local straight electronic_connector_header_2_54_mm_pitch_through_hole_15_pin\
+        \ has 1.7 mm lands and 1 mm drill. Gap 1.09\u22120.85 = 0.24 left and 1.28\u2212\
+        0.85 = 0.43 right below 0.50. Marker study with illustrative pins only. J3\
+        \ likely standard Micro-B, 0.64 measured pitch. Assume pin 1 on left with\
+        \ USB opening down as in KiCad USB_Micro-B_Amphenol_10103594-0001LF_Horizontal\
+        \ comparison only. No footprint transfer."
+    registration: Gallery 5 nominal inch labels converted at 25.4 mm/in. Antenna up,
+        USB down. Precision reflects conversion only. Board versus assembly extent
+        and tolerance unconfirmed.
+    scale: "Keep G5 nominal 31.75 \xD7 59.944 mm with 11.94 height as assembly estimate.\
+        \ On those bounds G11 14 gaps project to 37.47 rather than 35.56 and SOP pitch\
+        \ to 1.33 rather than 1.27. Conditional 2.54 gives G11 bare 30.15 \xD7 56.90,\
+        \ D3 30.30 \xD7 56.99. G11 width of 293.5 px across rows gives 27.83, D3 27.96.\
+        \ G11 USB tip 13 px beyond edge and SOP seven intervals 94 px gives 1.27.\
+        \ D3 shares artwork. Approximate radius 1 and thickness 1.6. No material or\
+        \ tolerance measurement."
+hole_diameter_mm: 3.3
+id: electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+id_no_class: electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+id_no_size: electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+id_no_type: electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+identity_evidence: V3-CH340-MICRO-1PCS in gallery 11 shows ESP8266MOD, four corner
+    holes and two long rows. Distinct from the blue D1 mini. Gallery 7 is the default
+    carrier, 8 is USB-C.
+intake_queue_id: N032
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_15
+        inventory_item: Rear strips
+        label_edge: left
+        location_basis: G11 and D3 solder centres, fitted straight strips below per
+            G4.
+        location_only: true
+        marker_mm: 1.42
+        pad1_mm:
+        - 1.09
+        - 10.46
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - A0
+        - G1
+        - VU
+        - S3
+        - S2
+        - S1
+        - SC
+        - S0
+        - SK
+        - G2
+        - VL
+        - EN
+        - RST
+        - G3
+        - VIN
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_15
+        inventory_item: Rear strips
+        label_edge: right
+        location_basis: G11 and D3 solder centres, fitted straight strips below per
+            G4.
+        location_only: true
+        marker_mm: 1.42
+        pad1_mm:
+        - 28.92
+        - 10.55
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - D0
+        - D1
+        - D2
+        - D3
+        - D4
+        - VT
+        - G4
+        - D5
+        - D6
+        - D7
+        - D8
+        - RX
+        - TX
+        - G5
+        - VB
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: USB socket
+        label_edge: bottom
+        location_basis: G11 and D3 tails. Likely standard sequence.
+        location_only: true
+        marker_mm: 0.39
+        pad1_mm:
+        - 13.75
+        - 52.66
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 0.645
+        ref: J3
+        signals:
+        - U1
+        - U2
+        - U3
+        - U4
+        - U5
+    detail_refs:
+    - J3
+    detail_title: Micro-USB tails
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 10
+    kind: mixed
+    mask: Black
+    model_note: 35 contact markers. Post heights approximate. No copper or header
+        drills.
+    mounting_note: Four corner holes. Confirm thin rims and antenna clearance.
+    numbering: Down the left and right banks, USB from left.
+    orientation: Antenna up. RST left of Micro-USB.
+    pin_descriptions:
+        A0: Analog input
+        D0: GPIO16 / wake
+        D1: GPIO5 / I2C SCL
+        D2: GPIO4 / I2C SDA
+        D3: GPIO0 / FLASH
+        D4: GPIO2 / UART1 TX
+        D5: GPIO14 / SPI CLK
+        D6: GPIO12 / SPI MISO
+        D7: GPIO13 / SPI MOSI
+        D8: GPIO15 / SPI CS
+        EN: Chip enable
+        G1: Ground return
+        G2: Ground return
+        G3: Ground return
+        G4: Ground return
+        G5: Ground return
+        RST: Reset, active low
+        RX: GPIO3 / UART RX
+        S0: Flash D0 / GPIO7
+        S1: Flash D1 / GPIO8
+        S2: Flash D2 / GPIO9
+        S3: Flash D3 / GPIO10
+        SC: Flash CMD / GPIO11
+        SK: Flash CLK / GPIO6
+        TX: GPIO1 / UART TX
+        U1: Likely USB VBUS
+        U2: "Likely USB D\u2212"
+        U3: Likely USB D+
+        U4: Likely USB ID
+        U5: Likely USB ground
+        VB: 3.3 V rail
+        VIN: 5 V input label
+        VL: 3.3 V rail
+        VT: 3.3 V rail
+        VU: USB power output
+    pin_names:
+        G1: G
+        G2: G
+        G3: G
+        G4: G
+        G5: G
+        VB: 3V
+        VL: 3V
+        VT: 3V
+    pinout_note: Keep S pins clear for flash. Verify USB and VU before use.
+    placement: Posts underneath.
+    row_order: Two 15-way strips and five USB joints.
+    survey:
+    -   - Radio
+        - ESP8266MOD
+    -   - Bridge
+        - CH340G
+    -   - Supply
+        - AMS1117
+    -   - Headers
+        - 15 per side
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Cover advertises CH340C. Confirm the apparent G suffix before part assignment.
+        Galleries 3 and 6 show USB-C, so their reverse and pin drawings need revision
+        matching.
+    item: '1005008485713481'
+    observations:
+    - Gallery 4 shows fitted pins. Gallery 5 labels the Micro assembly 1.25 by 2.36
+        inches and 0.47 inches high.
+    - Selected photo shows an AMS1117 marking, 12.000 can and apparent CH340G. Gallery
+        2 maps D0-D8 to GPIO16,5,4,0,2,14,12,13,15.
+    selected_variant: V3-CH340-MICRO-1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: SAILSTART Choice Store
+md5: b4849fe09b88356f31e2429c68d00e08
+md5_10: b4849fe09b
+md5_10_upper: B4849FE09B
+md5_5: b4849
+md5_5_upper: B4849
+md5_6: b4849f
+md5_6_alpha: 71kf3w
+md5_6_alpha_legacy: 71kf3
+md5_6_alpha_upper: 71KF3W
+md5_6_upper: B4849F
+mounting_holes:
+-   - -12.48
+    - 26.15
+-   - 12.55
+    - 26.12
+-   - 12.43
+    - -25.78
+-   - -12.64
+    - -25.62
+name: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340 Micro Usb Black
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340 Micro
+    Usb Black Pcb Aliexpress
+name_no_size: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340 Micro Usb
+    Black Pcb Aliexpress
+name_no_type: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340 Micro Usb
+    Black Pcb Aliexpress
+name_proper: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340 Micro Usb
+    Black Pcb Aliexpress
+name_space: electronic breakout microcontroller esp8266 nodemcu v3 ch340 micro usb
+    black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP8266 NODEMCU V3 CH340 MICRO USB
+    BLACK PCB ALIEXPRESS
+observed_interface:
+    left: A0 G VU S3 S2 S1 SC S0 SK G 3V EN RST G VIN
+    reference: Gallery 11 component face with antenna up, top to bottom.
+    right: D0 D1 D2 D3 D4 3V G D5 D6 D7 D8 RX TX G 3V
+oomlout_ai_roboclick_1:
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: region ceiling wealth damage
+            bip_39_4_word_underscore: region_ceiling_wealth_damage
+            breakout_pcb_height: 56.9
+            breakout_pcb_width: 30.2
+            components:
+            -   item: Rear strips
+                marking: 15 positions each
+                quantity: 2
+                status: unmatched
+            -   item: USB socket
+                marking: Micro-B
+                quantity: 1
+                status: unmatched
+            -   item: Radio
+                marking: ESP8266MOD
+                quantity: 1
+                status: unmatched
+            -   item: USB bridge
+                marking: CH340G
+                oomp: electronic_ic_converter_usb_to_serial_converter_sop_16_wch_ch340g
+                quantity: 1
+                status: candidate
+            -   item: Regulator
+                marking: AMS1117, likely 3.3 V
+                oomp: electronic_ic_power_management_linear_voltage_regulator_3_3_volt_sot_223_3_advanced_monolithic_systems_ams1117_3_3
+                quantity: 1
+                status: candidate
+            -   item: Crystal
+                marking: 12.000 MHz
+                quantity: 1
+                status: unmatched
+            -   item: Pushbuttons
+                marking: RST and FLASH
+                quantity: 2
+                status: unmatched
+            -   item: Yellow capacitors
+                marking: 106 and 476 likely
+                quantity: 2
+                status: unmatched
+            -   item: Three-lead parts
+                marking: J3Y candidate
+                quantity: 2
+                status: unmatched
+            -   item: Other SMD
+                marking: 103 and small passives
+                status: unmatched
+            coordinate_system: Antenna up, Micro USB down. Component view X right
+                Y down from bounding upper left in mm. G11 rotate 90 degrees clockwise.
+            corner_radius_mm: 1
+            description: Full-length ESP8266 development board with USB serial, two
+                15-pin rows and FLASH and RST switches.
+            directory: parts\electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+            electronics:
+                function: ESP8266 Wi-Fi host with USB serial bridge.
+                matching_notes: CH340G and AMS1117 3.3 candidate OOMP entries. No
+                    ESP8266 match. Header clearance prevents copper assignment.
+                placement_assumption: Antenna up. Fitted strips below. FLASH right
+                    and RST left.
+                unknowns: Power paths and actual ratings, flash capacity and antenna
+                    clearance.
+            geometry_evidence:
+                bores: "Luma above 220 on G11 gives four inner areas 941 to 988 px\xB2\
+                    \ equivalent to 3.28 to 3.36 mm. D3 about 3.29 to 3.45. Use 3.3.\
+                    \ Minimal nominal web at top about 0.65. Confirm rim and fastener\
+                    \ clearance near radio."
+                contacts: "G11 solder dots. Local straight electronic_connector_header_2_54_mm_pitch_through_hole_15_pin\
+                    \ has 1.7 mm lands and 1 mm drill. Gap 1.09\u22120.85 = 0.24 left\
+                    \ and 1.28\u22120.85 = 0.43 right below 0.50. Marker study with\
+                    \ illustrative pins only. J3 likely standard Micro-B, 0.64 measured\
+                    \ pitch. Assume pin 1 on left with USB opening down as in KiCad\
+                    \ USB_Micro-B_Amphenol_10103594-0001LF_Horizontal comparison only.\
+                    \ No footprint transfer."
+                registration: Gallery 5 nominal inch labels converted at 25.4 mm/in.
+                    Antenna up, USB down. Precision reflects conversion only. Board
+                    versus assembly extent and tolerance unconfirmed.
+                scale: "Keep G5 nominal 31.75 \xD7 59.944 mm with 11.94 height as\
+                    \ assembly estimate. On those bounds G11 14 gaps project to 37.47\
+                    \ rather than 35.56 and SOP pitch to 1.33 rather than 1.27. Conditional\
+                    \ 2.54 gives G11 bare 30.15 \xD7 56.90, D3 30.30 \xD7 56.99. G11\
+                    \ width of 293.5 px across rows gives 27.83, D3 27.96. G11 USB\
+                    \ tip 13 px beyond edge and SOP seven intervals 94 px gives 1.27.\
+                    \ D3 shares artwork. Approximate radius 1 and thickness 1.6. No\
+                    \ material or tolerance measurement."
+            hole_diameter_mm: 3.3
+            identity_evidence: V3-CH340-MICRO-1PCS in gallery 11 shows ESP8266MOD,
+                four corner holes and two long rows. Distinct from the blue D1 mini.
+                Gallery 7 is the default carrier, 8 is USB-C.
+            intake_queue_id: N032
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_15
+                    inventory_item: Rear strips
+                    label_edge: left
+                    location_basis: G11 and D3 solder centres, fitted straight strips
+                        below per G4.
+                    location_only: true
+                    marker_mm: 1.42
+                    pad1_mm:
+                    - 1.09
+                    - 10.46
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - A0
+                    - G1
+                    - VU
+                    - S3
+                    - S2
+                    - S1
+                    - SC
+                    - S0
+                    - SK
+                    - G2
+                    - VL
+                    - EN
+                    - RST
+                    - G3
+                    - VIN
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_15
+                    inventory_item: Rear strips
+                    label_edge: right
+                    location_basis: G11 and D3 solder centres, fitted straight strips
+                        below per G4.
+                    location_only: true
+                    marker_mm: 1.42
+                    pad1_mm:
+                    - 28.92
+                    - 10.55
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - D0
+                    - D1
+                    - D2
+                    - D3
+                    - D4
+                    - VT
+                    - G4
+                    - D5
+                    - D6
+                    - D7
+                    - D8
+                    - RX
+                    - TX
+                    - G5
+                    - VB
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: USB socket
+                    label_edge: bottom
+                    location_basis: G11 and D3 tails. Likely standard sequence.
+                    location_only: true
+                    marker_mm: 0.39
+                    pad1_mm:
+                    - 13.75
+                    - 52.66
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 0.645
+                    ref: J3
+                    signals:
+                    - U1
+                    - U2
+                    - U3
+                    - U4
+                    - U5
+                detail_refs:
+                - J3
+                detail_title: Micro-USB tails
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 10
+                kind: mixed
+                mask: Black
+                model_note: 35 contact markers. Post heights approximate. No copper
+                    or header drills.
+                mounting_note: Four corner holes. Confirm thin rims and antenna clearance.
+                numbering: Down the left and right banks, USB from left.
+                orientation: Antenna up. RST left of Micro-USB.
+                pin_descriptions:
+                    A0: Analog input
+                    D0: GPIO16 / wake
+                    D1: GPIO5 / I2C SCL
+                    D2: GPIO4 / I2C SDA
+                    D3: GPIO0 / FLASH
+                    D4: GPIO2 / UART1 TX
+                    D5: GPIO14 / SPI CLK
+                    D6: GPIO12 / SPI MISO
+                    D7: GPIO13 / SPI MOSI
+                    D8: GPIO15 / SPI CS
+                    EN: Chip enable
+                    G1: Ground return
+                    G2: Ground return
+                    G3: Ground return
+                    G4: Ground return
+                    G5: Ground return
+                    RST: Reset, active low
+                    RX: GPIO3 / UART RX
+                    S0: Flash D0 / GPIO7
+                    S1: Flash D1 / GPIO8
+                    S2: Flash D2 / GPIO9
+                    S3: Flash D3 / GPIO10
+                    SC: Flash CMD / GPIO11
+                    SK: Flash CLK / GPIO6
+                    TX: GPIO1 / UART TX
+                    U1: Likely USB VBUS
+                    U2: "Likely USB D\u2212"
+                    U3: Likely USB D+
+                    U4: Likely USB ID
+                    U5: Likely USB ground
+                    VB: 3.3 V rail
+                    VIN: 5 V input label
+                    VL: 3.3 V rail
+                    VT: 3.3 V rail
+                    VU: USB power output
+                pin_names:
+                    G1: G
+                    G2: G
+                    G3: G
+                    G4: G
+                    G5: G
+                    VB: 3V
+                    VL: 3V
+                    VT: 3V
+                pinout_note: Keep S pins clear for flash. Verify USB and VU before
+                    use.
+                placement: Posts underneath.
+                row_order: Two 15-way strips and five USB joints.
+                survey:
+                -   - Radio
+                    - ESP8266MOD
+                -   - Bridge
+                    - CH340G
+                -   - Supply
+                    - AMS1117
+                -   - Headers
+                    - 15 per side
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Cover advertises CH340C. Confirm the apparent G suffix before part
+                    assignment. Galleries 3 and 6 show USB-C, so their reverse and
+                    pin drawings need revision matching.
+                item: '1005008485713481'
+                observations:
+                - Gallery 4 shows fitted pins. Gallery 5 labels the Micro assembly
+                    1.25 by 2.36 inches and 0.47 inches high.
+                - Selected photo shows an AMS1117 marking, 12.000 can and apparent
+                    CH340G. Gallery 2 maps D0-D8 to GPIO16,5,4,0,2,14,12,13,15.
+                selected_variant: V3-CH340-MICRO-1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: SAILSTART Choice Store
+            md5: b4849fe09b88356f31e2429c68d00e08
+            md5_6_alpha: 71kf3w
+            md5_6_alpha_legacy: 71kf3
+            md5_6_alpha_upper: 71KF3W
+            mounting_holes:
+            -   - -12.48
+                - 26.15
+            -   - 12.55
+                - 26.12
+            -   - 12.43
+                - -25.78
+            -   - -12.64
+                - -25.62
+            name: electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+            name_proper: Electronic Breakout Microcontroller Esp8266 Nodemcu V3 Ch340
+                Micro Usb Black Pcb Aliexpress
+            name_space: electronic breakout microcontroller esp8266 nodemcu v3 ch340
+                micro usb black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP8266 NODEMCU V3 CH340
+                MICRO USB BLACK PCB ALIEXPRESS
+            observed_interface:
+                left: A0 G VU S3 S2 S1 SC S0 SK G 3V EN RST G VIN
+                reference: Gallery 11 component face with antenna up, top to bottom.
+                right: D0 D1 D2 D3 D4 3V G D5 D6 D7 D8 RX TX G 3V
+            open_questions:
+            - Confirm the outline, mounting circle sizes, offsets, header pitch and
+                overhangs. Verify VU and flash bus routing and full chip markings.
+            part_number_aliexpress: '1005008485713481'
+            photo_metrology:
+                provisional:
+                    basis: G4 G5 fitted straight strips and G11 two 15-joint rows.
+                        LoLin size family 0.1 inch pitch, 1.1 inch separation, CH340G,
+                        unlike narrow Amica. Check against SOP pitch, header span
+                        and USB row.
+                    limits: Use G11 bare carrier and retain the G5 assembly arrows
+                        for comparison. A 2 mm alternative scales dimensions by 2/2.54
+                        but reduces the SOP pitch to about 1 mm. Check on delivered
+                        board.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: y
+                    bounds_px:
+                    - 93
+                    - 280
+                    - 693
+                    - 598
+                    error_px: 2
+                    face: front
+                    image: G11 gallery-11.avif 800 square selected
+                    option: V3-CH340-MICRO-1PCS
+                    pitch_points: &id001
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    - J1.9
+                    - J1.10
+                    - J1.11
+                    - J1.12
+                    - J1.13
+                    - J1.14
+                    - J1.15
+                    points_px:
+                        H1:
+                        - 117.3
+                        - 570.3
+                        H2:
+                        - 117.3
+                        - 306.2
+                        H3:
+                        - 664.4
+                        - 308
+                        H4:
+                        - 662.8
+                        - 571.8
+                        J1.1:
+                        - 203
+                        - 586.5
+                        J1.10:
+                        - 444
+                        - 586.5
+                        J1.11:
+                        - 470
+                        - 586.5
+                        J1.12:
+                        - 497
+                        - 586.5
+                        J1.13:
+                        - 524
+                        - 586.5
+                        J1.14:
+                        - 551
+                        - 586.5
+                        J1.15:
+                        - 578
+                        - 586.5
+                        J1.2:
+                        - 230
+                        - 586.5
+                        J1.3:
+                        - 257
+                        - 586.5
+                        J1.4:
+                        - 283
+                        - 586.5
+                        J1.5:
+                        - 310
+                        - 586.5
+                        J1.6:
+                        - 337
+                        - 586.5
+                        J1.7:
+                        - 364
+                        - 586.5
+                        J1.8:
+                        - 390
+                        - 586.5
+                        J1.9:
+                        - 417
+                        - 586.5
+                        J2.1:
+                        - 204
+                        - 293
+                        J2.10:
+                        - 444
+                        - 293
+                        J2.11:
+                        - 471
+                        - 293
+                        J2.12:
+                        - 498
+                        - 293
+                        J2.13:
+                        - 525
+                        - 293
+                        J2.14:
+                        - 552
+                        - 293
+                        J2.15:
+                        - 579
+                        - 293
+                        J2.2:
+                        - 230
+                        - 293
+                        J2.3:
+                        - 257
+                        - 293
+                        J2.4:
+                        - 284
+                        - 293
+                        J2.5:
+                        - 311
+                        - 293
+                        J2.6:
+                        - 338
+                        - 293
+                        J2.7:
+                        - 364
+                        - 293
+                        J2.8:
+                        - 391
+                        - 293
+                        J2.9:
+                        - 418
+                        - 293
+                        J3.1:
+                        - 648
+                        - 453
+                        J3.2:
+                        - 648
+                        - 446
+                        J3.3:
+                        - 648
+                        - 440
+                        J3.4:
+                        - 648
+                        - 433
+                        J3.5:
+                        - 648
+                        - 426
+                    rotate_cw: 90
+                    rows:
+                        J1:
+                            axis: y
+                            points: *id001
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                            - J2.5
+                            - J2.6
+                            - J2.7
+                            - J2.8
+                            - J2.9
+                            - J2.10
+                            - J2.11
+                            - J2.12
+                            - J2.13
+                            - J2.14
+                            - J2.15
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                            - J3.5
+                    source: Micro solder centres. Antenna at top after rotation. Measure
+                        white openings separately from rims.
+                    straight_on: true
+                -   axis: y
+                    bounds_px:
+                    - 288
+                    - 23
+                    - 599
+                    - 608
+                    error_px: 2
+                    face: front
+                    image: D3 description-03.avif 800 square G2
+                    option: V3-CH340-MICRO-1PCS
+                    pitch_points: &id002
+                    - J2.1
+                    - J2.2
+                    - J2.3
+                    - J2.4
+                    - J2.5
+                    - J2.6
+                    - J2.7
+                    - J2.8
+                    - J2.9
+                    - J2.10
+                    - J2.11
+                    - J2.12
+                    - J2.13
+                    - J2.14
+                    - J2.15
+                    points_px:
+                        H1:
+                        - 314.9
+                        - 46.6
+                        H2:
+                        - 572.6
+                        - 47.5
+                        H3:
+                        - 569.8
+                        - 580.7
+                        H4:
+                        - 312.5
+                        - 578.9
+                        J1.1:
+                        - 299
+                        - 131
+                        J1.10:
+                        - 299
+                        - 365
+                        J1.11:
+                        - 299
+                        - 391
+                        J1.12:
+                        - 299
+                        - 418
+                        J1.13:
+                        - 299
+                        - 444
+                        J1.14:
+                        - 299
+                        - 470
+                        J1.15:
+                        - 299
+                        - 496
+                        J1.2:
+                        - 299
+                        - 157
+                        J1.3:
+                        - 299
+                        - 183
+                        J1.4:
+                        - 299
+                        - 209
+                        J1.5:
+                        - 299
+                        - 235
+                        J1.6:
+                        - 299
+                        - 261
+                        J1.7:
+                        - 299
+                        - 287
+                        J1.8:
+                        - 299
+                        - 313
+                        J1.9:
+                        - 299
+                        - 339
+                        J2.1:
+                        - 586
+                        - 132
+                        J2.10:
+                        - 586
+                        - 366
+                        J2.11:
+                        - 586
+                        - 392
+                        J2.12:
+                        - 586
+                        - 419
+                        J2.13:
+                        - 586
+                        - 445
+                        J2.14:
+                        - 586
+                        - 471
+                        J2.15:
+                        - 586
+                        - 497
+                        J2.2:
+                        - 586
+                        - 158
+                        J2.3:
+                        - 586
+                        - 184
+                        J2.4:
+                        - 586
+                        - 210
+                        J2.5:
+                        - 586
+                        - 236
+                        J2.6:
+                        - 586
+                        - 262
+                        J2.7:
+                        - 586
+                        - 288
+                        J2.8:
+                        - 586
+                        - 314
+                        J2.9:
+                        - 586
+                        - 340
+                        J3.1:
+                        - 429
+                        - 565
+                        J3.2:
+                        - 436
+                        - 565
+                        J3.3:
+                        - 442
+                        - 565
+                        J3.4:
+                        - 449
+                        - 565
+                        J3.5:
+                        - 456
+                        - 565
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                            - J1.7
+                            - J1.8
+                            - J1.9
+                            - J1.10
+                            - J1.11
+                            - J1.12
+                            - J1.13
+                            - J1.14
+                            - J1.15
+                        J2:
+                            axis: y
+                            points: *id002
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                            - J3.5
+                    source: Micro solder centres. Antenna at top after rotation. Measure
+                        white openings separately from rims.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005008485713481.html
+            study_geometry:
+                basis: G11 face, D5 rear pin projection. Illustrative component heights
+                    and contact relief. G5 11.94 mm assembly label vs estimated 13.14
+                    including underside posts, PCB and shield. Measure fitted strip.
+                    Antenna trace is a visual indication only.
+                boxes:
+                -   - Radio
+                    - charcoal
+                    - 15.05
+                    - 11.8
+                    - 0.08
+                    - 15.97
+                    - 23.6
+                    - 0.92
+                -   - Shield
+                    - silver
+                    - 15.05
+                    - 14.7
+                    - 1
+                    - 11.9
+                    - 15.5
+                    - 2.31
+                -   - USB
+                    - silver
+                    - 15.06
+                    - 55.7
+                    - 0
+                    - 7.29
+                    - 4.93
+                    - 2.74
+                -   - Opening
+                    - charcoal
+                    - 15.06
+                    - 58.19
+                    - 1.41
+                    - 6.7
+                    - 0.04
+                    - 2
+                -   - Tongue
+                    - graphite
+                    - 15.06
+                    - 58.23
+                    - 1.75
+                    - 4.61
+                    - 0.04
+                    - 0.54
+                -   - Uart
+                    - charcoal
+                    - 12.54
+                    - 44.74
+                    - 0.14
+                    - 9.81
+                    - 3.94
+                    - 1.5
+                -   - Reg
+                    - charcoal
+                    - 18.72
+                    - 31.85
+                    - 0.15
+                    - 3.45
+                    - 6.26
+                    - 1.76
+                -   - Tab
+                    - silver
+                    - 21.93
+                    - 31.85
+                    - 0
+                    - 2.85
+                    - 3.6
+                    - 0.28
+                -   - X
+                    - silver
+                    - 10.05
+                    - 37.51
+                    - 0
+                    - 3.05
+                    - 2.46
+                    - 0.82
+                -   - Array
+                    - charcoal
+                    - 17.75
+                    - 37.51
+                    - 0
+                    - 3.1
+                    - 1.5
+                    - 0.75
+                -   - LED
+                    - ivory
+                    - 21.21
+                    - 6.15
+                    - 1
+                    - 1
+                    - 1.9
+                    - 0.78
+                -   - Switch0
+                    - silver
+                    - 7.03
+                    - 53.25
+                    - 0
+                    - 3.51
+                    - 4.31
+                    - 1.32
+                -   - Plastic0
+                    - charcoal
+                    - 1.09
+                    - 28.240000000000002
+                    - -4.1
+                    - 2.39
+                    - 38.1
+                    - 2.5
+                -   - Post0_0
+                    - silver
+                    - 1.09
+                    - 10.46
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_1
+                    - silver
+                    - 1.09
+                    - 13.0
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_2
+                    - silver
+                    - 1.09
+                    - 15.54
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_3
+                    - silver
+                    - 1.09
+                    - 18.08
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_4
+                    - silver
+                    - 1.09
+                    - 20.62
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_5
+                    - silver
+                    - 1.09
+                    - 23.16
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_6
+                    - silver
+                    - 1.09
+                    - 25.7
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_7
+                    - silver
+                    - 1.09
+                    - 28.24
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_8
+                    - silver
+                    - 1.09
+                    - 30.78
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_9
+                    - silver
+                    - 1.09
+                    - 33.32
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_10
+                    - silver
+                    - 1.09
+                    - 35.86
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_11
+                    - silver
+                    - 1.09
+                    - 38.4
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_12
+                    - silver
+                    - 1.09
+                    - 40.94
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_13
+                    - silver
+                    - 1.09
+                    - 43.48
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post0_14
+                    - silver
+                    - 1.09
+                    - 46.02
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Lead0_0
+                    - silver
+                    - 8.095
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_0
+                    - silver
+                    - 7.1
+                    - 7.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_1
+                    - silver
+                    - 9.365
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_1
+                    - silver
+                    - 7.1
+                    - 9.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_2
+                    - silver
+                    - 10.635
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_2
+                    - silver
+                    - 7.1
+                    - 11.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_3
+                    - silver
+                    - 11.905
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_3
+                    - silver
+                    - 7.1
+                    - 13.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_4
+                    - silver
+                    - 13.175
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_4
+                    - silver
+                    - 7.1
+                    - 15.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_5
+                    - silver
+                    - 14.445
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_5
+                    - silver
+                    - 7.1
+                    - 17.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_6
+                    - silver
+                    - 15.715
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_6
+                    - silver
+                    - 7.1
+                    - 19.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead0_7
+                    - silver
+                    - 16.985
+                    - 41.98
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast0_7
+                    - silver
+                    - 7.1
+                    - 21.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Switch1
+                    - silver
+                    - 22.92
+                    - 53.25
+                    - 0
+                    - 3.51
+                    - 4.31
+                    - 1.32
+                -   - Plastic1
+                    - charcoal
+                    - 28.92
+                    - 28.330000000000002
+                    - -4.1
+                    - 2.39
+                    - 38.1
+                    - 2.5
+                -   - Post1_0
+                    - silver
+                    - 28.92
+                    - 10.55
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_1
+                    - silver
+                    - 28.92
+                    - 13.09
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_2
+                    - silver
+                    - 28.92
+                    - 15.63
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_3
+                    - silver
+                    - 28.92
+                    - 18.17
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_4
+                    - silver
+                    - 28.92
+                    - 20.71
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_5
+                    - silver
+                    - 28.92
+                    - 23.25
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_6
+                    - silver
+                    - 28.92
+                    - 25.79
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_7
+                    - silver
+                    - 28.92
+                    - 28.33
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_8
+                    - silver
+                    - 28.92
+                    - 30.87
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_9
+                    - silver
+                    - 28.92
+                    - 33.41
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_10
+                    - silver
+                    - 28.92
+                    - 35.95
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_11
+                    - silver
+                    - 28.92
+                    - 38.49
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_12
+                    - silver
+                    - 28.92
+                    - 41.03
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_13
+                    - silver
+                    - 28.92
+                    - 43.57
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Post1_14
+                    - silver
+                    - 28.92
+                    - 46.11
+                    - -9.83
+                    - 0.63
+                    - 0.63
+                    - 5.73
+                -   - Lead1_0
+                    - silver
+                    - 8.095
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_0
+                    - silver
+                    - 23.0
+                    - 7.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_1
+                    - silver
+                    - 9.365
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_1
+                    - silver
+                    - 23.0
+                    - 9.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_2
+                    - silver
+                    - 10.635
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_2
+                    - silver
+                    - 23.0
+                    - 11.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_3
+                    - silver
+                    - 11.905
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_3
+                    - silver
+                    - 23.0
+                    - 13.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_4
+                    - silver
+                    - 13.175
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_4
+                    - silver
+                    - 23.0
+                    - 15.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_5
+                    - silver
+                    - 14.445
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_5
+                    - silver
+                    - 23.0
+                    - 17.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_6
+                    - silver
+                    - 15.715
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_6
+                    - silver
+                    - 23.0
+                    - 19.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Lead1_7
+                    - silver
+                    - 16.985
+                    - 47.5
+                    - 0
+                    - 0.49
+                    - 1.63
+                    - 0.24
+                -   - Cast1_7
+                    - silver
+                    - 23.0
+                    - 21.86
+                    - 0
+                    - 1.61
+                    - 1.04
+                    - 0.37
+                -   - Foot0
+                    - silver
+                    - 10.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - Foot1
+                    - silver
+                    - 12.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - Foot2
+                    - silver
+                    - 14.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - Foot3
+                    - silver
+                    - 16.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - Foot4
+                    - silver
+                    - 18.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - Foot5
+                    - silver
+                    - 20.05
+                    - 23.64
+                    - 0
+                    - 1.08
+                    - 1.61
+                    - 0.38
+                -   - LDO0
+                    - silver
+                    - 16.03
+                    - 29.57
+                    - 0
+                    - 1.93
+                    - 0.8
+                    - 0.25
+                -   - LDO1
+                    - silver
+                    - 16.03
+                    - 31.85
+                    - 0
+                    - 1.93
+                    - 0.8
+                    - 0.25
+                -   - LDO2
+                    - silver
+                    - 16.03
+                    - 34.13
+                    - 0
+                    - 1.93
+                    - 0.8
+                    - 0.25
+                -   - Cap0
+                    - amber
+                    - 8.26
+                    - 31.26
+                    - 0
+                    - 2.88
+                    - 4.24
+                    - 1.75
+                -   - Bar0
+                    - ivory
+                    - 8.26
+                    - 33.160000000000004
+                    - 1.75
+                    - 2.88
+                    - 0.4
+                    - 0.03
+                -   - Cap1
+                    - amber
+                    - 12.19
+                    - 32.48
+                    - 0
+                    - 1.84
+                    - 3.5
+                    - 1.75
+                -   - Bar1
+                    - ivory
+                    - 12.19
+                    - 34.01
+                    - 1.75
+                    - 1.84
+                    - 0.4
+                    - 0.03
+                -   - Part0
+                    - charcoal
+                    - 3.62
+                    - 5.38
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part1
+                    - charcoal
+                    - 3.62
+                    - 7.63
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part2
+                    - ivory
+                    - 8.2
+                    - 26.44
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part3
+                    - ivory
+                    - 12.08
+                    - 26.44
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part4
+                    - charcoal
+                    - 16
+                    - 26.44
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part5
+                    - ivory
+                    - 21.52
+                    - 26.44
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part6
+                    - ivory
+                    - 6.95
+                    - 37.55
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part7
+                    - ivory
+                    - 13
+                    - 37.55
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part8
+                    - charcoal
+                    - 20.48
+                    - 41.55
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part9
+                    - ivory
+                    - 20.48
+                    - 49.96
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Part10
+                    - ivory
+                    - 18.39
+                    - 49.96
+                    - 0
+                    - 1.36
+                    - 2.64
+                    - 0.82
+                -   - Q0
+                    - charcoal
+                    - 21.51
+                    - 38.47
+                    - 0
+                    - 2.89
+                    - 1.58
+                    - 1.1
+                -   - Q1
+                    - charcoal
+                    - 21.51
+                    - 44.989999999999995
+                    - 0
+                    - 2.89
+                    - 1.58
+                    - 1.1
+                -   - Aerial0
+                    - amber
+                    - 9.99
+                    - 3.685
+                    - 1
+                    - 0.44
+                    - 6.77
+                    - 0.02
+                -   - Aerial1
+                    - amber
+                    - 10.46
+                    - 0.52
+                    - 1
+                    - 1.38
+                    - 0.44
+                    - 0.02
+                -   - Aerial2
+                    - amber
+                    - 10.93
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial3
+                    - amber
+                    - 11.595
+                    - 4.46
+                    - 1
+                    - 1.77
+                    - 0.44
+                    - 0.02
+                -   - Aerial4
+                    - amber
+                    - 12.26
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial5
+                    - amber
+                    - 12.9
+                    - 0.52
+                    - 1
+                    - 1.72
+                    - 0.44
+                    - 0.02
+                -   - Aerial6
+                    - amber
+                    - 13.54
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial7
+                    - amber
+                    - 14.195
+                    - 4.46
+                    - 1
+                    - 1.75
+                    - 0.44
+                    - 0.02
+                -   - Aerial8
+                    - amber
+                    - 14.85
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial9
+                    - amber
+                    - 15.51
+                    - 0.52
+                    - 1
+                    - 1.76
+                    - 0.44
+                    - 0.02
+                -   - Aerial10
+                    - amber
+                    - 16.17
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial11
+                    - amber
+                    - 16.815
+                    - 4.46
+                    - 1
+                    - 1.73
+                    - 0.44
+                    - 0.02
+                -   - Aerial12
+                    - amber
+                    - 17.46
+                    - 2.49
+                    - 1
+                    - 0.44
+                    - 4.38
+                    - 0.02
+                -   - Aerial13
+                    - amber
+                    - 19.3
+                    - 0.52
+                    - 1
+                    - 4.12
+                    - 0.44
+                    - 0.02
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Key0
+                    - graphite
+                    - 7.03
+                    - 53.25
+                    - 1.32
+                    - 0.99
+                    - 0.82
+                -   - Key1
+                    - graphite
+                    - 22.92
+                    - 53.25
+                    - 1.32
+                    - 0.99
+                    - 0.82
+            study_review:
+                checked: '2026-12-29'
+                evidence: "SAILSTART Choice Store. Selected V3-CH340-MICRO-1PCS instead\
+                    \ of base. Read back G11, checked G1\u201313, magnified bridge,\
+                    \ expanded specs and D1\u201311. Capture 20261229T171158767648Z.\
+                    \ D7 shopping banner 800 \xD7 65 reviewed separately. D8\u2013\
+                    11 logistics. G11 shows ESP8266MOD, Ver 0.1 style, two yellow\
+                    \ capacitors, AMS1117, 12.000 can and CH340G marking. Prefer G\
+                    \ to cover C. G2 matches including VU. G3 and G6 Type-C, G7 carrier\
+                    \ excluded. G4 and G5 show rear pins. No reverse photo of selected\
+                    \ unit or manual."
+                option: V3-CH340-MICRO-1PCS
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Check corner rims and fixing clearance, rear post fit,
+                    supply paths, VU routing and actual flash connections.
+                option: V3-CH340-MICRO-1PCS
+                primary: https://www.aliexpress.com/item/1005008485713481.html
+                question: Estimate board dimensions apart from connector and confirm
+                    flash labels.
+                sources:
+                -   finding: "32 \xD7 58 mm, 2.54 pitch and 27.94 between rows. Narrow\
+                        \ Amica spacing 22.86."
+                    match: Wide LoLin family with CH340G, two 15-way headers and Micro
+                        USB.
+                    status: candidate
+                    url: https://www.make-it.ca/nodemcu-details-specifications/
+                    use: Wide row separation matches. Keep board edges projected from
+                        G11 and D3.
+                -   finding: GPIO6 clock, GPIO7 through 10 data 0 through 3, GPIO11
+                        command.
+                    match: ESP8266 GPIO table 2-1, signal functions only.
+                    status: matched
+                    url: https://documentation.espressif.com/esp8266-technical_reference_en.pdf
+                    use: Interpret S labels. Avoid general I/O assumptions on flash
+                        lines.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: microcontroller
+            taxonomy_4: esp8266
+            taxonomy_5: nodemcu_v3
+            taxonomy_6: ch340
+            taxonomy_7: micro_usb
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: NodeMCU V3 ESP8266 with Micro-USB
+            url_chat: ''
+            variant: V3-CH340-MICRO-1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008485713481.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_microcontroller_esp8266_nodemcu_v3_ch340_micro_usb_black_pcb_aliexpress
+open_questions:
+- Confirm the outline, mounting circle sizes, offsets, header pitch and overhangs.
+    Verify VU and flash bus routing and full chip markings.
+part_number_aliexpress: '1005008485713481'
+photo_metrology:
+    provisional:
+        basis: G4 G5 fitted straight strips and G11 two 15-joint rows. LoLin size
+            family 0.1 inch pitch, 1.1 inch separation, CH340G, unlike narrow Amica.
+            Check against SOP pitch, header span and USB row.
+        limits: Use G11 bare carrier and retain the G5 assembly arrows for comparison.
+            A 2 mm alternative scales dimensions by 2/2.54 but reduces the SOP pitch
+            to about 1 mm. Check on delivered board.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: y
+        bounds_px:
+        - 93
+        - 280
+        - 693
+        - 598
+        error_px: 2
+        face: front
+        image: G11 gallery-11.avif 800 square selected
+        option: V3-CH340-MICRO-1PCS
+        pitch_points: &id003
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        - J1.9
+        - J1.10
+        - J1.11
+        - J1.12
+        - J1.13
+        - J1.14
+        - J1.15
+        points_px:
+            H1:
+            - 117.3
+            - 570.3
+            H2:
+            - 117.3
+            - 306.2
+            H3:
+            - 664.4
+            - 308
+            H4:
+            - 662.8
+            - 571.8
+            J1.1:
+            - 203
+            - 586.5
+            J1.10:
+            - 444
+            - 586.5
+            J1.11:
+            - 470
+            - 586.5
+            J1.12:
+            - 497
+            - 586.5
+            J1.13:
+            - 524
+            - 586.5
+            J1.14:
+            - 551
+            - 586.5
+            J1.15:
+            - 578
+            - 586.5
+            J1.2:
+            - 230
+            - 586.5
+            J1.3:
+            - 257
+            - 586.5
+            J1.4:
+            - 283
+            - 586.5
+            J1.5:
+            - 310
+            - 586.5
+            J1.6:
+            - 337
+            - 586.5
+            J1.7:
+            - 364
+            - 586.5
+            J1.8:
+            - 390
+            - 586.5
+            J1.9:
+            - 417
+            - 586.5
+            J2.1:
+            - 204
+            - 293
+            J2.10:
+            - 444
+            - 293
+            J2.11:
+            - 471
+            - 293
+            J2.12:
+            - 498
+            - 293
+            J2.13:
+            - 525
+            - 293
+            J2.14:
+            - 552
+            - 293
+            J2.15:
+            - 579
+            - 293
+            J2.2:
+            - 230
+            - 293
+            J2.3:
+            - 257
+            - 293
+            J2.4:
+            - 284
+            - 293
+            J2.5:
+            - 311
+            - 293
+            J2.6:
+            - 338
+            - 293
+            J2.7:
+            - 364
+            - 293
+            J2.8:
+            - 391
+            - 293
+            J2.9:
+            - 418
+            - 293
+            J3.1:
+            - 648
+            - 453
+            J3.2:
+            - 648
+            - 446
+            J3.3:
+            - 648
+            - 440
+            J3.4:
+            - 648
+            - 433
+            J3.5:
+            - 648
+            - 426
+        rotate_cw: 90
+        rows:
+            J1:
+                axis: y
+                points: *id003
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+                - J2.5
+                - J2.6
+                - J2.7
+                - J2.8
+                - J2.9
+                - J2.10
+                - J2.11
+                - J2.12
+                - J2.13
+                - J2.14
+                - J2.15
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+                - J3.5
+        source: Micro solder centres. Antenna at top after rotation. Measure white
+            openings separately from rims.
+        straight_on: true
+    -   axis: y
+        bounds_px:
+        - 288
+        - 23
+        - 599
+        - 608
+        error_px: 2
+        face: front
+        image: D3 description-03.avif 800 square G2
+        option: V3-CH340-MICRO-1PCS
+        pitch_points: &id004
+        - J2.1
+        - J2.2
+        - J2.3
+        - J2.4
+        - J2.5
+        - J2.6
+        - J2.7
+        - J2.8
+        - J2.9
+        - J2.10
+        - J2.11
+        - J2.12
+        - J2.13
+        - J2.14
+        - J2.15
+        points_px:
+            H1:
+            - 314.9
+            - 46.6
+            H2:
+            - 572.6
+            - 47.5
+            H3:
+            - 569.8
+            - 580.7
+            H4:
+            - 312.5
+            - 578.9
+            J1.1:
+            - 299
+            - 131
+            J1.10:
+            - 299
+            - 365
+            J1.11:
+            - 299
+            - 391
+            J1.12:
+            - 299
+            - 418
+            J1.13:
+            - 299
+            - 444
+            J1.14:
+            - 299
+            - 470
+            J1.15:
+            - 299
+            - 496
+            J1.2:
+            - 299
+            - 157
+            J1.3:
+            - 299
+            - 183
+            J1.4:
+            - 299
+            - 209
+            J1.5:
+            - 299
+            - 235
+            J1.6:
+            - 299
+            - 261
+            J1.7:
+            - 299
+            - 287
+            J1.8:
+            - 299
+            - 313
+            J1.9:
+            - 299
+            - 339
+            J2.1:
+            - 586
+            - 132
+            J2.10:
+            - 586
+            - 366
+            J2.11:
+            - 586
+            - 392
+            J2.12:
+            - 586
+            - 419
+            J2.13:
+            - 586
+            - 445
+            J2.14:
+            - 586
+            - 471
+            J2.15:
+            - 586
+            - 497
+            J2.2:
+            - 586
+            - 158
+            J2.3:
+            - 586
+            - 184
+            J2.4:
+            - 586
+            - 210
+            J2.5:
+            - 586
+            - 236
+            J2.6:
+            - 586
+            - 262
+            J2.7:
+            - 586
+            - 288
+            J2.8:
+            - 586
+            - 314
+            J2.9:
+            - 586
+            - 340
+            J3.1:
+            - 429
+            - 565
+            J3.2:
+            - 436
+            - 565
+            J3.3:
+            - 442
+            - 565
+            J3.4:
+            - 449
+            - 565
+            J3.5:
+            - 456
+            - 565
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+                - J1.7
+                - J1.8
+                - J1.9
+                - J1.10
+                - J1.11
+                - J1.12
+                - J1.13
+                - J1.14
+                - J1.15
+            J2:
+                axis: y
+                points: *id004
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+                - J3.5
+        source: Micro solder centres. Antenna at top after rotation. Measure white
+            openings separately from rims.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005008485713481.html
+study_geometry:
+    basis: G11 face, D5 rear pin projection. Illustrative component heights and contact
+        relief. G5 11.94 mm assembly label vs estimated 13.14 including underside
+        posts, PCB and shield. Measure fitted strip. Antenna trace is a visual indication
+        only.
+    boxes:
+    -   - Radio
+        - charcoal
+        - 15.05
+        - 11.8
+        - 0.08
+        - 15.97
+        - 23.6
+        - 0.92
+    -   - Shield
+        - silver
+        - 15.05
+        - 14.7
+        - 1
+        - 11.9
+        - 15.5
+        - 2.31
+    -   - USB
+        - silver
+        - 15.06
+        - 55.7
+        - 0
+        - 7.29
+        - 4.93
+        - 2.74
+    -   - Opening
+        - charcoal
+        - 15.06
+        - 58.19
+        - 1.41
+        - 6.7
+        - 0.04
+        - 2
+    -   - Tongue
+        - graphite
+        - 15.06
+        - 58.23
+        - 1.75
+        - 4.61
+        - 0.04
+        - 0.54
+    -   - Uart
+        - charcoal
+        - 12.54
+        - 44.74
+        - 0.14
+        - 9.81
+        - 3.94
+        - 1.5
+    -   - Reg
+        - charcoal
+        - 18.72
+        - 31.85
+        - 0.15
+        - 3.45
+        - 6.26
+        - 1.76
+    -   - Tab
+        - silver
+        - 21.93
+        - 31.85
+        - 0
+        - 2.85
+        - 3.6
+        - 0.28
+    -   - X
+        - silver
+        - 10.05
+        - 37.51
+        - 0
+        - 3.05
+        - 2.46
+        - 0.82
+    -   - Array
+        - charcoal
+        - 17.75
+        - 37.51
+        - 0
+        - 3.1
+        - 1.5
+        - 0.75
+    -   - LED
+        - ivory
+        - 21.21
+        - 6.15
+        - 1
+        - 1
+        - 1.9
+        - 0.78
+    -   - Switch0
+        - silver
+        - 7.03
+        - 53.25
+        - 0
+        - 3.51
+        - 4.31
+        - 1.32
+    -   - Plastic0
+        - charcoal
+        - 1.09
+        - 28.240000000000002
+        - -4.1
+        - 2.39
+        - 38.1
+        - 2.5
+    -   - Post0_0
+        - silver
+        - 1.09
+        - 10.46
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_1
+        - silver
+        - 1.09
+        - 13.0
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_2
+        - silver
+        - 1.09
+        - 15.54
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_3
+        - silver
+        - 1.09
+        - 18.08
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_4
+        - silver
+        - 1.09
+        - 20.62
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_5
+        - silver
+        - 1.09
+        - 23.16
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_6
+        - silver
+        - 1.09
+        - 25.7
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_7
+        - silver
+        - 1.09
+        - 28.24
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_8
+        - silver
+        - 1.09
+        - 30.78
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_9
+        - silver
+        - 1.09
+        - 33.32
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_10
+        - silver
+        - 1.09
+        - 35.86
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_11
+        - silver
+        - 1.09
+        - 38.4
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_12
+        - silver
+        - 1.09
+        - 40.94
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_13
+        - silver
+        - 1.09
+        - 43.48
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post0_14
+        - silver
+        - 1.09
+        - 46.02
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Lead0_0
+        - silver
+        - 8.095
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_0
+        - silver
+        - 7.1
+        - 7.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_1
+        - silver
+        - 9.365
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_1
+        - silver
+        - 7.1
+        - 9.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_2
+        - silver
+        - 10.635
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_2
+        - silver
+        - 7.1
+        - 11.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_3
+        - silver
+        - 11.905
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_3
+        - silver
+        - 7.1
+        - 13.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_4
+        - silver
+        - 13.175
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_4
+        - silver
+        - 7.1
+        - 15.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_5
+        - silver
+        - 14.445
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_5
+        - silver
+        - 7.1
+        - 17.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_6
+        - silver
+        - 15.715
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_6
+        - silver
+        - 7.1
+        - 19.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead0_7
+        - silver
+        - 16.985
+        - 41.98
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast0_7
+        - silver
+        - 7.1
+        - 21.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Switch1
+        - silver
+        - 22.92
+        - 53.25
+        - 0
+        - 3.51
+        - 4.31
+        - 1.32
+    -   - Plastic1
+        - charcoal
+        - 28.92
+        - 28.330000000000002
+        - -4.1
+        - 2.39
+        - 38.1
+        - 2.5
+    -   - Post1_0
+        - silver
+        - 28.92
+        - 10.55
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_1
+        - silver
+        - 28.92
+        - 13.09
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_2
+        - silver
+        - 28.92
+        - 15.63
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_3
+        - silver
+        - 28.92
+        - 18.17
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_4
+        - silver
+        - 28.92
+        - 20.71
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_5
+        - silver
+        - 28.92
+        - 23.25
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_6
+        - silver
+        - 28.92
+        - 25.79
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_7
+        - silver
+        - 28.92
+        - 28.33
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_8
+        - silver
+        - 28.92
+        - 30.87
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_9
+        - silver
+        - 28.92
+        - 33.41
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_10
+        - silver
+        - 28.92
+        - 35.95
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_11
+        - silver
+        - 28.92
+        - 38.49
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_12
+        - silver
+        - 28.92
+        - 41.03
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_13
+        - silver
+        - 28.92
+        - 43.57
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Post1_14
+        - silver
+        - 28.92
+        - 46.11
+        - -9.83
+        - 0.63
+        - 0.63
+        - 5.73
+    -   - Lead1_0
+        - silver
+        - 8.095
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_0
+        - silver
+        - 23.0
+        - 7.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_1
+        - silver
+        - 9.365
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_1
+        - silver
+        - 23.0
+        - 9.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_2
+        - silver
+        - 10.635
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_2
+        - silver
+        - 23.0
+        - 11.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_3
+        - silver
+        - 11.905
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_3
+        - silver
+        - 23.0
+        - 13.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_4
+        - silver
+        - 13.175
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_4
+        - silver
+        - 23.0
+        - 15.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_5
+        - silver
+        - 14.445
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_5
+        - silver
+        - 23.0
+        - 17.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_6
+        - silver
+        - 15.715
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_6
+        - silver
+        - 23.0
+        - 19.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Lead1_7
+        - silver
+        - 16.985
+        - 47.5
+        - 0
+        - 0.49
+        - 1.63
+        - 0.24
+    -   - Cast1_7
+        - silver
+        - 23.0
+        - 21.86
+        - 0
+        - 1.61
+        - 1.04
+        - 0.37
+    -   - Foot0
+        - silver
+        - 10.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - Foot1
+        - silver
+        - 12.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - Foot2
+        - silver
+        - 14.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - Foot3
+        - silver
+        - 16.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - Foot4
+        - silver
+        - 18.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - Foot5
+        - silver
+        - 20.05
+        - 23.64
+        - 0
+        - 1.08
+        - 1.61
+        - 0.38
+    -   - LDO0
+        - silver
+        - 16.03
+        - 29.57
+        - 0
+        - 1.93
+        - 0.8
+        - 0.25
+    -   - LDO1
+        - silver
+        - 16.03
+        - 31.85
+        - 0
+        - 1.93
+        - 0.8
+        - 0.25
+    -   - LDO2
+        - silver
+        - 16.03
+        - 34.13
+        - 0
+        - 1.93
+        - 0.8
+        - 0.25
+    -   - Cap0
+        - amber
+        - 8.26
+        - 31.26
+        - 0
+        - 2.88
+        - 4.24
+        - 1.75
+    -   - Bar0
+        - ivory
+        - 8.26
+        - 33.160000000000004
+        - 1.75
+        - 2.88
+        - 0.4
+        - 0.03
+    -   - Cap1
+        - amber
+        - 12.19
+        - 32.48
+        - 0
+        - 1.84
+        - 3.5
+        - 1.75
+    -   - Bar1
+        - ivory
+        - 12.19
+        - 34.01
+        - 1.75
+        - 1.84
+        - 0.4
+        - 0.03
+    -   - Part0
+        - charcoal
+        - 3.62
+        - 5.38
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part1
+        - charcoal
+        - 3.62
+        - 7.63
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part2
+        - ivory
+        - 8.2
+        - 26.44
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part3
+        - ivory
+        - 12.08
+        - 26.44
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part4
+        - charcoal
+        - 16
+        - 26.44
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part5
+        - ivory
+        - 21.52
+        - 26.44
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part6
+        - ivory
+        - 6.95
+        - 37.55
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part7
+        - ivory
+        - 13
+        - 37.55
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part8
+        - charcoal
+        - 20.48
+        - 41.55
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part9
+        - ivory
+        - 20.48
+        - 49.96
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Part10
+        - ivory
+        - 18.39
+        - 49.96
+        - 0
+        - 1.36
+        - 2.64
+        - 0.82
+    -   - Q0
+        - charcoal
+        - 21.51
+        - 38.47
+        - 0
+        - 2.89
+        - 1.58
+        - 1.1
+    -   - Q1
+        - charcoal
+        - 21.51
+        - 44.989999999999995
+        - 0
+        - 2.89
+        - 1.58
+        - 1.1
+    -   - Aerial0
+        - amber
+        - 9.99
+        - 3.685
+        - 1
+        - 0.44
+        - 6.77
+        - 0.02
+    -   - Aerial1
+        - amber
+        - 10.46
+        - 0.52
+        - 1
+        - 1.38
+        - 0.44
+        - 0.02
+    -   - Aerial2
+        - amber
+        - 10.93
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial3
+        - amber
+        - 11.595
+        - 4.46
+        - 1
+        - 1.77
+        - 0.44
+        - 0.02
+    -   - Aerial4
+        - amber
+        - 12.26
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial5
+        - amber
+        - 12.9
+        - 0.52
+        - 1
+        - 1.72
+        - 0.44
+        - 0.02
+    -   - Aerial6
+        - amber
+        - 13.54
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial7
+        - amber
+        - 14.195
+        - 4.46
+        - 1
+        - 1.75
+        - 0.44
+        - 0.02
+    -   - Aerial8
+        - amber
+        - 14.85
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial9
+        - amber
+        - 15.51
+        - 0.52
+        - 1
+        - 1.76
+        - 0.44
+        - 0.02
+    -   - Aerial10
+        - amber
+        - 16.17
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial11
+        - amber
+        - 16.815
+        - 4.46
+        - 1
+        - 1.73
+        - 0.44
+        - 0.02
+    -   - Aerial12
+        - amber
+        - 17.46
+        - 2.49
+        - 1
+        - 0.44
+        - 4.38
+        - 0.02
+    -   - Aerial13
+        - amber
+        - 19.3
+        - 0.52
+        - 1
+        - 4.12
+        - 0.44
+        - 0.02
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Key0
+        - graphite
+        - 7.03
+        - 53.25
+        - 1.32
+        - 0.99
+        - 0.82
+    -   - Key1
+        - graphite
+        - 22.92
+        - 53.25
+        - 1.32
+        - 0.99
+        - 0.82
+study_review:
+    checked: '2026-12-29'
+    evidence: "SAILSTART Choice Store. Selected V3-CH340-MICRO-1PCS instead of base.\
+        \ Read back G11, checked G1\u201313, magnified bridge, expanded specs and\
+        \ D1\u201311. Capture 20261229T171158767648Z. D7 shopping banner 800 \xD7\
+        \ 65 reviewed separately. D8\u201311 logistics. G11 shows ESP8266MOD, Ver\
+        \ 0.1 style, two yellow capacitors, AMS1117, 12.000 can and CH340G marking.\
+        \ Prefer G to cover C. G2 matches including VU. G3 and G6 Type-C, G7 carrier\
+        \ excluded. G4 and G5 show rear pins. No reverse photo of selected unit or\
+        \ manual."
+    option: V3-CH340-MICRO-1PCS
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Check corner rims and fixing clearance, rear post fit, supply paths,
+        VU routing and actual flash connections.
+    option: V3-CH340-MICRO-1PCS
+    primary: https://www.aliexpress.com/item/1005008485713481.html
+    question: Estimate board dimensions apart from connector and confirm flash labels.
+    sources:
+    -   finding: "32 \xD7 58 mm, 2.54 pitch and 27.94 between rows. Narrow Amica spacing\
+            \ 22.86."
+        match: Wide LoLin family with CH340G, two 15-way headers and Micro USB.
+        status: candidate
+        url: https://www.make-it.ca/nodemcu-details-specifications/
+        use: Wide row separation matches. Keep board edges projected from G11 and
+            D3.
+    -   finding: GPIO6 clock, GPIO7 through 10 data 0 through 3, GPIO11 command.
+        match: ESP8266 GPIO table 2-1, signal functions only.
+        status: matched
+        url: https://documentation.espressif.com/esp8266-technical_reference_en.pdf
+        use: Interpret S labels. Avoid general I/O assumptions on flash lines.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: esp8266
+taxonomy_4_capital: Esp8266
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: es
+taxonomy_4_length_3: esp
+taxonomy_4_length_4: esp8
+taxonomy_4_length_5: esp82
+taxonomy_4_upper: ESP8266
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ES
+taxonomy_4_upper_length_3: ESP
+taxonomy_4_upper_length_4: ESP8
+taxonomy_4_upper_length_5: ESP82
+taxonomy_5: nodemcu_v3
+taxonomy_5_capital: Nodemcu V3
+taxonomy_5_first_letter: n
+taxonomy_5_first_letter_upper: N
+taxonomy_5_length_1: n
+taxonomy_5_length_2: 'no'
+taxonomy_5_length_3: nod
+taxonomy_5_length_4: node
+taxonomy_5_length_5: nodem
+taxonomy_5_upper: NODEMCU_V3
+taxonomy_5_upper_length_1: N
+taxonomy_5_upper_length_2: 'NO'
+taxonomy_5_upper_length_3: NOD
+taxonomy_5_upper_length_4: NODE
+taxonomy_5_upper_length_5: NODEM
+taxonomy_6: ch340
+taxonomy_6_capital: Ch340
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: ch
+taxonomy_6_length_3: ch3
+taxonomy_6_length_4: ch34
+taxonomy_6_length_5: ch340
+taxonomy_6_upper: CH340
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CH
+taxonomy_6_upper_length_3: CH3
+taxonomy_6_upper_length_4: CH34
+taxonomy_6_upper_length_5: CH340
+taxonomy_7: micro_usb
+taxonomy_7_capital: Micro Usb
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mi
+taxonomy_7_length_3: mic
+taxonomy_7_length_4: micr
+taxonomy_7_length_5: micro
+taxonomy_7_upper: MICRO_USB
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MI
+taxonomy_7_upper_length_3: MIC
+taxonomy_7_upper_length_4: MICR
+taxonomy_7_upper_length_5: MICRO
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: NodeMCU V3 ESP8266 with Micro-USB
+url_chat: ''
+variant: V3-CH340-MICRO-1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005008485713481.html

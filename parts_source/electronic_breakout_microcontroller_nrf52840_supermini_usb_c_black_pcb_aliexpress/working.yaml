@@ -1,5 +1,41 @@
+components:
+- item: Edge contacts
+  marking: Two seven-position rows; GPIO readings tentative
+  quantity: 14
+  status: unmatched
+- item: Rear auxiliary contacts
+  marking: Additional GPIO/debug pads; mapping unverified
+  quantity: 9
+  status: unmatched
+- item: Battery contacts
+  marking: B+ and B- on reverse
+  quantity: 2
+  status: unmatched
+- item: Controller
+  marking: nRF52840 per listing; package marking unclear
+  quantity: 1
+  status: unmatched
+- item: USB-C socket
+  marking: USB-C
+  quantity: 1
+  status: unmatched
+- item: Reset switch
+  marking: RST, yellow
+  quantity: 1
+  status: unmatched
+- item: Chip antenna
+  marking: Red
+  quantity: 1
+  status: unmatched
 description: Small BLE development board with castellated contacts and rear battery
   pads.
+electronics:
+  function: nRF52840 Bluetooth Low Energy development board with rear battery and
+    debug pads.
+  matching_notes: NoLogo Super52840 guide describes extra rear GPIOs, battery charging
+    and 2 MB flash; physical revision correspondence to seller requires confirmation.
+  unknowns: Seller's low-contrast edge GPIO labels, exact rear-pad mapping, battery
+    polarity and USB connector overhang.
 identity_evidence: Single SuperMini plus cable set. Gallery 4 reverse reads Super52840.
   Two seven-position edges, USB-C, yellow RST button and red chip antenna distinguish
   the controller from ESP32-C3 SuperMini and Pro Micro.
@@ -30,6 +66,18 @@ open_questions:
 part_number_aliexpress: '1005013770165931'
 sources:
   listing: https://www.aliexpress.com/item/1005013770165931.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Shop1105672592 single SuperMini plus USB cable. Live front image matches
+    red antenna, USB-C, yellow reset and two seven-contact rows; reverse marked Super52840.
+  option: NRF52840 SuperMini with data cable
+supplementary_research:
+  checked: '2026-12-29'
+  result: Super52840 reference shows similar red-antenna, yellow-reset layout and
+    diagram nominal 20.95 x 17.78 mm with 15.24 mm contact span and 15.18 mm row spacing;
+    rear diagram shows battery and additional GPIO/debug pads. Confirm all visual
+    details and revision before transferring its geometry or pin map.
+  url: https://www.nologo.tech/product/keyboard/keyboard_controll/super52840/super528401.html
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

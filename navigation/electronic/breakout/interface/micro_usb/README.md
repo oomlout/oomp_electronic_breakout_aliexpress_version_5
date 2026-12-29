@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [USB-01 Micro-USB socket breakout](../../../../../config/part_details/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress/working.yaml)<br>13.5 × 15 mm · [Record](socket_breakout/usb_01/green_pcb/aliexpress) | Listing only |
+|  | [USB-01 Micro-USB socket breakout](../../../../../config/part_details/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress/working.yaml)<br>13.5 × 15 mm · [Record](socket_breakout/usb_01/green_pcb/aliexpress/) | Listing only |

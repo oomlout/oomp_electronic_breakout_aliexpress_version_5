@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LM358 adjustable gain module](../../../../../../../../../config/part_details/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress/working.yaml)<br>32.7 × 13.3 mm · [Record](aliexpress) | Listing only |
+|  | [LM358 adjustable gain module](../../../../../../../../../config/part_details/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress/working.yaml)<br>32.7 × 13.3 mm · [Record](aliexpress/) | Listing only |

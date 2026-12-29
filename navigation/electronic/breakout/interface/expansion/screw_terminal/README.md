@@ -10,6 +10,6 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Mega 2560 prototyping screw shield](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_mega_2560_shield_green_pcb_aliexpress/working.yaml)<br>77.2 × 119.4 mm · [Record](mega_2560/shield/green_pcb/aliexpress) | Listing only |
-|  | [Nano V3 terminal adapter V1.0](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_nano_v3_v1_0_blue_pcb_aliexpress/working.yaml)<br>36.1 × 54.6 mm · [Record](nano_v3/v1_0/blue_pcb/aliexpress) | Listing only |
-|  | [Keyes Screw Shield V2 for Uno, paired strips](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_uno_shield_keyes_v2_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](uno_shield/keyes_v2/red_pcb/aliexpress) | Listing only |
+|  | [Mega 2560 prototyping screw shield](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_mega_2560_shield_green_pcb_aliexpress/working.yaml)<br>77.2 × 119.4 mm · [Record](mega_2560/shield/green_pcb/aliexpress/) | Listing only |
+|  | [Nano V3 terminal adapter V1.0](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_nano_v3_v1_0_blue_pcb_aliexpress/working.yaml)<br>36.1 × 54.6 mm · [Record](nano_v3/v1_0/blue_pcb/aliexpress/) | Listing only |
+|  | [Keyes Screw Shield V2 for Uno, paired strips](../../../../../../config/part_details/electronic_breakout_interface_expansion_screw_terminal_uno_shield_keyes_v2_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](uno_shield/keyes_v2/red_pcb/aliexpress/) | Listing only |

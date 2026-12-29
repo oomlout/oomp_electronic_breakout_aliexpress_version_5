@@ -1,9 +1,94 @@
+breakout_pcb_height: 19.5
+breakout_pcb_width: 15.24
+components:
+- item: Sensor
+  marking: APDS-9960 seller identification
+  quantity: 1
+  status: unmatched
+- item: Header contacts
+  marking: VL GND VCC SDA SCL INT
+  quantity: 6
+  status: unmatched
+coordinate_system: Component face up, openings at top, contacts at bottom. +X right
+  and +Y down.
+corner_radius_mm: 0
 description: Purple optical breakout for gesture, proximity, colour and ambient light
   sensing over I²C.
+electronics:
+  function: APDS-9960 gesture, proximity, colour and ambient light sensor.
+  matching_notes: Listing identifies APDS-9960 and labels PS and I2C PU links.
+  placement_assumption: Optical device on front. Loose header excluded.
+  unknowns: Jumper connectivity, exact package, supply limits and optical clearance
+    unverified.
+geometry_evidence:
+  estimate: Listing hero image component side with holes upper edge and six contacts
+    lower edge. Approximate 15.24 by 19.5 mm outline inferred from the pictured loose
+    six-pin header at assumed 2.54 mm pitch and photo aspect. This is a candidate
+    scale and must be verified on a sample. Board thickness 1.6 mm and square corners
+    are illustrative. Hole centres and bores are not established.
 identity_evidence: Single product with no selectable option. Description 1 reads APDS-9960
   RGB/Gesture and I2C 0x39, panel 2 shows the matching sensor and six contacts. Distinct
   from simple infrared proximity boards.
 intake_queue_id: N039
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header contacts
+    label_edge: bottom
+    location_basis: Candidate 2.54 mm pitch inferred from loose strip and observed
+      row; actual scale requires sample verification.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.27
+    - 18.2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VL
+    - GND
+    - VCC
+    - SDA
+    - SCL
+    - INT
+  kind: mixed
+  mask: Purple
+  model_note: Approximate outline and contact markers only. No contact copper or drills
+    established.
+  mounting_note: Two large openings visible. Their exact centres, sizes and suitability
+    for mounting remain unverified and are omitted from the model.
+  numbering: Left to right.
+  orientation: Component face up, two openings above, contacts below.
+  pin_descriptions:
+    GND: Ground return label.
+    INT: Interrupt output label. Check interface requirements.
+    SCL: I2C clock label. Check pull-ups.
+    SDA: I2C data label. Check pull-ups.
+    VCC: Sensor supply label. Verify supply limits.
+    VL: Optional IR LED supply label. Confirm circuitry.
+  pinout_note: Verify supply limits and jumper connectivity on a sample.
+  placement: Loose header omitted.
+  row_order: VL GND VCC SDA SCL INT
+  survey:
+  - - Orientation
+    - Openings at top
+  - - Contact row
+    - VL through INT
+  - - Scale
+    - Candidate 2.54 mm
+  - - Scope
+    - Provisional contacts
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -18,6 +103,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: EstarDyn Factory Store
+mounting_holes: []
 observed_interface:
   left_to_right: VL GND VCC SDA SCL INT
   reference: Description 2 component face, mounting holes at top. Functions from seller
@@ -38,6 +124,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Saf1da7e431184052b676c1bf75af2d41e.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012674109402.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live EstarDyn listing shows a single purple GY-9960 board, two large openings,
+    six contact pads and the PS and I2C PU markings. Listing title identifies APDS-9960
+    and 3.3 V.
+  option: Single GY-9960 sensor module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -53,6 +145,7 @@ taxonomy_6: i2c
 taxonomy_7: apds9960
 taxonomy_8: gy_9960
 taxonomy_9: purple_pcb
+thickness_mm: 1.6
 title: GY-9960 APDS-9960 gesture sensor
 variant: Single GY-9960 sensor module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012674109402.html

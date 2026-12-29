@@ -1,9 +1,42 @@
 breakout_pcb_height: 20
 breakout_pcb_width: 50
+components:
+- item: Inductors
+  marking: 3R3 visible on one
+  quantity: 2
+  status: unmatched
+- item: Eight-pin controllers
+  marking: Unread
+  quantity: 3
+  status: unmatched
+- item: Input, battery and output pads
+  marking: IN− B+ B− OUT+ OUT−; other legends unclear
+  status: unmatched
+- item: LED contacts
+  marking: Near input side
+  status: unmatched
+- item: Solder links
+  marking: JP1 JP2
+  quantity: 2
+  status: unmatched
+- item: Diodes and passives
+  marking: Unread
+  status: unmatched
 description: Compact boost and charging board sold for a single lithium cell and a
   12 V output.
-geometry_evidence: Gallery 7 dimension arrows with output right, nominal mm. Gallery
-  6 claims 6.3 mm overall, datum and tolerance unverified.
+electronics:
+  configuration: Selected image shows JP1 bridged; seller associates bridged JP1 with
+    12 V and open with 9 V. JP2 charge-current options claimed in gallery.
+  function: Seller describes 1-cell lithium battery UPS with 12 V boost output and
+    charging.
+  unknowns: Do not infer input polarity from conflicting graphics; verify protection,
+    currents, battery and thermal limits independently.
+geometry_evidence:
+  basis: Gallery 7 and dimension illustration give 50 x 20 mm outline, with 6.3 mm
+    stated overall height. No dedicated mechanical holes apparent; three small holes
+    near input are LED-related and not assumed to mount.
+  uncertainty: Pad centres, drilled sizes, input pad labeling and rear-image matching
+    need confirmation.
 identity_evidence: 12V selected. Gallery 7 shows solder on JP1 near OUT+, consistent
   with gallery 2 short = 12 V versus open = 9 V. Two inductors, three eight-lead ICs
   and input-side LED pads. Distinct from IP5306 carrier.
@@ -35,6 +68,17 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sb0647126e34149f68de3c3dde7cfc79e9.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012805967999.html
+study_review:
+  checked: '2026-12-29'
+  evidence: 12V selected and product option photo inspected under zoom. Gallery 7
+    has output right, B+ mid lower edge, B− at right, IN− lower left and output labels;
+    JP1 appears bridged. Gallery 6 states 50 x 20 x 6.3 mm. Gallery 1 graphic depicts
+    a different pad order.
+  option: 12V
+supplementary_research:
+  query: ups board 50 20 3R3 JP1 JP2 IN+ B- 12v
+  result: Results did not reliably identify a matching board or resolve the conflicting
+    power-pad order.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

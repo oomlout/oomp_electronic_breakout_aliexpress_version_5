@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HC-12 UART radio module](../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress/working.yaml)<br>13.2 × 27.4 mm · [Record](433_mhz/blue_pcb/aliexpress) | Listing only |
+|  | [HC-12 UART radio module](../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress/working.yaml)<br>13.2 × 27.4 mm · [Record](433_mhz/blue_pcb/aliexpress/) | Listing only |

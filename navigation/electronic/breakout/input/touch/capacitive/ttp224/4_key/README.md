@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TTP224 four-key capacitive panel](../../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp224_4_key_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [TTP224 four-key capacitive panel](../../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp224_4_key_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |

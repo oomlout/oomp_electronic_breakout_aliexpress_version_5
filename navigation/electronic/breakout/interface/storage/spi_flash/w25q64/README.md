@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [W25Q64 SPI flash breakout](../../../../../../../config/part_details/electronic_breakout_interface_storage_spi_flash_w25q64_blue_pcb_aliexpress/working.yaml)<br>14 × 15 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [W25Q64 SPI flash breakout](../../../../../../../config/part_details/electronic_breakout_interface_storage_spi_flash_w25q64_blue_pcb_aliexpress/working.yaml)<br>14 × 15 mm · [Record](blue_pcb/aliexpress/) | Listing only |

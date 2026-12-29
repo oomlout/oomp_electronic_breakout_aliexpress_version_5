@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Single-axis A4988 or DRV8825 socket carrier](../../../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_socket_carrier_a4988_drv8825_red_pcb_aliexpress/working.yaml)<br>41.5 × 28.8 mm · [Record](aliexpress) | Listing only |
+|  | [Single-axis A4988 or DRV8825 socket carrier](../../../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_socket_carrier_a4988_drv8825_red_pcb_aliexpress/working.yaml)<br>41.5 × 28.8 mm · [Record](aliexpress/) | Listing only |

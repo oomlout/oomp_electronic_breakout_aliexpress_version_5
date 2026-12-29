@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HC-06 four-pin Bluetooth serial carrier](../../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [HC-06 four-pin Bluetooth serial carrier](../../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |

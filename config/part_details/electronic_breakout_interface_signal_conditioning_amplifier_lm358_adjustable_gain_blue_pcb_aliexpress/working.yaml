@@ -15,30 +15,118 @@ sources:
 title: LM358 adjustable gain module
 description: Conditions a weak analogue signal using an adjustable DC amplifier.
 variant: LM358 100x adjustable gain module
-identity_evidence: Single LIZAO LM358 board. Gallery 1 shows eight-lead IC, four-pin
-  header beside LED and blue screw trimmer opposite. Different from LM386 audio and
-  microphone amplifier layouts.
+identity_evidence: Single LIZAO LM358 board. Gallery 1 shows eight-lead IC, four-pin header beside LED
+  and blue screw trimmer opposite. Different from LM386 audio and microphone amplifier layouts.
 listing_review:
   checked: '2026-12-29'
   item: '1005012276373029'
   store: WAVGAT authorization Store
   selected_variant: LM358 100x adjustable gain module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Gallery 3 and description 2 show a 103 trimmer, seller specifies 10 k\u03A9 and\
-    \ 100\xD7 design. Gallery 6 reverse shows the two through-hole groups without\
-    \ mounting holes."
+  - Gallery 3 and description 2 show a 103 trimmer, seller specifies 10 kΩ and 100× design. Gallery 6
+    reverse shows the two through-hole groups without mounting holes.
   conflicts:
-  - "Specifications give 3.3\u201312 V versus 5\u201312 V in the product description.\
-    \ Gain range and usable voltage limits untested."
+  - Specifications give 3.3–12 V versus 5–12 V in the product description. Gain range and usable voltage
+    limits untested.
 breakout_pcb_width: 32.7
 breakout_pcb_height: 13.3
-geometry_evidence: Description property 7, nominal mm with trimmer right, no tolerance
-  supplied.
+geometry_evidence: Seller description nominal 32.7 x 13.3 mm. Gallery top view suggests first contact
+  x about 0.8 mm and y about 3.0 mm, 2.54 mm pitch assumed. Thickness and corner radius illustrative;
+  socket height and actual dimensions require measurement.
 observed_interface:
   reference: Gallery 1, component face with header at top left to right
   row: VCC IN OUT GND
 open_questions:
-- Confirm fitted IC suffix, gain network, operating range, pin pitch and offsets,
-  component heights and reverse clearance.
+- Confirm fitted IC suffix, gain network, operating range, pin pitch and offsets, component heights and
+  reverse clearance.
+study_review:
+  checked: '2026-12-29'
+  option: LM358 100x adjustable gain module
+  evidence: WAVGAT single LIZAO LM358 module. Front gallery with trimmer right shows four-contact row
+    at left, GND OUT IN VCC from top to bottom; 103 trimmer and eight-pin IC. Reverse gallery shows no
+    separate mounting holes.
+thickness_mm: 1.6
+corner_radius_mm: 0.2
+mounting_holes: []
+coordinate_system: Component face, header left, trimmer right. X right and Y down from upper-left in mm.
+electronics:
+  function: Adjustable-gain weak analogue signal amplifier.
+  matching_notes: LM358 per listing, trimmer 103; seller describes 100x design.
+  unknowns: Seller cites both 3.3–12 V and 5–12 V; operating limits, gain range and actual component markings
+    unverified.
+components:
+- item: Header contacts
+  quantity: 4
+  marking: GND OUT IN VCC
+  status: unmatched
+- item: Operational amplifier
+  quantity: 1
+  marking: LM358 per listing
+  status: unmatched
+- item: Adjustable trimmer
+  quantity: 1
+  marking: '103'
+  status: unmatched
+- item: Indicator LED
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+- item: Passive components
+  marking: Values partly visible; verify
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Component face, trimmer right, header left.
+  numbering: Header top to bottom.
+  row_order: GND OUT IN VCC.
+  placement: Contact locations only.
+  mounting_note: No separate mounting holes visible.
+  model_note: Dimensions seller nominal and contact offsets photo-estimated.
+  pinout_note: Verify supply and signal limits before use.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Gallery top view; 2.54 mm pitch assumed.
+    face: front
+    pad1_mm:
+    - 0.8
+    - 3.0
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - GND
+    - OUT
+    - IN
+    - VCC
+    label_edge: left
+  pin_names:
+    GND: GND
+    OUT: OUT
+    IN: IN
+    VCC: VCC
+  pin_descriptions:
+    GND: Ground return.
+    OUT: Amplifier analogue output; voltage limits unverified.
+    IN: Amplifier analogue input; input range unverified.
+    VCC: Supply input; conflicting seller ranges require verification.
+  survey:
+  - - Amplifier
+    - LM358 per listing
+  - - Adjustment
+    - 103 trimmer
+  - - Contact row
+    - Four pins
+  - - Geometry
+    - Seller nominal and photo offsets

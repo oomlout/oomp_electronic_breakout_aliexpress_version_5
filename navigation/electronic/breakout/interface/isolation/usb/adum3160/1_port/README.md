@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ADuM3160 single-port USB isolator](../../../../../../../../config/part_details/electronic_breakout_interface_isolation_usb_adum3160_1_port_blue_pcb_aliexpress/working.yaml)<br>40 × 23 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [ADuM3160 single-port USB isolator](../../../../../../../../config/part_details/electronic_breakout_interface_isolation_usb_adum3160_1_port_blue_pcb_aliexpress/working.yaml)<br>40 × 23 mm · [Record](blue_pcb/aliexpress/) | Listing only |

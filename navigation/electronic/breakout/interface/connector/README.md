@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Db9](db9/) (1)
+[Adapter](adapter/) (1) · [Db9](db9/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Female DB9 screw-terminal breakout](../../../../../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml)<br>33.5 × 26 mm · [Record](db9/female/screw_terminal/green_pcb/aliexpress) | Listing only |
+|  | [40-way FFC/FPC adapter with double-row header](../../../../../config/part_details/electronic_breakout_interface_connector_adapter_ffc_fpc_40_pin_double_row_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](adapter/ffc_fpc/40_pin/double_row/green_pcb/aliexpress/) | Listing only |
+|  | [Female DB9 screw-terminal breakout](../../../../../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml)<br>33.5 × 26 mm · [Record](db9/female/screw_terminal/green_pcb/aliexpress/) | Listing only |

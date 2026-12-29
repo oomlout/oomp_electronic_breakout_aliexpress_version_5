@@ -1,7 +1,32 @@
 breakout_pcb_height: 37
 breakout_pcb_width: 60
+components:
+- item: Input screw contacts
+  marking: IN- IN+ from earlier photo
+  quantity: 2
+  status: unmatched
+- item: Output screw contacts
+  marking: OUT- OUT+ from earlier photo
+  quantity: 2
+  status: unmatched
+- item: Heat sinks
+  marking: Black finned
+  quantity: 2
+  status: unmatched
+- item: Toroidal inductor
+  marking: L1
+  quantity: 1
+  status: unmatched
+- item: Adjuster
+  marking: Radj
+  quantity: 1
+  status: unmatched
 description: Blue adjustable buck converter with two finned heat sinks, two screw
   blocks and an upright toroidal inductor.
+electronics:
+  function: Adjustable step-down converter with twin heat sinks.
+  matching_notes: Earlier registration identified XL4016 and single Radj trimmer.
+  unknowns: Live identity, ratings and exact component revision currently unverified.
 geometry_evidence: Gallery 3 and panel 2 table, heat sinks across top. 36 mm alternative
   short edge in panel 4. Manual measurement uncertainty unspecified.
 identity_evidence: 1pcs, gallery 7 with two black finned sinks and single Radj trimmer.
@@ -34,6 +59,15 @@ open_questions:
 part_number_aliexpress: '1005010587740999'
 sources:
   listing: https://www.aliexpress.com/item/1005010587740999.html
+study_attempt:
+  checked: '2026-12-29'
+  result: Exact configured AliExpress URL returned page not found during current draft
+    check. Earlier listing_review remains historical evidence; selected variant cannot
+    be reverified live.
+supplementary_research:
+  query: XL4016 dual heatsink single trimmer 60 37 converter board
+  result: Search returned several visually distinct converters and display options;
+    no replacement listing adopted and no new geometry transferred.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

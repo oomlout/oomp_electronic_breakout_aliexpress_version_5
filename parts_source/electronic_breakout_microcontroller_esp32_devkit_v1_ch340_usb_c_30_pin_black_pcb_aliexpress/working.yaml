@@ -1,5 +1,36 @@
+components:
+- item: Header contacts
+  marking: Two 15-way rows; upper row partly obscured
+  quantity: 30
+  status: unmatched
+- item: Wireless module
+  marking: CS-32D
+  quantity: 1
+  status: unmatched
+- item: USB serial bridge
+  marking: 16-lead, seller says CH340; suffix unreadable
+  quantity: 1
+  status: unmatched
+- item: USB-C connector
+  marking: USB-C
+  quantity: 1
+  status: unmatched
+- item: Buttons
+  marking: BOOT and reset candidate
+  quantity: 2
+  status: unmatched
+- item: Mounting holes
+  marking: Corners
+  quantity: 4
+  status: unmatched
 description: Two-row ESP32 development board with a USB serial bridge and onboard
   antenna.
+electronics:
+  function: ESP32-class Wi-Fi/Bluetooth development board with USB serial bridge.
+  matching_notes: Selected CS-32D shield and 16-lead bridge; seller lists CH340 family,
+    exact bridge marking unreadable.
+  unknowns: Three obscured upper-row labels, actual PCB outline and hole centres,
+    bridge suffix and radio revision require matching.
 geometry_evidence:
   assembly_size_mm:
   - 54
@@ -37,6 +68,16 @@ open_questions:
 part_number_aliexpress: '1005012049775045'
 sources:
   listing: https://www.aliexpress.com/item/1005012049775045.html
+study_review:
+  checked: '2026-12-29'
+  evidence: PC Peripheral Store last 30Pin Type C option selected; enlarged option
+    photo shows USB-C, 16-lead bridge, CS-32D shield, four mounting holes and two
+    15-contact rows.
+  option: 30Pin Type C (last option S75470e469e8, 16-lead bridge)
+supplementary_research:
+  query: HW-394 CS-32D ESP32 30 pin type c dimensions pinout
+  result: Focused search returned no matching dimensioned revision. Mixed-family seller
+    dimensions include connector projection and are not trustworthy as PCB outline.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

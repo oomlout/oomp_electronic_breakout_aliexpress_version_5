@@ -1,5 +1,28 @@
+components:
+- item: Header contacts
+  marking: Two eight-contact rows, labels recorded in observed_interface
+  quantity: 16
+  status: unmatched
+- item: Ra-02 radio module
+  marking: Ra-02 ISM 410–525 MHz
+  quantity: 1
+  status: unmatched
+- item: RF coax socket
+  marking: U.FL / IPX style
+  quantity: 1
+  status: unmatched
+- item: Loose header strips
+  marking: Eight contacts each
+  quantity: 2
+  status: unmatched
 description: Shielded 433 MHz radio module on a two-row SPI breakout with a miniature
   coaxial antenna socket.
+electronics:
+  function: 433 MHz LoRa SPI radio breakout.
+  matching_notes: Shield marked Ra-02 ISM 410–525 MHz; carrier reverse LoRa-02 SX1278
+    433 MHz.
+  unknowns: Carrier PCB outline, header row spacing, U.FL connector dimensions, voltage
+    limits and radio revision require confirmation.
 identity_evidence: Single selection. Gallery 1 metal shield reads Ra-02 ISM 410–525MHz
   and gallery 2 reverse LoRa-02 SX1278 433MHz. Blue adapter with two loose eight-way
   strips, distinct from integrated Heltec SX1262 board.
@@ -28,6 +51,18 @@ open_questions:
 part_number_aliexpress: '1005009604699434'
 sources:
   listing: https://www.aliexpress.com/item/1005009604699434.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Yangyang Electron Store single blue Ra-02/SX1278 433 MHz carrier with
+    U.FL-style socket, two eight-contact rows and two loose header strips; no antenna
+    attached.
+  option: 433MHz Ra-02 on adapter PCB with headers
+supplementary_research:
+  checked: '2026-12-29'
+  result: Reference describes a different blue 17.5 x 22.5 mm carrier with a two-by-four
+    rear header; selected board has two eight-contact rows, so its carrier dimensions
+    cannot be transferred. Ai-Thinker module size is not carrier size.
+  url: https://github.com/mithro/esp32-to-433mhz/tree/main/hardware/parts/sx1278-ra02-breakout
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

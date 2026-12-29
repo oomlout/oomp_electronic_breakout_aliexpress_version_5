@@ -13,36 +13,64 @@ part_number_aliexpress: '1005010587740999'
 sources:
   listing: https://www.aliexpress.com/item/1005010587740999.html
 title: XL4016 twin-heatsink step-down converter
-description: Blue adjustable buck converter with two finned heat sinks, two screw
-  blocks and an upright toroidal inductor.
+description: Blue adjustable buck converter with two finned heat sinks, two screw blocks and an upright
+  toroidal inductor.
 variant: 1pcs
-identity_evidence: 1pcs, gallery 7 with two black finned sinks and single Radj trimmer.
-  Gallery 4 and panel 5 reverse read DC-DC XL4016. Distinct from red two-trimmer XL4015
-  and larger voltmeter version.
+identity_evidence: 1pcs, gallery 7 with two black finned sinks and single Radj trimmer. Gallery 4 and
+  panel 5 reverse read DC-DC XL4016. Distinct from red two-trimmer XL4015 and larger voltmeter version.
 listing_review:
   checked: '2026-12-29'
   item: '1005010587740999'
   store: Ruizhengwei Chips Official Store
   selected_variant: 1pcs
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Four corner bores, L1 toroid, two cans and blue trimmer. Seller panel 2 gives
-    M3 fixings and 26.8 mm assembly height for first column. Panel 5 shows IN on left
-    and OUT at right with sinks up.
+  - Four corner bores, L1 toroid, two cans and blue trimmer. Seller panel 2 gives M3 fixings and 26.8
+    mm assembly height for first column. Panel 5 shows IN on left and OUT at right with sinks up.
   conflicts:
-  - "Panel 4 gives 60 \xD7 36 mm versus 60 \xD7 37 in gallery 3 and panel 2. Panel\
-    \ 5 has different filter and indicator population. Input limits and power claims\
-    \ conflict across variants."
+  - Panel 4 gives 60 × 36 mm versus 60 × 37 in gallery 3 and panel 2. Panel 5 has different filter and
+    indicator population. Input limits and power claims conflict across variants.
 breakout_pcb_width: 60
 breakout_pcb_height: 37
-geometry_evidence: Gallery 3 and panel 2 table, heat sinks across top. 36 mm alternative
-  short edge in panel 4. Manual measurement uncertainty unspecified.
+geometry_evidence: Gallery 3 and panel 2 table, heat sinks across top. 36 mm alternative short edge in
+  panel 4. Manual measurement uncertainty unspecified.
 observed_interface:
   reference: Gallery 7 polarity and panel 5 front with sinks up, reverse reflected.
   left_top_down: IN- IN+
   right_top_down: OUT- OUT+
 open_questions:
-- "Confirm height, bore diameters and offsets, terminal spacing, semiconductor codes,\
-  \ component revision and sink profiles. Do not transfer 54 \xD7 34 spacing from\
-  \ a different model."
+- Confirm height, bore diameters and offsets, terminal spacing, semiconductor codes, component revision
+  and sink profiles. Do not transfer 54 × 34 spacing from a different model.
+study_attempt:
+  checked: '2026-12-29'
+  result: Exact configured AliExpress URL returned page not found during current draft check. Earlier
+    listing_review remains historical evidence; selected variant cannot be reverified live.
+electronics:
+  function: Adjustable step-down converter with twin heat sinks.
+  matching_notes: Earlier registration identified XL4016 and single Radj trimmer.
+  unknowns: Live identity, ratings and exact component revision currently unverified.
+components:
+- item: Input screw contacts
+  quantity: 2
+  marking: IN- IN+ from earlier photo
+  status: unmatched
+- item: Output screw contacts
+  quantity: 2
+  marking: OUT- OUT+ from earlier photo
+  status: unmatched
+- item: Heat sinks
+  quantity: 2
+  marking: Black finned
+  status: unmatched
+- item: Toroidal inductor
+  quantity: 1
+  marking: L1
+  status: unmatched
+- item: Adjuster
+  quantity: 1
+  marking: Radj
+  status: unmatched
+supplementary_research:
+  query: XL4016 dual heatsink single trimmer 60 37 converter board
+  result: Search returned several visually distinct converters and display options; no replacement listing
+    adopted and no new geometry transferred.

@@ -14,34 +14,32 @@ part_number_aliexpress: '1005013139397007'
 sources:
   listing: https://www.aliexpress.com/item/1005013139397007.html
 title: CN3065 Solar Charger V1.0
-description: Blue single-cell solar charging board with Micro-USB, three two-pin sockets
-  and two pairs of solder pads.
+description: Blue single-cell solar charging board with Micro-USB, three two-pin sockets and two pairs
+  of solder pads.
 variant: Single CN3065 Solar LiPo Charger
-identity_evidence: "Single module. Description photos 1\u20132 read Solar Charger\
-  \ v1.0 and TB:IOTMCU. SOLAR, SYS OUT and BATT IN connectors distinguish this from\
-  \ the TP4056 USB-C board."
+identity_evidence: Single module. Description photos 1–2 read Solar Charger v1.0 and TB:IOTMCU. SOLAR,
+  SYS OUT and BATT IN connectors distinguish this from the TP4056 USB-C board.
 listing_review:
   checked: '2026-12-29'
   item: '1005013139397007'
   store: Estardyn Flagship Store
   selected_variant: Single CN3065 Solar LiPo Charger
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Seller claims CN3065, 4.4\u20136 V solar input, 500 mA maximum charging and PH2.0\
-    \ connectors. OK and CH indicator legends and two SS14 markings visible. No dedicated\
-    \ mounting holes apparent."
+  - Seller claims CN3065, 4.4–6 V solar input, 500 mA maximum charging and PH2.0 connectors. OK and CH
+    indicator legends and two SS14 markings visible. No dedicated mounting holes apparent.
   conflicts:
-  - U1 short top mark does not independently identify the IC. MPPT wording and short-circuit
-    protection remain seller claims.
+  - U1 short top mark does not independently identify the IC. MPPT wording and short-circuit protection
+    remain seller claims.
 breakout_pcb_width: 39.8
 breakout_pcb_height: 20
-geometry_evidence: "Gallery 2 back view gives 39.8 \xD7 20 mm. Long side horizontal.\
-  \ Tolerance unknown."
+geometry_evidence: Gallery 2 back view gives 39.8 × 20 mm. Long side horizontal. Tolerance unknown. Thickness
+  and square corners are illustrative; connector positions and 2 mm pitch estimated from listing image
+  and should be checked.
 observed_interface:
-  reference: Panel 1 components up, USB at upper left. Socket order top to bottom
-    as printed, pads left to right.
+  reference: Panel 1 components up, USB at upper left. Socket order top to bottom as printed, pads left
+    to right.
   lower_left: SOLAR + -
   upper_right: SYS OUT - +
   lower_right: BATT IN - +
@@ -50,5 +48,166 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sc1864e48ac744cf0a4e9657452563b06f.pdf
   status: Unverified listing link.
 open_questions:
-- Check IC marking and charge network, connector pitch, pin-one numbering, pad functions,
-  USB tabs and projection. Verify manual revision.
+- Check IC marking and charge network, connector pitch, pin-one numbering, pad functions, USB tabs and
+  projection. Verify manual revision.
+study_review:
+  checked: '2026-12-29'
+  option: Single CN3065 Solar LiPo Charger
+  evidence: Live Estardyn listing shows blue Solar Charger v1.0, Micro USB, SOLAR, SYS OUT, BATT IN and
+    two pairs of pads. The photographed panel states 4.4–6 V input and 1S 3.7 V battery.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component side up, Micro USB upper left; X right, Y down.
+electronics:
+  function: Solar and USB single-cell lithium charger and system output.
+  matching_notes: Seller identifies CN3065 and 500 mA maximum; chip top marking not independently confirmed.
+  unknowns: Charge regulation, current, protection and system output behaviour require checking.
+components:
+- item: Micro USB connector
+  quantity: 1
+  marking: USB
+  status: unmatched
+- item: Two-pin sockets
+  quantity: 3
+  marking: SOLAR, SYS OUT, BATT IN
+  status: unmatched
+- item: Solder contacts
+  quantity: 4
+  marking: Two pad pairs
+  status: unmatched
+- item: Charger IC
+  quantity: 1
+  marking: CN3065 per seller
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: USB upper left, battery lower right.
+  numbering: Socket contacts top to bottom; auxiliary pads left to right.
+  row_order: Solar, system, battery, auxiliary pads.
+  placement: Approximate connector locations only.
+  mounting_note: No dedicated mounting holes apparent in seller pictures.
+  model_note: Micro USB is listed in inventory but its contacts and outline are not modelled. Contact
+    positions are estimates, not footprints.
+  pinout_note: Verify polarity on actual unit, auxiliary pad connections and output behaviour before use.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Two-pin sockets
+    location_only: true
+    location_basis: Estimated from seller photograph; confirm centres, pitch, pad roles and socket part.
+    face: front
+    pad1_mm:
+    - 5
+    - 12
+    pitch_mm: 2
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - SOLAR_P
+    - SOLAR_N
+    label_edge: left
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Two-pin sockets
+    location_only: true
+    location_basis: Estimated from seller photograph; confirm centres, pitch, pad roles and socket part.
+    face: front
+    pad1_mm:
+    - 35
+    - 5
+    pitch_mm: 2
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - SYS_N
+    - SYS_P
+    label_edge: right
+  - ref: J3
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Two-pin sockets
+    location_only: true
+    location_basis: Estimated from seller photograph; confirm centres, pitch, pad roles and socket part.
+    face: front
+    pad1_mm:
+    - 35
+    - 13
+    pitch_mm: 2
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - BAT_N
+    - BAT_P
+    label_edge: right
+  - ref: J4
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Solder contacts
+    location_only: true
+    location_basis: Estimated from seller photograph; confirm centres, pitch, pad roles and socket part.
+    face: front
+    pad1_mm:
+    - 17
+    - 18
+    pitch_mm: 2
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - PAD1
+    - PAD2
+    - PAD3
+    - PAD4
+    label_edge: bottom
+  pin_names:
+    SOLAR_P: SOLAR +
+    SOLAR_N: SOLAR -
+    SYS_N: SYS -
+    SYS_P: SYS +
+    BAT_N: BATT -
+    BAT_P: BATT +
+    PAD1: PAD1
+    PAD2: PAD2
+    PAD3: PAD3
+    PAD4: PAD4
+  pin_descriptions:
+    SOLAR_P: Solar input positive per silkscreen.
+    SOLAR_N: Solar input negative per silkscreen.
+    SYS_N: System output negative per silkscreen.
+    SYS_P: System output positive per silkscreen; verify load sharing.
+    BAT_N: Battery negative per silkscreen.
+    BAT_P: Single-cell lithium battery positive per silkscreen.
+    PAD1: Auxiliary pad, connection unverified.
+    PAD2: Auxiliary pad, connection unverified.
+    PAD3: Auxiliary pad, connection unverified.
+    PAD4: Auxiliary pad, connection unverified.
+  survey:
+  - - Input
+    - Solar 4.4–6 V or Micro USB
+  - - Battery
+    - 1S lithium
+  - - Sockets
+    - Three two-pin
+  - - Pads
+    - Connections unverified

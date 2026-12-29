@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [IP5328P V1.0 dual USB power bank board](../../../../../../config/part_details/electronic_breakout_power_power_bank_ip5328p_dual_usb_a_v1_0_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](dual_usb_a/v1_0/black_pcb/aliexpress) | Listing only |
+|  | [IP5328P V1.0 dual USB power bank board](../../../../../../config/part_details/electronic_breakout_power_power_bank_ip5328p_dual_usb_a_v1_0_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](dual_usb_a/v1_0/black_pcb/aliexpress/) | Listing only |

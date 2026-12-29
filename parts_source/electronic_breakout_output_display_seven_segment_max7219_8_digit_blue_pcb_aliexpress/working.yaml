@@ -1,12 +1,138 @@
 breakout_pcb_height: 15
 breakout_pcb_width: 83
+components:
+- item: Input header contacts
+  marking: VCC GND DIN CS CLK
+  quantity: 5
+  status: unmatched
+- item: Cascade header contacts
+  marking: VCC GND DOUT LOAD CLK
+  quantity: 5
+  status: unmatched
+- item: Four-digit display blocks
+  marking: HS420361K-32-like, unverified
+  quantity: 2
+  status: unmatched
+- item: Display driver
+  marking: MAX7219 per seller
+  quantity: 1
+  status: unmatched
+coordinate_system: Digits upright, input left, cascade right; contact positions top-left
+  origin, holes centre-origin X right Y up.
+corner_radius_mm: 0
 description: Blue numeric display carrier with two four-digit blocks, a rear driver
   and separate input and cascade rows.
+electronics:
+  function: Serial eight-digit seven-segment LED display.
+  matching_notes: Seller identifies MAX7219, two four-digit common-cathode blocks.
+  unknowns: Emission colour, controller marking, voltage and cascade control continuity
+    unverified.
 geometry_evidence: Gallery 2 explicitly approximates both dimensions with digits upright.
-  Tolerance unspecified.
+  Tolerance unspecified. Hole centres and 2.4 mm bore estimated from seller image
+  scaled against approximate 83 mm width; verify before CAD fit. Thickness and square
+  corners illustrative. Header pitch and positions estimated.
+hole_diameter_mm: 2.4
 identity_evidence: 8 digital tube selected, galleries 2 and 4 show eight seven-segment
   positions with decimal points. Distinct from the four-module MAX7219 matrix.
 intake_queue_id: N079
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Input header contacts
+    label_edge: left
+    location_basis: Estimated from seller image and provisional 2.54 mm pitch; confirm
+      spacing and orientation.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 8
+    - 2.42
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC_I
+    - GND_I
+    - DIN
+    - CS
+    - CLK_I
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Cascade header contacts
+    label_edge: right
+    location_basis: Estimated from seller image and provisional 2.54 mm pitch; confirm
+      spacing and orientation.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 75
+    - 2.42
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - VCC_O
+    - GND_O
+    - DOUT
+    - LOAD
+    - CLK_O
+  kind: mixed
+  mask: Blue
+  model_note: Display bodies and driver envelope not modelled; headers supplied loose.
+  mounting_note: Four hole centres and diameter estimated from photo, not measured.
+  numbering: Rows top to bottom; cascade order reflected from rear view.
+  orientation: Digits upright, input left, cascade right.
+  pin_descriptions:
+    CLK_I: Serial clock input.
+    CLK_O: Cascade clock label; continuity unverified.
+    CS: Chip-select label; verify relation to LOAD.
+    DIN: Serial data input.
+    DOUT: Cascade serial data output.
+    GND_I: Input ground.
+    GND_O: Cascade ground label; continuity unverified.
+    LOAD: Cascade load label; verify relation to CS.
+    VCC_I: Input supply; verify operating voltage.
+    VCC_O: Cascade supply label; continuity unverified.
+  pin_names:
+    CLK_I: CLK
+    CLK_O: CLK
+    CS: CS
+    DIN: DIN
+    DOUT: DOUT
+    GND_I: GND
+    GND_O: GND
+    LOAD: LOAD
+    VCC_I: VCC
+    VCC_O: VCC
+  pinout_note: Confirm CS and LOAD continuity and supply range before cascading.
+  placement: Location markers only.
+  row_order: Input, cascade.
+  survey:
+  - - Display
+    - Eight digits
+  - - Driver
+    - MAX7219 per seller
+  - - Interface
+    - Input and cascade
+  - - Colour
+    - Unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +148,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shenzhen Hongtai Technology Co. Store Store
+mounting_holes:
+- - -38.4
+  - 5.1
+- - 38.4
+  - 5.1
+- - -38.4
+  - -5.1
+- - 38.4
+  - -5.1
 observed_interface:
   cascade: VCC GND DOUT LOAD CLK
   input: VCC GND DIN CS CLK
@@ -41,6 +176,12 @@ open_questions:
 part_number_aliexpress: '1005010254471499'
 sources:
   listing: https://www.aliexpress.com/item/1005010254471499.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Shenzhen Hongtai listing has 8 digital tube selected; image shows
+    two four-digit blocks, corner holes, two five-contact rows and approximately 83
+    × 15 mm PCB.
+  option: 8 digital tube
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -56,6 +197,7 @@ taxonomy_6: max7219
 taxonomy_7: 8_digit
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: MAX7219 eight-digit serial LED display
 variant: 8 digital tube
 webpage_aliexpress: https://www.aliexpress.com/item/1005010254471499.html

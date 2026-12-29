@@ -128,6 +128,18 @@ class Outline:
             raise ValueError("Outline bounds must match breakout_pcb_width and breakout_pcb_height")
         self.path = "".join(c.path for c in self.loops)
 
+    def crosses_boundary(self, point, size):
+        """Test a drawing label which can lie entirely inside or outside the board."""
+        x, y = point
+        w, h = size
+        return self.region.boundary.intersects(_geometry().box(x-w/2, y-h/2, x+w/2, y+h/2))
+
+    def edge_web(self, point, radius):
+        """Nominal material between a bore and the nearest outside edge or cutout."""
+        center = _geometry().Point(*point)
+        distance = self.region.boundary.distance(center)
+        return (distance if self.region.contains(center) else -distance) - radius
+
     def check(self, point, radius=0, size=None, name="Contact"):
         geo = _geometry()
         x, y = point

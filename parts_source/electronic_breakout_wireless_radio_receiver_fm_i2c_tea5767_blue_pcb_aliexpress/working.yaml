@@ -1,13 +1,102 @@
 breakout_pcb_height: 30
 breakout_pcb_width: 30
+components:
+- item: Host contacts
+  marking: +5V SDA SLC GND
+  quantity: 4
+  status: unmatched
+- item: Antenna socket
+  marking: Antenna symbol
+  quantity: 1
+  status: unmatched
+- item: Audio socket
+  marking: Speaker symbol
+  quantity: 1
+  status: unmatched
+- item: Tuner daughterboard
+  marking: TEA5767 per seller
+  quantity: 1
+  status: unmatched
+- item: Electrolytic capacitor
+  marking: 220 10V
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, host contacts left and jacks right; X right and
+  Y down.
+corner_radius_mm: 0
 description: Blue FM tuner breakout with separate sockets for an antenna and audio,
   a radio daughterboard and four host contacts.
+electronics:
+  function: I2C-controlled stereo FM tuner with separate antenna and audio sockets.
+  matching_notes: Seller identifies TEA5767, claims 76–108 MHz and 5 V supply. Reverse
+    uses SLC.
+  unknowns: I2C logic levels, SLC continuity, jack contact assignments and ratings
+    unverified.
 geometry_evidence: Expanded seller text explicitly lists PCB size 30 × 30 mm. No tolerance
-  stated.
+  stated. Thickness and square corners illustrative; header centre and pitch estimated.
+  Three visible holes are not measured.
 identity_evidence: Single TEA5767 listing. Gallery 6 reverse is marked TEA5767 and
   170209933 with antenna and speaker symbols. Two jacks and an I²C header distinguish
   this from serial radio boards. Exclude the separate telescopic antenna.
 intake_queue_id: N066
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Host contacts
+    label_edge: left
+    location_basis: Assumed 2.54 mm pitch, position estimated from selected listing
+      image.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2
+    - 11
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - V5
+    - SDA
+    - SLC
+    - GND
+  kind: mixed
+  mask: Blue
+  model_note: Jack contact and socket geometry not modelled. Header location and pitch
+    estimated.
+  mounting_note: Three holes visible on reverse, positions and diameters unmeasured
+    and omitted.
+  numbering: Header top to bottom, inferred from mirrored reverse photo.
+  orientation: Component side, header left, audio and antenna sockets right.
+  pin_descriptions:
+    GND: Ground return.
+    SDA: I2C data label; verify logic level.
+    SLC: Printed SLC, likely I2C clock; verify routing.
+    V5: Supply marked +5V; verify range.
+  pin_names:
+    GND: GND
+    SDA: SDA
+    SLC: SLC
+    V5: +5V
+  pinout_note: SLC is printed; likely clock SCL but trace and logic levels need verification.
+  placement: Approximate contact markers.
+  row_order: Host header.
+  survey:
+  - - Radio
+    - FM stereo receiver
+  - - Control
+    - SDA and SLC labels
+  - - Sockets
+    - Separate antenna and audio
+  - - Supply
+    - 5 V per seller
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +112,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Module Maker Space Co., Ltd Store
+mounting_holes: []
 observed_interface:
   reference: Gallery 6 reverse with pins right, antenna symbol upper left.
   top_down: +5V SDA SLC GND
@@ -35,6 +125,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd52e1e4e7c1c408eb1072bc739f2ecb1W.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009048098261.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Module Maker Space single listing shows blue TEA5767 board with antenna
+    and audio sockets, four contacts and included telescopic antenna. Gallery reverse
+    marks +5V SDA SLC GND.
+  option: Single TEA5767 receiver with antenna
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -50,6 +146,7 @@ taxonomy_6: i2c
 taxonomy_7: tea5767
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: TEA5767 stereo FM receiver
 variant: Single TEA5767 receiver with antenna
 webpage_aliexpress: https://www.aliexpress.com/item/1005009048098261.html

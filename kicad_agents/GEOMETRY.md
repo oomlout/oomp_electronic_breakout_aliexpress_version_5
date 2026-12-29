@@ -103,6 +103,29 @@ Inspect the signed differences. A disagreement beyond the combined
 reading bounds stops the check. Keep rejected readings with the reason
 in `geometry_evidence`. The check never alters the fit or the classification.
 
+### Repeated DIP-4 packages on an undimensioned board
+
+The [four-channel optocoupler](../config/part_details/electronic_breakout_interface_isolation_optocoupler_pc817_4_channel_green_pcb_aliexpress/working.yaml)
+has no exposed header row. Look for two or more well-separated DIP-4
+parts with an identifiable pin 1 and four visible PCB lands each.
+Check the markings and alternative lead forms in a manufacturer drawing.
+Keep the estimate provisional. Avoid raised pins, screws and jumper caps
+as calibration references.
+
+1. Give the exact local IC ID in `photo_metrology.provisional.oomp`.
+   Set `pitch_mm` along one row and `dip4_span_mm` between rows. Record
+   the basis and limits. The calculator compares all four pad numbers
+   and positions to the local through-hole footprint.
+2. Use `straight_on: true`, original `bounds_px`, `points_px` and
+   `dip4_groups`, a list of four-name lists in lead order. Use
+   `rotate_cw` if needed to put pin 1 at top left and 4 at top right.
+   Include each package. Spread checks over a third of the board height
+   or more. Observe every connector and bore separately on every view.
+3. The first package's 1 to 4 span gives scale. Inspect the residuals
+   of all other lands in both axes, agreement between photos and clearance
+   from neighbours. Record which access points are projections and what
+   remains hidden. Keep all external positions drawing-only.
+
 ### Opposite face with the same bare bounds
 
 The [MB102](../config/part_details/electronic_breakout_power_breadboard_supply_mb102_hw_131_black_pcb_aliexpress/working.yaml)
@@ -198,6 +221,16 @@ the independent source for any candidate pitch with the study.
    pitch or distorted artwork can still change every length. Preserve the
    provisional warnings, use markers and require sample verification.
 
+For boards with **two** widely separated bores, use the
+[tactile keypad example](../config/part_details/electronic_breakout_input_keypad_matrix_4x4_tactile_green_pcb_aliexpress/working.yaml).
+Retain both circular checks and measure at least two additional exposed
+through-hole joints in **each** quadrant. Set `aspect_pair.front.through_joints_px`
+to a mapping from landmark names to front pixel centres. Include the corresponding
+rear observations in `points_px`. Reserve all ten or more checks for testing.
+Keep the header out of these checks. Reject obscured leads, raised actuator
+centres, duplicated landmarks and ambiguous correspondences. All checks share
+the same residual limit. Report the worst discrepancy and assumed scale.
+
 ### Oblique disk with two complete rows
 
 For a circular board with opposite parallel straight rows like the
@@ -230,6 +263,21 @@ a ring of arcuate contacts or a hidden row needs other evidence.
    sample. The fit cannot establish true pitch, exact circularity or fit.
 
 ### Comparison coverage
+
+For circular cutouts, name observations `C1`, `C2` and so on by position
+in the complete `breakout_outline.cutouts` list, counting any intervening
+slots. Use the top-left drawing frame for their centres. Keep the H-series
+for mounting holes only. Compare the [voltage divider](../config/part_details/electronic_breakout_sensor_power_monitor_voltage_divider_25_volt_blue_pcb_aliexpress/working.yaml)
+with its rear photograph. On a provisional scale, when using C labels,
+observe every circular cutout. The STEP audit checks the location, diameter
+and depth of each circular opening independently in both board exports.
+
+For curved boards and cutouts, `photo_measure` reports the nominal web
+from each mounting bore to the nearest sampled boundary. It flags a gap
+within the combined X and Y reading error. This does not include diameter
+uncertainty, routing tolerances, copper rings or screw head clearance.
+Inspect those separately. Check H labels on both standalone and A4 plans,
+especially on rounded mounting ears and beside recesses.
 
 Read the `COVERAGE` lines from `photo_measure` after checking the option
 and scale. They list shared point names across pairs of images. With no
@@ -693,6 +741,17 @@ components and edges obscured by the thickness of the PCB.
    or its purpose. Record the raw endpoints, per-face projections, web
    uncertainties and any unresolved mounting checks. Keep the scale provisional.
 
+## Removable panel tabs
+
+Look for a perforated line, edge remnants and a second view showing the
+finished edge. Check both possible outlines against a span left out of
+the fit. Preserve the rejected endpoints, residuals and remaining fitting
+uncertainty. Do not shorten the board merely to obtain a nominal pitch.
+In the [SuperMini example](../config/part_details/electronic_breakout_microcontroller_esp32_c3_supermini_usb_c_black_pcb_aliexpress/working.yaml)
+the tab tips extend about 2 mm beyond the perforation line. The first
+gallery image also shows the USB-C overhang after separation. Measure it
+separately from the PCB and keep the loose headers out of the model.
+
 ## Routed PCB outlines
 
 For rounded or custom outlines install the geometry dependencies once
@@ -751,6 +810,37 @@ guide, STEP and any featured Blender export. The A4 sheet gives overall
 and mounting dimensions. Use CAD and the source path for the complete
 contour. The bare STEP can contain just the dielectric core. In the tested
 1.6 mm stack it measured 1.51 mm. Keep nominal stack thickness separate.
+
+## Rear adapters on a shared row
+
+When an adapter sits above the main PCB, measuring both from the same
+angled picture can displace the sockets. Use separate planes. See the
+[fitted LCD example](../config/part_details/electronic_breakout_output_display_character_lcd_lcd1602_i2c_blue_screen_green_pcb_aliexpress/working.yaml).
+
+1. Establish the main front face and the actual assembled option first.
+   Identify the adapter by the outline, component positions, orientation
+   and shared connector. Preserve any separate-option or revision risk.
+   Use a straight, aligned rear image with stated adapter dimensions.
+2. Record the front view in `photo_metrology.views`. Follow it with
+   the rear view using `face: rear`, `straight_on: true`, the adapter's
+   `size_mm`, `bounds_px`, `error_px`, raw `points_px` and `rows`.
+   Give the shared row the same name and physical order in both views.
+   Include every visible joint. The top edge stays up. Leave the
+   left-to-right reversal to the calculator.
+3. Set `daughterboard.shared_row` to that row and
+   `daughterboard.max_error_mm` to the allowable mismatch chosen before
+   fitting. This must be below half the shortest parent interval.
+   The check uses four or more joints. It translates the adapter using
+   only the inner pair, compares all positions including both ends,
+   and propagates the reading uncertainty. A rigid translation cannot
+   establish drill positions hidden by a connector, stack height or pin
+   length. Record which visible features each position represents.
+4. Use `rear_offset_mm` on a rear surveyed contact row to locate its STEP
+   markers that distance below the parent underside. Record a positive
+   value and its basis alongside the adapter clearance bodies. Check the
+   reverse render, the projected guide and the STEP marker heights with
+   `py -3.12 -m kicad_agents.check_marker_step <oomp_id>` for a study
+   with drawing-only contacts. Never place adapter drills in the host PCB.
 
 ## Connector placement
 

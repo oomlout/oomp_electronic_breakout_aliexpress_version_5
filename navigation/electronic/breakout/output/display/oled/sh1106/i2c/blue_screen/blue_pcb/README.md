@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SH1106 1.3 inch blue OLED display](../../../../../../../../../../config/part_details/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress/working.yaml)<br>35.4 × 33.5 mm · [Record](aliexpress) | Listing only |
+|  | [SH1106 1.3 inch blue OLED display](../../../../../../../../../../config/part_details/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress/working.yaml)<br>35.4 × 33.5 mm · [Record](aliexpress/) | Listing only |

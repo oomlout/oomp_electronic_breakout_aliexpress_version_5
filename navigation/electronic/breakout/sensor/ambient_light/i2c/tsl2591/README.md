@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TSL2591 I2C lux sensor](../../../../../../../config/part_details/electronic_breakout_sensor_ambient_light_i2c_tsl2591_blue_pcb_aliexpress/working.yaml)<br>19 × 17 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [TSL2591 I2C lux sensor](../../../../../../../config/part_details/electronic_breakout_sensor_ambient_light_i2c_tsl2591_blue_pcb_aliexpress/working.yaml)<br>19 × 17 mm · [Record](blue_pcb/aliexpress/) | Listing only |

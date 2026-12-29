@@ -15,28 +15,49 @@ sources:
 title: KY-012 active buzzer module
 description: Three-pin audio indicator for on-off signalling.
 variant: KY-012 active buzzer, single pictured module
-identity_evidence: Single item titled KY-012 Active Buzzer, KY-012 on the gallery
-  1 banner. Sealed polarity-marked can and two mounting holes opposite the header.
-  Separate active assembly from historical KY-006 passive buzzer, possible shared
-  carrier.
+identity_evidence: Single item titled KY-012 Active Buzzer, KY-012 on the gallery 1 banner. Sealed polarity-marked
+  can and two mounting holes opposite the header. Separate active assembly from historical KY-006 passive
+  buzzer, possible shared carrier.
 listing_review:
   checked: '2026-12-29'
   item: '1005009534810058'
   store: IBUW Official Store
   selected_variant: KY-012 active buzzer, single pictured module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery 3 underside shows alternative transducer holes and soldered header. Gallery
-    4 confirms two large holes and a right-angle header.
+  - Gallery 3 underside shows alternative transducer holes and soldered header. Gallery 4 confirms two
+    large holes and a right-angle header.
   - Gallery 5 with pins toward viewer shows minus at left and S at right. Centre unlabelled.
   conflicts:
-  - Generic Voltage Regulator attribute conflicts with the pictured buzzer. No model
-    printed on visible PCB surfaces.
+  - Generic Voltage Regulator attribute conflicts with the pictured buzzer. No model printed on visible
+    PCB surfaces.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S58693511a5cc4ce280ac850f88e921b41.pdf
   status: Unverified listing link.
 open_questions:
-- Establish outline, holes, header pitch and buzzer clearance. Trace centre pin, drive
-  polarity and operating limits.
+- Establish outline, holes, header pitch and buzzer clearance. Trace centre pin, drive polarity and operating
+  limits.
+study_review:
+  checked: '2026-12-29'
+  option: KY-012 active buzzer, single pictured module
+  evidence: Live IBUW single-item listing shows black KY-012 module, polarity-marked buzzer can, two mounting
+    holes and right-angle three-pin header. S and minus printed; centre unlabelled.
+electronics:
+  function: Active buzzer module for on/off audio signalling.
+  matching_notes: Seller calls it KY-012 active buzzer; exact transducer and drive limits unverified.
+  unknowns: Centre contact function, drive current, polarity and supply limits.
+components:
+- item: Header contacts
+  quantity: 3
+  marking: Minus, unlabelled, S
+  status: unmatched
+- item: Active buzzer
+  quantity: 1
+  marking: Polarity plus
+  status: unmatched
+supplementary_research:
+  url: https://joy-it.net/files/files/Produkte/COM-KY012APB/COM-KY012APB_Manual_2024-05-06.pdf
+  result: Joy-IT KY-012 guide shows a similar short two-hole carrier with signal and ground, but physical
+    revision and dimensions require matching. Search also returned a longer 33 × 13 mm carrier that should
+    not be substituted.

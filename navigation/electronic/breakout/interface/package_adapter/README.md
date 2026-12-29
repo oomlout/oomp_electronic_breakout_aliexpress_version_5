@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SOIC-8 to DIP-8 adapter](../../../../../config/part_details/electronic_breakout_interface_package_adapter_soic_8_dip_8_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](soic_8/dip_8/green_pcb/aliexpress) | Listing only |
+|  | [SOIC-8 to DIP-8 adapter](../../../../../config/part_details/electronic_breakout_interface_package_adapter_soic_8_dip_8_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](soic_8/dip_8/green_pcb/aliexpress/) | Listing only |

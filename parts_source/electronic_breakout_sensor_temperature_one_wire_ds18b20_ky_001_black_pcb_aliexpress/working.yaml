@@ -1,12 +1,162 @@
 breakout_pcb_height: 18.8
 breakout_pcb_width: 15
+components:
+- item: Header contacts
+  marking: Minus, unlabelled, S
+  quantity: 3
+  status: unmatched
+- item: Upper unpopulated contacts
+  marking: Connectivity unknown
+  quantity: 3
+  status: unmatched
+- item: Lower unpopulated contacts
+  marking: Connectivity unknown
+  quantity: 3
+  status: unmatched
+- item: Temperature sensor
+  marking: DS18B20 per seller; unread
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: '472'
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: L
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Upper corners
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face, sensor above and header below; contacts upper-left
+  origin X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 0.1
 description: Three-pin temperature module with a board-mounted 1-Wire sensor.
-geometry_evidence: Description panels 2–3 split drawing, sensor up, arrow endpoints
-  on PCB edges, nominal mm excluding pins and sensor. No tolerance.
+electronics:
+  function: Board-mounted 1-Wire temperature sensor, DS18B20 per listing.
+  matching_notes: HW-477 marking and 472 resistor visible; sensor marking unreadable.
+  unknowns: Unlabelled middle header pin and spare pad connectivity, sensor identity,
+    pull-up topology and supply limits require verification.
+geometry_evidence: Seller description drawing nominal 15 x 18.8 mm, excluding projecting
+  sensor. Gallery 5 photo approximate header and exposed pad pitch 2.54 mm; hole centres
+  about x 2.65 and 13 mm, y 2.25 mm and bores about 2.5 mm. Header first contact x
+  5.2 y 16.2 mm; spare rows x 5.1 y 8.1 and 11.5 mm. Thickness and corners illustrative;
+  verify dimensions and hole centres.
+hole_diameter_mm: 2.5
 identity_evidence: Single item titled KY-001 DS18B20. Galleries 2 and 5 show HW-477
   marking under projecting three-lead sensor, two mounting holes, indicator and right-angle
   header. Distinct from existing remote probe screw adapter.
 intake_queue_id: N112
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    label_edge: bottom
+    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 5.2
+    - 16.2
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    - MID
+    - S
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Upper unpopulated contacts
+    label_edge: top
+    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 5.1
+    - 8.1
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - U1
+    - U2
+    - U3
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Lower unpopulated contacts
+    label_edge: bottom
+    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 5.1
+    - 11.5
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - L1
+    - L2
+    - L3
+  kind: mixed
+  mask: Black
+  model_note: Sensor projects beyond PCB; actual package and clearance unverified.
+  mounting_note: Two upper holes estimated from photograph.
+  numbering: Rows left to right.
+  orientation: Component face, sensor above and header below.
+  pin_descriptions:
+    GND: Minus-labelled contact; verify ground.
+    L1: Unpopulated contact; continuity and function unknown.
+    L2: Unpopulated contact; continuity and function unknown.
+    L3: Unpopulated contact; continuity and function unknown.
+    MID: Unlabelled centre contact; likely supply but unverified.
+    S: Sensor signal label; protocol per seller 1-Wire.
+    U1: Unpopulated contact; continuity and function unknown.
+    U2: Unpopulated contact; continuity and function unknown.
+    U3: Unpopulated contact; continuity and function unknown.
+  pin_names:
+    GND: GND
+    L1: L1
+    L2: L2
+    L3: L3
+    MID: MID
+    S: S
+    U1: U1
+    U2: U2
+    U3: U3
+  pinout_note: Do not assume unlabelled centre contact or spare-row connectivity.
+  placement: Contact locations only.
+  row_order: Header then upper and lower unpopulated rows.
+  survey:
+  - - Sensor
+    - DS18B20 per seller
+  - - Board
+    - HW-477
+  - - Mounting
+    - Two holes
+  - - Extra contacts
+    - Two rows, functions unknown
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -20,6 +170,11 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: WAVGAT Official Store
+mounting_holes:
+- - -4.85
+  - 7.15
+- - 5.5
+  - 7.15
 observed_interface:
   reference: Gallery 5 component side, sensor up and header below from left
   row: −, unlabelled, S
@@ -29,6 +184,12 @@ open_questions:
 part_number_aliexpress: '1005013400777029'
 sources:
   listing: https://www.aliexpress.com/item/1005013400777029.html
+study_review:
+  checked: '2026-12-29'
+  evidence: WAVGAT KY-001 listing shows HW-477 black carrier, projecting three-lead
+    sensor, three-pin right-angle header, two unused three-pad rows, two large holes,
+    indicator and 472 resistor.
+  option: KY-001 3pin DS18B20 temperature module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -44,6 +205,7 @@ taxonomy_6: ds18b20
 taxonomy_7: ky_001
 taxonomy_8: black_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: KY-001 DS18B20 temperature sensor
 variant: KY-001 3pin DS18B20 temperature module
 webpage_aliexpress: https://www.aliexpress.com/item/1005013400777029.html

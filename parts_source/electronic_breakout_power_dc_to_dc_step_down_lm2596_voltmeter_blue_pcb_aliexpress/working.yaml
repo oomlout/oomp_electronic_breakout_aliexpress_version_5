@@ -1,5 +1,32 @@
+components:
+- item: Input screw terminal
+  marking: VIN+ VIN−
+  quantity: 1
+  status: unmatched
+- item: Output screw terminal
+  marking: VOUT+ VOUT−
+  quantity: 1
+  status: unmatched
+- item: Display
+  marking: Three digit
+  quantity: 1
+  status: unmatched
+- item: Buck regulator
+  marking: LM2596S-ADJ
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: '470'
+  quantity: 1
+  status: unmatched
 description: Blue step-down converter with integrated three-digit meter, display selector,
   screw terminals and parallel solder contacts.
+electronics:
+  function: Adjustable buck converter with integrated voltmeter.
+  matching_notes: Listing identifies LM2596; 470 inductor, display and selection button
+    visible.
+  unknowns: Component ratings conflict with advertised supply range; actual safe limits
+    unverified.
 identity_evidence: 1pcs option in gallery 5–9. LM2596S-ADJ marking, display, two blue
   terminals, MH and four corner holes distinguish it from the existing direct-solder
   LM2596 and galleries 10–12.
@@ -30,6 +57,16 @@ open_questions:
 part_number_aliexpress: '1005012316923687'
 sources:
   listing: https://www.aliexpress.com/item/1005012316923687.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Shop Great Value0002 listing has 1pcs selected, showing voltmeter,
+    MH marking, terminal blocks and four corner holes. No-display options show a different
+    board.
+  option: 1pcs
+supplementary_research:
+  query: LM2596 voltmeter display MH four mounting holes screw terminal board dimensions
+  result: Focused search yielded generic converter studies and similar modules, but
+    no positively matched scaled image of the selected MH terminal version.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

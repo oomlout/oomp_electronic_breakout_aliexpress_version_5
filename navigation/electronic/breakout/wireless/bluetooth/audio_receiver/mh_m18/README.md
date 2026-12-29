@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [MH-M18 Bluetooth stereo audio receiver](../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/working.yaml)<br>16 × 23 mm · [Record](black_pcb/aliexpress) | Listing only |
+|  | [MH-M18 Bluetooth stereo audio receiver](../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/working.yaml)<br>16 × 23 mm · [Record](black_pcb/aliexpress/) | Listing only |

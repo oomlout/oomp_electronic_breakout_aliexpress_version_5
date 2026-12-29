@@ -10,6 +10,6 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml)<br>50.2 × 25.5 mm · [Record](heltec_wifi_lora_32_v3_2/sx1262/863_928_mhz/white_pcb/aliexpress) | Listing only |
-|  | [Ra-02 SX1278 LoRa carrier](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_sx1278_ra_02_433_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sx1278/ra_02/433_mhz/blue_pcb/aliexpress) | Listing only |
-|  | [Ebyte E32-433T20D V8 UART LoRa radio](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml)<br>21 × 36 mm · [Record](uart/e32_433t20d/v8/green_pcb/aliexpress) | Listing only |
+|  | [Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml)<br>50.2 × 25.5 mm · [Record](heltec_wifi_lora_32_v3_2/sx1262/863_928_mhz/white_pcb/aliexpress/) | Listing only |
+|  | [Ra-02 SX1278 LoRa carrier](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_sx1278_ra_02_433_mhz_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](sx1278/ra_02/433_mhz/blue_pcb/aliexpress/) | Listing only |
+|  | [Ebyte E32-433T20D V8 UART LoRa radio](../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml)<br>21 × 36 mm · [Record](uart/e32_433t20d/v8/green_pcb/aliexpress/) | Listing only |

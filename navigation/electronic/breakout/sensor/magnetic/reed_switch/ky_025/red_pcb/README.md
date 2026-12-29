@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [KY-025 reed switch comparator](../../../../../../../../config/part_details/electronic_breakout_sensor_magnetic_reed_switch_ky_025_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [KY-025 reed switch comparator](../../../../../../../../config/part_details/electronic_breakout_sensor_magnetic_reed_switch_ky_025_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |

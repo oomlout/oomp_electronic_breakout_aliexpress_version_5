@@ -1,7 +1,31 @@
 breakout_pcb_height: 53.4
 breakout_pcb_width: 68.5
+components:
+- item: L298P motor driver
+  marking: L298P
+  quantity: 1
+  status: unmatched
+- item: Motor and supply screw terminal
+  marking: Motor A, supply, motor B; exact pin order to verify
+  quantity: 1
+  status: unmatched
+- item: Arduino stacking headers
+  marking: Arduino shield arrangement
+  quantity: 4
+  status: unmatched
+- item: Reset button
+  marking: RESET
+  quantity: 1
+  status: unmatched
 description: Stackable two-channel motor driver with a six-way screw terminal and
   auxiliary headers.
+electronics:
+  function: Dual DC motor driver Arduino form-factor shield.
+  manual_conflict: Supplementary Diymore guide states D5/D4 and D6/D7 without current
+    sensing, conflicting with printed labels. Do not assume either mapping without
+    revision confirmation.
+  observed_controls: 'Listing photograph: A D3 PWM, D9 brake, D12 direction; B D11
+    PWM, D8 brake, D13 direction.'
 geometry_evidence: Gallery 1 drawing with terminal block left, nominal PCB spans in
   mm. 19.5 mm vertical annotation has unclear datum. Tolerance unknown.
 identity_evidence: L298P selected. Gallery 2 matches description 1, ST L298P, Deek-Robot
@@ -37,6 +61,18 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S09664ec973ac4eed8ddd3af71658d91dj.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005008722238555.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Reopened selected L298P primary listing. Photograph labels the blue shield
+    68.5 by 53.4 mm, with green terminal, stacking sockets, four mounting holes and
+    L298P.
+  option: L298P
+supplementary_research:
+  checked: '2026-12-29'
+  result: Diymore Deek-Robot L298P guide says D5/D4 and D6/D7; conflicts with photographed
+    R3 shield silkscreen. Listing PDF failed to open in browser; supplementary copy
+    may describe a different revision.
+  url: https://manuals.plus/m/ee809edf837955e123e439404d7e089e65493a4ac42d9c8746c4333c7c9dcbba
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

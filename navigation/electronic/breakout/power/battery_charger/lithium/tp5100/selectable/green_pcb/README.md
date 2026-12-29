@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [TP5100 selectable lithium charger](../../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress/working.yaml)<br>25 × 17.2 mm · [Record](aliexpress) | Listing only |
+|  | [TP5100 selectable lithium charger](../../../../../../../../../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress/working.yaml)<br>25 × 17.2 mm · [Record](aliexpress/) | Listing only |

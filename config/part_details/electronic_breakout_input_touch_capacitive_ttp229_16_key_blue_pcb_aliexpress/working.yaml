@@ -13,32 +13,150 @@ part_number_aliexpress: '32764970884'
 sources:
   listing: https://www.aliexpress.com/item/32764970884.html
 title: TTP229 sixteen-key capacitive touch panel
-description: Four-by-four numbered touch keypad with serial signals, eight additional
-  outputs and two option pad banks.
+description: Four-by-four numbered touch keypad with serial signals, eight additional outputs and two
+  option pad banks.
 variant: Single TTP229 16-channel touch panel
-identity_evidence: Single TTP229 panel. Gallery 1 shows keys 1 through 16, two holes
-  by the 12-pin header and a wide controller package. Distinct from single-key TTP223.
+identity_evidence: Single TTP229 panel. Gallery 1 shows keys 1 through 16, two holes by the 12-pin header
+  and a wide controller package. Distinct from single-key TTP223.
 listing_review:
   checked: '2026-12-29'
   item: '32764970884'
   store: WAVGAT Official Store
   selected_variant: Single TTP229 16-channel touch panel
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 6 zoom shows U1 with faint 229BSF-like marking and two groups of eight
-    unpopulated pads. Reverse in gallery 4. Seller describes selectable operating
-    modes and power indicator.
+  - Gallery 6 zoom shows U1 with faint 229BSF-like marking and two groups of eight unpopulated pads. Reverse
+    in gallery 4. Seller describes selectable operating modes and power indicator.
   conflicts:
   - Supplier repeats 2.4 V as both limits. Supply range and factory key mode are unresolved.
 breakout_pcb_width: 49.3
 breakout_pcb_height: 64.5
-geometry_evidence: Seller PCB size, portrait as gallery 1, keys upright. No tolerance
-  provided.
+geometry_evidence: Seller PCB size, portrait as gallery 1, keys upright. No tolerance provided. Thickness
+  and square corners illustrative; header 2.54 mm pitch and centre estimated from photograph, not measured.
 observed_interface:
-  reference: Galleries 1 and 6, keys upright, header at top. Check fourth legend before
-    wiring.
+  reference: Galleries 1 and 6, keys upright, header at top. Check fourth legend before wiring.
   left_to_right: VCC GND SCL SDO OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7 OUT8
 open_questions:
-- Confirm full controller marking, serial protocol, 16-key selection, jumper roles,
-  header pitch, key centres and mounting geometry.
+- Confirm full controller marking, serial protocol, 16-key selection, jumper roles, header pitch, key
+  centres and mounting geometry.
+study_review:
+  checked: '2026-12-29'
+  option: Single TTP229 16-channel touch panel
+  evidence: Live WAVGAT single listing shows blue 4×4 numbered touch keypad, 12-position header, two nearby
+    mounting holes and TTP229-style controller.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Keypad upright, header along top; X right and Y down.
+electronics:
+  function: Sixteen-key capacitive touch panel with serial and individual outputs.
+  matching_notes: Seller calls controller TTP229; marking faint.
+  unknowns: Supply limits, serial mode, factory mode and option pad roles unverified.
+components:
+- item: Header contacts
+  quantity: 12
+  marking: VCC GND SCL SDO OUT1–OUT8
+  status: unmatched
+- item: Touch electrodes
+  quantity: 16
+  marking: 1 to 16
+  status: unmatched
+- item: Touch controller
+  quantity: 1
+  marking: TTP229 per seller
+  status: unmatched
+- item: Option pad banks
+  quantity: 2
+  marking: Functions unverified
+  status: unmatched
+- item: Status indicator
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Keys upright, header top.
+  numbering: Header left to right as visible; fourth legend uncertain.
+  row_order: 12-position header.
+  placement: Approximate location markers.
+  mounting_note: Two holes near header visible; positions and diameters unmeasured and omitted.
+  model_note: Key shapes, option pad positions and hole geometry not yet modelled.
+  pinout_note: Confirm supply range, fourth header label, option jumper functions and mode before wiring.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_12
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Estimated from selected image; 2.54 mm pitch and row centre need confirmation.
+    face: front
+    pad1_mm:
+    - 10.68
+    - 3.5
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    signals:
+    - VCC
+    - GND
+    - SCL
+    - SDO
+    - OUT1
+    - OUT2
+    - OUT3
+    - OUT4
+    - OUT5
+    - OUT6
+    - OUT7
+    - OUT8
+    label_edge: top
+  pin_names:
+    VCC: VCC
+    GND: GND
+    SCL: SCL
+    SDO: SDO
+    OUT1: OUT1
+    OUT2: OUT2
+    OUT3: OUT3
+    OUT4: OUT4
+    OUT5: OUT5
+    OUT6: OUT6
+    OUT7: OUT7
+    OUT8: OUT8
+  pin_descriptions:
+    VCC: Supply input; range unverified.
+    GND: Ground return.
+    SCL: Clock label; protocol and levels unverified.
+    SDO: Serial data label; fourth legend needs confirmation.
+    OUT1: Individual output label; mode and polarity unverified.
+    OUT2: Individual output label; mode and polarity unverified.
+    OUT3: Individual output label; mode and polarity unverified.
+    OUT4: Individual output label; mode and polarity unverified.
+    OUT5: Individual output label; mode and polarity unverified.
+    OUT6: Individual output label; mode and polarity unverified.
+    OUT7: Individual output label; mode and polarity unverified.
+    OUT8: Individual output label; mode and polarity unverified.
+  survey:
+  - - Keys
+    - 16, arranged 4 × 4
+  - - Output
+    - Serial plus eight labelled outputs
+  - - Options
+    - Two pad banks
+  - - Mode
+    - Unverified

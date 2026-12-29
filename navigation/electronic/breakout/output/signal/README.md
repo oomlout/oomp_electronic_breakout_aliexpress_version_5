@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [NE555 adjustable square-wave generator](../../../../../config/part_details/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](pulse_generator/ne555/adjustable_frequency/blue_pcb/aliexpress) | Listing only |
+|  | [NE555 adjustable square-wave generator](../../../../../config/part_details/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](pulse_generator/ne555/adjustable_frequency/blue_pcb/aliexpress/) | Listing only |

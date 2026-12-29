@@ -1,4 +1,23 @@
+components:
+- item: Reader contact groups
+  marking: Two-pin, three-pin and five-pin groups
+  quantity: 3
+  status: unmatched
+- item: External antenna
+  marking: Separate wire coil
+  quantity: 1
+  status: unmatched
+- item: Reader ICs
+  marking: Multiple packages, unverified
+  quantity: 1
+  status: unmatched
 description: Green serial RFID reader board with a separate rectangular wire antenna.
+electronics:
+  function: 125 kHz RFID serial reader with separate antenna.
+  matching_notes: RDM6300 marked on selected green reader; seller lists UART and EM4100
+    compatibility.
+  unknowns: Exact carrier revision, pin order, voltage, supported tags and antenna
+    connection unverified.
 identity_evidence: 1 PCS selected. Gallery 3 zoom reads RDM6300 and RoHS. Gallery
   4 shows the separate coil, 5 and 6 show the paired assembly. Distinct from the registered
   MFRC522 and PN532 with onboard antennas.
@@ -26,6 +45,16 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Se28f4dd64c5a4d888011e9bbb2c279018.pdf
 sources:
   listing: https://www.aliexpress.com/item/32351392187.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live HESAI listing shows 1 PCS selected and sold out. Gallery shows green
+    RDM6300 reader with separate rectangular antenna and divided header groups.
+  option: 1 PCS
+supplementary_research:
+  result: HandsOn Technology RDM6300 guide provides a dimensioned board and pin diagram;
+    compare image and revision with selected HESAI carrier before transferring measurements
+    and labels.
+  url: https://handsontec.com/dataspecs/module/RDM6300.pdf
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

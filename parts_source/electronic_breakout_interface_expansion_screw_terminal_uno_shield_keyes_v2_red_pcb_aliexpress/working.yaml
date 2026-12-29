@@ -1,5 +1,26 @@
+components:
+- item: Digital strip
+  marking: Keyes Screw Shield V2
+  quantity: 1
+  status: unmatched
+- item: Power and analog strip
+  marking: Keyes Screw Shield V2
+  quantity: 1
+  status: unmatched
+- item: Screw terminal positions
+  marking: Separate rows, labels in observed_interface
+  quantity: 36
+  status: unmatched
+- item: Stacking socket groups
+  marking: 18 and 14 contacts total
+  quantity: 4
+  status: unmatched
 description: Two red extension strips with green screw terminals and stacking sockets
   for the digital and power/analog sides of an Uno.
+electronics:
+  function: Two-piece Uno connector fan-out to screw terminals.
+  matching_notes: Keyes Screw Shield V2 pictured as two separate red boards.
+  unknowns: All terminal continuity and extra GND positions require checking.
 identity_evidence: Single paired product. Panel 4 reads keyes Screw Shield V2. Separate
   18-terminal strips with black socket rows and yellow spacer strips, distinct from
   the one-piece Mega board. Host excluded.
@@ -31,6 +52,16 @@ open_questions:
 part_number_aliexpress: '1005009533049057'
 sources:
   listing: https://www.aliexpress.com/item/1005009533049057.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live WAVGAT listing shows two separate red terminal strips with green
+    terminal blocks and black stacking sockets, for Uno R3.
+  option: Uno R3 Screw Shield V2 pair
+supplementary_research:
+  query: keyes screw shield v2 uno two strip pcb dimensions
+  result: Search found Switch Electronics 27 × 71 mm claim for a similar shield, but
+    scope and match to each separate PCB are unclear. Do not treat it as either strip
+    outline.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

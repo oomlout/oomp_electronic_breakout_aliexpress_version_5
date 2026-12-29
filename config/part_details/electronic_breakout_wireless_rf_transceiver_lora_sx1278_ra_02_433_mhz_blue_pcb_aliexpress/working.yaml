@@ -14,30 +14,61 @@ part_number_aliexpress: '1005009604699434'
 sources:
   listing: https://www.aliexpress.com/item/1005009604699434.html
 title: Ra-02 SX1278 LoRa carrier
-description: Shielded 433 MHz radio module on a two-row SPI breakout with a miniature
-  coaxial antenna socket.
+description: Shielded 433 MHz radio module on a two-row SPI breakout with a miniature coaxial antenna
+  socket.
 variant: 433MHz Ra-02 on adapter PCB with headers
-identity_evidence: "Single selection. Gallery 1 metal shield reads Ra-02 ISM 410\u2013\
-  525MHz and gallery 2 reverse LoRa-02 SX1278 433MHz. Blue adapter with two loose\
-  \ eight-way strips, distinct from integrated Heltec SX1262 board."
+identity_evidence: Single selection. Gallery 1 metal shield reads Ra-02 ISM 410–525MHz and gallery 2 reverse
+  LoRa-02 SX1278 433MHz. Blue adapter with two loose eight-way strips, distinct from integrated Heltec
+  SX1262 board.
 listing_review:
   checked: '2026-12-29'
   item: '1005009604699434'
   store: Yangyang Electron Store
   selected_variant: 433MHz Ra-02 on adapter PCB with headers
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - IPX style coaxial socket at shield edge, no attached antenna. Seller panel 2 distinguishes
-    two GND pins from Ra-01 antenna arrangement. No dedicated mounting holes visible.
+  - IPX style coaxial socket at shield edge, no attached antenna. Seller panel 2 distinguishes two GND
+    pins from Ra-01 antenna arrangement. No dedicated mounting holes visible.
   conflicts:
-  - Seller claims NRF24L01 compatibility without verified matching pinout. Range and
-    output power claims differ between shield, title and text.
+  - Seller claims NRF24L01 compatibility without verified matching pinout. Range and output power claims
+    differ between shield, title and text.
 observed_interface:
-  reference: Gallery 1 rotated with coax at lower left and pad rows horizontal. Both
-    from left.
+  reference: Gallery 1 rotated with coax at lower left and pad rows horizontal. Both from left.
   top: GND NSS MOSI MISO SCK DIO5 DIO4 GND
   bottom: GND GND 3.3V RST DIO0 DIO1 DIO2 DIO3
 open_questions:
-- Verify carrier outline and pitch, coaxial connector, antenna and mating clearance,
-  supply limits and module revision.
+- Verify carrier outline and pitch, coaxial connector, antenna and mating clearance, supply limits and
+  module revision.
+study_review:
+  checked: '2026-12-29'
+  option: 433MHz Ra-02 on adapter PCB with headers
+  evidence: Yangyang Electron Store single blue Ra-02/SX1278 433 MHz carrier with U.FL-style socket, two
+    eight-contact rows and two loose header strips; no antenna attached.
+electronics:
+  function: 433 MHz LoRa SPI radio breakout.
+  matching_notes: Shield marked Ra-02 ISM 410–525 MHz; carrier reverse LoRa-02 SX1278 433 MHz.
+  unknowns: Carrier PCB outline, header row spacing, U.FL connector dimensions, voltage limits and radio
+    revision require confirmation.
+components:
+- item: Header contacts
+  quantity: 16
+  marking: Two eight-contact rows, labels recorded in observed_interface
+  status: unmatched
+- item: Ra-02 radio module
+  quantity: 1
+  marking: Ra-02 ISM 410–525 MHz
+  status: unmatched
+- item: RF coax socket
+  quantity: 1
+  marking: U.FL / IPX style
+  status: unmatched
+- item: Loose header strips
+  quantity: 2
+  marking: Eight contacts each
+  status: unmatched
+supplementary_research:
+  url: https://github.com/mithro/esp32-to-433mhz/tree/main/hardware/parts/sx1278-ra02-breakout
+  checked: '2026-12-29'
+  result: Reference describes a different blue 17.5 x 22.5 mm carrier with a two-by-four rear header;
+    selected board has two eight-contact rows, so its carrier dimensions cannot be transferred. Ai-Thinker
+    module size is not carrier size.

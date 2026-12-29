@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Water Sensor conductive level board](../../../../../../config/part_details/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](conductive_trace/red_pcb/aliexpress) | Listing only |
+|  | [Water Sensor conductive level board](../../../../../../config/part_details/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](conductive_trace/red_pcb/aliexpress/) | Listing only |

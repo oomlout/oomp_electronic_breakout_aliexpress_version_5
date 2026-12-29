@@ -1,13 +1,132 @@
 breakout_pcb_height: 20
 breakout_pcb_width: 21
+components:
+- item: Output header contacts
+  marking: G V AO DO
+  quantity: 4
+  status: unmatched
+- item: Piezo solder contacts
+  marking: Minus top, plus bottom
+  quantity: 2
+  status: unmatched
+- item: Wired piezo disc
+  marking: Red and black leads
+  quantity: 1
+  status: unmatched
+- item: Comparator IC
+  marking: Eight-lead, unread
+  quantity: 1
+  status: unmatched
+- item: Sensitivity trimmer
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Corner bores
+  quantity: 4
+  status: unmatched
+coordinate_system: Component face, header right, piezo wires left; contact positions
+  upper-left origin X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 0.8
 description: Adjustable vibration detector with analogue and digital outputs and a
   separate wired piezoelectric element.
-geometry_evidence: Provisional nominal mm, description 1 and gallery 5 arrows with
-  pins right. Tolerance unknown.
+electronics:
+  function: Wired piezo vibration detector with analogue and adjustable-threshold
+    digital outputs.
+  matching_notes: Seller describes 5 V supply and active-high digital output, not
+    independently tested.
+  unknowns: Disc diameter and wiring length, comparator marking, output levels, gain,
+    pitch and bore tolerances.
+geometry_evidence: Seller diagram gives 21 x 20 mm; description text says 20.5 x 20.5
+  mm, keep dimensioned diagram as more specific. Approximate front image yields hole
+  centres x 1.9 and 19.0 mm, y 1.7 and 18.3 mm; bores about 2 mm. Header x 19 mm y
+  6.2 mm and piezo contacts x 1.9 mm y 8.8 mm; pitches assumed 2.54 mm. Thickness
+  and corners illustrative, verify sample.
+hole_diameter_mm: 2.0
 identity_evidence: Only pictured set. Gallery 1 shows blue four-hole carrier, sensitivity
   trimmer, four-pin header and wired round piezo element. Distinct from spring-based
   SW-420.
 intake_queue_id: N101
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Output header contacts
+    label_edge: right
+    location_basis: Gallery dimensioned front view; 2.54 mm pitch assumed, verify.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 19.0
+    - 6.2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - G
+    - V
+    - AO
+    - DO
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Piezo solder contacts
+    label_edge: left
+    location_basis: Gallery dimensioned front view; 2.54 mm pitch assumed, verify.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.9
+    - 8.8
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - PNEG
+    - PPOS
+  kind: mixed
+  mask: Blue
+  model_note: Mounting and contact positions estimated; confirm disc clearance separately.
+  mounting_note: Four corner holes estimated from seller diagram.
+  numbering: Each row top to bottom.
+  orientation: Component face, four-pin header right; disc wires left.
+  pin_descriptions:
+    AO: Analogue vibration signal; range unverified.
+    DO: Threshold output; polarity and loading unverified.
+    G: Ground return.
+    PNEG: Piezo disc solder contact labelled minus, black lead.
+    PPOS: Piezo disc solder contact labelled plus, red lead.
+    V: Supply input; seller says 5 V.
+  pin_names:
+    AO: AO
+    DO: DO
+    G: G
+    PNEG: −
+    PPOS: +
+    V: V
+  pinout_note: Seller states digital signal active high; verify with sample.
+  placement: Locations only; external disc and wire excluded.
+  row_order: G V AO DO; piezo negative then positive.
+  survey:
+  - - Sensor
+    - External wired piezo disc
+  - - Outputs
+    - Analogue and digital
+  - - Holes
+    - Four corners
+  - - Geometry
+    - Seller nominal and photo estimate
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +141,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: MAJOR Store
+mounting_holes:
+- - -8.6
+  - 8.3
+- - 8.5
+  - 8.3
+- - -8.6
+  - -8.3
+- - 8.5
+  - -8.3
 observed_interface:
   reference: Description 1 top to bottom, header right. Reverse confirms supply and
     return.
@@ -33,6 +161,12 @@ open_questions:
 part_number_aliexpress: '1005012560966923'
 sources:
   listing: https://www.aliexpress.com/item/1005012560966923.html
+study_review:
+  checked: '2026-12-29'
+  evidence: MAJOR Store single pictured kit; enlarged dimensioned image shows blue
+    carrier, four corner holes, 4-pin header, wired piezo disc, trimmer and two marked
+    solder contacts.
+  option: 5V AD/DO piezoelectric sensor and wired disc
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -48,6 +182,7 @@ taxonomy_6: analog_digital
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: Piezoelectric vibration sensor with wired disc
 variant: 5V AD/DO piezoelectric sensor and wired disc
 webpage_aliexpress: https://www.aliexpress.com/item/1005012560966923.html

@@ -12,35 +12,229 @@ part_number_aliexpress: '1005012775853335'
 sources:
   listing: https://www.aliexpress.com/item/1005012775853335.html
 title: WT32-ETH01 ESP32 Ethernet module
-description: Black ESP32 network module with shielded radio, overhanging Ethernet
-  jack and two rows of host pins.
+description: Black ESP32 network module with shielded radio, overhanging Ethernet jack and two rows of
+  host pins.
 variant: WT32-ETH01
-identity_evidence: WT32-ETH01 selected. Same image across three gallery positions,
-  with shielded radio opposite metal jack, two long pin strips and apparent 2143 marking.
-  Distinct from USB development boards and Ethernet-only adapters.
+identity_evidence: WT32-ETH01 selected. Same image across three gallery positions, with shielded radio
+  opposite metal jack, two long pin strips and apparent 2143 marking. Distinct from USB development boards
+  and Ethernet-only adapters.
 listing_review:
   checked: '2026-12-29'
   item: '1005012775853335'
   store: Suzpng Limited Store
   selected_variant: WT32-ETH01
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery shows M1 by antenna, two apparent fixing holes beside jack and 13 pins
-    per side. Panel 1 provides a front contact diagram with Ethernet down.
-  - Panel 1 shows LINK and control functions including 485_EN, serial lines, power
-    and GPIO.
+  - Gallery shows M1 by antenna, two apparent fixing holes beside jack and 13 pins per side. Panel 1 provides
+    a front contact diagram with Ethernet down.
+  - Panel 1 shows LINK and control functions including 485_EN, serial lines, power and GPIO.
   conflicts:
-  - Panel labels appear distorted. The input-only IO35 callout appears alongside IO25
-    and a supply annotation is ambiguous. Do not use this diagram alone for wiring.
+  - Panel labels appear distorted. The input-only IO35 callout appears alongside IO25 and a supply annotation
+    is ambiguous. Do not use this diagram alone for wiring.
 breakout_pcb_width: 55.2
 breakout_pcb_height: 24.5
-geometry_evidence: Selected gallery dimension arrows, Ethernet jack to right, excluding
-  metal overhang. No tolerance quoted.
+geometry_evidence: Selected gallery dimension arrows, Ethernet jack to right, excluding metal overhang.
+  No tolerance quoted. Thickness and square corners illustrative; row locations and 2.54 mm pitch estimated
+  and require measurement.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sfe90d7f71c044e8ca35223698bc6c1b4a.pdf
   status: Unverified listing link.
 open_questions:
-- Match manual and actual PCB revision. Resolve supply, TX/RX and IO assignments,
-  pin direction, fixing diameters, antenna keepout, reverse pads and jack projection.
+- Match manual and actual PCB revision. Resolve supply, TX/RX and IO assignments, pin direction, fixing
+  diameters, antenna keepout, reverse pads and jack projection.
+study_review:
+  checked: '2026-12-29'
+  option: WT32-ETH01
+  evidence: Live Suzpng listing has WT32-ETH01 selected and shows black PCB, shielded radio, RJ45 and
+    two long header rows. Image labels 55.2 × 24.5 mm.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component side, radio left and Ethernet jack right; X right and Y down.
+electronics:
+  function: ESP32 network module with Ethernet, Wi-Fi and Bluetooth.
+  matching_notes: Selected WT32-ETH01 has shielded radio and RJ45.
+  unknowns: Actual GPIO, supply and serial assignments, PHY and jack model require verification.
+components:
+- item: Host contacts
+  quantity: 26
+  marking: Two apparent 13-contact rows
+  status: unmatched
+- item: Shielded radio module
+  quantity: 1
+  marking: WT32-ETH01 family
+  status: unmatched
+- item: Ethernet jack
+  quantity: 1
+  marking: RJ45
+  status: unmatched
+- item: Ethernet PHY
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Radio left, Ethernet right.
+  numbering: Both rows left to right; identifiers are placeholders.
+  row_order: Top row, bottom row.
+  placement: Approximate contact markers only.
+  mounting_note: Two apparent holes near jack; diameters and positions unverified and omitted.
+  model_note: Ethernet jack projection, antenna keepout and holes omitted. Two rows are estimated.
+  pinout_note: Seller pin diagram is ambiguous; all contact labels are placeholders and must be resolved
+    before wiring.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_13
+    inventory_item: Host contacts
+    location_only: true
+    location_basis: 13 per side apparent in listing; pitch and positions estimated from image, not measured.
+    face: front
+    pad1_mm:
+    - 12
+    - 2
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    signals:
+    - T1
+    - T2
+    - T3
+    - T4
+    - T5
+    - T6
+    - T7
+    - T8
+    - T9
+    - T10
+    - T11
+    - T12
+    - T13
+    label_edge: top
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_13
+    inventory_item: Host contacts
+    location_only: true
+    location_basis: 13 per side apparent in listing; pitch and positions estimated from image, not measured.
+    face: front
+    pad1_mm:
+    - 12
+    - 22.5
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    signals:
+    - B1
+    - B2
+    - B3
+    - B4
+    - B5
+    - B6
+    - B7
+    - B8
+    - B9
+    - B10
+    - B11
+    - B12
+    - B13
+    label_edge: bottom
+  pin_names:
+    T1: T1
+    T2: T2
+    T3: T3
+    T4: T4
+    T5: T5
+    T6: T6
+    T7: T7
+    T8: T8
+    T9: T9
+    T10: T10
+    T11: T11
+    T12: T12
+    T13: T13
+    B1: B1
+    B2: B2
+    B3: B3
+    B4: B4
+    B5: B5
+    B6: B6
+    B7: B7
+    B8: B8
+    B9: B9
+    B10: B10
+    B11: B11
+    B12: B12
+    B13: B13
+  pin_descriptions:
+    T1: Host contact position; function unverified, check matched revision before wiring.
+    T2: Host contact position; function unverified, check matched revision before wiring.
+    T3: Host contact position; function unverified, check matched revision before wiring.
+    T4: Host contact position; function unverified, check matched revision before wiring.
+    T5: Host contact position; function unverified, check matched revision before wiring.
+    T6: Host contact position; function unverified, check matched revision before wiring.
+    T7: Host contact position; function unverified, check matched revision before wiring.
+    T8: Host contact position; function unverified, check matched revision before wiring.
+    T9: Host contact position; function unverified, check matched revision before wiring.
+    T10: Host contact position; function unverified, check matched revision before wiring.
+    T11: Host contact position; function unverified, check matched revision before wiring.
+    T12: Host contact position; function unverified, check matched revision before wiring.
+    T13: Host contact position; function unverified, check matched revision before wiring.
+    B1: Host contact position; function unverified, check matched revision before wiring.
+    B2: Host contact position; function unverified, check matched revision before wiring.
+    B3: Host contact position; function unverified, check matched revision before wiring.
+    B4: Host contact position; function unverified, check matched revision before wiring.
+    B5: Host contact position; function unverified, check matched revision before wiring.
+    B6: Host contact position; function unverified, check matched revision before wiring.
+    B7: Host contact position; function unverified, check matched revision before wiring.
+    B8: Host contact position; function unverified, check matched revision before wiring.
+    B9: Host contact position; function unverified, check matched revision before wiring.
+    B10: Host contact position; function unverified, check matched revision before wiring.
+    B11: Host contact position; function unverified, check matched revision before wiring.
+    B12: Host contact position; function unverified, check matched revision before wiring.
+    B13: Host contact position; function unverified, check matched revision before wiring.
+  survey:
+  - - Wireless
+    - ESP32 family
+  - - Network
+    - RJ45 Ethernet
+  - - Contacts
+    - Two apparent 13-pin rows
+  - - Pin mapping
+    - Unverified
+supplementary_research:
+  url: https://files.seeedstudio.com/products/102991455/WT32-ETH01_datasheet_V1.1-%20en.pdf
+  result: Located WT32-ETH01 V1.1 datasheet via Seeed search. Pin assignments and revision match not yet
+    checked against selected board.

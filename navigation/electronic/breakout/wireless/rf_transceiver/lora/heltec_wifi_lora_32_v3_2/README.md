@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml)<br>50.2 × 25.5 mm · [Record](sx1262/863_928_mhz/white_pcb/aliexpress) | Listing only |
+|  | [Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml)<br>50.2 × 25.5 mm · [Record](sx1262/863_928_mhz/white_pcb/aliexpress/) | Listing only |

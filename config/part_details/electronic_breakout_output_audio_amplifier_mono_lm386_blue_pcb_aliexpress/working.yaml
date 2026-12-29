@@ -12,27 +12,145 @@ webpage_aliexpress: https://www.aliexpress.com/item/1005013036053599.html
 part_number_aliexpress: '1005013036053599'
 sources:
   listing: https://www.aliexpress.com/item/1005013036053599.html
+  supplementary: https://www.amazon.in/dp/B0GHPLDYNT
 title: LM386 mono amplifier module
-description: Blue mono amplifier board with a trimmer, four-pin header and green two-way
-  screw terminal.
+description: Blue mono amplifier board with a trimmer, four-pin header and green two-way screw terminal.
 variant: Single LM386 amplifier module
-identity_evidence: "Single LM386 module advertised at gain 200. Sole gallery image\
-  \ shows one eight-lead surface-mount device, a blue trimmer and a single output\
-  \ terminal pair. Distinct from stereo PAM8403 and digital I\xB2S amplifier designs."
+identity_evidence: Single LM386 module advertised at gain 200. Sole gallery image shows one eight-lead
+  surface-mount device, a blue trimmer and a single output terminal pair. Distinct from stereo PAM8403
+  and digital I²S amplifier designs.
 listing_review:
   checked: '2026-12-29'
   item: '1005013036053599'
   store: Shop1104660997 Store
   selected_variant: Single LM386 amplifier module
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 1 zoom shows two GND legends at the header end, R1 and R2, a vertical
-    electrolytic and mixed assembly. Seller description image is generic.
+  - Gallery 1 zoom shows two GND legends at the header end, R1 and R2, a vertical electrolytic and mixed
+    assembly. Seller description image is generic.
   conflicts:
-  - The queue rationale mentions through-hole lessons. The pictured amplifier IC is
-    surface-mounted. Its code is unreadable and identification relies on the listing
-    title.
+  - The queue rationale mentions through-hole lessons. The pictured amplifier IC is surface-mounted. Its
+    code is unreadable and identification relies on the listing title.
 open_questions:
-- Obtain a matching reverse and legible chip and header markings. Verify pin order,
-  gain, terminal polarity, outline, header pitch, trimmer type and mounting.
+- Obtain a matching reverse and legible chip and header markings. Verify pin order, gain, terminal polarity,
+  outline, header pitch, trimmer type and mounting.
+study_review:
+  checked: '2026-12-29'
+  option: Single LM386 amplifier module
+  evidence: Live Shop1104660997 single-item listing shows blue board with four-pin header, trimmer and
+    green two-way terminal. Supplementary ROBODUINO image shows similar component layout and reverse.
+breakout_pcb_width: 41.0
+breakout_pcb_height: 13.7
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component side, header left and terminal right; X right and Y down.
+geometry_evidence: Supplementary ROBODUINO listing quotes 41 × 13.7 mm for a visually similar module.
+  Provisional because selected AliExpress revision is not independently dimensioned. Thickness, square
+  corners, connector positions and pitches are estimates.
+electronics:
+  function: Mono low-voltage audio amplifier.
+  matching_notes: LM386 and gain 200 are seller claims; chip code unreadable.
+  unknowns: Header order, terminal polarity, gain and supply limits require checking.
+components:
+- item: Header contacts
+  quantity: 4
+  marking: Two GND legends visible; exact order unverified
+  status: unmatched
+- item: Output terminal contacts
+  quantity: 2
+  marking: Unverified
+  status: unmatched
+- item: Amplifier IC
+  quantity: 1
+  marking: LM386 per seller
+  status: unmatched
+- item: Trimmer
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+- item: Electrolytic capacitor
+  quantity: 1
+  marking: Unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Header left, screw terminal right.
+  numbering: Each row top to bottom. Number labels are physical placeholders.
+  row_order: Header, output terminal.
+  placement: Location markers only.
+  mounting_note: No dedicated mounting holes visible in supplementary reverse photograph.
+  model_note: Provisional outline and contact centres; terminal and header footprints unverified.
+  pinout_note: Verify both GND legends, supply, input and output polarity before wiring.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Estimated from listing photograph; pitch and orientation unverified.
+    face: front
+    pad1_mm:
+    - 1.5
+    - 3.0
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - H1
+    - H2
+    - H3
+    - H4
+    label_edge: left
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Output terminal contacts
+    location_only: true
+    location_basis: Estimated from seller photo, terminal pitch and polarity unverified.
+    face: front
+    pad1_mm:
+    - 38
+    - 4.3
+    pitch_mm: 5.0
+    marker_mm: 0.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - O1
+    - O2
+    label_edge: right
+  pin_names:
+    H1: H1
+    H2: H2
+    H3: H3
+    H4: H4
+    O1: O1
+    O2: O2
+  pin_descriptions:
+    H1: Header contact; precise function and order unverified.
+    H2: Header contact; precise function and order unverified.
+    H3: Header contact; precise function and order unverified.
+    H4: Header contact; precise function and order unverified.
+    O1: Speaker terminal; polarity unverified.
+    O2: Speaker terminal; polarity unverified.
+  survey:
+  - - Amplifier
+    - LM386 per seller
+  - - Header
+    - Four contacts, order unverified
+  - - Output
+    - Two-position terminal
+  - - Dimensions
+    - Comparable board, provisional
+# Pin assignments require a matched legible source before wiring.

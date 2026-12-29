@@ -1,5 +1,42 @@
+components:
+- item: RMII header
+  marking: Straight dual row; apparent 14 pins, count and paired power contacts need
+    confirmation
+  status: unmatched
+- item: RJ45 socket
+  marking: Metal shell; magnetics unconfirmed
+  quantity: 1
+  status: unmatched
+- item: Ethernet PHY
+  marking: LAN8720 per listing
+  quantity: 1
+  status: unmatched
+- item: Oscillator
+  marking: Metal package, value unread
+  quantity: 1
+  status: unmatched
+- item: Mounting hole
+  marking: Visible beside jack; other hole may be obscured
+  quantity: 1
+  status: unmatched
+- item: Small passives
+  marking: Values unread
+  status: unmatched
 description: Ethernet physical-layer interface with RJ45 jack and upright dual-row
   header.
+electronics:
+  function: LAN8720 Ethernet PHY with RMII host interface and RJ45 socket.
+  matching_notes: Selected board silkscreen lists TX1, NC, TX-EN, TX0, RX0, RX1, nINT/RETCLK,
+    CRS, MDIO, MDC, GND and VCC; layout of GND and VCC over header positions is unclear.
+  unknowns: Clock strapping, supply and RJ45 magnetics identity require independent
+    verification.
+geometry_evidence:
+  basis: Supplementary V1142 listing claims 56 x 27 mm PCB; similar oscillator, outline
+    and legend. Its carrier equivalence is not established because its stated contact
+    count disagrees with the AliExpress variant.
+  reference_url: https://www.tindie.com/products/cypheriot/lan8720-network-module-rmii-ethernet-transceiver/
+  uncertainty: Do not transfer dimensions or header layout until the selected revision
+    and count are matched.
 identity_evidence: Straight needle selected. Galleries 2 and 3 show metal oscillator
   on component face, black PCB and 2×7 vertical pins. Separate from SPI W5500 and
   WT32-ETH01 controller.
@@ -35,6 +72,18 @@ open_questions:
 part_number_aliexpress: '1005012551427168'
 sources:
   listing: https://www.aliexpress.com/item/1005012551427168.html
+study_review:
+  checked: '2026-12-29'
+  evidence: 'Selected Straight needle, matched component-side gallery 2–3: black PCB,
+    RJ45 jack, oscillator and upright double row. A similar V1142 reference from Tindie
+    shows matching printed table and quotes 56 x 27 mm, but its described 12-pin mapping
+    conflicts with the apparent 14-pin listing header.'
+  option: Straight needle
+supplementary_research:
+  result: Reference claims 56 x 27 mm and V1142, but calls header 12-pin and puts
+    GND/VCC on one final pair. AliExpress photo appears to show separate rows spanning
+    both columns; verify count and photo projection before adopting.
+  url: https://www.tindie.com/products/cypheriot/lan8720-network-module-rmii-ethernet-transceiver/
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

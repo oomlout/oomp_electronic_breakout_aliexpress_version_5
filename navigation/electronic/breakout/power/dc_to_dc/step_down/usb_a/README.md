@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Dual USB-A QC3.0 step-down board](../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_usb_a_qc3_2_port_black_pcb_aliexpress/working.yaml)<br>50 × 40 mm · [Record](qc3/2_port/black_pcb/aliexpress) | Listing only |
+|  | [Dual USB-A QC3.0 step-down board](../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_down_usb_a_qc3_2_port_black_pcb_aliexpress/working.yaml)<br>50 × 40 mm · [Record](qc3/2_port/black_pcb/aliexpress/) | Listing only |

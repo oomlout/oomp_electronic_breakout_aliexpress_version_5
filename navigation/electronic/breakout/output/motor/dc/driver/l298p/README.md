@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [L298P Uno motor shield](../../../../../../../../config/part_details/electronic_breakout_output_motor_dc_driver_l298p_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.5 × 53.4 mm · [Record](uno_shield/blue_pcb/aliexpress) | Listing only |
+|  | [L298P Uno motor shield](../../../../../../../../config/part_details/electronic_breakout_output_motor_dc_driver_l298p_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.5 × 53.4 mm · [Record](uno_shield/blue_pcb/aliexpress/) | Listing only |

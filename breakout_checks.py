@@ -5,6 +5,8 @@ import re
 def provisional_label(board):
     reference = (board.get("photo_metrology") or {}).get("provisional")
     if reference is not None:
+        if "dip4_span_mm" in reference:
+            return f"Provisional scale · {reference['dip4_span_mm']:g} mm DIP span assumed"
         return f"Provisional scale · {reference['pitch_mm']:g} mm pitch assumed"
     return ""
 

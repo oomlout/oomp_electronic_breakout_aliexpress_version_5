@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Raspberry Pi GPIO-T Plus V2.4](../../../../../../config/part_details/electronic_breakout_interface_expansion_gpio_raspberry_pi_t_cobbler_40_pin_v2_4_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](raspberry_pi/t_cobbler/40_pin/v2_4/blue_pcb/aliexpress) | Listing only |
+|  | [Raspberry Pi GPIO-T Plus V2.4](../../../../../../config/part_details/electronic_breakout_interface_expansion_gpio_raspberry_pi_t_cobbler_40_pin_v2_4_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](raspberry_pi/t_cobbler/40_pin/v2_4/blue_pcb/aliexpress/) | Listing only |

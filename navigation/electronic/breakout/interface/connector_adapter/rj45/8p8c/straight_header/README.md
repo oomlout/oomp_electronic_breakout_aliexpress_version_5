@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Shielded RJ45 8P8C breakout with headers](../../../../../../../../config/part_details/electronic_breakout_interface_connector_adapter_rj45_8p8c_straight_header_blue_pcb_aliexpress/working.yaml)<br>26.3 × 27.55 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [Shielded RJ45 8P8C breakout with headers](../../../../../../../../config/part_details/electronic_breakout_interface_connector_adapter_rj45_8p8c_straight_header_blue_pcb_aliexpress/working.yaml)<br>26.3 × 27.55 mm · [Record](blue_pcb/aliexpress/) | Listing only |

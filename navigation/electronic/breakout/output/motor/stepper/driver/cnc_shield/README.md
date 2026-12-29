@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [CNC Shield V3.00 four-axis carrier](../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_cnc_shield_v3_4_channel_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](v3/4_channel/red_pcb/aliexpress) | Listing only |
+|  | [CNC Shield V3.00 four-axis carrier](../../../../../../../../config/part_details/electronic_breakout_output_motor_stepper_driver_cnc_shield_v3_4_channel_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](v3/4_channel/red_pcb/aliexpress/) | Listing only |

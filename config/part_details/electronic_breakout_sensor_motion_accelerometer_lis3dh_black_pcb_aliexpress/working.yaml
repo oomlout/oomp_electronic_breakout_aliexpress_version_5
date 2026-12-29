@@ -12,40 +12,161 @@ part_number_aliexpress: '1005012341609214'
 sources:
   listing: https://www.aliexpress.com/item/1005012341609214.html
 title: WAVGAT LIS3DH three-axis accelerometer
-description: "Motion sensor with I\xB2C or SPI, two interrupt outputs and three analogue\
-  \ inputs."
+description: Motion sensor with I²C or SPI, two interrupt outputs and three analogue inputs.
 variant: LIS3DH three-axis accelerometer, single pictured board
-identity_evidence: Single module. Gallery 1 WAVGAT back and gallery 3 LIS3DH face
-  show eleven pads, two mounting holes and an address jumper. Distinct from the eight-pin
-  GY-291.
+identity_evidence: Single module. Gallery 1 WAVGAT back and gallery 3 LIS3DH face show eleven pads, two
+  mounting holes and an address jumper. Distinct from the eight-pin GY-291.
 listing_review:
   checked: '2026-12-29'
   item: '1005012341609214'
   store: WAVGAT authorization Store
   selected_variant: LIS3DH three-axis accelerometer, single pictured board
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - With row above sensor, X points right, Y up and Z out of board. Seller table specifies
-    3.3 V input and 0x18 closed, 0x19 open, leave open for SPI.
+  - With row above sensor, X points right, Y up and Z out of board. Seller table specifies 3.3 V input
+    and 0x18 closed, 0x19 open, leave open for SPI.
   - Gallery 2 loose strip. Description 4 labels weight 1.2 g.
   conflicts:
-  - Description 4 gives 9 mm, detailed panel 7 gives 8.8 mm. Panel 7 repeats SCL where
-    photos and signal table indicate SDO.
+  - Description 4 gives 9 mm, detailed panel 7 gives 8.8 mm. Panel 7 repeats SCL where photos and signal
+    table indicate SDO.
 breakout_pcb_width: 28
 breakout_pcb_height: 8.8
 hole_diameter_mm: 3
 geometry_evidence:
-  source: Description 7 dimension drawing, component face header at top. Nominal mm,
-    no tolerance.
-  hole_count: 2
-  hole_horizontal_spacing_mm: 22.8
+  source: Seller description panel 7 gives 28 x 8.8 mm and 22.8 mm hole spacing, diameter 3 mm; another
+    panel rounds height to 9 mm.
+  estimate: Centres about 2.6 mm from long ends and 6.2 mm below header-side edge by proportion in gallery
+    3. Header first centre about 1.3 mm from left and 1.0 mm from top, assumed 2.54 mm pitch. Thickness
+    and corner radius illustrative; verify sample.
 observed_interface:
-  reference: Gallery 3 rotated with header along top, left to right. Description 8
-    functions.
+  reference: Gallery 3 rotated with header along top, left to right. Description 8 functions.
   row: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
-  signals: "ADC3\u20131 inputs, FIFO/motion and secondary interrupts, SPI select,\
-    \ SPI MISO, I2C data or MOSI, I2C or SPI clock, return, supply."
+  signals: ADC3–1 inputs, FIFO/motion and secondary interrupts, SPI select, SPI MISO, I2C data or MOSI,
+    I2C or SPI clock, return, supply.
 open_questions:
-- Check mounting offsets, actual short dimension, PCB thickness, header pitch and
-  clearances. Verify fitted parts and address strap.
+- Check mounting offsets, actual short dimension, PCB thickness, header pitch and clearances. Verify fitted
+  parts and address strap.
+study_review:
+  checked: '2026-12-29'
+  option: LIS3DH three-axis accelerometer, single pictured board
+  evidence: WAVGAT single pictured module; enlarged component-face gallery shows LIS3DH label, two holes,
+    eleven contacts and an address solder jumper. Front silk reads SDO where one description panel repeats
+    SCL.
+thickness_mm: 1.6
+corner_radius_mm: 0.2
+mounting_holes:
+- - -11.4
+  - -1.8
+- - 11.4
+  - -1.8
+coordinate_system: Component face, header at top, long axis horizontal. Contacts X right and Y down from
+  upper left; holes centre-origin X right Y up.
+electronics:
+  function: LIS3DH three-axis accelerometer with serial interface, interrupt pins and analogue inputs.
+  matching_notes: Front marked LIS3DH with address solder jumper. Seller says 3.3 V; GPIO tolerances and
+    jumper behaviour need confirmation.
+  unknowns: Exact sensor suffix, board supply limits, thickness and hole tolerances.
+components:
+- item: Header contacts
+  quantity: 11
+  marking: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+  status: unmatched
+- item: Accelerometer IC
+  quantity: 1
+  marking: LIS3DH per front legend
+  status: unmatched
+- item: Address jumper
+  quantity: 1
+  marking: 0x18/0x19 on silk
+  status: unmatched
+- item: Loose header strip
+  quantity: 1
+  marking: 11 contacts
+  status: unmatched
+- item: Mounting holes
+  quantity: 2
+  marking: Nominal 3 mm
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Component face, header top, long dimension horizontal.
+  numbering: Header left to right.
+  row_order: A3 through VCC.
+  placement: Location markers only; loose strip omitted.
+  mounting_note: Two 3 mm holes; spacing from seller diagram, offsets estimated.
+  model_note: Seller size and provisional hole and contact locations.
+  pinout_note: Front silkscreen takes priority over repeated SCL in seller dimension graphic.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_11
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Gallery 3 estimated centres, assumed 2.54 mm pitch.
+    face: front
+    pad1_mm:
+    - 1.3
+    - 1.0
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    signals:
+    - A3
+    - A2
+    - A1
+    - INT1
+    - INT2
+    - CS
+    - SDO
+    - SDA
+    - SCL
+    - GND
+    - VCC
+    label_edge: top
+  pin_names:
+    A3: A3
+    A2: A2
+    A1: A1
+    INT1: INT1
+    INT2: INT2
+    CS: CS
+    SDO: SDO
+    SDA: SDA
+    SCL: SCL
+    GND: GND
+    VCC: VCC
+  pin_descriptions:
+    A3: Analogue input 3; permitted range unverified.
+    A2: Analogue input 2; permitted range unverified.
+    A1: Analogue input 1; permitted range unverified.
+    INT1: Accelerometer interrupt 1.
+    INT2: Accelerometer interrupt 2.
+    CS: SPI chip-select; mode selection details need verification.
+    SDO: SPI data output or address selection; verify strap.
+    SDA: I2C data or SPI data input.
+    SCL: I2C or SPI clock.
+    GND: Ground return.
+    VCC: Supply input; seller says 3.3 V, limits unverified.
+  survey:
+  - - Sensor
+    - LIS3DH
+  - - Interfaces
+    - I2C or SPI
+  - - Holes
+    - Two, nominal 3 mm
+  - - Geometry
+    - Seller diagram and photo offsets

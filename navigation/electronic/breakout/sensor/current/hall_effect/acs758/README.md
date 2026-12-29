@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ACS758 050B Hall current sensor carrier](../../../../../../../config/part_details/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress/working.yaml)<br>18.03 × 38.22 mm · [Record](050b/purple_pcb/aliexpress) | Listing only |
+|  | [ACS758 050B Hall current sensor carrier](../../../../../../../config/part_details/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress/working.yaml)<br>18.03 × 38.22 mm · [Record](050b/purple_pcb/aliexpress/) | Listing only |

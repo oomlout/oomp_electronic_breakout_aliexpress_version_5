@@ -44,3 +44,19 @@ open_questions:
 - Verify delivered assembly state, matching terminal pitches, complete routing and
   signal order including reset and power, mounting features, stack clearance and header
   offsets.
+study_review:
+  checked: '2026-12-29'
+  option: Soldered
+  evidence: Live listing has Soldered selected. The product view shows three terminal edges and a central prototyping field, while the selected option thumbnail depicts a loose kit. Assembly state remains unresolved.
+supplementary_reviews:
+- checked: '2026-12-29'
+  primary: https://www.aliexpress.com/item/1005013284747849.html
+  option: Soldered
+  question: Find a complete terminal and header map for the shield.
+  sources:
+  - url: https://forum.fritzing.org/t/prototype-screw-terminal-block-shield-board-kit-for-arduino-mega-2560/10661/3
+    status: candidate
+    match: Discussion of a similarly shaped Mega screw-terminal shield; exact PCB revision not established.
+    finding: A forum participant describes a 120.24 by 77.2 mm board and suggests drawing the terminals and Mega headers; it does not supply a verified map.
+    use: Comparison lead only. Retain selected seller's 119.4 by 77.2 mm nominal dimensions.
+  next_check: Map the selected board's dense terminal and stacking-header groups and confirm kit versus assembled option from matching evidence.

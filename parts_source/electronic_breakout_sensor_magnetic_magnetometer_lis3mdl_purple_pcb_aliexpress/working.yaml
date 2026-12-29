@@ -1,8 +1,42 @@
 breakout_pcb_height: 17.8
 breakout_pcb_width: 25.4
+components:
+- item: Header contacts
+  marking: DRDY INT CS SDO SDA SCL GND VCC
+  quantity: 8
+  status: unmatched
+- item: I2C socket contacts
+  marking: SCL SDA VCC GND per seller
+  quantity: 4
+  status: unmatched
+- item: Side socket
+  marking: SH1.0-4P per seller
+  quantity: 1
+  status: unmatched
+- item: Magnetometer
+  marking: LIS3MDL per listing
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Upper corners
+  quantity: 2
+  status: unmatched
+- item: Passives and regulator
+  marking: Unverified
+  status: unmatched
 coordinate_system: Centre of PCB in mm, +X right +Y up. Front view with header below.
+corner_radius_mm: 2.5
 description: Digital compass board with fitted eight-pin header and four-way I²C socket.
+electronics:
+  axes: Seller indicates X up and Y left with contacts below.
+  function: Three-axis LIS3MDL magnetic sensor with I2C/SPI interface and I2C socket.
+  unknowns: Verify sensor marking, I2C strap setting, supply limits, axes and connector
+    mating orientation.
 geometry_evidence:
+  estimated_placement: Header first contact x 3.81 y 16 mm, 2.54 mm pitch. Side socket
+    solder contacts x 22.8 y 6.3 through 9.3 mm at 1 mm pitch, estimated from photo;
+    socket shell and header envelope illustrative. Thickness and corner radius estimated.
+    Confirm against sample.
   height_tolerance_mm: 0.1
   height_without_header_mm: 4.1
   source: Seller description 4 YRTEK-LIS3MDL V1.3 dimension view. Hole centres inset
@@ -12,6 +46,112 @@ identity_evidence: Welded option gallery 8 shows LIS3MDL label, two holes, protr
   pins and side connector. Distinct from LIS3DH accelerometer and integrated orientation
   units.
 intake_queue_id: N130
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Header contacts
+    label_edge: bottom
+    location_basis: Photo-estimated centres; pitch per seller.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 3.81
+    - 16
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - DRDY
+    - INT
+    - CS
+    - SDO
+    - SDA
+    - SCL
+    - GND
+    - VCC
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: I2C socket contacts
+    label_edge: right
+    location_basis: Photo-estimated centres; pitch per seller.
+    location_only: true
+    marker_mm: 0.5
+    pad1_mm:
+    - 22.8
+    - 6.3
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 1
+    ref: J2
+    signals:
+    - SCL2
+    - SDA2
+    - VCC2
+    - GND2
+  kind: mixed
+  mask: Purple
+  model_note: Socket body approximate; verify socket orientation and shell clearances.
+  mounting_note: Two 2.5 mm holes at seller-dimensioned centres.
+  numbering: Header left to right; socket top to bottom as viewed from component face.
+  orientation: Component face, mounting holes above, header below, socket right.
+  pin_descriptions:
+    CS: SPI chip select or interface selection; verify straps.
+    DRDY: Data-ready output; configuration unverified.
+    GND: Ground reference.
+    GND2: Side socket ground per seller; verify continuity.
+    INT: Interrupt output; configuration unverified.
+    SCL: I2C clock or SPI clock.
+    SCL2: Side socket clock per seller; verify continuity.
+    SDA: I2C data or SPI data input.
+    SDA2: Side socket data per seller; verify continuity.
+    SDO: SPI data output or I2C address select; verify straps.
+    VCC: Module supply; verify allowed range.
+    VCC2: Side socket supply per seller; verify continuity.
+  pin_names:
+    CS: CS
+    DRDY: DRDY
+    GND: GND
+    GND2: GND
+    INT: INT
+    SCL: SCL
+    SCL2: SCL
+    SDA: SDA
+    SDA2: SDA
+    SDO: SDO
+    VCC: VCC
+    VCC2: VCC
+  pinout_note: Seller drawing is reverse view; check contact order and continuity
+    on hardware.
+  placement: Contact centres estimated; marker rows only, socket mating footprint
+    not modelled.
+  row_order: DRDY INT CS SDO SDA SCL GND VCC; socket SCL SDA VCC GND.
+  survey:
+  - - Sensor
+    - LIS3MDL per seller
+  - - Host
+    - I2C or SPI header
+  - - Socket
+    - Four-contact side connector
+  - - Geometry
+    - Seller drawing and estimated contact positions
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -48,6 +188,24 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S1281b0c75e3842c7a58f696d359d5885s.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010279889278.html
+study_geometry:
+  basis: Side socket envelope estimated from gallery; actual height and mating opening
+    unverified.
+  boxes:
+  - - Socket
+    - white
+    - 24.2
+    - 7.8
+    - 0
+    - 3.4
+    - 5
+    - 3
+study_review:
+  checked: '2026-12-29'
+  evidence: Welded option selected; seller YRTEK-LIS3MDL V1.3 drawing supplies PCB
+    and hole dimensions and connector pinout. Front photo shows eight fitted pins
+    at lower edge and four-way socket on right; reverse diagram is mirrored.
+  option: welded
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -63,6 +221,7 @@ taxonomy_6: lis3mdl
 taxonomy_7: purple_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: LIS3MDL three-axis magnetometer
 variant: welded
 webpage_aliexpress: https://www.aliexpress.com/item/1005010279889278.html

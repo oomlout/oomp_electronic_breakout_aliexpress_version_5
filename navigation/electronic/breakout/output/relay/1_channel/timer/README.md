@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [XY-J02 single relay timer · HW-521 Micro USB](../../../../../../../config/part_details/electronic_breakout_output_relay_1_channel_timer_xy_j02_micro_usb_hw_521_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](xy_j02/micro_usb/hw_521/blue_pcb/aliexpress) | Listing only |
+|  | [XY-J02 single relay timer · HW-521 Micro USB](../../../../../../../config/part_details/electronic_breakout_output_relay_1_channel_timer_xy_j02_micro_usb_hw_521_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](xy_j02/micro_usb/hw_521/blue_pcb/aliexpress/) | Listing only |

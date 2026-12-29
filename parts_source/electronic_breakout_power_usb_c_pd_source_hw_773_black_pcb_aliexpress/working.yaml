@@ -1,14 +1,94 @@
 breakout_pcb_height: 20.2
 breakout_pcb_width: 32.2
+components:
+- item: DC input pads
+  marking: DC minus and plus
+  quantity: 2
+  status: unmatched
+- item: USB-C connector
+  marking: Type-C output
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: '220'
+  quantity: 1
+  status: unmatched
+- item: Electrolytic capacitors
+  marking: 100 35V and 220 25V
+  quantity: 2
+  status: unmatched
+- item: Controller
+  marking: Unverified
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side, USB-C output left and DC input pads right; X right,
+  Y down.
+corner_radius_mm: 0
 description: DC-fed USB-C charging output board with a large inductor, two electrolytics
   and an output indicator.
+electronics:
+  function: DC-fed USB-C fast-charge source.
+  matching_notes: Seller labels HW-773 and claims up to 65 W; profiles and limits
+    untested.
+  unknowns: Actual input range, output profiles, controller and thermal limits.
 geometry_evidence: Provisional seller product dimensions in mm, gallery 5 orientation
   with USB left. Aspect consistent with panel 10, board-only extent and tolerance
-  need verification.
+  need verification. Thickness 1.6 mm and square outline are illustrative. Pad centres
+  and pitch estimated; side notches omitted.
 identity_evidence: Black in gallery 5 and 7 reads HW-773 V0.0.0. Panel 9 labels Type-C
   Output Connector and shows a DC supply feeding the pads. Reverse reads DC 8-30V
   and UP TO 65W. Distinct from the registered selectable-voltage sink trigger.
 intake_queue_id: N058
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: DC input pads
+    label_edge: right
+    location_basis: Estimated from selected listing photo, not measured.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 30.5
+    - 4.0
+    pads:
+    - 1
+    - 2
+    pitch_mm: 12.0
+    ref: J1
+    signals:
+    - DC_N
+    - DC_P
+  kind: mixed
+  mask: Black
+  model_note: USB-C connector is inventoried but its pins and outline are not modelled.
+    Overall and pad geometry provisional.
+  mounting_note: Four side notches visible, no closed mounting holes identified. Notch
+    dimensions unknown.
+  numbering: Input pads top to bottom in seller panel 9.
+  orientation: USB-C output left, DC input right.
+  pin_descriptions:
+    DC_N: Negative DC supply pad per seller panel; verify actual marking.
+    DC_P: Positive DC supply pad per seller panel; verify actual marking and range.
+  pin_names:
+    DC_N: DC −
+    DC_P: DC +
+  pinout_note: Verify supply polarity and limitations on the physical unit before
+    connecting.
+  placement: Approximate input contacts.
+  row_order: DC input pair.
+  survey:
+  - - Input
+    - DC, seller claims 8–30 V
+  - - Output
+    - USB-C source
+  - - Notches
+    - Four, unmeasured
+  - - Power
+    - Claims unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -25,6 +105,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: 3C-top-world Store
+mounting_holes: []
 observed_interface:
   left: USB-C output, blue indicator above
   reference: Panel 9 component view, USB-C at left.
@@ -38,6 +119,11 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sc5223c31ba934394b36c42168d17a40bK.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010763555470.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live 3C-top-world listing has Black selected and shows the HW-773 style
+    USB-C source board with large 220 inductor and two electrolytics.
+  option: Black
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -53,6 +139,7 @@ taxonomy_6: black_pcb
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HW-773 USB-C PD source V0.0.0
 variant: Black
 webpage_aliexpress: https://www.aliexpress.com/item/1005010763555470.html

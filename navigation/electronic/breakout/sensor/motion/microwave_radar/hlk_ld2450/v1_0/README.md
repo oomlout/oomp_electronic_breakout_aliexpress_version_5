@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HLK-LD2450 V1.0 motion tracking radar](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2450_v1_0_blue_pcb_aliexpress/working.yaml)<br>44 × 15 mm · [Record](blue_pcb/aliexpress) | Listing only |
+|  | [HLK-LD2450 V1.0 motion tracking radar](../../../../../../../../config/part_details/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2450_v1_0_blue_pcb_aliexpress/working.yaml)<br>44 × 15 mm · [Record](blue_pcb/aliexpress/) | Listing only |

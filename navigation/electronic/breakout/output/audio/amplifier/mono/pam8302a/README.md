@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [PAM8302A mono Class D amplifier](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress/working.yaml)<br>15.1 × 23.8 mm · [Record](purple_pcb/aliexpress) | Listing only |
+|  | [PAM8302A mono Class D amplifier](../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress/working.yaml)<br>15.1 × 23.8 mm · [Record](purple_pcb/aliexpress/) | Listing only |

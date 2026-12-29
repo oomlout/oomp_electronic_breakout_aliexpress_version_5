@@ -52,6 +52,15 @@ def check_pad_map(pcb, pins, locations=()):
     require(nets == expected, f"Check connector pad assignments: {nets} versus {expected}")
 
 
+def check_label_spacing(sch):
+    """Different contacts cannot share a schematic connection point."""
+    seen = {}
+    for signal, x, y in re.findall(r'\(label "([^"]+)"\s+\(at ([-.\d]+) ([-.\d]+)', sch):
+        point = float(x), float(y)
+        require(point not in seen, f"Overlapping schematic labels {seen.get(point)} and {signal} at {point}")
+        seen[point] = signal
+
+
 def location_contacts(spec, sch):
     """Schematic-only external contacts must pair with the same named drawing."""
     refs = set()
@@ -122,11 +131,15 @@ def check_guide(guide, pins, board=None):
         if board is not None:
             from breakout_mixed import pad_positions
             w,h=board["breakout_pcb_width"],board["breakout_pcb_height"]
-            from breakout_pinout import indexed_frame
+            from breakout_pinout import indexed_frame, detail_keys
             separate=board["interface"].get("split_faces",False)
-            k,center,_=indexed_frame(w,h,len(connector_groups(board["interface"])),separate,
+            key_rows=[g["pads"] for g in connector_groups(board["interface"])]
+            if "key_wrap" in board["interface"]:
+                key_rows=detail_keys(board["interface"],connector_groups(board["interface"]),key_rows)
+            k,center,_=indexed_frame(w,h,len(key_rows),separate,
                                      board["interface"].get("key_columns",2),
-                                     board["interface"].get("wide_outline",False),single_table)
+                                     board["interface"].get("wide_outline",False),single_table,
+                                     board["interface"].get("compact_key",False))
             if separate:
                 texts={(t.text,float(t.get("x"))) for t in guide.findall(".//{*}text")}
                 require({("Front",239),("Rear viewed through front",573)} <= texts,"Check face captions")
@@ -134,6 +147,34 @@ def check_guide(guide, pins, board=None):
                 return (573 if g.get("face")=="rear" else 239) if separate else (590 if single_table else 406)
             locations=[(origin(g)+(x-w/2)*k,center+(y-h/2)*k)
                        for g in connector_groups(board["interface"]) for x,y in pad_positions(g)]
+            spec = board["interface"]
+            dots = guide.findall('.//{*}circle[@class="detail-point"]')
+            if "detail_refs" in spec:
+                from breakout_pinout import detail_frame, detail_panels
+                groups = connector_groups(spec)
+                frames = {}
+                for key,_,cx,cy,_,_ in detail_panels(spec):
+                    k,zoom,mx,my = detail_frame(spec,w,h,len(key_rows),groups,key)
+                    frames.update({ref:(cx,cy,zoom,mx,my) for ref in spec[key]})
+                locations, expected_dots = [], []
+                origin_x,origin_y = (590,483) if spec.get("landscape_details") else (230,448)
+                if spec.get("side_detail"):
+                    origin_x,origin_y = 452,337
+                for group in groups:
+                    for x,y in pad_positions(group):
+                        point = (origin_x+(x-w/2)*k,origin_y+(y-h/2)*k)
+                        if group["ref"] in frames:
+                            cx,cy,zoom,mx,my = frames[group["ref"]]
+                            expected_dots.append(point)
+                            point = (cx+(x-mx)*zoom,cy+(y-my)*zoom)
+                        locations.append(point)
+                require(spec["detail_title"] in [el.text for el in elements],
+                        "Missing detail title")
+                require(len(dots)==len(expected_dots) and all(
+                    dist(tuple(float(dot.get(a)) for a in ("cx","cy")),point)<.001
+                    for dot,point in zip(dots,expected_dots)), "Check detail locator positions")
+            else:
+                require(not dots,"Unexpected detail locator")
     seen = set()
     # Drawing.contact emits a circle, its board number and the leader label.
     for i, element in enumerate(elements):
@@ -328,6 +369,7 @@ def audit(root, identity):
     check_pad_map(pcb, pins, locations)
     check_guide(guide, pins, board)
     check_layout(board, pcb)
+    check_label_spacing(sch)
     for number, ref, pad, signal, name, description in pins:
         require(description and description != "Function unverified", f"Describe {ref}.{pad}")
         require(f'(label "{signal}"' in sch, f"Signal absent from schematic: {signal}")

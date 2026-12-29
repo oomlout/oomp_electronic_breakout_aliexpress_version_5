@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [VL53L1X V2 time-of-flight ranger](../../../../../../../../../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_v2_black_pcb_aliexpress/working.yaml)<br>25 × 10.7 mm · [Record](aliexpress) | Listing only |
+|  | [VL53L1X V2 time-of-flight ranger](../../../../../../../../../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l1x_v2_black_pcb_aliexpress/working.yaml)<br>25 × 10.7 mm · [Record](aliexpress/) | Listing only |

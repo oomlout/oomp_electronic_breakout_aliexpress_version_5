@@ -28,11 +28,103 @@ open_questions:
   and supply levels against this exact board. Confirm dimensions, corner geometry
   and clearance through lever travel.
 part_number_aliexpress: '1005013336282661'
+recovery_attempts:
+- checked: '2026-12-29'
+  images:
+  - G1–7, D1–14
+  limits: Rounded and faceted boards appear. No calibrated rear image of the black
+    PCB.
+  needed: Identify supplied revision and provide an overhead pair showing USB tails,
+    shoulder shape, rear pad array, ZIF grid, both header joints, jumper and legends
+    with measured spans. Verify logic levels and lever travel.
+  observations: Tool Partner Store 1005013336282661. No selector. G1 to G7, G3 socket
+    zoom and G6 IC enlargement, expanded specs, text, D1–14 and linked PDF. Archive
+    20261229T152459527859Z. D2 rear belongs to green accessory. G3 and D11 show two
+    groups of four on each side of black lever socket, round PCB corner and silk 1.
+    D8–10 show facets. D9 shows second row across from crystal. The four USB leads,
+    crystal, three lead tab and CH341 family body can be seen. Contact bases hidden.
+    No underside of black PCB.
+  option: Single pictured module
 seller_manual:
-  status: Listing link only, not verified.
+  status: One generic page with no model or usable diagram.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sf357e2ab5efa43f89d978e8e021f4d10d.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013336282661.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Tool Partner Store 1005013336282661. No selector. G1 to G7, G3 socket
+    zoom and G6 IC enlargement, expanded specs, text, D1–14 and linked PDF. Archive
+    20261229T152459527859Z. D2 rear belongs to green accessory. G3 and D11 show two
+    groups of four on each side of black lever socket, round PCB corner and silk 1.
+    D8–10 show facets. D9 shows second row across from crystal. The four USB leads,
+    crystal, three lead tab and CH341 family body can be seen. Contact bases hidden.
+    No underside of black PCB.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-29'
+  measurement:
+    assumption: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+      assumed for yellow strip. photo_measure gives 69.52 × 27.43 mm with reading
+      errors 3.36 and 1.69 mm. Compatible with Mantech scale but cannot establish
+      the exact revision. D10 header tips raised and solder side concealed. Local
+      searches for CH341 and ZIF empty.
+    bounds_px:
+    - 269
+    - 221
+    - 748
+    - 410
+    candidate_lower_rear: 1 2 3 TXD RXD GND 5V
+    candidate_upper_rear: CLK CS MOSI MISO GND 3.3V 5V
+    error_px: 2
+    header_x_px:
+    - 500
+    - 517
+    - 535
+    - 552
+    - 570
+    - 588
+    - 605
+    image: CH341A_USB_bottom_view.jpg 960 x 638 comparison only, plug left
+    y_px: 249
+  next_check: Identify supplied revision and provide an overhead pair showing USB
+    tails, shoulder shape, rear pad array, ZIF grid, both header joints, jumper and
+    legends with measured spans. Verify logic levels and lever travel.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005013336282661.html
+  question: Can a matched rear identify the board outline, ZIF contacts, both headers
+    and USB joints?
+  sources:
+  - finding: 70 × 27 mm appears to span laminate only. Two side headers, 12M and regulator
+      callout. No board underside.
+    match: Pages 1 and 2 nearly identical to rounded version in G3. G1 and D10 also
+      include faceted ends.
+    status: candidate
+    url: https://mantech.co.za/Datasheets/Products/CH341B-Programer.pdf
+    use: Comparison only. Raised tips in D10 cannot verify spacing or an unused board-plane
+      span.
+  - finding: Visible 12.000 and jumper. Upper and lower header.
+    match: Same broad layout, rounded corners. Different USB lead appearance, perimeter
+      vias and body markings.
+    status: candidate
+    url: https://commons.wikimedia.org/wiki/File:CH341A_USB_top_view.jpg
+    use: No assembly or part value transfer.
+  - finding: 2 by 8 ZIF, two 7-way rows, USB tails plus posts and a gold pad array
+      beyond the socket. See comparison measurement.
+    match: Matching comparator front with YJ emblem. Rear of this kit unknown.
+    status: candidate
+    url: https://commons.wikimedia.org/wiki/File:CH341A_USB_bottom_view.jpg
+    use: Do not assume the array or mapping exists on the listed kit.
+  - finding: Extra round opening beside 24XX and differences near F1 and RP1. Rear
+      pad array.
+    match: Same 24XX and 25XX family, alternative CH341A Pro.
+    status: conflict
+    url: https://oguchi-rd.com/Accomplishment/Automobile/99%20Toyota%20Avalon/ECM/ECM%20Replacement.pdf#page=9
+    use: Do not transfer hole, pin order or artwork.
+  - finding: No verified matching reverse and bare board drawing.
+    match: Similar set.
+    status: candidate
+    url: https://digilog.pk/products/ch341a-24-25-series-eeprom-flash-bios-usb-programmer
+    use: No transfer.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

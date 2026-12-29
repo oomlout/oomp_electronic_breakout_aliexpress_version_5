@@ -12,28 +12,113 @@ part_number_aliexpress: '1005009887964542'
 sources:
   listing: https://www.aliexpress.com/item/1005009887964542.html
 title: Water Sensor conductive level board
-description: Red liquid-level sensor with exposed tracks, a power indicator and a
-  bent three-pin connection.
+description: Red liquid-level sensor with exposed tracks, a power indicator and a bent three-pin connection.
 variant: 3 pcs
-identity_evidence: 3 pcs read back. One sensor per definition. Gallery 2 and 4 show
-  Water Sensor on both faces, a necked outline and two holes either side of the header.
-  Distinct from separate probe and comparator boards.
+identity_evidence: 3 pcs read back. One sensor per definition. Gallery 2 and 4 show Water Sensor on both
+  faces, a necked outline and two holes either side of the header. Distinct from separate probe and comparator
+  boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005009887964542'
   store: VancomNotion Store
   selected_variant: 3 pcs
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 2 shows alternating exposed conductors, a three-lead device, resistors
-    and Power LED. Gallery 4 shows the reverse via row.
+  - Gallery 2 shows alternating exposed conductors, a three-lead device, resistors and Power LED. Gallery
+    4 shows the reverse via row.
   conflicts:
-  - Cover shows five units irrespective of the selected lot. Only the selected pack
-    text establishes quantity. No seller dimensions supplied.
+  - Cover shows five units irrespective of the selected lot. Only the selected pack text establishes quantity.
+    No seller dimensions supplied.
 observed_interface:
   reference: Gallery 2, components facing viewer with pins up.
   left_to_right: S + -
 open_questions:
-- Check neck profile, drill positions, electrode area and finish, pin pitch and bend,
-  signal circuit and operating limits.
+- Check neck profile, drill positions, electrode area and finish, pin pitch and bend, signal circuit and
+  operating limits.
+study_review:
+  checked: '2026-12-29'
+  option: 3 pcs
+  evidence: Live VancomNotion listing has the 3 pcs option selected. The pictured red modules have long
+    exposed conductive traces and a right-angle three-pin connection. The selected option specifies pack
+    quantity, while the catalogue definition represents one board.
+breakout_pcb_width: 20
+breakout_pcb_height: 70
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component face up, header at top, electrodes down; +X right and +Y down.
+geometry_evidence:
+  estimate: Approximately 20 by 70 mm inferred from the selected listing angled photo and a candidate
+    2.54 mm three-pin header. This rough scale and rectangular bounding outline omit the neck and are
+    illustrative. The 1.6 mm thickness and square corners are assumptions. Verify dimensions, header pitch,
+    mounting openings and electrode area on a physical board.
+electronics:
+  function: Conductive water level sensing using exposed PCB tracks.
+  placement_assumption: Header at top, electrode tracks on front.
+  matching_notes: Gallery shows Power LED and three-lead device. Exact component markings not established.
+  unknowns: Operating voltage, sensor circuit, electrode finish, corrosion behaviour and mounting holes
+    unverified.
+components:
+- item: Header contacts
+  quantity: 3
+  marking: S + -
+  status: unmatched
+- item: Electrodes
+  marking: Parallel exposed tracks
+  status: unmatched
+- item: Indicator
+  quantity: 1
+  marking: Power LED
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Red
+  orientation: Component face up, header at top.
+  numbering: Header left to right.
+  row_order: S + -
+  placement: Right-angle header shown as contact markers.
+  mounting_note: Two openings near header are visible; their size and positions are unverified and omitted.
+  model_note: Provisional rectangular bounding outline, no actual neck, copper, electrode geometry or
+    drills.
+  pinout_note: Supply voltage and output circuit are unverified. Confirm polarity before wiring.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    location_only: true
+    location_basis: Photo estimate from candidate 2.54 mm right-angle header. Verify pitch and position.
+    face: front
+    pad1_mm:
+    - 7.46
+    - 2
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - S
+    - PLUS
+    - MINUS
+    label_edge: top
+  pin_names:
+    S: S
+    PLUS: +
+    MINUS: '-'
+  pin_descriptions:
+    S: Signal label. Output characteristics unverified.
+    PLUS: Positive supply label. Voltage unverified.
+    MINUS: Negative supply label. Verify polarity.
+  survey:
+  - - Orientation
+    - Header at top
+  - - Electrodes
+    - Parallel exposed tracks
+  - - Scale
+    - Estimated from header
+  - - Scope
+    - Bounding outline only

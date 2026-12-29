@@ -1,5 +1,31 @@
+components:
+- item: ATtiny85 controller
+  marking: Eight-lead SOP, code unverified
+  quantity: 1
+  status: unmatched
+- item: Signal contacts
+  marking: P5 P4 P3 P2 P1 P0
+  quantity: 6
+  status: unmatched
+- item: Power contacts
+  marking: 5V GND VIN
+  quantity: 3
+  status: unmatched
+- item: USB edge fingers
+  marking: Functions unverified
+  quantity: 4
+  status: unmatched
+- item: Regulator
+  marking: Unverified
+  quantity: 1
+  status: unmatched
 description: Compact AVR board with a four-finger USB plug, eight-lead controller,
   six I/O pads and separate power row.
+electronics:
+  function: ATtiny85 USB development module.
+  matching_notes: Seller-selected SOP revision with edge-plug USB and six signal pads.
+  unknowns: USB pad polarity, bootloader, actual MCU code, regulator and voltage range
+    unverified.
 identity_evidence: ATTINY85 USB(SOP), 1pcs, gallery 10. Black PCB marked Digispark
   rev3. Eight visible leads distinguish it from gallery 13 QFN. Exclude empty adapter,
   cable connector versions and loose header.
@@ -29,6 +55,15 @@ open_questions:
 part_number_aliexpress: '1005013490501862'
 sources:
   listing: https://www.aliexpress.com/item/1005013490501862.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live CAG 222 listing selected ATTINY85 USB(SOP), 1pcs. Image shows black
+    Digispark rev3 board, eight-lead MCU, stepped USB edge and loose header.
+  option: ATTINY85 USB(SOP), 1pcs
+supplementary_research:
+  query: Digispark rev3 ATTINY85 USB black SOP board dimensions stepped
+  result: Search surfaced a mini-USB variant with mounting holes and assorted unmatched
+    product dimensions; neither establishes the selected edge-plug carrier outline.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

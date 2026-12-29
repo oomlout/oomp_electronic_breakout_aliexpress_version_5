@@ -12,30 +12,68 @@ webpage_aliexpress: https://www.aliexpress.com/item/1005006166129846.html
 part_number_aliexpress: '1005006166129846'
 sources:
   listing: https://www.aliexpress.com/item/1005006166129846.html
-title: "MB85RC256V I\xB2C FRAM breakout"
+title: MB85RC256V I²C FRAM breakout
 description: Nonvolatile serial memory with hardware address and write-protect inputs.
 variant: MB85RC256V 32KB FRAM breakout
-identity_evidence: "Single item, gallery 2 shows RC256V on eight-lead IC and I2C FRAM\
-  \ Breakout on PCB. Gallery 5\u20136 reverse states 32KB I2C and MB85RC256V. Different\
-  \ memory and row from W25Q64."
+identity_evidence: Single item, gallery 2 shows RC256V on eight-lead IC and I2C FRAM Breakout on PCB.
+  Gallery 5–6 reverse states 32KB I2C and MB85RC256V. Different memory and row from W25Q64.
 listing_review:
   checked: '2026-12-29'
   item: '1005006166129846'
   store: Shenzhen icstation Co. Ltd.
   selected_variant: MB85RC256V 32KB FRAM breakout
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Two holes, two resistors marked 103, one chip capacitor and loose eight-way strip.\
-    \ Reverse gives default 0x50, 2.7\u20135.5 V logic."
+  - Two holes, two resistors marked 103, one chip capacitor and loose eight-way strip. Reverse gives default
+    0x50, 2.7–5.5 V logic.
   conflicts:
-  - Seller paragraph claims 8 KB at 20 MHz. Contradicted on capacity by chip and reverse,
-    ignore frequency pending data sheet.
+  - Seller paragraph claims 8 KB at 20 MHz. Contradicted on capacity by chip and reverse, ignore frequency
+    pending data sheet.
 observed_interface:
   reference: Gallery 2 face with mounting holes above, from left
   row: VCC GND WP SCL SDA A2 A1 A0
-  signals: Supply, return, write protection, bus clock, bus data, address bits 2 through
-    0.
+  signals: Supply, return, write protection, bus clock, bus data, address bits 2 through 0.
 open_questions:
-- Confirm board and bore geometry, header pitch and axis, voltage and bus limits,
-  WP and address bias.
+- Confirm board and bore geometry, header pitch and axis, voltage and bus limits, WP and address bias.
+study_review:
+  checked: '2026-12-29'
+  option: MB85RC256V 32KB FRAM breakout
+  evidence: Single listing, front and rear photographs show blue I2C FRAM Breakout, RC256V IC, eight header
+    locations, two mounting holes and loose eight-pin strip. Reverse identifies 32KB MB85RC256V.
+electronics:
+  function: I2C nonvolatile 32KB FRAM breakout; write-protect and address inputs brought out.
+  conflict: Description claims 8KB at 20MHz, inconsistent with package and board markings.
+  unknowns: Verify allowed operating voltage, I2C timing, address and write-protect bias independently.
+components:
+- item: Header contacts
+  quantity: 8
+  marking: VCC GND WP SCL SDA A2 A1 A0
+  status: unmatched
+- item: FRAM IC
+  quantity: 1
+  marking: RC256V
+  status: unmatched
+- item: Mounting holes
+  quantity: 2
+  marking: Opposite row
+  status: unmatched
+- item: Resistors
+  quantity: 2
+  marking: '103'
+  status: unmatched
+- item: Chip capacitor
+  quantity: 1
+  marking: Unread
+  status: unmatched
+- item: Loose pin strip
+  quantity: 1
+  marking: Eight pins
+  status: unmatched
+geometry_evidence:
+  basis: Angled front and rear photographs show rectangular PCB and eight contact positions, likely standard
+    2.54 mm pitch. The seven-interval span would be 17.78 mm if pitch confirmed.
+  uncertainty: No orthogonal scale or board dimensions in listing; a single row in an oblique image does
+    not reliably establish width perpendicular to row, hole offsets or bore diameter.
+supplementary_research:
+  query: I2C FRAM Breakout RC256V size board dimensions
+  result: Returned IC datasheets but no reliably matching carrier drawing.

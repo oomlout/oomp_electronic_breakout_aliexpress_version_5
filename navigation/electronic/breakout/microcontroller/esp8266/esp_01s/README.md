@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [ESP-01S Wi-Fi module](../../../../../../config/part_details/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress) | Listing only |
+|  | [ESP-01S Wi-Fi module](../../../../../../config/part_details/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress/) | Listing only |

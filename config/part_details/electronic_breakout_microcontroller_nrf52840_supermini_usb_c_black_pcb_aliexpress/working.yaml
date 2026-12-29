@@ -12,33 +12,74 @@ part_number_aliexpress: '1005013770165931'
 sources:
   listing: https://www.aliexpress.com/item/1005013770165931.html
 title: nRF52840 SuperMini USB-C controller
-description: Small BLE development board with castellated contacts and rear battery
-  pads.
+description: Small BLE development board with castellated contacts and rear battery pads.
 variant: NRF52840 SuperMini with data cable
-identity_evidence: Single SuperMini plus cable set. Gallery 4 reverse reads Super52840.
-  Two seven-position edges, USB-C, yellow RST button and red chip antenna distinguish
-  the controller from ESP32-C3 SuperMini and Pro Micro.
+identity_evidence: Single SuperMini plus cable set. Gallery 4 reverse reads Super52840. Two seven-position
+  edges, USB-C, yellow RST button and red chip antenna distinguish the controller from ESP32-C3 SuperMini
+  and Pro Micro.
 listing_review:
   checked: '2026-12-29'
   item: '1005013770165931'
   store: Shop1105672592 Store
   selected_variant: NRF52840 SuperMini with data cable
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Gallery 3 claims XIAO-style layout and QSPI flash. Gallery 1 and 6 show two loose
-    strips and cable. No separate mounting holes apparent.
-  - "Reverse shows CLK, GND and RST area, B\u2212 and B+ pads plus nine further round\
-    \ pads."
+  - Gallery 3 claims XIAO-style layout and QSPI flash. Gallery 1 and 6 show two loose strips and cable.
+    No separate mounting holes apparent.
+  - Reverse shows CLK, GND and RST area, B− and B+ pads plus nine further round pads.
   conflicts:
-  - Main device top marking not legible. Do not assume complete compatibility based
-    on XIAO marketing.
+  - Main device top marking not legible. Do not assume complete compatibility based on XIAO marketing.
 observed_interface:
-  reference: Galleries 1 and 4 component side, USB up, top to bottom. Tentative GPIO
-    readings.
+  reference: Galleries 1 and 4 component side, USB up, top to bottom. Tentative GPIO readings.
   left: 002 003 028 029 004 005 111
   right: 5V GND 3V3 115 114 113 112
 open_questions:
-- Check controller and memory markings, edge pitch, outline, pad offsets, debug pads,
-  battery polarity and RF clearance. Verify all low-contrast GPIO numerals.
+- Check controller and memory markings, edge pitch, outline, pad offsets, debug pads, battery polarity
+  and RF clearance. Verify all low-contrast GPIO numerals.
+study_review:
+  checked: '2026-12-29'
+  option: NRF52840 SuperMini with data cable
+  evidence: Shop1105672592 single SuperMini plus USB cable. Live front image matches red antenna, USB-C,
+    yellow reset and two seven-contact rows; reverse marked Super52840.
+electronics:
+  function: nRF52840 Bluetooth Low Energy development board with rear battery and debug pads.
+  matching_notes: NoLogo Super52840 guide describes extra rear GPIOs, battery charging and 2 MB flash;
+    physical revision correspondence to seller requires confirmation.
+  unknowns: Seller's low-contrast edge GPIO labels, exact rear-pad mapping, battery polarity and USB connector
+    overhang.
+components:
+- item: Edge contacts
+  quantity: 14
+  marking: Two seven-position rows; GPIO readings tentative
+  status: unmatched
+- item: Rear auxiliary contacts
+  quantity: 9
+  marking: Additional GPIO/debug pads; mapping unverified
+  status: unmatched
+- item: Battery contacts
+  quantity: 2
+  marking: B+ and B- on reverse
+  status: unmatched
+- item: Controller
+  quantity: 1
+  marking: nRF52840 per listing; package marking unclear
+  status: unmatched
+- item: USB-C socket
+  quantity: 1
+  marking: USB-C
+  status: unmatched
+- item: Reset switch
+  quantity: 1
+  marking: RST, yellow
+  status: unmatched
+- item: Chip antenna
+  quantity: 1
+  marking: Red
+  status: unmatched
+supplementary_research:
+  url: https://www.nologo.tech/product/keyboard/keyboard_controll/super52840/super528401.html
+  checked: '2026-12-29'
+  result: Super52840 reference shows similar red-antenna, yellow-reset layout and diagram nominal 20.95
+    x 17.78 mm with 15.24 mm contact span and 15.18 mm row spacing; rear diagram shows battery and additional
+    GPIO/debug pads. Confirm all visual details and revision before transferring its geometry or pin map.

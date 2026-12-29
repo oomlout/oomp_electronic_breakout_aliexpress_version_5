@@ -1,14 +1,98 @@
 breakout_pcb_height: 33.5
 breakout_pcb_width: 35.4
+components:
+- item: Header contacts
+  marking: VCC GND SCL SDA
+  quantity: 4
+  status: unmatched
+- item: OLED panel
+  marking: 1.3 inch blue
+  quantity: 1
+  status: unmatched
+- item: OLED controller
+  marking: SH1106 per seller
+  quantity: 1
+  status: unmatched
+- item: Address selector
+  marking: 0x78 and 0x7A
+  quantity: 1
+  status: unmatched
+coordinate_system: Display side, header at top; contact coordinates top-left origin,
+  holes centre-origin X right Y up.
+corner_radius_mm: 0
 description: Monochrome 128×64 I²C display with four mounting holes, rear address
   selector and recessed flex connection.
+electronics:
+  function: 128 × 64 monochrome OLED display with I2C interface.
+  matching_notes: Selected blue variant; seller identifies SH1106.
+  unknowns: Voltage range, 7-bit address and rear selector mapping unverified.
 geometry_evidence: Panel 8 dimension drawing, consistent with panel 2 size after orientation.
   Display face up, pins along top. Provisional pending revision match. No carrier
-  tolerances.
+  tolerances. Four holes and 3 mm diameter from related drawing, provisionally applied;
+  compare selected carrier before fabrication. Thickness and square corners illustrative;
+  lower flex recess remains an open geometry check.
+hole_diameter_mm: 3.0
 identity_evidence: 1.3 inch Blue OLED, gallery 8. SH1106 named in specifications and
   panel 2. VCC first on the front photo and larger carrier distinguish this from the
   existing 0.96 inch SSD1306.
 intake_queue_id: N074
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header contacts
+    label_edge: top
+    location_basis: Drawing states 2.54 mm pitch and 2 mm top inset; row centred provisionally.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 13.89
+    - 2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - SCL
+    - SDA
+  kind: mixed
+  mask: Blue
+  model_note: Bottom recess and OLED stack are not modelled in this draft; verify
+    before fit.
+  mounting_note: Four 3 mm holes positioned from seller drawing, revision match provisional.
+  numbering: Header left to right per selected photo.
+  orientation: Display face up, header top.
+  pin_descriptions:
+    GND: Ground return; selected photo order differs from a related drawing.
+    SCL: I2C clock.
+    SDA: I2C data.
+    VCC: Supply input; polarity and voltage range require checking.
+  pin_names:
+    GND: GND
+    SCL: SCL
+    SDA: SDA
+    VCC: VCC
+  pinout_note: Selected photo VCC first; related dimension drawing swaps power pins.
+    Verify actual module.
+  placement: Location markers only.
+  row_order: Four-contact header.
+  survey:
+  - - Display
+    - 1.3 inch blue 128 × 64
+  - - Controller
+    - SH1106 per seller
+  - - Address
+    - Rear selector; notation unverified
+  - - Outline
+    - Bottom recess not yet modelled
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +106,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Funkeydo Store
+mounting_holes:
+- - -15.2
+  - 14.25
+- - 15.2
+  - 14.25
+- - -15.2
+  - -14.25
+- - 15.2
+  - -14.25
 observed_interface:
   pins: VCC GND SCL SDA
   reference: Gallery 8 and panels 3 and 7 front, left to right.
@@ -58,6 +151,11 @@ outline_observations:
 part_number_aliexpress: '1005006099414855'
 sources:
   listing: https://www.aliexpress.com/item/1005006099414855.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live Funkeydo listing has 1.3 inch Blue OLED selected. Front image shows
+    VCC GND SCL SDA, four corner holes and bottom flex recess.
+  option: 1.3 inch Blue OLED
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -73,6 +171,7 @@ taxonomy_6: sh1106
 taxonomy_7: i2c
 taxonomy_8: blue_screen
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: SH1106 1.3 inch blue OLED display
 variant: 1.3 inch Blue OLED
 webpage_aliexpress: https://www.aliexpress.com/item/1005006099414855.html

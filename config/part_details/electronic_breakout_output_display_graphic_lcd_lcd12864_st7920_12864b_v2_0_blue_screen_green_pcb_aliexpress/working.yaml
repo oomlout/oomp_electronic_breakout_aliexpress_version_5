@@ -1,0 +1,73 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: graphic_lcd
+taxonomy_6: lcd12864
+taxonomy_7: st7920
+taxonomy_8: 12864b_v2_0
+taxonomy_9: blue_screen
+taxonomy_10: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N205
+webpage_aliexpress: https://www.aliexpress.com/item/1005012742185201.html
+part_number_aliexpress: '1005012742185201'
+sources:
+  listing: https://www.aliexpress.com/item/1005012742185201.html
+title: LCD12864 blue graphical display
+description: "Green 128 \xD7 64 LCD carrier with blue backlight, 20 edge contacts\
+  \ and a seller-listed ST7920 controller."
+variant: 1PCS LCD12864 Blue
+identity_evidence: 1PCS LCD12864 Blue read back. G7 with four holes, single 20-way
+  row and right-side backlight tab. G3 rear 12864B V2.0. Different format and interface
+  from LCD1602, LCD2004 and SPI TFT boards.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012742185201'
+  store: TZT-Five-Star Store
+  selected_variant: 1PCS LCD12864 Blue
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G3 rear with row at bottom shows three epoxy-covered packages, VR1, JP2, JP3 and
+    J1 1 through 20. G5 shows the opposite face. G8 to G10 are other packs or colours.
+  - D1 drawing shows 128X64 DOTS, 1.6 mm PCB, 13.5 mm maximum depth, 20 positions
+    at 2.54 mm. D2 gives parallel and serial modes using PSB.
+  conflicts:
+  - Title names ST7920. Covered chips prevent confirming the driver directly. D1 also
+    says 20 characters x 4 lines. G7 has row at top versus bottom in drawing. G3 labels
+    93.1 by 69.8 mm, within D1 tolerance.
+open_questions:
+- Verify actual driver, contrast and backlight connections, J1 contact type, corner
+  centres and display clearance before CAD.
+breakout_pcb_width: 93
+breakout_pcb_height: 70
+thickness_mm: 1.6
+hole_diameter_mm: 3
+geometry_evidence: "G7 and D1 outline, \xB10.5 mm each dimension in D1. Four \xD8\
+  3 mm holes on 88 \xB10.3 by 65 \xB10.3 mm centres. D1 screen face row below, pin\
+  \ 20 on left, 14 mm left offset to first visible pad and 48.26 mm span."
+observed_interface:
+  reference: G3 back with contacts at bottom, left to right. Check against D2 for
+    alternate serial names.
+  row:
+  - GND
+  - VCC
+  - VO
+  - RS
+  - R/W
+  - E
+  - DB0
+  - DB1
+  - DB2
+  - DB3
+  - DB4
+  - DB5
+  - DB6
+  - DB7
+  - PSB
+  - NC
+  - RST
+  - VOUT
+  - BLA
+  - BLK

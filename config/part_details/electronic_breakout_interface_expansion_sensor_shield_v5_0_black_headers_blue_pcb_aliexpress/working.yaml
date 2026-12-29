@@ -13,29 +13,28 @@ part_number_aliexpress: '1005009288638202'
 sources:
   listing: https://www.aliexpress.com/item/1005009288638202.html
 title: Sensor Shield V5.0 with black headers
-description: Uno sensor fan-out shield with ground, supply and signal rows, two LCD
-  connectors, reset button and power terminal.
+description: Uno sensor fan-out shield with ground, supply and signal rows, two LCD connectors, reset
+  button and power terminal.
 variant: black
-identity_evidence: Only option black, gallery 7 reads Sensor Shield v5.0. Panel 6
-  explicitly identifies black row pins. Blue board with three holes and two boxed
-  headers differs from the multicolour board in panel 1.
+identity_evidence: Only option black, gallery 7 reads Sensor Shield v5.0. Panel 6 explicitly identifies
+  black row pins. Blue board with three holes and two boxed headers differs from the multicolour board
+  in panel 1.
 listing_review:
   checked: '2026-12-29'
   item: '1005009288638202'
   store: Keshy Store
   selected_variant: black
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Panel 4 provides front and reverse. Panel 6 gives 22 g. Other labels include SEL,
-    SD, URF01, APC220 and Bluetooth.
+  - Panel 4 provides front and reverse. Panel 6 gives 22 g. Other labels include SEL, SD, URF01, APC220
+    and Bluetooth.
   conflicts:
-  - Panel 2 diagram appears to reverse COM RX and TX relative to the physical TX RX
-    legends and labels the port RS232. Electrical levels and routing unverified.
+  - Panel 2 diagram appears to reverse COM RX and TX relative to the physical TX RX legends and labels
+    the port RS232. Electrical levels and routing unverified.
 breakout_pcb_width: 56
 breakout_pcb_height: 56
-geometry_evidence: "Gallery 2 lower drawing and panel 2 both label 56 \xD7 56 mm.\
-  \ Exclude multicolour 55 \xD7 58 mm. No tolerances given."
+geometry_evidence: Gallery 2 lower drawing and panel 2 both label 56 × 56 mm. Exclude multicolour 55 ×
+  58 mm. No tolerances given.
 observed_interface:
   reference: Gallery 7 with LCD sockets at top, terminal bottom left.
   digital: AREF GND 13 12 | 11 10 9 8 | 7 6 5 4 | 3 2 1 0
@@ -45,5 +44,36 @@ observed_interface:
   iic: SCL SDA - +
   power_terminal_top_down: GND VCC
 open_questions:
-- Verify COM, shared peripheral nets, SEL jumper, header geometry, three hole centres
-  and stepped outline from matching black-header type.
+- Verify COM, shared peripheral nets, SEL jumper, header geometry, three hole centres and stepped outline
+  from matching black-header type.
+study_review:
+  checked: '2026-12-29'
+  option: black
+  evidence: Live Keshy listing selected black option; its option thumbnail shows the blue sensor shield
+    with black header blocks. The main gallery also shows a separate multi-coloured version.
+electronics:
+  function: Uno sensor fan-out shield with power and interface headers.
+  matching_notes: Black-header V5.0 option; seller image shows multiple triplet rows, two LCD headers,
+    power terminal and reset.
+  unknowns: Exact pin routing, COM electrical level and SEL operation require confirmation.
+components:
+- item: Sensor header arrays
+  quantity: 1
+  marking: G V S groups
+  status: unmatched
+- item: LCD headers
+  quantity: 2
+  marking: LCD
+  status: unmatched
+- item: Power terminal
+  quantity: 1
+  marking: GND VCC
+  status: unmatched
+- item: Reset switch
+  quantity: 1
+  marking: RESET
+  status: unmatched
+supplementary_research:
+  query: sensor shield v5 black headers 56mm mounting holes pinout
+  result: Focused search surfaced generic V5 guides but no scaled geometry clearly matched to the selected
+    black-header revision.

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [CH341A USB EEPROM programmer with ZIF socket](../../../../../../../../../config/part_details/electronic_breakout_interface_programmer_eeprom_ch341a_usb_a_zif_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress) | Listing only |
+|  | [CH341A USB EEPROM programmer with ZIF socket](../../../../../../../../../config/part_details/electronic_breakout_interface_programmer_eeprom_ch341a_usb_a_zif_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](black_pcb/aliexpress/) | Listing only |

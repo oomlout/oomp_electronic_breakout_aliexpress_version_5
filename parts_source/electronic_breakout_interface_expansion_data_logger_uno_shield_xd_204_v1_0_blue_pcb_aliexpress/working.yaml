@@ -1,13 +1,306 @@
 breakout_pcb_height: 53.5
 breakout_pcb_width: 68.6
+components:
+- item: Stacking headers
+  marking: Uno-format rows
+  quantity: 4
+  status: unmatched
+- item: SD socket
+  marking: Full-size SD
+  quantity: 1
+  status: unmatched
+- item: Coin cell holder
+  marking: Battery not established
+  quantity: 1
+  status: unmatched
+- item: Reset switch
+  marking: Pink actuator
+  quantity: 1
+  status: unmatched
+- item: Prototyping area
+  marking: Plated hole grid
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side up, SD socket right, prototyping field left; +X
+  right and +Y down.
+corner_radius_mm: 0
 description: Stackable board with full-size SD socket, clock circuitry, coin-cell
   holder and plated prototyping area.
-geometry_evidence: Gallery 5 and description 1, SD slot right and prototyping area
-  left. Nominal board dimensions, no tolerance.
+electronics:
+  function: Uno-format shield with SD storage and real-time-clock circuitry.
+  matching_notes: Seller describes RTC, regulator and level converter; individual
+    device markings remain unconfirmed.
+  placement_assumption: Stacking headers mounted, SD socket at right and battery holder
+    at upper right.
+  unknowns: RTC and logic identifiers, chip select, internal connections, battery
+    inclusion and clearances unverified.
+geometry_evidence:
+  estimate: Seller nominal 68.6 by 53.5 mm. Header positions are approximate from
+    the selected listing photograph and candidate 2.54 mm pitch. Rectangular boundary
+    omits chamfers and Uno-shaped steps. Thickness 1.6 mm and square corners are illustrative.
+    Verify mounting holes and exact header offset on the actual shield.
+  registration: Gallery 5 and description 1, SD slot right and prototyping area left.
+    Nominal board dimensions, no tolerance.
 identity_evidence: Single XD-204 listing. Reverse in gallery 2 and panel 3 reads Data
   logging shield V1.0. The SD slot, crystal and empty holder together distinguish
   this from standalone storage or RTC modules.
 intake_queue_id: N047
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Stacking headers
+    label_edge: top
+    location_basis: Approximate from selected shield photograph and candidate 2.54
+      mm pitch. Confirm exact connector layout on sample.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 6
+    - 2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - J1P1
+    - J1P2
+    - J1P3
+    - J1P4
+    - J1P5
+    - J1P6
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Stacking headers
+    label_edge: top
+    location_basis: Approximate from selected shield photograph and candidate 2.54
+      mm pitch. Confirm exact connector layout on sample.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 23
+    - 2
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - J2P1
+    - J2P2
+    - J2P3
+    - J2P4
+    - J2P5
+    - J2P6
+    - J2P7
+    - J2P8
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Stacking headers
+    label_edge: bottom
+    location_basis: Approximate from selected shield photograph and candidate 2.54
+      mm pitch. Confirm exact connector layout on sample.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 4
+    - 51.5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - J3P1
+    - J3P2
+    - J3P3
+    - J3P4
+    - J3P5
+    - J3P6
+    - J3P7
+    - J3P8
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_10
+    inventory_item: Stacking headers
+    label_edge: bottom
+    location_basis: Approximate from selected shield photograph and candidate 2.54
+      mm pitch. Confirm exact connector layout on sample.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 25
+    - 51.5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - J4P1
+    - J4P2
+    - J4P3
+    - J4P4
+    - J4P5
+    - J4P6
+    - J4P7
+    - J4P8
+    - J4P9
+    - J4P10
+  kind: mixed
+  mask: Blue
+  model_note: Bounding outline and header positions are estimates. Prototyping field,
+    actual copper and connector bodies omitted.
+  mounting_note: Mounting holes and functions not yet established. Omitted from model.
+  numbering: Each row left to right.
+  orientation: Component face up, SD socket right.
+  pin_descriptions:
+    J1P1: J1 physical position 1, left to right. Function and internal connection
+      unverified.
+    J1P2: J1 physical position 2, left to right. Function and internal connection
+      unverified.
+    J1P3: J1 physical position 3, left to right. Function and internal connection
+      unverified.
+    J1P4: J1 physical position 4, left to right. Function and internal connection
+      unverified.
+    J1P5: J1 physical position 5, left to right. Function and internal connection
+      unverified.
+    J1P6: J1 physical position 6, left to right. Function and internal connection
+      unverified.
+    J2P1: J2 physical position 1, left to right. Function and internal connection
+      unverified.
+    J2P2: J2 physical position 2, left to right. Function and internal connection
+      unverified.
+    J2P3: J2 physical position 3, left to right. Function and internal connection
+      unverified.
+    J2P4: J2 physical position 4, left to right. Function and internal connection
+      unverified.
+    J2P5: J2 physical position 5, left to right. Function and internal connection
+      unverified.
+    J2P6: J2 physical position 6, left to right. Function and internal connection
+      unverified.
+    J2P7: J2 physical position 7, left to right. Function and internal connection
+      unverified.
+    J2P8: J2 physical position 8, left to right. Function and internal connection
+      unverified.
+    J3P1: J3 physical position 1, left to right. Function and internal connection
+      unverified.
+    J3P2: J3 physical position 2, left to right. Function and internal connection
+      unverified.
+    J3P3: J3 physical position 3, left to right. Function and internal connection
+      unverified.
+    J3P4: J3 physical position 4, left to right. Function and internal connection
+      unverified.
+    J3P5: J3 physical position 5, left to right. Function and internal connection
+      unverified.
+    J3P6: J3 physical position 6, left to right. Function and internal connection
+      unverified.
+    J3P7: J3 physical position 7, left to right. Function and internal connection
+      unverified.
+    J3P8: J3 physical position 8, left to right. Function and internal connection
+      unverified.
+    J4P1: J4 physical position 1, left to right. Function and internal connection
+      unverified.
+    J4P10: J4 physical position 10, left to right. Function and internal connection
+      unverified.
+    J4P2: J4 physical position 2, left to right. Function and internal connection
+      unverified.
+    J4P3: J4 physical position 3, left to right. Function and internal connection
+      unverified.
+    J4P4: J4 physical position 4, left to right. Function and internal connection
+      unverified.
+    J4P5: J4 physical position 5, left to right. Function and internal connection
+      unverified.
+    J4P6: J4 physical position 6, left to right. Function and internal connection
+      unverified.
+    J4P7: J4 physical position 7, left to right. Function and internal connection
+      unverified.
+    J4P8: J4 physical position 8, left to right. Function and internal connection
+      unverified.
+    J4P9: J4 physical position 9, left to right. Function and internal connection
+      unverified.
+  pin_names:
+    J1P1: J1P1
+    J1P2: J1P2
+    J1P3: J1P3
+    J1P4: J1P4
+    J1P5: J1P5
+    J1P6: J1P6
+    J2P1: J2P1
+    J2P2: J2P2
+    J2P3: J2P3
+    J2P4: J2P4
+    J2P5: J2P5
+    J2P6: J2P6
+    J2P7: J2P7
+    J2P8: J2P8
+    J3P1: J3P1
+    J3P2: J3P2
+    J3P3: J3P3
+    J3P4: J3P4
+    J3P5: J3P5
+    J3P6: J3P6
+    J3P7: J3P7
+    J3P8: J3P8
+    J4P1: J4P1
+    J4P10: J4P10
+    J4P2: J4P2
+    J4P3: J4P3
+    J4P4: J4P4
+    J4P5: J4P5
+    J4P6: J4P6
+    J4P7: J4P7
+    J4P8: J4P8
+    J4P9: J4P9
+  pinout_note: Physical positions only. Verify all pin functions, interconnections,
+    chip select and dimensions before use.
+  placement: Stacking headers represented by contact markers.
+  row_order: Top J1 J2, bottom J3 J4.
+  survey:
+  - - Orientation
+    - SD socket right
+  - - Headers
+    - Four groups
+  - - Prototype
+    - Plated pad field
+  - - Scope
+    - Unverified contacts
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +317,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: JIE XIN Co.,LTD
+mounting_holes: []
 observed_interface:
   lower_header_counts:
   - 8
@@ -42,6 +336,12 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sf4c3c6a5ee7c477eb7e2be453b4fe311W.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012641224402.html
+study_review:
+  checked: '2026-12-29'
+  evidence: Live JIE XIN listing shows the blue Uno-format shield, SD socket, empty
+    coin-cell holder, reset switch, stacking headers and central prototyping field.
+    The listing describes XD-204 V1.0 as a single product.
+  option: Single XD-204 data logger shield
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -57,6 +357,7 @@ taxonomy_6: uno_shield
 taxonomy_7: xd_204
 taxonomy_8: v1_0
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: XD-204 V1.0 Uno data logging shield
 variant: Single XD-204 data logger shield
 webpage_aliexpress: https://www.aliexpress.com/item/1005012641224402.html

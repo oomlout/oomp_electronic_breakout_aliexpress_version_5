@@ -12,25 +12,54 @@ part_number_aliexpress: '1005010504796247'
 sources:
   listing: https://www.aliexpress.com/item/1005010504796247.html
 title: SOIC-8 to DIP-8 adapter
-description: Passive carrier for mounting an eight-lead surface-mount IC on two four-pin
-  strips.
+description: Passive carrier for mounting an eight-lead surface-mount IC on two four-pin strips.
 variant: SOIC8 to DIP-8 adapter, 5Pcs
-identity_evidence: Only five-piece SOIC8 to DIP-8 option. Gallery 3 shows a green
-  carrier with four pads down each side, three central holes and separate turned pins.
-  Distinct from protocol adapter boards.
+identity_evidence: Only five-piece SOIC8 to DIP-8 option. Gallery 3 shows a green carrier with four pads
+  down each side, three central holes and separate turned pins. Distinct from protocol adapter boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005010504796247'
   store: Source Of Information Store
   selected_variant: SOIC8 to DIP-8 adapter, 5Pcs
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Gallery 3 shows a semicircular index on the white outline and a white dot beside
-    the square outer pad. Two groups of four plated holes flank eight surface pads.
-  - "Gallery 4\u20136 show fitted IC examples and loose strips. No IC established\
-    \ as supplied."
+  - Gallery 3 shows a semicircular index on the white outline and a white dot beside the square outer
+    pad. Two groups of four plated holes flank eight surface pads.
+  - Gallery 4–6 show fitted IC examples and loose strips. No IC established as supplied.
   conflicts: []
 open_questions:
-- Verify exact pitch and row separation, outline, strip protrusion, index, continuity
-  mapping and purpose of central holes.
+- Verify exact pitch and row separation, outline, strip protrusion, index, continuity mapping and purpose
+  of central holes.
+study_review:
+  checked: '2026-12-29'
+  option: SOIC8 to DIP-8 adapter, 5Pcs
+  evidence: Live Source Of Information 5-piece listing shows green SOIC8 to DIP-8 adapter with square
+    pin-one pad, eight outer plated holes, eight surface pads, three central holes and loose turned-pin
+    strips.
+electronics:
+  function: Passive SOIC-8 to DIP-8 package adapter.
+  matching_notes: Five carriers supplied with turned-pin strips; no IC confirmed included.
+  unknowns: Exact external-to-SOIC continuity and central holes; geometry, pad size, row pitch and dimensions
+    require confirmation.
+components:
+- item: DIP contacts
+  quantity: 8
+  marking: One square pad for index
+  status: unmatched
+- item: SOIC surface contacts
+  quantity: 8
+  marking: Four per side
+  status: unmatched
+- item: Central holes
+  quantity: 3
+  marking: Purpose unverified
+  status: unmatched
+- item: Turned pin strips
+  quantity: 2
+  marking: Four pins each, supplied loose
+  status: unmatched
+supplementary_research:
+  query: SOIC8 DIP8 op amp gold three center holes adapter PCB dimensions
+  result: Search surfaced several different adapter designs without a matched dimensioned view. DIP-8
+    naming suggests nominal 2.54 mm pin pitch and 7.62 mm row spacing but actual geometry and central-hole
+    connections were not confirmed.

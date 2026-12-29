@@ -12,34 +12,107 @@ part_number_aliexpress: '1005012641724829'
 sources:
   listing: https://www.aliexpress.com/item/1005012641724829.html
 title: KY-005 infrared emitter
-description: Three-pin infrared transmitter with a clear forward-facing LED on extended
-  leads.
+description: Three-pin infrared transmitter with a clear forward-facing LED on extended leads.
 variant: 1pcs KY-005 3pin
-identity_evidence: Single 1pcs KY-005 3pin item. Gallery 1 and 2 show a clear emitter,
-  R1 position and three bent pins. This is distinct from the black KY-022 receiver
-  package.
+identity_evidence: Single 1pcs KY-005 3pin item. Gallery 1 and 2 show a clear emitter, R1 position and
+  three bent pins. This is distinct from the black KY-022 receiver package.
 listing_review:
   checked: '2026-12-29'
   item: '1005012641724829'
   store: JIE XIN Co.,LTD
   selected_variant: 1pcs KY-005 3pin
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Component face with LED up has minus on the left and S on the right. Centre pin
-    has no visible function label. R1 pads appear bare. Two open holes and additional
-    round pads are visible.
+  - Component face with LED up has minus on the left and S on the right. Centre pin has no visible function
+    label. R1 pads appear bare. Two open holes and additional round pads are visible.
   conflicts:
-  - Description covers many emitter diameters, angles and currents without assigning
-    one to this board.
+  - Description covers many emitter diameters, angles and currents without assigning one to this board.
 breakout_pcb_width: 14.6
 breakout_pcb_height: 18.2
-geometry_evidence: Gallery 4 and description 1 dimension arrows, LED above PCB and
-  pins below. Excludes projections. No tolerance given.
+geometry_evidence: Gallery 4 and description 1 dimension arrows, LED above PCB and pins below. Excludes
+  projections. No tolerance given. Thickness, square corners and 2.54 mm contact pitch are illustrative
+  estimates; header centre and hole positions unmeasured.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S63894aec4e5247b281ac69d59951a0ebK.pdf
   status: Unverified listing link.
 open_questions:
-- Verify centre pin and resistor population on both faces, header pitch, LED polarity
-  and overhang, aperture sizes, hole offsets and matched optical data.
+- Verify centre pin and resistor population on both faces, header pitch, LED polarity and overhang, aperture
+  sizes, hole offsets and matched optical data.
+study_review:
+  checked: '2026-12-29'
+  option: 1pcs KY-005 3pin
+  evidence: Live JIE XIN listing shows a black three-pin KY-005 board and clear emitter on extended leads,
+    with S and minus legends.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Component side, LED up, header down; X right and Y down.
+electronics:
+  function: Infrared LED emitter module.
+  matching_notes: KY-005 seller identity; visible clear LED, S and minus legends.
+  unknowns: Centre pin, resistor population, current limiting and diode characteristics are unverified.
+components:
+- item: Host contacts
+  quantity: 3
+  marking: Minus, unlabelled, S
+  status: unmatched
+- item: Infrared emitter LED
+  quantity: 1
+  marking: Clear body
+  status: unmatched
+- item: R1 position
+  quantity: 1
+  marking: R1, population unverified
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Black
+  orientation: LED up, header down.
+  numbering: Header left to right.
+  row_order: Single host row.
+  placement: Approximate contact locations.
+  mounting_note: Two open holes visible; locations and diameters not established and omitted.
+  model_note: LED projection and PCB apertures omitted. Header position and pitch estimated.
+  pinout_note: Centre connection and current limiting unverified; check before driving emitter.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Host contacts
+    location_only: true
+    location_basis: Estimated from seller photo, provisional 2.54 mm spacing.
+    face: front
+    pad1_mm:
+    - 4.76
+    - 16.8
+    pitch_mm: 2.54
+    marker_mm: 0.8
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - MINUS
+    - MID
+    - S
+    label_edge: bottom
+  pin_names:
+    MINUS: −
+    MID: MID
+    S: S
+  pin_descriptions:
+    MINUS: Minus-labelled contact; verify circuit return.
+    MID: Centre contact, no visible label and connection unverified.
+    S: Signal-labelled contact; verify LED current limiting.
+  survey:
+  - - Device
+    - IR emitter
+  - - Header
+    - Minus, unknown, S
+  - - Resistor
+    - Population unverified
+  - - Geometry
+    - Provisional

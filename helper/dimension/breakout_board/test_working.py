@@ -120,6 +120,28 @@ class TestBreakout(unittest.TestCase):
             self.assertIn("H1  X 6.5  Y 10.5", texts)
             self.assertIn("1 × Ø3.3 THRU", texts)
 
+    def test_ear_labels_clear_both_ends_of_a_stepped_outline(self):
+        from helper.dimension.breakout_board.working import action
+        outline = dict(outer=[[3.5,0],[23.5,0],dict(via=[27,3.5],to=[23.5,7]),
+                              [20,7],[20,13],[7,13],[7,7],[3.5,7],dict(via=[0,3.5],to=[3.5,0])])
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 27, 13, 1.6, 0, 3.3,
+                                       [[3.5,3.5],[23.5,3.5]], paper=paper, outline=outline))
+            plan = svg.find("{*}g[@id='mounting-plan']")
+            centers = [float(c.get("cx")) for c in plan.findall("{*}circle")]
+            tags = {t.text:float(t.get("x")) for t in plan.findall("{*}text") if t.text in ("H1","H2")}
+            self.assertGreater(tags["H1"], centers[0]+10)
+            self.assertLess(tags["H2"], centers[1]-10)
+
+    def test_bore_labels_clear_inward_recesses(self):
+        from helper.dimension.breakout_board.working import action
+        profile = dict(outer=[[0,0],[20,0],[20,16],[15.4,16],[15.4,13],
+                              [14,13],[14,16],[6,16],[6,13],[4.6,13],[4.6,16],[0,16],[0,0]])
+        svg = ET.fromstring(action("electronic_breakout_test",20,16,1.6,0,2.9,
+                                   [[2.35,13.65],[17.65,13.65]],outline=profile))
+        labels = {t.text:float(t.get("x")) for t in svg.findall(".//{*}text") if t.text in ("H1","H2")}
+        self.assertEqual(labels, {"H1":56, "H2":166})
+
     def test_vertical_hole_pair_uses_coordinate_schedule(self):
         from helper.dimension.breakout_board.working import action
         for paper in ("standalone", "a4"):
@@ -188,6 +210,14 @@ class TestBreakout(unittest.TestCase):
         svg = ET.fromstring(self.helper.run(**dict(self.samples[0], holes=[[10, 9], [20, 11]])))
         self.assertIn("H1  X 10  Y 9", set(svg.itertext()))
         self.assertIn("H2  X 20  Y 11", set(svg.itertext()))
+
+    def test_offset_diagonal_pair_reserves_space_for_centre_dimensions(self):
+        from .working import action
+        for paper in ("standalone", "a4"):
+            svg = ET.fromstring(action("electronic_breakout_test", 62, 36, 1.6, 0,
+                                       3, [[23,14],[49,31.5]], paper))
+            self.assertIn("H1  X 23  Y 14", set(svg.itertext()))
+            self.assertIn("H2  X 49  Y 31.5", set(svg.itertext()))
 
     def test_invalid_or_unsafe_geometry(self):
         for changes in (

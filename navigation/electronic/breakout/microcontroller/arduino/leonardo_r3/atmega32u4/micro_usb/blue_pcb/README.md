@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Leonardo R3 ATmega32U4 board](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_leonardo_r3_atmega32u4_micro_usb_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress) | Listing only |
+|  | [Leonardo R3 ATmega32U4 board](../../../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_leonardo_r3_atmega32u4_micro_usb_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](aliexpress/) | Listing only |
