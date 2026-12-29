@@ -1,0 +1,52 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: switch
+taxonomy_5: mosfet
+taxonomy_6: irf520
+taxonomy_7: red_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N026
+webpage_aliexpress: https://www.aliexpress.com/item/4001177031942.html
+part_number_aliexpress: '4001177031942'
+sources:
+  listing: https://www.aliexpress.com/item/4001177031942.html
+title: IRF520 MOS driver module
+description: Red switch board with an upright tabbed IRF520, two blue screw terminal
+  pairs and a three-way right-angle control header.
+variant: Single pictured module
+identity_evidence: Gallery 1 enlarged reads IRF520 and gallery 2 shows MH and MOS
+  Module. Two side bores and one tabbed transistor distinguish this board from XY-MOS
+  V921.
+listing_review:
+  checked: '2026-12-29'
+  item: '4001177031942'
+  store: Stlxy Official Store
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 2 shows an indicator between two resistors that appear marked 102. Gallery
+    3 shows the packaged module. Panel 1 gives the terminal layout.
+  - Seller advertises active high PWM, 3.3 or 5 V control, 0-24 V load and below 5
+    A with heatsink above 1 A. These are unverified claims, not design limits.
+  conflicts:
+  - Panel 1 omits the side bores visible on the board. Gate drive, thermal performance
+    and VCC wiring need independent checks.
+breakout_pcb_width: 33.4
+breakout_pcb_height: 25.6
+geometry_evidence: Description and panel 1 arrows. Component side with terminals at
+  top, 33.4 mm across, 25.6 mm high. Excludes protruding control pins. Tolerances
+  unknown.
+observed_interface:
+  reference: Description panel 1 with terminal screws along top, left to right. Gallery
+    2 confirms the lower row.
+  top: V+ V- | VIN GND
+  bottom: SIG VCC GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S06b00808f9044a08b0a33f710b90836aO.pdf
+  status: Unverified listing link.
+open_questions:
+- Check terminal pitch and orientation, bore centres and diameters, tab height, control
+  routing, on resistance at actual gate drive and thermal limits.

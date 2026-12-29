@@ -1,0 +1,59 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: motor
+taxonomy_5: dc
+taxonomy_6: driver
+taxonomy_7: drv8871
+taxonomy_8: single_bridge
+taxonomy_9: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N077
+webpage_aliexpress: https://www.aliexpress.com/item/1005010191916956.html
+part_number_aliexpress: '1005010191916956'
+sources:
+  listing: https://www.aliexpress.com/item/1005010191916956.html
+title: DRV8871 single H-bridge motor driver
+description: Black brushed motor controller supplied with two loose two-pole screw
+  blocks and a four-pin header.
+variant: 1PCS
+identity_evidence: 1PCS in galleries 3 and 9. DRV8871 silk, TI 8871 marking, MOTOR
+  and POWER terminal groups, two holes and four control pads. Distinct from existing
+  high-current drivers and stepper carriers.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010191916956'
+  store: Electronic Components Global Store
+  selected_variant: 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Seller panel 3 shows reverse net names. Panel 6 indicates 10 mm product height.
+    Component markings include 303 and 47 50V. Seller specifies 2.54 mm interface
+    pitch.
+  conflicts:
+  - Generic TQFP field conflicts with the eight visible leads. Seller advertises no
+    external resistor but gallery 4 references a current-setting resistor and 2 A
+    default. Ratings not verified.
+breakout_pcb_width: 21.7
+breakout_pcb_height: 25.2
+geometry_evidence: Panel 6, motor and power terminals at top. Tolerance not stated.
+observed_interface:
+  reference: Gallery 3 and 4 plus panel 3 reverse reflected into component view, left
+    to right.
+  top: OUT2 OUT1 VM GND
+  bottom: IN2 IN1 VM GND
+  signals:
+    OUT2: Motor output 2
+    OUT1: Motor output 1
+    VM: Motor supply
+    GND: Supply return
+    IN2: Control input 2
+    IN1: Control input 1
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S9900c59800834355b7057d6e8d0900eer.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm current-limit network, repeated VM and ground continuity, terminal pitch,
+  mounting and control drill dimensions, assembled height and manual.

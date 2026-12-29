@@ -19,11 +19,11 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 ## Details
 
-**100 records** · 98 interface studies · 2 listings awaiting study
+**262 records** · 99 interface studies · 163 listings awaiting study
 
 Dimensions are in millimetres. The outlines show the PCB. Knobs, terminals and other parts can extend beyond its edges. Check the actual board revision, mounting holes and terminal order before making a holder.
 
-**Assumed connector pitch in 16 of 98 studies.** Look for “Provisional scale” on their drawings. Measure the actual board before cutting or drilling.
+**Assumed connector pitch in 16 of 99 studies.** Look for “Provisional scale” on their drawings. Measure the actual board before cutting or drilling.
 
 [Print the A4 dimension book](presentation/dimensions.pdf) · [Regenerate the catalogue](README_AI.md#catalogue-maintenance)
 

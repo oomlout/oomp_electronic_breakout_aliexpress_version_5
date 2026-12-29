@@ -1,0 +1,54 @@
+description: Pico-format development board with a separate Espressif radio, an end
+  antenna and central debug pads.
+identity_evidence: TYPE-C PICO W in gallery 5 and 9 reads RP2040 Pico W-2023. The
+  antenna, USB-C, middle debug row and second button distinguish it from the registered
+  Micro-USB Pico and the wired version in gallery 2.
+intake_queue_id: N033
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Text describes the generic Pico with both 256 and 264 KB RAM. No proof of an official
+    Raspberry Pi Pico W design or compatible radio firmware.
+  item: '1005007393927221'
+  observations:
+  - Selected image shows RP2-B2, apparent ESP8285, BOOTSEL and a second button by
+    the radio. Gallery 6 shows unpopulated castellated edges, no separate corner holes.
+  - Generic seller description mentions 0.1 inch headers, 2 MB flash and 133 MHz.
+    Verify against the W-2023 before use.
+  selected_variant: TYPE-C PICO W
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: HZWDONE Store
+observed_interface:
+  debug: SWDIO GND SWCLK left to right on reverse. ESP RX and ESP TX legends near
+    GP0 and GP1.
+  left: VBUS VSYS GND 3V3_EN 3V3 ADC_VREF GP28_A2 AGND GP27_A1 GP26_A0 RUN GP22 GND
+    GP21 GP20 GP19 GP18 GND GP17 GP16
+  reference: Gallery 5 reverse with USB-C up. Two 20-way rows, top to bottom.
+  right: GP0 GP1 GND GP2 GP3 GP4 GP5 GND GP6 GP7 GP8 GP9 GND GP10 GP11 GP12 GP13 GND
+    GP14 GP15
+open_questions:
+- Confirm ESP marking and UART wiring, button functions, antenna clearance, outline,
+  pitch and USB-C overhang with W-2023 evidence.
+part_number_aliexpress: '1005007393927221'
+sources:
+  listing: https://www.aliexpress.com/item/1005007393927221.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: rp2040
+taxonomy_5: pico_w_2023
+taxonomy_6: usb_c
+taxonomy_7: green_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: RP2040 Pico W-2023 with USB-C
+variant: TYPE-C PICO W
+webpage_aliexpress: https://www.aliexpress.com/item/1005007393927221.html

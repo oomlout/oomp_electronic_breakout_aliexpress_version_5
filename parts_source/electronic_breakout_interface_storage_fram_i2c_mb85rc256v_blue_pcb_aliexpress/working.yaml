@@ -1,0 +1,47 @@
+description: Nonvolatile serial memory with hardware address and write-protect inputs.
+identity_evidence: Single item, gallery 2 shows RC256V on eight-lead IC and I2C FRAM
+  Breakout on PCB. Gallery 5–6 reverse states 32KB I2C and MB85RC256V. Different memory
+  and row from W25Q64.
+intake_queue_id: N131
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Seller paragraph claims 8 KB at 20 MHz. Contradicted on capacity by chip and reverse,
+    ignore frequency pending data sheet.
+  item: '1005006166129846'
+  observations:
+  - Two holes, two resistors marked 103, one chip capacitor and loose eight-way strip.
+    Reverse gives default 0x50, 2.7–5.5 V logic.
+  selected_variant: MB85RC256V 32KB FRAM breakout
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shenzhen icstation Co. Ltd.
+observed_interface:
+  reference: Gallery 2 face with mounting holes above, from left
+  row: VCC GND WP SCL SDA A2 A1 A0
+  signals: Supply, return, write protection, bus clock, bus data, address bits 2 through
+    0.
+open_questions:
+- Confirm board and bore geometry, header pitch and axis, voltage and bus limits,
+  WP and address bias.
+part_number_aliexpress: '1005006166129846'
+sources:
+  listing: https://www.aliexpress.com/item/1005006166129846.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: storage
+taxonomy_5: fram
+taxonomy_6: i2c
+taxonomy_7: mb85rc256v
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: MB85RC256V I²C FRAM breakout
+variant: MB85RC256V 32KB FRAM breakout
+webpage_aliexpress: https://www.aliexpress.com/item/1005006166129846.html

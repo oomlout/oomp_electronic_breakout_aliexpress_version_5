@@ -1,0 +1,50 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: environmental
+taxonomy_5: temperature_humidity_pressure_gas
+taxonomy_6: bme680
+taxonomy_7: purple_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N018
+webpage_aliexpress: https://www.aliexpress.com/item/1005010502150748.html
+part_number_aliexpress: '1005010502150748'
+sources:
+  listing: https://www.aliexpress.com/item/1005010502150748.html
+title: BME680 temperature, humidity, pressure and gas module
+description: Purple I2C and SPI breakout with a vented sensor on a narrow projection
+  and a loose six-way header.
+variant: BME680 Board
+identity_evidence: Selected BME680 Board. Gallery 2 and 6 rear read BME680, matching
+  the two-hole carrier with a sensor tongue in gallery 1. Different outline and model
+  from GY-BME280-3.3.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010502150748'
+  store: Goodsinzone Store
+  selected_variant: BME680 Board
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 3 and panel 3 show two larger holes flanking the tongue, a three-lead
+    package near VCC, two small packages and 103 markings. Galleries 4-5 show the
+    loose strip. Sensor mark unreadable.
+  - Seller claims 3.3-5 V supply, I2C up to 3.4 MHz and three or four wire SPI up
+    to 10 MHz with -40 to +85 degrees C operation. Not verified.
+  conflicts: []
+breakout_pcb_width: 18.5
+breakout_pcb_height: 16
+geometry_evidence: Gallery 3 and identical panel 3. Sensor face up, header left, projection
+  right. Overall 18.50 x 16.0 mm, main body extends 14.0 mm to shoulder and projection
+  is 5.0 mm across. Seller nominal, no tolerance given.
+observed_interface:
+  reference: Panel 3 left edge top to bottom, mirrored rear corroboration gallery
+    6.
+  row: VCC GND SCL SDA SDO CS
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Saa9e90f635e04cdb88ea68ed429c7ed12.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm bore pattern, chamfers, header pitch, gas port clearance, sensor ID, voltage
+  translation and I2C address straps.

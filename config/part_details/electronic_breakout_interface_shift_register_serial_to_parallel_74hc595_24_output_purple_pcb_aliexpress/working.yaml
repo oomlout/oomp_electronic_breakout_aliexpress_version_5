@@ -1,0 +1,92 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: shift_register
+taxonomy_5: serial_to_parallel
+taxonomy_6: 74hc595
+taxonomy_7: 24_output
+taxonomy_8: purple_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N146
+webpage_aliexpress: https://www.aliexpress.com/item/1005012970157722.html
+part_number_aliexpress: '1005012970157722'
+sources:
+  listing: https://www.aliexpress.com/item/1005012970157722.html
+title: 74HC595 three-stage 24-output shift register
+description: Cascaded shift register board with a long output row and matching control
+  connections at the ends.
+variant: 1PC
+identity_evidence: 1PC. Gallery 1 and description 10 show the purple 24-way board,
+  U1 to U3, separate header strip and Q7 prime cascade output. Distinct from I2C GPIO
+  expanders.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012970157722'
+  store: NEW GREAT BOBOT Store
+  selected_variant: 1PC
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Description 3 drawing reads MQ01AS. Three 16-lead packages visible without legible
+    device codes. R1 appears 472.
+  - No separate mounting holes visible in description 10 to 12. Seller table describes
+    LDSCK shift clock, LDSTR latch clock, LDSI data input, LDEN output enable and
+    Q7 prime serial output.
+  conflicts:
+  - Photo dimensions 6.1 by 1.9 cm rounded compared with detailed drawing. Drawing
+    pad alignment should be checked against actual board.
+breakout_pcb_width: 61.4
+breakout_pcb_height: 19.4
+geometry_evidence: Description 3 and 4 dimensioned artwork rotated counterclockwise
+  to photo 10 orientation. Nominal millimetres, no tolerances.
+observed_interface:
+  reference: Description 10, output row at bottom, ends top down, 2.54 mm nominal
+    pitch both axes in panel 3
+  left:
+  - LDEN
+  - GND
+  - VCC
+  - LDSI
+  - LDSTR
+  - LDSCK
+  - unmarked
+  right:
+  - LDEN
+  - GND
+  - VCC
+  - Q7'
+  - LDSTR
+  - LDSCK
+  - unmarked
+  bottom_left_to_right:
+  - 1_Q0
+  - 1_Q1
+  - 1_Q2
+  - 1_Q3
+  - 1_Q4
+  - 1_Q5
+  - 1_Q6
+  - 1_Q7
+  - 2_Q0
+  - 2_Q1
+  - 2_Q2
+  - 2_Q3
+  - 2_Q4
+  - 2_Q5
+  - 2_Q6
+  - 2_Q7
+  - 3_Q0
+  - 3_Q1
+  - 3_Q2
+  - 3_Q3
+  - 3_Q4
+  - 3_Q5
+  - 3_Q6
+  - 3_Q7
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S621ce290a77e4a6b8c441ed0ddc82ecfq.pdf
+  status: Unverified listing link.
+open_questions:
+- Check two unlabelled end pads, enable polarity, device markings, voltage limits,
+  PCB thickness, holes and pin offsets.

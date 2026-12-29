@@ -1,0 +1,54 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: esp32
+taxonomy_5: s3
+taxonomy_6: n16r8
+taxonomy_7: dual_usb_c
+taxonomy_8: 44_pin
+taxonomy_9: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N003
+webpage_aliexpress: https://www.aliexpress.com/item/1005006418608267.html
+part_number_aliexpress: '1005006418608267'
+sources:
+  listing: https://www.aliexpress.com/item/1005006418608267.html
+title: ESP32-S3 N16R8 with dual USB-C
+description: Black 44-pin development board with a PCB antenna, two USB-C sockets,
+  boot and reset switches and an RGB LED.
+variant: S3-N16R8
+identity_evidence: Gallery 9 shows the selected S3-N16R8 board alone with ESP32-S3
+  and N16R8 on the shield, two unpopulated 22-way rows and dual USB-C.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006418608267'
+  store: Top Tech Store
+  selected_variant: S3-N16R8
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 2 advertises dual core Wi-Fi and Bluetooth. Gallery 3 labels native USB/OTG
+    on the left with ports down and CH343P USB serial on the right. Markings appear
+    CH343P and 1117 3.3. The large white LED is advertised as WS2812.
+  - Gallery 4 gives a pin chart, 5 shows loose headers, 6 covers programming and 7
+    shows a schematic. Galleries 8, 10 and 11 show the alternate memory or cable packs.
+    Seller specifies 5 V and claims 16 MB flash and 8 MB PSRAM for the selection.
+  - No separate mounting bores apparent on the front. Check back and antenna projection
+    independently.
+  conflicts:
+  - Reset legend at the switch looks like RET, while the row reads RST. Verify the
+    connection.
+observed_interface:
+  reference: Gallery 9 front, antenna up, ports down, each row top to bottom. Verify
+    small legends.
+  left: 3V3 3V3 RST 4 5 6 7 15 16 17 18 8 3 46 9 10 11 12 13 14 5Vin GND
+  right: GND TX RX 1 2 42 41 40 39 38 37 36 35 0 45 48 47 21 20 19 GND GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S3faa6404fc614658a153b712d066e8fdA.pdf
+  status: Listing link, content not verified.
+open_questions:
+- Check rear, row pitch and spacing, bare dimensions, dual USB overhangs and antenna
+  clearance.
+- Compare gallery 7 and the linked manual to this exact board. Confirm header supply,
+  USB routing, PSRAM pin usage, component marks and reset label.

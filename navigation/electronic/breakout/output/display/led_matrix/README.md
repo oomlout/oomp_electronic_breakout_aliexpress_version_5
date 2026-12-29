@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Max7219](max7219/) (1)
+[Max7219](max7219/) (2)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
 | <a href="../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/"><img width="150" alt="MAX7219 four-module red LED matrix, blue PCB" src="../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [MAX7219 four-module red LED matrix, blue PCB](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/)<br>128 × 32 mm · [Record](max7219/four_module/red_led/blue_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_output_display_led_matrix_max7219_four_module_red_led_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [MAX7219 single 8×8 LED matrix](../../../../../../config/part_details/electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](max7219/single_module/green_pcb/aliexpress) | Listing only |

@@ -1,0 +1,66 @@
+breakout_pcb_height: 13
+breakout_pcb_width: 18
+description: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
+  two holes.
+geometry_evidence: D1 component side BMI160 upright. 18 x 13 mm outline, 2.54 mm pitch,
+  rows 10.16 mm apart. Two 3 mm bores 13.5 mm apart. No tolerance stated. G5 has matching
+  features.
+identity_evidence: TENSTAR ROBOT Store single pictured module. G2 underside, G5 BMI160
+  face and D1 dimensioned drawing agree on asymmetric 7+5 rows. Distinct from GY-521
+  and single accelerometer layouts.
+intake_queue_id: N202
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Title 3–5 V, prose 3.2–6 V, D2 table 3.3–6 V and generic regulator specifications
+    conflict. No verified limits.
+  item: '1005006982538047'
+  observations:
+  - G1 to G6 include loose header strips, axis graphic, BMI160 silk, four 392 resistors
+    and a five-lead package. G7 is a shop badge.
+  - D2 pin table and circuit include auxiliary bus, interrupts and a regulator. G2
+    read with seven pads on right.
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: TENSTAR ROBOT Store
+observed_interface:
+  left:
+  - OCS
+  - INT2
+  - INT1
+  - SCX
+  - SDX
+  reference: G2 rear, top to bottom as printed. Reflect before mapping to front.
+  right:
+  - VIN
+  - 3V3
+  - GND
+  - SCL
+  - SDA
+  - CS
+  - SA0
+open_questions:
+- Confirm chip identity, regulator and pull-up rails, supply limits, board thickness,
+  hole centres and actual pad connections.
+part_number_aliexpress: '1005006982538047'
+sources:
+  listing: https://www.aliexpress.com/item/1005006982538047.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer_gyroscope
+taxonomy_6: bmi160
+taxonomy_7: gy_bmi160
+taxonomy_8: purple_pcb
+taxonomy_9: ''
+title: GY-BMI160 six-axis motion sensor
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005006982538047.html

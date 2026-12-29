@@ -1,0 +1,50 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: ambient_light
+taxonomy_5: i2c
+taxonomy_6: tsl2591
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N152
+webpage_aliexpress: https://www.aliexpress.com/item/1005012939693194.html
+part_number_aliexpress: '1005012939693194'
+sources:
+  listing: https://www.aliexpress.com/item/1005012939693194.html
+title: TSL2591 I2C lux sensor
+description: Blue light sensor breakout with a six-pin header strip, two mounting
+  holes and a central optical package.
+variant: Single listed TSL2591 with separate header
+identity_evidence: Single listed board. Gallery 5 reads TSL2591 and shows an interrupt
+  pin and 3vo pad. Six-pad row and device legend distinguish this layout from BH1750
+  and TEMT6000.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012939693194'
+  store: A23U Store
+  selected_variant: Single listed TSL2591 with separate header
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Gallery 2 shows bare reverse and rounded corners. Gallery 5 has four 103 resistors
+    and two three-lead devices. Seller specifies fixed 0x29 I2C address, regulator
+    and 3.3 to 5 V input.
+  conflicts:
+  - Gallery 6 shows 19 by 17 mm. Seller text reads 1 9mmx16mmx1mm. No reliable substrate
+    thickness or tolerance. Seller pin list omits 3vo.
+breakout_pcb_width: 19
+breakout_pcb_height: 17
+geometry_evidence: Provisional gallery 6 arrows with holes at top, corroborate against
+  measured hardware before CAD.
+observed_interface:
+  reference: Gallery 5 component side, mounting holes above
+  left_to_right:
+  - Vin
+  - GND
+  - 3vo
+  - Int
+  - SDA
+  - SCL
+open_questions:
+- Resolve board height and thickness, mounting and header dimensions. Check 3vo function,
+  regulator, level shifting and interrupt behaviour.

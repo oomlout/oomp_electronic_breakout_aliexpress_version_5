@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[W5500](w5500/) (1)
+[W5100](w5100/) (1) · [W5500](w5500/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [W5100 Ethernet and microSD shield](../../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)<br>68.8 × 53.4 mm · [Record](w5100/uno_shield/blue_pcb/aliexpress) | Listing only |
 | <a href="../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/"><img width="150" alt="W5500 Ethernet module with RJ45 socket" src="../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [W5500 Ethernet module with RJ45 socket](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/)<br>25 × 23 mm · [Record](w5500/rj45/green_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_interface_ethernet_spi_w5500_rj45_green_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

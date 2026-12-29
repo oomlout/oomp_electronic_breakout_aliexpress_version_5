@@ -1,0 +1,56 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: current
+taxonomy_5: hall_effect
+taxonomy_6: acs758
+taxonomy_7: 050b
+taxonomy_8: purple_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N178
+webpage_aliexpress: https://www.aliexpress.com/item/1005010429092255.html
+part_number_aliexpress: '1005010429092255'
+sources:
+  listing: https://www.aliexpress.com/item/1005010429092255.html
+title: ACS758 050B Hall current sensor carrier
+description: Purple Hall sensor carrier with a pair of large current pads, two output
+  legends and a loose four-pin strip.
+variant: 50A
+identity_evidence: Changed 100A to 50A and verified readback. Gallery 1 shows ACS758
+  with a faint 050B suffix, two large metal conductor legs and an eight-lead device
+  on reverse in gallery 2. Distinct from the blue ACS712 screw-terminal module.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010429092255'
+  store: Simple Robot Store
+  selected_variant: 50A
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - "Gallery 1 and description 2 with heavy pads at top show IP\u2212 and IP+, two\
+    \ large bores near signal end, VCC GND OU1 OU2. Reverse in G2 and description\
+    \ 3 confirms the reflected order and a device marked 2272C."
+  - Description item 15 gives board size. Item 16 and description 1 show a typical
+    application for the IC only. The two carrier outputs are not explained.
+  conflicts:
+  - Specifications classify the part as a voltage regulator. Seller title, technical
+    text and case photo support a Hall current sensor. No separate option image for
+    100A.
+open_questions:
+- Verify full device suffix and range, OU1 versus OU2 functions, eight-lead component,
+  pad and bore centres, pitch, thickness, electrical limits and isolation.
+breakout_pcb_width: 18.03
+breakout_pcb_height: 38.22
+geometry_evidence: "Description item 15 states 38.22 \xD7 18.03 mm. Long axis vertical\
+  \ with IP pair at top. Nominal board dimensions, tolerances unknown."
+observed_interface:
+  orientation: G1 component face, primary current pads up, read each row left to right.
+  primary:
+  - IP-
+  - IP+
+  header:
+  - VCC
+  - GND
+  - OU1
+  - OU2
+  assembly: Four-pin strip loose. Two separate larger holes flank the signal area.

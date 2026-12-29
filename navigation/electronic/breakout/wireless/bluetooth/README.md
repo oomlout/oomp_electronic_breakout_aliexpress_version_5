@@ -4,10 +4,12 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Serial](serial/) (1)
+[Audio receiver](audio_receiver/) (1) · [Serial](serial/) (2)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [MH-M18 Bluetooth stereo audio receiver](../../../../../config/part_details/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/working.yaml)<br>16 × 23 mm · [Record](audio_receiver/mh_m18/black_pcb/aliexpress) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/"><img width="150" alt="HC-05 Bluetooth serial carrier, blue PCB" src="../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [HC-05 Bluetooth serial carrier, blue PCB](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/)<br>37.1 × 15.2 mm · Provisional scale · 2.54 mm pitch assumed · [Record](serial/hc_05/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_wireless_bluetooth_serial_hc_05_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [HC-06 four-pin Bluetooth serial carrier](../../../../../config/part_details/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](serial/hc_06/blue_pcb/aliexpress) | Listing only |

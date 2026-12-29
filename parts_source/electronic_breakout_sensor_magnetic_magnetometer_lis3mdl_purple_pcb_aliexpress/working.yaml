@@ -1,0 +1,68 @@
+breakout_pcb_height: 17.8
+breakout_pcb_width: 25.4
+coordinate_system: Centre of PCB in mm, +X right +Y up. Front view with header below.
+description: Digital compass board with fitted eight-pin header and four-way I²C socket.
+geometry_evidence:
+  height_tolerance_mm: 0.1
+  height_without_header_mm: 4.1
+  source: Seller description 4 YRTEK-LIS3MDL V1.3 dimension view. Hole centres inset
+    2.54 mm on adjacent edges, symmetric. Header omitted from height.
+hole_diameter_mm: 2.5
+identity_evidence: Welded option gallery 8 shows LIS3MDL label, two holes, protruding
+  pins and side connector. Distinct from LIS3DH accelerometer and integrated orientation
+  units.
+intake_queue_id: N130
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Unwelded option also appears soldered. Panel 1 pin map viewed from reverse. Claimed
+    Adafruit 4479 equivalence does not establish identical geometry.
+  item: '1005010279889278'
+  observations:
+  - Panel 3 shows 0x1C default and 0x1E alternate. From front with header below, X
+    points up and Y left. Panel 4 specifies sensor centred on PCB.
+  selected_variant: welded
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: KAIH Chip Store
+mounting_holes:
+- - -10.16
+  - 6.36
+- - 10.16
+  - 6.36
+observed_interface:
+  pitch_mm: 2.54
+  reference: Description 4 component side, from left and from top. Panel 1 opposite
+    view.
+  right: SCL SDA VCC GND
+  row: DRDY INT CS SDO SDA SCL GND VCC
+  socket: SH1.0-4P
+  socket_pitch_mm: 1
+open_questions:
+- Verify connector placement, PCB thickness, corner arcs, solder protrusions, strap
+  state, sensor marking and device axes.
+part_number_aliexpress: '1005010279889278'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S1281b0c75e3842c7a58f696d359d5885s.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005010279889278.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: magnetic
+taxonomy_5: magnetometer
+taxonomy_6: lis3mdl
+taxonomy_7: purple_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: LIS3MDL three-axis magnetometer
+variant: welded
+webpage_aliexpress: https://www.aliexpress.com/item/1005010279889278.html

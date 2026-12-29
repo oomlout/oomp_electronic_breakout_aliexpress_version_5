@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: environmental
+taxonomy_5: air_quality
+taxonomy_6: i2c
+taxonomy_7: sgp30
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N155
+webpage_aliexpress: https://www.aliexpress.com/item/1005008709547410.html
+part_number_aliexpress: '1005008709547410'
+sources:
+  listing: https://www.aliexpress.com/item/1005008709547410.html
+title: SGP30 eCO2 and TVOC module
+description: I2C air quality sensor reporting total volatile organic compounds and
+  an equivalent CO2 estimate.
+variant: 1PC
+identity_evidence: 1PC selected. Gallery 5 to 7 and panel 7 show SGP30 on front, SENSIRION
+  and eCO2 & TVOC on rear. Single sensor with four pins and two holes differs from
+  dual ENS160/AHT21.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005008709547410'
+  store: CLT IT Store
+  selected_variant: 1PC
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Component side has a 103 network and a device marked 65ML. Seller claims a 1.8
+    V regulator and level conversion.
+  conflicts:
+  - Panel 4 text 12 x 12 x 1.6 mm conflicts with arrows of 11 x 17 mm including pins.
+    Board appears approximately square.
+  - Supply given as 3.3 or 5 V in panel 3 versus 1.8 to 5 V in panel 4. Direct CO2
+    and formaldehyde claims unsupported.
+observed_interface:
+  reference: Description 7 rotated 180 degrees, SGP30 upright with pins above
+  component_side_left_to_right:
+  - scl
+  - sda
+  - gnd
+  - vcc
+  reverse_left_to_right:
+  - vcc
+  - gnd
+  - sda
+  - scl
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S8aae17f3d3d64316acd97168463bbbc04.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm bare PCB measurements, header orientation and projection, hole locations
+  and size, actual regulator, logic and supply compatibility.

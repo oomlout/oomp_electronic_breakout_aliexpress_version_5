@@ -1,0 +1,55 @@
+description: Ethernet physical-layer interface with RJ45 jack and upright dual-row
+  header.
+identity_evidence: Straight needle selected. Galleries 2 and 3 show metal oscillator
+  on component face, black PCB and 2×7 vertical pins. Separate from SPI W5500 and
+  WT32-ETH01 controller.
+intake_queue_id: N129
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Bent variant in gallery 4–5 has different silkscreen and no top oscillator. Gallery
+    6 underside with metal oscillator cannot be taken as the reverse of the straight
+    board.
+  item: '1005012551427168'
+  observations:
+  - Printed RMII table between a line of passives and header. At least one corner
+    bore visible alongside RJ45.
+  selected_variant: Straight needle
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shengtian Technology Co., Ltd. Store
+observed_interface:
+  pairs:
+  - TX1 / NC
+  - TX-EN / TX0
+  - RX0 / RX1
+  - nINT or REFCLK / CRS
+  - MDIO / MDC
+  - GND
+  - VCC
+  reference: Gallery 2 straight version, jack left. Read paired legends from top.
+    Lower two labels span columns, verify mapping.
+open_questions:
+- Verify LAN8720 and magnetics markings, RMII clock configuration, duplicated power
+  pads, pin order, supply, socket envelope, second hole and full geometry.
+part_number_aliexpress: '1005012551427168'
+sources:
+  listing: https://www.aliexpress.com/item/1005012551427168.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: ethernet
+taxonomy_5: rmii
+taxonomy_6: lan8720
+taxonomy_7: straight_header
+taxonomy_8: black_pcb
+taxonomy_9: ''
+title: LAN8720 RMII Ethernet PHY
+variant: Straight needle
+webpage_aliexpress: https://www.aliexpress.com/item/1005012551427168.html

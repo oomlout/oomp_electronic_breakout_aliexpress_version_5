@@ -1,0 +1,51 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: microwave_radar
+taxonomy_6: hlk_ld2410c
+taxonomy_7: v1_1
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N007
+webpage_aliexpress: https://www.aliexpress.com/item/1005013772673692.html
+part_number_aliexpress: '1005013772673692'
+sources:
+  listing: https://www.aliexpress.com/item/1005013772673692.html
+title: HLK-LD2410C V1.1 presence radar
+description: Blue 24 GHz presence module with two patch antennas on the sensing face
+  and a five-pin header on the reverse.
+variant: Blue
+identity_evidence: Blue option, galleries 1-2 show two patches. Galleries 3-5 identify
+  HLK-LD2410C V1.1 with a fitted straight header and four round rear contacts. Distinct
+  from RCWL-0516.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013772673692'
+  store: GlowLiving Studio Store
+  selected_variant: Blue
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Galleries 4 and 6 show a detachable cable. Seller supplies one board and one cable
+    of variable colour, PCB and metal. Rear also marked HK-JL. Four lands include
+    apparent VIN and GND. No independent mounting bores apparent.
+  - Seller claims stationary and moving presence, Bluetooth and serial setup, 24 GHz,
+    up to 6 m and +/-60 degrees. Description states 5-12 V. Confirm against exact
+    revision before use.
+  conflicts:
+  - Description gives a minimum size and a generic +/-1-3 cm allowance, unsuitable
+    for PCB tolerances. Supply claim needs independent verification.
+geometry_evidence: Seller says minimum 16 x 22 mm without edge arrows. Header edge
+  appears longer. Verify bare outline before assigning axes. No tolerance established.
+observed_interface:
+  reference: Gallery 1 antenna side up, solder joints at top, left to right. Header
+    projects from rear.
+  row: TX RX OUT GND VCC
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S9a712f0cc0914c41ae87ba8c03ce498b3.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify actual edges, corner radius, rear contact names, header pitch, V1.1 supply
+  limits, logic levels, UART and antenna clearance.

@@ -1,0 +1,46 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_protection
+taxonomy_5: lithium_ion
+taxonomy_6: 2s
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N138
+webpage_aliexpress: https://www.aliexpress.com/item/1005005825869227.html
+part_number_aliexpress: '1005005825869227'
+sources:
+  listing: https://www.aliexpress.com/item/1005005825869227.html
+title: Two-cell lithium protection board
+description: Two-series cell protection carrier with a separate midpoint contact.
+variant: 3.7V Lithium, 1PCS
+identity_evidence: 3.7V Lithium and 1PCS selected. Gallery 1 and description 10 tie
+  blue PCB to 2S 7.4 V lithium, green to LiFePO4. BM pad and five contacts distinguish
+  this from the one-cell board.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005005825869227'
+  store: DIYTZT Official Store
+  selected_variant: 3.7V Lithium, 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - "Description 6 blue board has two power packages Q1 Q2, six-lead U1 and components\
+    \ R1\u2013R3 and C1\u2013C3. Panel 10 shows both faces. Only P pads appear drilled."
+  conflicts:
+  - Seller diagrams contain contradictory polarity annotations and inconsistent descriptions
+    of the P terminals. Preserve physical legends only. No validated wiring or current
+    rating.
+breakout_pcb_width: 40.5
+breakout_pcb_height: 15.7
+geometry_evidence: Description 6 lower blue image dimension arrows in mm, tolerance
+  unknown.
+observed_interface:
+  reference: Description 10 blue board with Q1 left, lettering upright on components.
+    Each group from top.
+  left: "B+ B\u2212"
+  right: "BM P+ P\u2212"
+  midpoint: BM shown as centre tap in seller panel 5, verify independently.
+open_questions:
+- Verify actual net continuity, controller and MOSFET markings, cell limits, pad geometry,
+  drill sizes and thermal clearances.

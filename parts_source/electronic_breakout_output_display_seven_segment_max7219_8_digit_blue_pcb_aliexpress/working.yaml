@@ -1,0 +1,61 @@
+breakout_pcb_height: 15
+breakout_pcb_width: 83
+description: Blue numeric display carrier with two four-digit blocks, a rear driver
+  and separate input and cascade rows.
+geometry_evidence: Gallery 2 explicitly approximates both dimensions with digits upright.
+  Tolerance unspecified.
+identity_evidence: 8 digital tube selected, galleries 2 and 4 show eight seven-segment
+  positions with decimal points. Distinct from the four-module MAX7219 matrix.
+intake_queue_id: N079
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Seller mentions fitted studs and removable display sockets but photos do not establish
+    that hardware. Confirm LOAD and CS mapping.
+  item: '1005010254471499'
+  observations:
+  - Gallery 1 shows two white display bodies with faint HS420361K-32-like marks. Seller
+    describes 0.36 inch common cathode blocks. Gallery 3 shows a 24-lead package,
+    R1, C1 and D1.
+  - Four corner holes and two loose five-pin strips pictured. Emission colour unknown.
+  selected_variant: 8 digital tube
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shenzhen Hongtai Technology Co. Store Store
+observed_interface:
+  cascade: VCC GND DOUT LOAD CLK
+  input: VCC GND DIN CS CLK
+  reference: Gallery 2 front left and gallery 3 reverse left viewed from their respective
+    faces, top down.
+  signals:
+    CLK: Serial clock
+    CS: Chip select
+    DIN: Serial data in
+    DOUT: Cascade data output
+    GND: Return
+    LOAD: Load strobe
+    VCC: Supply
+open_questions:
+- Check driver marking, display suffix and colour, header pitch, mounting offsets
+  and diameters, stack height and cascade wiring.
+part_number_aliexpress: '1005010254471499'
+sources:
+  listing: https://www.aliexpress.com/item/1005010254471499.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: seven_segment
+taxonomy_6: max7219
+taxonomy_7: 8_digit
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: MAX7219 eight-digit serial LED display
+variant: 8 digital tube
+webpage_aliexpress: https://www.aliexpress.com/item/1005010254471499.html

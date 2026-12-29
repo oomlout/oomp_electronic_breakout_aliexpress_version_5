@@ -1,0 +1,52 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: wireless
+taxonomy_4: bluetooth
+taxonomy_5: audio_receiver
+taxonomy_6: mh_m18
+taxonomy_7: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N098
+webpage_aliexpress: https://www.aliexpress.com/item/1005012967387276.html
+part_number_aliexpress: '1005012967387276'
+sources:
+  listing: https://www.aliexpress.com/item/1005012967387276.html
+title: MH-M18 Bluetooth stereo audio receiver
+description: Compact wireless receiver with stereo outputs for an external amplifier.
+variant: M18
+identity_evidence: Selected M18. Gallery 7 IC reads MH-M18 1826 and description 19
+  reverse reads MH-M18. Six castellations, four auxiliary pads and printed antenna
+  distinguish the M18 from USB M28/M38 boards and serial radio modules.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012967387276'
+  store: WAVGAT authorization Store
+  selected_variant: M18
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - "Description 4\u20136 give a six-pin table and external key network. No mechanical\
+    \ holes visible. Gallery 7 states 0.9 g."
+  conflicts:
+  - Family power and amplifier claims cover multiple products. M18 diagram shows external
+    amplification. Verify the unusual 2.45 mm annotation independently.
+breakout_pcb_width: 16
+breakout_pcb_height: 23
+geometry_evidence:
+  source: Gallery 7 and description 5 dimension arrows, antenna up, mm, no tolerance.
+  indicated_pad_pitch_mm: 2.45
+  indicated_pad_diameter_mm: 0.9
+observed_interface:
+  reference: Panel 19 underside, pins across top from left. Numbering from panels
+    4 and 5.
+  row: 6 R, 5 L, 4 GND, 3 VCC, 2 MUTE, 1 KEY
+  signals: Right and left audio outputs, supply return, 5 V input, mute status (3.3
+    V muted, low playing), resistor-key input.
+  seller_key_resistors_kohm:
+    pause: 51
+    next: 33
+    previous: 91
+    power: 9
+open_questions:
+- Establish actual castellation spacing, end offsets, side-pad functions, PCB thickness,
+  RF keepout, output levels and mute behaviour.

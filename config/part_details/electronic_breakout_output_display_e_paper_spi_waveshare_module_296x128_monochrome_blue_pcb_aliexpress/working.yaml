@@ -1,0 +1,71 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: e_paper
+taxonomy_6: spi
+taxonomy_7: waveshare
+taxonomy_8: module
+taxonomy_9: 296x128
+taxonomy_10: monochrome
+taxonomy_11: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N046
+webpage_aliexpress: https://www.aliexpress.com/item/1005007907871888.html
+part_number_aliexpress: '1005007907871888'
+sources:
+  listing: https://www.aliexpress.com/item/1005007907871888.html
+title: Waveshare 2.9 inch monochrome e-Paper Module Rev2.1
+description: "Blue 296\xD7128 display module with a cable connection and selectable\
+  \ three-wire or four-wire SPI."
+variant: 2.9inch e-Paper Module, black and white
+identity_evidence: "Single black and white module. Zoomed gallery 2 reads Waveshare,\
+  \ Rev2.1, 296\xD7128 Pixel. Eight-position cable connector and no GPIO socket, unlike\
+  \ the registered 250\xD7122 HAT."
+listing_review:
+  checked: '2026-12-29'
+  item: '1005007907871888'
+  store: Raspberry Pi Store
+  selected_variant: 2.9inch e-Paper Module, black and white
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - BS table maps 1 to 3-line SPI and 0 to 4-line SPI. Seller supplies a PH2.0 8-pin
+    20 cm cable and lists 3.3 or 5 V with translator.
+  - Seller wiki reference www.waveshare.com/wiki/2.9inch_e-Paper_Module. Check version
+    before use.
+  conflicts:
+  - "Brand field cbhioarpd conflicts with board logo. Claimed 0.138 mm pitch does\
+    \ not reproduce stated 66.89 \xD7 29.05 mm display area at 296 \xD7 128."
+breakout_pcb_width: 89.5
+breakout_pcb_height: 38
+geometry_evidence: Seller text and dimensioned panel 1, display face with flex recess
+  at left. Millimetres, tolerances unspecified.
+outline_observations:
+  reference: Panel 1 using top left origin, +x right, +y down.
+  top_right_hole_centre_mm:
+  - 87
+  - 2.5
+  top_right_radius_mm: 1
+  left_recess_start_mm: 10.5
+  left_recess_length_mm: 16.5
+  hole_count: 4
+observed_interface:
+  reference: Gallery 2 reverse, white plug left. Functions from seller table.
+  top_down: BUSY RST DC CS CLK DIN GND VCC
+  signals:
+    BUSY: Active-high busy output
+    RST: Active-low external reset
+    DC: High for data, low for command
+    CS: Active-low select
+    CLK: SPI clock
+    DIN: SPI MOSI
+    GND: Ground
+    VCC: Module supply
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S333e9ffd73b649e0b007ed91f687e476Q.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify drill diameter and all offsets, bottom radii, recess depth and fillets, thickness,
+  flex and cable envelopes, panel generation and manual.

@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_charger
+taxonomy_5: lithium
+taxonomy_6: tp5100
+taxonomy_7: selectable
+taxonomy_8: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N071
+webpage_aliexpress: https://www.aliexpress.com/item/1005013762437255.html
+part_number_aliexpress: '1005013762437255'
+sources:
+  listing: https://www.aliexpress.com/item/1005013762437255.html
+title: TP5100 selectable lithium charger
+description: Green charger module with an open SET link, solder connections and status
+  indicator.
+variant: Single TP5100 selectable 4.2V / 8.4V module
+identity_evidence: Single TP5100 module. Panel 2 confirms TP5100 1951 and separate
+  unbridged SET pads at upper right. Distinct from the CN3065 and TP4056 modules.
+  No factory two-cell configuration confirmed.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013762437255'
+  store: Electronic Components Specialty Store
+  selected_variant: Single TP5100 selectable 4.2V / 8.4V module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - 220 inductor, SS34, two R100 components, 1101 marking and three additional contacts.
+    The four plated corners are electrical connections.
+  - "Panel 1 names a 4 \xD7 4 mm QFN16 package and 4.2/8.4 V modes. Actual charging\
+    \ behaviour untested."
+  conflicts:
+  - "Panel 2 prints 4.8 V beside SET, conflicting with 8.4 V in panel 1. Panel 2 indicates\
+    \ 5\u201318 V input while rear reads 5\u201315 V. Indicator colour descriptions\
+    \ also differ. Do not infer a charging configuration from the illustration."
+breakout_pcb_width: 25
+breakout_pcb_height: 17.2
+geometry_evidence: Description panel 2 lower figure, component side with SET top right,
+  tolerance unknown.
+observed_interface:
+  reference: Panel 2 upper figure, inductor at left.
+  left_top_down: Input negative, input positive at corners
+  right_top_down: Battery negative, battery positive at corners
+  set: Visibly open. Function mapping unresolved.
+open_questions:
+- Verify SET circuit and voltage options with matching controller documentation and
+  board traces. Check actual ratings, shunt network, pad spacing and extra contacts.

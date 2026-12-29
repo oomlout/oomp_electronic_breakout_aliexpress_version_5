@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: wireless
+taxonomy_4: radio_receiver
+taxonomy_5: fm
+taxonomy_6: i2c
+taxonomy_7: tea5767
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N066
+webpage_aliexpress: https://www.aliexpress.com/item/1005009048098261.html
+part_number_aliexpress: '1005009048098261'
+sources:
+  listing: https://www.aliexpress.com/item/1005009048098261.html
+title: TEA5767 stereo FM receiver
+description: Blue FM tuner breakout with separate sockets for an antenna and audio,
+  a radio daughterboard and four host contacts.
+variant: Single TEA5767 receiver with antenna
+identity_evidence: "Single TEA5767 listing. Gallery 6 reverse is marked TEA5767 and\
+  \ 170209933 with antenna and speaker symbols. Two jacks and an I\xB2C header distinguish\
+  \ this from serial radio boards. Exclude the separate telescopic antenna."
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009048098261'
+  store: Module Maker Space Co., Ltd Store
+  selected_variant: Single TEA5767 receiver with antenna
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Gallery 1 shows 220 10V can, green tuner, two black sockets and four pins. Three\
+    \ large holes visible on reverse. Seller claims 76\u2013108 MHz tuning, 5 V supply\
+    \ and 3.5 mm audio port."
+  conflicts:
+  - "Reverse spells the clock SLC. Treat as likely I\xB2C clock pending confirmation.\
+    \ Final character after Y4. is unclear."
+breakout_pcb_width: 30
+breakout_pcb_height: 30
+geometry_evidence: "Expanded seller text explicitly lists PCB size 30 \xD7 30 mm.\
+  \ No tolerance stated."
+observed_interface:
+  reference: Gallery 6 reverse with pins right, antenna symbol upper left.
+  top_down: +5V SDA SLC GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sd52e1e4e7c1c408eb1072bc739f2ecb1W.pdf
+  status: Unverified listing link.
+open_questions:
+- "Check hole centres and diameters, antenna and audio contact order, clock routing,\
+  \ I\xB2C levels, oscillator and connector heights."

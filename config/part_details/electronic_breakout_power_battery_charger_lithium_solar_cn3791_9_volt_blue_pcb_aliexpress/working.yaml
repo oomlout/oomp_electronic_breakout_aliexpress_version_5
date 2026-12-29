@@ -1,0 +1,53 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_charger
+taxonomy_5: lithium
+taxonomy_6: solar
+taxonomy_7: cn3791
+taxonomy_8: 9_volt
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N076
+webpage_aliexpress: https://www.aliexpress.com/item/1005012217950914.html
+part_number_aliexpress: '1005012217950914'
+sources:
+  listing: https://www.aliexpress.com/item/1005012217950914.html
+title: CN3791 solar charger for a 9 V panel
+description: Blue single-cell charger with paired input and battery sockets, status
+  indicators and a four-pad connection row.
+variant: 9V
+identity_evidence: 9V selected in gallery 7 and panel 3. Gallery 2 reverse reads CN3791
+  MPPT Solar Charger v1.0 and has a 9V tick. Four two-pin sockets distinguish this
+  design from the Micro-USB CN3065. Exclude the other voltage options.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012217950914'
+  store: Susan Digital Store
+  selected_variant: 9V
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Photos show an apparent HW-032 legend, R050 shunt, 100 inductor, 47 50V capacitor,
+    OK and CH indicators. Seller describes PH2.0/JST connections and nominal single-cell
+    output.
+  conflicts:
+  - Generic specifications show Rated Voltage 12V for every choice. Option readback,
+    9V badge and reverse tick support 9V. Front photography is reused, so divider
+    population and actual voltage are unverified.
+breakout_pcb_width: 45
+breakout_pcb_height: 20
+geometry_evidence: Panel 1 arrows, gallery 6 and seller dimensions. Long edge horizontal,
+  no tolerance. Seller weight 8.85 g includes leads.
+observed_interface:
+  reference: Gallery 7 component view, pads at top.
+  top_left_to_right: BAT GND GND VCC
+  left: Two BAT sockets
+  right: Two IN sockets
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S5f6fa08f87644ce2a7d3043517466ce3R.pdf
+  status: Unverified listing link.
+open_questions:
+- Check programming resistors, HW marking, charger current, pad and socket geometry,
+  polarity and matching manual.

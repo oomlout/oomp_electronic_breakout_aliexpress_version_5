@@ -9,6 +9,9 @@ from webserver.services.taxonomy_builder import build_part_id, slugify
 
 
 SOURCE = Path("config/part_details")
+# Each single-board intake validates the whole catalogue several times.
+# Use PyYAML's safe libyaml reader when available, with the Python fallback.
+_SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
 TAXONOMY = tuple(taxonomy_key(level) for level in range(1, TAXONOMY_FIELD_COUNT + 1))
 
 
@@ -68,7 +71,7 @@ def load_definitions(root):
     parts = []
     for path in sorted((root / SOURCE).glob("*/working.yaml")):
         try:
-            part = yaml.safe_load(path.read_text(encoding="utf-8-sig"))
+            part = yaml.load(path.read_text(encoding="utf-8-sig"), Loader=_SAFE_LOADER)
             part_id = definition_id(part)
             if path.parent.name != part_id:
                 raise ValidationError(f"Taxonomy requires folder {part_id}.")

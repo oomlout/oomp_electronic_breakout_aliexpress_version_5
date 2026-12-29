@@ -426,7 +426,14 @@ def main(part, plan=False, check=False, presentation=False):
         print("Open this exact item in the visible in-app browser:",values.get("webpage_aliexpress") or "URL MISSING")
         if values.get("listing_selection"):
             selection = values["listing_selection"]
-            print("Select Size =", selection["size"], "and Current Range =", selection["current_range"])
+            if "color" in selection:
+                print("Select Color =", selection["color"])
+            elif "model_number" in selection:
+                print("Select Model Number =", selection["model_number"])
+            elif "single" in selection:
+                print("Confirm no option selectors and one pictured module. Verify case markings.")
+            else:
+                print("Select Size =", selection["size"], "and Current Range =", selection["current_range"])
         print("If unavailable or wrong, log the block and continue in the Terra queue. For single intake, stop and ask for help. For verified variants, check kicad_agents/SUPPLEMENTARY.md for missing evidence.")
         gaps = study_gaps(values)
         if gaps:

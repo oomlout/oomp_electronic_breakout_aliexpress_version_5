@@ -4,10 +4,12 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Transceiver](transceiver/) (1)
+[Transceiver](transceiver/) (3)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [Automatic-direction TTL to RS485 converter](../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_automatic_direction_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](transceiver/automatic_direction/red_pcb/aliexpress) | Listing only |
+|  | [MAX3485 RS485 V2.05 transceiver](../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](transceiver/max3485/v2_05/blue_pcb/aliexpress) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/"><img width="150" alt="MAX485 TTL to RS485 module" src="../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [MAX485 TTL to RS485 module](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/)<br>44 × 14 mm · [Record](transceiver/max485/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_interface_rs485_transceiver_max485_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

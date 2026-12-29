@@ -1,0 +1,22 @@
+# Terra intake for N001–N250
+
+Run from the AliExpress checkout. Read [AGENTS.md](../AGENTS.md), [registration](HOBBY_BREAKOUT_AGENT.md), [source definitions](../config/part_details/README.md), [intake](../AGENT_INGEST.md) and [full ingestion](TERRA_FULL_INGEST.md). For this batch use the commands here in place of the historical numeric rank commands and fixed study queue. The user authorised both stages. Continue past individual failures as in the Terra batch rules.
+
+[Targets](../report/next_250.csv) · [Progress](../report/next_250_progress.md) · [State](../report/next_250_state.json)
+
+```powershell
+function Invoke-Next250 {
+    py -3.12 -X utf8 -m kicad_agents.next_250 @args
+    if ($LASTEXITCODE -ne 0) { throw "Check the current board before advancing" }
+}
+Invoke-Next250 next
+```
+
+The CSV is the ordered input. Its initial status and the optional HTML shortlist decisions are separate from ingestion. Each successful outcome replaces the JSON checkpoint atomically. Run `next` after interruption or a report write failure to reconstruct the report and see the first unfinished target. Never edit a log or CSV to force advancement.
+
+1. Work only on the returned N-number. Read any existing source and check the plan. For relays including timers and controller boards with a relay, follow [the relay instructions](../AGENT_RELAY.md). Open the exact printed AliExpress URL first in the visible in-app browser. Check the live ID, options, zoomed selection, all gallery images and expanded seller sections. Follow [capture](CAPTURE.md) with the OOMP ID once known. An archive or Amazon result cannot verify the primary.
+2. Check physical identity against the current catalogue. If the same design and option are already represented, read the existing definition and use `Invoke-Next250 duplicate N001 --id $existingId --evidence "..." ` with the actual match evidence. Never skip solely on chip name.
+3. For a verified new board, use the reviewed YAML format in the registration guide. Supply real evidence, questions and separate taxonomy levels. Use `Invoke-Next250 define N001 --input build/next_250/N001.yaml` once. The helper assigns intake_queue_id and the listing. Read the saved source and correct it there. If already created, resume from that definition. Run `Invoke-Next250 register N001` to check the single-board plan and populate and verify the selected metadata. A relay stays pending until full review.
+4. For a relay, registration saves the populated source checkpoint and returns the same N-number in the study phase. After an interruption, resume its study without registering it again. Follow [the relay instructions](../AGENT_RELAY.md) and use only that listing. For other boards, start studies once all registrations are accounted for and use [supplementary research](SUPPLEMENTARY.md) after the live primary check. Preserve the initial review. Build with `.\make $id`, run `.\make $id --check` and the study audit. Check the drawings, contact map, renders, STEP, reports and paired READMEs. Use `Invoke-Next250 review N001 --review "..."` with actual endpoint, visual, warning and uncertainty notes. The command repeats package verification and records the source and manifest hashes. Changes reopen the review.
+5. Attempt supported recovery for board-specific problems. Log any unresolved failure with `Invoke-Next250 block N001 --stage "..." --reason "..." --evidence "..." --needed "..."` and continue immediately. For a shared failure such as site verification, leave the board pending and follow the browser handoff. Never substitute items or repeatedly retry blocks.
+6. After drawings change, refresh catalogue documentation under AGENTS.md. When no targets remain, run `Invoke-Next250 finish` to recheck reviewed boards, gallery, navigation and A4 book. Report blocks and recovery needs separately. No Make All, commit or push.

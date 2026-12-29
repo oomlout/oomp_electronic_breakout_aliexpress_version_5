@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: expansion
+taxonomy_5: sensor_shield
+taxonomy_6: v5_0
+taxonomy_7: black_headers
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N057
+webpage_aliexpress: https://www.aliexpress.com/item/1005009288638202.html
+part_number_aliexpress: '1005009288638202'
+sources:
+  listing: https://www.aliexpress.com/item/1005009288638202.html
+title: Sensor Shield V5.0 with black headers
+description: Uno sensor fan-out shield with ground, supply and signal rows, two LCD
+  connectors, reset button and power terminal.
+variant: black
+identity_evidence: Only option black, gallery 7 reads Sensor Shield v5.0. Panel 6
+  explicitly identifies black row pins. Blue board with three holes and two boxed
+  headers differs from the multicolour board in panel 1.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009288638202'
+  store: Keshy Store
+  selected_variant: black
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Panel 4 provides front and reverse. Panel 6 gives 22 g. Other labels include SEL,
+    SD, URF01, APC220 and Bluetooth.
+  conflicts:
+  - Panel 2 diagram appears to reverse COM RX and TX relative to the physical TX RX
+    legends and labels the port RS232. Electrical levels and routing unverified.
+breakout_pcb_width: 56
+breakout_pcb_height: 56
+geometry_evidence: "Gallery 2 lower drawing and panel 2 both label 56 \xD7 56 mm.\
+  \ Exclude multicolour 55 \xD7 58 mm. No tolerances given."
+observed_interface:
+  reference: Gallery 7 with LCD sockets at top, terminal bottom left.
+  digital: AREF GND 13 12 | 11 10 9 8 | 7 6 5 4 | 3 2 1 0
+  analog: A0 A1 A2 A3 A4 A5
+  row_labels: G V S from top, ground supply signal for sensor groups.
+  com: TX RX - +
+  iic: SCL SDA - +
+  power_terminal_top_down: GND VCC
+open_questions:
+- Verify COM, shared peripheral nets, SEL jumper, header geometry, three hole centres
+  and stepped outline from matching black-header type.

@@ -1,0 +1,55 @@
+breakout_pcb_height: 17.2
+breakout_pcb_width: 25
+description: Green charger module with an open SET link, solder connections and status
+  indicator.
+geometry_evidence: Description panel 2 lower figure, component side with SET top right,
+  tolerance unknown.
+identity_evidence: Single TP5100 module. Panel 2 confirms TP5100 1951 and separate
+  unbridged SET pads at upper right. Distinct from the CN3065 and TP4056 modules.
+  No factory two-cell configuration confirmed.
+intake_queue_id: N071
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Panel 2 prints 4.8 V beside SET, conflicting with 8.4 V in panel 1. Panel 2 indicates
+    5–18 V input while rear reads 5–15 V. Indicator colour descriptions also differ.
+    Do not infer a charging configuration from the illustration.
+  item: '1005013762437255'
+  observations:
+  - 220 inductor, SS34, two R100 components, 1101 marking and three additional contacts.
+    The four plated corners are electrical connections.
+  - Panel 1 names a 4 × 4 mm QFN16 package and 4.2/8.4 V modes. Actual charging behaviour
+    untested.
+  selected_variant: Single TP5100 selectable 4.2V / 8.4V module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Electronic Components Specialty Store
+observed_interface:
+  left_top_down: Input negative, input positive at corners
+  reference: Panel 2 upper figure, inductor at left.
+  right_top_down: Battery negative, battery positive at corners
+  set: Visibly open. Function mapping unresolved.
+open_questions:
+- Verify SET circuit and voltage options with matching controller documentation and
+  board traces. Check actual ratings, shunt network, pad spacing and extra contacts.
+part_number_aliexpress: '1005013762437255'
+sources:
+  listing: https://www.aliexpress.com/item/1005013762437255.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_charger
+taxonomy_5: lithium
+taxonomy_6: tp5100
+taxonomy_7: selectable
+taxonomy_8: green_pcb
+taxonomy_9: ''
+title: TP5100 selectable lithium charger
+variant: Single TP5100 selectable 4.2V / 8.4V module
+webpage_aliexpress: https://www.aliexpress.com/item/1005013762437255.html

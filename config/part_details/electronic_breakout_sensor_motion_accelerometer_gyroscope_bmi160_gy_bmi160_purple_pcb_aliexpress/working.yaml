@@ -1,0 +1,60 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer_gyroscope
+taxonomy_6: bmi160
+taxonomy_7: gy_bmi160
+taxonomy_8: purple_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N202
+webpage_aliexpress: https://www.aliexpress.com/item/1005006982538047.html
+part_number_aliexpress: '1005006982538047'
+sources:
+  listing: https://www.aliexpress.com/item/1005006982538047.html
+title: GY-BMI160 six-axis motion sensor
+description: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
+  two holes.
+variant: Single pictured module
+identity_evidence: TENSTAR ROBOT Store single pictured module. G2 underside, G5 BMI160
+  face and D1 dimensioned drawing agree on asymmetric 7+5 rows. Distinct from GY-521
+  and single accelerometer layouts.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006982538047'
+  store: TENSTAR ROBOT Store
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - G1 to G6 include loose header strips, axis graphic, BMI160 silk, four 392 resistors
+    and a five-lead package. G7 is a shop badge.
+  - D2 pin table and circuit include auxiliary bus, interrupts and a regulator. G2
+    read with seven pads on right.
+  conflicts:
+  - "Title 3\u20135 V, prose 3.2\u20136 V, D2 table 3.3\u20136 V and generic regulator\
+    \ specifications conflict. No verified limits."
+open_questions:
+- Confirm chip identity, regulator and pull-up rails, supply limits, board thickness,
+  hole centres and actual pad connections.
+breakout_pcb_width: 18
+breakout_pcb_height: 13
+geometry_evidence: D1 component side BMI160 upright. 18 x 13 mm outline, 2.54 mm pitch,
+  rows 10.16 mm apart. Two 3 mm bores 13.5 mm apart. No tolerance stated. G5 has matching
+  features.
+observed_interface:
+  reference: G2 rear, top to bottom as printed. Reflect before mapping to front.
+  left:
+  - OCS
+  - INT2
+  - INT1
+  - SCX
+  - SDX
+  right:
+  - VIN
+  - 3V3
+  - GND
+  - SCL
+  - SDA
+  - CS
+  - SA0

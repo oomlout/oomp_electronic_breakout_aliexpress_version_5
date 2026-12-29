@@ -1,0 +1,228 @@
+coil_evidence: One blue case marked JQC3F-05VDC-C in gallery 7. Delivered coil unverified.
+components:
+- item: Relay case
+  marking: G7 JQC3F-05VDC-C, blue
+  quantity: 1
+  status: unmatched
+- item: Output terminal block
+  marking: G7 blue, three screws, NO at left
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_3_pin_blue_4ucon_technology_20018
+  quantity: 1
+  status: candidate
+- item: Control terminal block
+  marking: G7 blue, four screws
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_4_pin_blue_4ucon_technology_17570
+  quantity: 1
+  status: candidate
+- item: Micro USB receptacle
+  marking: G7 at left near NO
+  oomp: electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329
+  quantity: 1
+  status: candidate
+- item: Seven-segment display
+  marking: Three digits in G7. 3361AS1-1 in description 4 only.
+  quantity: 1
+  status: unmatched
+- item: Tactile keys
+  marking: G7 shows three caps including SET and STOP. Fourth site obscured. G4 shows
+    four.
+  oomp: electronic_switch_tactile_surface_mount_omron_b3fs_100xp
+  status: candidate
+- item: Regulator-like package
+  marking: G7 U2 with metal tab
+  quantity: 1
+  status: unmatched
+- item: Diodes
+  marking: G7 D1 D2. M7 readable only in description 4.
+  quantity: 2
+  status: unmatched
+- item: Switching device
+  marking: G7 Q1, three leads
+  quantity: 1
+  status: unmatched
+- item: Chip resistors
+  marking: G7 R8 and R10, codes unresolved
+  status: unmatched
+- item: Capacitor
+  marking: G7 C4 near socket
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: G7 LED1 near SET
+  quantity: 1
+  status: unmatched
+- item: Optocoupler candidate
+  marking: G4 four-lead device, description 4 appears L217. Hidden on G7.
+  status: unmatched
+- item: Timer controller
+  marking: Package and code unconfirmed
+  status: unmatched
+description: Programmable timer module with a three-digit display, external trigger
+  and a single switching relay.
+electronics:
+  function: Single channel interval and delay switching.
+  matching_notes: Local 5 mm candidates have 3 and 4 pads in single rows and models.
+    Verify pitch, rotation, pad order, USB tabs and switch package. Rejected local
+    Hongfa HF32F 12 V coil and JQC-3FF 12 V SPST-NO, axial 1N4007G and DIP PC817.
+    No exact display or controller match.
+  placement_assumption: Component-side observations only. No selected reverse available.
+  unknowns: Coil and contact form on delivered board, hidden codes, ground bridge
+    and mechanical fit.
+geometry_evidence: Four corner bores on selected board. Gallery 6 arrows give 3.8
+  by 6.4 cm and 1.7 cm overall for the JZ-801 view. No HW-521 bare dimensions confirmed.
+  Angled option only shows raised screw heads. Neither the PCB-plane pitch test nor
+  a four-edge transfer of solder joints is supported.
+identity_evidence: Color Micro USB loads gallery 7. Blue HW-521, Micro USB by NO,
+  three output screws and four control screws, LED display and tactile controls distinguish
+  it from the existing plain relay modules and the Type-C option.
+intake_queue_id: N170
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Gallery 7 shows HW-521 with JQC3F-05VDC-C and plain hole surrounds. The annotated
+    front has an SRD-05VDC-SL-C and ringed holes. JZ-801 underside cannot establish
+    the selected revision or spare pad count.
+  - Title mentions 5 V trigger. Gallery 2 specifies a range. Coil, trigger and supply
+    are different claims.
+  item: '1005010760426137'
+  observations:
+  - Gallery 7 enlarged. With the three screws at top, NO and HW-521 at left, socket
+    below. JQC3F-05VDC-C on one case. STOP and SET along right. No fitted header or
+    shunt identifiable.
+  - Gallery 1 comparison, 2 parameters, 3 and description 1 wiring, 4 and description
+    2 controls. Seller shows DOWN, UP, SET, STOP, 6–30 V supply or 5 V USB, high trigger
+    3–24 V, dry contacts and claimed optical isolation. Seller load claims of 30 V
+    DC or 220 V AC at 5 A are unverified. No safety or wiring inference.
+  - Gallery 5 and description 3 JZ-801 rear, gallery 6 angled dimensions. Two rear
+    power lands, five unlabeled aligned points and two ground link points. Description
+    4 includes an alternate relay, display, diode and optocoupler closeups. Gallery
+    8 Type-C excluded. No video to check switching symbols.
+  selected_variant: Micro USB
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Aitver Electronics Store
+listing_selection:
+  color: Micro USB
+observed_interface:
+  control:
+  - 6.0–30V · supply input
+  - GND · supply return
+  - Trigger · timer input
+  - GND_T · trigger return, keep distinct
+  orientation: Component side with output screws at top, left to right. G4 and reflected
+    G5 family roles only. Only NO directly legible in G7.
+  output:
+  - NO · open to common at rest
+  - COM · moving contact
+  - NC · connected to common at rest
+  rear: G5 only. GND and +5V pads, unlabelled five sites, GND and gnd-t bridge halves.
+    State and routing unknown.
+  usb: Left entry, seller identifies 5 V input. Mating and data connections unknown.
+open_questions:
+- Obtain an HW-521 Micro USB underside showing both solder rows, USB lands, possible
+  five-point row and ground bridge, plus a scale or bare edge dimensions.
+- Check all terminal legends, coil voltage, key count, continuity, isolation, material,
+  bore diameters, tolerances and enclosure clearance on the physical board.
+part_number_aliexpress: '1005010760426137'
+relay_count: 1
+revision_comparison:
+  basis: Both 800 px photos displayed at 630 by 630. Corners clockwise starting component
+    top left at NO, matched physically on reverse. Four-corner perspective fits to
+    hypothetical 38 by 64 mm, never a physical measurement.
+  rear_g5:
+    bores_px:
+    - - 26
+      - 203
+    - - 23
+      - 453
+    - - 474
+      - 457
+    - - 476
+      - 207
+    corners_px:
+    - - 4
+      - 182
+    - - 2
+      - 477
+    - - 492
+      - 478
+    - - 494
+      - 187
+    estimated_bores_mm:
+    - - 2.68
+      - 2.85
+    - - 34.9
+      - 2.69
+    - - 35.26
+      - 61.6
+    - - 2.63
+      - 61.64
+    input_px:
+    - - 463
+      - 273
+    - - 462
+      - 312
+    - - 462
+      - 351
+    - - 462
+      - 390
+    output_px:
+    - - 34
+      - 289
+    - - 34
+      - 328
+    - - 34
+      - 367
+  result: Offsets agree to about 0.5 mm. Rear pitch about 5.03 and 5.09 mm favours
+    a 5 mm candidate over 3.5 mm. Shared mounting pattern does not verify HW-521 land
+    positions or ground link.
+  selected_g7:
+    bores_px:
+    - - 96
+      - 364
+    - - 198
+      - 217
+    - - 546
+      - 365
+    - - 450
+      - 522
+    corners_px:
+    - - 70
+      - 372
+    - - 190
+      - 198
+    - - 568
+      - 360
+    - - 457
+      - 543
+    estimated_bores_mm:
+    - - 3.17
+      - 2.66
+    - - 35.3
+      - 2.81
+    - - 35.55
+      - 61.51
+    - - 2.85
+      - 61.48
+selector_evidence: Color alone. Clicked Micro USB and read back Micro USB. Type-C
+  USB is separate. No Size or Current Range.
+sources:
+  listing: https://www.aliexpress.com/item/1005010760426137.html
+taxonomy_1: electronic
+taxonomy_10: blue_pcb
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: relay
+taxonomy_5: 1_channel
+taxonomy_6: timer
+taxonomy_7: xy_j02
+taxonomy_8: micro_usb
+taxonomy_9: hw_521
+title: XY-J02 single relay timer · HW-521 Micro USB
+variant: Micro USB
+webpage_aliexpress: https://www.aliexpress.com/item/1005010760426137.html

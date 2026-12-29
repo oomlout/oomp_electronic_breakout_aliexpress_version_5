@@ -1,0 +1,59 @@
+breakout_pcb_height: 18
+breakout_pcb_width: 41
+description: Blue analogue and digital switch board with 16 channel contacts opposite
+  eight signal, address, enable and supply contacts.
+geometry_evidence: Gallery 6 and panel 1 give 41 mm along the 16 contacts and 18 mm
+  across the board. Component side up, two bores at top, C15 at lower left. Seller
+  nominal only. Tolerance unknown.
+identity_evidence: Selected 1pcs. Galleries 2-6 and description panel 1 agree on a
+  blue board, two holes flanking the shorter row, a 24-lead IC and 16-Channel Analog
+  Multiplexer legend.
+intake_queue_id: N005
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Gallery 1 has distorted lettering and a different package. Use gallery 5 and panel
+    1. Pin summary says DIG but photo and prose say SIG.
+  - Specifications classify as a voltage regulator and give -40 to +85 degrees C.
+    Description says -55 to +125 degrees C. Neither verified.
+  item: '1005013760303966'
+  observations:
+  - Gallery 3 shows the bare back, galleries 4-5 show unpopulated pads, square GND,
+    a resistor marked 103 and a small component across the supply. IC marking appears
+    HC4067, full suffix uncertain.
+  - Panel 1 describes bidirectional switching between GND and VCC, 2-6 V operation,
+    70 ohm on resistance and 6 ns break before make at 4.5 V. Seller claims only.
+  selected_variant: 1pcs
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: ZC Technology Store
+observed_interface:
+  functions: Panel 1 identifies SIG as common, S0-S3 as binary address, EN high as
+    disconnect, C0-C15 as selectable channels, VCC and GND as supply and return.
+  lower: C15 C14 C13 C12 C11 C10 C9 C8 C7 C6 C5 C4 C3 C2 C1 C0
+  reference: Gallery 5 and panel 1 front, left to right.
+  upper: SIG S3 S2 S1 S0 EN VCC GND
+open_questions:
+- Derive bore centres and diameter, both pitches, row offsets and thickness. Confirm
+  IC suffix, enable polarity, resistor connection and ratings.
+part_number_aliexpress: '1005013760303966'
+sources:
+  listing: https://www.aliexpress.com/item/1005013760303966.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: multiplexer
+taxonomy_5: cd74hc4067
+taxonomy_6: 16_channel
+taxonomy_7: blue_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: CD74HC4067 16-channel multiplexer
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013760303966.html

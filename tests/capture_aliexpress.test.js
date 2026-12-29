@@ -33,6 +33,21 @@ test("only listing media and seller description are captured",async()=>{
     assert.equal(record.description,"Seller diagram")
     assert.deepEqual(record.files.first,["gallery-01","selected-01","description-01"])
 })
+test("empty storefront needs one visible link matching the explicit seller line",async()=>{
+    const tab=listing(), pw=tab.playwright
+    const {evaluate,domSnapshot,locator}=pw
+    const link=(innerText,height=12)=>({innerText,getBoundingClientRect:()=>({height})})
+    const links=[link("Store A"),link("Store B",0)]
+    pw.evaluate=async()=>({...await evaluate(),seller:undefined})
+    pw.domSnapshot=async()=>await domSnapshot()+'\n- text: The seller of this item is\n- link "Store A":'
+    pw.locator=s=>s.includes("showcredential")?{evaluateAll:fn=>fn(links)}:locator(s)
+    const read=async()=>JSON.parse(await capture(tab,url,"2 Way, 12V"))
+    assert.equal((await read()).seller,"Store A")
+    links.push(link("Store B"))
+    await assert.rejects(read,/seller/)
+    links.shift()
+    await assert.rejects(read,/seller/)
+})
 test("embedded seller table keeps photo order and downloads the measured panel",async()=>{
     const tab=listing(), pw=tab.playwright, original=pw.locator
     let normal=[],downloads=0

@@ -1,0 +1,54 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_charger
+taxonomy_5: lithium
+taxonomy_6: solar
+taxonomy_7: cn3065
+taxonomy_8: micro_usb
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N053
+webpage_aliexpress: https://www.aliexpress.com/item/1005013139397007.html
+part_number_aliexpress: '1005013139397007'
+sources:
+  listing: https://www.aliexpress.com/item/1005013139397007.html
+title: CN3065 Solar Charger V1.0
+description: Blue single-cell solar charging board with Micro-USB, three two-pin sockets
+  and two pairs of solder pads.
+variant: Single CN3065 Solar LiPo Charger
+identity_evidence: "Single module. Description photos 1\u20132 read Solar Charger\
+  \ v1.0 and TB:IOTMCU. SOLAR, SYS OUT and BATT IN connectors distinguish this from\
+  \ the TP4056 USB-C board."
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013139397007'
+  store: Estardyn Flagship Store
+  selected_variant: Single CN3065 Solar LiPo Charger
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Seller claims CN3065, 4.4\u20136 V solar input, 500 mA maximum charging and PH2.0\
+    \ connectors. OK and CH indicator legends and two SS14 markings visible. No dedicated\
+    \ mounting holes apparent."
+  conflicts:
+  - U1 short top mark does not independently identify the IC. MPPT wording and short-circuit
+    protection remain seller claims.
+breakout_pcb_width: 39.8
+breakout_pcb_height: 20
+geometry_evidence: "Gallery 2 back view gives 39.8 \xD7 20 mm. Long side horizontal.\
+  \ Tolerance unknown."
+observed_interface:
+  reference: Panel 1 components up, USB at upper left. Socket order top to bottom
+    as printed, pads left to right.
+  lower_left: SOLAR + -
+  upper_right: SYS OUT - +
+  lower_right: BATT IN - +
+  bottom_pads: + - | - +
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sc1864e48ac744cf0a4e9657452563b06f.pdf
+  status: Unverified listing link.
+open_questions:
+- Check IC marking and charge network, connector pitch, pin-one numbering, pad functions,
+  USB tabs and projection. Verify manual revision.

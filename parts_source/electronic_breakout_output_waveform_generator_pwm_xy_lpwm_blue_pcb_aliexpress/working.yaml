@@ -1,0 +1,55 @@
+breakout_pcb_height: 32
+breakout_pcb_width: 52
+description: Adjustable PWM source with an LCD, frequency and duty buttons and serial
+  control.
+geometry_evidence: Gallery 4 arrows, buttons below, nominal mm no tolerance.
+identity_evidence: Single XY-LPWM module. Gallery 3 FREQ and DUTY key pairs, power
+  and output banks on opposite sides. Separate from AD9833 DDS and MOSFET switches.
+intake_queue_id: N137
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Two PWM pads do not establish two independent outputs. Power bank inner positions
+    lack individual labels.
+  item: '1005009718608121'
+  observations:
+  - Gallery 2 shows four corner holes, two unmarked ICs, inner pad groups, J3 and
+    a 1001 resistor. Seller specifies 1 Hz–150 kHz and serial 9600 8N1.
+  selected_variant: XY-LPWM LCD generator module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: Module Maker Space Co., Ltd Store
+observed_interface:
+  left_lower_j3: GND TXD RXD
+  left_upper: VIN+ ? ? VIN−
+  reference: Gallery 3 button face top to bottom. Rear J3 read from square pad in
+    gallery 2.
+  right: PWM PWM GND GND
+open_questions:
+- Verify bore geometry, pad pitch and offsets, LCD and button heights, IC identities,
+  duplicated terminals and serial voltage.
+part_number_aliexpress: '1005009718608121'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S8c9410d00c7f4bb69320ffc08490a036s.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005009718608121.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: waveform_generator
+taxonomy_5: pwm
+taxonomy_6: xy_lpwm
+taxonomy_7: blue_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: XY-LPWM LCD pulse generator
+variant: XY-LPWM LCD generator module
+webpage_aliexpress: https://www.aliexpress.com/item/1005009718608121.html

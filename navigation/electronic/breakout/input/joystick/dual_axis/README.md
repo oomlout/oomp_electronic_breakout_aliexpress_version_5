@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Ky 023](ky_023/) (1)
+[Ky 023](ky_023/) (1) · [Ps2](ps2/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
 | <a href="../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/"><img width="150" alt="KY-023 dual-axis joystick, black PCB" src="../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [KY-023 dual-axis joystick, black PCB](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/)<br>33.1 × 26.1 mm · Provisional scale · 2.54 mm pitch assumed · [Record](ky_023/black_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_input_joystick_dual_axis_ky_023_black_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [Keyestudio KS0153 joystick shield V1.A](../../../../../../config/part_details/electronic_breakout_input_joystick_dual_axis_ps2_uno_shield_keyestudio_ks0153_v1_a_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](ps2/uno_shield/keyestudio/ks0153/v1_a/black_pcb/aliexpress) | Listing only |

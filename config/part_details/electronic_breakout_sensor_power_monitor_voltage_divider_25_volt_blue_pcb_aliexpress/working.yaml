@@ -1,0 +1,50 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: power_monitor
+taxonomy_5: voltage_divider
+taxonomy_6: 25_volt
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N024
+webpage_aliexpress: https://www.aliexpress.com/item/1005010450692318.html
+part_number_aliexpress: '1005010450692318'
+sources:
+  listing: https://www.aliexpress.com/item/1005010450692318.html
+title: Voltage Sensor 0-25 V divider
+description: Passive two-resistor divider on a blue rectangular board with a two-way
+  terminal and three-pin header.
+variant: 1PCS
+identity_evidence: 1PCS in gallery 7. Gallery 5 reads Voltage Sensor and VCC<25V,
+  with a large central hole surrounded by eight smaller features. Rear gallery 6 reads
+  MH-Electron.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010450692318'
+  store: STEM Hub Store
+  selected_variant: 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 3 and 5 top view with terminal left. Upper resistor 3002 and lower 7501
+    imply nominal 30 kOhm and 7.5 kOhm. Ratio 7.5/(30+7.5) = 0.2 matches seller claim.
+    Confirm connections and tolerances.
+  - Galleries 1-2 and 8-10 are multipacks. Gallery 4 perspective shows the fitted
+    terminal and straight pins. Panel 4 reverse reads 10123W150075.
+  conflicts:
+  - Description claims 25 V range for a 5 V ADC and 16.5 V for 3.3 V ADC, while PCB
+    reads VCC<25V. No verified limit. Seller calls + a supply and uses ambiguous input
+    polarity language. Confirm continuity.
+observed_interface:
+  reference: Gallery 5 component side terminal at left, both read top down.
+  terminal: GND VCC
+  header: S + -
+  functions: Seller identifies S as analogue output and - as ground. Check + and terminal
+    relationship.
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S5ddfe7f0704d451eac69e4cf3508f290H.pdf
+  status: Unverified listing link.
+open_questions:
+- Measure board, central bore and surrounding small features separately. Verify terminal
+  and header pitches, polarity, + connection and resistor power limits.

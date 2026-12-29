@@ -1,0 +1,56 @@
+breakout_pcb_height: 17.5
+breakout_pcb_width: 23
+description: USB UART adapter with selectable supply and configurable handshake connection
+  on a six-way socket.
+geometry_evidence: Gallery 4 arrows parallel to PCB edges. Micro USB left, nominal
+  mm. Verify limits and tolerance.
+identity_evidence: Single option. Gallery 1 CH340G IC and Micro USB, gallery 2 CH340
+  WEMOS.CC reverse with six-way socket. No ESP-01 socket, distinct from CH340G programmer
+  and FT232RL/CP2102 adapters.
+intake_queue_id: N108
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Description panel 1 photos show HW-694 instead of WEMOS.CC. Do not transfer link
+    defaults, socket details or geometry between revisions.
+  item: '1005012641462096'
+  observations:
+  - Gallery 4 shows two indicators, metal crystal, R/C link and compact regulator.
+    Gallery 2 has 5V and 3V3 solder selection. No mounting holes evident.
+  selected_variant: CH340G Micro USB adapter, sole pictured board
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: JIE XIN Co.,LTD
+observed_interface:
+  reference: Gallery 1 component face USB left, socket right, top to bottom.
+  row: DTR RX TX VCC R/C GND
+  signals: Data terminal ready, receive, transmit, supply, selectable RTS or CTS,
+    ground.
+open_questions:
+- Confirm fitted socket pitch, USB cutout, connector overhangs, default links, VCC
+  selection versus UART levels and regulator identity.
+part_number_aliexpress: '1005012641462096'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S9186aae35b8149c2a79a0416f0850cbby.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005012641462096.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: usb_serial
+taxonomy_5: ch340g
+taxonomy_6: micro_usb
+taxonomy_7: black_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: CH340G Micro USB serial adapter
+variant: CH340G Micro USB adapter, sole pictured board
+webpage_aliexpress: https://www.aliexpress.com/item/1005012641462096.html

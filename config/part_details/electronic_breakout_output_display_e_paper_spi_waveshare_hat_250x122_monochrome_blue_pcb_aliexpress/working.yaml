@@ -1,0 +1,56 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: e_paper
+taxonomy_6: spi
+taxonomy_7: waveshare
+taxonomy_8: hat
+taxonomy_9: 250x122
+taxonomy_10: monochrome
+taxonomy_11: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N023
+webpage_aliexpress: https://www.aliexpress.com/item/1005009775360157.html
+part_number_aliexpress: '1005009775360157'
+sources:
+  listing: https://www.aliexpress.com/item/1005009775360157.html
+title: Waveshare 2.13 inch monochrome e-Paper HAT
+description: Blue SPI carrier for a black and white 250 by 122 display with Raspberry
+  Pi socket, flex connection and cable port.
+variant: 2.13 e-paper Hat
+identity_evidence: Selected 2.13 e-paper Hat in gallery 14, marked black and white
+  250 x 122 with cable and hardware. Gallery 3 shows it stacked, 7 shows the rear.
+  Exclude case, raw displays and B variants.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009775360157'
+  store: Raspberry Pi Discount Store
+  selected_variant: 2.13 e-paper Hat
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Panels 38-39 show 2.13inch e-Paper HAT Rev2.1, 2x20 socket, eight-pin cable connector,
+    flex and voltage translator. BS resistor at 0 selects four-line SPI, 1 selects
+    three-line. No independent mounting bores apparent.
+  - Panel 45 black and white HAT row lists 48.55 x 23.70 mm display, two greys, partial
+    refresh and 2 s full. Specification claims partial in 0.3 s and 3.3 V or 5 V.
+  conflicts:
+  - Opening description refers to raw panel without PCB. Gallery 14 explicitly selects
+    the HAT. Rev2.1 is the pictured carrier marking and does not identify the glass
+    or firmware revision.
+breakout_pcb_width: 65
+breakout_pcb_height: 30.2
+geometry_evidence: Panel 45 outline for black and white HAT, two greys 250 x 122.
+  Landscape rear from panel 38, flex left, Pi socket down. Confirm bare edges and
+  tolerances before use.
+observed_interface:
+  reference: Panel 38 rear upper connector from left to right.
+  row: VCC GND DIN CLK CS DC RST BUSY
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S84b26973f8174af5a505a759b2e2d97a4.pdf
+  status: Unverified listing link.
+open_questions:
+- Check rear revision on shipped option, panel controller, connector positions, header
+  offset, flex, standoff fit and mounting method.

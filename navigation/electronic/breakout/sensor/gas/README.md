@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Mq 2](mq_2/) (1)
+[Mq 135](mq_135/) (1) · [Mq 2](mq_2/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [MQ-135 Flying-Fish sensor module](../../../../../config/part_details/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress/working.yaml)<br>20 × 32 mm · [Record](mq_135/flying_fish/blue_pcb/aliexpress) | Listing only |
 | <a href="../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/"><img width="150" alt="MQ-2 gas sensor module" src="../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [MQ-2 gas sensor module](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/)<br>20 × 32 mm · [Record](mq_2/flying_fish/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_sensor_gas_mq_2_flying_fish_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

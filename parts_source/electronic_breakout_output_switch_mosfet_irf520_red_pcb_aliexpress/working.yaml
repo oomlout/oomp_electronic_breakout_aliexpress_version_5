@@ -1,0 +1,59 @@
+breakout_pcb_height: 25.6
+breakout_pcb_width: 33.4
+description: Red switch board with an upright tabbed IRF520, two blue screw terminal
+  pairs and a three-way right-angle control header.
+geometry_evidence: Description and panel 1 arrows. Component side with terminals at
+  top, 33.4 mm across, 25.6 mm high. Excludes protruding control pins. Tolerances
+  unknown.
+identity_evidence: Gallery 1 enlarged reads IRF520 and gallery 2 shows MH and MOS
+  Module. Two side bores and one tabbed transistor distinguish this board from XY-MOS
+  V921.
+intake_queue_id: N026
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Panel 1 omits the side bores visible on the board. Gate drive, thermal performance
+    and VCC wiring need independent checks.
+  item: '4001177031942'
+  observations:
+  - Gallery 2 shows an indicator between two resistors that appear marked 102. Gallery
+    3 shows the packaged module. Panel 1 gives the terminal layout.
+  - Seller advertises active high PWM, 3.3 or 5 V control, 0-24 V load and below 5
+    A with heatsink above 1 A. These are unverified claims, not design limits.
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: Stlxy Official Store
+observed_interface:
+  bottom: SIG VCC GND
+  reference: Description panel 1 with terminal screws along top, left to right. Gallery
+    2 confirms the lower row.
+  top: V+ V- | VIN GND
+open_questions:
+- Check terminal pitch and orientation, bore centres and diameters, tab height, control
+  routing, on resistance at actual gate drive and thermal limits.
+part_number_aliexpress: '4001177031942'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S06b00808f9044a08b0a33f710b90836aO.pdf
+sources:
+  listing: https://www.aliexpress.com/item/4001177031942.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: switch
+taxonomy_5: mosfet
+taxonomy_6: irf520
+taxonomy_7: red_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: IRF520 MOS driver module
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/4001177031942.html

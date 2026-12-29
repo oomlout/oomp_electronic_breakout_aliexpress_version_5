@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: power_monitor
+taxonomy_5: current_voltage
+taxonomy_6: ina260
+taxonomy_7: mrs150a
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N161
+webpage_aliexpress: https://www.aliexpress.com/item/1005009749471993.html
+part_number_aliexpress: '1005009749471993'
+sources:
+  listing: https://www.aliexpress.com/item/1005009749471993.html
+title: INA260 MRS150A power monitor
+description: Square I2C current and bus voltage monitor with address links, alert
+  output and two unfitted current terminals.
+variant: Single INA260 Power Sensor with loose eight-pin header
+identity_evidence: Sole board. Gallery 2 rear reads INA260 and MRS150A, gallery 3
+  front shows 16 leads and no external shunt. Distinct from red INA219 and CJMCU-226.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009749471993'
+  store: Shenzhen icstation Co. Ltd.
+  selected_variant: Single INA260 Power Sensor with loose eight-pin header
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Gallery 3 shows two mounting holes flanking Vin+ and Vin-, solder links A0, A1
+    and VB, and separate eight-pin strip. Rear specifies 0 to 36 V bus and 15 A max,
+    unverified connector and trace capability.
+  conflicts:
+  - Rear reads 3 to 5 V logic, seller specifies 3.3 to 5 V. Product height 2 mm is
+    not established PCB thickness.
+breakout_pcb_width: 23
+breakout_pcb_height: 23
+geometry_evidence: Seller product size 23 x 23 x 2 mm. Square outline consistent with
+  gallery 3, loose header excluded. No tolerance specified.
+observed_interface:
+  reference: Gallery 3 component side left to right
+  top:
+  - Vin+
+  - Vin-
+  bottom:
+  - Vcc
+  - GND
+  - SCL
+  - SDA
+  - Alert
+  - VBus
+  - Vin+
+  - Vin-
+open_questions:
+- Check IC marking, VB connection, address defaults, current routing and ratings,
+  pitch, thickness, corner radii, mounting geometry and terminal footprint.

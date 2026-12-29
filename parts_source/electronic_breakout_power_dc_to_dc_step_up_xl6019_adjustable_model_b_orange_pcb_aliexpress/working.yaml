@@ -1,0 +1,67 @@
+breakout_pcb_height: 28
+breakout_pcb_width: 50
+description: Adjustable step-up converter with two blue screw terminals, a single
+  330-marked inductor and a multi-turn trimmer.
+geometry_evidence: D5 upper diagram alone applies. 50 × 28 mm with four 3 mm bores
+  on 43 × 21 mm centres. Edges appear roughly symmetric, offsets require confirmation.
+  No tolerances stated.
+hole_diameter_mm: 3
+identity_evidence: Model B and 3-40V readback, selected G7. XL6019E1 case, orange
+  board, four bores and one inductor match D3–5 and rear D7 DC-DC STEP-UP. Distinct
+  from the smaller MT3608 and two-inductor buck-boost board.
+intake_queue_id: N193
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - G3 reverses A and B captions versus selected image, G2, G4, D3–4 and D7. G7 writes
+    V for recommended current. No operating limits verified.
+  item: '1005009476437304'
+  observations:
+  - D4 shows M7 and SS34 markings, M 103 trimmer, 220 35V and 100 50V cans. D7 rear
+    shows terminal joints and separate small square edge lands near IN+, IN−, OUT+
+    and OUT−.
+  - Description explicitly identifies Model B as asynchronous non-isolated boost.
+    Model A enable function and dimensions excluded.
+  selected_variant: Model B, 3-40V
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Linked PDF saved separately through the listing.
+  store: Motor Star Store
+observed_interface:
+  left:
+  - OUT+
+  - OUT-
+  mounting_span_mm:
+  - 43
+  - 21
+  orientation: D5 upper component side with trimmer up, left and right rows top down.
+    D7 rear mirrored horizontally.
+  right:
+  - IN+
+  - IN-
+open_questions:
+- Verify mounting offsets and thickness, exposed edge lands, actual terminal pitch
+  and polarity, operating and thermal limits.
+part_number_aliexpress: '1005009476437304'
+seller_manual:
+  status: Generic power supply sheet, no Model B detail.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sf8bc50b52bd2486d8f58bdc3aa850b21N.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005009476437304.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: dc_to_dc
+taxonomy_5: step_up
+taxonomy_6: xl6019
+taxonomy_7: adjustable
+taxonomy_8: model_b
+taxonomy_9: orange_pcb
+title: XL6019 adjustable boost converter · Model B
+variant: Model B, 3-40V
+webpage_aliexpress: https://www.aliexpress.com/item/1005009476437304.html

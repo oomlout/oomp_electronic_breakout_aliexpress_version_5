@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../)
 
-[Spi](spi/) (1)
+[Spi](spi/) (1) · [Transceiver](transceiver/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
 | <a href="../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/"><img width="150" alt="MCP2515 and TJA1050 CAN bus interface" src="../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [MCP2515 and TJA1050 CAN bus interface](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/)<br>28 × 40 mm · [Record](spi/mcp2515/tja1050/blue_pcb/aliexpress/) | [Reference](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../parts/electronic_breakout_interface_can_bus_spi_mcp2515_tja1050_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |
+|  | [SN65HVD230 CAN transceiver](../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](transceiver/sn65hvd230/vp230/blue_pcb/aliexpress) | Listing only |

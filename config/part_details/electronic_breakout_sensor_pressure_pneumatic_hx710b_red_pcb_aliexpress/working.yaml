@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: pressure
+taxonomy_5: pneumatic
+taxonomy_6: hx710b
+taxonomy_7: red_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N159
+webpage_aliexpress: https://www.aliexpress.com/item/1005012408575051.html
+part_number_aliexpress: '1005012408575051'
+sources:
+  listing: https://www.aliexpress.com/item/1005012408575051.html
+title: HX710B pneumatic pressure sensor
+description: Hose-port pressure sensor and eight-lead ADC with four header pads on
+  a red PCB with mounting ears.
+variant: Single HX710B pressure sensor module
+identity_evidence: Single item. Gallery 1 shows AVIA HX710B, gallery 4 confirms pressure
+  port and six sensor legs. Different from HX711 load cell module.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012408575051'
+  store: EstarDyn Factory Store
+  selected_variant: Single HX710B pressure sensor module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Seller panel 1 describes a 5 k\u03A9 bridge, 0 to 40 kPa, 2.5 mm hose and 3.3\
+    \ to 5 V. Raw readings require calibration."
+  - Gallery 2 shows loose straight and angled strips. Gallery 6 shows two additional
+    small openings behind the sensor.
+  conflicts:
+  - Panel 1 states 19 x 18 mm but 18 mm arrows stop at straight body while image proportions
+    suggest overall span across ears. Do not infer centres or body height from arrows.
+breakout_pcb_width: 19
+breakout_pcb_height: 18
+geometry_evidence:
+  source: Description 1 Product Size with port left. Provisional nominal envelope,
+    18 mm span ambiguous. Manual measurements without tolerance.
+  fixing_hole_diameter_mm: 2
+  fixing_holes: 2
+observed_interface:
+  reference: Gallery 4 component side, port at left, right pads top down
+  pins:
+  - GND
+  - SCK
+  - OUT
+  - VCC
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sde53b385c9f24bd5baef024a60d38d11t.pdf
+  status: Unverified listing link.
+open_questions:
+- Resolve tab radii, straight body height and overall height, fixing centres, header
+  pitch, thickness, sensor code, hose clearance and two small openings.

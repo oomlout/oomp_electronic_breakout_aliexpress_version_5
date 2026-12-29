@@ -1,0 +1,57 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: expansion
+taxonomy_5: data_logger
+taxonomy_6: uno_shield
+taxonomy_7: xd_204
+taxonomy_8: v1_0
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N047
+webpage_aliexpress: https://www.aliexpress.com/item/1005012641224402.html
+part_number_aliexpress: '1005012641224402'
+sources:
+  listing: https://www.aliexpress.com/item/1005012641224402.html
+title: XD-204 V1.0 Uno data logging shield
+description: Stackable board with full-size SD socket, clock circuitry, coin-cell
+  holder and plated prototyping area.
+variant: Single XD-204 data logger shield
+identity_evidence: Single XD-204 listing. Reverse in gallery 2 and panel 3 reads Data
+  logging shield V1.0. The SD slot, crystal and empty holder together distinguish
+  this from standalone storage or RTC modules.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012641224402'
+  store: JIE XIN Co.,LTD
+  selected_variant: Single XD-204 data logger shield
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Panel 1 shows four stacking headers, a pink reset switch and a large pad field.
+    Gallery 1 shows an apparent 74HC125 marking and separate eight-lead device.
+  - Seller describes a level converter and 3.3 V regulator, RTC backup, FAT16 and
+    FAT32 support.
+  conflicts:
+  - Face carries an additional apparent V1208 mark. Confirm before using revision-specific
+    drawings. Clock IC suffix and battery inclusion unverified.
+breakout_pcb_width: 68.6
+breakout_pcb_height: 53.5
+geometry_evidence: Gallery 5 and description 1, SD slot right and prototyping area
+  left. Nominal board dimensions, no tolerance.
+observed_interface:
+  reference: Seller panel 1, left to right, SD socket on right.
+  upper_header_counts:
+  - 6
+  - 8
+  lower_header_counts:
+  - 8
+  - 10
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sf4c3c6a5ee7c477eb7e2be453b4fe311W.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm RTC and logic IC identities, header offsets and order including SPI and
+  chip select, nonrectangular outline, card and battery clearances and reverse hole
+  purposes.

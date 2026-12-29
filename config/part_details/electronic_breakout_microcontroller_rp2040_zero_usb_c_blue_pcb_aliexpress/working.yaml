@@ -1,0 +1,45 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: rp2040
+taxonomy_5: zero
+taxonomy_6: usb_c
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N029
+webpage_aliexpress: https://www.aliexpress.com/item/1005010768723373.html
+part_number_aliexpress: '1005010768723373'
+sources:
+  listing: https://www.aliexpress.com/item/1005010768723373.html
+title: RP2040-Zero with USB-C and loose headers
+description: Compact blue RP2040 board with castellations on three edges, BOOT and
+  RESET switches and rear solder lands.
+variant: 1PCS
+identity_evidence: Selected 1PCS in gallery 7. RP2040-Zero and V1083 markings, USB-C
+  and two white switches with central LED. Three edge rows and a reverse processor
+  distinguish this from Pico.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010768723373'
+  store: Good Luck Electronic Products Store
+  selected_variant: 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Gallery 1 and 8-9 are multipacks. Galleries 2-4 show loose 9, 9 and 5 way strips
+    and rear lands. No separate mounting holes apparent.
+  - Panel 7 identifies RP2040, W25Q16JVUXIQ 2 MB flash, WS2812 and ME621 regulator.
+    Verify actual chip markings. Panel 6 assigns GP16 to RGB data and GP26-29 to ADC0-3.
+  conflicts:
+  - Panel 6 prints GP51 between GP22 and GP20. Do not silently renumber. Some SPI
+    bus names look inconsistent.
+observed_interface:
+  reference: Panel 6 USB up, switch side facing viewer. Sides downwards, bottom left
+    to right excluding corners.
+  left: 5V GND 3V3 29 28 27 26 15 14
+  bottom: 13 12 11 10 9
+  right: 0 1 2 3 4 5 6 7 8
+  rear_top_down_as_printed: GND GP25 GP24 GP23 GP22 GP51 GP20 GP19 GP18 GP17
+open_questions:
+- Verify GPIO map against V1083, including inner lands and SPI roles. Check contact
+  pitch, castellations, outline, USB projections and rear component clearance.

@@ -1,0 +1,62 @@
+breakout_pcb_height: 27.4
+breakout_pcb_width: 13.2
+description: Sub-GHz serial transceiver with five host contacts, a miniature antenna
+  socket and an alternative spring antenna pad.
+geometry_evidence: Gallery 2 and description 10 drawing, corroborated by panel 5.
+  Antenna up, host row down. Tolerances unknown.
+identity_evidence: HC-12 5PCS. Panel 1 reverse reads HC-12 and www.hc01.com. Five
+  castellated contacts, HC logo and ANT1 socket match the gallery, distinct from the
+  SPI CC1101 board. One module modelled per pack.
+intake_queue_id: N054
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Panel 5 gives 3.2–5.5 V operating voltage but panel 11 gives 3.3–5 V input. Range
+    and power claims are unverified.
+  item: '1005012000106568'
+  observations:
+  - Seller table 5 lists 433.4–473.0 MHz and 4 mm assembly height. Panel 10 marks
+    the separate spring length 25.5 mm.
+  - Panel 11 labels ANT1 IPEX20279-001E-03, ANT2 for spring, adjacent ground pads
+    and a separate NC fixing pad.
+  selected_variant: HC-12 5PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: RJD Tech Store
+observed_interface:
+  left_to_right: VCC GND RXD TXD SET
+  reference: Panel 11 component side, bottom edge from left.
+  signals:
+    GND: Common ground
+    RXD: UART input
+    SET: Active-low AT command mode
+    TXD: UART output
+    VCC: Supply input
+open_questions:
+- Confirm pad centres, castellations, NC fixing, antenna keepout and socket, IC markings,
+  voltage range and radio revision.
+part_number_aliexpress: '1005012000106568'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S4f6550bcbefb4d4b89009ba3305a79b3U.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005012000106568.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: wireless
+taxonomy_4: rf_transceiver
+taxonomy_5: uart
+taxonomy_6: hc_12
+taxonomy_7: 433_mhz
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: HC-12 UART radio module
+variant: HC-12 5PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012000106568.html

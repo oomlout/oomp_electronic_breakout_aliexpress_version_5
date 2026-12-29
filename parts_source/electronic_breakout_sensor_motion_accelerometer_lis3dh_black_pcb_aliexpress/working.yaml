@@ -1,0 +1,58 @@
+breakout_pcb_height: 8.8
+breakout_pcb_width: 28
+description: Motion sensor with I²C or SPI, two interrupt outputs and three analogue
+  inputs.
+geometry_evidence:
+  hole_count: 2
+  hole_horizontal_spacing_mm: 22.8
+  source: Description 7 dimension drawing, component face header at top. Nominal mm,
+    no tolerance.
+hole_diameter_mm: 3
+identity_evidence: Single module. Gallery 1 WAVGAT back and gallery 3 LIS3DH face
+  show eleven pads, two mounting holes and an address jumper. Distinct from the eight-pin
+  GY-291.
+intake_queue_id: N096
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Description 4 gives 9 mm, detailed panel 7 gives 8.8 mm. Panel 7 repeats SCL where
+    photos and signal table indicate SDO.
+  item: '1005012341609214'
+  observations:
+  - With row above sensor, X points right, Y up and Z out of board. Seller table specifies
+    3.3 V input and 0x18 closed, 0x19 open, leave open for SPI.
+  - Gallery 2 loose strip. Description 4 labels weight 1.2 g.
+  selected_variant: LIS3DH three-axis accelerometer, single pictured board
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: WAVGAT authorization Store
+observed_interface:
+  reference: Gallery 3 rotated with header along top, left to right. Description 8
+    functions.
+  row: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+  signals: ADC3–1 inputs, FIFO/motion and secondary interrupts, SPI select, SPI MISO,
+    I2C data or MOSI, I2C or SPI clock, return, supply.
+open_questions:
+- Check mounting offsets, actual short dimension, PCB thickness, header pitch and
+  clearances. Verify fitted parts and address strap.
+part_number_aliexpress: '1005012341609214'
+sources:
+  listing: https://www.aliexpress.com/item/1005012341609214.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer
+taxonomy_6: lis3dh
+taxonomy_7: black_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: WAVGAT LIS3DH three-axis accelerometer
+variant: LIS3DH three-axis accelerometer, single pictured board
+webpage_aliexpress: https://www.aliexpress.com/item/1005012341609214.html

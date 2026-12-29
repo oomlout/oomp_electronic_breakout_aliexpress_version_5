@@ -1,0 +1,52 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: environmental
+taxonomy_5: pressure_temperature
+taxonomy_6: bmp180
+taxonomy_7: gy_68
+taxonomy_8: double_hole
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N188
+webpage_aliexpress: https://www.aliexpress.com/item/1005007935373624.html
+part_number_aliexpress: '1005007935373624'
+sources:
+  listing: https://www.aliexpress.com/item/1005007935373624.html
+title: GY-68 BMP180 double-hole pressure sensor
+description: "Digital barometric pressure and temperature sensor with two mounting\
+  \ bores, regulator and five I\xB2C and power contacts."
+variant: GY68 Double hole
+identity_evidence: GY68 Double hole selected, G7. Blue five-hole signal row, two large
+  bores flanking the metal sensor and loose strip. G4 rear confirms two distinct layouts.
+  Exclude G8 single-hole four-contact carrier and the purple BMP280 family.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005007935373624'
+  store: NUORMK Wholesale Store
+  selected_variant: GY68 Double hole
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Gallery 6 dimensions apply to the same five-hole face as G7. Two 472 resistors,
+    SOT-style three-lead package and a vented metal case.
+  - Seller names BMP180. The can suffix is indistinct. Gallery 4 GY-68 rear silk is
+    on the other board.
+  conflicts:
+  - Description 1 shows only four J1 contacts and VIN. Double-hole silk shows five
+    including VCC and 3.3. Do not transfer the drawing or assume power direction.
+open_questions:
+- Check sensor marking, regulator and 3.3 contact role, pitch and bore locations,
+  thickness and component clearance.
+breakout_pcb_width: 13.5
+breakout_pcb_height: 15
+geometry_evidence: G6 seller arrows along the two-hole edge 13.5 mm and from sensor
+  to header 15 mm. Orient five pads at top. Tolerance unlisted.
+observed_interface:
+  orientation: G7 component face with row at top, sensor below. Loose five-pin strip.
+  row:
+  - VCC
+  - GND
+  - SCL
+  - SDA
+  - '3.3'

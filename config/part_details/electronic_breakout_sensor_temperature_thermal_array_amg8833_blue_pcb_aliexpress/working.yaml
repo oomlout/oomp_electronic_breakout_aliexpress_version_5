@@ -1,0 +1,53 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: thermal_array
+taxonomy_6: amg8833
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N156
+webpage_aliexpress: https://www.aliexpress.com/item/1005006574741252.html
+part_number_aliexpress: '1005006574741252'
+sources:
+  listing: https://www.aliexpress.com/item/1005006574741252.html
+title: "AMG8833 8 \xD7 8 infrared array"
+description: Square blue thermal sensor carrier with interrupt and address pads, two
+  fixing holes and a loose six-pin strip.
+variant: Single AMG8833 8x8 sensor with separate six-pin strip
+identity_evidence: Single listing and description specify AMG8833. Gallery 2 can reads
+  P and 33, gallery 7 has ink by AMG8833. Distinct from black MLX90640 board.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006574741252'
+  store: Your Cee
+  selected_variant: Single AMG8833 8x8 sensor with separate six-pin strip
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Seller specifies I2C, 64 readings, up to 10 Hz, 0 to 80 \xB0C, \xB12.5 \xB0C\
+    \ and 3 to 5 V board supply."
+  - Gallery 3 front has chamfer at AD0 corner. Gallery 6 shows regulator-side parts.
+  conflicts:
+  - Shared board silk names AMG8831 and AMG8833. Gallery 3 boxes blank. Use marked
+    example for model identity.
+breakout_pcb_width: 18
+breakout_pcb_height: 18
+geometry_evidence: Gallery 4 and description 2, top view in mm with header on left,
+  no tolerances.
+observed_interface:
+  reference: Gallery 3 component side, left edge top down
+  pins:
+  - VIN
+  - GND
+  - SCL
+  - SDA
+  - INT
+  - AD0
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sb38507b1452d4752b2a30739bbd975baB.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm sensor body and aperture offset, chamfer and radii, thickness, hole centres
+  and drill sizes, header pitch and address selection.

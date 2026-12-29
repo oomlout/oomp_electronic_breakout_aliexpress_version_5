@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: esp32
+taxonomy_5: 2432s028r
+taxonomy_6: resistive_touch
+taxonomy_7: yellow_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N021
+webpage_aliexpress: https://www.aliexpress.com/item/1005009291140081.html
+part_number_aliexpress: '1005009291140081'
+sources:
+  listing: https://www.aliexpress.com/item/1005009291140081.html
+title: ESP32-2432S028R resistive touch display
+description: Yellow ESP32 development board with 320 x 240 TFT, resistive touch, RGB
+  LED, speaker output and TF slot.
+variant: 1 display
+identity_evidence: Gallery 11 selected 1 display. Four corner bores and exposed yellow
+  PCB. Panel 6 rear has ESP32 radio, Micro-USB and expansion sockets. Excludes default
+  case and separate ILI9341 display without ESP32.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009291140081'
+  store: STEM Hub Store
+  selected_variant: 1 display
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Galleries 1-7 show assemblies and calibration. Options 8-10 and 12-13 include
+    cases or multiple units. Seller specifies ILI9341, 43.2 x 57.6 mm display area,
+    RGB 65K, 5 V and approximately 115 mA.
+  - Panel 6 diagram labels ESP-WROOM-32, XPT2046, CH340C, 25Q32, 8002A and two AMS1117
+    devices. Panel 7 indicates LDR on IO34 and TF MISO/MOSI/SCK/CS on IO19/23/18/5.
+    Panel 8 shows V1.2 near card slot. Check against actual assembly.
+  conflicts:
+  - Panel 6 calls CN1 second contact NC when counted from ground. Panel 8 says GPIO22
+    is connected there. Check continuity. GPIO21 is reportedly shared with the backlight.
+breakout_pcb_width: 86
+breakout_pcb_height: 50
+geometry_evidence: Seller module size 50 x 86 mm assigned in landscape as shown on
+  panel 6, rear up, USB left. Nominal only. Confirm bare outline, four bores and tolerance.
+observed_interface:
+  reference: Panel 6 annotated rear, USB left. PH 1.25 labels are seller designations
+    only.
+  P1_top_down: VIN TX RX GND
+  P4_left_right: VO1 VO2
+  CN1_left_right: 3V3 IO27 disputed GND
+  P3_left_right: IO21 IO22 IO35 GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S607c180b82984aa3a73c9e5500c30cc9V.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify USB and connector revision, housing pin numbering, CN1 conflict, connector
+  spacing, board thickness, bore pattern, flex and antenna clearances.

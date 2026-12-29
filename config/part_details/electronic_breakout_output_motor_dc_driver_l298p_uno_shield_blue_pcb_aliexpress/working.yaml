@@ -1,0 +1,52 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: motor
+taxonomy_5: dc
+taxonomy_6: driver
+taxonomy_7: l298p
+taxonomy_8: uno_shield
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N089
+webpage_aliexpress: https://www.aliexpress.com/item/1005008722238555.html
+part_number_aliexpress: '1005008722238555'
+sources:
+  listing: https://www.aliexpress.com/item/1005008722238555.html
+title: L298P Uno motor shield
+description: Stackable two-channel motor driver with a six-way screw terminal and
+  auxiliary headers.
+variant: L298P
+identity_evidence: L298P selected. Gallery 2 matches description 1, ST L298P, Deek-Robot
+  MOTOR SHIELD and Uno stacking connectors. Gallery 1 reverse reads MOTOR R3. Distinct
+  from red standalone L298N.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005008722238555'
+  store: Diymore ElectroHub Store
+  selected_variant: L298P
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Four mounting holes, reset button, six auxiliary headers, terminal groups A and
+    B, SS14 rectifiers and R150 resistors. No electromechanical relay evident.
+  - Description 1 shows LM358 and CD4077BM markings.
+  conflicts:
+  - Seller claims D5/D4 and D6/D7 PWM/direction with no current detection. Photo shows
+    different digital assignments, shunts and reverse disable links. Verify before
+    use.
+breakout_pcb_width: 68.5
+breakout_pcb_height: 53.4
+geometry_evidence: Gallery 1 drawing with terminal block left, nominal PCB spans in
+  mm. 19.5 mm vertical annotation has unclear datum. Tolerance unknown.
+observed_interface:
+  reference: Description 1 digital header silkscreen, rotated to read.
+  motor_a: D3 PWMA, D9 BRAKEA, D12 DIRA
+  motor_b: D11 PWMB, D8 BRAKEB, D13 DIRB
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S09664ec973ac4eed8ddd3af71658d91dj.pdf
+  status: Unverified listing link.
+open_questions:
+- Trace control pins, current sensing, power isolation and terminal polarities. Establish
+  mounting and stacking offsets, component heights and outline steps.

@@ -71,6 +71,16 @@ async function captureAliItem(tab, url, variant) {
             e.querySelector("img")?.alt || e.innerText.trim()).filter(Boolean),
         selected:[...document.querySelectorAll('[class*="sku--wrap"] [class*="selected"] img,[class*="sku--wrap"] [class*="active"] img')].map(i=>i.currentSrc||i.src)
     }))
+    // Some listings have an empty storefront and identify the merchant only
+    // under "Information of the Seller". Never use a recommendation's name.
+    if (!info.seller && snap.includes("The seller of this item is")) {
+        const names = await pw.locator('a[href*="showcredential.htm?"][href*="storeNum="]')
+            .evaluateAll(links=>links.filter(a=>a.getBoundingClientRect().height>0)
+                .map(a=>a.innerText.trim()).filter(Boolean))
+        const sellers = [...new Set(names)]
+        if (sellers.length===1 && snap.includes('The seller of this item is\n- link "'+sellers[0]+'"'))
+            info.seller = sellers[0]
+    }
     const {photos:rows} = await aliSellerPanels(pw)
     const photos = rows.map(i=>i.url)
     if (!info.title || !info.seller || !info.gallery.length || !info.specs || (!description && !photos.length))

@@ -1,0 +1,191 @@
+coil_evidence: Sixteen cases, SRD-05VDC-SL-C readable on multiple cases in G1 and
+  G4. No independent coil measurement.
+components:
+- item: Relay cases
+  marking: G1 SRD-05VDC-SL-C on legible cases
+  quantity: 16
+  status: unmatched
+- item: Six-position terminal assemblies
+  marking: G1–4 two switched triples each, blue
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_6_pin_blue_4ucon_technology_17581
+  quantity: 8
+  status: candidate
+- item: Supply block
+  marking: G3 blue two screw
+  oomp: electronic_connector_terminal_block_5_mm_pitch_through_hole_2_pin_blue_4ucon_technology_19866
+  quantity: 1
+  status: candidate
+- item: Control header
+  marking: G1 and G3 open male double row, ten positions per row
+  quantity: 1
+  status: unmatched
+- item: Four-lead devices
+  marking: G1 four groups of four, seller calls these optocouplers. Code unreadable.
+  quantity: 16
+  status: unmatched
+- item: Driver ICs
+  marking: G3 two long black packages, code unclear
+  quantity: 2
+  status: unmatched
+- item: Power IC
+  marking: G3 tab and five leads. LM2596 in title, code unconfirmed.
+  quantity: 1
+  status: unmatched
+- item: Radial capacitors
+  marking: G3 polar cans with unreadable ratings
+  quantity: 2
+  status: unmatched
+- item: Inductor-like body
+  marking: G2 dark round component by cans
+  quantity: 1
+  status: unmatched
+- item: Indicator-like packages
+  marking: G1 one at each inner relay position
+  quantity: 16
+  status: unmatched
+- item: Resistor networks
+  marking: G1 banks near optocouplers. Markings unresolved.
+  status: unmatched
+- item: Small power devices
+  marking: G1 black packages near supply, diode codes unresolved
+  status: unmatched
+description: Blue sixteen-relay controller with opposing output banks, a two-screw
+  supply input and a double-row control header.
+electronics:
+  function: Sixteen separately labelled changeover positions. Seller describes optocoupler
+    protection.
+  matching_notes: Local 5 mm six- and two-pole candidates have models and correct
+    pad counts. 3.5 mm also exists. Pitch and orientation unresolved. A 2×10 IC socket
+    and shrouded IDC do not match the open pins. electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    fits one row only. Local Hongfa 12 or 24 V relays and DIP PC817 package rejected.
+    No exact LM2596 or ULN2803 match verified.
+  placement_assumption: Photo inventory only. Keep header tips and screws separate
+    from board-plane positions.
+  unknowns: Fitted codes, polarity, jumper provision, routing, coil voltage, clearances,
+    board material and all tolerances.
+geometry_evidence: G1–4 oblique fronts only. No metric scale. Three exposed corner
+  bores, capacitor obscures remaining corner in G1. All 48 output screws, two supply
+  screws and twenty control tips are raised. Bodies cover solder centres. No PCB-plane
+  row, paired rear or independent pitch reference for provisional photo metrology.
+  No transfer from smaller modules.
+identity_evidence: Model Number 5v. Gallery 1 shows 16 Relay module silk, two banks
+  of eight blue cases and SRD-05VDC-SL-C legends. Different from the existing one
+  through eight-channel boards.
+intake_queue_id: N182
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - All three voltage choices use the same gallery. Legible case codes support the
+    selected 5v only. Supply input, trigger levels and delivered coil require separate
+    checks.
+  item: '1005012882627551'
+  observations:
+  - Gallery 1 rotated clockwise with controls right. Top row left to right has relay
+    positions 16 through 9, each NC COM NO. Lower row has 1 through 8, each NO COM
+    NC. Galleries 2–4 corroborate the screw grouping and switching symbols. No listing
+    video.
+  - Gallery 3 control area shows two pin rows, two supply screws, four banks of four
+    optocoupler-like packages, two long ICs and a regulator near two cans. G1 and
+    G4 show even input numbers. G3 shows odd numbers. No shunt confirmed. Individual
+    Q, D, R references and indicator polarity unresolved.
+  - Specifications describe 16-way DC module. No seller drawing, option-specific photo,
+    manual, underside or separate description panels.
+  selected_variant: 5v
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: ESP Tech Store
+listing_selection:
+  model_number: 5v
+observed_interface:
+  bottom:
+  - NO1
+  - COM1
+  - NC1
+  - NO2
+  - COM2
+  - NC2
+  - NO3
+  - COM3
+  - NC3
+  - NO4
+  - COM4
+  - NC4
+  - NO5
+  - COM5
+  - NC5
+  - NO6
+  - COM6
+  - NC6
+  - NO7
+  - COM7
+  - NC7
+  - NO8
+  - COM8
+  - NC8
+  controls: Apparent two rows of ten. Partial number sequence and GND visible, no
+    verified pin-to-channel assignment.
+  limits: Silk and symbol interpretation only. No continuity, isolation, load rating
+    or safe wiring established.
+  orientation: G1 rotated 90 degrees clockwise, control header at right. Each bank
+    listed left to right. Position suffix follows board index, unrelated to local
+    footprint numbering.
+  roles:
+    COM: Moving contact for its own relay, separate from control ground.
+    NC: Normally connected to the same triple’s COM at rest, opens on actuation.
+    'NO': Open to COM at rest, closes on actuation.
+  supply: Two screws near capacitors, DC− visible by control header, opposite legend
+    partly obscured.
+  top:
+  - NC16
+  - COM16
+  - NO16
+  - NC15
+  - COM15
+  - NO15
+  - NC14
+  - COM14
+  - NO14
+  - NC13
+  - COM13
+  - NO13
+  - NC12
+  - COM12
+  - NO12
+  - NC11
+  - COM11
+  - NO11
+  - NC10
+  - COM10
+  - NO10
+  - NC9
+  - COM9
+  - NO9
+open_questions:
+- Obtain a scaled 5v underside showing every connector joint and all four corners,
+  verify bare dimensions, bore diameters and header row spacing.
+- Confirm pin legends, input-to-relay mapping, regulator and driver codes, installed
+  terminal bodies, clearance and electrical limits on the sample.
+part_number_aliexpress: '1005012882627551'
+relay_count: 16
+selector_evidence: Only Model Number. Changed default 12v to 5v and confirmed readback.
+  Also offers 24v. No Size or Current Range.
+sources:
+  listing: https://www.aliexpress.com/item/1005012882627551.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: relay
+taxonomy_5: 16_channel
+taxonomy_6: 5_volt
+taxonomy_7: blue_pcb
+taxonomy_8: ''
+taxonomy_9: ''
+title: Sixteen-channel relay module · 5 V selection
+variant: 5v
+webpage_aliexpress: https://www.aliexpress.com/item/1005012882627551.html

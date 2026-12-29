@@ -1,0 +1,55 @@
+description: Blue microcontroller board with two twenty-contact edge rows, boot jumpers,
+  reset switch and four-way end header.
+geometry_evidence: Panel 1 claims 2.54 mm header pitch. Two 20-position rows observed
+  in selected image. No independent bores apparent from top.
+identity_evidence: Explicit STM32F103C8T6 Micro selection read back in gallery 4 with
+  loose strips, Micro-USB and red reset switch. Gallery 2 is the default C6 option,
+  3 is C8 Type-C. Panels 1-2 distinguish the memory variants.
+intake_queue_id: N030
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Panel 1 advertises a CH340G or CP2102 USB serial bridge. No such part identified
+    on the pictured front. Confirm actual USB circuit before documenting programming
+    support.
+  item: '1005009717969232'
+  observations:
+  - Panels 5-6 show P4 and P3, P1 jumpers, PWR and PC13 indicators and a fitted right-angle
+    SWD header. Seller specifies 2.54 mm rows, 8 MHz crystal and C8 as 64 KB flash
+    and 20 KB RAM versus C6 at 32 KB and 10 KB.
+  - The selected SKU is C8. Package suffix, die identity and memory capacity not independently
+    legible or tested.
+  selected_variant: STM32F103C8T6 Micro
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: HZWDONE Store
+observed_interface:
+  P3: GND GND 3.3 RES B11 B10 B1 B0 A7 A6 A5 A4 A3 A2 A1 A0 C15 C14 C13 VBT
+  P4: B12 B13 B14 B15 A8 A9 A10 A11 A12 A15 B3 B4 B5 B6 B7 B8 B9 5V GND 3.3
+  end: 3V3 SWDIO SWCLK GND
+  reference: Gallery 4 USB top, visible legends downward. End row left to right. Recheck
+    obscured SWD legends.
+open_questions:
+- Verify board outline, edges, pitch and row separation, rear, SWD numbering, actual
+  controller suffix and USB circuit.
+part_number_aliexpress: '1005009717969232'
+sources:
+  listing: https://www.aliexpress.com/item/1005009717969232.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: stm32
+taxonomy_5: blue_pill
+taxonomy_6: stm32f103c8t6
+taxonomy_7: micro_usb
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: STM32F103C8T6 Blue Pill with Micro-USB
+variant: STM32F103C8T6 Micro
+webpage_aliexpress: https://www.aliexpress.com/item/1005009717969232.html

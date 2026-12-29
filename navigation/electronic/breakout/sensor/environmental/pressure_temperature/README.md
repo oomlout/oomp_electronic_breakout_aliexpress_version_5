@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Bmp280](bmp280/) (1)
+[Bmp180](bmp180/) (1) · [Bmp280](bmp280/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [GY-68 BMP180 double-hole pressure sensor](../../../../../../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress/working.yaml)<br>13.5 × 15 mm · [Record](bmp180/gy_68/double_hole/blue_pcb/aliexpress) | Listing only |
 | <a href="../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/"><img width="150" alt="BMP280 3.3 V pressure sensor breakout" src="../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [BMP280 3.3 V pressure sensor breakout](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/)<br>11 × 14.7 mm · [Record](bmp280/3_3v/purple_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_sensor_environmental_pressure_temperature_bmp280_3_3v_purple_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

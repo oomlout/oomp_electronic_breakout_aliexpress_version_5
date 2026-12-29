@@ -1,0 +1,71 @@
+breakout_pcb_height: 45.5
+breakout_pcb_width: 38
+coordinate_system: Front view, tab down, origin at bounding rectangle centre. X right,
+  Y up. Millimetres.
+description: Blue circular TFT with a rectangular connector tab, two mounting holes
+  and a loose seven-way header.
+geometry_evidence: Panel 8 PCB arrows give 38 x 45.5 mm and 1.60 PCB thickness. Tongue
+  22.92 mm wide. Two 2 mm bores spaced 19.26 mm symmetrically about X zero, 5.83 mm
+  up from bottom. X = +/-19.26/2, Y = 5.83 - 45.5/2. Connector Y = 1.76 - 22.75 =
+  -20.99 mm. Seven 1 mm holes at 2.54 mm pitch spanning 15.24 mm. Header pins 0.64
+  mm square. Backlight 35.6 +/-0.1 by 38.1 +/-0.1 mm, rear SMD max 1.2 mm. Board tolerance
+  unknown.
+hole_diameter_mm: 2
+identity_evidence: Selected 1PCS in gallery 1 and 7. Gallery 4 rear reads 240x240
+  and IC GC9A01. Seller specifications and panel 7 independently name that model within
+  the listing.
+intake_queue_id: N012
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Panel 7 module dimensions 45.5 x 48 x 11.5 mm differ from panel 8 explicit PCB
+    dimensions. Panel 8 shows a fitted header and both 11.3 and 11.50 depth references,
+    but selected pins are loose.
+  item: '1005012726166144'
+  observations:
+  - Gallery 2-3 and 8 show multipacks. Gallery 5 and 6 show the front, folded flex
+    and empty pads. Rear carries a small regulator and passives. Panel 7 gives 0.135
+    mm dot pitch, 32.4 mm active diameter, two parallel white LEDs, typical 400 cd/m2
+    and operating -20 to +70 degrees C.
+  - Panel 9 shows XC6206P332MR regulator U3, H1 PZ254-1-07-Z-8.5, 3.3 V internal rail
+    and reset network. Confirm markings and population.
+  selected_variant: 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: Shop1103942526 Store
+mounting_holes:
+- - -9.63
+  - -16.92
+- - 9.63
+  - -16.92
+observed_interface:
+  functions: Panel 9 gives active low reset and select, data or command, SPI data
+    and clock, return and power.
+  reference: Panel 8 LCD front left to right. Panel 9 numbers in reverse, square pad
+    1 on right.
+  row: RST CS DC SDA SCL GND VCC
+open_questions:
+- Confirm curved outline to tongue transitions, tab corner radii, rear part heights,
+  voltage limits and fitted header orientation.
+part_number_aliexpress: '1005012726166144'
+sources:
+  listing: https://www.aliexpress.com/item/1005012726166144.html
+taxonomy_1: electronic
+taxonomy_10: blue_pcb
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: tft_lcd
+taxonomy_6: spi
+taxonomy_7: gc9a01
+taxonomy_8: 240x240
+taxonomy_9: round
+thickness_mm: 1.6
+title: GC9A01 round 1.28 inch SPI display
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012726166144.html

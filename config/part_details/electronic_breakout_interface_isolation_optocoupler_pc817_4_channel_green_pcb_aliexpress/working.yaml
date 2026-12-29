@@ -1,0 +1,48 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: isolation
+taxonomy_5: optocoupler
+taxonomy_6: pc817
+taxonomy_7: 4_channel
+taxonomy_8: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N028
+webpage_aliexpress: https://www.aliexpress.com/item/1005007822538373.html
+part_number_aliexpress: '1005007822538373'
+sources:
+  listing: https://www.aliexpress.com/item/1005007822538373.html
+title: PC817 four-channel optocoupler isolation module
+description: Green four-channel board with opposite banks of screw terminals, four
+  optocouplers, four indicators and four yellow jumpers.
+variant: PC817 4 Channel
+identity_evidence: Selected PC817 4 Channel instead of default dual. Gallery 3 and
+  9 match panels 8-10 with 817 Module, 4 Channel Isolation and four corner holes.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005007822538373'
+  store: Aokin Wholesale Store
+  selected_variant: PC817 4 Channel
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Panel 9 has 817 packages with a pin-one dot and 302 resistor markings. In panel
+    10 the four channels run down the board. Each has a two-way input and a two-way
+    output. Jumper function unverified.
+  - Hidden storefront name resolved from the visible seller information line. Gallery
+    1 is a family overview. Galleries 2, 4-8 and 10 cover different counts or alternatives.
+  conflicts:
+  - Generic type Voltage Regulator conflicts with optocoupler circuit. Do not transfer
+    dimensions, schematic or ratings from other counts or treat 3.6-30 V family claim
+    as verified.
+observed_interface:
+  reference: Panel 10 with 817 Module at top, inputs left, outputs right, read down.
+    Panel 9 rotated for comparison.
+  left: IN1 G IN2 G IN3 G IN4 G
+  right: V1 G V2 G V3 G V4 G
+  functions: Right side called OUT1 through OUT4 in panel 10. G marked GND per pair,
+    commoning unknown.
+open_questions:
+- Establish outline, four holes, terminal pitches and offsets, V versus U output legend,
+  jumper connections and isolation boundaries. Check each return separately.

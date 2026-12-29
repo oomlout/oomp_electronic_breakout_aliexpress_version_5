@@ -1,0 +1,82 @@
+breakout_pcb_height: 36
+breakout_pcb_width: 21
+description: Shielded 433 MHz UART radio with seven-pin interface and edge SMA-K antenna
+  connector.
+geometry_evidence:
+  outline_tolerance_mm: 0.1
+  pin_10_mm:
+  - 3.5
+  - 33
+  pin_1_mm:
+  - 2.88
+  - 1.5
+  pitch_mm: 2.54
+  side_view: 4.2, 11.0 and 12.8 mm assembly dimensions each ±0.1 mm. Do not treat
+    as board thickness.
+  sma_axis_x_mm: 15.6
+  sma_diameter_mm: 6.2
+  sma_extension_mm: 12.5
+  sma_threaded_length_mm: 11.1
+  source: Description panel 7 product drawing. Outline excludes SMA. Coordinates in
+    mm on reverse as drawn with SMA down, origin top left, x right y down.
+identity_evidence: Single selection. Both gallery pictures read E32-433T20D, Version
+  V8, EBYTE. Separate TX433-JKD-20P antenna in gallery 1. Distinct from RA-02, HC-12
+  and Heltec layouts.
+intake_queue_id: N148
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Title says 3 km, seller table gives a 5 km test under stated conditions. Neither
+    is a guaranteed range.
+  item: '1005003527231688'
+  observations:
+  - Seller specifies 410 to 441 MHz, 433 MHz default, 20 dBm, UART at 9600 by default.
+    Supply 2.3 to 5.5 V and logic level 3.0 to 3.6 V per seller.
+  - Shield side has pins 7 to 1 from left to right with SMA down. Three vacant numbered
+    positions shown alongside antenna.
+  selected_variant: Single E32-433T20D 433 MHz with pictured antenna
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: CDSENET Official Store
+observed_interface:
+  auxiliary_left_to_right:
+  - 10
+  - 9
+  - 8
+  pins:
+  - M0
+  - M1
+  - RXD
+  - TXD
+  - AUX
+  - VCC
+  - GND
+  reference: Panels 7 and 8, underside, main row left to right starting at 1
+open_questions:
+- Check functions and hole details for 8 to 10, drill sizes, substrate thickness,
+  RF shield dimensions, SMA envelope and mode pin behaviour against V8 manual.
+part_number_aliexpress: '1005003527231688'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S175389c539de4543a2109cfae9dea9adJ.pdf
+sources:
+  listing: https://www.aliexpress.com/item/1005003527231688.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: wireless
+taxonomy_4: rf_transceiver
+taxonomy_5: lora
+taxonomy_6: uart
+taxonomy_7: e32_433t20d
+taxonomy_8: v8
+taxonomy_9: green_pcb
+title: Ebyte E32-433T20D V8 UART LoRa radio
+variant: Single E32-433T20D 433 MHz with pictured antenna
+webpage_aliexpress: https://www.aliexpress.com/item/1005003527231688.html

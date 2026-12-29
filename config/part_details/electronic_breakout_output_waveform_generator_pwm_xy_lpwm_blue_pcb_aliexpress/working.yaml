@@ -1,0 +1,48 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: waveform_generator
+taxonomy_5: pwm
+taxonomy_6: xy_lpwm
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N137
+webpage_aliexpress: https://www.aliexpress.com/item/1005009718608121.html
+part_number_aliexpress: '1005009718608121'
+sources:
+  listing: https://www.aliexpress.com/item/1005009718608121.html
+title: XY-LPWM LCD pulse generator
+description: Adjustable PWM source with an LCD, frequency and duty buttons and serial
+  control.
+variant: XY-LPWM LCD generator module
+identity_evidence: Single XY-LPWM module. Gallery 3 FREQ and DUTY key pairs, power
+  and output banks on opposite sides. Separate from AD9833 DDS and MOSFET switches.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009718608121'
+  store: Module Maker Space Co., Ltd Store
+  selected_variant: XY-LPWM LCD generator module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Gallery 2 shows four corner holes, two unmarked ICs, inner pad groups, J3 and\
+    \ a 1001 resistor. Seller specifies 1 Hz\u2013150 kHz and serial 9600 8N1."
+  conflicts:
+  - Two PWM pads do not establish two independent outputs. Power bank inner positions
+    lack individual labels.
+breakout_pcb_width: 52
+breakout_pcb_height: 32
+geometry_evidence: Gallery 4 arrows, buttons below, nominal mm no tolerance.
+observed_interface:
+  reference: Gallery 3 button face top to bottom. Rear J3 read from square pad in
+    gallery 2.
+  left_upper: "VIN+ ? ? VIN\u2212"
+  left_lower_j3: GND TXD RXD
+  right: PWM PWM GND GND
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S8c9410d00c7f4bb69320ffc08490a036s.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify bore geometry, pad pitch and offsets, LCD and button heights, IC identities,
+  duplicated terminals and serial voltage.

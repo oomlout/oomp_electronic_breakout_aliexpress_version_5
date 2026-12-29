@@ -4,10 +4,12 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Pwm trigger](pwm_trigger/) (1)
+[Irf520](irf520/) (1) · [Irf540](irf540/) (1) · [Pwm trigger](pwm_trigger/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+3 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [IRF520 MOS driver module](../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf520_red_pcb_aliexpress/working.yaml)<br>33.4 × 25.6 mm · [Record](irf520/red_pcb/aliexpress) | Listing only |
+|  | [IRF540 four-channel MOSFET switch](../../../../../../config/part_details/electronic_breakout_output_switch_mosfet_irf540_4_channel_red_pcb_aliexpress/working.yaml)<br>66 × 66 mm · [Record](irf540/4_channel/red_pcb/aliexpress) | Listing only |
 | <a href="../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/"><img width="150" alt="XY-MOS V921 MOSFET trigger switch" src="../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [XY-MOS V921 MOSFET trigger switch](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/)<br>17 × 34 mm · [Record](pwm_trigger/xy_mos_v921/blue_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_output_switch_mosfet_pwm_trigger_xy_mos_v921_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

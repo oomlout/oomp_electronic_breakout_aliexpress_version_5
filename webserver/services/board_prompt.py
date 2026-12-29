@@ -80,7 +80,13 @@ def research_prompt(part_id, board, groups, files):
         "Saved board context (YAML)",
         yaml.safe_dump(known, sort_keys=False, allow_unicode=True).strip(),
     ]
-    if board.get("listing_selection"):
+    selection = board.get("listing_selection") or {}
+    if "color" in selection or "model_number" in selection:
+        label = "Color" if "color" in selection else "Model Number"
+        lines.insert(1, f"Select the saved {label} and verify its readback. Check relay count and coil markings on this option.")
+    elif "single" in selection:
+        lines.insert(1, "Confirm one pictured module with no option selectors. Verify relay count and legible case codes.")
+    elif board.get("listing_selection"):
         lines.insert(1, "Select the saved Size and Current Range before inspecting the option image. Count components on this variant only.")
     if requests:
         lines.extend(["", "Missing working.yaml fields", *requests])

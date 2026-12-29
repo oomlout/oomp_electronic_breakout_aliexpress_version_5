@@ -1,0 +1,43 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: digispark
+taxonomy_5: attiny85
+taxonomy_6: sop
+taxonomy_7: usb_a_edge
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N078
+webpage_aliexpress: https://www.aliexpress.com/item/1005013490501862.html
+part_number_aliexpress: '1005013490501862'
+sources:
+  listing: https://www.aliexpress.com/item/1005013490501862.html
+title: Digispark Rev3 ATtiny85 with USB edge plug
+description: Compact AVR board with a four-finger USB plug, eight-lead controller,
+  six I/O pads and separate power row.
+variant: ATTINY85 USB(SOP), 1pcs
+identity_evidence: ATTINY85 USB(SOP), 1pcs, gallery 10. Black PCB marked Digispark
+  rev3. Eight visible leads distinguish it from gallery 13 QFN. Exclude empty adapter,
+  cable connector versions and loose header.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013490501862'
+  store: CAG 222 Store
+  selected_variant: ATTINY85 USB(SOP), 1pcs
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - USB contacts at left, three power positions below and six signal pads along right.
+    No dedicated fixing holes apparent. Seller describes a 16.5 MHz ATtiny85 with
+    8 KB flash and shared USB pins.
+  conflicts:
+  - "Panel 2 shows a 23 \xD7 18 rectangular board with two bores and Micro-USB footprint.\
+    \ The selected stepped USB edge has a different outline. No transfer of geometry\
+    \ or USB polarity claims."
+observed_interface:
+  reference: Gallery 10 component face, USB pointing left.
+  right_top_down: P5 P4 P3 P2 P1 P0
+  bottom_left_to_right: 5V GND VIN
+open_questions:
+- Confirm MCU top code, bootloader, USB assignment, regulator, edge thickness and
+  bevel, pad and contact spacing and true stepped outline.

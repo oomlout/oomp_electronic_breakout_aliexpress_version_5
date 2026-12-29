@@ -1,0 +1,47 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: can_bus
+taxonomy_5: transceiver
+taxonomy_6: sn65hvd230
+taxonomy_7: vp230
+taxonomy_8: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N043
+webpage_aliexpress: https://www.aliexpress.com/item/1005012588695876.html
+part_number_aliexpress: '1005012588695876'
+sources:
+  listing: https://www.aliexpress.com/item/1005012588695876.html
+title: SN65HVD230 CAN transceiver
+description: Blue CAN transceiver breakout with a right-angle logic header, two upright
+  bus pins and a two-position screw terminal.
+variant: Single SN65HVD230 CAN transceiver
+identity_evidence: Single item. Gallery 2 shows VP230 and plain CAN reverse legend.
+  Four host contacts and one eight-lead IC distinguish it from the SPI MCP2515 controller
+  module.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012588695876'
+  store: EGBO Store
+  selected_variant: Single SN65HVD230 CAN transceiver
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 2 has a 121 resistor and no separate mounting holes. Gallery 3 quotes
+    4 g. Gallery 4 confirms bent header and vertical yellow pins.
+  conflicts:
+  - Gallery 6 adds 120R text and gallery 7 has a boxed CAN mark and 000 legend. Keep
+    these alternative views separate from the plain CAN reverse. The height dimension
+    may include the overhanging terminal.
+breakout_pcb_width: 23.24
+geometry_evidence: Gallery 3 dimension arrows with host left and screw terminal right.
+  Width 23.24 mm excludes protruding host pins. Height 10.24 mm appears to extend
+  below PCB to terminal and cannot yet define board height. No tolerance.
+observed_interface:
+  reference: Gallery 2 component side, screw terminal at right.
+  left_top_down: 3.3V GND RX TX
+  right_top_down: CANH CANL
+open_questions:
+- Establish board-only short edge and tolerance, terminal pitch, yellow pair connectivity,
+  termination network and host signal direction.

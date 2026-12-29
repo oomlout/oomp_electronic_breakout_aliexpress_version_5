@@ -1,0 +1,43 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: optical
+taxonomy_5: slotted_interrupter
+taxonomy_6: ky_010
+taxonomy_7: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N143
+webpage_aliexpress: https://www.aliexpress.com/item/1005012350597018.html
+part_number_aliexpress: '1005012350597018'
+sources:
+  listing: https://www.aliexpress.com/item/1005012350597018.html
+title: KY-010 slotted optical interrupter
+description: A fork sensor on a black PCB detects a flag or wheel passing through
+  the slot.
+variant: 1PCS
+identity_evidence: 1PCS. KY-010 in heading and specifications, galleries 5 and 6 show
+  the same three-pin fork layout and two end holes. Distinct from reflective sensors
+  and KY-040.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012350597018'
+  store: WAVGAT authorization Store
+  selected_variant: 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Seller specifies 3.3 to 5 V DC. Its example treats high as interrupted.
+  - Gallery 6 underside R2 reads 331, R1 reads 103, with S and minus at opposite ends
+    of header.
+  conflicts: []
+observed_interface:
+  reference: Gallery 6, underside with pins pointing right
+  top_to_bottom:
+  - '-'
+  - unmarked
+  - S
+  style: Three right-angle male pins
+open_questions:
+- Verify centre pin, logic polarity and optical package. Determine slot axis, gap
+  and height, board dimensions, hole geometry and pin offsets.

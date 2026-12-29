@@ -83,6 +83,11 @@ def text_fields(mapping, *keys):
             raise ValueError(f"Supply non-empty text for {key}")
 
 
+def rank_key(row):
+    """Keep independent CSV IDs out of the original numeric shortlist."""
+    return "intake_queue_id" if "queue_id" in row else "shortlist_rank"
+
+
 def validate(row, part):
     """Check the saved evidence and identity. The agent checks the live page."""
     url = row["marketplace"]["aliexpress"]
@@ -90,7 +95,7 @@ def validate(row, part):
     review = part.get("listing_review")
     if not isinstance(review, dict) or not isinstance(part.get("sources"), dict):
         raise ValueError("Expected listing_review and sources mappings")
-    if (not item or part.get("shortlist_rank") != row["rank"]
+    if (not item or part.get(rank_key(row)) != row["rank"]
             or part.get("webpage_aliexpress") != url or part["sources"].get("listing") != url
             or part.get("part_number_aliexpress") != item or review.get("item") != item):
         raise ValueError("Rank, listing URL and quoted item numbers must match the exact target")
@@ -112,17 +117,32 @@ def validate(row, part):
     validate_taxonomy(part)
     if re.search(r"(?:^|_)\d+(?:_\d+)?(?:_?mm|_?cm|_?inch|x\d+_?mm)(?:_|$)", part_id):
         raise ValueError("Keep board sizes out of taxonomy")
-    # The make --plan command expects both selector keys when this mapping exists.
+    target = re.match(r"(\d+)\s*V single relay\b", row["board_name"], re.I)
     if "listing_selection" in part:
-        if not isinstance(part["listing_selection"], dict):
+        selection = part["listing_selection"]
+        if not isinstance(selection, dict):
             raise ValueError("Expected a listing_selection mapping")
-        text_fields(part["listing_selection"], "size", "current_range")
+        controls = {"color", "model_number", "single"} & selection.keys()
+        if controls:
+            key = next(iter(controls))
+            text_fields(selection, key)
+            text_fields(part, "selector_evidence", "coil_evidence")
+            if ("queue_id" not in row or target or "relay_count" not in part
+                    or set(selection) != {key}
+                    or (key == "single" and selection[key] != "Single pictured module")
+                    or selection[key] != review["selected_variant"]
+                    or selection[key] != part["variant"]):
+                raise ValueError("Expected one verified queue relay selector")
+            voltage = re.search(r"\b(\d+)\s*V\b", row["board_name"], re.I)
+            if voltage and not re.fullmatch(rf"\s*{voltage[1]}\s*V\s*", selection[key], re.I):
+                raise ValueError("Selected voltage conflicts with the queue")
+        else:
+            text_fields(selection, "size", "current_range")
     if "relay" in row["board_name"].lower() or "relay_count" in part:
         count = part.get("relay_count")
         if (type(count) is not int or count < 1 or part.get("taxonomy_4") != "relay"
                 or part.get("taxonomy_5") != f"{count}_channel" or not part.get("listing_selection")):
-            raise ValueError("Relay requires count, matching channel taxonomy and both listing selectors")
-        target = re.match(r"(\d+)\s*V single relay\b", row["board_name"], re.I)
+            raise ValueError("Relay requires count, matching channel taxonomy and verified listing selectors")
         if target:
             option = part["listing_selection"]
             if (count != 1 or not re.search(r"\b(?:1|single)[\s_-]*(?:way|channel|ch)\b", option["size"], re.I)
@@ -134,7 +154,7 @@ def validate(row, part):
 def find(row, definitions):
     """Never silently reuse an ID by chip name, or a different option of the same item."""
     item = item_number(row["marketplace"]["aliexpress"])
-    return [p for p in definitions if p.get("shortlist_rank") == row["rank"]
+    return [p for p in definitions if p.get(rank_key(row)) == row["rank"]
             or item_number(p.get("webpage_aliexpress")) == item
             or str(p.get("part_number_aliexpress")) == item]
 
@@ -151,7 +171,7 @@ def define(root, row, values):
     part = {
         "taxonomy_1": "electronic", "taxonomy_2": "breakout",
         **{f"taxonomy_{i}": token for i, token in enumerate(tokens, 3)},
-        "taxonomy_14": "aliexpress", "shortlist_rank": row["rank"],
+        "taxonomy_14": "aliexpress", rank_key(row): row["rank"],
         "webpage_aliexpress": url, "part_number_aliexpress": item_number(url),
         "sources": {"listing": url},
     }
@@ -159,7 +179,7 @@ def define(root, row, values):
         if key == "taxonomy":
             continue
         if (not isinstance(key, str) or key in part or key.startswith("taxonomy_")
-                or key in {"id", "oobb", "oobb_type", "oobb_details", "run_scad", "run_solidcraft"}):
+                or key in {"id", "shortlist_rank", "intake_queue_id", "oobb", "oobb_type", "oobb_details", "run_scad", "run_solidcraft"}):
             raise ValueError(f"Unsupported or reserved definition key: {key}")
         part[key] = value
     part_id = validate(row, part)

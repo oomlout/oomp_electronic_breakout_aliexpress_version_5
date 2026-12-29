@@ -142,7 +142,13 @@ def index():
         _,b,_=record(part_id)
         choice = b.get("listing_selection") or {}
         label = b.get("title") or part_id
-        if choice:
+        if "color" in choice:
+            label += f" · Color {choice['color']}"
+        elif "model_number" in choice:
+            label += f" · Model Number {choice['model_number']}"
+        elif "single" in choice:
+            label += f" · {choice['single']}"
+        elif choice:
             label += f" · {choice['size']} · {choice['current_range']}"
         items.append((part_id,label))
     return render_template("breakouts.html",items=items)

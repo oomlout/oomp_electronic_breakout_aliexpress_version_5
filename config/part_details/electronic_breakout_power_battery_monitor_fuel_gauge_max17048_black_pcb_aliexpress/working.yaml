@@ -1,0 +1,48 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: power
+taxonomy_4: battery_monitor
+taxonomy_5: fuel_gauge
+taxonomy_6: max17048
+taxonomy_7: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N114
+webpage_aliexpress: https://www.aliexpress.com/item/1005012636085678.html
+part_number_aliexpress: '1005012636085678'
+sources:
+  listing: https://www.aliexpress.com/item/1005012636085678.html
+title: MAX17048 battery fuel gauge
+description: "Single-cell charge monitor with I\xB2C, paired battery connectors and\
+  \ a six-pad control interface."
+variant: Single MAX17048 fuel gauge module
+identity_evidence: Single module. Gallery 6 front MAX17048 with IC marked 7048 and
+  gallery 3 back MAX17048 i2c addr 0x36. Two top two-pin sockets, two side four-way
+  sockets and four corner holes. Distinct from charge and boost modules.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012636085678'
+  store: JIE XIN Co.,LTD
+  selected_variant: Single MAX17048 fuel gauge module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Rear states Either JST 2 PH for Batt/Load and VLogic/Vcc 3\u20135VDC. Rear LED\
+    \ and VDD links, GND and Bat pads. Front socket polarity symbols minus left and\
+    \ plus right in dimension image."
+  conflicts:
+  - Text mentions a four-pin header and BAT/ALRT. The separate control row actually
+    shows six pads including INT and QStart. Verify supplied strip length.
+breakout_pcb_width: 25.3
+breakout_pcb_height: 20.2
+geometry_evidence: Gallery 6 and description 1 arrows at PCB edges with paired two-pin
+  connectors up, nominal mm, tolerance unknown.
+observed_interface:
+  reference: Description 1 face, long row below, from left
+  row: VIN GND SCL SDA INT QStart
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S86ab9b979b3542a2b374586d2435e4c1g.pdf
+  status: Unverified listing link.
+open_questions:
+- Check connector type, mating polarity, offsets, bore centres and diameters, castellations
+  if any, control pin behaviour and link states.

@@ -4,10 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../)
 
-[Tm1637](tm1637/) (1)
+[Max7219](max7219/) (1) · [Tm1637](tm1637/) (1)
 
-1 board. Sizes describe the PCB outline. Check the physical board before using the dimensions.
+2 boards. Sizes describe the PCB outline. Check the physical board before using the dimensions.
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
+|  | [MAX7219 eight-digit serial LED display](../../../../../../config/part_details/electronic_breakout_output_display_seven_segment_max7219_8_digit_blue_pcb_aliexpress/working.yaml)<br>83 × 15 mm · [Record](max7219/8_digit/blue_pcb/aliexpress) | Listing only |
 | <a href="../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/"><img width="150" alt="TM1637 four-digit red display module" src="../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="150" alt="Full dimension drawing" src="../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a> | [TM1637 four-digit red display module](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/)<br>40 × 23 mm · [Record](tm1637/4_digit/blue_pcb/aliexpress/) | [Reference](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../parts/electronic_breakout_output_display_seven_segment_tm1637_4_digit_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step) |

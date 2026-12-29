@@ -1,0 +1,69 @@
+description: Serial TFT touch display with an onboard controller, RTC battery holder,
+  card slot and eight GPIO lines.
+identity_evidence: NX3224K024 selected, G7 Enhanced front and D3 and D17 rear NX3224K024_011
+  silk. Black PCB with four mounting ears and separate serial and GPIO connectors.
+  Distinct from the red ILI9341 SPI carrier and ESP32 display.
+intake_queue_id: N185
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - D3 and D17 both read NX3224K024_011 but the processor position and rear layout
+    differ. D3 explicitly shows V2.0. Avoid mixing placements.
+  item: '1005004740369257'
+  observations:
+  - Specifications and D3 describe 320 × 240 resistive touch, 48 MHz processor, 16
+    MB flash, RTC, 1024 byte EEPROM and a four-contact XH2.54 serial port. D1 compares
+    T and F versions, excluded.
+  - D17 rear with text upright shows J1 on right, P2 left, five J3 lands above it
+    and a J4 area by the battery holder. Four corner holes. D13 shows a cable and
+    separate test board.
+  selected_variant: NX3224K024
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: NEXTION Official Store
+observed_interface:
+  J1:
+  - GND
+  - RXD
+  - TXD
+  - +5V
+  J3: Five unassigned pads, square end right.
+  J4: Exposed lands beside cell holder. Verify layout separately for each revision.
+  P2:
+  - GND
+  - IO_0
+  - IO_1
+  - IO_2
+  - IO_3
+  - IO_4
+  - IO_5
+  - IO_6
+  - IO_7
+  - +5V
+  orientation: D17 viewed directly from rear with model legible. Connector labels
+    top to bottom before reflection.
+open_questions:
+- Verify revision and matched front/rear orientation, mounting dimensions and radii,
+  J3 and J4 functions, connector pitch and mating clearance, card access and RTC cell
+  provision.
+part_number_aliexpress: '1005004740369257'
+sources:
+  listing: https://www.aliexpress.com/item/1005004740369257.html
+taxonomy_1: electronic
+taxonomy_10: resistive_touch
+taxonomy_11: black_pcb
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: tft_lcd
+taxonomy_6: serial
+taxonomy_7: nextion
+taxonomy_8: nx3224k024
+taxonomy_9: 320x240
+title: Nextion Enhanced NX3224K024 resistive HMI
+variant: NX3224K024
+webpage_aliexpress: https://www.aliexpress.com/item/1005004740369257.html

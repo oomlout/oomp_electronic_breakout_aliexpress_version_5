@@ -1,0 +1,66 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: raspberry_pi
+taxonomy_5: pico
+taxonomy_6: rp2040
+taxonomy_7: micro_usb
+taxonomy_8: green_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N001
+webpage_aliexpress: https://www.aliexpress.com/item/1005005617180169.html
+part_number_aliexpress: '1005005617180169'
+sources:
+  listing: https://www.aliexpress.com/item/1005005617180169.html
+title: Raspberry Pi Pico RP2040 with Micro-USB
+description: Green castellated microcontroller board with two unpopulated edge rows,
+  a debug connection and a BOOTSEL switch.
+variant: RP2040 micro
+identity_evidence: "Selected Color RP2040 micro matches gallery 4 and 12. Green PCB,\
+  \ Micro-USB, unpopulated edge holes, no wireless shield. Description panel 4 reads\
+  \ Raspberry Pi Pico \xA9 2020 and RP2-B1."
+listing_review:
+  checked: '2026-12-29'
+  item: '1005005617180169'
+  store: Advanced Tech
+  selected_variant: RP2040 micro
+  source: Visible AliExpress item, selected Color photo, 18 gallery and option images,
+    expanded specifications and five description panels.
+  observations:
+  - Default Only shell no module excluded. Gallery 5 and 8 show Type-C, 6 shows a
+    shielded wireless variant, 13 has soldered headers. These are separate options.
+  - Selected photo repeats gallery 4 with length 51.2 mm and width across the short
+    end 21 mm. Four apparent mounting holes, one partially hidden by the port. Description
+    panel 5 confirms four.
+  - "Description panels 1\u20134 show component side and 5 shows rear. Panel 4 has\
+    \ USB, LED, BOOTSEL, DEBUG, Raspberry Pi Pico \xA9 2020 and package marking RP2-B1.\
+    \ Rear has six test lands and edge signal legends."
+  - Seller specifies castellations, 0.1 inch header pitch, USB, PIO and 2 MB flash.
+    Actual parts and memory unverified.
+  conflicts:
+  - Description lists 264 KB SRAM and 26 multifunction GPIO but introduction says
+    256 KB RAM and 30 GPIO. Neither memory nor functional counts verified on hardware.
+  - Specifications classify this as a Voltage Regulator under SIMPLE ROBOT. Seller
+    title says Official. Authenticity not established.
+breakout_pcb_width: 51.2
+breakout_pcb_height: 21
+geometry_evidence: Selected photo and gallery 4 dimension arrows along the bare board
+  with Micro-USB left and DEBUG right, component side up. Seller nominal mm only.
+  Verify outline independently before CAD. Header pitch claim 0.1 inch (2.54 mm).
+  Thickness, tolerances, bore sizes and centres unmeasured.
+observed_interface:
+  reference: Description panel 5, rear view with USB at right. Read left to right
+    before mirroring. Check small legends at USB end.
+  upper: GP16 GP17 GND GP18 GP19 GP20 GP21 GND GP22 RUN GP26_A0 GP27_A1 AGND GP28_A2
+    ADC_VREF 3V3 3V3_EN GND VSYS VBUS
+  lower: GP15 GP14 GND GP13 GP12 GP11 GP10 GND GP9 GP8 GP7 GP6 GND GP5 GP4 GP3 GP2
+    GND GP1 GP0
+  left_top_to_bottom: SWDIO GND SWCLK
+  test_lands: TP1 through TP6 near USB area. Verify individual positions and functions.
+  seller_reference: https://pico.raspberrypi.org/getting-started/
+  reference_review: Link printed in seller description. Not yet reviewed.
+open_questions:
+- Confirm bare length, mounting pattern, contact centres, castellation geometry, USB
+  overhang and underside test pads on the exact revision.
+- Check faint end labels against a verified matching reference, actual silicon, header
+  fit and signal assignments.

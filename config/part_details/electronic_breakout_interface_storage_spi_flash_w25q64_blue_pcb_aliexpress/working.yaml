@@ -1,0 +1,48 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: storage
+taxonomy_5: spi_flash
+taxonomy_6: w25q64
+taxonomy_7: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N104
+webpage_aliexpress: https://www.aliexpress.com/item/1005013801627555.html
+part_number_aliexpress: '1005013801627555'
+sources:
+  listing: https://www.aliexpress.com/item/1005013801627555.html
+title: W25Q64 SPI flash breakout
+description: Six-pin serial flash carrier sold with 64 Mbit (8 MB) storage.
+variant: As Shown
+identity_evidence: As Shown ten-pack selected. Gallery 4 labels W25Q64 and shows W25QXX
+  silkscreen, one eight-lead chip and six-pin strip. Distinct from CH341A programmer
+  and microSD carrier.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013801627555'
+  store: Claire's Tech Store
+  selected_variant: As Shown
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - "Gallery 3 reverse confirms pad order. Gallery 4 shows a 202 resistor, indicator\
+    \ package and capacitor. No mounting holes visible. Seller lists 1.1 g, 2.7\u2013\
+    3.6 V and up to 104 MHz."
+  conflicts:
+  - Title lists BV and FV and the carrier legend is generic. Exact memory suffix not
+    established. Photo dimension directions need checking against physical proportions.
+breakout_pcb_width: 14
+breakout_pcb_height: 15
+geometry_evidence: Gallery 4 nominal mm dimensions as labelled, contacts at left.
+  No usable machining tolerance.
+observed_interface:
+  reference: Gallery 4 top to bottom, component face header left
+  row: VCC CS DO GND CLK DI
+  signals: Supply, chip select, serial data out, ground, clock, serial data in.
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S5cf3c99f88b2410996dcff58d1378cb1L.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify JEDEC ID, chip suffix, pin pitch, pad offsets and outline against a sample.
+  Confirm chip-select polarity and write-protect and hold nets.

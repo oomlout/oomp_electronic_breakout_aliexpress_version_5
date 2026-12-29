@@ -1,0 +1,70 @@
+description: Three-axis accelerometer with individual analogue outputs, a separate
+  self-test pad and loose five-pin strip.
+identity_evidence: Single GY-61 module. Gallery 3 chip marked XL 335B, gallery 4 rear
+  GY-61. Five analogue header pads and ST distinguish from digital ADXL345 GY-291.
+intake_queue_id: N158
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Listing says 3 to 5 V, schematic labels VCC_5V and a 3.3 V regulator. Verify low
+    input operation.
+  item: '1005008638017597'
+  observations:
+  - Gallery 3 front with header right has X arrow down, Y right, Z cross into board,
+    two large holes left. Description 2 schematic shows 3.3 V regulator and filtered
+    outputs.
+  selected_variant: GY-61 ADXL335 with loose five-pin header
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  store: Jessinie Store
+observed_interface:
+  J3_top_to_bottom:
+  - VCC
+  - X_OUT
+  - Y_OUT
+  - Z_OUT
+  - GND
+  J4: ST to ADXL335 pin 2
+  output_device_pins:
+  - 12
+  - 10
+  - 8
+  reference: Gallery 4 rear with holes right and J3 at left, description 2 schematic
+open_questions:
+- Confirm regulator code and values, PCB, drill, mounting, ST and header geometry
+  and sensor axis origin.
+part_number_aliexpress: '1005008638017597'
+seller_manual:
+  status: Unverified listing link.
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S2f7371348e53479f9b0d7026206ab8c59.pdf
+seller_schematic:
+  output_filter_uF:
+    C5: 0.1
+    C7: 0.1
+    C9: 0.1
+  reference: Description 2, values unverified on pictured board
+  regulator_capacitors_uF:
+    C4: 2.2
+    C6: 4.7
+    C8: 0.1
+sources:
+  listing: https://www.aliexpress.com/item/1005008638017597.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: motion
+taxonomy_5: accelerometer
+taxonomy_6: adxl335
+taxonomy_7: gy_61
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: GY-61 ADXL335 analogue accelerometer
+variant: GY-61 ADXL335 with loose five-pin header
+webpage_aliexpress: https://www.aliexpress.com/item/1005008638017597.html

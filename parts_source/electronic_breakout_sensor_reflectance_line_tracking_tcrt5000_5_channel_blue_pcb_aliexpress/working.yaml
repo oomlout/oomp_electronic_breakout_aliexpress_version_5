@@ -1,0 +1,57 @@
+breakout_pcb_height: 20.5
+breakout_pcb_width: 96.5
+description: Linear array of five infrared reflectance sensors with per-channel indicators.
+geometry_evidence:
+  slot_count: 2
+  slot_inner_gap_mm: 45.5
+  slot_length_if_symmetric_mm: 20.5
+  slot_outer_span_mm: 86.5
+  slot_width_mm: 3.6
+  source: Description 2 dimension view, sensor face with pins down. Nominal mm, no
+    tolerance.
+identity_evidence: Sole five-channel variant. Gallery 2–6 show five optical pairs,
+  two oblong slots and central seven-pin angled header. Gallery 1 IC marked 74HC14D.
+  Distinct from single-channel reflectance modules.
+intake_queue_id: N109
+listing_review:
+  checked: '2026-12-29'
+  conflicts:
+  - Text claims analogue outputs but schematic feeds DOUT to P1. P1 names VCC then
+    GND while square pad is labelled GND in panel 2. Specs mention 3.3 V and 5 V,
+    silk says 5V.
+  item: '1005012056969863'
+  observations:
+  - Description 3 schematic shows 100 Ω emitter resistors, 10 kΩ pull-ups and five
+    74HC14 sections between AOUT and DOUT. Five output indicators and one power indicator.
+  selected_variant: Five-channel TCRT5000 array
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  store: WAVGAT authorization Store
+observed_interface:
+  reference: Description 2 optical face with header below, left to right. Verify against
+    physical unit.
+  row: OUT5 OUT4 OUT3 OUT2 OUT1 5V GND
+open_questions:
+- Trace supply order and output polarity before connecting. Verify slot end centres,
+  sensor spacing, optical height, pin pitch and header overhang.
+part_number_aliexpress: '1005012056969863'
+sources:
+  listing: https://www.aliexpress.com/item/1005012056969863.html
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_15: ''
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: reflectance
+taxonomy_5: line_tracking
+taxonomy_6: tcrt5000
+taxonomy_7: 5_channel
+taxonomy_8: blue_pcb
+taxonomy_9: ''
+title: Five-channel TCRT5000 line sensor
+variant: Five-channel TCRT5000 array
+webpage_aliexpress: https://www.aliexpress.com/item/1005012056969863.html

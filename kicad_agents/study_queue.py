@@ -12,7 +12,7 @@ import yaml
 
 from action_generate_navigation import Record
 from kicad_agents.check_breakout_study import audit, require
-from kicad_agents.hobby_catalogue import EvidenceLoader, item_number
+from kicad_agents.hobby_catalogue import EvidenceLoader, item_number, rank_key
 from part_details import definition_id, SOURCE
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,7 +42,7 @@ def source(root, row):
     identity = row["id"]
     path = root / SOURCE / identity / "working.yaml"
     board = yaml.load(path.read_bytes(), Loader=EvidenceLoader)
-    require(definition_id(board) == identity and str(board.get("shortlist_rank", "")) == row["rank"],
+    require(definition_id(board) == identity and str(board.get(rank_key(row), "")) == row["rank"],
             f"Check taxonomy and rank for {identity}")
     require(board.get("webpage_aliexpress") == row["webpage_aliexpress"],
             f"Configured item changed for {identity}. Reconcile before proceeding.")

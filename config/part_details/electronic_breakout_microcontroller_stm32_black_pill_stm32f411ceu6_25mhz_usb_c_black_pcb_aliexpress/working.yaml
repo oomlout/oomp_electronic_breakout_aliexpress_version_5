@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: stm32
+taxonomy_5: black_pill
+taxonomy_6: stm32f411ceu6
+taxonomy_7: 25mhz
+taxonomy_8: usb_c
+taxonomy_9: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N090
+webpage_aliexpress: https://www.aliexpress.com/item/1005009581155973.html
+part_number_aliexpress: '1005009581155973'
+sources:
+  listing: https://www.aliexpress.com/item/1005009581155973.html
+title: WeAct STM32F411CEU6 Black Pill V3.1
+description: USB-C microcontroller board with two long header rows and a separate
+  SWD connector.
+variant: F411 25M HSE
+identity_evidence: F411 25M HSE selected, excluding 8M HSE and extra flash options.
+  Gallery 3 reverse marked WeAct Studio V3.1 with vacant SOIC-8 footprint. Distinct
+  from STM32F103 Blue Pill.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009581155973'
+  store: WeAct Studio One Store
+  selected_variant: F411 25M HSE
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 1 and 5 show two loose straight strips and right-angle four-pin strip.
+    Gallery 2 labels the oscillator position for both versions.
+  - Gallery 4 shows NRST, BOOT0 and KEY buttons, C13 and PWR indicators. No separate
+    mounting holes evident.
+  conflicts: []
+breakout_pcb_width: 52.81
+breakout_pcb_height: 20.78
+geometry_evidence: WeAct gallery 4 top view with USB-C left, mm as printed. Row spacing
+  labelled 15.22 mm, retain pending cross-check. Tolerances unknown.
+observed_interface:
+  reference: Gallery 4 USB-C left. Read rows from left, debug from top.
+  row_spacing_mm: 15.22
+  top: 5V G 3V3 B10 B2 B1 B0 A7 A6 A5 A4 A3 A2 A1 A0 R C15 C14 C13 VB
+  bottom: B12 B13 B14 B15 A8 A9 A10 A11 A12 A15 B3 B4 B5 B6 B7 B8 B9 5V G 3V3
+  debug: GND SCK DIO 3V3
+open_questions:
+- Verify exact oscillator and fitted MCU markings, pin pitch, hole diameters and edge
+  offsets. Confirm USB-C overhang, board thickness and assembly heights.

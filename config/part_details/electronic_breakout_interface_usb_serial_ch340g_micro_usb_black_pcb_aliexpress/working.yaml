@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: usb_serial
+taxonomy_5: ch340g
+taxonomy_6: micro_usb
+taxonomy_7: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N108
+webpage_aliexpress: https://www.aliexpress.com/item/1005012641462096.html
+part_number_aliexpress: '1005012641462096'
+sources:
+  listing: https://www.aliexpress.com/item/1005012641462096.html
+title: CH340G Micro USB serial adapter
+description: USB UART adapter with selectable supply and configurable handshake connection
+  on a six-way socket.
+variant: CH340G Micro USB adapter, sole pictured board
+identity_evidence: Single option. Gallery 1 CH340G IC and Micro USB, gallery 2 CH340
+  WEMOS.CC reverse with six-way socket. No ESP-01 socket, distinct from CH340G programmer
+  and FT232RL/CP2102 adapters.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012641462096'
+  store: JIE XIN Co.,LTD
+  selected_variant: CH340G Micro USB adapter, sole pictured board
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 4 shows two indicators, metal crystal, R/C link and compact regulator.
+    Gallery 2 has 5V and 3V3 solder selection. No mounting holes evident.
+  conflicts:
+  - Description panel 1 photos show HW-694 instead of WEMOS.CC. Do not transfer link
+    defaults, socket details or geometry between revisions.
+breakout_pcb_width: 23
+breakout_pcb_height: 17.5
+geometry_evidence: Gallery 4 arrows parallel to PCB edges. Micro USB left, nominal
+  mm. Verify limits and tolerance.
+observed_interface:
+  reference: Gallery 1 component face USB left, socket right, top to bottom.
+  row: DTR RX TX VCC R/C GND
+  signals: Data terminal ready, receive, transmit, supply, selectable RTS or CTS,
+    ground.
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S9186aae35b8149c2a79a0416f0850cbby.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm fitted socket pitch, USB cutout, connector overhangs, default links, VCC
+  selection versus UART levels and regulator identity.

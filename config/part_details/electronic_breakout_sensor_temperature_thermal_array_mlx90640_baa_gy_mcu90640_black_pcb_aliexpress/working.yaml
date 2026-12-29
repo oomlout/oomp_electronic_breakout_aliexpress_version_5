@@ -1,0 +1,53 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: temperature
+taxonomy_5: thermal_array
+taxonomy_6: mlx90640
+taxonomy_7: baa
+taxonomy_8: gy_mcu90640
+taxonomy_9: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N132
+webpage_aliexpress: https://www.aliexpress.com/item/1005008953270500.html
+part_number_aliexpress: '1005008953270500'
+sources:
+  listing: https://www.aliexpress.com/item/1005008953270500.html
+title: GY-MCU90640 thermal array with BAA lens
+description: "32 \xD7 24 infrared array module with the short wide-angle lens and\
+  \ two four-pad rows."
+variant: MLX90640BAA
+identity_evidence: MLX90640BAA selected. Gallery 2 shows short black lens on MLX90640
+  carrier and loose strip. Gallery 3 is long BAB lens. ESF options show bare devices.
+  Gallery 6 back reads GY-MCU90640.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005008953270500'
+  store: Often Come Store
+  selected_variant: MLX90640BAA
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description.
+  observations:
+  - Two large mounting holes, two long slots and one short transverse slot, microcontroller
+    and two 222 resistors on reverse. SET I2C link on front.
+  - "Panels 6 and 11 specify BAA 110\xB0 \xD7 75\xB0 typical versus BAB 55\xB0 \xD7\
+    \ 35\xB0."
+  conflicts:
+  - Generic 360 detection angle conflicts with specific lens table. Panel 12 drawing
+    covers the package only.
+observed_interface:
+  reference: Selected front with lens above, rows from top
+  left: VIN GND RX TX
+  right: SCL SDA NC PS
+sensor_package:
+  reference: Panel 12 right drawing 15.2, BAA sensor only. Nominal mm and symmetric
+    tolerances.
+  diameter_mm: 9.3
+  diameter_tolerance_mm: 0.15
+  body_height_mm: 5.7
+  body_height_tolerance_mm: 0.3
+  aperture_diameter_mm: 2.6
+  aperture_tolerance_mm: 0.1
+open_questions:
+- "Verify carrier dimensions, aperture and slot offsets, pin pitch, MCU marking, serial\
+  \ versus I\xB2C mode and PS function. Confirm lens mounting height and field clearance."

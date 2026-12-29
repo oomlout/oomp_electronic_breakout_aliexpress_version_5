@@ -1,0 +1,60 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: distance
+taxonomy_5: time_of_flight
+taxonomy_6: vl53l1x
+taxonomy_7: v2
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N107
+webpage_aliexpress: https://www.aliexpress.com/item/1005007564138333.html
+part_number_aliexpress: '1005007564138333'
+sources:
+  listing: https://www.aliexpress.com/item/1005007564138333.html
+title: VL53L1X V2 time-of-flight ranger
+description: "I\xB2C distance sensor sold with programmable region of interest and\
+  \ interrupt and shutdown pins."
+variant: VL53L1
+identity_evidence: VL53L1 selected without lid. Title and description 1 specify VL53L1X
+  and programmable ROI. Gallery 6 and 8 show black two-ear VL53L0/1XV2 carrier. Historical
+  VL53L0X is purple with different nominal short dimension.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005007564138333'
+  store: ZC Technology Store
+  selected_variant: VL53L1
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Description 1 labels 16 mm central body, 25 mm with ears, two holes on 20 mm centres.
+    Gallery 3 shows reverse components.
+  conflicts:
+  - Silkscreen shared by L0X and L1X. Sensor identity supported by SKU and listing
+    only. Seller chip supply differs from module input claim, regulator unverified.
+breakout_pcb_width: 25
+breakout_pcb_height: 10.7
+hole_diameter_mm: 3
+mounting_holes:
+- - -10
+  - 0
+- - 10
+  - 0
+coordinate_system: PCB bounding box centre in mm, +X right, +Y up, optical side with
+  pads below.
+geometry_evidence:
+  source: Description 1 dimension drawing, nominal mm, tolerance unknown.
+  body_width_mm: 16
+  hole_spacing_mm: 20
+  assumption: "Hole centres at \xB110 on midline by visible symmetry. Explicit 20\
+    \ mm spacing and 3 mm bore. Check centring before use."
+observed_interface:
+  reference: Gallery 6 face with row along bottom from left
+  row: VIN GND SCL SDA GPIO1 XSHUT
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S088b667c9a6d4962831ab91f0bf96a714.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify device ID before relying on L1X functionality. Confirm bore offsets, pad
+  pitch, ear shape, stack thickness and optical keepout.

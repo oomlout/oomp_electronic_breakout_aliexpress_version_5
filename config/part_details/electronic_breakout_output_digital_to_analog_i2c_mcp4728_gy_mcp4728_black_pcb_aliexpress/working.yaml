@@ -1,0 +1,55 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: digital_to_analog
+taxonomy_5: i2c
+taxonomy_6: mcp4728
+taxonomy_7: gy_mcp4728
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N150
+webpage_aliexpress: https://www.aliexpress.com/item/1005009420344428.html
+part_number_aliexpress: '1005009420344428'
+sources:
+  listing: https://www.aliexpress.com/item/1005009420344428.html
+title: GY-MCP4728 quad 12-bit DAC
+description: Four-channel I2C voltage-output DAC with a separate ten-pin header and
+  two mounting holes.
+variant: 1pcs
+identity_evidence: 1pcs selected, gallery 8 shows black GY-MCP4728 and ten-lead IC
+  with 103 network. Gallery 5 has the black rear legend. Four outputs distinguish
+  from red MCP4725.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005009420344428'
+  store: StackJoy Store
+  selected_variant: 1pcs
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 3 identifies V as supply, G as ground, CL as SCL and DA as SDA. Seller
+    describes 2.7 to 5.5 V operation, internal or supply reference and EEPROM.
+  conflicts:
+  - Title advertises ten, exact option shows one black board. Purple examples have
+    different backside components so do not combine layouts.
+observed_interface:
+  reference: Gallery 8 component face with header along top, expanded names from black
+    rear view in gallery 5
+  left_to_right:
+  - D
+  - C
+  - B
+  - A
+  - RDY
+  - LDAC
+  - SDA
+  - SCL
+  - G
+  - V
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S0498ba1952994ba48fa22600f90734cc4.pdf
+  status: Unverified listing link.
+open_questions:
+- Verify IC top code, RDY and LDAC polarity, rear link, header pitch, drill sizes
+  and centres, board outline and thickness.

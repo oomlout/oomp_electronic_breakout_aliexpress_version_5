@@ -1,0 +1,56 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: optical
+taxonomy_5: reflective_ppg
+taxonomy_6: i2c
+taxonomy_7: max30102
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N164
+webpage_aliexpress: https://www.aliexpress.com/item/1005010646216333.html
+part_number_aliexpress: '1005010646216333'
+sources:
+  listing: https://www.aliexpress.com/item/1005010646216333.html
+title: MAX30102 reflective optical sensor
+description: Reflective optical waveform breakout for educational use with a central
+  optical package and two rows of four pads.
+variant: Single MAX30102 black module
+identity_evidence: Only item, MAX30102 in title and pin descriptions. Galleries 2
+  to 4 show black PCB with pulse legend, two long slots and castellated edges. Distinct
+  from gesture and interrupter sensors.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005010646216333'
+  store: Three Whales IC Store
+  selected_variant: Single MAX30102 black module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Four small round holes in addition to slots. Gallery 3 shows fitted headers, gallery
+    4 bare pads. Seller describes red and infrared emitters, I2C SDA/SCL and interrupt.
+  - RD and IRD described as LED return nodes normally left disconnected, GND on each
+    row. Back has 1V8 and 3V3 by bus pull-up selector.
+  conflicts:
+  - Seller voltage statements conflict including 18V and 50V in prose. Do not use
+    as electrical ratings. Slot claim 0.5 x 8.5 mm needs physical confirmation.
+breakout_pcb_width: 20
+breakout_pcb_height: 15
+geometry_evidence: Description image 5, 20 mm along header rows, 15 mm parallel to
+  slots. Tolerance unspecified.
+observed_interface:
+  reference: Gallery 2 rear face with heart upright, left to right
+  upper:
+  - GND
+  - RD
+  - IRD
+  - INT
+  lower:
+  - VIN
+  - SDA
+  - SCL
+  - GND
+open_questions:
+- Verify power and level paths, chip identity, header fit and spacing, PCB thickness,
+  radii, holes, slots and optical clearance.

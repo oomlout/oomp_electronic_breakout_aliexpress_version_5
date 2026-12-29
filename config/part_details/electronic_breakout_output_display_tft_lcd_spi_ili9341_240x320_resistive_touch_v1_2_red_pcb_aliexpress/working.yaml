@@ -1,0 +1,61 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: display
+taxonomy_5: tft_lcd
+taxonomy_6: spi
+taxonomy_7: ili9341
+taxonomy_8: 240x320
+taxonomy_9: resistive_touch
+taxonomy_10: v1_2
+taxonomy_11: red_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N008
+webpage_aliexpress: https://www.aliexpress.com/item/1005008012525962.html
+part_number_aliexpress: '1005008012525962'
+sources:
+  listing: https://www.aliexpress.com/item/1005008012525962.html
+title: ILI9341 2.8 inch SPI touch TFT V1.2
+description: Red portrait TFT board with a resistive touch panel, 14-pin header, four
+  card pads and a rear SD socket.
+variant: Single pictured module
+identity_evidence: Single listing. Gallery 1 shows the display with stylus. Gallery
+  2 and panel 2 show 2.8 TFT SPI 240X320 V1.2, a fitted U2 at the TOUCH traces and
+  rear card holder.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005008012525962'
+  store: IoT Hub Store
+  selected_variant: Single pictured module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 3 dimensions and legends viewed from front. Gallery 4 shows ESP32 wiring
+    and J1 supply selection. Galleries 5-6 show touch coordinate and pressure demos.
+    Description gives 65K colours, ILI9341, 4-wire SPI, 3.3-5 V supply, 3.3 V logic
+    and active area 43.2 x 57.6 mm. Treat as claims.
+  - Panel 2 shows R1-R3 near SD lines. Main connector fitted toward rear, four SD
+    pads empty. U2 suffix unclear.
+  conflicts:
+  - Description calls touch optional. The only pictured module has U2 and the seller
+    demonstrates touch. Panel 3 wiring list numbers functions in a different order
+    from gallery 2. Use physical legends.
+breakout_pcb_width: 50
+breakout_pcb_height: 86
+geometry_evidence: Gallery 3 front, SD pads up, main header down. Description confirms
+  50 x 86 mm. Four corner bores with apparent 3.0 mm callouts at upper left, check
+  diameter and offsets. Vertical segments 6.40, 69.2 and 10.40 mm. Header offsets
+  marked 8.49 mm at each end. 6.92 mm lower right dimension needs datum check. Seller
+  nominal only.
+observed_interface:
+  reference: Front gallery 3 left to right, checked with panel 2 reverse and gallery
+    2 table.
+  upper: SD_CS SD_MOSI SD_MISO SD_SCK
+  lower: VCC GND CS RESET DC SDI(MOSI) SCK LED SDO(MISO) T_CLK T_CS T_DIN T_DO T_IRQ
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sa32f0cf9308645dbb4239773b05602d7R.pdf
+  status: Listing link only, match not verified.
+open_questions:
+- Confirm hole centres, header offsets, panel stack and card clearance. Verify controller
+  marks, logic and J1 configuration.

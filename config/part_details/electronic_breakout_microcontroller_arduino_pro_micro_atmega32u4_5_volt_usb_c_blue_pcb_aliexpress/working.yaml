@@ -1,0 +1,53 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: arduino
+taxonomy_5: pro_micro
+taxonomy_6: atmega32u4
+taxonomy_7: 5_volt
+taxonomy_8: usb_c
+taxonomy_9: blue_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N013
+webpage_aliexpress: https://www.aliexpress.com/item/1005008130823088.html
+part_number_aliexpress: '1005008130823088'
+sources:
+  listing: https://www.aliexpress.com/item/1005008130823088.html
+title: Pro Micro ATmega32U4 5 V USB-C
+description: Blue 16 MHz Pro Micro with USB-C, two loose header strips and two rows
+  of twelve unpopulated holes.
+variant: TYPE-C USB
+identity_evidence: Selected TYPE-C USB in gallery 9. Enlarged IC reads MEGA32U4 -MU,
+  crystal 16.000 MHz, J1 beside USB and pro Micro at opposite end. Specifications
+  and panels 2-3 say 5 V.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005008130823088'
+  store: Great IT Electronic Components co., LTD Store
+  selected_variant: TYPE-C USB
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 2 compares three layouts. Galleries 4-7 include fitted headers and a longer
+    Type-C revision with an extra hole near USB. Galleries 8 and 10-16 are other options.
+    The selected photo has no apparent separate bore.
+  - Panel 3 claims a regulator, fuse and diode and up to 12 V at RAW. Verify fitted
+    parts and limits. Gallery 9 shows J1 pads, two 106C packages and resistors marked
+    103, 102 and 220.
+  conflicts:
+  - Panel 2 describes Micro-USB. Panel 4 calls P2 positions 9-11 D17/SCK, D16/MISO
+    and D15/MOSI but selected legends are 15, 14 and 16. Check TX and RX mapping as
+    well.
+geometry_evidence: Gallery 3 gives 32.9 x 18.4 mm and 3.61 g for a Micro-USB board
+  only. No transfer to selected Type-C variant.
+observed_interface:
+  reference: Gallery 9 component side USB up, top to bottom.
+  left: TXO RXI GND GND 2 3 4 5 6 7 8 9
+  right: RAW GND RST VCC A3 A2 A1 A0 15 14 16 10
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/S27a4119f5ff94ec395fa5f4ea2fd02daK.pdf
+  status: Unverified listing link.
+open_questions:
+- Confirm row geometry, PCB edges, crystal and port clearance, RAW limits, J1 state
+  and pin functions for this exact compact option.

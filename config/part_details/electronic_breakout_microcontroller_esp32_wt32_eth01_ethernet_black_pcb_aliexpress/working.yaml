@@ -1,0 +1,46 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: microcontroller
+taxonomy_4: esp32
+taxonomy_5: wt32_eth01
+taxonomy_6: ethernet
+taxonomy_7: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N059
+webpage_aliexpress: https://www.aliexpress.com/item/1005012775853335.html
+part_number_aliexpress: '1005012775853335'
+sources:
+  listing: https://www.aliexpress.com/item/1005012775853335.html
+title: WT32-ETH01 ESP32 Ethernet module
+description: Black ESP32 network module with shielded radio, overhanging Ethernet
+  jack and two rows of host pins.
+variant: WT32-ETH01
+identity_evidence: WT32-ETH01 selected. Same image across three gallery positions,
+  with shielded radio opposite metal jack, two long pin strips and apparent 2143 marking.
+  Distinct from USB development boards and Ethernet-only adapters.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005012775853335'
+  store: Suzpng Limited Store
+  selected_variant: WT32-ETH01
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery shows M1 by antenna, two apparent fixing holes beside jack and 13 pins
+    per side. Panel 1 provides a front contact diagram with Ethernet down.
+  - Panel 1 shows LINK and control functions including 485_EN, serial lines, power
+    and GPIO.
+  conflicts:
+  - Panel labels appear distorted. The input-only IO35 callout appears alongside IO25
+    and a supply annotation is ambiguous. Do not use this diagram alone for wiring.
+breakout_pcb_width: 55.2
+breakout_pcb_height: 24.5
+geometry_evidence: Selected gallery dimension arrows, Ethernet jack to right, excluding
+  metal overhang. No tolerance quoted.
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sfe90d7f71c044e8ca35223698bc6c1b4a.pdf
+  status: Unverified listing link.
+open_questions:
+- Match manual and actual PCB revision. Resolve supply, TX/RX and IO assignments,
+  pin direction, fixing diameters, antenna keepout, reverse pads and jack projection.

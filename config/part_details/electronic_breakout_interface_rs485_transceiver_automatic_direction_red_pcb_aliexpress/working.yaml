@@ -1,0 +1,42 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: interface
+taxonomy_4: rs485
+taxonomy_5: transceiver
+taxonomy_6: automatic_direction
+taxonomy_7: red_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N075
+webpage_aliexpress: https://www.aliexpress.com/item/1005003954816954.html
+part_number_aliexpress: '1005003954816954'
+sources:
+  listing: https://www.aliexpress.com/item/1005003954816954.html
+title: Automatic-direction TTL to RS485 converter
+description: Red UART converter with a four-pin logic header, three bus terminals
+  and an optional termination link.
+variant: Red board
+identity_evidence: Red board in gallery 10 explicitly annotates a new automatic control
+  chip and VCC TXD RXD GND with no separate enable lines. Gallery 7 RS485 instead
+  exposes DI DE RE RO like the registered blue MAX485.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005003954816954'
+  store: TianShiKai Store
+  selected_variant: Red board
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Four fixing holes labelled M3, blue three-way screw terminal, adjacent three-pad
+    row labelled 2.54 mm and optional 120 ohm termination link marked 120. POWER,
+    TXD and RXD indicator positions.
+  conflicts:
+  - Seller advertises automatic control. Controller top marking, switching timing
+    and electrical levels unverified. Exclude dimensions and ratings of the blue alternatives.
+observed_interface:
+  reference: Selected gallery 10 zoom, component face with blue terminal at right.
+  left_top_down: VCC TXD RXD GND
+  right_top_down: GND D-/B D+/A
+open_questions:
+- Identify automatic IC and bus polarity, verify actual direction switching, termination
+  state, host voltage, outline, bores, terminal and pin pitch and alternate pads.

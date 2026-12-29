@@ -1,0 +1,49 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: sensor
+taxonomy_4: power_monitor
+taxonomy_5: current_voltage
+taxonomy_6: ina3221
+taxonomy_7: 3_channel
+taxonomy_8: black_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N040
+webpage_aliexpress: https://www.aliexpress.com/item/1005006386402576.html
+part_number_aliexpress: '1005006386402576'
+sources:
+  listing: https://www.aliexpress.com/item/1005006386402576.html
+title: INA3221 three-channel current and voltage monitor
+description: "Triple-shunt black I\xB2C monitor with three pairs of load pads, a separate\
+  \ supply group and an eight-way header."
+variant: INA3221 Black, 1PCS
+identity_evidence: "INA3221 Black, 1PCS in gallery 7 and 9. Three R100 shunts with\
+  \ CH1\u2013CH3 and three unplated-looking holes distinguish this from the INA219\
+  \ and INA226 boards."
+listing_review:
+  checked: '2026-12-29'
+  item: '1005006386402576'
+  store: SZHAD Technology Store
+  selected_variant: INA3221 Black, 1PCS
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Selected face with CH1 through CH3 down left shows GND GND VPU along bottom, eight
+    small pads on right and A0 jumper pads labelled GND SDA SCL VS across top. Loose
+    straight header.
+  - Seller states 0.1 ohm 1% 2 W shunts, address choices 0x40, 0x41, 0x44, 0x45 and
+    board mass 4.4 g without connectors.
+  conflicts:
+  - Description mentions separate bus voltages but wiring panel 1 depicts a common
+    rail. Confirm traces before assuming independence.
+breakout_pcb_width: 32
+breakout_pcb_height: 38
+geometry_evidence: "Seller PCB size 38 \xD7 32 mm, oriented as gallery 7 with CH1\
+  \ upper left and header right. Shared listing size, aspect matches selected option.\
+  \ Tolerance unknown."
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/A45bc0dcd7e31421c835e229351b5d6829.pdf
+  status: Unverified listing link.
+open_questions:
+- Obtain matching reverse for eight-way order, channel polarity and shared nets. Verify
+  hole centres, sizes, shunt specifications and manual.

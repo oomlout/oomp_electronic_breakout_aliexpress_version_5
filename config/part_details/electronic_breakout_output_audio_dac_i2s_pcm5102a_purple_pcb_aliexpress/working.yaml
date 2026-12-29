@@ -1,0 +1,50 @@
+taxonomy_1: electronic
+taxonomy_2: breakout
+taxonomy_3: output
+taxonomy_4: audio
+taxonomy_5: dac
+taxonomy_6: i2s
+taxonomy_7: pcm5102a
+taxonomy_8: purple_pcb
+taxonomy_14: aliexpress
+intake_queue_id: N115
+webpage_aliexpress: https://www.aliexpress.com/item/1005013419686940.html
+part_number_aliexpress: '1005013419686940'
+sources:
+  listing: https://www.aliexpress.com/item/1005013419686940.html
+title: "PCM5102A I\xB2S stereo DAC"
+description: Converts digital audio to stereo line output on a jack and separate pads.
+variant: GY-PCM5102 stereo DAC module
+identity_evidence: Only option. Gallery 5 IC marked PCM5102A. Purple board has line
+  jack, six input holes and nine auxiliary holes. Distinct from MAX98357A speaker
+  amplifier.
+listing_review:
+  checked: '2026-12-29'
+  item: '1005013419686940'
+  store: Study-Stationery Store
+  selected_variant: GY-PCM5102 stereo DAC module
+  source: Visible AliExpress item, option and gallery review, expanded specifications
+    and description. Partial browser export. Recheck missing images and linked documents
+    before using for CAD.
+  observations:
+  - Gallery 3 reverse has four high/low solder links and shared PCM5100/5101/5102
+    markings. Seller lists 5 V, 2.54 mm 15-pin strip and six leads.
+  - Gallery 5 drawing excludes jack projection. No dedicated mounting holes apparent.
+  conflicts:
+  - "Seller PHAT wording does not establish mechanical Pi compatibility. Description\
+    \ 10 and 11 round size to 32 \xD7 17 mm."
+breakout_pcb_width: 31.9
+breakout_pcb_height: 16.9
+geometry_evidence: "Gallery 5 dimension arrows, six pads left. Seller general manual\
+  \ measurement allowance 2\u20133%, no manufacturing tolerance."
+observed_interface:
+  reference: Gallery 5 component face jack right, using gallery 3 reverse for long-row
+    functions.
+  left_down: SCK BCK DIN LCK GND VIN
+  top_rightward: FLT DEMP XSMT FMT A3V3 AGND ROUT AGND LROUT
+seller_manual:
+  url: https://ae-pic-a1.aliexpress-media.com/kf/Sc82712775bcf4887ad5d20b1bcc9cd3dO.pdf
+  status: Unverified listing link.
+open_questions:
+- "Verify pad offsets and pitch, jack seating and support holes, link defaults, I\xB2\
+  S clock roles and analogue return."
