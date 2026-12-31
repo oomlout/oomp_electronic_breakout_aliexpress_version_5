@@ -1,0 +1,507 @@
+bip_39_2_word_array:
+- damp
+- ivory
+bip_39_2_word_no_space: dampivory
+bip_39_2_word_space: damp ivory
+bip_39_2_word_underscore: damp_ivory
+bip_39_3_word_array:
+- damp
+- ivory
+- wait
+bip_39_3_word_no_space: dampivorywait
+bip_39_3_word_space: damp ivory wait
+bip_39_3_word_underscore: damp_ivory_wait
+bip_39_4_word_array:
+- damp
+- ivory
+- wait
+- promote
+bip_39_4_word_no_space: dampivorywaitpromote
+bip_39_4_word_space: damp ivory wait promote
+bip_39_4_word_underscore: damp_ivory_wait_promote
+bip_39_full_array:
+- damp
+- ivory
+- wait
+- promote
+- sunny
+- chunk
+- bench
+- roast
+- divert
+- impose
+- head
+- feature
+bip_39_full_no_space: dampivorywaitpromotesunnychunkbenchroastdivertimposeheadfeature
+bip_39_full_space: damp ivory wait promote sunny chunk bench roast divert impose head
+    feature
+bip_39_full_underscore: damp_ivory_wait_promote_sunny_chunk_bench_roast_divert_impose_head_feature
+breakout_pcb_height: 15
+breakout_pcb_width: 13.5
+components:
+-   item: Breakout contacts
+    marking: GND IO D+ D- VBUS
+    quantity: 5
+    status: unmatched
+-   item: Micro-USB receptacle
+    marking: Unverified connector part
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side, socket at top; X right and Y down.
+corner_radius_mm: 0
+description: Micro-USB socket on a green board with two large holes and five labelled
+    breakout contacts.
+directory: parts/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+electronics:
+    function: Micro-USB socket to five individual through contacts.
+    matching_notes: USB-01 micro chosen; separate B33 dimensional drawing is not confirmed
+        for this carrier.
+    unknowns: IO label likely denotes ID but continuity to socket ID is unverified;
+        shield routing and ratings unknown.
+geometry_evidence: Selected gallery 7 component view with socket up. Nominal photo
+    labels with no tolerance. Separate B33 drawing shows 3 mm bores 9 mm apart, 9.30
+    mm to axis and 4.81 mm from axis to header. Treat these as unconfirmed for USB-01.
+    PCB thickness and square corners are illustrative. Header pitch is seller-stated
+    2.54 mm; estimated row centre and socket envelope need checking.
+id: electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+id_no_class: electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+id_no_size: electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+id_no_type: electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+identity_evidence: "1pcs USB-01 micro in gallery 7 matches gallery 5 and panels 17\u2013\
+    18. Five positions, Micro socket and green PCB distinguish it from the registered\
+    \ USB-C breakout and nine-pin USB-30 cover."
+intake_queue_id: N065
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Breakout contacts
+        label_edge: bottom
+        location_basis: Seller states 2.54 mm pitch; row position estimated from selected
+            photograph.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.67
+        - 13.6
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - IO
+        - DP
+        - DM
+        - VBUS
+    kind: mixed
+    mask: Green
+    model_note: Socket envelope, shield tabs, notch and through-hole geometry are
+        not yet modelled.
+    mounting_note: Two large through-holes visible; diameters and centres not verified
+        for USB-01 and omitted.
+    numbering: Breakout row left to right.
+    orientation: Socket above contact row.
+    pin_descriptions:
+        DM: USB differential data minus.
+        DP: USB differential data plus.
+        GND: USB ground return.
+        IO: Photographed IO marking; likely USB ID, continuity unverified.
+        VBUS: USB bus power; verify connection and voltage.
+    pin_names:
+        DM: "D\u2212"
+        DP: D+
+        GND: GND
+        IO: IO
+        VBUS: VBUS
+    pinout_note: IO label resembles ID on a related drawing; verify continuity to
+        socket before assigning the USB ID role.
+    placement: Contact markers only.
+    row_order: Five-pin row.
+    survey:
+    -   - Socket
+        - Micro-USB receptacle
+    -   - Header
+        - 5 contacts, 2.54 mm pitch
+    -   - Holes
+        - Two, unmeasured
+    -   - IO
+        - ID continuity unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Panels 14\u201316 show a B33 drawing at 13.30 \xD7 15.60 mm, not the photographed\
+        \ USB-01 at 13.5 \xD7 15 mm. Drawing uses ID while photo looks like IO."
+    item: '1005012459018419'
+    observations:
+    - Selected photograph shows both faces, two large holes, shell tabs and 0.76 g
+        label. Seller title and panel 15 indicate 2.54 mm contact pitch.
+    selected_variant: 1pcs USB-01 micro
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Great BOBOT Store
+md5: 372edfd9d61d96514545d83fce3da82a
+md5_10: 372edfd9d6
+md5_10_upper: 372EDFD9D6
+md5_5: 372ed
+md5_5_upper: 372ED
+md5_6: 372edf
+md5_6_alpha: 25ihrs
+md5_6_alpha_legacy: 25ihr
+md5_6_alpha_upper: 25IHRS
+md5_6_upper: 372EDF
+mounting_holes: []
+name: Electronic Breakout Interface Micro Usb Socket Breakout Usb 01 Green Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Micro Usb Socket Breakout Usb 01 Green
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Micro Usb Socket Breakout Usb 01 Green
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Micro Usb Socket Breakout Usb 01 Green
+    Pcb Aliexpress
+name_proper: Electronic Breakout Interface Micro Usb Socket Breakout Usb 01 Green
+    Pcb Aliexpress
+name_space: electronic breakout interface micro usb socket breakout usb 01 green pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE MICRO USB SOCKET BREAKOUT USB 01 GREEN PCB
+    ALIEXPRESS
+observed_interface:
+    left_to_right: GND IO D+ D- VBUS
+    pitch_mm: 2.54
+    reference: Gallery 7, component face with USB above row.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: damp ivory wait promote
+            bip_39_4_word_underscore: damp_ivory_wait_promote
+            breakout_pcb_height: 15
+            breakout_pcb_width: 13.5
+            components:
+            -   item: Breakout contacts
+                marking: GND IO D+ D- VBUS
+                quantity: 5
+                status: unmatched
+            -   item: Micro-USB receptacle
+                marking: Unverified connector part
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side, socket at top; X right and Y down.
+            corner_radius_mm: 0
+            description: Micro-USB socket on a green board with two large holes and
+                five labelled breakout contacts.
+            directory: parts\electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+            electronics:
+                function: Micro-USB socket to five individual through contacts.
+                matching_notes: USB-01 micro chosen; separate B33 dimensional drawing
+                    is not confirmed for this carrier.
+                unknowns: IO label likely denotes ID but continuity to socket ID is
+                    unverified; shield routing and ratings unknown.
+            geometry_evidence: Selected gallery 7 component view with socket up. Nominal
+                photo labels with no tolerance. Separate B33 drawing shows 3 mm bores
+                9 mm apart, 9.30 mm to axis and 4.81 mm from axis to header. Treat
+                these as unconfirmed for USB-01. PCB thickness and square corners
+                are illustrative. Header pitch is seller-stated 2.54 mm; estimated
+                row centre and socket envelope need checking.
+            identity_evidence: "1pcs USB-01 micro in gallery 7 matches gallery 5 and\
+                \ panels 17\u201318. Five positions, Micro socket and green PCB distinguish\
+                \ it from the registered USB-C breakout and nine-pin USB-30 cover."
+            intake_queue_id: N065
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Breakout contacts
+                    label_edge: bottom
+                    location_basis: Seller states 2.54 mm pitch; row position estimated
+                        from selected photograph.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.67
+                    - 13.6
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - IO
+                    - DP
+                    - DM
+                    - VBUS
+                kind: mixed
+                mask: Green
+                model_note: Socket envelope, shield tabs, notch and through-hole geometry
+                    are not yet modelled.
+                mounting_note: Two large through-holes visible; diameters and centres
+                    not verified for USB-01 and omitted.
+                numbering: Breakout row left to right.
+                orientation: Socket above contact row.
+                pin_descriptions:
+                    DM: USB differential data minus.
+                    DP: USB differential data plus.
+                    GND: USB ground return.
+                    IO: Photographed IO marking; likely USB ID, continuity unverified.
+                    VBUS: USB bus power; verify connection and voltage.
+                pin_names:
+                    DM: "D\u2212"
+                    DP: D+
+                    GND: GND
+                    IO: IO
+                    VBUS: VBUS
+                pinout_note: IO label resembles ID on a related drawing; verify continuity
+                    to socket before assigning the USB ID role.
+                placement: Contact markers only.
+                row_order: Five-pin row.
+                survey:
+                -   - Socket
+                    - Micro-USB receptacle
+                -   - Header
+                    - 5 contacts, 2.54 mm pitch
+                -   - Holes
+                    - Two, unmeasured
+                -   - IO
+                    - ID continuity unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Panels 14\u201316 show a B33 drawing at 13.30 \xD7 15.60 mm, not\
+                    \ the photographed USB-01 at 13.5 \xD7 15 mm. Drawing uses ID\
+                    \ while photo looks like IO."
+                item: '1005012459018419'
+                observations:
+                - Selected photograph shows both faces, two large holes, shell tabs
+                    and 0.76 g label. Seller title and panel 15 indicate 2.54 mm contact
+                    pitch.
+                selected_variant: 1pcs USB-01 micro
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Great BOBOT Store
+            md5: 372edfd9d61d96514545d83fce3da82a
+            md5_6_alpha: 25ihrs
+            md5_6_alpha_legacy: 25ihr
+            md5_6_alpha_upper: 25IHRS
+            mounting_holes: []
+            name: electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Micro Usb Socket Breakout Usb
+                01 Green Pcb Aliexpress
+            name_space: electronic breakout interface micro usb socket breakout usb
+                01 green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE MICRO USB SOCKET BREAKOUT USB
+                01 GREEN PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: GND IO D+ D- VBUS
+                pitch_mm: 2.54
+                reference: Gallery 7, component face with USB above row.
+            open_questions:
+            - Verify socket ID net, actual outline, notch, shell projection and mounting
+                pattern. Reconcile B33 evidence before adopting its hole geometry.
+            part_number_aliexpress: '1005012459018419'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S3f7563e5dc0f4f429dad40d1d63b8259w.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012459018419.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Live Great BOBOT listing has 1pcs USB-01 micro selected.\
+                    \ Selected image shows green 13.5 \xD7 15 mm board, two large\
+                    \ holes and GND IO D+ D- VBUS contacts, with Micro-USB socket."
+                option: 1pcs USB-01 micro
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: micro_usb
+            taxonomy_5: socket_breakout
+            taxonomy_6: usb_01
+            taxonomy_7: green_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: USB-01 Micro-USB socket breakout
+            url_chat: ''
+            variant: 1pcs USB-01 micro
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012459018419.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_micro_usb_socket_breakout_usb_01_green_pcb_aliexpress
+open_questions:
+- Verify socket ID net, actual outline, notch, shell projection and mounting pattern.
+    Reconcile B33 evidence before adopting its hole geometry.
+part_number_aliexpress: '1005012459018419'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S3f7563e5dc0f4f429dad40d1d63b8259w.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012459018419.html
+study_review:
+    checked: '2026-12-29'
+    evidence: "Live Great BOBOT listing has 1pcs USB-01 micro selected. Selected image\
+        \ shows green 13.5 \xD7 15 mm board, two large holes and GND IO D+ D- VBUS\
+        \ contacts, with Micro-USB socket."
+    option: 1pcs USB-01 micro
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: micro_usb
+taxonomy_4_capital: Micro Usb
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mi
+taxonomy_4_length_3: mic
+taxonomy_4_length_4: micr
+taxonomy_4_length_5: micro
+taxonomy_4_upper: MICRO_USB
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MI
+taxonomy_4_upper_length_3: MIC
+taxonomy_4_upper_length_4: MICR
+taxonomy_4_upper_length_5: MICRO
+taxonomy_5: socket_breakout
+taxonomy_5_capital: Socket Breakout
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: so
+taxonomy_5_length_3: soc
+taxonomy_5_length_4: sock
+taxonomy_5_length_5: socke
+taxonomy_5_upper: SOCKET_BREAKOUT
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SO
+taxonomy_5_upper_length_3: SOC
+taxonomy_5_upper_length_4: SOCK
+taxonomy_5_upper_length_5: SOCKE
+taxonomy_6: usb_01
+taxonomy_6_capital: Usb 01
+taxonomy_6_first_letter: u
+taxonomy_6_first_letter_upper: U
+taxonomy_6_length_1: u
+taxonomy_6_length_2: us
+taxonomy_6_length_3: usb
+taxonomy_6_length_4: usb_
+taxonomy_6_length_5: usb_0
+taxonomy_6_upper: USB_01
+taxonomy_6_upper_length_1: U
+taxonomy_6_upper_length_2: US
+taxonomy_6_upper_length_3: USB
+taxonomy_6_upper_length_4: USB_
+taxonomy_6_upper_length_5: USB_0
+taxonomy_7: green_pcb
+taxonomy_7_capital: Green Pcb
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gr
+taxonomy_7_length_3: gre
+taxonomy_7_length_4: gree
+taxonomy_7_length_5: green
+taxonomy_7_upper: GREEN_PCB
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GR
+taxonomy_7_upper_length_3: GRE
+taxonomy_7_upper_length_4: GREE
+taxonomy_7_upper_length_5: GREEN
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: USB-01 Micro-USB socket breakout
+url_chat: ''
+variant: 1pcs USB-01 micro
+webpage_aliexpress: https://www.aliexpress.com/item/1005012459018419.html

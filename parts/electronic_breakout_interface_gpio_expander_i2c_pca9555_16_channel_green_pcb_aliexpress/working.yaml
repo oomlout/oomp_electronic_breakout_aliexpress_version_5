@@ -1,0 +1,1274 @@
+bip_39_2_word_array:
+- antenna
+- addict
+bip_39_2_word_no_space: antennaaddict
+bip_39_2_word_space: antenna addict
+bip_39_2_word_underscore: antenna_addict
+bip_39_3_word_array:
+- antenna
+- addict
+- napkin
+bip_39_3_word_no_space: antennaaddictnapkin
+bip_39_3_word_space: antenna addict napkin
+bip_39_3_word_underscore: antenna_addict_napkin
+bip_39_4_word_array:
+- antenna
+- addict
+- napkin
+- achieve
+bip_39_4_word_no_space: antennaaddictnapkinachieve
+bip_39_4_word_space: antenna addict napkin achieve
+bip_39_4_word_underscore: antenna_addict_napkin_achieve
+bip_39_full_array:
+- antenna
+- addict
+- napkin
+- achieve
+- elephant
+- wrist
+- hope
+- account
+- knock
+- focus
+- code
+- slot
+bip_39_full_no_space: antennaaddictnapkinachieveelephantwristhopeaccountknockfocuscodeslot
+bip_39_full_space: antenna addict napkin achieve elephant wrist hope account knock
+    focus code slot
+bip_39_full_underscore: antenna_addict_napkin_achieve_elephant_wrist_hope_account_knock_focus_code_slot
+breakout_pcb_height: 23.5
+breakout_pcb_width: 32.5
+components:
+-   item: Header
+    marking: Two twelve way rear strips
+    quantity: 2
+    status: unmatched
+-   item: Expander
+    marking: PCA9555
+    quantity: 1
+    status: unmatched
+-   item: GPIO indicators
+    marking: Two banks of eight
+    quantity: 16
+    status: unmatched
+-   item: Resistors
+    marking: Chip array around indicators and address straps
+    quantity: 1
+    status: unmatched
+-   item: Capacitor
+    marking: Near VDD
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: Near SDA
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Green carrier with two fitted twelve-pin headers, address links and two
+    banks of eight indicators.
+directory: parts/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+electronics:
+    function: Green carrier with two fitted twelve-pin headers, address links and
+        two banks of eight indicators.
+    matching_notes: Resistor links by A0 A1 A2. Verify factory straps and indicator
+        polarity.
+    placement_assumption: U1 left, J2 above J1. Posts underneath.
+    unknowns: Check suffix, address straps and row offsets.
+geometry_evidence: Shared rear 32.5 by 23.5 and 800 mil spacing. G7 solder feet check
+    11 intervals near 27.94. Slight raised solder parallax. Assume 1.6 thickness.
+    No tolerance.
+id: electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+id_no_class: electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+id_no_size: electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+id_no_type: electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+identity_evidence: Shop1105568004 Store. Changed TCA9555 to PCA9555. Selected G7 caption
+    and enlarged U1 both read PCA9555. G2 and G4 show a matching carrier with yellow
+    insulators and mirrored endpoint legends. Different chip and layout from the blue
+    MCP23017 and PCF8574 assemblies.
+intake_queue_id: N238
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_12
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G7 solder feet and G2 rear legends
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 2.8
+        - 21.82
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        pitch_mm: 2.54
+        ref: J1
+        signals: &id001
+        - nINT
+        - A1
+        - A2
+        - P00
+        - P01
+        - P02
+        - P03
+        - P04
+        - P05
+        - P06
+        - P07
+        - GND
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_12
+        inventory_item: Header
+        label_edge: top
+        location_basis: G7 solder feet and G2 rear legends
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 2.8
+        - 1.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        pitch_mm: 2.54
+        ref: J2
+        signals: &id002
+        - VDD
+        - SDA
+        - SCL
+        - A0
+        - P17
+        - P16
+        - P15
+        - P14
+        - P13
+        - P12
+        - P11
+        - P10
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No separate mounts apparent.
+    numbering: Local positions in physical order.
+    orientation: U1 left, J2 above J1. Posts underneath.
+    pin_descriptions:
+        A0: Address bit 0
+        A1: Address bit 1
+        A2: Address bit 2
+        GND: Supply return
+        P00: Port 0 bit 0
+        P01: Port 0 bit 1
+        P02: Port 0 bit 2
+        P03: Port 0 bit 3
+        P04: Port 0 bit 4
+        P05: Port 0 bit 5
+        P06: Port 0 bit 6
+        P07: Port 0 bit 7
+        P10: Port 1 bit 0
+        P11: Port 1 bit 1
+        P12: Port 1 bit 2
+        P13: Port 1 bit 3
+        P14: Port 1 bit 4
+        P15: Port 1 bit 5
+        P16: Port 1 bit 6
+        P17: Port 1 bit 7
+        SCL: I2C clock
+        SDA: I2C data
+        VDD: Supply input
+        nINT: Active low interrupt
+    pinout_note: Check suffix, address straps and row offsets.
+    placement: U1 left, J2 above J1. Posts underneath.
+    row_order: J1 lower then J2 upper. Both left to right.
+    survey:
+    -   - Expander
+        - PCA9555
+    -   - I2C
+        - 16 GPIO
+    -   - Spacing
+        - 800 mil
+    -   - Header
+        - 2 x 12
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller title uses PCA9555A. Exact selected option and IC read PCA9555. Do not
+        transfer the A suffix or TCA specifications.
+    item: '1005012952698485'
+    observations:
+    - "Back silkscreen G2 and G4 marks PCB Size 32.5\xD723.5, 800mil row spacing and\
+        \ I2C to GPIO. G7 shows square nINT and supply lands. No additional mounting\
+        \ holes visible."
+    - Component side in landscape with U1 at left, J2 above J1. VDD is legible on
+        the reverse. Port 1 runs in descending order and port 0 in ascending order
+        from the address end.
+    selected_variant: PCA9555
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105568004 Store
+md5: 09c06a4b80e47dfcdb580c7bcb44b466
+md5_10: 09c06a4b80
+md5_10_upper: 09C06A4B80
+md5_5: 09c06
+md5_5_upper: 09C06
+md5_6: 09c06a
+md5_6_alpha: dp4aaf
+md5_6_alpha_legacy: dp4a
+md5_6_alpha_upper: DP4AAF
+md5_6_upper: 09C06A
+mounting_holes: []
+name: Electronic Breakout Interface Gpio Expander I2C Pca9555 16 Channel Green Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Interface Gpio Expander I2C Pca9555 16 Channel
+    Green Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Gpio Expander I2C Pca9555 16 Channel Green
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Gpio Expander I2C Pca9555 16 Channel Green
+    Pcb Aliexpress
+name_proper: Electronic Breakout Interface Gpio Expander I2C Pca9555 16 Channel Green
+    Pcb Aliexpress
+name_space: electronic breakout interface gpio expander i2c pca9555 16 channel green
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE GPIO EXPANDER I2C PCA9555 16 CHANNEL GREEN
+    PCB ALIEXPRESS
+observed_interface:
+    J1: *id001
+    J2: *id002
+    reference: G7 top face with U1 left, rows left to right. G2 and G4 for reverse
+        legends.
+    row_spacing_mm: 20.32
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: antenna addict napkin achieve
+            bip_39_4_word_underscore: antenna_addict_napkin_achieve
+            breakout_pcb_height: 23.5
+            breakout_pcb_width: 32.5
+            components:
+            -   item: Header
+                marking: Two twelve way rear strips
+                quantity: 2
+                status: unmatched
+            -   item: Expander
+                marking: PCA9555
+                quantity: 1
+                status: unmatched
+            -   item: GPIO indicators
+                marking: Two banks of eight
+                quantity: 16
+                status: unmatched
+            -   item: Resistors
+                marking: Chip array around indicators and address straps
+                quantity: 1
+                status: unmatched
+            -   item: Capacitor
+                marking: Near VDD
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: Near SDA
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Green carrier with two fitted twelve-pin headers, address
+                links and two banks of eight indicators.
+            directory: parts\electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+            electronics:
+                function: Green carrier with two fitted twelve-pin headers, address
+                    links and two banks of eight indicators.
+                matching_notes: Resistor links by A0 A1 A2. Verify factory straps
+                    and indicator polarity.
+                placement_assumption: U1 left, J2 above J1. Posts underneath.
+                unknowns: Check suffix, address straps and row offsets.
+            geometry_evidence: Shared rear 32.5 by 23.5 and 800 mil spacing. G7 solder
+                feet check 11 intervals near 27.94. Slight raised solder parallax.
+                Assume 1.6 thickness. No tolerance.
+            identity_evidence: Shop1105568004 Store. Changed TCA9555 to PCA9555. Selected
+                G7 caption and enlarged U1 both read PCA9555. G2 and G4 show a matching
+                carrier with yellow insulators and mirrored endpoint legends. Different
+                chip and layout from the blue MCP23017 and PCF8574 assemblies.
+            intake_queue_id: N238
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_12
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G7 solder feet and G2 rear legends
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 2.8
+                    - 21.82
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals: &id003
+                    - nINT
+                    - A1
+                    - A2
+                    - P00
+                    - P01
+                    - P02
+                    - P03
+                    - P04
+                    - P05
+                    - P06
+                    - P07
+                    - GND
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_12
+                    inventory_item: Header
+                    label_edge: top
+                    location_basis: G7 solder feet and G2 rear legends
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 2.8
+                    - 1.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals: &id004
+                    - VDD
+                    - SDA
+                    - SCL
+                    - A0
+                    - P17
+                    - P16
+                    - P15
+                    - P14
+                    - P13
+                    - P12
+                    - P11
+                    - P10
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No separate mounts apparent.
+                numbering: Local positions in physical order.
+                orientation: U1 left, J2 above J1. Posts underneath.
+                pin_descriptions:
+                    A0: Address bit 0
+                    A1: Address bit 1
+                    A2: Address bit 2
+                    GND: Supply return
+                    P00: Port 0 bit 0
+                    P01: Port 0 bit 1
+                    P02: Port 0 bit 2
+                    P03: Port 0 bit 3
+                    P04: Port 0 bit 4
+                    P05: Port 0 bit 5
+                    P06: Port 0 bit 6
+                    P07: Port 0 bit 7
+                    P10: Port 1 bit 0
+                    P11: Port 1 bit 1
+                    P12: Port 1 bit 2
+                    P13: Port 1 bit 3
+                    P14: Port 1 bit 4
+                    P15: Port 1 bit 5
+                    P16: Port 1 bit 6
+                    P17: Port 1 bit 7
+                    SCL: I2C clock
+                    SDA: I2C data
+                    VDD: Supply input
+                    nINT: Active low interrupt
+                pinout_note: Check suffix, address straps and row offsets.
+                placement: U1 left, J2 above J1. Posts underneath.
+                row_order: J1 lower then J2 upper. Both left to right.
+                survey:
+                -   - Expander
+                    - PCA9555
+                -   - I2C
+                    - 16 GPIO
+                -   - Spacing
+                    - 800 mil
+                -   - Header
+                    - 2 x 12
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller title uses PCA9555A. Exact selected option and IC read PCA9555.
+                    Do not transfer the A suffix or TCA specifications.
+                item: '1005012952698485'
+                observations:
+                - "Back silkscreen G2 and G4 marks PCB Size 32.5\xD723.5, 800mil row\
+                    \ spacing and I2C to GPIO. G7 shows square nINT and supply lands.\
+                    \ No additional mounting holes visible."
+                - Component side in landscape with U1 at left, J2 above J1. VDD is
+                    legible on the reverse. Port 1 runs in descending order and port
+                    0 in ascending order from the address end.
+                selected_variant: PCA9555
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105568004 Store
+            md5: 09c06a4b80e47dfcdb580c7bcb44b466
+            md5_6_alpha: dp4aaf
+            md5_6_alpha_legacy: dp4a
+            md5_6_alpha_upper: DP4AAF
+            mounting_holes: []
+            name: electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Gpio Expander I2C Pca9555 16
+                Channel Green Pcb Aliexpress
+            name_space: electronic breakout interface gpio expander i2c pca9555 16
+                channel green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE GPIO EXPANDER I2C PCA9555 16
+                CHANNEL GREEN PCB ALIEXPRESS
+            observed_interface:
+                J1: *id003
+                J2: *id004
+                reference: G7 top face with U1 left, rows left to right. G2 and G4
+                    for reverse legends.
+                row_spacing_mm: 20.32
+            open_questions:
+            - Verify carrier revision against shared back photos, end margins, pin
+                pitch, drill sizes, thickness, link defaults and indicator wiring.
+            part_number_aliexpress: '1005012952698485'
+            photo_metrology:
+                views:
+                -   bounds_px: &id005
+                    -   - 111
+                        - 318
+                    -   - 405
+                        - 113
+                    -   - 606
+                        - 248
+                    -   - 306
+                        - 480
+                    error_px: 5
+                    face: front
+                    image: G7 scaled 700
+                    option: PCA9555
+                    plane:
+                        check_span_mm: 27.94
+                        check_span_px:
+                        -   - 145
+                            - 311
+                        -   - 401
+                            - 129
+                        max_error_mm: 0.65
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 32.5
+                            - 0
+                        -   - 32.5
+                            - 23.5
+                        -   - 0
+                            - 23.5
+                        px: *id005
+                    points_px:
+                        J1.1:
+                        - 318
+                        - 448
+                        J1.10:
+                        - 534
+                        - 281
+                        J1.11:
+                        - 556
+                        - 265
+                        J1.12:
+                        - 578
+                        - 248
+                        J1.2:
+                        - 343
+                        - 428
+                        J1.3:
+                        - 368
+                        - 409
+                        J1.4:
+                        - 393
+                        - 390
+                        J1.5:
+                        - 417
+                        - 372
+                        J1.6:
+                        - 441
+                        - 352
+                        J1.7:
+                        - 464
+                        - 335
+                        J1.8:
+                        - 488
+                        - 317
+                        J1.9:
+                        - 511
+                        - 300
+                        J2.1:
+                        - 145
+                        - 311
+                        J2.10:
+                        - 359
+                        - 158
+                        J2.11:
+                        - 381
+                        - 143
+                        J2.12:
+                        - 401
+                        - 129
+                        J2.2:
+                        - 170
+                        - 292
+                        J2.3:
+                        - 195
+                        - 274
+                        J2.4:
+                        - 219
+                        - 258
+                        J2.5:
+                        - 244
+                        - 240
+                        J2.6:
+                        - 268
+                        - 223
+                        J2.7:
+                        - 291
+                        - 206
+                        J2.8:
+                        - 314
+                        - 190
+                        J2.9:
+                        - 336
+                        - 174
+                    source: Solder bases read near lower edges of joints. Rear size
+                        and upper span check.
+            sources:
+                listing: https://www.aliexpress.com/item/1005012952698485.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - U1
+                    - charcoal
+                    - 12.5
+                    - 11.3
+                    - 0
+                    - 7.8
+                    - 4.6
+                    - 1.3
+                -   - C1
+                    - amber
+                    - 2.9
+                    - 4.9
+                    - 0
+                    - 1.4
+                    - 2.3
+                    - 1
+                -   - LED
+                    - ivory
+                    - 4.7
+                    - 6.4
+                    - 0
+                    - 1
+                    - 1.8
+                    - 0.7
+                -   - L00
+                    - ivory
+                    - 18.5
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L01
+                    - ivory
+                    - 20.36
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L02
+                    - ivory
+                    - 22.22
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L03
+                    - ivory
+                    - 24.08
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L04
+                    - ivory
+                    - 25.94
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L05
+                    - ivory
+                    - 27.8
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L06
+                    - ivory
+                    - 29.66
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L07
+                    - ivory
+                    - 31.520000000000003
+                    - 16.2
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L10
+                    - ivory
+                    - 18.5
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L11
+                    - ivory
+                    - 20.36
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L12
+                    - ivory
+                    - 22.22
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L13
+                    - ivory
+                    - 24.08
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L14
+                    - ivory
+                    - 25.94
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L15
+                    - ivory
+                    - 27.8
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L16
+                    - ivory
+                    - 29.66
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - L17
+                    - ivory
+                    - 31.520000000000003
+                    - 6.8
+                    - 0
+                    - 1.1
+                    - 1.8
+                    - 0.7
+                -   - R0
+                    - charcoal
+                    - 2.8
+                    - 10
+                    - 0
+                    - 1.6
+                    - 0.85
+                    - 0.5
+                -   - R1
+                    - charcoal
+                    - 2.8
+                    - 12.7
+                    - 0
+                    - 1.6
+                    - 0.85
+                    - 0.5
+                -   - R2
+                    - charcoal
+                    - 2.8
+                    - 15.5
+                    - 0
+                    - 1.6
+                    - 0.85
+                    - 0.5
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Shop1105568004 Store changed TCA9555 to PCA9555. Selected G7 S85362ee8a91
+                    PCA9555 on U1 and caption. G2 S57db0e716b2 and G4 S47cec777a38
+                    rear PCB size and 800mil, D2 and D4 repeats. Reject text suffix
+                    A. White 1811 bars appear printed, verify on sample.
+                option: PCA9555
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: gpio_expander
+            taxonomy_5: i2c
+            taxonomy_6: pca9555
+            taxonomy_7: 16_channel
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "PCA9555 16-channel I\xB2C GPIO expander"
+            url_chat: ''
+            variant: PCA9555
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012952698485.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress
+open_questions:
+- Verify carrier revision against shared back photos, end margins, pin pitch, drill
+    sizes, thickness, link defaults and indicator wiring.
+part_number_aliexpress: '1005012952698485'
+photo_metrology:
+    views:
+    -   bounds_px: &id006
+        -   - 111
+            - 318
+        -   - 405
+            - 113
+        -   - 606
+            - 248
+        -   - 306
+            - 480
+        error_px: 5
+        face: front
+        image: G7 scaled 700
+        option: PCA9555
+        plane:
+            check_span_mm: 27.94
+            check_span_px:
+            -   - 145
+                - 311
+            -   - 401
+                - 129
+            max_error_mm: 0.65
+            mm:
+            -   - 0
+                - 0
+            -   - 32.5
+                - 0
+            -   - 32.5
+                - 23.5
+            -   - 0
+                - 23.5
+            px: *id006
+        points_px:
+            J1.1:
+            - 318
+            - 448
+            J1.10:
+            - 534
+            - 281
+            J1.11:
+            - 556
+            - 265
+            J1.12:
+            - 578
+            - 248
+            J1.2:
+            - 343
+            - 428
+            J1.3:
+            - 368
+            - 409
+            J1.4:
+            - 393
+            - 390
+            J1.5:
+            - 417
+            - 372
+            J1.6:
+            - 441
+            - 352
+            J1.7:
+            - 464
+            - 335
+            J1.8:
+            - 488
+            - 317
+            J1.9:
+            - 511
+            - 300
+            J2.1:
+            - 145
+            - 311
+            J2.10:
+            - 359
+            - 158
+            J2.11:
+            - 381
+            - 143
+            J2.12:
+            - 401
+            - 129
+            J2.2:
+            - 170
+            - 292
+            J2.3:
+            - 195
+            - 274
+            J2.4:
+            - 219
+            - 258
+            J2.5:
+            - 244
+            - 240
+            J2.6:
+            - 268
+            - 223
+            J2.7:
+            - 291
+            - 206
+            J2.8:
+            - 314
+            - 190
+            J2.9:
+            - 336
+            - 174
+        source: Solder bases read near lower edges of joints. Rear size and upper
+            span check.
+sources:
+    listing: https://www.aliexpress.com/item/1005012952698485.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - U1
+        - charcoal
+        - 12.5
+        - 11.3
+        - 0
+        - 7.8
+        - 4.6
+        - 1.3
+    -   - C1
+        - amber
+        - 2.9
+        - 4.9
+        - 0
+        - 1.4
+        - 2.3
+        - 1
+    -   - LED
+        - ivory
+        - 4.7
+        - 6.4
+        - 0
+        - 1
+        - 1.8
+        - 0.7
+    -   - L00
+        - ivory
+        - 18.5
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L01
+        - ivory
+        - 20.36
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L02
+        - ivory
+        - 22.22
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L03
+        - ivory
+        - 24.08
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L04
+        - ivory
+        - 25.94
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L05
+        - ivory
+        - 27.8
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L06
+        - ivory
+        - 29.66
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L07
+        - ivory
+        - 31.520000000000003
+        - 16.2
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L10
+        - ivory
+        - 18.5
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L11
+        - ivory
+        - 20.36
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L12
+        - ivory
+        - 22.22
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L13
+        - ivory
+        - 24.08
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L14
+        - ivory
+        - 25.94
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L15
+        - ivory
+        - 27.8
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L16
+        - ivory
+        - 29.66
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - L17
+        - ivory
+        - 31.520000000000003
+        - 6.8
+        - 0
+        - 1.1
+        - 1.8
+        - 0.7
+    -   - R0
+        - charcoal
+        - 2.8
+        - 10
+        - 0
+        - 1.6
+        - 0.85
+        - 0.5
+    -   - R1
+        - charcoal
+        - 2.8
+        - 12.7
+        - 0
+        - 1.6
+        - 0.85
+        - 0.5
+    -   - R2
+        - charcoal
+        - 2.8
+        - 15.5
+        - 0
+        - 1.6
+        - 0.85
+        - 0.5
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Shop1105568004 Store changed TCA9555 to PCA9555. Selected G7 S85362ee8a91 PCA9555
+        on U1 and caption. G2 S57db0e716b2 and G4 S47cec777a38 rear PCB size and 800mil,
+        D2 and D4 repeats. Reject text suffix A. White 1811 bars appear printed, verify
+        on sample.
+    option: PCA9555
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: gpio_expander
+taxonomy_4_capital: Gpio Expander
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: gp
+taxonomy_4_length_3: gpi
+taxonomy_4_length_4: gpio
+taxonomy_4_length_5: gpio_
+taxonomy_4_upper: GPIO_EXPANDER
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GP
+taxonomy_4_upper_length_3: GPI
+taxonomy_4_upper_length_4: GPIO
+taxonomy_4_upper_length_5: GPIO_
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: pca9555
+taxonomy_6_capital: Pca9555
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pc
+taxonomy_6_length_3: pca
+taxonomy_6_length_4: pca9
+taxonomy_6_length_5: pca95
+taxonomy_6_upper: PCA9555
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PC
+taxonomy_6_upper_length_3: PCA
+taxonomy_6_upper_length_4: PCA9
+taxonomy_6_upper_length_5: PCA95
+taxonomy_7: 16_channel
+taxonomy_7_capital: 16 Channel
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '16'
+taxonomy_7_length_3: '16_'
+taxonomy_7_length_4: 16_c
+taxonomy_7_length_5: 16_ch
+taxonomy_7_upper: 16_CHANNEL
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '16'
+taxonomy_7_upper_length_3: '16_'
+taxonomy_7_upper_length_4: 16_C
+taxonomy_7_upper_length_5: 16_CH
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "PCA9555 16-channel I\xB2C GPIO expander"
+url_chat: ''
+variant: PCA9555
+webpage_aliexpress: https://www.aliexpress.com/item/1005012952698485.html

@@ -1,0 +1,816 @@
+bip_39_2_word_array:
+- strike
+- erosion
+bip_39_2_word_no_space: strikeerosion
+bip_39_2_word_space: strike erosion
+bip_39_2_word_underscore: strike_erosion
+bip_39_3_word_array:
+- strike
+- erosion
+- near
+bip_39_3_word_no_space: strikeerosionnear
+bip_39_3_word_space: strike erosion near
+bip_39_3_word_underscore: strike_erosion_near
+bip_39_4_word_array:
+- strike
+- erosion
+- near
+- eager
+bip_39_4_word_no_space: strikeerosionneareager
+bip_39_4_word_space: strike erosion near eager
+bip_39_4_word_underscore: strike_erosion_near_eager
+bip_39_full_array:
+- strike
+- erosion
+- near
+- eager
+- wolf
+- obvious
+- pass
+- expand
+- below
+- tone
+- cool
+- cheese
+bip_39_full_no_space: strikeerosionneareagerwolfobviouspassexpandbelowtonecoolcheese
+bip_39_full_space: strike erosion near eager wolf obvious pass expand below tone cool
+    cheese
+bip_39_full_underscore: strike_erosion_near_eager_wolf_obvious_pass_expand_below_tone_cool_cheese
+breakout_pcb_height: 11.1
+breakout_pcb_width: 29.1
+components:
+-   item: Header
+    marking: Four bent posts
+    quantity: 1
+    status: unmatched
+-   item: Terminal
+    marking: Blue 301 type two way
+    quantity: 1
+    status: unmatched
+-   item: Transceiver
+    marking: NXP 1050 family
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: R1 121, R2 R3 100
+    quantity: 3
+    status: unmatched
+-   item: Capacitors
+    marking: C1 C2 C3
+    quantity: 3
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Narrow green CAN transceiver with a fitted blue terminal block and right-angle
+    four-pin logic header.
+directory: parts/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+electronics:
+    function: Narrow green CAN transceiver with a fitted blue terminal block and right-angle
+        four-pin logic header.
+    matching_notes: 301 type body estimate, terminal could be 5.0. CHAN likely CANH
+        only. R1 may terminate bus.
+    placement_assumption: G5 rotated clockwise. Host left, blue block right.
+    unknowns: Check CHAN, R1 and logic compatibility.
+geometry_evidence: G3 arrows. G6 rear solder spans about 7.76 for host and 5.24 for
+    terminal support stated 2.54 and likely 5.08 pitches. G5 pin projection about
+    6.6 and terminal overhang about 1.2 mm. Assume thickness 1.6. No tolerance.
+id: electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+id_no_class: electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+id_no_size: electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+id_no_type: electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+identity_evidence: Xinchengbei Store single module. G5 shows one NXP device with a
+    1050-family marking. No crystal, MCP2515 or SPI connector. G6 has only six solder
+    joints. The blue VP230 module has additional bus pins.
+intake_queue_id: N240
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: left
+        location_basis: G6 four solder joints
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 1.52
+        - 1.72
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - TXD
+        - GND
+        - VCC
+        - RXD
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal
+        label_edge: right
+        location_basis: G6 two solder joints
+        location_only: true
+        marker_mm: 2
+        pad1_mm:
+        - 26.15
+        - 2.82
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.08
+        ref: J2
+        signals:
+        - CHAN
+        - CANL
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No mounting holes on either face.
+    numbering: Local positions in physical order.
+    orientation: G5 rotated clockwise. Host left, blue block right.
+    pin_descriptions:
+        CANL: CAN low
+        CHAN: Likely CAN high
+        GND: Ground
+        RXD: Logic receive output
+        TXD: Logic transmit input
+        VCC: Supply input
+    pinout_note: Check CHAN, R1 and logic compatibility.
+    placement: G5 rotated clockwise. Host left, blue block right.
+    row_order: Host down then terminal down.
+    survey:
+    -   - Device
+        - 1050 family
+    -   - Host
+        - Right angle
+    -   - Bus
+        - Two way
+    -   - R1
+        - '121'
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - CHAN is the actual first terminal legend. CANH is a plausible interpretation
+        pending continuity. Generic regulator category conflicts with chip and connector
+        markings.
+    - "Description rounds the module to 29 \xD7 11 mm. Use the more precise G3 dimension\
+        \ lines provisionally."
+    item: '1005012979326190'
+    observations:
+    - G6 reverse with terminal at left reads CHAN and CANL down the left, TXD, GND,
+        VCC, RXD down the right. TXD has a square pad. No mounting bores. G5 R1 reads
+        121.
+    - "Description specifies fitted 2.54 mm logic pins, a 301 terminal block and 4.75\u2013\
+        5.25 V supply. Treat claimed 3.3 V compatibility as unverified."
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Xinchengbei Store
+md5: d709964e227fcd31682a8114dc88bf13
+md5_10: d709964e22
+md5_10_upper: D709964E22
+md5_5: d7099
+md5_5_upper: D7099
+md5_6: d70996
+md5_6_alpha: 8e1zqj
+md5_6_alpha_legacy: 8e1zq
+md5_6_alpha_upper: 8E1ZQJ
+md5_6_upper: D70996
+mounting_holes: []
+name: Electronic Breakout Interface Can Bus Transceiver Tja1050 Green Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Can Bus Transceiver Tja1050 Green Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Interface Can Bus Transceiver Tja1050 Green Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Can Bus Transceiver Tja1050 Green Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Can Bus Transceiver Tja1050 Green Pcb Aliexpress
+name_space: electronic breakout interface can bus transceiver tja1050 green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS TRANSCEIVER TJA1050 GREEN PCB ALIEXPRESS
+observed_interface:
+    host:
+    - TXD
+    - GND
+    - VCC
+    - RXD
+    host_pitch_mm: 2.54
+    reference: G6 solder side, blue terminal left, both rows top down
+    terminal:
+    - CHAN
+    - CANL
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: strike erosion near eager
+            bip_39_4_word_underscore: strike_erosion_near_eager
+            breakout_pcb_height: 11.1
+            breakout_pcb_width: 29.1
+            components:
+            -   item: Header
+                marking: Four bent posts
+                quantity: 1
+                status: unmatched
+            -   item: Terminal
+                marking: Blue 301 type two way
+                quantity: 1
+                status: unmatched
+            -   item: Transceiver
+                marking: NXP 1050 family
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: R1 121, R2 R3 100
+                quantity: 3
+                status: unmatched
+            -   item: Capacitors
+                marking: C1 C2 C3
+                quantity: 3
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Narrow green CAN transceiver with a fitted blue terminal
+                block and right-angle four-pin logic header.
+            directory: parts\electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+            electronics:
+                function: Narrow green CAN transceiver with a fitted blue terminal
+                    block and right-angle four-pin logic header.
+                matching_notes: 301 type body estimate, terminal could be 5.0. CHAN
+                    likely CANH only. R1 may terminate bus.
+                placement_assumption: G5 rotated clockwise. Host left, blue block
+                    right.
+                unknowns: Check CHAN, R1 and logic compatibility.
+            geometry_evidence: G3 arrows. G6 rear solder spans about 7.76 for host
+                and 5.24 for terminal support stated 2.54 and likely 5.08 pitches.
+                G5 pin projection about 6.6 and terminal overhang about 1.2 mm. Assume
+                thickness 1.6. No tolerance.
+            identity_evidence: Xinchengbei Store single module. G5 shows one NXP device
+                with a 1050-family marking. No crystal, MCP2515 or SPI connector.
+                G6 has only six solder joints. The blue VP230 module has additional
+                bus pins.
+            intake_queue_id: N240
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G6 four solder joints
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 1.52
+                    - 1.72
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - TXD
+                    - GND
+                    - VCC
+                    - RXD
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal
+                    label_edge: right
+                    location_basis: G6 two solder joints
+                    location_only: true
+                    marker_mm: 2
+                    pad1_mm:
+                    - 26.15
+                    - 2.82
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.08
+                    ref: J2
+                    signals:
+                    - CHAN
+                    - CANL
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No mounting holes on either face.
+                numbering: Local positions in physical order.
+                orientation: G5 rotated clockwise. Host left, blue block right.
+                pin_descriptions:
+                    CANL: CAN low
+                    CHAN: Likely CAN high
+                    GND: Ground
+                    RXD: Logic receive output
+                    TXD: Logic transmit input
+                    VCC: Supply input
+                pinout_note: Check CHAN, R1 and logic compatibility.
+                placement: G5 rotated clockwise. Host left, blue block right.
+                row_order: Host down then terminal down.
+                survey:
+                -   - Device
+                    - 1050 family
+                -   - Host
+                    - Right angle
+                -   - Bus
+                    - Two way
+                -   - R1
+                    - '121'
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - CHAN is the actual first terminal legend. CANH is a plausible interpretation
+                    pending continuity. Generic regulator category conflicts with
+                    chip and connector markings.
+                - "Description rounds the module to 29 \xD7 11 mm. Use the more precise\
+                    \ G3 dimension lines provisionally."
+                item: '1005012979326190'
+                observations:
+                - G6 reverse with terminal at left reads CHAN and CANL down the left,
+                    TXD, GND, VCC, RXD down the right. TXD has a square pad. No mounting
+                    bores. G5 R1 reads 121.
+                - "Description specifies fitted 2.54 mm logic pins, a 301 terminal\
+                    \ block and 4.75\u20135.25 V supply. Treat claimed 3.3 V compatibility\
+                    \ as unverified."
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Xinchengbei Store
+            md5: d709964e227fcd31682a8114dc88bf13
+            md5_6_alpha: 8e1zqj
+            md5_6_alpha_legacy: 8e1zq
+            md5_6_alpha_upper: 8E1ZQJ
+            mounting_holes: []
+            name: electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Can Bus Transceiver Tja1050
+                Green Pcb Aliexpress
+            name_space: electronic breakout interface can bus transceiver tja1050
+                green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS TRANSCEIVER TJA1050
+                GREEN PCB ALIEXPRESS
+            observed_interface:
+                host:
+                - TXD
+                - GND
+                - VCC
+                - RXD
+                host_pitch_mm: 2.54
+                reference: G6 solder side, blue terminal left, both rows top down
+                terminal:
+                - CHAN
+                - CANL
+            open_questions:
+            - Verify CHAN, terminal pitch and offsets, termination and logic levels.
+                Confirm dimensions, thickness and drills on a sample.
+            part_number_aliexpress: '1005012979326190'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 130
+                        - 94
+                    -   - 441
+                        - 282
+                    -   - 375
+                        - 388
+                    -   - 55
+                        - 194
+                    error_px: 3
+                    face: rear
+                    image: G6 scaled 530
+                    option: Single pictured module
+                    plane:
+                        check_span_mm: 7.62
+                        check_span_px:
+                        -   - 416
+                            - 288
+                        -   - 368
+                            - 361
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 29.1
+                            - 0
+                        -   - 29.1
+                            - 11.1
+                        -   - 0
+                            - 11.1
+                        px: *id001
+                    points_px:
+                        J1.1:
+                        - 416
+                        - 288
+                        J1.2:
+                        - 400
+                        - 312
+                        J1.3:
+                        - 384
+                        - 336
+                        J1.4:
+                        - 368
+                        - 361
+                        J2.1:
+                        - 143
+                        - 137
+                        J2.2:
+                        - 109
+                        - 185
+                    source: G3 dimensions, reflected X. Host outer span.
+            sources:
+                listing: https://www.aliexpress.com/item/1005012979326190.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Terminal
+                    - blue
+                    - 26.1
+                    - 5.56
+                    - 0
+                    - 8.4
+                    - 10.3
+                    - 10
+                -   - U1
+                    - charcoal
+                    - 9.5
+                    - 5.6
+                    - 0
+                    - 4
+                    - 5
+                    - 1.6
+                -   - R1
+                    - charcoal
+                    - 20.3
+                    - 5.65
+                    - 0
+                    - 1.4
+                    - 3.2
+                    - 0.8
+                -   - C1
+                    - amber
+                    - 4
+                    - 5.6
+                    - 0
+                    - 1.4
+                    - 3.2
+                    - 0.8
+                -   - C3
+                    - amber
+                    - 16.5
+                    - 1.8
+                    - 0
+                    - 3.2
+                    - 1.4
+                    - 0.8
+                -   - R2
+                    - charcoal
+                    - 16.5
+                    - 4.3
+                    - 0
+                    - 3.2
+                    - 1.4
+                    - 0.8
+                -   - R3
+                    - charcoal
+                    - 16.5
+                    - 6.9
+                    - 0
+                    - 3.2
+                    - 1.4
+                    - 0.8
+                -   - C2
+                    - amber
+                    - 16.5
+                    - 9.4
+                    - 0
+                    - 3.2
+                    - 1.4
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Xinchengbei Store sole green module. G3 S2fac8f86410 arrows. G5
+                    S02a1bd82545 NXP 1050 family and 121 resistor. G6 Sd96f08771e1
+                    rear CHAN literal label and TXD square. D1 S4c3b06edc1a. Supply
+                    4.75-5.25 stated, regulator classification inconsistent.
+                option: Single pictured module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: can_bus
+            taxonomy_5: transceiver
+            taxonomy_6: tja1050
+            taxonomy_7: green_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TJA1050 standalone CAN transceiver
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012979326190.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress
+open_questions:
+- Verify CHAN, terminal pitch and offsets, termination and logic levels. Confirm dimensions,
+    thickness and drills on a sample.
+part_number_aliexpress: '1005012979326190'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 130
+            - 94
+        -   - 441
+            - 282
+        -   - 375
+            - 388
+        -   - 55
+            - 194
+        error_px: 3
+        face: rear
+        image: G6 scaled 530
+        option: Single pictured module
+        plane:
+            check_span_mm: 7.62
+            check_span_px:
+            -   - 416
+                - 288
+            -   - 368
+                - 361
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 29.1
+                - 0
+            -   - 29.1
+                - 11.1
+            -   - 0
+                - 11.1
+            px: *id002
+        points_px:
+            J1.1:
+            - 416
+            - 288
+            J1.2:
+            - 400
+            - 312
+            J1.3:
+            - 384
+            - 336
+            J1.4:
+            - 368
+            - 361
+            J2.1:
+            - 143
+            - 137
+            J2.2:
+            - 109
+            - 185
+        source: G3 dimensions, reflected X. Host outer span.
+sources:
+    listing: https://www.aliexpress.com/item/1005012979326190.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Terminal
+        - blue
+        - 26.1
+        - 5.56
+        - 0
+        - 8.4
+        - 10.3
+        - 10
+    -   - U1
+        - charcoal
+        - 9.5
+        - 5.6
+        - 0
+        - 4
+        - 5
+        - 1.6
+    -   - R1
+        - charcoal
+        - 20.3
+        - 5.65
+        - 0
+        - 1.4
+        - 3.2
+        - 0.8
+    -   - C1
+        - amber
+        - 4
+        - 5.6
+        - 0
+        - 1.4
+        - 3.2
+        - 0.8
+    -   - C3
+        - amber
+        - 16.5
+        - 1.8
+        - 0
+        - 3.2
+        - 1.4
+        - 0.8
+    -   - R2
+        - charcoal
+        - 16.5
+        - 4.3
+        - 0
+        - 3.2
+        - 1.4
+        - 0.8
+    -   - R3
+        - charcoal
+        - 16.5
+        - 6.9
+        - 0
+        - 3.2
+        - 1.4
+        - 0.8
+    -   - C2
+        - amber
+        - 16.5
+        - 9.4
+        - 0
+        - 3.2
+        - 1.4
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Xinchengbei Store sole green module. G3 S2fac8f86410 arrows. G5 S02a1bd82545
+        NXP 1050 family and 121 resistor. G6 Sd96f08771e1 rear CHAN literal label
+        and TXD square. D1 S4c3b06edc1a. Supply 4.75-5.25 stated, regulator classification
+        inconsistent.
+    option: Single pictured module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: can_bus
+taxonomy_4_capital: Can Bus
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: ca
+taxonomy_4_length_3: can
+taxonomy_4_length_4: can_
+taxonomy_4_length_5: can_b
+taxonomy_4_upper: CAN_BUS
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CA
+taxonomy_4_upper_length_3: CAN
+taxonomy_4_upper_length_4: CAN_
+taxonomy_4_upper_length_5: CAN_B
+taxonomy_5: transceiver
+taxonomy_5_capital: Transceiver
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tr
+taxonomy_5_length_3: tra
+taxonomy_5_length_4: tran
+taxonomy_5_length_5: trans
+taxonomy_5_upper: TRANSCEIVER
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TR
+taxonomy_5_upper_length_3: TRA
+taxonomy_5_upper_length_4: TRAN
+taxonomy_5_upper_length_5: TRANS
+taxonomy_6: tja1050
+taxonomy_6_capital: Tja1050
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tj
+taxonomy_6_length_3: tja
+taxonomy_6_length_4: tja1
+taxonomy_6_length_5: tja10
+taxonomy_6_upper: TJA1050
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TJ
+taxonomy_6_upper_length_3: TJA
+taxonomy_6_upper_length_4: TJA1
+taxonomy_6_upper_length_5: TJA10
+taxonomy_7: green_pcb
+taxonomy_7_capital: Green Pcb
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gr
+taxonomy_7_length_3: gre
+taxonomy_7_length_4: gree
+taxonomy_7_length_5: green
+taxonomy_7_upper: GREEN_PCB
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GR
+taxonomy_7_upper_length_3: GRE
+taxonomy_7_upper_length_4: GREE
+taxonomy_7_upper_length_5: GREEN
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TJA1050 standalone CAN transceiver
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012979326190.html

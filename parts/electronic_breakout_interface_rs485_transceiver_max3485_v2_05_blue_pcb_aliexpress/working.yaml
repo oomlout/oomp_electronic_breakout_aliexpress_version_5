@@ -1,0 +1,629 @@
+bip_39_2_word_array:
+- brass
+- nuclear
+bip_39_2_word_no_space: brassnuclear
+bip_39_2_word_space: brass nuclear
+bip_39_2_word_underscore: brass_nuclear
+bip_39_3_word_array:
+- brass
+- nuclear
+- start
+bip_39_3_word_no_space: brassnuclearstart
+bip_39_3_word_space: brass nuclear start
+bip_39_3_word_underscore: brass_nuclear_start
+bip_39_4_word_array:
+- brass
+- nuclear
+- start
+- proof
+bip_39_4_word_no_space: brassnuclearstartproof
+bip_39_4_word_space: brass nuclear start proof
+bip_39_4_word_underscore: brass_nuclear_start_proof
+bip_39_full_array:
+- brass
+- nuclear
+- start
+- proof
+- wine
+- enter
+- argue
+- vocal
+- this
+- wrap
+- session
+- edit
+bip_39_full_no_space: brassnuclearstartproofwineenterarguevocalthiswrapsessionedit
+bip_39_full_space: brass nuclear start proof wine enter argue vocal this wrap session
+    edit
+bip_39_full_underscore: brass_nuclear_start_proof_wine_enter_argue_vocal_this_wrap_session_edit
+breakout_pcb_height: 13.5
+breakout_pcb_width: 19.0
+components:
+-   item: Host contacts
+    marking: EN VCC RXD TXD GND
+    quantity: 5
+    status: unmatched
+-   item: Bus contacts
+    marking: GND A B
+    quantity: 3
+    status: unmatched
+-   item: RS485 transceiver
+    marking: MAX3485 ESA appears on chip
+    quantity: 1
+    status: unmatched
+-   item: Resistors and LED
+    marking: 472, 121, 103 and LED visible
+    status: unmatched
+-   item: Pin headers
+    marking: Fitted on seller photos; exact lengths unmeasured
+    status: unmatched
+coordinate_system: Component face, five-contact host row right and three-contact bus
+    row left; X right Y down from upper left. Rear image mirrored to front.
+corner_radius_mm: 0.5
+description: Compact serial transceiver with a separate enable signal and three-pin
+    bus header.
+directory: parts/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+electronics:
+    conflict: Seller calls it 5 V; chip supply and board VCC continuity unverified.
+    function: MAX3485-labelled UART-to-RS485 transceiver.
+    unknowns: Enable polarity, termination, supply limits and fitted chip marking
+        need confirmation.
+geometry_evidence:
+    basis: Gallery 5 near-straight photo shows five-contact row over about 68 image
+        pixels against approximately 90-pixel board span in same direction. Assuming
+        2.54 mm pitch, four intervals give 10.16 mm; estimated height 13.5 mm and
+        other span about 19 mm by image proportion. Row centres and offsets estimated
+        from photographs; rear labels mirrored to front.
+    uncertainty: Pitch, perspective, outline, thickness and exact row positions are
+        provisional; verify on physical sample.
+id: electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+identity_evidence: 1pcs selected. Gallery 2 and 4 chip appears MAX3485 ESA, gallery
+    6 reverse RS485 V2.05. Five and three pin rows, unlike long MAX485 screw board
+    and red automatic direction board.
+intake_queue_id: N139
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Host contacts
+        label_edge: right
+        location_basis: Near-straight photo scaled with assumed 2.54 mm pitch; reverse
+            projected to front.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 17.5
+        - 1.67
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - EN
+        - VCC
+        - RXD
+        - TXD
+        - GND1
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Bus contacts
+        label_edge: left
+        location_basis: Near-straight photo scaled with assumed 2.54 mm pitch; reverse
+            projected to front.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.5
+        - 2.94
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND2
+        - A
+        - B
+    kind: mixed
+    mask: Blue
+    model_note: IC envelope approximate and contact positions provisional.
+    mounting_note: No dedicated mechanical holes observed.
+    numbering: Both rows top to bottom after mirroring rear image.
+    orientation: Component side, bus row left and host row right.
+    pin_descriptions:
+        A: Differential bus A label.
+        B: Differential bus B label.
+        EN: Direction enable label; polarity and logic unverified.
+        GND1: Host-side ground label.
+        GND2: Bus-side ground label; continuity to host ground unverified.
+        RXD: Serial receive-data label; direction relative to host should be checked.
+        TXD: Serial transmit-data label; direction relative to host should be checked.
+        VCC: Module supply; seller 5 V claim needs verification against actual IC.
+    pin_names:
+        A: A
+        B: B
+        EN: EN
+        GND1: GND
+        GND2: GND
+        RXD: RXD
+        TXD: TXD
+        VCC: VCC
+    pinout_note: Confirm mirrored row orientation, voltage and enable logic on actual
+        unit.
+    placement: Approximate marker rows; actual header bodies omitted.
+    row_order: Host EN VCC RXD TXD GND; bus GND A B.
+    survey:
+    -   - Function
+        - UART to RS485
+    -   - IC
+        - MAX3485 appears on package
+    -   - Geometry
+        - Photo-scaled provisional
+    -   - Supply
+        - Seller claim unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Title and supply field state 5 V. No support for 5 V operation established by
+        the visible circuitry. Verify chip limits and trace VCC independently.
+    item: '1005013023575574'
+    observations:
+    - Two 472 resistors flank a 121, plus 103, T pads, LED and chip capacitor. No
+        obvious regulator or mounting bores.
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Shenzhen Xinyuan Digital Co., Ltd Store
+md5: 1b32eb52d62fb896c2e7aae0dfc31123
+md5_10: 1b32eb52d6
+md5_10_upper: 1B32EB52D6
+md5_5: 1b32e
+md5_5_upper: 1B32E
+md5_6: 1b32eb
+md5_6_alpha: 127e3r
+md5_6_alpha_legacy: 127e3
+md5_6_alpha_upper: 127E3R
+md5_6_upper: 1B32EB
+mounting_holes: []
+name: Electronic Breakout Interface Rs485 Transceiver Max3485 V2 05 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Rs485 Transceiver Max3485 V2 05 Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Rs485 Transceiver Max3485 V2 05 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Rs485 Transceiver Max3485 V2 05 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Rs485 Transceiver Max3485 V2 05 Blue Pcb
+    Aliexpress
+name_space: electronic breakout interface rs485 transceiver max3485 v2 05 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE RS485 TRANSCEIVER MAX3485 V2 05 BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    left: EN VCC RXD TXD GND
+    reference: Gallery 6 underside, RS485 V2.05 upright, each from top.
+    right: GND A B
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: brass nuclear start proof
+            bip_39_4_word_underscore: brass_nuclear_start_proof
+            breakout_pcb_height: 13.5
+            breakout_pcb_width: 19.0
+            components:
+            -   item: Host contacts
+                marking: EN VCC RXD TXD GND
+                quantity: 5
+                status: unmatched
+            -   item: Bus contacts
+                marking: GND A B
+                quantity: 3
+                status: unmatched
+            -   item: RS485 transceiver
+                marking: MAX3485 ESA appears on chip
+                quantity: 1
+                status: unmatched
+            -   item: Resistors and LED
+                marking: 472, 121, 103 and LED visible
+                status: unmatched
+            -   item: Pin headers
+                marking: Fitted on seller photos; exact lengths unmeasured
+                status: unmatched
+            coordinate_system: Component face, five-contact host row right and three-contact
+                bus row left; X right Y down from upper left. Rear image mirrored
+                to front.
+            corner_radius_mm: 0.5
+            description: Compact serial transceiver with a separate enable signal
+                and three-pin bus header.
+            directory: parts\electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+            electronics:
+                conflict: Seller calls it 5 V; chip supply and board VCC continuity
+                    unverified.
+                function: MAX3485-labelled UART-to-RS485 transceiver.
+                unknowns: Enable polarity, termination, supply limits and fitted chip
+                    marking need confirmation.
+            geometry_evidence:
+                basis: Gallery 5 near-straight photo shows five-contact row over about
+                    68 image pixels against approximately 90-pixel board span in same
+                    direction. Assuming 2.54 mm pitch, four intervals give 10.16 mm;
+                    estimated height 13.5 mm and other span about 19 mm by image proportion.
+                    Row centres and offsets estimated from photographs; rear labels
+                    mirrored to front.
+                uncertainty: Pitch, perspective, outline, thickness and exact row
+                    positions are provisional; verify on physical sample.
+            identity_evidence: 1pcs selected. Gallery 2 and 4 chip appears MAX3485
+                ESA, gallery 6 reverse RS485 V2.05. Five and three pin rows, unlike
+                long MAX485 screw board and red automatic direction board.
+            intake_queue_id: N139
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Host contacts
+                    label_edge: right
+                    location_basis: Near-straight photo scaled with assumed 2.54 mm
+                        pitch; reverse projected to front.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 17.5
+                    - 1.67
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - EN
+                    - VCC
+                    - RXD
+                    - TXD
+                    - GND1
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Bus contacts
+                    label_edge: left
+                    location_basis: Near-straight photo scaled with assumed 2.54 mm
+                        pitch; reverse projected to front.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.5
+                    - 2.94
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND2
+                    - A
+                    - B
+                kind: mixed
+                mask: Blue
+                model_note: IC envelope approximate and contact positions provisional.
+                mounting_note: No dedicated mechanical holes observed.
+                numbering: Both rows top to bottom after mirroring rear image.
+                orientation: Component side, bus row left and host row right.
+                pin_descriptions:
+                    A: Differential bus A label.
+                    B: Differential bus B label.
+                    EN: Direction enable label; polarity and logic unverified.
+                    GND1: Host-side ground label.
+                    GND2: Bus-side ground label; continuity to host ground unverified.
+                    RXD: Serial receive-data label; direction relative to host should
+                        be checked.
+                    TXD: Serial transmit-data label; direction relative to host should
+                        be checked.
+                    VCC: Module supply; seller 5 V claim needs verification against
+                        actual IC.
+                pin_names:
+                    A: A
+                    B: B
+                    EN: EN
+                    GND1: GND
+                    GND2: GND
+                    RXD: RXD
+                    TXD: TXD
+                    VCC: VCC
+                pinout_note: Confirm mirrored row orientation, voltage and enable
+                    logic on actual unit.
+                placement: Approximate marker rows; actual header bodies omitted.
+                row_order: Host EN VCC RXD TXD GND; bus GND A B.
+                survey:
+                -   - Function
+                    - UART to RS485
+                -   - IC
+                    - MAX3485 appears on package
+                -   - Geometry
+                    - Photo-scaled provisional
+                -   - Supply
+                    - Seller claim unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Title and supply field state 5 V. No support for 5 V operation established
+                    by the visible circuitry. Verify chip limits and trace VCC independently.
+                item: '1005013023575574'
+                observations:
+                - Two 472 resistors flank a 121, plus 103, T pads, LED and chip capacitor.
+                    No obvious regulator or mounting bores.
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Shenzhen Xinyuan Digital Co., Ltd Store
+            md5: 1b32eb52d62fb896c2e7aae0dfc31123
+            md5_6_alpha: 127e3r
+            md5_6_alpha_legacy: 127e3
+            md5_6_alpha_upper: 127E3R
+            mounting_holes: []
+            name: electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Rs485 Transceiver Max3485 V2
+                05 Blue Pcb Aliexpress
+            name_space: electronic breakout interface rs485 transceiver max3485 v2
+                05 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE RS485 TRANSCEIVER MAX3485 V2
+                05 BLUE PCB ALIEXPRESS
+            observed_interface:
+                left: EN VCC RXD TXD GND
+                reference: Gallery 6 underside, RS485 V2.05 upright, each from top.
+                right: GND A B
+            open_questions:
+            - Check MAX3485 supply data and VCC continuity, confirm device suffix,
+                enable logic and termination. Measure outline and both row positions.
+            part_number_aliexpress: '1005013023575574'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S1271eea699d64bfebe6de060e7b8a5a0V.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005013023575574.html
+            study_geometry:
+                basis: Transceiver body approximated from photograph; package dimensions
+                    not confirmed.
+                boxes:
+                -   - Transceiver
+                    - charcoal
+                    - 9.5
+                    - 6.75
+                    - 0
+                    - 5
+                    - 5
+                    - 1.8
+            study_review:
+                checked: '2026-12-30'
+                evidence: 1pcs selected. Gallery 5 near-straight front shows five-contact
+                    and three-contact rows; gallery 6 rear has RS485 V2.05 marking
+                    and individual labels. IC appears MAX3485 ESA.
+                option: 1pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: rs485
+            taxonomy_5: transceiver
+            taxonomy_6: max3485
+            taxonomy_7: v2_05
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MAX3485 RS485 V2.05 transceiver
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013023575574.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress
+open_questions:
+- Check MAX3485 supply data and VCC continuity, confirm device suffix, enable logic
+    and termination. Measure outline and both row positions.
+part_number_aliexpress: '1005013023575574'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S1271eea699d64bfebe6de060e7b8a5a0V.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005013023575574.html
+study_geometry:
+    basis: Transceiver body approximated from photograph; package dimensions not confirmed.
+    boxes:
+    -   - Transceiver
+        - charcoal
+        - 9.5
+        - 6.75
+        - 0
+        - 5
+        - 5
+        - 1.8
+study_review:
+    checked: '2026-12-30'
+    evidence: 1pcs selected. Gallery 5 near-straight front shows five-contact and
+        three-contact rows; gallery 6 rear has RS485 V2.05 marking and individual
+        labels. IC appears MAX3485 ESA.
+    option: 1pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: rs485
+taxonomy_4_capital: Rs485
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rs
+taxonomy_4_length_3: rs4
+taxonomy_4_length_4: rs48
+taxonomy_4_length_5: rs485
+taxonomy_4_upper: RS485
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RS
+taxonomy_4_upper_length_3: RS4
+taxonomy_4_upper_length_4: RS48
+taxonomy_4_upper_length_5: RS485
+taxonomy_5: transceiver
+taxonomy_5_capital: Transceiver
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tr
+taxonomy_5_length_3: tra
+taxonomy_5_length_4: tran
+taxonomy_5_length_5: trans
+taxonomy_5_upper: TRANSCEIVER
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TR
+taxonomy_5_upper_length_3: TRA
+taxonomy_5_upper_length_4: TRAN
+taxonomy_5_upper_length_5: TRANS
+taxonomy_6: max3485
+taxonomy_6_capital: Max3485
+taxonomy_6_first_letter: m
+taxonomy_6_first_letter_upper: M
+taxonomy_6_length_1: m
+taxonomy_6_length_2: ma
+taxonomy_6_length_3: max
+taxonomy_6_length_4: max3
+taxonomy_6_length_5: max34
+taxonomy_6_upper: MAX3485
+taxonomy_6_upper_length_1: M
+taxonomy_6_upper_length_2: MA
+taxonomy_6_upper_length_3: MAX
+taxonomy_6_upper_length_4: MAX3
+taxonomy_6_upper_length_5: MAX34
+taxonomy_7: v2_05
+taxonomy_7_capital: V2 05
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v2
+taxonomy_7_length_3: v2_
+taxonomy_7_length_4: v2_0
+taxonomy_7_length_5: v2_05
+taxonomy_7_upper: V2_05
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V2
+taxonomy_7_upper_length_3: V2_
+taxonomy_7_upper_length_4: V2_0
+taxonomy_7_upper_length_5: V2_05
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MAX3485 RS485 V2.05 transceiver
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013023575574.html

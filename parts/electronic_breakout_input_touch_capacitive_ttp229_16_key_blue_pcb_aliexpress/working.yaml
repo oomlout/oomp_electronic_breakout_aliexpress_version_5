@@ -1,0 +1,578 @@
+bip_39_2_word_array:
+- grab
+- table
+bip_39_2_word_no_space: grabtable
+bip_39_2_word_space: grab table
+bip_39_2_word_underscore: grab_table
+bip_39_3_word_array:
+- grab
+- table
+- sure
+bip_39_3_word_no_space: grabtablesure
+bip_39_3_word_space: grab table sure
+bip_39_3_word_underscore: grab_table_sure
+bip_39_4_word_array:
+- grab
+- table
+- sure
+- father
+bip_39_4_word_no_space: grabtablesurefather
+bip_39_4_word_space: grab table sure father
+bip_39_4_word_underscore: grab_table_sure_father
+bip_39_full_array:
+- grab
+- table
+- sure
+- father
+- cat
+- crowd
+- spawn
+- pause
+- only
+- success
+- cherry
+- whale
+bip_39_full_no_space: grabtablesurefathercatcrowdspawnpauseonlysuccesscherrywhale
+bip_39_full_space: grab table sure father cat crowd spawn pause only success cherry
+    whale
+bip_39_full_underscore: grab_table_sure_father_cat_crowd_spawn_pause_only_success_cherry_whale
+breakout_pcb_height: 64.5
+breakout_pcb_width: 49.3
+components:
+-   item: Header contacts
+    marking: "VCC GND SCL SDO OUT1\u2013OUT8"
+    quantity: 12
+    status: unmatched
+-   item: Touch electrodes
+    marking: 1 to 16
+    quantity: 16
+    status: unmatched
+-   item: Touch controller
+    marking: TTP229 per seller
+    quantity: 1
+    status: unmatched
+-   item: Option pad banks
+    marking: Functions unverified
+    quantity: 2
+    status: unmatched
+-   item: Status indicator
+    marking: Unverified
+    quantity: 1
+    status: unmatched
+coordinate_system: Keypad upright, header along top; X right and Y down.
+corner_radius_mm: 0
+description: Four-by-four numbered touch keypad with serial signals, eight additional
+    outputs and two option pad banks.
+directory: parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+electronics:
+    function: Sixteen-key capacitive touch panel with serial and individual outputs.
+    matching_notes: Seller calls controller TTP229; marking faint.
+    unknowns: Supply limits, serial mode, factory mode and option pad roles unverified.
+geometry_evidence: Seller PCB size, portrait as gallery 1, keys upright. No tolerance
+    provided. Thickness and square corners illustrative; header 2.54 mm pitch and
+    centre estimated from photograph, not measured.
+id: electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+id_no_class: electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+id_no_size: electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+id_no_type: electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+identity_evidence: Single TTP229 panel. Gallery 1 shows keys 1 through 16, two holes
+    by the 12-pin header and a wide controller package. Distinct from single-key TTP223.
+intake_queue_id: N072
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_12
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Estimated from selected image; 2.54 mm pitch and row centre
+            need confirmation.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 10.68
+        - 3.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - SCL
+        - SDO
+        - OUT1
+        - OUT2
+        - OUT3
+        - OUT4
+        - OUT5
+        - OUT6
+        - OUT7
+        - OUT8
+    kind: mixed
+    mask: Blue
+    model_note: Key shapes, option pad positions and hole geometry not yet modelled.
+    mounting_note: Two holes near header visible; positions and diameters unmeasured
+        and omitted.
+    numbering: Header left to right as visible; fourth legend uncertain.
+    orientation: Keys upright, header top.
+    pin_descriptions:
+        GND: Ground return.
+        OUT1: Individual output label; mode and polarity unverified.
+        OUT2: Individual output label; mode and polarity unverified.
+        OUT3: Individual output label; mode and polarity unverified.
+        OUT4: Individual output label; mode and polarity unverified.
+        OUT5: Individual output label; mode and polarity unverified.
+        OUT6: Individual output label; mode and polarity unverified.
+        OUT7: Individual output label; mode and polarity unverified.
+        OUT8: Individual output label; mode and polarity unverified.
+        SCL: Clock label; protocol and levels unverified.
+        SDO: Serial data label; fourth legend needs confirmation.
+        VCC: Supply input; range unverified.
+    pin_names:
+        GND: GND
+        OUT1: OUT1
+        OUT2: OUT2
+        OUT3: OUT3
+        OUT4: OUT4
+        OUT5: OUT5
+        OUT6: OUT6
+        OUT7: OUT7
+        OUT8: OUT8
+        SCL: SCL
+        SDO: SDO
+        VCC: VCC
+    pinout_note: Confirm supply range, fourth header label, option jumper functions
+        and mode before wiring.
+    placement: Approximate location markers.
+    row_order: 12-position header.
+    survey:
+    -   - Keys
+        - "16, arranged 4 \xD7 4"
+    -   - Output
+        - Serial plus eight labelled outputs
+    -   - Options
+        - Two pad banks
+    -   - Mode
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Supplier repeats 2.4 V as both limits. Supply range and factory key mode are
+        unresolved.
+    item: '32764970884'
+    observations:
+    - Gallery 6 zoom shows U1 with faint 229BSF-like marking and two groups of eight
+        unpopulated pads. Reverse in gallery 4. Seller describes selectable operating
+        modes and power indicator.
+    selected_variant: Single TTP229 16-channel touch panel
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: WAVGAT Official Store
+md5: 655b9f6829d23c68b42d0b9b1b089dfc
+md5_10: 655b9f6829
+md5_10_upper: 655B9F6829
+md5_5: 655b9
+md5_5_upper: 655B9
+md5_6: 655b9f
+md5_6_alpha: 3ydgfs
+md5_6_alpha_legacy: 3ydgf
+md5_6_alpha_upper: 3YDGFS
+md5_6_upper: 655B9F
+mounting_holes: []
+name: Electronic Breakout Input Touch Capacitive Ttp229 16 Key Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Input Touch Capacitive Ttp229 16 Key Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Input Touch Capacitive Ttp229 16 Key Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Input Touch Capacitive Ttp229 16 Key Blue Pcb Aliexpress
+name_proper: Electronic Breakout Input Touch Capacitive Ttp229 16 Key Blue Pcb Aliexpress
+name_space: electronic breakout input touch capacitive ttp229 16 key blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT TOUCH CAPACITIVE TTP229 16 KEY BLUE PCB ALIEXPRESS
+observed_interface:
+    left_to_right: VCC GND SCL SDO OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7 OUT8
+    reference: Galleries 1 and 6, keys upright, header at top. Check fourth legend
+        before wiring.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: grab table sure father
+            bip_39_4_word_underscore: grab_table_sure_father
+            breakout_pcb_height: 64.5
+            breakout_pcb_width: 49.3
+            components:
+            -   item: Header contacts
+                marking: "VCC GND SCL SDO OUT1\u2013OUT8"
+                quantity: 12
+                status: unmatched
+            -   item: Touch electrodes
+                marking: 1 to 16
+                quantity: 16
+                status: unmatched
+            -   item: Touch controller
+                marking: TTP229 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Option pad banks
+                marking: Functions unverified
+                quantity: 2
+                status: unmatched
+            -   item: Status indicator
+                marking: Unverified
+                quantity: 1
+                status: unmatched
+            coordinate_system: Keypad upright, header along top; X right and Y down.
+            corner_radius_mm: 0
+            description: Four-by-four numbered touch keypad with serial signals, eight
+                additional outputs and two option pad banks.
+            directory: parts\electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+            electronics:
+                function: Sixteen-key capacitive touch panel with serial and individual
+                    outputs.
+                matching_notes: Seller calls controller TTP229; marking faint.
+                unknowns: Supply limits, serial mode, factory mode and option pad
+                    roles unverified.
+            geometry_evidence: Seller PCB size, portrait as gallery 1, keys upright.
+                No tolerance provided. Thickness and square corners illustrative;
+                header 2.54 mm pitch and centre estimated from photograph, not measured.
+            identity_evidence: Single TTP229 panel. Gallery 1 shows keys 1 through
+                16, two holes by the 12-pin header and a wide controller package.
+                Distinct from single-key TTP223.
+            intake_queue_id: N072
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_12
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Estimated from selected image; 2.54 mm pitch and
+                        row centre need confirmation.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 10.68
+                    - 3.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - SCL
+                    - SDO
+                    - OUT1
+                    - OUT2
+                    - OUT3
+                    - OUT4
+                    - OUT5
+                    - OUT6
+                    - OUT7
+                    - OUT8
+                kind: mixed
+                mask: Blue
+                model_note: Key shapes, option pad positions and hole geometry not
+                    yet modelled.
+                mounting_note: Two holes near header visible; positions and diameters
+                    unmeasured and omitted.
+                numbering: Header left to right as visible; fourth legend uncertain.
+                orientation: Keys upright, header top.
+                pin_descriptions:
+                    GND: Ground return.
+                    OUT1: Individual output label; mode and polarity unverified.
+                    OUT2: Individual output label; mode and polarity unverified.
+                    OUT3: Individual output label; mode and polarity unverified.
+                    OUT4: Individual output label; mode and polarity unverified.
+                    OUT5: Individual output label; mode and polarity unverified.
+                    OUT6: Individual output label; mode and polarity unverified.
+                    OUT7: Individual output label; mode and polarity unverified.
+                    OUT8: Individual output label; mode and polarity unverified.
+                    SCL: Clock label; protocol and levels unverified.
+                    SDO: Serial data label; fourth legend needs confirmation.
+                    VCC: Supply input; range unverified.
+                pin_names:
+                    GND: GND
+                    OUT1: OUT1
+                    OUT2: OUT2
+                    OUT3: OUT3
+                    OUT4: OUT4
+                    OUT5: OUT5
+                    OUT6: OUT6
+                    OUT7: OUT7
+                    OUT8: OUT8
+                    SCL: SCL
+                    SDO: SDO
+                    VCC: VCC
+                pinout_note: Confirm supply range, fourth header label, option jumper
+                    functions and mode before wiring.
+                placement: Approximate location markers.
+                row_order: 12-position header.
+                survey:
+                -   - Keys
+                    - "16, arranged 4 \xD7 4"
+                -   - Output
+                    - Serial plus eight labelled outputs
+                -   - Options
+                    - Two pad banks
+                -   - Mode
+                    - Unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Supplier repeats 2.4 V as both limits. Supply range and factory
+                    key mode are unresolved.
+                item: '32764970884'
+                observations:
+                - Gallery 6 zoom shows U1 with faint 229BSF-like marking and two groups
+                    of eight unpopulated pads. Reverse in gallery 4. Seller describes
+                    selectable operating modes and power indicator.
+                selected_variant: Single TTP229 16-channel touch panel
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: WAVGAT Official Store
+            md5: 655b9f6829d23c68b42d0b9b1b089dfc
+            md5_6_alpha: 3ydgfs
+            md5_6_alpha_legacy: 3ydgf
+            md5_6_alpha_upper: 3YDGFS
+            mounting_holes: []
+            name: electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Input Touch Capacitive Ttp229 16 Key
+                Blue Pcb Aliexpress
+            name_space: electronic breakout input touch capacitive ttp229 16 key blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT TOUCH CAPACITIVE TTP229 16 KEY BLUE
+                PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: VCC GND SCL SDO OUT1 OUT2 OUT3 OUT4 OUT5 OUT6 OUT7
+                    OUT8
+                reference: Galleries 1 and 6, keys upright, header at top. Check fourth
+                    legend before wiring.
+            open_questions:
+            - Confirm full controller marking, serial protocol, 16-key selection,
+                jumper roles, header pitch, key centres and mounting geometry.
+            part_number_aliexpress: '32764970884'
+            sources:
+                listing: https://www.aliexpress.com/item/32764970884.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Live WAVGAT single listing shows blue 4\xD74 numbered touch\
+                    \ keypad, 12-position header, two nearby mounting holes and TTP229-style\
+                    \ controller."
+                option: Single TTP229 16-channel touch panel
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: touch
+            taxonomy_5: capacitive
+            taxonomy_6: ttp229
+            taxonomy_7: 16_key
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TTP229 sixteen-key capacitive touch panel
+            url_chat: ''
+            variant: Single TTP229 16-channel touch panel
+            webpage_aliexpress: https://www.aliexpress.com/item/32764970884.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress
+open_questions:
+- Confirm full controller marking, serial protocol, 16-key selection, jumper roles,
+    header pitch, key centres and mounting geometry.
+part_number_aliexpress: '32764970884'
+sources:
+    listing: https://www.aliexpress.com/item/32764970884.html
+study_review:
+    checked: '2026-12-29'
+    evidence: "Live WAVGAT single listing shows blue 4\xD74 numbered touch keypad,\
+        \ 12-position header, two nearby mounting holes and TTP229-style controller."
+    option: Single TTP229 16-channel touch panel
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: touch
+taxonomy_4_capital: Touch
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: to
+taxonomy_4_length_3: tou
+taxonomy_4_length_4: touc
+taxonomy_4_length_5: touch
+taxonomy_4_upper: TOUCH
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TO
+taxonomy_4_upper_length_3: TOU
+taxonomy_4_upper_length_4: TOUC
+taxonomy_4_upper_length_5: TOUCH
+taxonomy_5: capacitive
+taxonomy_5_capital: Capacitive
+taxonomy_5_first_letter: c
+taxonomy_5_first_letter_upper: C
+taxonomy_5_length_1: c
+taxonomy_5_length_2: ca
+taxonomy_5_length_3: cap
+taxonomy_5_length_4: capa
+taxonomy_5_length_5: capac
+taxonomy_5_upper: CAPACITIVE
+taxonomy_5_upper_length_1: C
+taxonomy_5_upper_length_2: CA
+taxonomy_5_upper_length_3: CAP
+taxonomy_5_upper_length_4: CAPA
+taxonomy_5_upper_length_5: CAPAC
+taxonomy_6: ttp229
+taxonomy_6_capital: Ttp229
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tt
+taxonomy_6_length_3: ttp
+taxonomy_6_length_4: ttp2
+taxonomy_6_length_5: ttp22
+taxonomy_6_upper: TTP229
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TT
+taxonomy_6_upper_length_3: TTP
+taxonomy_6_upper_length_4: TTP2
+taxonomy_6_upper_length_5: TTP22
+taxonomy_7: 16_key
+taxonomy_7_capital: 16 Key
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '16'
+taxonomy_7_length_3: '16_'
+taxonomy_7_length_4: 16_k
+taxonomy_7_length_5: 16_ke
+taxonomy_7_upper: 16_KEY
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '16'
+taxonomy_7_upper_length_3: '16_'
+taxonomy_7_upper_length_4: 16_K
+taxonomy_7_upper_length_5: 16_KE
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TTP229 sixteen-key capacitive touch panel
+url_chat: ''
+variant: Single TTP229 16-channel touch panel
+webpage_aliexpress: https://www.aliexpress.com/item/32764970884.html

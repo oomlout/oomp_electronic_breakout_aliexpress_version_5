@@ -1,0 +1,939 @@
+bip_39_2_word_array:
+- other
+- tragic
+bip_39_2_word_no_space: othertragic
+bip_39_2_word_space: other tragic
+bip_39_2_word_underscore: other_tragic
+bip_39_3_word_array:
+- other
+- tragic
+- where
+bip_39_3_word_no_space: othertragicwhere
+bip_39_3_word_space: other tragic where
+bip_39_3_word_underscore: other_tragic_where
+bip_39_4_word_array:
+- other
+- tragic
+- where
+- inflict
+bip_39_4_word_no_space: othertragicwhereinflict
+bip_39_4_word_space: other tragic where inflict
+bip_39_4_word_underscore: other_tragic_where_inflict
+bip_39_full_array:
+- other
+- tragic
+- where
+- inflict
+- hurry
+- grow
+- reform
+- follow
+- excite
+- pudding
+- tomorrow
+- among
+bip_39_full_no_space: othertragicwhereinflicthurrygrowreformfollowexcitepuddingtomorrowamong
+bip_39_full_space: other tragic where inflict hurry grow reform follow excite pudding
+    tomorrow among
+bip_39_full_underscore: other_tragic_where_inflict_hurry_grow_reform_follow_excite_pudding_tomorrow_among
+breakout_pcb_height: 18.9
+breakout_pcb_width: 15.4
+components:
+-   item: Header
+    marking: Loose 1 x 4 male strips
+    quantity: 2
+    status: unmatched
+-   item: Socket
+    marking: Fitted yellow 2 x 4
+    quantity: 1
+    status: unmatched
+-   item: Capacitor
+    marking: 104 ceramic disc, likely 100 nF
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: ESP-01 socket carrier that fans eight contacts out to two parallel breadboard
+    rows.
+directory: parts/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+electronics:
+    function: ESP-01 socket carrier that fans eight contacts out to two parallel breadboard
+        rows.
+    matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        candidate only. No socket footprint assigned.
+    placement_assumption: Yellow socket at bottom. Loose strips assumed installed
+        toward rear.
+    unknowns: Check module direction, socket nets, supply and strip separation.
+geometry_evidence: "Gallery 4 and description 8 show 18.9 \xD7 15.4 mm arrows at PCB\
+    \ edges. Rotated clockwise into G7 orientation with yellow socket below. Tolerance\
+    \ unspecified. G7 rear 426 x 514 px. Strip spans 218 and 215 px support nominal\
+    \ 2.54 mm, separation about 13 mm vs expected 12.7. Socket pitch about 2.6. Use\
+    \ nominal pitch and estimated centres. Sharp corners and 1.6 mm thickness assumed.\
+    \ Raised housing appears past edge due to parallax."
+id: electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+id_no_class: electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+id_no_size: electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+id_no_type: electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+identity_evidence: esp-01 Adapter loads G7 showing black ESP01 Breakout, yellow two-by-four
+    socket and two loose four-pin strips. No USB bridge as on the CH340G programmer,
+    and no radio included per description 6. Separate from N176.
+intake_queue_id: N187
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: left
+        location_basis: G7 left labels and rear bores
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 1.29
+        - 1.62
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - TXD
+        - CHPD
+        - RST
+        - VCC
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: right
+        location_basis: G7 right labels and rear bores
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 14.08
+        - 1.62
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND
+        - GP2
+        - GP0
+        - RXD
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Socket
+        label_edge: top
+        location_basis: G7 inner socket joints reflected to front
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 3.89
+        - 15.14
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - S1
+        - S2
+        - S3
+        - S4
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Socket
+        label_edge: bottom
+        location_basis: G7 lower socket joints reflected to front
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 3.89
+        - 17.68
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - S5
+        - S6
+        - S7
+        - S8
+    guide_layout: indexed_rows
+    kind: mixed
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No dedicated mounting bores visible.
+    numbering: Local positions in physical order.
+    orientation: Yellow socket at bottom. Loose strips assumed installed toward rear.
+    pin_descriptions:
+        CHPD: Chip enable
+        GND: Ground return
+        GP0: GPIO0 boot select
+        GP2: GPIO2 boot strap
+        RST: Module reset
+        RXD: UART receive
+        S1: Likely GND, check routing
+        S2: Likely GP2, check routing
+        S3: Likely GP0, check routing
+        S4: Likely RXD, check routing
+        S5: Likely TXD, check routing
+        S6: Likely CHPD, check routing
+        S7: Likely RST, check routing
+        S8: Likely VCC, check routing
+        TXD: UART transmit
+        VCC: Module supply
+    pinout_note: Check module direction, socket nets, supply and strip separation.
+    placement: Yellow socket at bottom. Loose strips assumed installed toward rear.
+    row_order: J1 left and J2 right down, J3 and J4 across socket.
+    survey:
+    -   - Adapter
+        - ESP01 Breakout
+    -   - Socket
+        - 2 by 4
+    -   - Strips
+        - Loose pair
+    -   - Disc
+        - '104'
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005012705859822'
+    observations:
+    - G7 front and rear show the eight labelled plated holes and socket joints. G4
+        gives the adapter size. Description 9 shows a disc marked 104 by the yellow
+        socket.
+    - G3 dimensions apply to the separate radio only. Description 6 lists an adapter
+        and two male four-contact strips.
+    selected_variant: esp-01 Adapter
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: Great BOBOT Store
+md5: 9d1cdfe939b6face2d12d54ed5a79083
+md5_10: 9d1cdfe939
+md5_10_upper: 9D1CDFE939
+md5_5: 9d1cd
+md5_5_upper: 9D1CD
+md5_6: 9d1cdf
+md5_6_alpha: 64ov3d
+md5_6_alpha_legacy: 64ov3
+md5_6_alpha_upper: 64OV3D
+md5_6_upper: 9D1CDF
+mounting_holes: []
+name: Electronic Breakout Interface Expansion Breadboard Adapter Esp 01 Black Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Interface Expansion Breadboard Adapter Esp 01 Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Expansion Breadboard Adapter Esp 01 Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Expansion Breadboard Adapter Esp 01 Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Interface Expansion Breadboard Adapter Esp 01 Black
+    Pcb Aliexpress
+name_space: electronic breakout interface expansion breadboard adapter esp 01 black
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE EXPANSION BREADBOARD ADAPTER ESP 01 BLACK
+    PCB ALIEXPRESS
+observed_interface:
+    left:
+    - TXD
+    - CHPD
+    - RST
+    - VCC
+    orientation: G7 front with socket down. Empty breadboard rows top to bottom.
+    right:
+    - GND
+    - GP2
+    - GP0
+    - RXD
+    socket: Fitted yellow two rows of four. Pin one and continuity unverified.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: other tragic where inflict
+            bip_39_4_word_underscore: other_tragic_where_inflict
+            breakout_pcb_height: 18.9
+            breakout_pcb_width: 15.4
+            components:
+            -   item: Header
+                marking: Loose 1 x 4 male strips
+                quantity: 2
+                status: unmatched
+            -   item: Socket
+                marking: Fitted yellow 2 x 4
+                quantity: 1
+                status: unmatched
+            -   item: Capacitor
+                marking: 104 ceramic disc, likely 100 nF
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: ESP-01 socket carrier that fans eight contacts out to two
+                parallel breadboard rows.
+            directory: parts\electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+            electronics:
+                function: ESP-01 socket carrier that fans eight contacts out to two
+                    parallel breadboard rows.
+                matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    candidate only. No socket footprint assigned.
+                placement_assumption: Yellow socket at bottom. Loose strips assumed
+                    installed toward rear.
+                unknowns: Check module direction, socket nets, supply and strip separation.
+            geometry_evidence: "Gallery 4 and description 8 show 18.9 \xD7 15.4 mm\
+                \ arrows at PCB edges. Rotated clockwise into G7 orientation with\
+                \ yellow socket below. Tolerance unspecified. G7 rear 426 x 514 px.\
+                \ Strip spans 218 and 215 px support nominal 2.54 mm, separation about\
+                \ 13 mm vs expected 12.7. Socket pitch about 2.6. Use nominal pitch\
+                \ and estimated centres. Sharp corners and 1.6 mm thickness assumed.\
+                \ Raised housing appears past edge due to parallax."
+            identity_evidence: esp-01 Adapter loads G7 showing black ESP01 Breakout,
+                yellow two-by-four socket and two loose four-pin strips. No USB bridge
+                as on the CH340G programmer, and no radio included per description
+                6. Separate from N176.
+            intake_queue_id: N187
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G7 left labels and rear bores
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 1.29
+                    - 1.62
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - TXD
+                    - CHPD
+                    - RST
+                    - VCC
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G7 right labels and rear bores
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 14.08
+                    - 1.62
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND
+                    - GP2
+                    - GP0
+                    - RXD
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Socket
+                    label_edge: top
+                    location_basis: G7 inner socket joints reflected to front
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 3.89
+                    - 15.14
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - S1
+                    - S2
+                    - S3
+                    - S4
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Socket
+                    label_edge: bottom
+                    location_basis: G7 lower socket joints reflected to front
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 3.89
+                    - 17.68
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - S5
+                    - S6
+                    - S7
+                    - S8
+                guide_layout: indexed_rows
+                kind: mixed
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No dedicated mounting bores visible.
+                numbering: Local positions in physical order.
+                orientation: Yellow socket at bottom. Loose strips assumed installed
+                    toward rear.
+                pin_descriptions:
+                    CHPD: Chip enable
+                    GND: Ground return
+                    GP0: GPIO0 boot select
+                    GP2: GPIO2 boot strap
+                    RST: Module reset
+                    RXD: UART receive
+                    S1: Likely GND, check routing
+                    S2: Likely GP2, check routing
+                    S3: Likely GP0, check routing
+                    S4: Likely RXD, check routing
+                    S5: Likely TXD, check routing
+                    S6: Likely CHPD, check routing
+                    S7: Likely RST, check routing
+                    S8: Likely VCC, check routing
+                    TXD: UART transmit
+                    VCC: Module supply
+                pinout_note: Check module direction, socket nets, supply and strip
+                    separation.
+                placement: Yellow socket at bottom. Loose strips assumed installed
+                    toward rear.
+                row_order: J1 left and J2 right down, J3 and J4 across socket.
+                survey:
+                -   - Adapter
+                    - ESP01 Breakout
+                -   - Socket
+                    - 2 by 4
+                -   - Strips
+                    - Loose pair
+                -   - Disc
+                    - '104'
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005012705859822'
+                observations:
+                - G7 front and rear show the eight labelled plated holes and socket
+                    joints. G4 gives the adapter size. Description 9 shows a disc
+                    marked 104 by the yellow socket.
+                - G3 dimensions apply to the separate radio only. Description 6 lists
+                    an adapter and two male four-contact strips.
+                selected_variant: esp-01 Adapter
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: Great BOBOT Store
+            md5: 9d1cdfe939b6face2d12d54ed5a79083
+            md5_6_alpha: 64ov3d
+            md5_6_alpha_legacy: 64ov3
+            md5_6_alpha_upper: 64OV3D
+            mounting_holes: []
+            name: electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Expansion Breadboard Adapter
+                Esp 01 Black Pcb Aliexpress
+            name_space: electronic breakout interface expansion breadboard adapter
+                esp 01 black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE EXPANSION BREADBOARD ADAPTER
+                ESP 01 BLACK PCB ALIEXPRESS
+            observed_interface:
+                left:
+                - TXD
+                - CHPD
+                - RST
+                - VCC
+                orientation: G7 front with socket down. Empty breadboard rows top
+                    to bottom.
+                right:
+                - GND
+                - GP2
+                - GP0
+                - RXD
+                socket: Fitted yellow two rows of four. Pin one and continuity unverified.
+            open_questions:
+            - Confirm physical socket numbering, contact mapping and pitch, header
+                spacing, drill sizes, board thickness and socket overhang.
+            part_number_aliexpress: '1005012705859822'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 486
+                    - 370
+                    - 912
+                    - 884
+                    error_px: 5
+                    face: rear
+                    image: G7 right, native 960
+                    option: esp-01 Adapter
+                    points_px:
+                        J1.1:
+                        - 878
+                        - 415
+                        J1.2:
+                        - 878
+                        - 488
+                        J1.3:
+                        - 878
+                        - 557
+                        J1.4:
+                        - 878
+                        - 630
+                        J2.1:
+                        - 518
+                        - 410
+                        J2.2:
+                        - 518
+                        - 486
+                        J2.3:
+                        - 518
+                        - 556
+                        J2.4:
+                        - 518
+                        - 628
+                        J3.1:
+                        - 806
+                        - 782
+                        J3.2:
+                        - 736
+                        - 783
+                        J3.3:
+                        - 662
+                        - 782
+                        J3.4:
+                        - 590
+                        - 782
+                        J4.1:
+                        - 806
+                        - 855
+                        J4.2:
+                        - 735
+                        - 854
+                        J4.3:
+                        - 663
+                        - 855
+                        J4.4:
+                        - 589
+                        - 855
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: y
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                        J3:
+                            axis: x
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                            - J3.4
+                        J4:
+                            axis: x
+                            points:
+                            - J4.1
+                            - J4.2
+                            - J4.3
+                            - J4.4
+                    size_mm:
+                    - 15.4
+                    - 18.9
+                    source: G4 bare dimensions. Rear joint centres with capacitor
+                        at right.
+                    straight_on: true
+            seller_manual:
+                status: Generic module instructions, model field empty. No board-specific
+                    basis.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S7054353dd00d4894a35855ee00c3c758I.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012705859822.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Socket
+                    - amber
+                    - 7.7
+                    - 16.4
+                    - 0
+                    - 10.5
+                    - 5.15
+                    - 8.5
+                -   - Disc
+                    - amber
+                    - 1.35
+                    - 13.82
+                    - 0
+                    - 1.7
+                    - 4.7
+                    - 5
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Great BOBOT Store selected esp-01 Adapter G7 S81b753dce3c. All 14
+                    description images and generic manual match. G4 Saff1c72a395 dimensions,
+                    G7 shows ESP01 Breakout rear, front labels and loose straight
+                    strips. D9 Se5d2cc78372 disc 104. DIP spec gives no usable supply
+                    rating.
+                - Socket names inferred conditionally from N176 module mating pattern
+                    with antenna toward free board edge. Check insertion and continuity
+                    independently.
+                option: esp-01 Adapter
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: expansion
+            taxonomy_5: breadboard_adapter
+            taxonomy_6: esp_01
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ESP-01 breadboard adapter
+            url_chat: ''
+            variant: esp-01 Adapter
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012705859822.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress
+open_questions:
+- Confirm physical socket numbering, contact mapping and pitch, header spacing, drill
+    sizes, board thickness and socket overhang.
+part_number_aliexpress: '1005012705859822'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 486
+        - 370
+        - 912
+        - 884
+        error_px: 5
+        face: rear
+        image: G7 right, native 960
+        option: esp-01 Adapter
+        points_px:
+            J1.1:
+            - 878
+            - 415
+            J1.2:
+            - 878
+            - 488
+            J1.3:
+            - 878
+            - 557
+            J1.4:
+            - 878
+            - 630
+            J2.1:
+            - 518
+            - 410
+            J2.2:
+            - 518
+            - 486
+            J2.3:
+            - 518
+            - 556
+            J2.4:
+            - 518
+            - 628
+            J3.1:
+            - 806
+            - 782
+            J3.2:
+            - 736
+            - 783
+            J3.3:
+            - 662
+            - 782
+            J3.4:
+            - 590
+            - 782
+            J4.1:
+            - 806
+            - 855
+            J4.2:
+            - 735
+            - 854
+            J4.3:
+            - 663
+            - 855
+            J4.4:
+            - 589
+            - 855
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: y
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+            J3:
+                axis: x
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+                - J3.4
+            J4:
+                axis: x
+                points:
+                - J4.1
+                - J4.2
+                - J4.3
+                - J4.4
+        size_mm:
+        - 15.4
+        - 18.9
+        source: G4 bare dimensions. Rear joint centres with capacitor at right.
+        straight_on: true
+seller_manual:
+    status: Generic module instructions, model field empty. No board-specific basis.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S7054353dd00d4894a35855ee00c3c758I.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012705859822.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Socket
+        - amber
+        - 7.7
+        - 16.4
+        - 0
+        - 10.5
+        - 5.15
+        - 8.5
+    -   - Disc
+        - amber
+        - 1.35
+        - 13.82
+        - 0
+        - 1.7
+        - 4.7
+        - 5
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Great BOBOT Store selected esp-01 Adapter G7 S81b753dce3c. All 14 description
+        images and generic manual match. G4 Saff1c72a395 dimensions, G7 shows ESP01
+        Breakout rear, front labels and loose straight strips. D9 Se5d2cc78372 disc
+        104. DIP spec gives no usable supply rating.
+    - Socket names inferred conditionally from N176 module mating pattern with antenna
+        toward free board edge. Check insertion and continuity independently.
+    option: esp-01 Adapter
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: expansion
+taxonomy_4_capital: Expansion
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: ex
+taxonomy_4_length_3: exp
+taxonomy_4_length_4: expa
+taxonomy_4_length_5: expan
+taxonomy_4_upper: EXPANSION
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EX
+taxonomy_4_upper_length_3: EXP
+taxonomy_4_upper_length_4: EXPA
+taxonomy_4_upper_length_5: EXPAN
+taxonomy_5: breadboard_adapter
+taxonomy_5_capital: Breadboard Adapter
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: br
+taxonomy_5_length_3: bre
+taxonomy_5_length_4: brea
+taxonomy_5_length_5: bread
+taxonomy_5_upper: BREADBOARD_ADAPTER
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BR
+taxonomy_5_upper_length_3: BRE
+taxonomy_5_upper_length_4: BREA
+taxonomy_5_upper_length_5: BREAD
+taxonomy_6: esp_01
+taxonomy_6_capital: Esp 01
+taxonomy_6_first_letter: e
+taxonomy_6_first_letter_upper: E
+taxonomy_6_length_1: e
+taxonomy_6_length_2: es
+taxonomy_6_length_3: esp
+taxonomy_6_length_4: esp_
+taxonomy_6_length_5: esp_0
+taxonomy_6_upper: ESP_01
+taxonomy_6_upper_length_1: E
+taxonomy_6_upper_length_2: ES
+taxonomy_6_upper_length_3: ESP
+taxonomy_6_upper_length_4: ESP_
+taxonomy_6_upper_length_5: ESP_0
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ESP-01 breadboard adapter
+url_chat: ''
+variant: esp-01 Adapter
+webpage_aliexpress: https://www.aliexpress.com/item/1005012705859822.html

@@ -1,0 +1,652 @@
+bip_39_2_word_array:
+- lend
+- surprise
+bip_39_2_word_no_space: lendsurprise
+bip_39_2_word_space: lend surprise
+bip_39_2_word_underscore: lend_surprise
+bip_39_3_word_array:
+- lend
+- surprise
+- deny
+bip_39_3_word_no_space: lendsurprisedeny
+bip_39_3_word_space: lend surprise deny
+bip_39_3_word_underscore: lend_surprise_deny
+bip_39_4_word_array:
+- lend
+- surprise
+- deny
+- coconut
+bip_39_4_word_no_space: lendsurprisedenycoconut
+bip_39_4_word_space: lend surprise deny coconut
+bip_39_4_word_underscore: lend_surprise_deny_coconut
+bip_39_full_array:
+- lend
+- surprise
+- deny
+- coconut
+- young
+- exact
+- client
+- dirt
+- buffalo
+- turtle
+- morning
+- guess
+bip_39_full_no_space: lendsurprisedenycoconutyoungexactclientdirtbuffaloturtlemorningguess
+bip_39_full_space: lend surprise deny coconut young exact client dirt buffalo turtle
+    morning guess
+bip_39_full_underscore: lend_surprise_deny_coconut_young_exact_client_dirt_buffalo_turtle_morning_guess
+breakout_pcb_height: 8.7
+breakout_pcb_width: 23.24
+components:
+-   item: Host contacts
+    marking: 3.3V GND RX TX
+    quantity: 4
+    status: unmatched
+-   item: Terminal contacts
+    marking: CANH CANL
+    quantity: 2
+    status: unmatched
+-   item: Yellow pin pair
+    marking: Yellow upright contacts
+    quantity: 2
+    status: unmatched
+-   item: Transceiver
+    marking: VP230
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: '121'
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side, host header left and terminal right; +X right and
+    +Y down.
+corner_radius_mm: 0
+description: Blue CAN transceiver breakout with a right-angle logic header, two upright
+    bus pins and a two-position screw terminal.
+directory: parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+electronics:
+    function: CAN bus transceiver breakout, without a CAN controller.
+    matching_notes: Listing identifies SN65HVD230 and photographs VP230 marking and
+        121 resistor.
+    placement_assumption: Right angle host header, upright yellow pins and terminal
+        present.
+    unknowns: Terminal pitch, termination circuitry, yellow-pin continuity and actual
+        supply limits unverified.
+geometry_evidence:
+    estimate: 23.24 mm seller overall width is used as a provisional PCB width. Short
+        edge estimated at 8.7 mm using the rear image aspect ratio with host at left.
+        Contact positions and pitch estimated from the same view, without confirmed
+        connector models. Actual board edge, terminal overhang, thickness and drill
+        sizes require verification. Thickness 1.6 mm and square corners are illustrative.
+    registration: Gallery 3 dimension arrows with host left and screw terminal right.
+        Width 23.24 mm excludes protruding host pins. Height 10.24 mm appears to extend
+        below PCB to terminal and cannot yet define board height. No tolerance.
+id: electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+identity_evidence: Single item. Gallery 2 shows VP230 and plain CAN reverse legend.
+    Four host contacts and one eight-lead IC distinguish it from the SPI MCP2515 controller
+    module.
+intake_queue_id: N043
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Host contacts
+        label_edge: left
+        location_basis: Estimated from selected listing photograph and provisional
+            outline; verify actual centre positions and pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.2
+        - 1.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.0
+        ref: J1
+        signals:
+        - V33
+        - GND
+        - RX
+        - TX
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal contacts
+        label_edge: right
+        location_basis: Estimated from selected listing photograph and provisional
+            outline; verify actual centre positions and pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 20.7
+        - 2.4
+        pads:
+        - 1
+        - 2
+        pitch_mm: 4.1
+        ref: J2
+        signals:
+        - CANH
+        - CANL
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Yellow pin pair
+        label_edge: bottom
+        location_basis: Estimated from selected listing photograph and provisional
+            outline; verify actual centre positions and pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 15.0
+        - 3.3
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.0
+        ref: J3
+        signals:
+        - Y1
+        - Y2
+    kind: mixed
+    mask: Blue
+    model_note: Provisional outline and contact locations. No fitted footprint, electrical
+        connection or drill sizes established.
+    mounting_note: No separate mounting holes observed.
+    numbering: Each row top to bottom.
+    orientation: Host header left, terminal right, component side.
+    pin_descriptions:
+        CANH: CAN high label; verify terminal position.
+        CANL: CAN low label; verify terminal position.
+        GND: Ground return label.
+        RX: Receive label; confirm host direction.
+        TX: Transmit label; confirm host direction.
+        V33: 3.3 V supply label; verify voltage range.
+        Y1: Upper yellow pin; continuity unverified.
+        Y2: Lower yellow pin; continuity unverified.
+    pin_names:
+        CANH: CANH
+        CANL: CANL
+        GND: GND
+        RX: RX
+        TX: TX
+        V33: 3.3V
+        Y1: Y1
+        Y2: Y2
+    pinout_note: Confirm yellow pins, CAN termination and contact pitch before wiring
+        or fabrication.
+    placement: Location markers only.
+    row_order: Host, terminal, yellow pair.
+    survey:
+    -   - Orientation
+        - Host left
+    -   - Terminal
+        - CANH and CANL
+    -   - Yellow pins
+        - Connectivity unverified
+    -   - Scope
+        - Provisional contacts
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Gallery 6 adds 120R text and gallery 7 has a boxed CAN mark and 000 legend.
+        Keep these alternative views separate from the plain CAN reverse. The height
+        dimension may include the overhanging terminal.
+    item: '1005012588695876'
+    observations:
+    - Gallery 2 has a 121 resistor and no separate mounting holes. Gallery 3 quotes
+        4 g. Gallery 4 confirms bent header and vertical yellow pins.
+    selected_variant: Single SN65HVD230 CAN transceiver
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: EGBO Store
+md5: 7ffb4cea967ff49c8ab1f51dbd5e3fb3
+md5_10: 7ffb4cea96
+md5_10_upper: 7FFB4CEA96
+md5_5: 7ffb4
+md5_5_upper: 7FFB4
+md5_6: 7ffb4c
+md5_6_alpha: 4zrrgj
+md5_6_alpha_legacy: 4zrrg
+md5_6_alpha_upper: 4ZRRGJ
+md5_6_upper: 7FFB4C
+mounting_holes: []
+name: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230 Vp230 Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230 Vp230
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230 Vp230 Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230 Vp230 Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230 Vp230 Blue
+    Pcb Aliexpress
+name_space: electronic breakout interface can bus transceiver sn65hvd230 vp230 blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS TRANSCEIVER SN65HVD230 VP230 BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    left_top_down: 3.3V GND RX TX
+    reference: Gallery 2 component side, screw terminal at right.
+    right_top_down: CANH CANL
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: lend surprise deny coconut
+            bip_39_4_word_underscore: lend_surprise_deny_coconut
+            breakout_pcb_height: 8.7
+            breakout_pcb_width: 23.24
+            components:
+            -   item: Host contacts
+                marking: 3.3V GND RX TX
+                quantity: 4
+                status: unmatched
+            -   item: Terminal contacts
+                marking: CANH CANL
+                quantity: 2
+                status: unmatched
+            -   item: Yellow pin pair
+                marking: Yellow upright contacts
+                quantity: 2
+                status: unmatched
+            -   item: Transceiver
+                marking: VP230
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: '121'
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side, host header left and terminal right;
+                +X right and +Y down.
+            corner_radius_mm: 0
+            description: Blue CAN transceiver breakout with a right-angle logic header,
+                two upright bus pins and a two-position screw terminal.
+            directory: parts\electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+            electronics:
+                function: CAN bus transceiver breakout, without a CAN controller.
+                matching_notes: Listing identifies SN65HVD230 and photographs VP230
+                    marking and 121 resistor.
+                placement_assumption: Right angle host header, upright yellow pins
+                    and terminal present.
+                unknowns: Terminal pitch, termination circuitry, yellow-pin continuity
+                    and actual supply limits unverified.
+            geometry_evidence:
+                estimate: 23.24 mm seller overall width is used as a provisional PCB
+                    width. Short edge estimated at 8.7 mm using the rear image aspect
+                    ratio with host at left. Contact positions and pitch estimated
+                    from the same view, without confirmed connector models. Actual
+                    board edge, terminal overhang, thickness and drill sizes require
+                    verification. Thickness 1.6 mm and square corners are illustrative.
+                registration: Gallery 3 dimension arrows with host left and screw
+                    terminal right. Width 23.24 mm excludes protruding host pins.
+                    Height 10.24 mm appears to extend below PCB to terminal and cannot
+                    yet define board height. No tolerance.
+            identity_evidence: Single item. Gallery 2 shows VP230 and plain CAN reverse
+                legend. Four host contacts and one eight-lead IC distinguish it from
+                the SPI MCP2515 controller module.
+            intake_queue_id: N043
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Host contacts
+                    label_edge: left
+                    location_basis: Estimated from selected listing photograph and
+                        provisional outline; verify actual centre positions and pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.2
+                    - 1.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.0
+                    ref: J1
+                    signals:
+                    - V33
+                    - GND
+                    - RX
+                    - TX
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal contacts
+                    label_edge: right
+                    location_basis: Estimated from selected listing photograph and
+                        provisional outline; verify actual centre positions and pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 20.7
+                    - 2.4
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 4.1
+                    ref: J2
+                    signals:
+                    - CANH
+                    - CANL
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Yellow pin pair
+                    label_edge: bottom
+                    location_basis: Estimated from selected listing photograph and
+                        provisional outline; verify actual centre positions and pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 15.0
+                    - 3.3
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.0
+                    ref: J3
+                    signals:
+                    - Y1
+                    - Y2
+                kind: mixed
+                mask: Blue
+                model_note: Provisional outline and contact locations. No fitted footprint,
+                    electrical connection or drill sizes established.
+                mounting_note: No separate mounting holes observed.
+                numbering: Each row top to bottom.
+                orientation: Host header left, terminal right, component side.
+                pin_descriptions:
+                    CANH: CAN high label; verify terminal position.
+                    CANL: CAN low label; verify terminal position.
+                    GND: Ground return label.
+                    RX: Receive label; confirm host direction.
+                    TX: Transmit label; confirm host direction.
+                    V33: 3.3 V supply label; verify voltage range.
+                    Y1: Upper yellow pin; continuity unverified.
+                    Y2: Lower yellow pin; continuity unverified.
+                pin_names:
+                    CANH: CANH
+                    CANL: CANL
+                    GND: GND
+                    RX: RX
+                    TX: TX
+                    V33: 3.3V
+                    Y1: Y1
+                    Y2: Y2
+                pinout_note: Confirm yellow pins, CAN termination and contact pitch
+                    before wiring or fabrication.
+                placement: Location markers only.
+                row_order: Host, terminal, yellow pair.
+                survey:
+                -   - Orientation
+                    - Host left
+                -   - Terminal
+                    - CANH and CANL
+                -   - Yellow pins
+                    - Connectivity unverified
+                -   - Scope
+                    - Provisional contacts
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Gallery 6 adds 120R text and gallery 7 has a boxed CAN mark and
+                    000 legend. Keep these alternative views separate from the plain
+                    CAN reverse. The height dimension may include the overhanging
+                    terminal.
+                item: '1005012588695876'
+                observations:
+                - Gallery 2 has a 121 resistor and no separate mounting holes. Gallery
+                    3 quotes 4 g. Gallery 4 confirms bent header and vertical yellow
+                    pins.
+                selected_variant: Single SN65HVD230 CAN transceiver
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: EGBO Store
+            md5: 7ffb4cea967ff49c8ab1f51dbd5e3fb3
+            md5_6_alpha: 4zrrgj
+            md5_6_alpha_legacy: 4zrrg
+            md5_6_alpha_upper: 4ZRRGJ
+            mounting_holes: []
+            name: electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Can Bus Transceiver Sn65Hvd230
+                Vp230 Blue Pcb Aliexpress
+            name_space: electronic breakout interface can bus transceiver sn65hvd230
+                vp230 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE CAN BUS TRANSCEIVER SN65HVD230
+                VP230 BLUE PCB ALIEXPRESS
+            observed_interface:
+                left_top_down: 3.3V GND RX TX
+                reference: Gallery 2 component side, screw terminal at right.
+                right_top_down: CANH CANL
+            open_questions:
+            - Establish board-only short edge and tolerance, terminal pitch, yellow
+                pair connectivity, termination network and host signal direction.
+            part_number_aliexpress: '1005012588695876'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012588695876.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live EGBO listing shows the single blue VP230 board, right-angle
+                    host header, yellow upright pair and blue two-position terminal.
+                    The front image labels host pins 3.3V GND RX TX and bus contacts
+                    CANH CANL.
+                option: Single SN65HVD230 CAN transceiver
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: can_bus
+            taxonomy_5: transceiver
+            taxonomy_6: sn65hvd230
+            taxonomy_7: vp230
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: SN65HVD230 CAN transceiver
+            url_chat: ''
+            variant: Single SN65HVD230 CAN transceiver
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012588695876.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress
+open_questions:
+- Establish board-only short edge and tolerance, terminal pitch, yellow pair connectivity,
+    termination network and host signal direction.
+part_number_aliexpress: '1005012588695876'
+sources:
+    listing: https://www.aliexpress.com/item/1005012588695876.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live EGBO listing shows the single blue VP230 board, right-angle host
+        header, yellow upright pair and blue two-position terminal. The front image
+        labels host pins 3.3V GND RX TX and bus contacts CANH CANL.
+    option: Single SN65HVD230 CAN transceiver
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: can_bus
+taxonomy_4_capital: Can Bus
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: ca
+taxonomy_4_length_3: can
+taxonomy_4_length_4: can_
+taxonomy_4_length_5: can_b
+taxonomy_4_upper: CAN_BUS
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CA
+taxonomy_4_upper_length_3: CAN
+taxonomy_4_upper_length_4: CAN_
+taxonomy_4_upper_length_5: CAN_B
+taxonomy_5: transceiver
+taxonomy_5_capital: Transceiver
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tr
+taxonomy_5_length_3: tra
+taxonomy_5_length_4: tran
+taxonomy_5_length_5: trans
+taxonomy_5_upper: TRANSCEIVER
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TR
+taxonomy_5_upper_length_3: TRA
+taxonomy_5_upper_length_4: TRAN
+taxonomy_5_upper_length_5: TRANS
+taxonomy_6: sn65hvd230
+taxonomy_6_capital: Sn65Hvd230
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sn
+taxonomy_6_length_3: sn6
+taxonomy_6_length_4: sn65
+taxonomy_6_length_5: sn65h
+taxonomy_6_upper: SN65HVD230
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SN
+taxonomy_6_upper_length_3: SN6
+taxonomy_6_upper_length_4: SN65
+taxonomy_6_upper_length_5: SN65H
+taxonomy_7: vp230
+taxonomy_7_capital: Vp230
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: vp
+taxonomy_7_length_3: vp2
+taxonomy_7_length_4: vp23
+taxonomy_7_length_5: vp230
+taxonomy_7_upper: VP230
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: VP
+taxonomy_7_upper_length_3: VP2
+taxonomy_7_upper_length_4: VP23
+taxonomy_7_upper_length_5: VP230
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: SN65HVD230 CAN transceiver
+url_chat: ''
+variant: Single SN65HVD230 CAN transceiver
+webpage_aliexpress: https://www.aliexpress.com/item/1005012588695876.html

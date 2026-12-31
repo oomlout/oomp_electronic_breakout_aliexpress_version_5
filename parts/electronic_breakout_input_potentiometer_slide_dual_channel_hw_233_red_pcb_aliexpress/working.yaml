@@ -1,0 +1,637 @@
+bip_39_2_word_array:
+- extra
+- wish
+bip_39_2_word_no_space: extrawish
+bip_39_2_word_space: extra wish
+bip_39_2_word_underscore: extra_wish
+bip_39_3_word_array:
+- extra
+- wish
+- muscle
+bip_39_3_word_no_space: extrawishmuscle
+bip_39_3_word_space: extra wish muscle
+bip_39_3_word_underscore: extra_wish_muscle
+bip_39_4_word_array:
+- extra
+- wish
+- muscle
+- strong
+bip_39_4_word_no_space: extrawishmusclestrong
+bip_39_4_word_space: extra wish muscle strong
+bip_39_4_word_underscore: extra_wish_muscle_strong
+bip_39_full_array:
+- extra
+- wish
+- muscle
+- strong
+- still
+- rescue
+- alien
+- alien
+- glimpse
+- inform
+- okay
+- spatial
+bip_39_full_no_space: extrawishmusclestrongstillrescuealienalienglimpseinformokayspatial
+bip_39_full_space: extra wish muscle strong still rescue alien alien glimpse inform
+    okay spatial
+bip_39_full_underscore: extra_wish_muscle_strong_still_rescue_alien_alien_glimpse_inform_okay_spatial
+breakout_pcb_height: 21
+breakout_pcb_width: 91
+components:
+-   item: Left contacts
+    marking: GND VCC OTB
+    quantity: 3
+    status: unmatched
+-   item: Right contacts
+    marking: GND VCC OTA
+    quantity: 3
+    status: unmatched
+-   item: Slide potentiometer
+    marking: "HW-233; dual 10 k\u03A9 per seller"
+    quantity: 1
+    status: unmatched
+-   item: Slider cap
+    marking: Yellow
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Corners
+    quantity: 4
+    status: unmatched
+coordinate_system: Component face, track horizontal and pins below. Contact coordinates
+    X right Y down from upper-left; holes X right Y up from centre.
+corner_radius_mm: 1.5
+description: Two analogue outputs follow a single yellow-capped sliding control.
+directory: parts/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+electronics:
+    function: Two slider-controlled potentiometer outputs on one mechanical travel.
+    seller_claims: "Two 10 k\u03A9 linear elements; electrical taper and independence\
+        \ not measured."
+    unknowns: Shared power continuity, travel, output direction and limits require
+        confirmation.
+geometry_evidence:
+    basis: Seller gallery states 91 x 21 mm. From dimensioned view hole centres about
+        x 2.4/88.6 and y 2.1/18.9 mm; 3 mm bore estimated. Header first contacts x
+        9.2 and 20.2 y 18.1 mm with 2.54 mm assumed pitch. Track and slider dimensions
+        and heights estimated.
+    uncertainty: Measure hole bores, header and slider travel before fit-critical
+        use.
+hole_diameter_mm: 3.0
+id: electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+id_no_class: electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+id_no_size: electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+id_no_type: electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+identity_evidence: 1pcs selected. Gallery 2 Slide Pot and HW-233, two groups of three
+    pins and four corner holes. Distinct from rotary RV09.
+intake_queue_id: N141
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Left contacts
+        label_edge: bottom
+        location_basis: Seller dimensioned photo estimate; 2.54 mm pitch assumed.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 9.2
+        - 18.1
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND1
+        - VCC1
+        - OTB
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Right contacts
+        label_edge: bottom
+        location_basis: Seller dimensioned photo estimate; 2.54 mm pitch assumed.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 20.2
+        - 18.1
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND2
+        - VCC2
+        - OTA
+    kind: mixed
+    mask: Red
+    model_note: Track and yellow slider cap are illustrative; cap shown at one approximate
+        position, full travel unverified.
+    mounting_note: Four corner bores estimated.
+    numbering: Each header left to right.
+    orientation: Component face with track horizontal and header pins below.
+    pin_descriptions:
+        GND1: First channel ground marking; continuity unverified.
+        GND2: Second channel ground marking; continuity unverified.
+        OTA: Channel A analogue slider output; direction unverified.
+        OTB: Channel B analogue slider output; direction unverified.
+        VCC1: First channel supply marking; limits unverified.
+        VCC2: Second channel supply marking; limits unverified.
+    pin_names:
+        GND1: GND
+        GND2: GND
+        OTA: OTA
+        OTB: OTB
+        VCC1: VCC
+        VCC2: VCC
+    pinout_note: Verify output direction and shared supply nets.
+    placement: Estimated contact centres only; right-angle pins omitted.
+    row_order: GND VCC OTB; GND VCC OTA.
+    survey:
+    -   - Control
+        - Dual-output slide potentiometer
+    -   - Resistance
+        - "10 k\u03A9 seller claim"
+    -   - Mounting
+        - Four corner bores
+    -   - Geometry
+        - Seller outline; contact locations estimated
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Linear motion visible, electrical taper and independence of the two outputs
+        not measured.
+    item: '1005013400534460'
+    observations:
+    - "Gallery 4 shows yellow cap with black index and angled headers. Seller specifies\
+        \ dual 10 k\u03A9, \xB15%, linear and 3.3\u20135 V."
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1104111898 Store
+md5: 511f92466b9d5d6e419032632e7267e8
+md5_10: 511f92466b
+md5_10_upper: 511F92466B
+md5_5: 511f9
+md5_5_upper: 511F9
+md5_6: 511f92
+md5_6_alpha: 35y8ig
+md5_6_alpha_legacy: 35y8i
+md5_6_alpha_upper: 35Y8IG
+md5_6_upper: 511F92
+mounting_holes:
+-   - -43.1
+    - 8.4
+-   - 43.1
+    - 8.4
+-   - -43.1
+    - -8.4
+-   - 43.1
+    - -8.4
+name: Electronic Breakout Input Potentiometer Slide Dual Channel Hw 233 Red Pcb Aliexpress
+name_no_class: Electronic Breakout Input Potentiometer Slide Dual Channel Hw 233 Red
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Input Potentiometer Slide Dual Channel Hw 233 Red
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Input Potentiometer Slide Dual Channel Hw 233 Red
+    Pcb Aliexpress
+name_proper: Electronic Breakout Input Potentiometer Slide Dual Channel Hw 233 Red
+    Pcb Aliexpress
+name_space: electronic breakout input potentiometer slide dual channel hw 233 red
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT POTENTIOMETER SLIDE DUAL CHANNEL HW 233 RED
+    PCB ALIEXPRESS
+observed_interface:
+    left: GND VCC OTB
+    reference: Gallery 2 front, pins below, left to right
+    right: GND VCC OTA
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: extra wish muscle strong
+            bip_39_4_word_underscore: extra_wish_muscle_strong
+            breakout_pcb_height: 21
+            breakout_pcb_width: 91
+            components:
+            -   item: Left contacts
+                marking: GND VCC OTB
+                quantity: 3
+                status: unmatched
+            -   item: Right contacts
+                marking: GND VCC OTA
+                quantity: 3
+                status: unmatched
+            -   item: Slide potentiometer
+                marking: "HW-233; dual 10 k\u03A9 per seller"
+                quantity: 1
+                status: unmatched
+            -   item: Slider cap
+                marking: Yellow
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Corners
+                quantity: 4
+                status: unmatched
+            coordinate_system: Component face, track horizontal and pins below. Contact
+                coordinates X right Y down from upper-left; holes X right Y up from
+                centre.
+            corner_radius_mm: 1.5
+            description: Two analogue outputs follow a single yellow-capped sliding
+                control.
+            directory: parts\electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+            electronics:
+                function: Two slider-controlled potentiometer outputs on one mechanical
+                    travel.
+                seller_claims: "Two 10 k\u03A9 linear elements; electrical taper and\
+                    \ independence not measured."
+                unknowns: Shared power continuity, travel, output direction and limits
+                    require confirmation.
+            geometry_evidence:
+                basis: Seller gallery states 91 x 21 mm. From dimensioned view hole
+                    centres about x 2.4/88.6 and y 2.1/18.9 mm; 3 mm bore estimated.
+                    Header first contacts x 9.2 and 20.2 y 18.1 mm with 2.54 mm assumed
+                    pitch. Track and slider dimensions and heights estimated.
+                uncertainty: Measure hole bores, header and slider travel before fit-critical
+                    use.
+            hole_diameter_mm: 3.0
+            identity_evidence: 1pcs selected. Gallery 2 Slide Pot and HW-233, two
+                groups of three pins and four corner holes. Distinct from rotary RV09.
+            intake_queue_id: N141
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Left contacts
+                    label_edge: bottom
+                    location_basis: Seller dimensioned photo estimate; 2.54 mm pitch
+                        assumed.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 9.2
+                    - 18.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND1
+                    - VCC1
+                    - OTB
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Right contacts
+                    label_edge: bottom
+                    location_basis: Seller dimensioned photo estimate; 2.54 mm pitch
+                        assumed.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 20.2
+                    - 18.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND2
+                    - VCC2
+                    - OTA
+                kind: mixed
+                mask: Red
+                model_note: Track and yellow slider cap are illustrative; cap shown
+                    at one approximate position, full travel unverified.
+                mounting_note: Four corner bores estimated.
+                numbering: Each header left to right.
+                orientation: Component face with track horizontal and header pins
+                    below.
+                pin_descriptions:
+                    GND1: First channel ground marking; continuity unverified.
+                    GND2: Second channel ground marking; continuity unverified.
+                    OTA: Channel A analogue slider output; direction unverified.
+                    OTB: Channel B analogue slider output; direction unverified.
+                    VCC1: First channel supply marking; limits unverified.
+                    VCC2: Second channel supply marking; limits unverified.
+                pin_names:
+                    GND1: GND
+                    GND2: GND
+                    OTA: OTA
+                    OTB: OTB
+                    VCC1: VCC
+                    VCC2: VCC
+                pinout_note: Verify output direction and shared supply nets.
+                placement: Estimated contact centres only; right-angle pins omitted.
+                row_order: GND VCC OTB; GND VCC OTA.
+                survey:
+                -   - Control
+                    - Dual-output slide potentiometer
+                -   - Resistance
+                    - "10 k\u03A9 seller claim"
+                -   - Mounting
+                    - Four corner bores
+                -   - Geometry
+                    - Seller outline; contact locations estimated
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Linear motion visible, electrical taper and independence of the
+                    two outputs not measured.
+                item: '1005013400534460'
+                observations:
+                - "Gallery 4 shows yellow cap with black index and angled headers.\
+                    \ Seller specifies dual 10 k\u03A9, \xB15%, linear and 3.3\u2013\
+                    5 V."
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1104111898 Store
+            md5: 511f92466b9d5d6e419032632e7267e8
+            md5_6_alpha: 35y8ig
+            md5_6_alpha_legacy: 35y8i
+            md5_6_alpha_upper: 35Y8IG
+            mounting_holes:
+            -   - -43.1
+                - 8.4
+            -   - 43.1
+                - 8.4
+            -   - -43.1
+                - -8.4
+            -   - 43.1
+                - -8.4
+            name: electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+            name_proper: Electronic Breakout Input Potentiometer Slide Dual Channel
+                Hw 233 Red Pcb Aliexpress
+            name_space: electronic breakout input potentiometer slide dual channel
+                hw 233 red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT POTENTIOMETER SLIDE DUAL CHANNEL
+                HW 233 RED PCB ALIEXPRESS
+            observed_interface:
+                left: GND VCC OTB
+                reference: Gallery 2 front, pins below, left to right
+                right: GND VCC OTA
+            open_questions:
+            - Verify resistance versus travel, shared power nets and output direction.
+                Check stroke, height, cap sweep, mounting holes and header positions.
+            part_number_aliexpress: '1005013400534460'
+            sources:
+                listing: https://www.aliexpress.com/item/1005013400534460.html
+            study_geometry:
+                basis: Track and cap envelopes from photograph; cap position, actual
+                    height and travel illustrative.
+                boxes:
+                -   - Track
+                    - charcoal
+                    - 46
+                    - 7
+                    - 0
+                    - 77
+                    - 8
+                    - 4
+                -   - SliderCap
+                    - yellow
+                    - 76
+                    - 7
+                    - 4
+                    - 14
+                    - 9
+                    - 7
+            study_review:
+                checked: '2026-12-30'
+                evidence: 1pcs selected. Dimensioned gallery 2 shows 91 x 21 mm red
+                    HW-233 board with four corner holes and two three-pin groups.
+                    Gallery 4 shows right-angle pins and yellow slider cap.
+                option: 1pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: potentiometer
+            taxonomy_5: slide
+            taxonomy_6: dual_channel
+            taxonomy_7: hw_233
+            taxonomy_8: red_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HW-233 dual slide potentiometer
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013400534460.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress
+open_questions:
+- Verify resistance versus travel, shared power nets and output direction. Check stroke,
+    height, cap sweep, mounting holes and header positions.
+part_number_aliexpress: '1005013400534460'
+sources:
+    listing: https://www.aliexpress.com/item/1005013400534460.html
+study_geometry:
+    basis: Track and cap envelopes from photograph; cap position, actual height and
+        travel illustrative.
+    boxes:
+    -   - Track
+        - charcoal
+        - 46
+        - 7
+        - 0
+        - 77
+        - 8
+        - 4
+    -   - SliderCap
+        - yellow
+        - 76
+        - 7
+        - 4
+        - 14
+        - 9
+        - 7
+study_review:
+    checked: '2026-12-30'
+    evidence: 1pcs selected. Dimensioned gallery 2 shows 91 x 21 mm red HW-233 board
+        with four corner holes and two three-pin groups. Gallery 4 shows right-angle
+        pins and yellow slider cap.
+    option: 1pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: potentiometer
+taxonomy_4_capital: Potentiometer
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: po
+taxonomy_4_length_3: pot
+taxonomy_4_length_4: pote
+taxonomy_4_length_5: poten
+taxonomy_4_upper: POTENTIOMETER
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PO
+taxonomy_4_upper_length_3: POT
+taxonomy_4_upper_length_4: POTE
+taxonomy_4_upper_length_5: POTEN
+taxonomy_5: slide
+taxonomy_5_capital: Slide
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sl
+taxonomy_5_length_3: sli
+taxonomy_5_length_4: slid
+taxonomy_5_length_5: slide
+taxonomy_5_upper: SLIDE
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SL
+taxonomy_5_upper_length_3: SLI
+taxonomy_5_upper_length_4: SLID
+taxonomy_5_upper_length_5: SLIDE
+taxonomy_6: dual_channel
+taxonomy_6_capital: Dual Channel
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: du
+taxonomy_6_length_3: dua
+taxonomy_6_length_4: dual
+taxonomy_6_length_5: dual_
+taxonomy_6_upper: DUAL_CHANNEL
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DU
+taxonomy_6_upper_length_3: DUA
+taxonomy_6_upper_length_4: DUAL
+taxonomy_6_upper_length_5: DUAL_
+taxonomy_7: hw_233
+taxonomy_7_capital: Hw 233
+taxonomy_7_first_letter: h
+taxonomy_7_first_letter_upper: H
+taxonomy_7_length_1: h
+taxonomy_7_length_2: hw
+taxonomy_7_length_3: hw_
+taxonomy_7_length_4: hw_2
+taxonomy_7_length_5: hw_23
+taxonomy_7_upper: HW_233
+taxonomy_7_upper_length_1: H
+taxonomy_7_upper_length_2: HW
+taxonomy_7_upper_length_3: HW_
+taxonomy_7_upper_length_4: HW_2
+taxonomy_7_upper_length_5: HW_23
+taxonomy_8: red_pcb
+taxonomy_8_capital: Red Pcb
+taxonomy_8_first_letter: r
+taxonomy_8_first_letter_upper: R
+taxonomy_8_length_1: r
+taxonomy_8_length_2: re
+taxonomy_8_length_3: red
+taxonomy_8_length_4: red_
+taxonomy_8_length_5: red_p
+taxonomy_8_upper: RED_PCB
+taxonomy_8_upper_length_1: R
+taxonomy_8_upper_length_2: RE
+taxonomy_8_upper_length_3: RED
+taxonomy_8_upper_length_4: RED_
+taxonomy_8_upper_length_5: RED_P
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HW-233 dual slide potentiometer
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013400534460.html

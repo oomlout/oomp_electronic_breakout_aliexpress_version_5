@@ -1,0 +1,539 @@
+bip_39_2_word_array:
+- aerobic
+- blush
+bip_39_2_word_no_space: aerobicblush
+bip_39_2_word_space: aerobic blush
+bip_39_2_word_underscore: aerobic_blush
+bip_39_3_word_array:
+- aerobic
+- blush
+- neck
+bip_39_3_word_no_space: aerobicblushneck
+bip_39_3_word_space: aerobic blush neck
+bip_39_3_word_underscore: aerobic_blush_neck
+bip_39_4_word_array:
+- aerobic
+- blush
+- neck
+- tag
+bip_39_4_word_no_space: aerobicblushnecktag
+bip_39_4_word_space: aerobic blush neck tag
+bip_39_4_word_underscore: aerobic_blush_neck_tag
+bip_39_full_array:
+- aerobic
+- blush
+- neck
+- tag
+- dream
+- question
+- vacant
+- furnace
+- brisk
+- since
+- famous
+- message
+bip_39_full_no_space: aerobicblushnecktagdreamquestionvacantfurnacebrisksincefamousmessage
+bip_39_full_space: aerobic blush neck tag dream question vacant furnace brisk since
+    famous message
+bip_39_full_underscore: aerobic_blush_neck_tag_dream_question_vacant_furnace_brisk_since_famous_message
+breakout_pcb_height: 14.7
+breakout_pcb_width: 18.7
+components:
+-   item: Header contacts
+    marking: Minus, unlabelled, S
+    quantity: 3
+    status: unmatched
+-   item: Tactile switch
+    marking: S1, seller 6 x 6 mm
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: R1 103
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Near right edge
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, header left. Contacts upper-left origin X right
+    Y down; holes centre-origin X right Y up.
+corner_radius_mm: 0.1
+description: Momentary switch input with a three-pin header and bias resistor.
+directory: parts/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+electronics:
+    function: Momentary tactile push-button input with 103 resistor.
+    matching_notes: Seller notes pin assignments may vary by batch; only minus and
+        S are visible.
+    unknowns: Unlabelled middle pin function, contact topology, switch polarity and
+        fit dimensions require verification.
+geometry_evidence: Seller nominal 18.7 x 14.7 mm and 2.54 mm pitch; photo front estimates
+    hole centres x 13.8 mm, y 1.4 and 13.3 mm, bore about 2.7 mm; header first centre
+    x 1.5 y 4.8 mm. Switch centre about x 10.7 y 7.4 mm. Thickness and component heights
+    illustrative; verify mounting and actuator clearances.
+hole_diameter_mm: 2.7
+id: electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+id_no_class: electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+id_no_size: electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+id_no_type: electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+identity_evidence: Single KY-004 option. Gallery 5 shows S1 tactile switch, R1 marked
+    103, two large side holes and three angled pins. Distinct from endstop and multi-key
+    boards.
+intake_queue_id: N113
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header contacts
+        label_edge: left
+        location_basis: Seller 2.54 mm pitch and estimated first centre from front
+            image.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.5
+        - 4.8
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - MID
+        - S
+    kind: mixed
+    mask: Black
+    model_note: Switch envelope illustrative; verify actuator height and hole clearances.
+    mounting_note: Two near-edge holes estimated from photo.
+    numbering: Header top to bottom.
+    orientation: Component face, header left, switch right.
+    pin_descriptions:
+        GND: Minus-labelled contact; verify ground.
+        MID: Unlabelled centre contact; function unverified.
+        S: Switch signal; active level and bias unverified.
+    pin_names:
+        GND: "\u2212"
+        MID: '?'
+        S: S
+    pinout_note: Seller warns pin order varies; trace switch and centre contact before
+        use.
+    placement: Contact locations only.
+    row_order: Minus, unlabelled, S.
+    survey:
+    -   - Switch
+        - 6 x 6 mm tactile
+    -   - Resistor
+        - 103 marked
+    -   - Holes
+        - Two near edge
+    -   - Geometry
+        - Seller nominal and photo estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller warns pin order varies by batch. Gallery 6 dimension photo reads HW-483
+        and differs in legends from gallery 5. Verify exact carrier.
+    item: '1005012773377383'
+    observations:
+    - "Seller states 6 \xD7 6 switch, 2.54 mm contact pitch, 3.3 V or 5 V operation\
+        \ and provision for debounce. Gallery 2 shows rear pads."
+    selected_variant: KY-004 single tactile button board
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105357502 Store
+md5: 0423124eee94295f3c1af21c59254ac5
+md5_10: 0423124eee
+md5_10_upper: 0423124EEE
+md5_5: '04231'
+md5_5_upper: '04231'
+md5_6: '042312'
+md5_6_alpha: 5t76nw
+md5_6_alpha_legacy: 5t76
+md5_6_alpha_upper: 5T76NW
+md5_6_upper: '042312'
+mounting_holes:
+-   - 4.45
+    - 5.95
+-   - 4.45
+    - -5.95
+name: Electronic Breakout Input Switch Push Button Ky 004 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Input Switch Push Button Ky 004 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Input Switch Push Button Ky 004 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Input Switch Push Button Ky 004 Black Pcb Aliexpress
+name_proper: Electronic Breakout Input Switch Push Button Ky 004 Black Pcb Aliexpress
+name_space: electronic breakout input switch push button ky 004 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT SWITCH PUSH BUTTON KY 004 BLACK PCB ALIEXPRESS
+observed_interface:
+    pitch_mm: 2.54
+    reference: Gallery 5 component face, pins left from top
+    row: "\u2212, unlabelled, S"
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: aerobic blush neck tag
+            bip_39_4_word_underscore: aerobic_blush_neck_tag
+            breakout_pcb_height: 14.7
+            breakout_pcb_width: 18.7
+            components:
+            -   item: Header contacts
+                marking: Minus, unlabelled, S
+                quantity: 3
+                status: unmatched
+            -   item: Tactile switch
+                marking: S1, seller 6 x 6 mm
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: R1 103
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Near right edge
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, header left. Contacts upper-left origin
+                X right Y down; holes centre-origin X right Y up.
+            corner_radius_mm: 0.1
+            description: Momentary switch input with a three-pin header and bias resistor.
+            directory: parts\electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+            electronics:
+                function: Momentary tactile push-button input with 103 resistor.
+                matching_notes: Seller notes pin assignments may vary by batch; only
+                    minus and S are visible.
+                unknowns: Unlabelled middle pin function, contact topology, switch
+                    polarity and fit dimensions require verification.
+            geometry_evidence: Seller nominal 18.7 x 14.7 mm and 2.54 mm pitch; photo
+                front estimates hole centres x 13.8 mm, y 1.4 and 13.3 mm, bore about
+                2.7 mm; header first centre x 1.5 y 4.8 mm. Switch centre about x
+                10.7 y 7.4 mm. Thickness and component heights illustrative; verify
+                mounting and actuator clearances.
+            hole_diameter_mm: 2.7
+            identity_evidence: Single KY-004 option. Gallery 5 shows S1 tactile switch,
+                R1 marked 103, two large side holes and three angled pins. Distinct
+                from endstop and multi-key boards.
+            intake_queue_id: N113
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header contacts
+                    label_edge: left
+                    location_basis: Seller 2.54 mm pitch and estimated first centre
+                        from front image.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.5
+                    - 4.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - MID
+                    - S
+                kind: mixed
+                mask: Black
+                model_note: Switch envelope illustrative; verify actuator height and
+                    hole clearances.
+                mounting_note: Two near-edge holes estimated from photo.
+                numbering: Header top to bottom.
+                orientation: Component face, header left, switch right.
+                pin_descriptions:
+                    GND: Minus-labelled contact; verify ground.
+                    MID: Unlabelled centre contact; function unverified.
+                    S: Switch signal; active level and bias unverified.
+                pin_names:
+                    GND: "\u2212"
+                    MID: '?'
+                    S: S
+                pinout_note: Seller warns pin order varies; trace switch and centre
+                    contact before use.
+                placement: Contact locations only.
+                row_order: Minus, unlabelled, S.
+                survey:
+                -   - Switch
+                    - 6 x 6 mm tactile
+                -   - Resistor
+                    - 103 marked
+                -   - Holes
+                    - Two near edge
+                -   - Geometry
+                    - Seller nominal and photo estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller warns pin order varies by batch. Gallery 6 dimension photo
+                    reads HW-483 and differs in legends from gallery 5. Verify exact
+                    carrier.
+                item: '1005012773377383'
+                observations:
+                - "Seller states 6 \xD7 6 switch, 2.54 mm contact pitch, 3.3 V or\
+                    \ 5 V operation and provision for debounce. Gallery 2 shows rear\
+                    \ pads."
+                selected_variant: KY-004 single tactile button board
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105357502 Store
+            md5: 0423124eee94295f3c1af21c59254ac5
+            md5_6_alpha: 5t76nw
+            md5_6_alpha_legacy: 5t76
+            md5_6_alpha_upper: 5T76NW
+            mounting_holes:
+            -   - 4.45
+                - 5.95
+            -   - 4.45
+                - -5.95
+            name: electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+            name_proper: Electronic Breakout Input Switch Push Button Ky 004 Black
+                Pcb Aliexpress
+            name_space: electronic breakout input switch push button ky 004 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT SWITCH PUSH BUTTON KY 004 BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                pitch_mm: 2.54
+                reference: Gallery 5 component face, pins left from top
+                row: "\u2212, unlabelled, S"
+            open_questions:
+            - Measure clearance around the two near-edge holes, pitch offsets, actuator
+                height and header overhang. Trace switch, bias and centre pin on selected
+                revision.
+            part_number_aliexpress: '1005012773377383'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012773377383.html
+            study_geometry:
+                basis: Illustrative switch envelope at photo-estimated centre, 6 x
+                    6 mm per seller; height and button cap provisional.
+                boxes:
+                -   - Switch
+                    - silver
+                    - 10.7
+                    - 7.4
+                    - 0
+                    - 6
+                    - 6
+                    - 3.0
+                cylinders:
+                -   - Cap
+                    - graphite
+                    - 10.7
+                    - 7.4
+                    - 3.0
+                    - 1.8
+                    - 1.0
+            study_review:
+                checked: '2026-12-29'
+                evidence: Shop1105357502 single KY-004 option; front image shows HW-483,
+                    6 x 6 tactile switch, R1 103, two holes and three right-angle
+                    contacts with minus and S labels.
+                option: KY-004 single tactile button board
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: switch
+            taxonomy_5: push_button
+            taxonomy_6: ky_004
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-004 tactile push button
+            url_chat: ''
+            variant: KY-004 single tactile button board
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012773377383.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress
+open_questions:
+- Measure clearance around the two near-edge holes, pitch offsets, actuator height
+    and header overhang. Trace switch, bias and centre pin on selected revision.
+part_number_aliexpress: '1005012773377383'
+sources:
+    listing: https://www.aliexpress.com/item/1005012773377383.html
+study_geometry:
+    basis: Illustrative switch envelope at photo-estimated centre, 6 x 6 mm per seller;
+        height and button cap provisional.
+    boxes:
+    -   - Switch
+        - silver
+        - 10.7
+        - 7.4
+        - 0
+        - 6
+        - 6
+        - 3.0
+    cylinders:
+    -   - Cap
+        - graphite
+        - 10.7
+        - 7.4
+        - 3.0
+        - 1.8
+        - 1.0
+study_review:
+    checked: '2026-12-29'
+    evidence: Shop1105357502 single KY-004 option; front image shows HW-483, 6 x 6
+        tactile switch, R1 103, two holes and three right-angle contacts with minus
+        and S labels.
+    option: KY-004 single tactile button board
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: switch
+taxonomy_4_capital: Switch
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sw
+taxonomy_4_length_3: swi
+taxonomy_4_length_4: swit
+taxonomy_4_length_5: switc
+taxonomy_4_upper: SWITCH
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SW
+taxonomy_4_upper_length_3: SWI
+taxonomy_4_upper_length_4: SWIT
+taxonomy_4_upper_length_5: SWITC
+taxonomy_5: push_button
+taxonomy_5_capital: Push Button
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pu
+taxonomy_5_length_3: pus
+taxonomy_5_length_4: push
+taxonomy_5_length_5: push_
+taxonomy_5_upper: PUSH_BUTTON
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PU
+taxonomy_5_upper_length_3: PUS
+taxonomy_5_upper_length_4: PUSH
+taxonomy_5_upper_length_5: PUSH_
+taxonomy_6: ky_004
+taxonomy_6_capital: Ky 004
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_00
+taxonomy_6_upper: KY_004
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_00
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-004 tactile push button
+url_chat: ''
+variant: KY-004 single tactile button board
+webpage_aliexpress: https://www.aliexpress.com/item/1005012773377383.html
