@@ -1,0 +1,607 @@
+bip_39_2_word_array:
+- cube
+- program
+bip_39_2_word_no_space: cubeprogram
+bip_39_2_word_space: cube program
+bip_39_2_word_underscore: cube_program
+bip_39_3_word_array:
+- cube
+- program
+- render
+bip_39_3_word_no_space: cubeprogramrender
+bip_39_3_word_space: cube program render
+bip_39_3_word_underscore: cube_program_render
+bip_39_4_word_array:
+- cube
+- program
+- render
+- junior
+bip_39_4_word_no_space: cubeprogramrenderjunior
+bip_39_4_word_space: cube program render junior
+bip_39_4_word_underscore: cube_program_render_junior
+bip_39_full_array:
+- cube
+- program
+- render
+- junior
+- wink
+- bag
+- winter
+- sauce
+- renew
+- lady
+- general
+- science
+bip_39_full_no_space: cubeprogramrenderjuniorwinkbagwintersaucerenewladygeneralscience
+bip_39_full_space: cube program render junior wink bag winter sauce renew lady general
+    science
+bip_39_full_underscore: cube_program_render_junior_wink_bag_winter_sauce_renew_lady_general_science
+breakout_pcb_height: 20.4
+breakout_pcb_width: 26.5
+components:
+-   item: Top header contacts
+    marking: PS0 PS1 INT ADR
+    quantity: 4
+    status: unmatched
+-   item: Bottom header contacts
+    marking: Vin 3vo GND SDA SCL RST
+    quantity: 6
+    status: unmatched
+-   item: Orientation sensor
+    marking: BNO055
+    quantity: 1
+    status: unmatched
+-   item: Support ICs
+    marking: Unverified
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, four contacts top and six bottom; contacts top-left
+    origin, holes centre-origin X right Y up.
+corner_radius_mm: 2.0
+description: "Combines accelerometer, gyroscope and magnetometer data for absolute\
+    \ orientation over I\xB2C."
+directory: parts/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+electronics:
+    function: Nine-axis fused orientation sensor with I2C interface.
+    matching_notes: "BNO055 and 9-Axis Abs. Orientation printed; seller claims 3\u2013\
+        5 V Vin and 3 V logic."
+    unknowns: Logic limits, strap defaults and support component identities need verification.
+geometry_evidence: "Provisional photo estimate from gallery 1: assume 2.54 mm lower\
+    \ header pitch; about 27 px per interval, board roughly 278 \xD7 214 px, yielding\
+    \ about 26.5 \xD7 20.4 mm. Hole centres and 2.5 mm diameter estimated from the\
+    \ same image; rounding and perspective unquantified. Thickness and corner radius\
+    \ illustrative. Check actual part before fit."
+hole_diameter_mm: 2.5
+id: electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+identity_evidence: "Blue selected. Gallery 1\u20136 show BNO055 and 9-Axis Abs. Orientation\
+    \ with four plated corner holes and unequal header rows. Distinct from the GY-521\
+    \ and GY-291."
+intake_queue_id: N086
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Top header contacts
+        label_edge: top
+        location_basis: Assumed 2.54 mm pitch and positions estimated from gallery
+            1; verify measurements.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 9.3
+        - 1.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - PS0
+        - PS1
+        - INT
+        - ADR
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Bottom header contacts
+        label_edge: bottom
+        location_basis: Assumed 2.54 mm pitch and positions estimated from gallery
+            1; verify measurements.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 6.8
+        - 19.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VIN
+        - V3O
+        - GND
+        - SDA
+        - SCL
+        - RST
+    kind: mixed
+    mask: Blue
+    model_note: Outline and bore sizes are photo estimates, not manufacturing measurements.
+    mounting_note: Four corner holes provisionally estimated from gallery image.
+    numbering: Both rows left to right.
+    orientation: Component side with short row top, long row bottom.
+    pin_descriptions:
+        ADR: Address selection; default unverified.
+        GND: Ground return.
+        INT: Interrupt signal.
+        PS0: Protocol selection pin; default unverified.
+        PS1: Protocol selection pin; default unverified.
+        RST: Reset control; polarity and pull-up unverified.
+        SCL: I2C clock.
+        SDA: I2C data.
+        V3O: 3 V output label; limits unverified.
+        VIN: "Supply input; seller claims 3\u20135 V."
+    pin_names:
+        ADR: ADR
+        GND: GND
+        INT: INT
+        PS0: PS0
+        PS1: PS1
+        RST: RST
+        SCL: SCL
+        SDA: SDA
+        V3O: 3vo
+        VIN: Vin
+    pinout_note: Confirm logic voltage and mode straps on the actual board.
+    placement: Location markers only.
+    row_order: Top four, bottom six.
+    survey:
+    -   - Sensor
+        - BNO055
+    -   - Outputs
+        - Fused orientation per seller
+    -   - Interface
+        - I2C plus mode pins
+    -   - Geometry
+        - Photo estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Bluetooth-Compatible attribute unsupported by the visible PCB or description.
+        AS95 is title text only.
+    item: '1005011877767338'
+    observations:
+    - Gallery 4 includes a loose ten-pin strip. Gallery 6 reverse describes quaternion,
+        Euler and I2C output with Vin 3-5V and 3V logic.
+    selected_variant: Blue
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Victory daily Store
+md5: 35757ed83c9fbc233f05fcb62f918360
+md5_10: 35757ed83c
+md5_10_upper: 35757ED83C
+md5_5: '35757'
+md5_5_upper: '35757'
+md5_6: 35757e
+md5_6_alpha: 233b2k
+md5_6_alpha_legacy: 233b2
+md5_6_alpha_upper: 233B2K
+md5_6_upper: 35757E
+mounting_holes:
+-   - -10.9
+    - 7.9
+-   - 10.9
+    - 7.9
+-   - -10.9
+    - -7.9
+-   - 10.9
+    - -7.9
+name: Electronic Breakout Sensor Motion Orientation Bno055 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Orientation Bno055 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Orientation Bno055 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Orientation Bno055 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Orientation Bno055 Blue Pcb Aliexpress
+name_space: electronic breakout sensor motion orientation bno055 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ORIENTATION BNO055 BLUE PCB ALIEXPRESS
+observed_interface:
+    bottom: Vin 3vo GND SDA SCL RST
+    reference: Gallery 1 component side, BNO055 at left, both rows left to right
+    top: PS0 PS1 INT ADR
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: cube program render junior
+            bip_39_4_word_underscore: cube_program_render_junior
+            breakout_pcb_height: 20.4
+            breakout_pcb_width: 26.5
+            components:
+            -   item: Top header contacts
+                marking: PS0 PS1 INT ADR
+                quantity: 4
+                status: unmatched
+            -   item: Bottom header contacts
+                marking: Vin 3vo GND SDA SCL RST
+                quantity: 6
+                status: unmatched
+            -   item: Orientation sensor
+                marking: BNO055
+                quantity: 1
+                status: unmatched
+            -   item: Support ICs
+                marking: Unverified
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, four contacts top and six bottom; contacts
+                top-left origin, holes centre-origin X right Y up.
+            corner_radius_mm: 2.0
+            description: "Combines accelerometer, gyroscope and magnetometer data\
+                \ for absolute orientation over I\xB2C."
+            directory: parts\electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+            electronics:
+                function: Nine-axis fused orientation sensor with I2C interface.
+                matching_notes: "BNO055 and 9-Axis Abs. Orientation printed; seller\
+                    \ claims 3\u20135 V Vin and 3 V logic."
+                unknowns: Logic limits, strap defaults and support component identities
+                    need verification.
+            geometry_evidence: "Provisional photo estimate from gallery 1: assume\
+                \ 2.54 mm lower header pitch; about 27 px per interval, board roughly\
+                \ 278 \xD7 214 px, yielding about 26.5 \xD7 20.4 mm. Hole centres\
+                \ and 2.5 mm diameter estimated from the same image; rounding and\
+                \ perspective unquantified. Thickness and corner radius illustrative.\
+                \ Check actual part before fit."
+            hole_diameter_mm: 2.5
+            identity_evidence: "Blue selected. Gallery 1\u20136 show BNO055 and 9-Axis\
+                \ Abs. Orientation with four plated corner holes and unequal header\
+                \ rows. Distinct from the GY-521 and GY-291."
+            intake_queue_id: N086
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Top header contacts
+                    label_edge: top
+                    location_basis: Assumed 2.54 mm pitch and positions estimated
+                        from gallery 1; verify measurements.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 9.3
+                    - 1.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - PS0
+                    - PS1
+                    - INT
+                    - ADR
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Bottom header contacts
+                    label_edge: bottom
+                    location_basis: Assumed 2.54 mm pitch and positions estimated
+                        from gallery 1; verify measurements.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 6.8
+                    - 19.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VIN
+                    - V3O
+                    - GND
+                    - SDA
+                    - SCL
+                    - RST
+                kind: mixed
+                mask: Blue
+                model_note: Outline and bore sizes are photo estimates, not manufacturing
+                    measurements.
+                mounting_note: Four corner holes provisionally estimated from gallery
+                    image.
+                numbering: Both rows left to right.
+                orientation: Component side with short row top, long row bottom.
+                pin_descriptions:
+                    ADR: Address selection; default unverified.
+                    GND: Ground return.
+                    INT: Interrupt signal.
+                    PS0: Protocol selection pin; default unverified.
+                    PS1: Protocol selection pin; default unverified.
+                    RST: Reset control; polarity and pull-up unverified.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    V3O: 3 V output label; limits unverified.
+                    VIN: "Supply input; seller claims 3\u20135 V."
+                pin_names:
+                    ADR: ADR
+                    GND: GND
+                    INT: INT
+                    PS0: PS0
+                    PS1: PS1
+                    RST: RST
+                    SCL: SCL
+                    SDA: SDA
+                    V3O: 3vo
+                    VIN: Vin
+                pinout_note: Confirm logic voltage and mode straps on the actual board.
+                placement: Location markers only.
+                row_order: Top four, bottom six.
+                survey:
+                -   - Sensor
+                    - BNO055
+                -   - Outputs
+                    - Fused orientation per seller
+                -   - Interface
+                    - I2C plus mode pins
+                -   - Geometry
+                    - Photo estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Bluetooth-Compatible attribute unsupported by the visible PCB or
+                    description. AS95 is title text only.
+                item: '1005011877767338'
+                observations:
+                - Gallery 4 includes a loose ten-pin strip. Gallery 6 reverse describes
+                    quaternion, Euler and I2C output with Vin 3-5V and 3V logic.
+                selected_variant: Blue
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Victory daily Store
+            md5: 35757ed83c9fbc233f05fcb62f918360
+            md5_6_alpha: 233b2k
+            md5_6_alpha_legacy: 233b2
+            md5_6_alpha_upper: 233B2K
+            mounting_holes:
+            -   - -10.9
+                - 7.9
+            -   - 10.9
+                - 7.9
+            -   - -10.9
+                - -7.9
+            -   - 10.9
+                - -7.9
+            name: electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Orientation Bno055 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout sensor motion orientation bno055 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ORIENTATION BNO055 BLUE
+                PCB ALIEXPRESS
+            observed_interface:
+                bottom: Vin 3vo GND SDA SCL RST
+                reference: Gallery 1 component side, BNO055 at left, both rows left
+                    to right
+                top: PS0 PS1 INT ADR
+            open_questions:
+            - Check outline, hole centres, pad pitch and row spacing. Identify support
+                parts, strap defaults and signal levels.
+            part_number_aliexpress: '1005011877767338'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sd8e0a46f3b82402496b63447f351e53dD.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005011877767338.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Victory daily listing Blue option shows BNO055 9-Axis
+                    Abs. Orientation carrier, four corner holes, four top contacts
+                    and six bottom contacts, with loose ten-pin strip.
+                option: Blue
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: orientation
+            taxonomy_6: bno055
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: BNO055 nine-axis orientation sensor
+            url_chat: ''
+            variant: Blue
+            webpage_aliexpress: https://www.aliexpress.com/item/1005011877767338.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress
+open_questions:
+- Check outline, hole centres, pad pitch and row spacing. Identify support parts,
+    strap defaults and signal levels.
+part_number_aliexpress: '1005011877767338'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sd8e0a46f3b82402496b63447f351e53dD.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005011877767338.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Victory daily listing Blue option shows BNO055 9-Axis Abs. Orientation
+        carrier, four corner holes, four top contacts and six bottom contacts, with
+        loose ten-pin strip.
+    option: Blue
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: orientation
+taxonomy_5_capital: Orientation
+taxonomy_5_first_letter: o
+taxonomy_5_first_letter_upper: O
+taxonomy_5_length_1: o
+taxonomy_5_length_2: or
+taxonomy_5_length_3: ori
+taxonomy_5_length_4: orie
+taxonomy_5_length_5: orien
+taxonomy_5_upper: ORIENTATION
+taxonomy_5_upper_length_1: O
+taxonomy_5_upper_length_2: OR
+taxonomy_5_upper_length_3: ORI
+taxonomy_5_upper_length_4: ORIE
+taxonomy_5_upper_length_5: ORIEN
+taxonomy_6: bno055
+taxonomy_6_capital: Bno055
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bn
+taxonomy_6_length_3: bno
+taxonomy_6_length_4: bno0
+taxonomy_6_length_5: bno05
+taxonomy_6_upper: BNO055
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BN
+taxonomy_6_upper_length_3: BNO
+taxonomy_6_upper_length_4: BNO0
+taxonomy_6_upper_length_5: BNO05
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: BNO055 nine-axis orientation sensor
+url_chat: ''
+variant: Blue
+webpage_aliexpress: https://www.aliexpress.com/item/1005011877767338.html

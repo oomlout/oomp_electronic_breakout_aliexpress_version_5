@@ -1,0 +1,826 @@
+bip_39_2_word_array:
+- speed
+- brave
+bip_39_2_word_no_space: speedbrave
+bip_39_2_word_space: speed brave
+bip_39_2_word_underscore: speed_brave
+bip_39_3_word_array:
+- speed
+- brave
+- leave
+bip_39_3_word_no_space: speedbraveleave
+bip_39_3_word_space: speed brave leave
+bip_39_3_word_underscore: speed_brave_leave
+bip_39_4_word_array:
+- speed
+- brave
+- leave
+- cart
+bip_39_4_word_no_space: speedbraveleavecart
+bip_39_4_word_space: speed brave leave cart
+bip_39_4_word_underscore: speed_brave_leave_cart
+bip_39_full_array:
+- speed
+- brave
+- leave
+- cart
+- crowd
+- banana
+- fade
+- birth
+- owner
+- recall
+- satoshi
+- betray
+bip_39_full_no_space: speedbraveleavecartcrowdbananafadebirthownerrecallsatoshibetray
+bip_39_full_space: speed brave leave cart crowd banana fade birth owner recall satoshi
+    betray
+bip_39_full_underscore: speed_brave_leave_cart_crowd_banana_fade_birth_owner_recall_satoshi_betray
+breakout_pcb_height: 13
+breakout_pcb_width: 18
+components:
+-   item: Header
+    marking: 7 and 5 position strips supplied loose
+    quantity: 2
+    status: unmatched
+-   item: IMU
+    marking: BMI160 per seller
+    quantity: 1
+    status: unmatched
+-   item: LDO
+    marking: D2 ME6211 family, confirm marking
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: 392 likely 3.9k
+    quantity: 4
+    status: unmatched
+-   item: Capacitors
+    marking: Ceramics
+    quantity: 4
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 1.5
+description: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
+    two holes.
+directory: parts/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+electronics:
+    axis_note: D1 X arrow toward lower edge and Y arrow toward right. Verify sensor
+        frame before use.
+    function: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
+        two holes.
+    matching_notes: D2 P2 is upper J1, P1 lower J2. Four 392 resistors. D2 shows VIN
+        pull-ups, verify actual bus levels.
+    placement_assumption: BMI160 upright, regulator right and two mounting bores near
+        lower edge.
+    unknowns: Check input and IO limits, regulator and pull-up rails.
+geometry_evidence: D1 component side BMI160 upright. 18 x 13 mm outline, 2.54 mm pitch,
+    rows 10.16 mm apart. Two 3 mm bores 13.5 mm apart. No tolerance stated. G5 has
+    matching features. D1 side view 1.6 mm. Bore line 161 of 238 px below top or 8.8
+    mm, estimate 8.85. Rounded corner estimate 1.5 mm. Symmetric row insets 1.42 mm.
+hole_diameter_mm: 3
+id: electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+identity_evidence: TENSTAR ROBOT Store single pictured module. G2 underside, G5 BMI160
+    face and D1 dimensioned drawing agree on asymmetric 7+5 rows. Distinct from GY-521
+    and single accelerometer layouts.
+intake_queue_id: N202
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_7
+        inventory_item: Header
+        label_edge: top
+        location_basis: D1 and G2 mirrored order
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 1.38
+        - 1.42
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SA0
+        - CS
+        - SDA
+        - SCL
+        - GND
+        - 3V3
+        - VIN
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: D1 and G2 mirrored order
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 3.92
+        - 11.58
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - SDX
+        - SCX
+        - INT1
+        - INT2
+        - OCS
+    kind: mixed
+    mask: Purple
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two 3 mm bores on 13.5 mm centres. Check screw head clearances.
+    numbering: Local positions in physical order.
+    orientation: BMI160 upright, regulator right and two mounting bores near lower
+        edge.
+    pin_descriptions:
+        3V3: Regulated rail, check use
+        CS: SPI select or bus mode
+        GND: Ground return
+        INT1: Interrupt one
+        INT2: Interrupt two
+        OCS: OIS select per D2
+        SA0: I2C address or SPI MISO
+        SCL: I2C or SPI clock
+        SCX: Auxiliary clock
+        SDA: I2C data or SPI MOSI
+        SDX: Auxiliary data
+        VIN: Regulator input
+    pinout_note: Check input and IO limits, regulator and pull-up rails.
+    placement: BMI160 upright, regulator right and two mounting bores near lower edge.
+    row_order: Both left to right, VIN and OCS at right ends.
+    survey:
+    -   - Motion
+        - Six axes
+    -   - Bus
+        - I2C or SPI
+    -   - Header
+        - 2.54 mm
+    -   - Auxiliary
+        - SCX SDX
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Title 3\u20135 V, prose 3.2\u20136 V, D2 table 3.3\u20136 V and generic regulator\
+        \ specifications conflict. No verified limits."
+    item: '1005006982538047'
+    observations:
+    - G1 to G6 include loose header strips, axis graphic, BMI160 silk, four 392 resistors
+        and a five-lead package. G7 is a shop badge.
+    - D2 pin table and circuit include auxiliary bus, interrupts and a regulator.
+        G2 read with seven pads on right.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: TENSTAR ROBOT Store
+md5: d10369fb918344245470b59e366efd8a
+md5_10: d10369fb91
+md5_10_upper: D10369FB91
+md5_5: d1036
+md5_5_upper: D1036
+md5_6: d10369
+md5_6_alpha: 85ld5q
+md5_6_alpha_legacy: 85ld5
+md5_6_alpha_upper: 85LD5Q
+md5_6_upper: D10369
+mounting_holes:
+-   - -6.75
+    - -2.35
+-   - 6.75
+    - -2.35
+name: Electronic Breakout Sensor Motion Accelerometer Gyroscope Bmi160 Gy Bmi160 Purple
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Accelerometer Gyroscope Bmi160 Gy
+    Bmi160 Purple Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Accelerometer Gyroscope Bmi160 Gy
+    Bmi160 Purple Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Accelerometer Gyroscope Bmi160 Gy
+    Bmi160 Purple Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Accelerometer Gyroscope Bmi160 Gy Bmi160
+    Purple Pcb Aliexpress
+name_space: electronic breakout sensor motion accelerometer gyroscope bmi160 gy bmi160
+    purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ACCELEROMETER GYROSCOPE BMI160 GY BMI160
+    PURPLE PCB ALIEXPRESS
+observed_interface:
+    left:
+    - OCS
+    - INT2
+    - INT1
+    - SCX
+    - SDX
+    reference: G2 rear, top to bottom as printed. Reflect before mapping to front.
+    right:
+    - VIN
+    - 3V3
+    - GND
+    - SCL
+    - SDA
+    - CS
+    - SA0
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: speed brave leave cart
+            bip_39_4_word_underscore: speed_brave_leave_cart
+            breakout_pcb_height: 13
+            breakout_pcb_width: 18
+            components:
+            -   item: Header
+                marking: 7 and 5 position strips supplied loose
+                quantity: 2
+                status: unmatched
+            -   item: IMU
+                marking: BMI160 per seller
+                quantity: 1
+                status: unmatched
+            -   item: LDO
+                marking: D2 ME6211 family, confirm marking
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: 392 likely 3.9k
+                quantity: 4
+                status: unmatched
+            -   item: Capacitors
+                marking: Ceramics
+                quantity: 4
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 1.5
+            description: Purple BMI160 carrier with a seven-pad row, a shorter five-pad
+                row and two holes.
+            directory: parts\electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+            electronics:
+                axis_note: D1 X arrow toward lower edge and Y arrow toward right.
+                    Verify sensor frame before use.
+                function: Purple BMI160 carrier with a seven-pad row, a shorter five-pad
+                    row and two holes.
+                matching_notes: D2 P2 is upper J1, P1 lower J2. Four 392 resistors.
+                    D2 shows VIN pull-ups, verify actual bus levels.
+                placement_assumption: BMI160 upright, regulator right and two mounting
+                    bores near lower edge.
+                unknowns: Check input and IO limits, regulator and pull-up rails.
+            geometry_evidence: D1 component side BMI160 upright. 18 x 13 mm outline,
+                2.54 mm pitch, rows 10.16 mm apart. Two 3 mm bores 13.5 mm apart.
+                No tolerance stated. G5 has matching features. D1 side view 1.6 mm.
+                Bore line 161 of 238 px below top or 8.8 mm, estimate 8.85. Rounded
+                corner estimate 1.5 mm. Symmetric row insets 1.42 mm.
+            hole_diameter_mm: 3
+            identity_evidence: TENSTAR ROBOT Store single pictured module. G2 underside,
+                G5 BMI160 face and D1 dimensioned drawing agree on asymmetric 7+5
+                rows. Distinct from GY-521 and single accelerometer layouts.
+            intake_queue_id: N202
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_7
+                    inventory_item: Header
+                    label_edge: top
+                    location_basis: D1 and G2 mirrored order
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 1.38
+                    - 1.42
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SA0
+                    - CS
+                    - SDA
+                    - SCL
+                    - GND
+                    - 3V3
+                    - VIN
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: D1 and G2 mirrored order
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 3.92
+                    - 11.58
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - SDX
+                    - SCX
+                    - INT1
+                    - INT2
+                    - OCS
+                kind: mixed
+                mask: Purple
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two 3 mm bores on 13.5 mm centres. Check screw head
+                    clearances.
+                numbering: Local positions in physical order.
+                orientation: BMI160 upright, regulator right and two mounting bores
+                    near lower edge.
+                pin_descriptions:
+                    3V3: Regulated rail, check use
+                    CS: SPI select or bus mode
+                    GND: Ground return
+                    INT1: Interrupt one
+                    INT2: Interrupt two
+                    OCS: OIS select per D2
+                    SA0: I2C address or SPI MISO
+                    SCL: I2C or SPI clock
+                    SCX: Auxiliary clock
+                    SDA: I2C data or SPI MOSI
+                    SDX: Auxiliary data
+                    VIN: Regulator input
+                pinout_note: Check input and IO limits, regulator and pull-up rails.
+                placement: BMI160 upright, regulator right and two mounting bores
+                    near lower edge.
+                row_order: Both left to right, VIN and OCS at right ends.
+                survey:
+                -   - Motion
+                    - Six axes
+                -   - Bus
+                    - I2C or SPI
+                -   - Header
+                    - 2.54 mm
+                -   - Auxiliary
+                    - SCX SDX
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Title 3\u20135 V, prose 3.2\u20136 V, D2 table 3.3\u20136 V and\
+                    \ generic regulator specifications conflict. No verified limits."
+                item: '1005006982538047'
+                observations:
+                - G1 to G6 include loose header strips, axis graphic, BMI160 silk,
+                    four 392 resistors and a five-lead package. G7 is a shop badge.
+                - D2 pin table and circuit include auxiliary bus, interrupts and a
+                    regulator. G2 read with seven pads on right.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: TENSTAR ROBOT Store
+            md5: d10369fb918344245470b59e366efd8a
+            md5_6_alpha: 85ld5q
+            md5_6_alpha_legacy: 85ld5
+            md5_6_alpha_upper: 85LD5Q
+            mounting_holes:
+            -   - -6.75
+                - -2.35
+            -   - 6.75
+                - -2.35
+            name: electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Accelerometer Gyroscope
+                Bmi160 Gy Bmi160 Purple Pcb Aliexpress
+            name_space: electronic breakout sensor motion accelerometer gyroscope
+                bmi160 gy bmi160 purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ACCELEROMETER GYROSCOPE
+                BMI160 GY BMI160 PURPLE PCB ALIEXPRESS
+            observed_interface:
+                left:
+                - OCS
+                - INT2
+                - INT1
+                - SCX
+                - SDX
+                reference: G2 rear, top to bottom as printed. Reflect before mapping
+                    to front.
+                right:
+                - VIN
+                - 3V3
+                - GND
+                - SCL
+                - SDA
+                - CS
+                - SA0
+            open_questions:
+            - Confirm chip identity, regulator and pull-up rails, supply limits, board
+                thickness, hole centres and actual pad connections.
+            part_number_aliexpress: '1005006982538047'
+            sources:
+                listing: https://www.aliexpress.com/item/1005006982538047.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - IMU
+                    - charcoal
+                    - 8.25
+                    - 6.45
+                    - 0
+                    - 3.1
+                    - 2.55
+                    - 0.85
+                -   - Regulator
+                    - charcoal
+                    - 16.1
+                    - 5.25
+                    - 0
+                    - 3
+                    - 1.7
+                    - 1.05
+                -   - R1
+                    - charcoal
+                    - 3.55
+                    - 5.1
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                -   - R2
+                    - charcoal
+                    - 4.9
+                    - 5.1
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                -   - R3
+                    - charcoal
+                    - 7
+                    - 3.25
+                    - 0
+                    - 1.65
+                    - 0.85
+                    - 0.58
+                -   - R4
+                    - charcoal
+                    - 9.65
+                    - 3.25
+                    - 0
+                    - 1.65
+                    - 0.85
+                    - 0.58
+                -   - C1
+                    - amber
+                    - 11.65
+                    - 8.98
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                -   - C2
+                    - amber
+                    - 11.35
+                    - 5.12
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                -   - C3
+                    - amber
+                    - 12.55
+                    - 5.12
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                -   - C4
+                    - amber
+                    - 13.75
+                    - 5.12
+                    - 0
+                    - 0.85
+                    - 1.65
+                    - 0.58
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - TENSTAR ROBOT single item. G2 Ha0aa95469be printed order. G5 H444064843e1
+                    component face upside down. D1 Hd94168d0891 upright BMI160 drawing
+                    includes 1.6 mm side view. D2 H38eb395886d0 pin table and circuit.
+                    Expanded text 2.54 pitch and LDO. Supply claims disagree.
+                - Rotate G2 counterclockwise so seven pads are above. Reflect X once
+                    for front, placing VIN at upper right next to regulator. G5 has
+                    three chip capacitors beside regulator where D1 shows generic
+                    R artwork. Prefer populated photo and circuit for families.
+                option: Single pictured module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: accelerometer_gyroscope
+            taxonomy_6: bmi160
+            taxonomy_7: gy_bmi160
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GY-BMI160 six-axis motion sensor
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006982538047.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress
+open_questions:
+- Confirm chip identity, regulator and pull-up rails, supply limits, board thickness,
+    hole centres and actual pad connections.
+part_number_aliexpress: '1005006982538047'
+sources:
+    listing: https://www.aliexpress.com/item/1005006982538047.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - IMU
+        - charcoal
+        - 8.25
+        - 6.45
+        - 0
+        - 3.1
+        - 2.55
+        - 0.85
+    -   - Regulator
+        - charcoal
+        - 16.1
+        - 5.25
+        - 0
+        - 3
+        - 1.7
+        - 1.05
+    -   - R1
+        - charcoal
+        - 3.55
+        - 5.1
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    -   - R2
+        - charcoal
+        - 4.9
+        - 5.1
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    -   - R3
+        - charcoal
+        - 7
+        - 3.25
+        - 0
+        - 1.65
+        - 0.85
+        - 0.58
+    -   - R4
+        - charcoal
+        - 9.65
+        - 3.25
+        - 0
+        - 1.65
+        - 0.85
+        - 0.58
+    -   - C1
+        - amber
+        - 11.65
+        - 8.98
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    -   - C2
+        - amber
+        - 11.35
+        - 5.12
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    -   - C3
+        - amber
+        - 12.55
+        - 5.12
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    -   - C4
+        - amber
+        - 13.75
+        - 5.12
+        - 0
+        - 0.85
+        - 1.65
+        - 0.58
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - TENSTAR ROBOT single item. G2 Ha0aa95469be printed order. G5 H444064843e1 component
+        face upside down. D1 Hd94168d0891 upright BMI160 drawing includes 1.6 mm side
+        view. D2 H38eb395886d0 pin table and circuit. Expanded text 2.54 pitch and
+        LDO. Supply claims disagree.
+    - Rotate G2 counterclockwise so seven pads are above. Reflect X once for front,
+        placing VIN at upper right next to regulator. G5 has three chip capacitors
+        beside regulator where D1 shows generic R artwork. Prefer populated photo
+        and circuit for families.
+    option: Single pictured module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: accelerometer_gyroscope
+taxonomy_5_capital: Accelerometer Gyroscope
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: ac
+taxonomy_5_length_3: acc
+taxonomy_5_length_4: acce
+taxonomy_5_length_5: accel
+taxonomy_5_upper: ACCELEROMETER_GYROSCOPE
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AC
+taxonomy_5_upper_length_3: ACC
+taxonomy_5_upper_length_4: ACCE
+taxonomy_5_upper_length_5: ACCEL
+taxonomy_6: bmi160
+taxonomy_6_capital: Bmi160
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bm
+taxonomy_6_length_3: bmi
+taxonomy_6_length_4: bmi1
+taxonomy_6_length_5: bmi16
+taxonomy_6_upper: BMI160
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BM
+taxonomy_6_upper_length_3: BMI
+taxonomy_6_upper_length_4: BMI1
+taxonomy_6_upper_length_5: BMI16
+taxonomy_7: gy_bmi160
+taxonomy_7_capital: Gy Bmi160
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gy
+taxonomy_7_length_3: gy_
+taxonomy_7_length_4: gy_b
+taxonomy_7_length_5: gy_bm
+taxonomy_7_upper: GY_BMI160
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GY
+taxonomy_7_upper_length_3: GY_
+taxonomy_7_upper_length_4: GY_B
+taxonomy_7_upper_length_5: GY_BM
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-BMI160 six-axis motion sensor
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005006982538047.html

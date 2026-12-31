@@ -1,0 +1,585 @@
+bip_39_2_word_array:
+- pass
+- promote
+bip_39_2_word_no_space: passpromote
+bip_39_2_word_space: pass promote
+bip_39_2_word_underscore: pass_promote
+bip_39_3_word_array:
+- pass
+- promote
+- marble
+bip_39_3_word_no_space: passpromotemarble
+bip_39_3_word_space: pass promote marble
+bip_39_3_word_underscore: pass_promote_marble
+bip_39_4_word_array:
+- pass
+- promote
+- marble
+- margin
+bip_39_4_word_no_space: passpromotemarblemargin
+bip_39_4_word_space: pass promote marble margin
+bip_39_4_word_underscore: pass_promote_marble_margin
+bip_39_full_array:
+- pass
+- promote
+- marble
+- margin
+- sustain
+- license
+- desert
+- when
+- such
+- present
+- rebel
+- very
+bip_39_full_no_space: passpromotemarblemarginsustainlicensedesertwhensuchpresentrebelvery
+bip_39_full_space: pass promote marble margin sustain license desert when such present
+    rebel very
+bip_39_full_underscore: pass_promote_marble_margin_sustain_license_desert_when_such_present_rebel_very
+breakout_pcb_height: 8.8
+breakout_pcb_width: 28
+components:
+-   item: Header contacts
+    marking: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+    quantity: 11
+    status: unmatched
+-   item: Accelerometer IC
+    marking: LIS3DH per front legend
+    quantity: 1
+    status: unmatched
+-   item: Address jumper
+    marking: 0x18/0x19 on silk
+    quantity: 1
+    status: unmatched
+-   item: Loose header strip
+    marking: 11 contacts
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Nominal 3 mm
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, header at top, long axis horizontal. Contacts X
+    right and Y down from upper left; holes centre-origin X right Y up.
+corner_radius_mm: 0.2
+description: "Motion sensor with I\xB2C or SPI, two interrupt outputs and three analogue\
+    \ inputs."
+directory: parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+electronics:
+    function: LIS3DH three-axis accelerometer with serial interface, interrupt pins
+        and analogue inputs.
+    matching_notes: Front marked LIS3DH with address solder jumper. Seller says 3.3
+        V; GPIO tolerances and jumper behaviour need confirmation.
+    unknowns: Exact sensor suffix, board supply limits, thickness and hole tolerances.
+geometry_evidence:
+    estimate: Centres about 2.6 mm from long ends and 6.2 mm below header-side edge
+        by proportion in gallery 3. Header first centre about 1.3 mm from left and
+        1.0 mm from top, assumed 2.54 mm pitch. Thickness and corner radius illustrative;
+        verify sample.
+    source: Seller description panel 7 gives 28 x 8.8 mm and 22.8 mm hole spacing,
+        diameter 3 mm; another panel rounds height to 9 mm.
+hole_diameter_mm: 3
+id: electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+identity_evidence: Single module. Gallery 1 WAVGAT back and gallery 3 LIS3DH face
+    show eleven pads, two mounting holes and an address jumper. Distinct from the
+    eight-pin GY-291.
+intake_queue_id: N096
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_11
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Gallery 3 estimated centres, assumed 2.54 mm pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.3
+        - 1.0
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - A3
+        - A2
+        - A1
+        - INT1
+        - INT2
+        - CS
+        - SDO
+        - SDA
+        - SCL
+        - GND
+        - VCC
+    kind: mixed
+    mask: Black
+    model_note: Seller size and provisional hole and contact locations.
+    mounting_note: Two 3 mm holes; spacing from seller diagram, offsets estimated.
+    numbering: Header left to right.
+    orientation: Component face, header top, long dimension horizontal.
+    pin_descriptions:
+        A1: Analogue input 1; permitted range unverified.
+        A2: Analogue input 2; permitted range unverified.
+        A3: Analogue input 3; permitted range unverified.
+        CS: SPI chip-select; mode selection details need verification.
+        GND: Ground return.
+        INT1: Accelerometer interrupt 1.
+        INT2: Accelerometer interrupt 2.
+        SCL: I2C or SPI clock.
+        SDA: I2C data or SPI data input.
+        SDO: SPI data output or address selection; verify strap.
+        VCC: Supply input; seller says 3.3 V, limits unverified.
+    pin_names:
+        A1: A1
+        A2: A2
+        A3: A3
+        CS: CS
+        GND: GND
+        INT1: INT1
+        INT2: INT2
+        SCL: SCL
+        SDA: SDA
+        SDO: SDO
+        VCC: VCC
+    pinout_note: Front silkscreen takes priority over repeated SCL in seller dimension
+        graphic.
+    placement: Location markers only; loose strip omitted.
+    row_order: A3 through VCC.
+    survey:
+    -   - Sensor
+        - LIS3DH
+    -   - Interfaces
+        - I2C or SPI
+    -   - Holes
+        - Two, nominal 3 mm
+    -   - Geometry
+        - Seller diagram and photo offsets
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Description 4 gives 9 mm, detailed panel 7 gives 8.8 mm. Panel 7 repeats SCL
+        where photos and signal table indicate SDO.
+    item: '1005012341609214'
+    observations:
+    - With row above sensor, X points right, Y up and Z out of board. Seller table
+        specifies 3.3 V input and 0x18 closed, 0x19 open, leave open for SPI.
+    - Gallery 2 loose strip. Description 4 labels weight 1.2 g.
+    selected_variant: LIS3DH three-axis accelerometer, single pictured board
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: WAVGAT authorization Store
+md5: a0b5861ec3fdaf024eefd1d87542ccf9
+md5_10: a0b5861ec3
+md5_10_upper: A0B5861EC3
+md5_5: a0b58
+md5_5_upper: A0B58
+md5_6: a0b586
+md5_6_alpha: 69qpyp
+md5_6_alpha_legacy: 69qpy
+md5_6_alpha_upper: 69QPYP
+md5_6_upper: A0B586
+mounting_holes:
+-   - -11.4
+    - -1.8
+-   - 11.4
+    - -1.8
+name: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black Pcb Aliexpress
+name_space: electronic breakout sensor motion accelerometer lis3dh black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ACCELEROMETER LIS3DH BLACK PCB ALIEXPRESS
+observed_interface:
+    reference: Gallery 3 rotated with header along top, left to right. Description
+        8 functions.
+    row: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+    signals: "ADC3\u20131 inputs, FIFO/motion and secondary interrupts, SPI select,\
+        \ SPI MISO, I2C data or MOSI, I2C or SPI clock, return, supply."
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: pass promote marble margin
+            bip_39_4_word_underscore: pass_promote_marble_margin
+            breakout_pcb_height: 8.8
+            breakout_pcb_width: 28
+            components:
+            -   item: Header contacts
+                marking: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+                quantity: 11
+                status: unmatched
+            -   item: Accelerometer IC
+                marking: LIS3DH per front legend
+                quantity: 1
+                status: unmatched
+            -   item: Address jumper
+                marking: 0x18/0x19 on silk
+                quantity: 1
+                status: unmatched
+            -   item: Loose header strip
+                marking: 11 contacts
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Nominal 3 mm
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, header at top, long axis horizontal.
+                Contacts X right and Y down from upper left; holes centre-origin X
+                right Y up.
+            corner_radius_mm: 0.2
+            description: "Motion sensor with I\xB2C or SPI, two interrupt outputs\
+                \ and three analogue inputs."
+            directory: parts\electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+            electronics:
+                function: LIS3DH three-axis accelerometer with serial interface, interrupt
+                    pins and analogue inputs.
+                matching_notes: Front marked LIS3DH with address solder jumper. Seller
+                    says 3.3 V; GPIO tolerances and jumper behaviour need confirmation.
+                unknowns: Exact sensor suffix, board supply limits, thickness and
+                    hole tolerances.
+            geometry_evidence:
+                estimate: Centres about 2.6 mm from long ends and 6.2 mm below header-side
+                    edge by proportion in gallery 3. Header first centre about 1.3
+                    mm from left and 1.0 mm from top, assumed 2.54 mm pitch. Thickness
+                    and corner radius illustrative; verify sample.
+                source: Seller description panel 7 gives 28 x 8.8 mm and 22.8 mm hole
+                    spacing, diameter 3 mm; another panel rounds height to 9 mm.
+            hole_diameter_mm: 3
+            identity_evidence: Single module. Gallery 1 WAVGAT back and gallery 3
+                LIS3DH face show eleven pads, two mounting holes and an address jumper.
+                Distinct from the eight-pin GY-291.
+            intake_queue_id: N096
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_11
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Gallery 3 estimated centres, assumed 2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.3
+                    - 1.0
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - A3
+                    - A2
+                    - A1
+                    - INT1
+                    - INT2
+                    - CS
+                    - SDO
+                    - SDA
+                    - SCL
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Black
+                model_note: Seller size and provisional hole and contact locations.
+                mounting_note: Two 3 mm holes; spacing from seller diagram, offsets
+                    estimated.
+                numbering: Header left to right.
+                orientation: Component face, header top, long dimension horizontal.
+                pin_descriptions:
+                    A1: Analogue input 1; permitted range unverified.
+                    A2: Analogue input 2; permitted range unverified.
+                    A3: Analogue input 3; permitted range unverified.
+                    CS: SPI chip-select; mode selection details need verification.
+                    GND: Ground return.
+                    INT1: Accelerometer interrupt 1.
+                    INT2: Accelerometer interrupt 2.
+                    SCL: I2C or SPI clock.
+                    SDA: I2C data or SPI data input.
+                    SDO: SPI data output or address selection; verify strap.
+                    VCC: Supply input; seller says 3.3 V, limits unverified.
+                pin_names:
+                    A1: A1
+                    A2: A2
+                    A3: A3
+                    CS: CS
+                    GND: GND
+                    INT1: INT1
+                    INT2: INT2
+                    SCL: SCL
+                    SDA: SDA
+                    SDO: SDO
+                    VCC: VCC
+                pinout_note: Front silkscreen takes priority over repeated SCL in
+                    seller dimension graphic.
+                placement: Location markers only; loose strip omitted.
+                row_order: A3 through VCC.
+                survey:
+                -   - Sensor
+                    - LIS3DH
+                -   - Interfaces
+                    - I2C or SPI
+                -   - Holes
+                    - Two, nominal 3 mm
+                -   - Geometry
+                    - Seller diagram and photo offsets
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Description 4 gives 9 mm, detailed panel 7 gives 8.8 mm. Panel 7
+                    repeats SCL where photos and signal table indicate SDO.
+                item: '1005012341609214'
+                observations:
+                - With row above sensor, X points right, Y up and Z out of board.
+                    Seller table specifies 3.3 V input and 0x18 closed, 0x19 open,
+                    leave open for SPI.
+                - Gallery 2 loose strip. Description 4 labels weight 1.2 g.
+                selected_variant: LIS3DH three-axis accelerometer, single pictured
+                    board
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: WAVGAT authorization Store
+            md5: a0b5861ec3fdaf024eefd1d87542ccf9
+            md5_6_alpha: 69qpyp
+            md5_6_alpha_legacy: 69qpy
+            md5_6_alpha_upper: 69QPYP
+            mounting_holes:
+            -   - -11.4
+                - -1.8
+            -   - 11.4
+                - -1.8
+            name: electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Accelerometer Lis3Dh Black
+                Pcb Aliexpress
+            name_space: electronic breakout sensor motion accelerometer lis3dh black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ACCELEROMETER LIS3DH BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 3 rotated with header along top, left to right.
+                    Description 8 functions.
+                row: A3 A2 A1 INT1 INT2 CS SDO SDA SCL GND VCC
+                signals: "ADC3\u20131 inputs, FIFO/motion and secondary interrupts,\
+                    \ SPI select, SPI MISO, I2C data or MOSI, I2C or SPI clock, return,\
+                    \ supply."
+            open_questions:
+            - Check mounting offsets, actual short dimension, PCB thickness, header
+                pitch and clearances. Verify fitted parts and address strap.
+            part_number_aliexpress: '1005012341609214'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012341609214.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: WAVGAT single pictured module; enlarged component-face gallery
+                    shows LIS3DH label, two holes, eleven contacts and an address
+                    solder jumper. Front silk reads SDO where one description panel
+                    repeats SCL.
+                option: LIS3DH three-axis accelerometer, single pictured board
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: accelerometer
+            taxonomy_6: lis3dh
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: WAVGAT LIS3DH three-axis accelerometer
+            url_chat: ''
+            variant: LIS3DH three-axis accelerometer, single pictured board
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012341609214.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_accelerometer_lis3dh_black_pcb_aliexpress
+open_questions:
+- Check mounting offsets, actual short dimension, PCB thickness, header pitch and
+    clearances. Verify fitted parts and address strap.
+part_number_aliexpress: '1005012341609214'
+sources:
+    listing: https://www.aliexpress.com/item/1005012341609214.html
+study_review:
+    checked: '2026-12-29'
+    evidence: WAVGAT single pictured module; enlarged component-face gallery shows
+        LIS3DH label, two holes, eleven contacts and an address solder jumper. Front
+        silk reads SDO where one description panel repeats SCL.
+    option: LIS3DH three-axis accelerometer, single pictured board
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: accelerometer
+taxonomy_5_capital: Accelerometer
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: ac
+taxonomy_5_length_3: acc
+taxonomy_5_length_4: acce
+taxonomy_5_length_5: accel
+taxonomy_5_upper: ACCELEROMETER
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AC
+taxonomy_5_upper_length_3: ACC
+taxonomy_5_upper_length_4: ACCE
+taxonomy_5_upper_length_5: ACCEL
+taxonomy_6: lis3dh
+taxonomy_6_capital: Lis3Dh
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: li
+taxonomy_6_length_3: lis
+taxonomy_6_length_4: lis3
+taxonomy_6_length_5: lis3d
+taxonomy_6_upper: LIS3DH
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LI
+taxonomy_6_upper_length_3: LIS
+taxonomy_6_upper_length_4: LIS3
+taxonomy_6_upper_length_5: LIS3D
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: WAVGAT LIS3DH three-axis accelerometer
+url_chat: ''
+variant: LIS3DH three-axis accelerometer, single pictured board
+webpage_aliexpress: https://www.aliexpress.com/item/1005012341609214.html

@@ -1,0 +1,1191 @@
+bip_39_2_word_array:
+- narrow
+- hungry
+bip_39_2_word_no_space: narrowhungry
+bip_39_2_word_space: narrow hungry
+bip_39_2_word_underscore: narrow_hungry
+bip_39_3_word_array:
+- narrow
+- hungry
+- predict
+bip_39_3_word_no_space: narrowhungrypredict
+bip_39_3_word_space: narrow hungry predict
+bip_39_3_word_underscore: narrow_hungry_predict
+bip_39_4_word_array:
+- narrow
+- hungry
+- predict
+- oval
+bip_39_4_word_no_space: narrowhungrypredictoval
+bip_39_4_word_space: narrow hungry predict oval
+bip_39_4_word_underscore: narrow_hungry_predict_oval
+bip_39_full_array:
+- narrow
+- hungry
+- predict
+- oval
+- ask
+- key
+- because
+- pull
+- deposit
+- fatigue
+- crumble
+- possible
+bip_39_full_no_space: narrowhungrypredictovalaskkeybecausepulldepositfatiguecrumblepossible
+bip_39_full_space: narrow hungry predict oval ask key because pull deposit fatigue
+    crumble possible
+bip_39_full_underscore: narrow_hungry_predict_oval_ask_key_because_pull_deposit_fatigue_crumble_possible
+breakout_pcb_height: 15.05
+breakout_pcb_width: 25.04
+components:
+-   item: Header
+    marking: Straight loose strip 10P
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Pierced BOOT candidate
+    quantity: 1
+    status: unmatched
+-   item: Solder bridges
+    marking: PS1 and PS0 each split
+    quantity: 2
+    status: unmatched
+-   item: Motion sensor
+    marking: GY-BNO08X, BNO085 per option
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Likely 32 kHz per seller
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: '472'
+    quantity: 7
+    status: unmatched
+-   item: Capacitors
+    marking: Ceramic
+    quantity: 5
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Purple nine-axis sensor carrier with ten interface positions, two corner
+    holes and a pair of protocol selection bridges.
+directory: parts/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+electronics:
+    function: Purple nine-axis sensor carrier with ten interface positions, two corner
+        holes and a pair of protocol selection bridges.
+    matching_notes: Straight 10P candidate only. Bridge connection and pull direction
+        unknown.
+    placement_assumption: GY-BNO08X upright, two holes above and strip below. Reverse
+        bridges projected.
+    unknowns: Check chip, arrow, bridge functions and pitch.
+geometry_evidence: G6 505.38 px over nine likely 2.54 mm intervals. Bare span 553.5
+    by 333.5 px. G5 compatible aspect and similar bore diameters, clear diameter about
+    70 px in G6. Square corners and assumed 1.6 thickness.
+hole_diameter_mm: 3.18
+id: electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+identity_evidence: BNO085 Sensor read back. G7 selected image and G5 show GY-BNO08X
+    above the IC, one ten-hole row and a separate small contact. N086 BNO055 has four
+    holes and unequal rows.
+intake_queue_id: N215
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_10
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G5 silk and G6 holes
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 1.1
+        - 13.82
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - SCL
+        - SDA
+        - ADO
+        - CS
+        - INT
+        - RST
+        - PS1
+        - PS0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 19.97
+        - 5.62
+        pads:
+        - 1
+        pitch_mm: 1.4
+        ref: J2
+        signals:
+        - BOOT
+        size_mm:
+        - 1.4
+        - 1.4
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Solder bridges
+        label_edge: right
+        location_basis: G6 reverse PS1 split seen through front
+        location_only: true
+        marker_mm: 0.48
+        pad1_mm:
+        - 20.37
+        - 7.48
+        pads:
+        - 1
+        - 2
+        pitch_mm: 0.91
+        ref: J3
+        signals:
+        - P1A
+        - P1B
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Solder bridges
+        label_edge: right
+        location_basis: G6 reverse PS0 split seen through front
+        location_only: true
+        marker_mm: 0.48
+        pad1_mm:
+        - 22.78
+        - 7.48
+        pads:
+        - 1
+        - 2
+        pitch_mm: 0.91
+        ref: J4
+        signals:
+        - P0A
+        - P0B
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: Round BOOT candidate measured on G6. No drill assignment.
+    mask: Purple
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two holes, estimated 20.25 mm apart.
+    numbering: Local positions in physical order.
+    orientation: GY-BNO08X upright, two holes above and strip below. Reverse bridges
+        projected.
+    pin_descriptions:
+        ADO: Address or MOSI
+        BOOT: Likely boot select
+        CS: Chip select
+        GND: Ground return
+        INT: Interrupt output
+        P0A: PS0 upper, verify
+        P0B: PS0 lower, verify
+        P1A: PS1 upper, verify
+        P1B: PS1 lower, verify
+        PS0: Protocol select 0
+        PS1: Protocol select 1
+        RST: Reset input
+        SCL: Clock or UART RX
+        SDA: Data, MISO or TX
+        VCC: Supply marked 3V3
+    pinout_note: Check chip, arrow, bridge functions and pitch.
+    placement: GY-BNO08X upright, two holes above and strip below. Reverse bridges
+        projected.
+    row_order: Strip across. Arrow site then PS1 and PS0 downward.
+    survey:
+    -   - Sensor
+        - BNO085 selected
+    -   - Clock
+        - 32 kHz claim
+    -   - Supply
+        - 3.3 V silk
+    -   - Links
+        - PS1 and PS0
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - BNO085 is the option and listing designation. GY-BNO08X silk identifies a family.
+        The package code alone does not establish the exact device.
+    item: '1005009898088463'
+    observations:
+    - G1 to G4 show the loose ten-pin strip. G5 has 472 resistors and an additional
+        round pad beside an arrow. G6 shows axes and two unbridged PS1 and PS0 pairs.
+    - G6 rear labels VCC_3V3, SCL/SCK/RX, SDA/MISO/TX and ADO/MOSI. Description claims
+        3.3 V, a 32 kHz crystal and I2C, SPI and UART support.
+    selected_variant: BNO085 Sensor
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: TENSTAR 02 Store
+md5: 930deaa6ced0d4f404f56a3b0a78d354
+md5_10: 930deaa6ce
+md5_10_upper: 930DEAA6CE
+md5_5: 930de
+md5_5_upper: 930DE
+md5_6: 930dea
+md5_6_alpha: 5qk8ay
+md5_6_alpha_legacy: 5qk8a
+md5_6_alpha_upper: 5QK8AY
+md5_6_upper: 930DEA
+mounting_holes:
+-   - -10.1
+    - 5.12
+-   - 10.15
+    - 5.12
+name: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X Purple
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X Purple
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X Purple
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X Purple
+    Pcb Aliexpress
+name_space: electronic breakout sensor motion orientation bno085 gy bno08x purple
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ORIENTATION BNO085 GY BNO08X PURPLE
+    PCB ALIEXPRESS
+observed_interface:
+    reference: G5 front GY-BNO08X upright. Read bottom edge left to right. Check O
+        versus zero in ADO.
+    row:
+    - VCC
+    - GND
+    - SCL
+    - SDA
+    - ADO
+    - CS
+    - INT
+    - RST
+    - PS1
+    - PS0
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: narrow hungry predict oval
+            bip_39_4_word_underscore: narrow_hungry_predict_oval
+            breakout_pcb_height: 15.05
+            breakout_pcb_width: 25.04
+            components:
+            -   item: Header
+                marking: Straight loose strip 10P
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Pierced BOOT candidate
+                quantity: 1
+                status: unmatched
+            -   item: Solder bridges
+                marking: PS1 and PS0 each split
+                quantity: 2
+                status: unmatched
+            -   item: Motion sensor
+                marking: GY-BNO08X, BNO085 per option
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Likely 32 kHz per seller
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: '472'
+                quantity: 7
+                status: unmatched
+            -   item: Capacitors
+                marking: Ceramic
+                quantity: 5
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Purple nine-axis sensor carrier with ten interface positions,
+                two corner holes and a pair of protocol selection bridges.
+            directory: parts\electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+            electronics:
+                function: Purple nine-axis sensor carrier with ten interface positions,
+                    two corner holes and a pair of protocol selection bridges.
+                matching_notes: Straight 10P candidate only. Bridge connection and
+                    pull direction unknown.
+                placement_assumption: GY-BNO08X upright, two holes above and strip
+                    below. Reverse bridges projected.
+                unknowns: Check chip, arrow, bridge functions and pitch.
+            geometry_evidence: G6 505.38 px over nine likely 2.54 mm intervals. Bare
+                span 553.5 by 333.5 px. G5 compatible aspect and similar bore diameters,
+                clear diameter about 70 px in G6. Square corners and assumed 1.6 thickness.
+            hole_diameter_mm: 3.18
+            identity_evidence: BNO085 Sensor read back. G7 selected image and G5 show
+                GY-BNO08X above the IC, one ten-hole row and a separate small contact.
+                N086 BNO055 has four holes and unequal rows.
+            intake_queue_id: N215
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_10
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G5 silk and G6 holes
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 1.1
+                    - 13.82
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - SCL
+                    - SDA
+                    - ADO
+                    - CS
+                    - INT
+                    - RST
+                    - PS1
+                    - PS0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 19.97
+                    - 5.62
+                    pads:
+                    - 1
+                    pitch_mm: 1.4
+                    ref: J2
+                    signals:
+                    - BOOT
+                    size_mm:
+                    - 1.4
+                    - 1.4
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Solder bridges
+                    label_edge: right
+                    location_basis: G6 reverse PS1 split seen through front
+                    location_only: true
+                    marker_mm: 0.48
+                    pad1_mm:
+                    - 20.37
+                    - 7.48
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 0.91
+                    ref: J3
+                    signals:
+                    - P1A
+                    - P1B
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Solder bridges
+                    label_edge: right
+                    location_basis: G6 reverse PS0 split seen through front
+                    location_only: true
+                    marker_mm: 0.48
+                    pad1_mm:
+                    - 22.78
+                    - 7.48
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 0.91
+                    ref: J4
+                    signals:
+                    - P0A
+                    - P0B
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: Round BOOT candidate measured on G6. No drill
+                    assignment.
+                mask: Purple
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two holes, estimated 20.25 mm apart.
+                numbering: Local positions in physical order.
+                orientation: GY-BNO08X upright, two holes above and strip below. Reverse
+                    bridges projected.
+                pin_descriptions:
+                    ADO: Address or MOSI
+                    BOOT: Likely boot select
+                    CS: Chip select
+                    GND: Ground return
+                    INT: Interrupt output
+                    P0A: PS0 upper, verify
+                    P0B: PS0 lower, verify
+                    P1A: PS1 upper, verify
+                    P1B: PS1 lower, verify
+                    PS0: Protocol select 0
+                    PS1: Protocol select 1
+                    RST: Reset input
+                    SCL: Clock or UART RX
+                    SDA: Data, MISO or TX
+                    VCC: Supply marked 3V3
+                pinout_note: Check chip, arrow, bridge functions and pitch.
+                placement: GY-BNO08X upright, two holes above and strip below. Reverse
+                    bridges projected.
+                row_order: Strip across. Arrow site then PS1 and PS0 downward.
+                survey:
+                -   - Sensor
+                    - BNO085 selected
+                -   - Clock
+                    - 32 kHz claim
+                -   - Supply
+                    - 3.3 V silk
+                -   - Links
+                    - PS1 and PS0
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - BNO085 is the option and listing designation. GY-BNO08X silk identifies
+                    a family. The package code alone does not establish the exact
+                    device.
+                item: '1005009898088463'
+                observations:
+                - G1 to G4 show the loose ten-pin strip. G5 has 472 resistors and
+                    an additional round pad beside an arrow. G6 shows axes and two
+                    unbridged PS1 and PS0 pairs.
+                - G6 rear labels VCC_3V3, SCL/SCK/RX, SDA/MISO/TX and ADO/MOSI. Description
+                    claims 3.3 V, a 32 kHz crystal and I2C, SPI and UART support.
+                selected_variant: BNO085 Sensor
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: TENSTAR 02 Store
+            md5: 930deaa6ced0d4f404f56a3b0a78d354
+            md5_6_alpha: 5qk8ay
+            md5_6_alpha_legacy: 5qk8a
+            md5_6_alpha_upper: 5QK8AY
+            mounting_holes:
+            -   - -10.1
+                - 5.12
+            -   - 10.15
+                - 5.12
+            name: electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Orientation Bno085 Gy Bno08X
+                Purple Pcb Aliexpress
+            name_space: electronic breakout sensor motion orientation bno085 gy bno08x
+                purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION ORIENTATION BNO085 GY BNO08X
+                PURPLE PCB ALIEXPRESS
+            observed_interface:
+                reference: G5 front GY-BNO08X upright. Read bottom edge left to right.
+                    Check O versus zero in ADO.
+                row:
+                - VCC
+                - GND
+                - SCL
+                - SDA
+                - ADO
+                - CS
+                - INT
+                - RST
+                - PS1
+                - PS0
+            open_questions:
+            - Check chip ID and separate arrow pad function, confirm physical scale,
+                header pitch, mounting holes and mode selection.
+            part_number_aliexpress: '1005009898088463'
+            photo_metrology:
+                provisional:
+                    basis: Ten matched through sites, loose straight 10P and nine
+                        even intervals. 2 mm would give a 2.5 mm bore and proportionately
+                        smaller sensor. Confirm on sample.
+                    limits: Drawing only. Check pitch, edge offsets and outline on
+                        a sample. Lengths scale with actual pitch divided by assumed
+                        pitch.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    corners_px:
+                    -   - 217
+                        - 434
+                    -   - 767
+                        - 381
+                    -   - 799
+                        - 713
+                    -   - 248
+                        - 766
+                    error_px: 2
+                    face: rear
+                    image: G6 rotated 180 degrees at native 1000
+                    option: BNO085 Sensor
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    - J1.7
+                    - J1.8
+                    - J1.9
+                    - J1.10
+                    points_px:
+                        H1:
+                        - 719
+                        - 439
+                        H2:
+                        - 274
+                        - 482
+                        J1.1:
+                        - 772
+                        - 688
+                        J1.10:
+                        - 269
+                        - 737
+                        J1.2:
+                        - 716
+                        - 693
+                        J1.3:
+                        - 660
+                        - 699
+                        J1.4:
+                        - 605
+                        - 704
+                        J1.5:
+                        - 549
+                        - 710
+                        J1.6:
+                        - 493
+                        - 715
+                        J1.7:
+                        - 437
+                        - 720
+                        J1.8:
+                        - 381
+                        - 726
+                        J1.9:
+                        - 325
+                        - 731
+                        J2.1:
+                        - 340
+                        - 547
+                        J3.1:
+                        - 335
+                        - 589
+                        J3.2:
+                        - 337
+                        - 609
+                        J4.1:
+                        - 282
+                        - 594
+                        J4.2:
+                        - 284
+                        - 614
+                    source: Solder side reflected X after rotation
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005009898088463.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - IMU
+                    - charcoal
+                    - 12.45
+                    - 4.05
+                    - 0
+                    - 5.3
+                    - 3.85
+                    - 1.1
+                -   - Crystal
+                    - silver
+                    - 12.5
+                    - 8.65
+                    - 0
+                    - 3.2
+                    - 1.55
+                    - 0.9
+                -   - '0'
+                    - charcoal
+                    - 7.28
+                    - 3.5
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '1'
+                    - charcoal
+                    - 3.58
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '2'
+                    - charcoal
+                    - 5.36
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '3'
+                    - charcoal
+                    - 7.14
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '4'
+                    - charcoal
+                    - 19.92
+                    - 7.9
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '5'
+                    - charcoal
+                    - 21.7
+                    - 7.9
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '6'
+                    - charcoal
+                    - 23.48
+                    - 7.9
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '7'
+                    - amber
+                    - 1.78
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '8'
+                    - amber
+                    - 8.92
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '9'
+                    - amber
+                    - 16.3
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '10'
+                    - amber
+                    - 18.08
+                    - 8.1
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                -   - '11'
+                    - amber
+                    - 17.4
+                    - 3.5
+                    - 0
+                    - 0.85
+                    - 1.6
+                    - 0.65
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - TENSTAR 02 Store. BNO085 Sensor selected G7 S5e4c99ddb20. G5 S99edf52ee88
+                    and G6 Sf610bd6841d ten-pin loose strip and two mounting holes.
+                    Text 32 kHz, SPI UART I2C and 3.3 V. No dimensional drawing.
+                - G5 enlarged legend beside round hole looks like BOOT with clipped
+                    last letter. ADO front corresponds to ADDR/MOSI on G6. G6 shows
+                    VCC_3V3 and two open PS pairs. Reflect G6 vertically for front.
+                    R markings 472.
+                option: BNO085 Sensor
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Trace arrow hole and both PS bridges to chip.
+                option: BNO085 Sensor
+                primary: https://www.aliexpress.com/item/1005009898088463.html
+                question: Arrow site and alternate bus roles
+                sources:
+                -   finding: BOOTN low selects bootloader, PS0 and PS1 select protocol.
+                    match: BNO08X family pin descriptions and protocol section. No
+                        carrier outline.
+                    status: candidate
+                    url: https://s3.amazonaws.com/snapeda/datasheet/BNO085_CEVA_Technologies-_Inc.pdf
+                    use: BOOT likely at arrow, routing unverified. No mechanical transfer.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: orientation
+            taxonomy_6: bno085
+            taxonomy_7: gy_bno08x
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GY-BNO08X BNO085 orientation module
+            url_chat: ''
+            variant: BNO085 Sensor
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009898088463.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress
+open_questions:
+- Check chip ID and separate arrow pad function, confirm physical scale, header pitch,
+    mounting holes and mode selection.
+part_number_aliexpress: '1005009898088463'
+photo_metrology:
+    provisional:
+        basis: Ten matched through sites, loose straight 10P and nine even intervals.
+            2 mm would give a 2.5 mm bore and proportionately smaller sensor. Confirm
+            on sample.
+        limits: Drawing only. Check pitch, edge offsets and outline on a sample. Lengths
+            scale with actual pitch divided by assumed pitch.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        corners_px:
+        -   - 217
+            - 434
+        -   - 767
+            - 381
+        -   - 799
+            - 713
+        -   - 248
+            - 766
+        error_px: 2
+        face: rear
+        image: G6 rotated 180 degrees at native 1000
+        option: BNO085 Sensor
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        - J1.7
+        - J1.8
+        - J1.9
+        - J1.10
+        points_px:
+            H1:
+            - 719
+            - 439
+            H2:
+            - 274
+            - 482
+            J1.1:
+            - 772
+            - 688
+            J1.10:
+            - 269
+            - 737
+            J1.2:
+            - 716
+            - 693
+            J1.3:
+            - 660
+            - 699
+            J1.4:
+            - 605
+            - 704
+            J1.5:
+            - 549
+            - 710
+            J1.6:
+            - 493
+            - 715
+            J1.7:
+            - 437
+            - 720
+            J1.8:
+            - 381
+            - 726
+            J1.9:
+            - 325
+            - 731
+            J2.1:
+            - 340
+            - 547
+            J3.1:
+            - 335
+            - 589
+            J3.2:
+            - 337
+            - 609
+            J4.1:
+            - 282
+            - 594
+            J4.2:
+            - 284
+            - 614
+        source: Solder side reflected X after rotation
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005009898088463.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - IMU
+        - charcoal
+        - 12.45
+        - 4.05
+        - 0
+        - 5.3
+        - 3.85
+        - 1.1
+    -   - Crystal
+        - silver
+        - 12.5
+        - 8.65
+        - 0
+        - 3.2
+        - 1.55
+        - 0.9
+    -   - '0'
+        - charcoal
+        - 7.28
+        - 3.5
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '1'
+        - charcoal
+        - 3.58
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '2'
+        - charcoal
+        - 5.36
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '3'
+        - charcoal
+        - 7.14
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '4'
+        - charcoal
+        - 19.92
+        - 7.9
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '5'
+        - charcoal
+        - 21.7
+        - 7.9
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '6'
+        - charcoal
+        - 23.48
+        - 7.9
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '7'
+        - amber
+        - 1.78
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '8'
+        - amber
+        - 8.92
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '9'
+        - amber
+        - 16.3
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '10'
+        - amber
+        - 18.08
+        - 8.1
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    -   - '11'
+        - amber
+        - 17.4
+        - 3.5
+        - 0
+        - 0.85
+        - 1.6
+        - 0.65
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - TENSTAR 02 Store. BNO085 Sensor selected G7 S5e4c99ddb20. G5 S99edf52ee88 and
+        G6 Sf610bd6841d ten-pin loose strip and two mounting holes. Text 32 kHz, SPI
+        UART I2C and 3.3 V. No dimensional drawing.
+    - G5 enlarged legend beside round hole looks like BOOT with clipped last letter.
+        ADO front corresponds to ADDR/MOSI on G6. G6 shows VCC_3V3 and two open PS
+        pairs. Reflect G6 vertically for front. R markings 472.
+    option: BNO085 Sensor
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Trace arrow hole and both PS bridges to chip.
+    option: BNO085 Sensor
+    primary: https://www.aliexpress.com/item/1005009898088463.html
+    question: Arrow site and alternate bus roles
+    sources:
+    -   finding: BOOTN low selects bootloader, PS0 and PS1 select protocol.
+        match: BNO08X family pin descriptions and protocol section. No carrier outline.
+        status: candidate
+        url: https://s3.amazonaws.com/snapeda/datasheet/BNO085_CEVA_Technologies-_Inc.pdf
+        use: BOOT likely at arrow, routing unverified. No mechanical transfer.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: orientation
+taxonomy_5_capital: Orientation
+taxonomy_5_first_letter: o
+taxonomy_5_first_letter_upper: O
+taxonomy_5_length_1: o
+taxonomy_5_length_2: or
+taxonomy_5_length_3: ori
+taxonomy_5_length_4: orie
+taxonomy_5_length_5: orien
+taxonomy_5_upper: ORIENTATION
+taxonomy_5_upper_length_1: O
+taxonomy_5_upper_length_2: OR
+taxonomy_5_upper_length_3: ORI
+taxonomy_5_upper_length_4: ORIE
+taxonomy_5_upper_length_5: ORIEN
+taxonomy_6: bno085
+taxonomy_6_capital: Bno085
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bn
+taxonomy_6_length_3: bno
+taxonomy_6_length_4: bno0
+taxonomy_6_length_5: bno08
+taxonomy_6_upper: BNO085
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BN
+taxonomy_6_upper_length_3: BNO
+taxonomy_6_upper_length_4: BNO0
+taxonomy_6_upper_length_5: BNO08
+taxonomy_7: gy_bno08x
+taxonomy_7_capital: Gy Bno08X
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gy
+taxonomy_7_length_3: gy_
+taxonomy_7_length_4: gy_b
+taxonomy_7_length_5: gy_bn
+taxonomy_7_upper: GY_BNO08X
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GY
+taxonomy_7_upper_length_3: GY_
+taxonomy_7_upper_length_4: GY_B
+taxonomy_7_upper_length_5: GY_BN
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-BNO08X BNO085 orientation module
+url_chat: ''
+variant: BNO085 Sensor
+webpage_aliexpress: https://www.aliexpress.com/item/1005009898088463.html

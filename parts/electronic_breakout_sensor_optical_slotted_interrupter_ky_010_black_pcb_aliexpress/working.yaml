@@ -1,0 +1,566 @@
+bip_39_2_word_array:
+- gorilla
+- figure
+bip_39_2_word_no_space: gorillafigure
+bip_39_2_word_space: gorilla figure
+bip_39_2_word_underscore: gorilla_figure
+bip_39_3_word_array:
+- gorilla
+- figure
+- collect
+bip_39_3_word_no_space: gorillafigurecollect
+bip_39_3_word_space: gorilla figure collect
+bip_39_3_word_underscore: gorilla_figure_collect
+bip_39_4_word_array:
+- gorilla
+- figure
+- collect
+- mercy
+bip_39_4_word_no_space: gorillafigurecollectmercy
+bip_39_4_word_space: gorilla figure collect mercy
+bip_39_4_word_underscore: gorilla_figure_collect_mercy
+bip_39_full_array:
+- gorilla
+- figure
+- collect
+- mercy
+- mandate
+- meat
+- project
+- nasty
+- casino
+- owner
+- salt
+- luggage
+bip_39_full_no_space: gorillafigurecollectmercymandatemeatprojectnastycasinoownersaltluggage
+bip_39_full_space: gorilla figure collect mercy mandate meat project nasty casino
+    owner salt luggage
+bip_39_full_underscore: gorilla_figure_collect_mercy_mandate_meat_project_nasty_casino_owner_salt_luggage
+breakout_pcb_height: 15.5
+breakout_pcb_width: 18.9
+components:
+-   item: Header contacts
+    marking: "S unmarked \u2212 projected to component face"
+    quantity: 3
+    status: unmatched
+-   item: Optical fork
+    marking: Black, marking unread
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Opposite header edge
+    quantity: 2
+    status: unmatched
+-   item: Resistors
+    marking: 331 and 103
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, pins right and fork left. Contacts X right Y down
+    from upper-left; holes X right Y up from centre.
+corner_radius_mm: 0
+description: A fork sensor on a black PCB detects a flag or wheel passing through
+    the slot.
+directory: parts/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+electronics:
+    function: Optical interrupter detects a flag in its slot.
+    unknowns: Centre contact is unmarked; supply, output polarity and sensor package
+        require independent verification.
+geometry_evidence:
+    basis: Gallery 6 nearly square-on rear image has roughly 30 pixels per assumed
+        2.54 mm pin pitch and PCB spans about 223 x 183 pixels, giving approximately
+        18.9 x 15.5 mm. Holes about x 2.2, y 2.6 and 12.9 mm; bore about 2.5 mm. Front
+        and rear have pins right, so rear top/bottom labels are reversed when projected
+        to front.
+    uncertainty: Pitch, photo scaling, hole size and offset, slot geometry, component
+        height and board thickness provisional; measure sample.
+hole_diameter_mm: 2.5
+id: electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+identity_evidence: 1PCS. KY-010 in heading and specifications, galleries 5 and 6 show
+    the same three-pin fork layout and two end holes. Distinct from reflective sensors
+    and KY-040.
+intake_queue_id: N143
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header contacts
+        label_edge: right
+        location_basis: Square-on photo scale with assumed 2.54 mm pitch; rear labels
+            projected to front.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 16.4
+        - 5.2
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - S
+        - MID
+        - NEG
+    kind: mixed
+    mask: Black
+    model_note: Optical fork envelope and slot approximate, verify gap and clearance.
+    mounting_note: Two bores estimated from rear image.
+    numbering: Header top to bottom, rear labels projected to front.
+    orientation: Component face with header right, two holes left.
+    pin_descriptions:
+        MID: Unmarked centre contact; verify function before use.
+        NEG: Negative or ground marking; verify continuity.
+        S: Signal output per marking; active level unverified.
+    pin_names:
+        MID: '?'
+        NEG: "\u2212"
+        S: S
+    pinout_note: Centre contact and signal logic unverified.
+    placement: Approximate contact centres; right-angle pins omitted.
+    row_order: "S, unmarked, \u2212."
+    survey:
+    -   - Sensor
+        - Slotted optical interrupter
+    -   - Contacts
+        - Three, centre unmarked
+    -   - Mounting
+        - Two holes
+    -   - Geometry
+        - Rear photo-scaled estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005012350597018'
+    observations:
+    - Seller specifies 3.3 to 5 V DC. Its example treats high as interrupted.
+    - Gallery 6 underside R2 reads 331, R1 reads 103, with S and minus at opposite
+        ends of header.
+    selected_variant: 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: WAVGAT authorization Store
+md5: 64aac0b645a871142b04992373c6fac2
+md5_10: 64aac0b645
+md5_10_upper: 64AAC0B645
+md5_5: 64aac
+md5_5_upper: 64AAC
+md5_6: 64aac0
+md5_6_alpha: 3xeiow
+md5_6_alpha_legacy: 3xeio
+md5_6_alpha_upper: 3XEIOW
+md5_6_upper: 64AAC0
+mounting_holes:
+-   - -7.25
+    - 5.15
+-   - -7.25
+    - -5.15
+name: Electronic Breakout Sensor Optical Slotted Interrupter Ky 010 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Optical Slotted Interrupter Ky 010 Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Optical Slotted Interrupter Ky 010 Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Optical Slotted Interrupter Ky 010 Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Optical Slotted Interrupter Ky 010 Black Pcb
+    Aliexpress
+name_space: electronic breakout sensor optical slotted interrupter ky 010 black pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL SLOTTED INTERRUPTER KY 010 BLACK PCB
+    ALIEXPRESS
+observed_interface:
+    reference: Gallery 6, underside with pins pointing right
+    style: Three right-angle male pins
+    top_to_bottom:
+    - '-'
+    - unmarked
+    - S
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: gorilla figure collect mercy
+            bip_39_4_word_underscore: gorilla_figure_collect_mercy
+            breakout_pcb_height: 15.5
+            breakout_pcb_width: 18.9
+            components:
+            -   item: Header contacts
+                marking: "S unmarked \u2212 projected to component face"
+                quantity: 3
+                status: unmatched
+            -   item: Optical fork
+                marking: Black, marking unread
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Opposite header edge
+                quantity: 2
+                status: unmatched
+            -   item: Resistors
+                marking: 331 and 103
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, pins right and fork left. Contacts
+                X right Y down from upper-left; holes X right Y up from centre.
+            corner_radius_mm: 0
+            description: A fork sensor on a black PCB detects a flag or wheel passing
+                through the slot.
+            directory: parts\electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+            electronics:
+                function: Optical interrupter detects a flag in its slot.
+                unknowns: Centre contact is unmarked; supply, output polarity and
+                    sensor package require independent verification.
+            geometry_evidence:
+                basis: Gallery 6 nearly square-on rear image has roughly 30 pixels
+                    per assumed 2.54 mm pin pitch and PCB spans about 223 x 183 pixels,
+                    giving approximately 18.9 x 15.5 mm. Holes about x 2.2, y 2.6
+                    and 12.9 mm; bore about 2.5 mm. Front and rear have pins right,
+                    so rear top/bottom labels are reversed when projected to front.
+                uncertainty: Pitch, photo scaling, hole size and offset, slot geometry,
+                    component height and board thickness provisional; measure sample.
+            hole_diameter_mm: 2.5
+            identity_evidence: 1PCS. KY-010 in heading and specifications, galleries
+                5 and 6 show the same three-pin fork layout and two end holes. Distinct
+                from reflective sensors and KY-040.
+            intake_queue_id: N143
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header contacts
+                    label_edge: right
+                    location_basis: Square-on photo scale with assumed 2.54 mm pitch;
+                        rear labels projected to front.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 16.4
+                    - 5.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - S
+                    - MID
+                    - NEG
+                kind: mixed
+                mask: Black
+                model_note: Optical fork envelope and slot approximate, verify gap
+                    and clearance.
+                mounting_note: Two bores estimated from rear image.
+                numbering: Header top to bottom, rear labels projected to front.
+                orientation: Component face with header right, two holes left.
+                pin_descriptions:
+                    MID: Unmarked centre contact; verify function before use.
+                    NEG: Negative or ground marking; verify continuity.
+                    S: Signal output per marking; active level unverified.
+                pin_names:
+                    MID: '?'
+                    NEG: "\u2212"
+                    S: S
+                pinout_note: Centre contact and signal logic unverified.
+                placement: Approximate contact centres; right-angle pins omitted.
+                row_order: "S, unmarked, \u2212."
+                survey:
+                -   - Sensor
+                    - Slotted optical interrupter
+                -   - Contacts
+                    - Three, centre unmarked
+                -   - Mounting
+                    - Two holes
+                -   - Geometry
+                    - Rear photo-scaled estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005012350597018'
+                observations:
+                - Seller specifies 3.3 to 5 V DC. Its example treats high as interrupted.
+                - Gallery 6 underside R2 reads 331, R1 reads 103, with S and minus
+                    at opposite ends of header.
+                selected_variant: 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: WAVGAT authorization Store
+            md5: 64aac0b645a871142b04992373c6fac2
+            md5_6_alpha: 3xeiow
+            md5_6_alpha_legacy: 3xeio
+            md5_6_alpha_upper: 3XEIOW
+            mounting_holes:
+            -   - -7.25
+                - 5.15
+            -   - -7.25
+                - -5.15
+            name: electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Optical Slotted Interrupter Ky
+                010 Black Pcb Aliexpress
+            name_space: electronic breakout sensor optical slotted interrupter ky
+                010 black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL SLOTTED INTERRUPTER KY
+                010 BLACK PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 6, underside with pins pointing right
+                style: Three right-angle male pins
+                top_to_bottom:
+                - '-'
+                - unmarked
+                - S
+            open_questions:
+            - Verify centre pin, logic polarity and optical package. Determine slot
+                axis, gap and height, board dimensions, hole geometry and pin offsets.
+            part_number_aliexpress: '1005012350597018'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012350597018.html
+            study_geometry:
+                basis: Fork legs and base estimated from photograph; slot width and
+                    height illustrative.
+                boxes:
+                -   - ForkBase
+                    - charcoal
+                    - 7.4
+                    - 7.75
+                    - 0
+                    - 6
+                    - 7
+                    - 2
+                -   - ForkLeg1
+                    - charcoal
+                    - 5.4
+                    - 7.75
+                    - 2
+                    - 2
+                    - 7
+                    - 5
+                -   - ForkLeg2
+                    - charcoal
+                    - 9.4
+                    - 7.75
+                    - 2
+                    - 2
+                    - 7
+                    - 5
+            study_review:
+                checked: '2026-12-30'
+                evidence: "1PCS selected. Gallery 5 front and 6 rear show three-pin\
+                    \ right-angle header, optical fork and two mounting holes on opposite\
+                    \ edge. Rear marks \u2212 and S on opposite contacts, centre unmarked."
+                option: 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: optical
+            taxonomy_5: slotted_interrupter
+            taxonomy_6: ky_010
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-010 slotted optical interrupter
+            url_chat: ''
+            variant: 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012350597018.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress
+open_questions:
+- Verify centre pin, logic polarity and optical package. Determine slot axis, gap
+    and height, board dimensions, hole geometry and pin offsets.
+part_number_aliexpress: '1005012350597018'
+sources:
+    listing: https://www.aliexpress.com/item/1005012350597018.html
+study_geometry:
+    basis: Fork legs and base estimated from photograph; slot width and height illustrative.
+    boxes:
+    -   - ForkBase
+        - charcoal
+        - 7.4
+        - 7.75
+        - 0
+        - 6
+        - 7
+        - 2
+    -   - ForkLeg1
+        - charcoal
+        - 5.4
+        - 7.75
+        - 2
+        - 2
+        - 7
+        - 5
+    -   - ForkLeg2
+        - charcoal
+        - 9.4
+        - 7.75
+        - 2
+        - 2
+        - 7
+        - 5
+study_review:
+    checked: '2026-12-30'
+    evidence: "1PCS selected. Gallery 5 front and 6 rear show three-pin right-angle\
+        \ header, optical fork and two mounting holes on opposite edge. Rear marks\
+        \ \u2212 and S on opposite contacts, centre unmarked."
+    option: 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: optical
+taxonomy_4_capital: Optical
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: op
+taxonomy_4_length_3: opt
+taxonomy_4_length_4: opti
+taxonomy_4_length_5: optic
+taxonomy_4_upper: OPTICAL
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OP
+taxonomy_4_upper_length_3: OPT
+taxonomy_4_upper_length_4: OPTI
+taxonomy_4_upper_length_5: OPTIC
+taxonomy_5: slotted_interrupter
+taxonomy_5_capital: Slotted Interrupter
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: sl
+taxonomy_5_length_3: slo
+taxonomy_5_length_4: slot
+taxonomy_5_length_5: slott
+taxonomy_5_upper: SLOTTED_INTERRUPTER
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SL
+taxonomy_5_upper_length_3: SLO
+taxonomy_5_upper_length_4: SLOT
+taxonomy_5_upper_length_5: SLOTT
+taxonomy_6: ky_010
+taxonomy_6_capital: Ky 010
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_01
+taxonomy_6_upper: KY_010
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_01
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-010 slotted optical interrupter
+url_chat: ''
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012350597018.html

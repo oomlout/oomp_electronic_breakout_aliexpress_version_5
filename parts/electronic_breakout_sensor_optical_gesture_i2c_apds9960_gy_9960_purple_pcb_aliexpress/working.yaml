@@ -1,0 +1,545 @@
+bip_39_2_word_array:
+- funny
+- motor
+bip_39_2_word_no_space: funnymotor
+bip_39_2_word_space: funny motor
+bip_39_2_word_underscore: funny_motor
+bip_39_3_word_array:
+- funny
+- motor
+- erupt
+bip_39_3_word_no_space: funnymotorerupt
+bip_39_3_word_space: funny motor erupt
+bip_39_3_word_underscore: funny_motor_erupt
+bip_39_4_word_array:
+- funny
+- motor
+- erupt
+- feed
+bip_39_4_word_no_space: funnymotoreruptfeed
+bip_39_4_word_space: funny motor erupt feed
+bip_39_4_word_underscore: funny_motor_erupt_feed
+bip_39_full_array:
+- funny
+- motor
+- erupt
+- feed
+- arrest
+- chief
+- apple
+- broom
+- any
+- erosion
+- flush
+- affair
+bip_39_full_no_space: funnymotoreruptfeedarrestchiefapplebroomanyerosionflushaffair
+bip_39_full_space: funny motor erupt feed arrest chief apple broom any erosion flush
+    affair
+bip_39_full_underscore: funny_motor_erupt_feed_arrest_chief_apple_broom_any_erosion_flush_affair
+breakout_pcb_height: 19.5
+breakout_pcb_width: 15.24
+components:
+-   item: Sensor
+    marking: APDS-9960 seller identification
+    quantity: 1
+    status: unmatched
+-   item: Header contacts
+    marking: VL GND VCC SDA SCL INT
+    quantity: 6
+    status: unmatched
+coordinate_system: Component face up, openings at top, contacts at bottom. +X right
+    and +Y down.
+corner_radius_mm: 0
+description: "Purple optical breakout for gesture, proximity, colour and ambient light\
+    \ sensing over I\xB2C."
+directory: parts/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+electronics:
+    function: APDS-9960 gesture, proximity, colour and ambient light sensor.
+    matching_notes: Listing identifies APDS-9960 and labels PS and I2C PU links.
+    placement_assumption: Optical device on front. Loose header excluded.
+    unknowns: Jumper connectivity, exact package, supply limits and optical clearance
+        unverified.
+geometry_evidence:
+    estimate: Listing hero image component side with holes upper edge and six contacts
+        lower edge. Approximate 15.24 by 19.5 mm outline inferred from the pictured
+        loose six-pin header at assumed 2.54 mm pitch and photo aspect. This is a
+        candidate scale and must be verified on a sample. Board thickness 1.6 mm and
+        square corners are illustrative. Hole centres and bores are not established.
+id: electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+identity_evidence: Single product with no selectable option. Description 1 reads APDS-9960
+    RGB/Gesture and I2C 0x39, panel 2 shows the matching sensor and six contacts.
+    Distinct from simple infrared proximity boards.
+intake_queue_id: N039
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header contacts
+        label_edge: bottom
+        location_basis: Candidate 2.54 mm pitch inferred from loose strip and observed
+            row; actual scale requires sample verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.27
+        - 18.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VL
+        - GND
+        - VCC
+        - SDA
+        - SCL
+        - INT
+    kind: mixed
+    mask: Purple
+    model_note: Approximate outline and contact markers only. No contact copper or
+        drills established.
+    mounting_note: Two large openings visible. Their exact centres, sizes and suitability
+        for mounting remain unverified and are omitted from the model.
+    numbering: Left to right.
+    orientation: Component face up, two openings above, contacts below.
+    pin_descriptions:
+        GND: Ground return label.
+        INT: Interrupt output label. Check interface requirements.
+        SCL: I2C clock label. Check pull-ups.
+        SDA: I2C data label. Check pull-ups.
+        VCC: Sensor supply label. Verify supply limits.
+        VL: Optional IR LED supply label. Confirm circuitry.
+    pinout_note: Verify supply limits and jumper connectivity on a sample.
+    placement: Loose header omitted.
+    row_order: VL GND VCC SDA SCL INT
+    survey:
+    -   - Orientation
+        - Openings at top
+    -   - Contact row
+        - VL through INT
+    -   - Scale
+        - Candidate 2.54 mm
+    -   - Scope
+        - Provisional contacts
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005012674109402'
+    observations:
+    - Pair of mounting holes above sensor, PS and I2C PU links, J107 marking and loose
+        straight header in description 3.
+    - "Seller describes 3.3 V operation and 10\u201320 cm detection. Actual range\
+        \ and jumper state require verification."
+    selected_variant: Single GY-9960 sensor module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: EstarDyn Factory Store
+md5: 5e320d33aa50c64f82a8e60a29956702
+md5_10: 5e320d33aa
+md5_10_upper: 5E320D33AA
+md5_5: 5e320
+md5_5_upper: 5E320
+md5_6: 5e320d
+md5_6_alpha: 3ob9pm
+md5_6_alpha_legacy: 3ob9p
+md5_6_alpha_upper: 3OB9PM
+md5_6_upper: 5E320D
+mounting_holes: []
+name: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy 9960 Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy 9960 Purple
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy 9960 Purple
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy 9960 Purple
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy 9960 Purple
+    Pcb Aliexpress
+name_space: electronic breakout sensor optical gesture i2c apds9960 gy 9960 purple
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL GESTURE I2C APDS9960 GY 9960 PURPLE
+    PCB ALIEXPRESS
+observed_interface:
+    left_to_right: VL GND VCC SDA SCL INT
+    reference: Description 2 component face, mounting holes at top. Functions from
+        seller text.
+    signals:
+        GND: Ground
+        INT: Interrupt
+        SCL: "I\xB2C clock"
+        SDA: "I\xB2C data"
+        VCC: Sensor supply
+        VL: Optional IR LED supply
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: funny motor erupt feed
+            bip_39_4_word_underscore: funny_motor_erupt_feed
+            breakout_pcb_height: 19.5
+            breakout_pcb_width: 15.24
+            components:
+            -   item: Sensor
+                marking: APDS-9960 seller identification
+                quantity: 1
+                status: unmatched
+            -   item: Header contacts
+                marking: VL GND VCC SDA SCL INT
+                quantity: 6
+                status: unmatched
+            coordinate_system: Component face up, openings at top, contacts at bottom.
+                +X right and +Y down.
+            corner_radius_mm: 0
+            description: "Purple optical breakout for gesture, proximity, colour and\
+                \ ambient light sensing over I\xB2C."
+            directory: parts\electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+            electronics:
+                function: APDS-9960 gesture, proximity, colour and ambient light sensor.
+                matching_notes: Listing identifies APDS-9960 and labels PS and I2C
+                    PU links.
+                placement_assumption: Optical device on front. Loose header excluded.
+                unknowns: Jumper connectivity, exact package, supply limits and optical
+                    clearance unverified.
+            geometry_evidence:
+                estimate: Listing hero image component side with holes upper edge
+                    and six contacts lower edge. Approximate 15.24 by 19.5 mm outline
+                    inferred from the pictured loose six-pin header at assumed 2.54
+                    mm pitch and photo aspect. This is a candidate scale and must
+                    be verified on a sample. Board thickness 1.6 mm and square corners
+                    are illustrative. Hole centres and bores are not established.
+            identity_evidence: Single product with no selectable option. Description
+                1 reads APDS-9960 RGB/Gesture and I2C 0x39, panel 2 shows the matching
+                sensor and six contacts. Distinct from simple infrared proximity boards.
+            intake_queue_id: N039
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header contacts
+                    label_edge: bottom
+                    location_basis: Candidate 2.54 mm pitch inferred from loose strip
+                        and observed row; actual scale requires sample verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.27
+                    - 18.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VL
+                    - GND
+                    - VCC
+                    - SDA
+                    - SCL
+                    - INT
+                kind: mixed
+                mask: Purple
+                model_note: Approximate outline and contact markers only. No contact
+                    copper or drills established.
+                mounting_note: Two large openings visible. Their exact centres, sizes
+                    and suitability for mounting remain unverified and are omitted
+                    from the model.
+                numbering: Left to right.
+                orientation: Component face up, two openings above, contacts below.
+                pin_descriptions:
+                    GND: Ground return label.
+                    INT: Interrupt output label. Check interface requirements.
+                    SCL: I2C clock label. Check pull-ups.
+                    SDA: I2C data label. Check pull-ups.
+                    VCC: Sensor supply label. Verify supply limits.
+                    VL: Optional IR LED supply label. Confirm circuitry.
+                pinout_note: Verify supply limits and jumper connectivity on a sample.
+                placement: Loose header omitted.
+                row_order: VL GND VCC SDA SCL INT
+                survey:
+                -   - Orientation
+                    - Openings at top
+                -   - Contact row
+                    - VL through INT
+                -   - Scale
+                    - Candidate 2.54 mm
+                -   - Scope
+                    - Provisional contacts
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005012674109402'
+                observations:
+                - Pair of mounting holes above sensor, PS and I2C PU links, J107 marking
+                    and loose straight header in description 3.
+                - "Seller describes 3.3 V operation and 10\u201320 cm detection. Actual\
+                    \ range and jumper state require verification."
+                selected_variant: Single GY-9960 sensor module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: EstarDyn Factory Store
+            md5: 5e320d33aa50c64f82a8e60a29956702
+            md5_6_alpha: 3ob9pm
+            md5_6_alpha_legacy: 3ob9p
+            md5_6_alpha_upper: 3OB9PM
+            mounting_holes: []
+            name: electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Optical Gesture I2C Apds9960 Gy
+                9960 Purple Pcb Aliexpress
+            name_space: electronic breakout sensor optical gesture i2c apds9960 gy
+                9960 purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL GESTURE I2C APDS9960 GY
+                9960 PURPLE PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: VL GND VCC SDA SCL INT
+                reference: Description 2 component face, mounting holes at top. Functions
+                    from seller text.
+                signals:
+                    GND: Ground
+                    INT: Interrupt
+                    SCL: "I\xB2C clock"
+                    SDA: "I\xB2C data"
+                    VCC: Sensor supply
+                    VL: Optional IR LED supply
+            open_questions:
+            - Check outline and drill geometry, jumper connectivity, optical clearance
+                and linked manual. Confirm actual supply limits and address.
+            part_number_aliexpress: '1005012674109402'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Saf1da7e431184052b676c1bf75af2d41e.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012674109402.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live EstarDyn listing shows a single purple GY-9960 board,
+                    two large openings, six contact pads and the PS and I2C PU markings.
+                    Listing title identifies APDS-9960 and 3.3 V.
+                option: Single GY-9960 sensor module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: optical
+            taxonomy_5: gesture
+            taxonomy_6: i2c
+            taxonomy_7: apds9960
+            taxonomy_8: gy_9960
+            taxonomy_9: purple_pcb
+            thickness_mm: 1.6
+            title: GY-9960 APDS-9960 gesture sensor
+            url_chat: ''
+            variant: Single GY-9960 sensor module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012674109402.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress
+open_questions:
+- Check outline and drill geometry, jumper connectivity, optical clearance and linked
+    manual. Confirm actual supply limits and address.
+part_number_aliexpress: '1005012674109402'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Saf1da7e431184052b676c1bf75af2d41e.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012674109402.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live EstarDyn listing shows a single purple GY-9960 board, two large
+        openings, six contact pads and the PS and I2C PU markings. Listing title identifies
+        APDS-9960 and 3.3 V.
+    option: Single GY-9960 sensor module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: optical
+taxonomy_4_capital: Optical
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: op
+taxonomy_4_length_3: opt
+taxonomy_4_length_4: opti
+taxonomy_4_length_5: optic
+taxonomy_4_upper: OPTICAL
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OP
+taxonomy_4_upper_length_3: OPT
+taxonomy_4_upper_length_4: OPTI
+taxonomy_4_upper_length_5: OPTIC
+taxonomy_5: gesture
+taxonomy_5_capital: Gesture
+taxonomy_5_first_letter: g
+taxonomy_5_first_letter_upper: G
+taxonomy_5_length_1: g
+taxonomy_5_length_2: ge
+taxonomy_5_length_3: ges
+taxonomy_5_length_4: gest
+taxonomy_5_length_5: gestu
+taxonomy_5_upper: GESTURE
+taxonomy_5_upper_length_1: G
+taxonomy_5_upper_length_2: GE
+taxonomy_5_upper_length_3: GES
+taxonomy_5_upper_length_4: GEST
+taxonomy_5_upper_length_5: GESTU
+taxonomy_6: i2c
+taxonomy_6_capital: I2C
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2c
+taxonomy_6_length_4: i2c
+taxonomy_6_length_5: i2c
+taxonomy_6_upper: I2C
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2C
+taxonomy_6_upper_length_4: I2C
+taxonomy_6_upper_length_5: I2C
+taxonomy_7: apds9960
+taxonomy_7_capital: Apds9960
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: ap
+taxonomy_7_length_3: apd
+taxonomy_7_length_4: apds
+taxonomy_7_length_5: apds9
+taxonomy_7_upper: APDS9960
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AP
+taxonomy_7_upper_length_3: APD
+taxonomy_7_upper_length_4: APDS
+taxonomy_7_upper_length_5: APDS9
+taxonomy_8: gy_9960
+taxonomy_8_capital: Gy 9960
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gy
+taxonomy_8_length_3: gy_
+taxonomy_8_length_4: gy_9
+taxonomy_8_length_5: gy_99
+taxonomy_8_upper: GY_9960
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GY
+taxonomy_8_upper_length_3: GY_
+taxonomy_8_upper_length_4: GY_9
+taxonomy_8_upper_length_5: GY_99
+taxonomy_9: purple_pcb
+taxonomy_9_capital: Purple Pcb
+taxonomy_9_first_letter: p
+taxonomy_9_first_letter_upper: P
+taxonomy_9_length_1: p
+taxonomy_9_length_2: pu
+taxonomy_9_length_3: pur
+taxonomy_9_length_4: purp
+taxonomy_9_length_5: purpl
+taxonomy_9_upper: PURPLE_PCB
+taxonomy_9_upper_length_1: P
+taxonomy_9_upper_length_2: PU
+taxonomy_9_upper_length_3: PUR
+taxonomy_9_upper_length_4: PURP
+taxonomy_9_upper_length_5: PURPL
+thickness_mm: 1.6
+title: GY-9960 APDS-9960 gesture sensor
+url_chat: ''
+variant: Single GY-9960 sensor module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012674109402.html

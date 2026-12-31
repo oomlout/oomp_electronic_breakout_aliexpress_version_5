@@ -1,0 +1,912 @@
+bip_39_2_word_array:
+- damp
+- marine
+bip_39_2_word_no_space: dampmarine
+bip_39_2_word_space: damp marine
+bip_39_2_word_underscore: damp_marine
+bip_39_3_word_array:
+- damp
+- marine
+- same
+bip_39_3_word_no_space: dampmarinesame
+bip_39_3_word_space: damp marine same
+bip_39_3_word_underscore: damp_marine_same
+bip_39_4_word_array:
+- damp
+- marine
+- same
+- shallow
+bip_39_4_word_no_space: dampmarinesameshallow
+bip_39_4_word_space: damp marine same shallow
+bip_39_4_word_underscore: damp_marine_same_shallow
+bip_39_full_array:
+- damp
+- marine
+- same
+- shallow
+- gorilla
+- market
+- sea
+- copper
+- double
+- love
+- body
+- remove
+bip_39_full_no_space: dampmarinesameshallowgorillamarketseacopperdoublelovebodyremove
+bip_39_full_space: damp marine same shallow gorilla market sea copper double love
+    body remove
+bip_39_full_underscore: damp_marine_same_shallow_gorilla_market_sea_copper_double_love_body_remove
+breakout_pcb_height: 14.5
+breakout_pcb_width: 21
+components:
+-   item: Solder lands
+    marking: Two banks of four notched contacts
+    quantity: 8
+    status: unmatched
+-   item: Motion sensor
+    marking: Central QFN, die unknown
+    quantity: 1
+    status: unmatched
+-   item: Regulator candidate
+    marking: Three pin
+    quantity: 1
+    status: unmatched
+-   item: Auxiliary IC
+    marking: Six lead
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: Resistor and capacitor group
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Blue motion sensor carrier with two groups of four castellated pads and
+    a central square sensor. Nine-axis operation unverified.
+directory: parts/electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+electronics:
+    function: Blue motion sensor carrier with two groups of four castellated pads
+        and a central square sensor. Nine-axis operation unverified.
+    matching_notes: Centre on plated holes. Use lands as markers only. Castellations
+        on the edge of each pad.
+    placement_assumption: Sensor up and VCC upper left.
+    unknowns: Check sensor ID, auxiliary bus, rail and interrupt polarity.
+geometry_evidence: G6 dimension arrows. 141 px over three intervals gives 2.53 mm.
+    G5 aspect and contact positions agree with G6. Ignore distorted G4 proportions.
+    Thickness assumed 1.6. No tolerance.
+id: electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+identity_evidence: WAVGAT ZY-MPU9250 selected. Rear ZY-MPU9250 code and two groups
+    of four edge contacts agree with the pictured option. Distinct from GY-521 with
+    one straight row.
+intake_queue_id: N195
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.04
+        - 3.38
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J1
+        signals:
+        - VCC
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.04
+        - 5.92
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J2
+        signals:
+        - GND
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.04
+        - 8.46
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J3
+        signals:
+        - SCL
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.04
+        - 11.0
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J4
+        signals:
+        - SDA
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 19.98
+        - 3.38
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J5
+        signals:
+        - 3V3
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 19.98
+        - 5.92
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J6
+        signals:
+        - AUX_DA
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 19.98
+        - 8.46
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J7
+        signals:
+        - AUX_CL
+        size_mm:
+        - 1.75
+        - 1.75
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 19.98
+        - 11.0
+        pads:
+        - 1
+        pitch_mm: 1.75
+        ref: J8
+        signals:
+        - INT1
+        size_mm:
+        - 1.75
+        - 1.75
+    kind: mixed
+    land_location_note: G6 spans about 34 px across each contact. Marker excludes
+        edge notch and drill.
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No dedicated bores visible.
+    numbering: Local positions in physical order.
+    orientation: Sensor up and VCC upper left.
+    pin_descriptions:
+        3V3: Local rail, verify
+        AUX_CL: Auxiliary clock
+        AUX_DA: Auxiliary data
+        GND: Return
+        INT1: Interrupt output
+        SCL: Serial clock
+        SDA: Serial data
+        VCC: Supply input
+    pinout_note: Check sensor ID, auxiliary bus, rail and interrupt polarity.
+    placement: Sensor up and VCC upper left.
+    row_order: Down left then down right.
+    survey:
+    -   - Carrier
+        - ZY-MPU9250
+    -   - Bus
+        - I2C
+    -   - Pitch
+        - About 2.54
+    -   - Compass
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-31'
+    conflicts:
+    - G4 and option differ in apparent aspect. Use G6 for scale and G4 for pin names.
+        Seller D3 external magnetometer language and D8 MPU9230 conflict with the
+        title. NP92-like marking insufficient to guarantee the fitted die.
+    item: '1005012817833198'
+    observations:
+    - G4 S7a58db2338a9 rear carrier code, VCC GND SCL SDA opposite 3V3 AUX_DA AUX_CL
+        INT1. G5 S50cc411d16f front topology agrees with G6 S84ab6b65150. G6 arrows
+        21 by 14.5 mm.
+    selected_variant: ZY-MPU9250
+    source: Exact AliExpress listing in one visible in-app tab, option check, gallery
+        inspection and expanded seller sections. Supplementary material separately
+        identified.
+    store: WAVGAT authorization Store
+md5: 373102fbe2864b1070797f41b08c63da
+md5_10: 373102fbe2
+md5_10_upper: 373102FBE2
+md5_5: '37310'
+md5_5_upper: '37310'
+md5_6: '373102'
+md5_6_alpha: 25iwya
+md5_6_alpha_legacy: 25iwy
+md5_6_alpha_upper: 25IWYA
+md5_6_upper: '373102'
+mounting_holes: []
+name: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb Aliexpress
+name_space: electronic breakout sensor motion imu zy mpu9250 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION IMU ZY MPU9250 BLUE PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: damp marine same shallow
+            bip_39_4_word_underscore: damp_marine_same_shallow
+            breakout_pcb_height: 14.5
+            breakout_pcb_width: 21
+            components:
+            -   item: Solder lands
+                marking: Two banks of four notched contacts
+                quantity: 8
+                status: unmatched
+            -   item: Motion sensor
+                marking: Central QFN, die unknown
+                quantity: 1
+                status: unmatched
+            -   item: Regulator candidate
+                marking: Three pin
+                quantity: 1
+                status: unmatched
+            -   item: Auxiliary IC
+                marking: Six lead
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: Resistor and capacitor group
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Blue motion sensor carrier with two groups of four castellated
+                pads and a central square sensor. Nine-axis operation unverified.
+            directory: parts\electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+            electronics:
+                function: Blue motion sensor carrier with two groups of four castellated
+                    pads and a central square sensor. Nine-axis operation unverified.
+                matching_notes: Centre on plated holes. Use lands as markers only.
+                    Castellations on the edge of each pad.
+                placement_assumption: Sensor up and VCC upper left.
+                unknowns: Check sensor ID, auxiliary bus, rail and interrupt polarity.
+            geometry_evidence: G6 dimension arrows. 141 px over three intervals gives
+                2.53 mm. G5 aspect and contact positions agree with G6. Ignore distorted
+                G4 proportions. Thickness assumed 1.6. No tolerance.
+            identity_evidence: WAVGAT ZY-MPU9250 selected. Rear ZY-MPU9250 code and
+                two groups of four edge contacts agree with the pictured option. Distinct
+                from GY-521 with one straight row.
+            intake_queue_id: N195
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.04
+                    - 3.38
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J1
+                    signals:
+                    - VCC
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.04
+                    - 5.92
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J2
+                    signals:
+                    - GND
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.04
+                    - 8.46
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J3
+                    signals:
+                    - SCL
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.04
+                    - 11.0
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J4
+                    signals:
+                    - SDA
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 19.98
+                    - 3.38
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J5
+                    signals:
+                    - 3V3
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 19.98
+                    - 5.92
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J6
+                    signals:
+                    - AUX_DA
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 19.98
+                    - 8.46
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J7
+                    signals:
+                    - AUX_CL
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 19.98
+                    - 11.0
+                    pads:
+                    - 1
+                    pitch_mm: 1.75
+                    ref: J8
+                    signals:
+                    - INT1
+                    size_mm:
+                    - 1.75
+                    - 1.75
+                kind: mixed
+                land_location_note: G6 spans about 34 px across each contact. Marker
+                    excludes edge notch and drill.
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No dedicated bores visible.
+                numbering: Local positions in physical order.
+                orientation: Sensor up and VCC upper left.
+                pin_descriptions:
+                    3V3: Local rail, verify
+                    AUX_CL: Auxiliary clock
+                    AUX_DA: Auxiliary data
+                    GND: Return
+                    INT1: Interrupt output
+                    SCL: Serial clock
+                    SDA: Serial data
+                    VCC: Supply input
+                pinout_note: Check sensor ID, auxiliary bus, rail and interrupt polarity.
+                placement: Sensor up and VCC upper left.
+                row_order: Down left then down right.
+                survey:
+                -   - Carrier
+                    - ZY-MPU9250
+                -   - Bus
+                    - I2C
+                -   - Pitch
+                    - About 2.54
+                -   - Compass
+                    - Unverified
+            listing_review:
+                checked: '2026-12-31'
+                conflicts:
+                - G4 and option differ in apparent aspect. Use G6 for scale and G4
+                    for pin names. Seller D3 external magnetometer language and D8
+                    MPU9230 conflict with the title. NP92-like marking insufficient
+                    to guarantee the fitted die.
+                item: '1005012817833198'
+                observations:
+                - G4 S7a58db2338a9 rear carrier code, VCC GND SCL SDA opposite 3V3
+                    AUX_DA AUX_CL INT1. G5 S50cc411d16f front topology agrees with
+                    G6 S84ab6b65150. G6 arrows 21 by 14.5 mm.
+                selected_variant: ZY-MPU9250
+                source: Exact AliExpress listing in one visible in-app tab, option
+                    check, gallery inspection and expanded seller sections. Supplementary
+                    material separately identified.
+                store: WAVGAT authorization Store
+            md5: 373102fbe2864b1070797f41b08c63da
+            md5_6_alpha: 25iwya
+            md5_6_alpha_legacy: 25iwy
+            md5_6_alpha_upper: 25IWYA
+            mounting_holes: []
+            name: electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Imu Zy Mpu9250 Blue Pcb
+                Aliexpress
+            name_space: electronic breakout sensor motion imu zy mpu9250 blue pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION IMU ZY MPU9250 BLUE PCB
+                ALIEXPRESS
+            open_questions:
+            - Check IC, magnetometer and 3V3 rail direction on a sample. Measure the
+                castellations.
+            part_number_aliexpress: '1005012817833198'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 200
+                    - 232
+                    - 592
+                    - 502
+                    error_px: 2
+                    face: front
+                    image: G6 S84ab6b65150 800 square
+                    option: ZY-MPU9250
+                    points_px:
+                        J1.1:
+                        - 219
+                        - 295
+                        J2.1:
+                        - 219
+                        - 342
+                        J3.1:
+                        - 219
+                        - 389
+                        J4.1:
+                        - 219
+                        - 436
+                        J5.1:
+                        - 573
+                        - 295
+                        J6.1:
+                        - 573
+                        - 342
+                        J7.1:
+                        - 573
+                        - 389
+                        J8.1:
+                        - 573
+                        - 436
+                    size_mm:
+                    - 21
+                    - 14.5
+                    source: Front marked dimension view and G4 rear names.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005012817833198.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Sensor
+                    - charcoal
+                    - 10.43
+                    - 7.24
+                    - 0
+                    - 3.45
+                    - 3.45
+                    - 1
+                -   - Reg
+                    - charcoal
+                    - 7.03
+                    - 3.73
+                    - 0
+                    - 3
+                    - 1.7
+                    - 1.1
+                -   - IC
+                    - charcoal
+                    - 14.29
+                    - 7.08
+                    - 0
+                    - 2.1
+                    - 1.45
+                    - 1
+                -   - Passives
+                    - silver
+                    - 13.7
+                    - 11.34
+                    - 0
+                    - 3.25
+                    - 2.95
+                    - 1
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - WAVGAT authorization Store ZY-MPU9250. G4 rear mirrored across X
+                    to G5 and G6. V G C D down left. 3V3 DA CL INT1 down right. Seller
+                    specifications and D panels insufficient for electrical limits
+                    or magnetometer confirmation.
+                option: ZY-MPU9250
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: imu
+            taxonomy_6: zy_mpu9250
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ZY-MPU9250 motion sensor carrier
+            url_chat: ''
+            variant: ZY-MPU9250
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012817833198.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress
+open_questions:
+- Check IC, magnetometer and 3V3 rail direction on a sample. Measure the castellations.
+part_number_aliexpress: '1005012817833198'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 200
+        - 232
+        - 592
+        - 502
+        error_px: 2
+        face: front
+        image: G6 S84ab6b65150 800 square
+        option: ZY-MPU9250
+        points_px:
+            J1.1:
+            - 219
+            - 295
+            J2.1:
+            - 219
+            - 342
+            J3.1:
+            - 219
+            - 389
+            J4.1:
+            - 219
+            - 436
+            J5.1:
+            - 573
+            - 295
+            J6.1:
+            - 573
+            - 342
+            J7.1:
+            - 573
+            - 389
+            J8.1:
+            - 573
+            - 436
+        size_mm:
+        - 21
+        - 14.5
+        source: Front marked dimension view and G4 rear names.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005012817833198.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Sensor
+        - charcoal
+        - 10.43
+        - 7.24
+        - 0
+        - 3.45
+        - 3.45
+        - 1
+    -   - Reg
+        - charcoal
+        - 7.03
+        - 3.73
+        - 0
+        - 3
+        - 1.7
+        - 1.1
+    -   - IC
+        - charcoal
+        - 14.29
+        - 7.08
+        - 0
+        - 2.1
+        - 1.45
+        - 1
+    -   - Passives
+        - silver
+        - 13.7
+        - 11.34
+        - 0
+        - 3.25
+        - 2.95
+        - 1
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - WAVGAT authorization Store ZY-MPU9250. G4 rear mirrored across X to G5 and G6.
+        V G C D down left. 3V3 DA CL INT1 down right. Seller specifications and D
+        panels insufficient for electrical limits or magnetometer confirmation.
+    option: ZY-MPU9250
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: imu
+taxonomy_5_capital: Imu
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: im
+taxonomy_5_length_3: imu
+taxonomy_5_length_4: imu
+taxonomy_5_length_5: imu
+taxonomy_5_upper: IMU
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: IM
+taxonomy_5_upper_length_3: IMU
+taxonomy_5_upper_length_4: IMU
+taxonomy_5_upper_length_5: IMU
+taxonomy_6: zy_mpu9250
+taxonomy_6_capital: Zy Mpu9250
+taxonomy_6_first_letter: z
+taxonomy_6_first_letter_upper: Z
+taxonomy_6_length_1: z
+taxonomy_6_length_2: zy
+taxonomy_6_length_3: zy_
+taxonomy_6_length_4: zy_m
+taxonomy_6_length_5: zy_mp
+taxonomy_6_upper: ZY_MPU9250
+taxonomy_6_upper_length_1: Z
+taxonomy_6_upper_length_2: ZY
+taxonomy_6_upper_length_3: ZY_
+taxonomy_6_upper_length_4: ZY_M
+taxonomy_6_upper_length_5: ZY_MP
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ZY-MPU9250 motion sensor carrier
+url_chat: ''
+variant: ZY-MPU9250
+webpage_aliexpress: https://www.aliexpress.com/item/1005012817833198.html

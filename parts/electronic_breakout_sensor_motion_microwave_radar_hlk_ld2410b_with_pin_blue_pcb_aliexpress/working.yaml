@@ -1,0 +1,1234 @@
+bip_39_2_word_array:
+- skill
+- scheme
+bip_39_2_word_no_space: skillscheme
+bip_39_2_word_space: skill scheme
+bip_39_2_word_underscore: skill_scheme
+bip_39_3_word_array:
+- skill
+- scheme
+- sleep
+bip_39_3_word_no_space: skillschemesleep
+bip_39_3_word_space: skill scheme sleep
+bip_39_3_word_underscore: skill_scheme_sleep
+bip_39_4_word_array:
+- skill
+- scheme
+- sleep
+- miss
+bip_39_4_word_no_space: skillschemesleepmiss
+bip_39_4_word_space: skill scheme sleep miss
+bip_39_4_word_underscore: skill_scheme_sleep_miss
+bip_39_full_array:
+- skill
+- scheme
+- sleep
+- miss
+- food
+- ordinary
+- soft
+- peanut
+- update
+- raw
+- goddess
+- chest
+bip_39_full_no_space: skillschemesleepmissfoodordinarysoftpeanutupdaterawgoddesschest
+bip_39_full_space: skill scheme sleep miss food ordinary soft peanut update raw goddess
+    chest
+bip_39_full_underscore: skill_scheme_sleep_miss_food_ordinary_soft_peanut_update_raw_goddess_chest
+breakout_pcb_height: 7
+breakout_pcb_width: 35
+components:
+-   item: Header
+    marking: Rear 1.27 five
+    quantity: 1
+    status: unmatched
+-   item: Radar
+    marking: Front QFN
+    quantity: 1
+    status: unmatched
+-   item: Antennas
+    marking: PCB patches
+    quantity: 2
+    status: unmatched
+-   item: LED
+    marking: Front indicator
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: Rear QFN
+    quantity: 1
+    status: unmatched
+-   item: Regulator
+    marking: Rear tab package
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Rear four edge and six round
+    quantity: 10
+    status: unmatched
+-   item: Passives
+    marking: Rear magnetics, cans and chips
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Narrow blue presence radar carrier with two patch antennas and a fitted
+    five-position header on the short edge.
+directory: parts/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+electronics:
+    function: Narrow blue presence radar carrier with two patch antennas and a fitted
+        five-position header on the short edge.
+    matching_notes: Position markers only. Auxiliary sites assumed common to V1.3
+        based on G5 and G7.
+    placement_assumption: Antenna face up, pins right projecting below.
+    unknowns: Confirm rear pads, supply and header height.
+geometry_evidence: Hi-Link manual p7 and seller dimensions. G3 bare corners, held
+    out OUT to VCC. Rear open-header version projected in G5. No free mounts. Assume
+    1.0 thickness from edge, no tolerance.
+id: electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+identity_evidence: Changed without Pin to with Pin. G3 and G9 show five soldered joints
+    and black strip below. The narrow board and short-edge header distinguish it from
+    the wider N007 LD2410C V1.1.
+intake_queue_id: N225
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: right
+        location_basis: G3 square lower pad and Hi-Link Fig 6
+        location_only: true
+        marker_mm: 0.78
+        pad1_mm:
+        - 34.09
+        - 0.88
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 1.27
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - RX
+        - TX
+        - OUT
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 0.66
+        - 0.47
+        pads:
+        - 1
+        pitch_mm: 1.1
+        ref: J2
+        signals:
+        - E1
+        size_mm:
+        - 1.1
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 0.69
+        - 2.5
+        pads:
+        - 1
+        pitch_mm: 1.1
+        ref: J3
+        signals:
+        - E2
+        size_mm:
+        - 1.1
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 0.58
+        - 4.56
+        pads:
+        - 1
+        pitch_mm: 1.1
+        ref: J4
+        signals:
+        - E3
+        size_mm:
+        - 1.1
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 0.6
+        - 6.6
+        pads:
+        - 1
+        pitch_mm: 1.1
+        ref: J5
+        signals:
+        - E4
+        size_mm:
+        - 1.1
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 15.55
+        - 3.53
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J6
+        signals:
+        - T1
+        size_mm:
+        - 0.8
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 15.82
+        - 4.66
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J7
+        signals:
+        - T2
+        size_mm:
+        - 0.8
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 14.68
+        - 4.93
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J8
+        signals:
+        - T3
+        size_mm:
+        - 0.8
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 25.44
+        - 3.61
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J9
+        signals:
+        - T4
+        size_mm:
+        - 0.8
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 24.47
+        - 4.26
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J10
+        signals:
+        - T5
+        size_mm:
+        - 0.8
+        - 0.83
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 25.82
+        - 6.28
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J11
+        signals:
+        - T6
+        size_mm:
+        - 0.8
+        - 0.83
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: G5 670 square, corners 84 514 / 535 253 / 597 318 / 140 585.
+        Reflect Y. Outer four roughly 2 mm apart, six round gold lands in two triangles.
+        Approximate to 0.3 mm. Check sample.
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No mount bores visible. Keep antenna area free.
+    numbering: Local positions in physical order.
+    orientation: Antenna face up, pins right projecting below.
+    pin_descriptions:
+        E1: Edge pad 1 unknown
+        E2: Edge pad 2 unknown
+        E3: Edge pad 3 unknown
+        E4: Edge pad 4 unknown
+        GND: Ground
+        OUT: Presence output high
+        RX: UART receive
+        T1: Test pad 1 unknown
+        T2: Test pad 2 unknown
+        T3: Test pad 3 unknown
+        T4: Test pad 4 unknown
+        T5: Test pad 5 unknown
+        T6: Test pad 6 unknown
+        TX: UART transmit
+        VCC: Supply per manual
+    pinout_note: Confirm rear pads, supply and header height.
+    placement: Antenna face up, pins right projecting below.
+    row_order: Down 5 to 1. Rear lands projected through PCB.
+    single_table: true
+    survey:
+    -   - Model
+        - LD2410B
+    -   - Band
+        - 24 GHz
+    -   - Host
+        - UART and OUT
+    -   - Pitch
+        - 1.27 mm
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - The rear views show empty holes. Verify the revision and auxiliary contact layout
+        on the fitted option. No transfer of C-series header pitch or order.
+    item: '1005010525480177'
+    observations:
+    - Selected face has a 1 by the square contact. G4 and G6 show the unpopulated
+        row. G5, G7 and D2 rear read HLK-LD2410B V1.3 with four lands at opposite
+        end.
+    - Description calls out 24 GHz, UART and GPIO. No mounting bores apparent.
+    selected_variant: with Pin
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1104077326 Store
+md5: ca78172cc6e5ad38b3950fee96519093
+md5_10: ca78172cc6
+md5_10_upper: CA78172CC6
+md5_5: ca781
+md5_5_upper: CA781
+md5_6: ca7817
+md5_6_alpha: 7wefrj
+md5_6_alpha_legacy: 7wefr
+md5_6_alpha_upper: 7WEFRJ
+md5_6_upper: CA7817
+mounting_holes: []
+name: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B With Pin Blue
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B With
+    Pin Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B With Pin
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B With Pin
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B With Pin
+    Blue Pcb Aliexpress
+name_space: electronic breakout sensor motion microwave radar hlk ld2410b with pin
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION MICROWAVE RADAR HLK LD2410B WITH PIN
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    header_positions: 5
+    reference: G3 fitted antenna side, header right, pin 1 at lower end. No signal
+        names confirmed.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: skill scheme sleep miss
+            bip_39_4_word_underscore: skill_scheme_sleep_miss
+            breakout_pcb_height: 7
+            breakout_pcb_width: 35
+            components:
+            -   item: Header
+                marking: Rear 1.27 five
+                quantity: 1
+                status: unmatched
+            -   item: Radar
+                marking: Front QFN
+                quantity: 1
+                status: unmatched
+            -   item: Antennas
+                marking: PCB patches
+                quantity: 2
+                status: unmatched
+            -   item: LED
+                marking: Front indicator
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: Rear QFN
+                quantity: 1
+                status: unmatched
+            -   item: Regulator
+                marking: Rear tab package
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Rear four edge and six round
+                quantity: 10
+                status: unmatched
+            -   item: Passives
+                marking: Rear magnetics, cans and chips
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Narrow blue presence radar carrier with two patch antennas
+                and a fitted five-position header on the short edge.
+            directory: parts\electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+            electronics:
+                function: Narrow blue presence radar carrier with two patch antennas
+                    and a fitted five-position header on the short edge.
+                matching_notes: Position markers only. Auxiliary sites assumed common
+                    to V1.3 based on G5 and G7.
+                placement_assumption: Antenna face up, pins right projecting below.
+                unknowns: Confirm rear pads, supply and header height.
+            geometry_evidence: Hi-Link manual p7 and seller dimensions. G3 bare corners,
+                held out OUT to VCC. Rear open-header version projected in G5. No
+                free mounts. Assume 1.0 thickness from edge, no tolerance.
+            identity_evidence: Changed without Pin to with Pin. G3 and G9 show five
+                soldered joints and black strip below. The narrow board and short-edge
+                header distinguish it from the wider N007 LD2410C V1.1.
+            intake_queue_id: N225
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G3 square lower pad and Hi-Link Fig 6
+                    location_only: true
+                    marker_mm: 0.78
+                    pad1_mm:
+                    - 34.09
+                    - 0.88
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 1.27
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - RX
+                    - TX
+                    - OUT
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 0.66
+                    - 0.47
+                    pads:
+                    - 1
+                    pitch_mm: 1.1
+                    ref: J2
+                    signals:
+                    - E1
+                    size_mm:
+                    - 1.1
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 0.69
+                    - 2.5
+                    pads:
+                    - 1
+                    pitch_mm: 1.1
+                    ref: J3
+                    signals:
+                    - E2
+                    size_mm:
+                    - 1.1
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 0.58
+                    - 4.56
+                    pads:
+                    - 1
+                    pitch_mm: 1.1
+                    ref: J4
+                    signals:
+                    - E3
+                    size_mm:
+                    - 1.1
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 0.6
+                    - 6.6
+                    pads:
+                    - 1
+                    pitch_mm: 1.1
+                    ref: J5
+                    signals:
+                    - E4
+                    size_mm:
+                    - 1.1
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 15.55
+                    - 3.53
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J6
+                    signals:
+                    - T1
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 15.82
+                    - 4.66
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J7
+                    signals:
+                    - T2
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 14.68
+                    - 4.93
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J8
+                    signals:
+                    - T3
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 25.44
+                    - 3.61
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J9
+                    signals:
+                    - T4
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 24.47
+                    - 4.26
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J10
+                    signals:
+                    - T5
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 25.82
+                    - 6.28
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J11
+                    signals:
+                    - T6
+                    size_mm:
+                    - 0.8
+                    - 0.83
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: G5 670 square, corners 84 514 / 535 253 / 597
+                    318 / 140 585. Reflect Y. Outer four roughly 2 mm apart, six round
+                    gold lands in two triangles. Approximate to 0.3 mm. Check sample.
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No mount bores visible. Keep antenna area free.
+                numbering: Local positions in physical order.
+                orientation: Antenna face up, pins right projecting below.
+                pin_descriptions:
+                    E1: Edge pad 1 unknown
+                    E2: Edge pad 2 unknown
+                    E3: Edge pad 3 unknown
+                    E4: Edge pad 4 unknown
+                    GND: Ground
+                    OUT: Presence output high
+                    RX: UART receive
+                    T1: Test pad 1 unknown
+                    T2: Test pad 2 unknown
+                    T3: Test pad 3 unknown
+                    T4: Test pad 4 unknown
+                    T5: Test pad 5 unknown
+                    T6: Test pad 6 unknown
+                    TX: UART transmit
+                    VCC: Supply per manual
+                pinout_note: Confirm rear pads, supply and header height.
+                placement: Antenna face up, pins right projecting below.
+                row_order: Down 5 to 1. Rear lands projected through PCB.
+                single_table: true
+                survey:
+                -   - Model
+                    - LD2410B
+                -   - Band
+                    - 24 GHz
+                -   - Host
+                    - UART and OUT
+                -   - Pitch
+                    - 1.27 mm
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - The rear views show empty holes. Verify the revision and auxiliary
+                    contact layout on the fitted option. No transfer of C-series header
+                    pitch or order.
+                item: '1005010525480177'
+                observations:
+                - Selected face has a 1 by the square contact. G4 and G6 show the
+                    unpopulated row. G5, G7 and D2 rear read HLK-LD2410B V1.3 with
+                    four lands at opposite end.
+                - Description calls out 24 GHz, UART and GPIO. No mounting bores apparent.
+                selected_variant: with Pin
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1104077326 Store
+            md5: ca78172cc6e5ad38b3950fee96519093
+            md5_6_alpha: 7wefrj
+            md5_6_alpha_legacy: 7wefr
+            md5_6_alpha_upper: 7WEFRJ
+            mounting_holes: []
+            name: electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Microwave Radar Hlk Ld2410B
+                With Pin Blue Pcb Aliexpress
+            name_space: electronic breakout sensor motion microwave radar hlk ld2410b
+                with pin blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION MICROWAVE RADAR HLK LD2410B
+                WITH PIN BLUE PCB ALIEXPRESS
+            observed_interface:
+                header_positions: 5
+                reference: G3 fitted antenna side, header right, pin 1 at lower end.
+                    No signal names confirmed.
+            open_questions:
+            - Verify fitted rear, actual pitch, header direction, test pad roles and
+                assembly profile.
+            part_number_aliexpress: '1005010525480177'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 67
+                        - 524
+                    -   - 541
+                        - 205
+                    -   - 608
+                        - 277
+                    -   - 125
+                        - 600
+                    error_px: 3
+                    face: front
+                    image: G3 670 square
+                    option: with Pin
+                    plane:
+                        check_span_mm: 5.08
+                        check_span_px:
+                        -   - 538
+                            - 220
+                        -   - 583
+                            - 275
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 35
+                            - 0
+                        -   - 35
+                            - 7
+                        -   - 0
+                            - 7
+                        px: *id001
+                    points_px:
+                        J1.1:
+                        - 538
+                        - 220
+                        J1.2:
+                        - 550
+                        - 234
+                        J1.3:
+                        - 560
+                        - 248
+                        J1.4:
+                        - 571
+                        - 262
+                        J1.5:
+                        - 583
+                        - 275
+                    source: Selected solder side, Hi-Link 35 x 7.
+            sources:
+                listing: https://www.aliexpress.com/item/1005010525480177.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Radar
+                    - charcoal
+                    - 12.27
+                    - 3.1
+                    - 0
+                    - 4.2
+                    - 4.2
+                    - 0.9
+                -   - LED
+                    - ivory
+                    - 21.52
+                    - 5.81
+                    - 0
+                    - 2.25
+                    - 1.3
+                    - 0.8
+                -   - Chip
+                    - charcoal
+                    - 21.8
+                    - 0.6
+                    - 0
+                    - 2
+                    - 1
+                    - 0.8
+                -   - CPU
+                    - charcoal
+                    - 21.25
+                    - 4.69
+                    - -1.9
+                    - 3
+                    - 3
+                    - 0.9
+                -   - Reg
+                    - charcoal
+                    - 30.5
+                    - 3.65
+                    - -2.6
+                    - 2.5
+                    - 4.5
+                    - 1.6
+                -   - Patch1
+                    - amber
+                    - 3.5
+                    - 3.4
+                    - 0
+                    - 4.4
+                    - 3.3
+                    - 0.04
+                -   - Patch2
+                    - amber
+                    - 29.45
+                    - 3.47
+                    - 0
+                    - 4.4
+                    - 3.3
+                    - 0.04
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Shop1104077326 Store changed without Pin to with Pin. G3 Seec06dbc6e9
+                    selected five solder tails, reverse black strip, 1 at bottom.
+                    24 GHz usage. G5 Sa7c6d12560c and G7 S99a0d30b0a1 rear V1.3 without
+                    pins. Same narrow board and antenna pattern. D2 S84f1cfcc0a9.
+                    Rear features provisional on fitted assembly.
+                option: with Pin
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Check rear test lands on supplied version.
+                option: with Pin
+                primary: https://www.aliexpress.com/item/1005010525480177.html
+                question: Header order and size
+                sources:
+                -   finding: 35 by 7, pitch 1.27, nominal 0.60 drills. Figure 6 shows
+                        OUT at bottom and VCC at top.
+                    match: Hi-Link B manual page 7 same patch pair, LED and square
+                        pin 1. Figure 5 V1.1 differs from V1.3 rear silk.
+                    status: matched
+                    url: https://make.net.za/wp-content/datasheets/HLK%20LD2410B%20User%20Manual%20v1.04.pdf
+                    use: Pin table, scale and header only.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: microwave_radar
+            taxonomy_6: hlk_ld2410b
+            taxonomy_7: with_pin
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1
+            title: HLK-LD2410B radar with header
+            url_chat: ''
+            variant: with Pin
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010525480177.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress
+open_questions:
+- Verify fitted rear, actual pitch, header direction, test pad roles and assembly
+    profile.
+part_number_aliexpress: '1005010525480177'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 67
+            - 524
+        -   - 541
+            - 205
+        -   - 608
+            - 277
+        -   - 125
+            - 600
+        error_px: 3
+        face: front
+        image: G3 670 square
+        option: with Pin
+        plane:
+            check_span_mm: 5.08
+            check_span_px:
+            -   - 538
+                - 220
+            -   - 583
+                - 275
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 35
+                - 0
+            -   - 35
+                - 7
+            -   - 0
+                - 7
+            px: *id002
+        points_px:
+            J1.1:
+            - 538
+            - 220
+            J1.2:
+            - 550
+            - 234
+            J1.3:
+            - 560
+            - 248
+            J1.4:
+            - 571
+            - 262
+            J1.5:
+            - 583
+            - 275
+        source: Selected solder side, Hi-Link 35 x 7.
+sources:
+    listing: https://www.aliexpress.com/item/1005010525480177.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Radar
+        - charcoal
+        - 12.27
+        - 3.1
+        - 0
+        - 4.2
+        - 4.2
+        - 0.9
+    -   - LED
+        - ivory
+        - 21.52
+        - 5.81
+        - 0
+        - 2.25
+        - 1.3
+        - 0.8
+    -   - Chip
+        - charcoal
+        - 21.8
+        - 0.6
+        - 0
+        - 2
+        - 1
+        - 0.8
+    -   - CPU
+        - charcoal
+        - 21.25
+        - 4.69
+        - -1.9
+        - 3
+        - 3
+        - 0.9
+    -   - Reg
+        - charcoal
+        - 30.5
+        - 3.65
+        - -2.6
+        - 2.5
+        - 4.5
+        - 1.6
+    -   - Patch1
+        - amber
+        - 3.5
+        - 3.4
+        - 0
+        - 4.4
+        - 3.3
+        - 0.04
+    -   - Patch2
+        - amber
+        - 29.45
+        - 3.47
+        - 0
+        - 4.4
+        - 3.3
+        - 0.04
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Shop1104077326 Store changed without Pin to with Pin. G3 Seec06dbc6e9 selected
+        five solder tails, reverse black strip, 1 at bottom. 24 GHz usage. G5 Sa7c6d12560c
+        and G7 S99a0d30b0a1 rear V1.3 without pins. Same narrow board and antenna
+        pattern. D2 S84f1cfcc0a9. Rear features provisional on fitted assembly.
+    option: with Pin
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Check rear test lands on supplied version.
+    option: with Pin
+    primary: https://www.aliexpress.com/item/1005010525480177.html
+    question: Header order and size
+    sources:
+    -   finding: 35 by 7, pitch 1.27, nominal 0.60 drills. Figure 6 shows OUT at bottom
+            and VCC at top.
+        match: Hi-Link B manual page 7 same patch pair, LED and square pin 1. Figure
+            5 V1.1 differs from V1.3 rear silk.
+        status: matched
+        url: https://make.net.za/wp-content/datasheets/HLK%20LD2410B%20User%20Manual%20v1.04.pdf
+        use: Pin table, scale and header only.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: microwave_radar
+taxonomy_5_capital: Microwave Radar
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mi
+taxonomy_5_length_3: mic
+taxonomy_5_length_4: micr
+taxonomy_5_length_5: micro
+taxonomy_5_upper: MICROWAVE_RADAR
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MI
+taxonomy_5_upper_length_3: MIC
+taxonomy_5_upper_length_4: MICR
+taxonomy_5_upper_length_5: MICRO
+taxonomy_6: hlk_ld2410b
+taxonomy_6_capital: Hlk Ld2410B
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hl
+taxonomy_6_length_3: hlk
+taxonomy_6_length_4: hlk_
+taxonomy_6_length_5: hlk_l
+taxonomy_6_upper: HLK_LD2410B
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HL
+taxonomy_6_upper_length_3: HLK
+taxonomy_6_upper_length_4: HLK_
+taxonomy_6_upper_length_5: HLK_L
+taxonomy_7: with_pin
+taxonomy_7_capital: With Pin
+taxonomy_7_first_letter: w
+taxonomy_7_first_letter_upper: W
+taxonomy_7_length_1: w
+taxonomy_7_length_2: wi
+taxonomy_7_length_3: wit
+taxonomy_7_length_4: with
+taxonomy_7_length_5: with_
+taxonomy_7_upper: WITH_PIN
+taxonomy_7_upper_length_1: W
+taxonomy_7_upper_length_2: WI
+taxonomy_7_upper_length_3: WIT
+taxonomy_7_upper_length_4: WITH
+taxonomy_7_upper_length_5: WITH_
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1
+title: HLK-LD2410B radar with header
+url_chat: ''
+variant: with Pin
+webpage_aliexpress: https://www.aliexpress.com/item/1005010525480177.html

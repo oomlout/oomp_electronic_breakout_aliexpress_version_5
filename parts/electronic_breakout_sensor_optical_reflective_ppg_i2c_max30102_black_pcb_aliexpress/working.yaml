@@ -1,0 +1,1759 @@
+bip_39_2_word_array:
+- bar
+- notice
+bip_39_2_word_no_space: barnotice
+bip_39_2_word_space: bar notice
+bip_39_2_word_underscore: bar_notice
+bip_39_3_word_array:
+- bar
+- notice
+- enlist
+bip_39_3_word_no_space: barnoticeenlist
+bip_39_3_word_space: bar notice enlist
+bip_39_3_word_underscore: bar_notice_enlist
+bip_39_4_word_array:
+- bar
+- notice
+- enlist
+- eternal
+bip_39_4_word_no_space: barnoticeenlisteternal
+bip_39_4_word_space: bar notice enlist eternal
+bip_39_4_word_underscore: bar_notice_enlist_eternal
+bip_39_full_array:
+- bar
+- notice
+- enlist
+- eternal
+- urban
+- truly
+- unknown
+- marble
+- zoo
+- venue
+- auction
+- industry
+bip_39_full_no_space: barnoticeenlisteternalurbantrulyunknownmarblezoovenueauctionindustry
+bip_39_full_space: bar notice enlist eternal urban truly unknown marble zoo venue
+    auction industry
+bip_39_full_underscore: bar_notice_enlist_eternal_urban_truly_unknown_marble_zoo_venue_auction_industry
+breakout_outline:
+    cutouts:
+    -   -   - 1.15
+            - 3.5
+        -   to:
+            - 1.65
+            - 3.5
+            via:
+            - 1.4
+            - 3.25
+        -   - 1.65
+            - 11.5
+        -   to:
+            - 1.15
+            - 11.5
+            via:
+            - 1.4
+            - 11.75
+    -   -   - 18.35
+            - 3.5
+        -   to:
+            - 18.85
+            - 3.5
+            via:
+            - 18.6
+            - 3.25
+        -   - 18.85
+            - 11.5
+        -   to:
+            - 18.35
+            - 11.5
+            via:
+            - 18.6
+            - 11.75
+    -   center:
+        - 4
+        - 1.6
+        diameter: 1.4
+    -   center:
+        - 16
+        - 1.6
+        diameter: 1.4
+    -   center:
+        - 16
+        - 13.4
+        diameter: 1.4
+    -   center:
+        - 4
+        - 13.4
+        diameter: 1.4
+    outer:
+    -   - 1.8
+        - 0
+    -   - 5.69
+        - 0
+    -   to:
+        - 6.69
+        - 0
+        via:
+        - 6.19
+        - 0.5
+    -   - 8.23
+        - 0
+    -   to:
+        - 9.23
+        - 0
+        via:
+        - 8.73
+        - 0.5
+    -   - 10.77
+        - 0
+    -   to:
+        - 11.77
+        - 0
+        via:
+        - 11.27
+        - 0.5
+    -   - 13.31
+        - 0
+    -   to:
+        - 14.31
+        - 0
+        via:
+        - 13.81
+        - 0.5
+    -   - 18.2
+        - 0
+    -   to:
+        - 20
+        - 1.8
+        via:
+        - 19.472792
+        - 0.527208
+    -   - 20
+        - 13.2
+    -   to:
+        - 18.2
+        - 15
+        via:
+        - 19.472792
+        - 14.472792
+    -   - 14.31
+        - 15
+    -   to:
+        - 13.31
+        - 15
+        via:
+        - 13.81
+        - 14.5
+    -   - 11.77
+        - 15
+    -   to:
+        - 10.77
+        - 15
+        via:
+        - 11.27
+        - 14.5
+    -   - 9.23
+        - 15
+    -   to:
+        - 8.23
+        - 15
+        via:
+        - 8.73
+        - 14.5
+    -   - 6.69
+        - 15
+    -   to:
+        - 5.69
+        - 15
+        via:
+        - 6.19
+        - 14.5
+    -   - 1.8
+        - 15
+    -   to:
+        - 0
+        - 13.2
+        via:
+        - 0.527208
+        - 14.472792
+    -   - 0
+        - 1.8
+    -   to:
+        - 1.8
+        - 0
+        via:
+        - 0.527208
+        - 0.527208
+breakout_pcb_height: 15
+breakout_pcb_width: 20
+components:
+-   item: Optical package
+    marking: MAX30102 per listing, exact silicon unverified
+    quantity: 1
+    status: unmatched
+-   item: Three-pin device
+    marking: Appears 6SK5, possible regulator
+    quantity: 1
+    status: unmatched
+-   item: Six-pin device
+    marking: Indistinct
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors
+    marking: Marking unclear
+    quantity: 3
+    status: unmatched
+-   item: Capacitor-like chips
+    marking: Unmarked
+    quantity: 7
+    status: unmatched
+-   item: Small chip
+    marking: Unclear
+    quantity: 1
+    status: unmatched
+-   item: Header sites
+    marking: Four positions with adjacent scallops
+    quantity: 2
+    status: unmatched
+-   item: Selector
+    marking: 1V8 and 3V3
+    quantity: 1
+    status: unmatched
+coordinate_system: Sensor face, three-pin device left as D9. Millimetres from top
+    left with Y down. Reflect upright rear across X coordinates only.
+corner_radius_mm: 0
+description: Reflective optical waveform breakout for educational use with a central
+    optical package and two rows of four pads.
+directory: parts/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+electronics:
+    function: Educational reflective optical waveform sensor with red and infrared
+        emitters, I2C and interrupt.
+    matching_notes: No verified optical package identity or land pattern. Standard
+        four-way 2.54 mm headers appear plausible by pitch but drill, post and housing
+        dimensions unknown. Side devices by lead count only.
+    placement_assumption: Bare board. Sensor window faces up.
+    unknowns: Verify actual supply, pull-up and LED circuits, selector default, component
+        markings and optical standoff.
+geometry_evidence:
+    contacts: D3 pitch means 2.54 and 2.56 mm, D9 about 2.63 on both. Prefer D3 for
+        alignment, nominal 2.54. D3 selector intervals 0.87 and 0.76 mm. Mirroring
+        places selector by left resistor bank, consistent with small via near D9 [230,257]
+        and D3 [433,296]. Confirm face registration before wiring.
+    cutouts: Seller 0.5 x 8.5 mm slots, centred approximately 1.4 mm from sides in
+        D3. Apparent width near 0.7 mm may include plating. Round bores span about
+        26 px in D3, estimated 1.4 mm, no fastener claim. Approximate 1 mm wide edge
+        scallops at projected contact centres. Verify notch radii, plating and electrical
+        continuity.
+    outline: Description image 5, 20 mm along header rows, 15 mm parallel to slots.
+        Tolerance unspecified. D3 and D9 straight edge fits independently reproduce
+        seller 8.5 mm slot length within 0.14 mm. Allow 0.45 mm from blurred ends
+        and edge fit, 3 px per pick. Thickness 1 mm assumed. Corner arcs roughly 1.8
+        mm from photo tangencies.
+hole_diameter_mm: 1.4
+id: electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+identity_evidence: Only item, MAX30102 in title and pin descriptions. Galleries 2
+    to 4 show black PCB with pulse legend, two long slots and castellated edges. Distinct
+    from gesture and interrupter sensors.
+intake_queue_id: N164
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header sites
+        label_edge: top
+        location_basis: D3 joint centres with D9 front check. No verified drill or
+            copper.
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 6.19
+        - 2.53
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - INT
+        - IRD
+        - RD
+        - GND1
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header sites
+        label_edge: bottom
+        location_basis: D3 joint centres with D9 front check. No verified drill or
+            copper.
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 6.19
+        - 12.47
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND2
+        - SCL
+        - SDA
+        - VIN
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Selector
+        label_edge: left
+        location_basis: D3 rear selector centres, bridge state unknown.
+        location_only: true
+        marker_mm: 0.47
+        pad1_mm:
+        - 3.25
+        - 8.97
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 0.81
+        ref: J3
+        signals:
+        - V18
+        - SEL
+        - V33
+    kind: mixed
+    mask: Black
+    model_note: Bare board and position markers only. Verify header and optical clearance.
+    mounting_note: Two slots and four small bores as cutouts. Fixing use unknown.
+    numbering: Across each row from left. Selector top down in same projected view.
+    orientation: D9 sensor up, three-pin device left.
+    pin_descriptions:
+        GND1: Upper ground contact
+        GND2: Lower ground contact
+        INT: Sensor interrupt output
+        IRD: Infrared LED return, usually open
+        RD: Red LED return, usually open
+        SCL: I2C clock
+        SDA: I2C data
+        SEL: Selector centre, state unknown
+        V18: Pull-up selector 1V8 side
+        V33: Pull-up selector 3V3 side
+        VIN: Supply input, limits unverified
+    pin_names:
+        GND1: GND
+        GND2: GND
+        V18: 1V8
+        V33: 3V3
+    pinout_note: Check supply limits, selector, ground and edge continuity before
+        use.
+    placement: D3 rear with X reflected, checked to D9.
+    row_order: Upper, lower, rear selector.
+    survey:
+    -   - Sensor
+        - MAX30102 per listing
+    -   - Interface
+        - I2C and interrupt
+    -   - Option
+        - Bare apertures
+    -   - Limits
+        - Supply unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller voltage statements conflict including 18V and 50V in prose. Do not use
+        as electrical ratings. Slot claim 0.5 x 8.5 mm needs physical confirmation.
+    item: '1005010646216333'
+    observations:
+    - Four small round holes in addition to slots. Gallery 3 shows fitted headers,
+        gallery 4 bare pads. Seller describes red and infrared emitters, I2C SDA/SCL
+        and interrupt.
+    - RD and IRD described as LED return nodes normally left disconnected, GND on
+        each row. Back has 1V8 and 3V3 by bus pull-up selector.
+    selected_variant: Single MAX30102 black module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Three Whales IC Store
+md5: 1272dd2b26cef5d2fb7c3dfffe4c3bb9
+md5_10: 1272dd2b26
+md5_10_upper: 1272DD2B26
+md5_5: 1272d
+md5_5_upper: 1272D
+md5_6: 1272dd
+md5_6_alpha: pwwtbe
+md5_6_alpha_legacy: pwwt
+md5_6_alpha_upper: PWWTBE
+md5_6_upper: 1272DD
+mounting_holes: []
+name: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102 Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102 Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102 Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102 Black
+    Pcb Aliexpress
+name_space: electronic breakout sensor optical reflective ppg i2c max30102 black pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL REFLECTIVE PPG I2C MAX30102 BLACK PCB
+    ALIEXPRESS
+observed_interface:
+    lower:
+    - VIN
+    - SDA
+    - SCL
+    - GND
+    reference: Gallery 2 rear face with heart upright, left to right
+    upper:
+    - GND
+    - RD
+    - IRD
+    - INT
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: bar notice enlist eternal
+            bip_39_4_word_underscore: bar_notice_enlist_eternal
+            breakout_outline:
+                cutouts:
+                -   -   - 1.15
+                        - 3.5
+                    -   to:
+                        - 1.65
+                        - 3.5
+                        via:
+                        - 1.4
+                        - 3.25
+                    -   - 1.65
+                        - 11.5
+                    -   to:
+                        - 1.15
+                        - 11.5
+                        via:
+                        - 1.4
+                        - 11.75
+                -   -   - 18.35
+                        - 3.5
+                    -   to:
+                        - 18.85
+                        - 3.5
+                        via:
+                        - 18.6
+                        - 3.25
+                    -   - 18.85
+                        - 11.5
+                    -   to:
+                        - 18.35
+                        - 11.5
+                        via:
+                        - 18.6
+                        - 11.75
+                -   center:
+                    - 4
+                    - 1.6
+                    diameter: 1.4
+                -   center:
+                    - 16
+                    - 1.6
+                    diameter: 1.4
+                -   center:
+                    - 16
+                    - 13.4
+                    diameter: 1.4
+                -   center:
+                    - 4
+                    - 13.4
+                    diameter: 1.4
+                outer:
+                -   - 1.8
+                    - 0
+                -   - 5.69
+                    - 0
+                -   to:
+                    - 6.69
+                    - 0
+                    via:
+                    - 6.19
+                    - 0.5
+                -   - 8.23
+                    - 0
+                -   to:
+                    - 9.23
+                    - 0
+                    via:
+                    - 8.73
+                    - 0.5
+                -   - 10.77
+                    - 0
+                -   to:
+                    - 11.77
+                    - 0
+                    via:
+                    - 11.27
+                    - 0.5
+                -   - 13.31
+                    - 0
+                -   to:
+                    - 14.31
+                    - 0
+                    via:
+                    - 13.81
+                    - 0.5
+                -   - 18.2
+                    - 0
+                -   to:
+                    - 20
+                    - 1.8
+                    via:
+                    - 19.472792
+                    - 0.527208
+                -   - 20
+                    - 13.2
+                -   to:
+                    - 18.2
+                    - 15
+                    via:
+                    - 19.472792
+                    - 14.472792
+                -   - 14.31
+                    - 15
+                -   to:
+                    - 13.31
+                    - 15
+                    via:
+                    - 13.81
+                    - 14.5
+                -   - 11.77
+                    - 15
+                -   to:
+                    - 10.77
+                    - 15
+                    via:
+                    - 11.27
+                    - 14.5
+                -   - 9.23
+                    - 15
+                -   to:
+                    - 8.23
+                    - 15
+                    via:
+                    - 8.73
+                    - 14.5
+                -   - 6.69
+                    - 15
+                -   to:
+                    - 5.69
+                    - 15
+                    via:
+                    - 6.19
+                    - 14.5
+                -   - 1.8
+                    - 15
+                -   to:
+                    - 0
+                    - 13.2
+                    via:
+                    - 0.527208
+                    - 14.472792
+                -   - 0
+                    - 1.8
+                -   to:
+                    - 1.8
+                    - 0
+                    via:
+                    - 0.527208
+                    - 0.527208
+            breakout_pcb_height: 15
+            breakout_pcb_width: 20
+            components:
+            -   item: Optical package
+                marking: MAX30102 per listing, exact silicon unverified
+                quantity: 1
+                status: unmatched
+            -   item: Three-pin device
+                marking: Appears 6SK5, possible regulator
+                quantity: 1
+                status: unmatched
+            -   item: Six-pin device
+                marking: Indistinct
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors
+                marking: Marking unclear
+                quantity: 3
+                status: unmatched
+            -   item: Capacitor-like chips
+                marking: Unmarked
+                quantity: 7
+                status: unmatched
+            -   item: Small chip
+                marking: Unclear
+                quantity: 1
+                status: unmatched
+            -   item: Header sites
+                marking: Four positions with adjacent scallops
+                quantity: 2
+                status: unmatched
+            -   item: Selector
+                marking: 1V8 and 3V3
+                quantity: 1
+                status: unmatched
+            coordinate_system: Sensor face, three-pin device left as D9. Millimetres
+                from top left with Y down. Reflect upright rear across X coordinates
+                only.
+            corner_radius_mm: 0
+            description: Reflective optical waveform breakout for educational use
+                with a central optical package and two rows of four pads.
+            directory: parts\electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+            electronics:
+                function: Educational reflective optical waveform sensor with red
+                    and infrared emitters, I2C and interrupt.
+                matching_notes: No verified optical package identity or land pattern.
+                    Standard four-way 2.54 mm headers appear plausible by pitch but
+                    drill, post and housing dimensions unknown. Side devices by lead
+                    count only.
+                placement_assumption: Bare board. Sensor window faces up.
+                unknowns: Verify actual supply, pull-up and LED circuits, selector
+                    default, component markings and optical standoff.
+            geometry_evidence:
+                contacts: D3 pitch means 2.54 and 2.56 mm, D9 about 2.63 on both.
+                    Prefer D3 for alignment, nominal 2.54. D3 selector intervals 0.87
+                    and 0.76 mm. Mirroring places selector by left resistor bank,
+                    consistent with small via near D9 [230,257] and D3 [433,296].
+                    Confirm face registration before wiring.
+                cutouts: Seller 0.5 x 8.5 mm slots, centred approximately 1.4 mm from
+                    sides in D3. Apparent width near 0.7 mm may include plating. Round
+                    bores span about 26 px in D3, estimated 1.4 mm, no fastener claim.
+                    Approximate 1 mm wide edge scallops at projected contact centres.
+                    Verify notch radii, plating and electrical continuity.
+                outline: Description image 5, 20 mm along header rows, 15 mm parallel
+                    to slots. Tolerance unspecified. D3 and D9 straight edge fits
+                    independently reproduce seller 8.5 mm slot length within 0.14
+                    mm. Allow 0.45 mm from blurred ends and edge fit, 3 px per pick.
+                    Thickness 1 mm assumed. Corner arcs roughly 1.8 mm from photo
+                    tangencies.
+            hole_diameter_mm: 1.4
+            identity_evidence: Only item, MAX30102 in title and pin descriptions.
+                Galleries 2 to 4 show black PCB with pulse legend, two long slots
+                and castellated edges. Distinct from gesture and interrupter sensors.
+            intake_queue_id: N164
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header sites
+                    label_edge: top
+                    location_basis: D3 joint centres with D9 front check. No verified
+                        drill or copper.
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 6.19
+                    - 2.53
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - INT
+                    - IRD
+                    - RD
+                    - GND1
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header sites
+                    label_edge: bottom
+                    location_basis: D3 joint centres with D9 front check. No verified
+                        drill or copper.
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 6.19
+                    - 12.47
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND2
+                    - SCL
+                    - SDA
+                    - VIN
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Selector
+                    label_edge: left
+                    location_basis: D3 rear selector centres, bridge state unknown.
+                    location_only: true
+                    marker_mm: 0.47
+                    pad1_mm:
+                    - 3.25
+                    - 8.97
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 0.81
+                    ref: J3
+                    signals:
+                    - V18
+                    - SEL
+                    - V33
+                kind: mixed
+                mask: Black
+                model_note: Bare board and position markers only. Verify header and
+                    optical clearance.
+                mounting_note: Two slots and four small bores as cutouts. Fixing use
+                    unknown.
+                numbering: Across each row from left. Selector top down in same projected
+                    view.
+                orientation: D9 sensor up, three-pin device left.
+                pin_descriptions:
+                    GND1: Upper ground contact
+                    GND2: Lower ground contact
+                    INT: Sensor interrupt output
+                    IRD: Infrared LED return, usually open
+                    RD: Red LED return, usually open
+                    SCL: I2C clock
+                    SDA: I2C data
+                    SEL: Selector centre, state unknown
+                    V18: Pull-up selector 1V8 side
+                    V33: Pull-up selector 3V3 side
+                    VIN: Supply input, limits unverified
+                pin_names:
+                    GND1: GND
+                    GND2: GND
+                    V18: 1V8
+                    V33: 3V3
+                pinout_note: Check supply limits, selector, ground and edge continuity
+                    before use.
+                placement: D3 rear with X reflected, checked to D9.
+                row_order: Upper, lower, rear selector.
+                survey:
+                -   - Sensor
+                    - MAX30102 per listing
+                -   - Interface
+                    - I2C and interrupt
+                -   - Option
+                    - Bare apertures
+                -   - Limits
+                    - Supply unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller voltage statements conflict including 18V and 50V in prose.
+                    Do not use as electrical ratings. Slot claim 0.5 x 8.5 mm needs
+                    physical confirmation.
+                item: '1005010646216333'
+                observations:
+                - Four small round holes in addition to slots. Gallery 3 shows fitted
+                    headers, gallery 4 bare pads. Seller describes red and infrared
+                    emitters, I2C SDA/SCL and interrupt.
+                - RD and IRD described as LED return nodes normally left disconnected,
+                    GND on each row. Back has 1V8 and 3V3 by bus pull-up selector.
+                selected_variant: Single MAX30102 black module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Three Whales IC Store
+            md5: 1272dd2b26cef5d2fb7c3dfffe4c3bb9
+            md5_6_alpha: pwwtbe
+            md5_6_alpha_legacy: pwwt
+            md5_6_alpha_upper: PWWTBE
+            mounting_holes: []
+            name: electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Optical Reflective Ppg I2C Max30102
+                Black Pcb Aliexpress
+            name_space: electronic breakout sensor optical reflective ppg i2c max30102
+                black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR OPTICAL REFLECTIVE PPG I2C MAX30102
+                BLACK PCB ALIEXPRESS
+            observed_interface:
+                lower:
+                - VIN
+                - SDA
+                - SCL
+                - GND
+                reference: Gallery 2 rear face with heart upright, left to right
+                upper:
+                - GND
+                - RD
+                - IRD
+                - INT
+            open_questions:
+            - Verify power and level paths, chip identity, header fit and spacing,
+                PCB thickness, radii, holes, slots and optical clearance.
+            part_number_aliexpress: '1005010646216333'
+            photo_metrology:
+                views:
+                -   error_px: 3
+                    face: rear
+                    image: D3 642 x 656 rear, pulse upright
+                    option: Single MAX30102 black module
+                    plane:
+                        check_span_mm: 8.5
+                        check_span_px:
+                        -   - 153
+                            - 264
+                        -   - 154
+                            - 410
+                        edge_samples_px:
+                            bottom:
+                            -   - 168
+                                - 465
+                            -   - 212
+                                - 465
+                            -   - 310
+                                - 466
+                            -   - 415
+                                - 466
+                            -   - 467
+                                - 466
+                            left:
+                            -   - 125
+                                - 242
+                            -   - 125
+                                - 338
+                            -   - 127
+                                - 432
+                            right:
+                            -   - 500
+                                - 245
+                            -   - 502
+                                - 334
+                            -   - 505
+                                - 430
+                            top:
+                            -   - 165
+                                - 208
+                            -   - 206
+                                - 208
+                            -   - 319
+                                - 209
+                            -   - 437
+                                - 209
+                            -   - 463
+                                - 209
+                        max_error_mm: 0.45
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 20
+                            - 0
+                        -   - 20
+                            - 15
+                        -   - 0
+                            - 15
+                    points_px:
+                        C3:
+                        - 423
+                        - 237
+                        C4:
+                        - 199
+                        - 236
+                        C5:
+                        - 201
+                        - 437
+                        C6:
+                        - 429
+                        - 439
+                        J1.1:
+                        - 383
+                        - 252
+                        J1.2:
+                        - 335
+                        - 252
+                        J1.3:
+                        - 287
+                        - 252
+                        J1.4:
+                        - 240
+                        - 252
+                        J2.1:
+                        - 387
+                        - 422
+                        J2.2:
+                        - 338
+                        - 422
+                        J2.3:
+                        - 290
+                        - 422
+                        J2.4:
+                        - 242
+                        - 422
+                        J3.1:
+                        - 442
+                        - 362
+                        J3.2:
+                        - 442
+                        - 377
+                        J3.3:
+                        - 442
+                        - 390
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                        J3:
+                            axis: y
+                            points:
+                            - J3.1
+                            - J3.2
+                            - J3.3
+                    source: D5 dimension arrows, seller slot length as held-out check.
+                -   error_px: 3
+                    face: front
+                    image: D9 640 x 699, 6S K5 device left
+                    option: Single MAX30102 black module
+                    plane:
+                        check_span_mm: 8.5
+                        check_span_px:
+                        -   - 135
+                            - 240
+                        -   - 131
+                            - 400
+                        edge_samples_px:
+                            bottom:
+                            -   - 161
+                                - 462
+                            -   - 210
+                                - 461
+                            -   - 310
+                                - 461
+                            -   - 417
+                                - 461
+                            -   - 508
+                                - 461
+                            left:
+                            -   - 113
+                                - 215
+                            -   - 109
+                                - 322
+                            -   - 106
+                                - 425
+                            right:
+                            -   - 537
+                                - 213
+                            -   - 548
+                                - 319
+                            -   - 558
+                                - 428
+                            top:
+                            -   - 165
+                                - 183
+                            -   - 206
+                                - 183
+                            -   - 320
+                                - 183
+                            -   - 437
+                                - 182
+                            -   - 484
+                                - 181
+                        max_error_mm: 0.45
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 20
+                            - 0
+                        -   - 20
+                            - 15
+                        -   - 0
+                            - 15
+                    points_px:
+                        C3:
+                        - 191
+                        - 209
+                        C4:
+                        - 454
+                        - 208
+                        C5:
+                        - 470
+                        - 427
+                        C6:
+                        - 189
+                        - 429
+                        J1.1:
+                        - 238
+                        - 226
+                        J1.2:
+                        - 294
+                        - 226
+                        J1.3:
+                        - 350
+                        - 226
+                        J1.4:
+                        - 406
+                        - 226
+                        J2.1:
+                        - 239
+                        - 412
+                        J2.2:
+                        - 299
+                        - 412
+                        J2.3:
+                        - 358
+                        - 412
+                        J2.4:
+                        - 417
+                        - 412
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                    source: D5 dimension arrows, seller slot length as held-out check.
+            sources:
+                listing: https://www.aliexpress.com/item/1005010646216333.html
+            study_geometry:
+                basis: D9 approximate plan envelopes with three-pin body left of optical
+                    module, six-pin right, capacitor bank upper right, resistor bank
+                    lower left. Heights, window, packages and marker relief illustrative.
+                boxes:
+                -   - Sensor
+                    - charcoal
+                    - 9.9
+                    - 7.45
+                    - 0
+                    - 3.55
+                    - 5.8
+                    - 1.5
+                -   - Window
+                    - graphite
+                    - 9.9
+                    - 7.95
+                    - 1.5
+                    - 1.7
+                    - 2.4
+                    - 0.08
+                -   - ThreePin
+                    - charcoal
+                    - 4.0
+                    - 5.8
+                    - 0
+                    - 2.9
+                    - 1.45
+                    - 1.1
+                -   - SixPin
+                    - charcoal
+                    - 15.65
+                    - 8.7
+                    - 0
+                    - 3.0
+                    - 1.55
+                    - 1.1
+                -   - Chip
+                    - graphite
+                    - 2.8
+                    - 9.9
+                    - 0
+                    - 0.55
+                    - 1
+                    - 0.5
+                -   - C1
+                    - ivory
+                    - 3.55
+                    - 3.9
+                    - 0
+                    - 1.6
+                    - 0.8
+                    - 0.75
+                -   - C2
+                    - ivory
+                    - 6.6
+                    - 6
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - C3
+                    - ivory
+                    - 13.0
+                    - 8.95
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - C4
+                    - ivory
+                    - 12.7
+                    - 5.65
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - C5
+                    - ivory
+                    - 14.05
+                    - 5.65
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - C6
+                    - ivory
+                    - 15.35
+                    - 5.65
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - C7
+                    - ivory
+                    - 16.65
+                    - 5.65
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.75
+                -   - R1
+                    - graphite
+                    - 4.3
+                    - 9.7
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.5
+                -   - R2
+                    - graphite
+                    - 5.6
+                    - 9.7
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.5
+                -   - R3
+                    - graphite
+                    - 6.95
+                    - 9.7
+                    - 0
+                    - 0.8
+                    - 1.6
+                    - 0.5
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Three Whales IC Store, single MAX30102. Visible review confirmed
+                    G2 markings and image identity for three distinct gallery and
+                    five useful description views. Generic specification and contradictory
+                    voltage prose cannot establish input limits.
+                - G2 and D3 pulse upright show GND RD IRD INT above VIN SDA SCL GND
+                    and a three-land selector beside 1V8 and 3V3. D5 gives dimensions
+                    and D9 shows the bare header option. D1 loose and G3 fitted headers
+                    are excluded from the envelope.
+                option: Single MAX30102 black module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: optical
+            taxonomy_5: reflective_ppg
+            taxonomy_6: i2c
+            taxonomy_7: max30102
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.0
+            title: MAX30102 reflective optical sensor
+            url_chat: ''
+            variant: Single MAX30102 black module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010646216333.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress
+open_questions:
+- Verify power and level paths, chip identity, header fit and spacing, PCB thickness,
+    radii, holes, slots and optical clearance.
+part_number_aliexpress: '1005010646216333'
+photo_metrology:
+    views:
+    -   error_px: 3
+        face: rear
+        image: D3 642 x 656 rear, pulse upright
+        option: Single MAX30102 black module
+        plane:
+            check_span_mm: 8.5
+            check_span_px:
+            -   - 153
+                - 264
+            -   - 154
+                - 410
+            edge_samples_px:
+                bottom:
+                -   - 168
+                    - 465
+                -   - 212
+                    - 465
+                -   - 310
+                    - 466
+                -   - 415
+                    - 466
+                -   - 467
+                    - 466
+                left:
+                -   - 125
+                    - 242
+                -   - 125
+                    - 338
+                -   - 127
+                    - 432
+                right:
+                -   - 500
+                    - 245
+                -   - 502
+                    - 334
+                -   - 505
+                    - 430
+                top:
+                -   - 165
+                    - 208
+                -   - 206
+                    - 208
+                -   - 319
+                    - 209
+                -   - 437
+                    - 209
+                -   - 463
+                    - 209
+            max_error_mm: 0.45
+            mm:
+            -   - 0
+                - 0
+            -   - 20
+                - 0
+            -   - 20
+                - 15
+            -   - 0
+                - 15
+        points_px:
+            C3:
+            - 423
+            - 237
+            C4:
+            - 199
+            - 236
+            C5:
+            - 201
+            - 437
+            C6:
+            - 429
+            - 439
+            J1.1:
+            - 383
+            - 252
+            J1.2:
+            - 335
+            - 252
+            J1.3:
+            - 287
+            - 252
+            J1.4:
+            - 240
+            - 252
+            J2.1:
+            - 387
+            - 422
+            J2.2:
+            - 338
+            - 422
+            J2.3:
+            - 290
+            - 422
+            J2.4:
+            - 242
+            - 422
+            J3.1:
+            - 442
+            - 362
+            J3.2:
+            - 442
+            - 377
+            J3.3:
+            - 442
+            - 390
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+            J3:
+                axis: y
+                points:
+                - J3.1
+                - J3.2
+                - J3.3
+        source: D5 dimension arrows, seller slot length as held-out check.
+    -   error_px: 3
+        face: front
+        image: D9 640 x 699, 6S K5 device left
+        option: Single MAX30102 black module
+        plane:
+            check_span_mm: 8.5
+            check_span_px:
+            -   - 135
+                - 240
+            -   - 131
+                - 400
+            edge_samples_px:
+                bottom:
+                -   - 161
+                    - 462
+                -   - 210
+                    - 461
+                -   - 310
+                    - 461
+                -   - 417
+                    - 461
+                -   - 508
+                    - 461
+                left:
+                -   - 113
+                    - 215
+                -   - 109
+                    - 322
+                -   - 106
+                    - 425
+                right:
+                -   - 537
+                    - 213
+                -   - 548
+                    - 319
+                -   - 558
+                    - 428
+                top:
+                -   - 165
+                    - 183
+                -   - 206
+                    - 183
+                -   - 320
+                    - 183
+                -   - 437
+                    - 182
+                -   - 484
+                    - 181
+            max_error_mm: 0.45
+            mm:
+            -   - 0
+                - 0
+            -   - 20
+                - 0
+            -   - 20
+                - 15
+            -   - 0
+                - 15
+        points_px:
+            C3:
+            - 191
+            - 209
+            C4:
+            - 454
+            - 208
+            C5:
+            - 470
+            - 427
+            C6:
+            - 189
+            - 429
+            J1.1:
+            - 238
+            - 226
+            J1.2:
+            - 294
+            - 226
+            J1.3:
+            - 350
+            - 226
+            J1.4:
+            - 406
+            - 226
+            J2.1:
+            - 239
+            - 412
+            J2.2:
+            - 299
+            - 412
+            J2.3:
+            - 358
+            - 412
+            J2.4:
+            - 417
+            - 412
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+        source: D5 dimension arrows, seller slot length as held-out check.
+sources:
+    listing: https://www.aliexpress.com/item/1005010646216333.html
+study_geometry:
+    basis: D9 approximate plan envelopes with three-pin body left of optical module,
+        six-pin right, capacitor bank upper right, resistor bank lower left. Heights,
+        window, packages and marker relief illustrative.
+    boxes:
+    -   - Sensor
+        - charcoal
+        - 9.9
+        - 7.45
+        - 0
+        - 3.55
+        - 5.8
+        - 1.5
+    -   - Window
+        - graphite
+        - 9.9
+        - 7.95
+        - 1.5
+        - 1.7
+        - 2.4
+        - 0.08
+    -   - ThreePin
+        - charcoal
+        - 4.0
+        - 5.8
+        - 0
+        - 2.9
+        - 1.45
+        - 1.1
+    -   - SixPin
+        - charcoal
+        - 15.65
+        - 8.7
+        - 0
+        - 3.0
+        - 1.55
+        - 1.1
+    -   - Chip
+        - graphite
+        - 2.8
+        - 9.9
+        - 0
+        - 0.55
+        - 1
+        - 0.5
+    -   - C1
+        - ivory
+        - 3.55
+        - 3.9
+        - 0
+        - 1.6
+        - 0.8
+        - 0.75
+    -   - C2
+        - ivory
+        - 6.6
+        - 6
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - C3
+        - ivory
+        - 13.0
+        - 8.95
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - C4
+        - ivory
+        - 12.7
+        - 5.65
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - C5
+        - ivory
+        - 14.05
+        - 5.65
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - C6
+        - ivory
+        - 15.35
+        - 5.65
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - C7
+        - ivory
+        - 16.65
+        - 5.65
+        - 0
+        - 0.8
+        - 1.6
+        - 0.75
+    -   - R1
+        - graphite
+        - 4.3
+        - 9.7
+        - 0
+        - 0.8
+        - 1.6
+        - 0.5
+    -   - R2
+        - graphite
+        - 5.6
+        - 9.7
+        - 0
+        - 0.8
+        - 1.6
+        - 0.5
+    -   - R3
+        - graphite
+        - 6.95
+        - 9.7
+        - 0
+        - 0.8
+        - 1.6
+        - 0.5
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Three Whales IC Store, single MAX30102. Visible review confirmed G2 markings
+        and image identity for three distinct gallery and five useful description
+        views. Generic specification and contradictory voltage prose cannot establish
+        input limits.
+    - G2 and D3 pulse upright show GND RD IRD INT above VIN SDA SCL GND and a three-land
+        selector beside 1V8 and 3V3. D5 gives dimensions and D9 shows the bare header
+        option. D1 loose and G3 fitted headers are excluded from the envelope.
+    option: Single MAX30102 black module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: optical
+taxonomy_4_capital: Optical
+taxonomy_4_first_letter: o
+taxonomy_4_first_letter_upper: O
+taxonomy_4_length_1: o
+taxonomy_4_length_2: op
+taxonomy_4_length_3: opt
+taxonomy_4_length_4: opti
+taxonomy_4_length_5: optic
+taxonomy_4_upper: OPTICAL
+taxonomy_4_upper_length_1: O
+taxonomy_4_upper_length_2: OP
+taxonomy_4_upper_length_3: OPT
+taxonomy_4_upper_length_4: OPTI
+taxonomy_4_upper_length_5: OPTIC
+taxonomy_5: reflective_ppg
+taxonomy_5_capital: Reflective Ppg
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: re
+taxonomy_5_length_3: ref
+taxonomy_5_length_4: refl
+taxonomy_5_length_5: refle
+taxonomy_5_upper: REFLECTIVE_PPG
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RE
+taxonomy_5_upper_length_3: REF
+taxonomy_5_upper_length_4: REFL
+taxonomy_5_upper_length_5: REFLE
+taxonomy_6: i2c
+taxonomy_6_capital: I2C
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2c
+taxonomy_6_length_4: i2c
+taxonomy_6_length_5: i2c
+taxonomy_6_upper: I2C
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2C
+taxonomy_6_upper_length_4: I2C
+taxonomy_6_upper_length_5: I2C
+taxonomy_7: max30102
+taxonomy_7_capital: Max30102
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: ma
+taxonomy_7_length_3: max
+taxonomy_7_length_4: max3
+taxonomy_7_length_5: max30
+taxonomy_7_upper: MAX30102
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MA
+taxonomy_7_upper_length_3: MAX
+taxonomy_7_upper_length_4: MAX3
+taxonomy_7_upper_length_5: MAX30
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.0
+title: MAX30102 reflective optical sensor
+url_chat: ''
+variant: Single MAX30102 black module
+webpage_aliexpress: https://www.aliexpress.com/item/1005010646216333.html

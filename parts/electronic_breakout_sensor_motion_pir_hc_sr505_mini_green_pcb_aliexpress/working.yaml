@@ -1,0 +1,636 @@
+bip_39_2_word_array:
+- north
+- conduct
+bip_39_2_word_no_space: northconduct
+bip_39_2_word_space: north conduct
+bip_39_2_word_underscore: north_conduct
+bip_39_3_word_array:
+- north
+- conduct
+- motion
+bip_39_3_word_no_space: northconductmotion
+bip_39_3_word_space: north conduct motion
+bip_39_3_word_underscore: north_conduct_motion
+bip_39_4_word_array:
+- north
+- conduct
+- motion
+- fresh
+bip_39_4_word_no_space: northconductmotionfresh
+bip_39_4_word_space: north conduct motion fresh
+bip_39_4_word_underscore: north_conduct_motion_fresh
+bip_39_full_array:
+- north
+- conduct
+- motion
+- fresh
+- inspire
+- mule
+- still
+- stumble
+- sausage
+- bullet
+- million
+- action
+bip_39_full_no_space: northconductmotionfreshinspiremulestillstumblesausagebulletmillionaction
+bip_39_full_space: north conduct motion fresh inspire mule still stumble sausage bullet
+    million action
+bip_39_full_underscore: north_conduct_motion_fresh_inspire_mule_still_stumble_sausage_bullet_million_action
+breakout_pcb_height: 23
+breakout_pcb_width: 10
+components:
+-   item: Header
+    marking: Right angle three posts
+    quantity: 1
+    status: unmatched
+-   item: PIR detector
+    marking: Axial dome, S and D+
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: Eight leads, unreadable code
+    quantity: 1
+    status: unmatched
+-   item: Capacitors
+    marking: Two tan polarised packages
+    quantity: 2
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Slim passive infrared motion sensor with an end-mounted dome and a right-angle
+    three-pin header.
+directory: parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+electronics:
+    function: Slim passive infrared motion sensor with an end-mounted dome and a right-angle
+        three-pin header.
+    lens:
+        axis: Along negative Y from top edge, centred approximately x=5 mm. Height
+            and axial setback unknown. Dome omitted from rectangular envelopes.
+        diameter_mm: 10
+    matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin
+        candidate. Tail and insulator dimensions uncertain. Rear modification excluded.
+    placement_assumption: Two tan parts up, dome at top facing out along board, bent
+        posts project down.
+    unknowns: Verify outer polarity, lens clearance and delivered delay.
+geometry_evidence: "Description 1 explicitly gives PCB dimensions 10 \xD7 23 mm. Lens\
+    \ up, pins down. Seller nominal, tolerance unknown. Lens diameter separate. Rapid\
+    \ 78-4110 page 1 embedded 1180 x 952 graphic. Rear crop origin (360,715). Measured\
+    \ across short edge y44 to 195. Joints (343,82), (343,120), (343,158), header\
+    \ end x361. Approx 3 px reading error. Span 76/151 x 10 gives 5.03 mm and setback\
+    \ 18/151 x 10 gives 1.19 mm. Use 2.54 nominal. Cropped lens end excluded from\
+    \ scale. Primary image shows centred strip. Assume square corners, 1.6 mm laminate.\
+    \ Header projects roughly 7 mm from board and axial dome about 10 mm beyond opposite\
+    \ end, illustrative only."
+id: electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+identity_evidence: Single 1pcs choice and SR505 silk in gallery 2. Long green PCB
+    with an eight-lead package and two tan parts between lens and pins distinguishes
+    it from the short AM312 carrier and the adjustable blue HC-SR501.
+intake_queue_id: N171
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: Rapid rear comparison. Outer polarities conditional, middle
+            output per interface diagram.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 2.46
+        - 21.81
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - OUT
+        - VCC
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No distinct fixing holes visible. Keep lens clear.
+    numbering: Local positions in physical order.
+    orientation: Two tan parts up, dome at top facing out along board, bent posts
+        project down.
+    pin_descriptions:
+        GND: Likely negative supply, verify
+        OUT: Motion signal, active high
+        VCC: Likely positive supply, verify
+    pinout_note: Verify outer polarity, lens clearance and delivered delay.
+    placement: Two tan parts up, dome at top facing out along board, bent posts project
+        down.
+    row_order: Left to right with dome above IC. Reverse polarity marks projected
+        through board.
+    survey:
+    -   - Sensor
+        - Passive infrared
+    -   - Output
+        - Retriggerable
+    -   - Delay
+        - Seller nominal 8 s
+    -   - Lens
+        - 10 mm diameter
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Idle current below 50 \xB5A in text versus below 60 \xB5A in table."
+    item: '1005012353861330'
+    observations:
+    - Gallery 1 and 2 share a picture. Dome at one end, bent pins at the other. D+
+        and S near the lens are not connector legends. No trimmer visible.
+    - "Description panel 1 states 4.5\u201320 V, high 3.3 V and low 0 V, retriggerable\
+        \ with nominal 8 s delay \xB130%, 10 mm lens diameter and range within 3 m."
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before CAD.
+    store: Suzpng Limited Store
+md5: 9645da412e675522b576bdbfa3c63281
+md5_10: 9645da412e
+md5_10_upper: 9645DA412E
+md5_5: 9645d
+md5_5_upper: 9645D
+md5_6: 9645da
+md5_6_alpha: 5v2zer
+md5_6_alpha_legacy: 5v2ze
+md5_6_alpha_upper: 5V2ZER
+md5_6_upper: 9645DA
+mounting_holes: []
+name: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green Pcb Aliexpress
+name_space: electronic breakout sensor motion pir hc sr505 mini green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR HC SR505 MINI GREEN PCB ALIEXPRESS
+observed_interface:
+    header: Three bent pins opposite lens, function order unknown.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: north conduct motion fresh
+            bip_39_4_word_underscore: north_conduct_motion_fresh
+            breakout_pcb_height: 23
+            breakout_pcb_width: 10
+            components:
+            -   item: Header
+                marking: Right angle three posts
+                quantity: 1
+                status: unmatched
+            -   item: PIR detector
+                marking: Axial dome, S and D+
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: Eight leads, unreadable code
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors
+                marking: Two tan polarised packages
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Slim passive infrared motion sensor with an end-mounted dome
+                and a right-angle three-pin header.
+            directory: parts\electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+            electronics:
+                function: Slim passive infrared motion sensor with an end-mounted
+                    dome and a right-angle three-pin header.
+                lens:
+                    axis: Along negative Y from top edge, centred approximately x=5
+                        mm. Height and axial setback unknown. Dome omitted from rectangular
+                        envelopes.
+                    diameter_mm: 10
+                matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_3_pin
+                    candidate. Tail and insulator dimensions uncertain. Rear modification
+                    excluded.
+                placement_assumption: Two tan parts up, dome at top facing out along
+                    board, bent posts project down.
+                unknowns: Verify outer polarity, lens clearance and delivered delay.
+            geometry_evidence: "Description 1 explicitly gives PCB dimensions 10 \xD7\
+                \ 23 mm. Lens up, pins down. Seller nominal, tolerance unknown. Lens\
+                \ diameter separate. Rapid 78-4110 page 1 embedded 1180 x 952 graphic.\
+                \ Rear crop origin (360,715). Measured across short edge y44 to 195.\
+                \ Joints (343,82), (343,120), (343,158), header end x361. Approx 3\
+                \ px reading error. Span 76/151 x 10 gives 5.03 mm and setback 18/151\
+                \ x 10 gives 1.19 mm. Use 2.54 nominal. Cropped lens end excluded\
+                \ from scale. Primary image shows centred strip. Assume square corners,\
+                \ 1.6 mm laminate. Header projects roughly 7 mm from board and axial\
+                \ dome about 10 mm beyond opposite end, illustrative only."
+            identity_evidence: Single 1pcs choice and SR505 silk in gallery 2. Long
+                green PCB with an eight-lead package and two tan parts between lens
+                and pins distinguishes it from the short AM312 carrier and the adjustable
+                blue HC-SR501.
+            intake_queue_id: N171
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: Rapid rear comparison. Outer polarities conditional,
+                        middle output per interface diagram.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 2.46
+                    - 21.81
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - OUT
+                    - VCC
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No distinct fixing holes visible. Keep lens clear.
+                numbering: Local positions in physical order.
+                orientation: Two tan parts up, dome at top facing out along board,
+                    bent posts project down.
+                pin_descriptions:
+                    GND: Likely negative supply, verify
+                    OUT: Motion signal, active high
+                    VCC: Likely positive supply, verify
+                pinout_note: Verify outer polarity, lens clearance and delivered delay.
+                placement: Two tan parts up, dome at top facing out along board, bent
+                    posts project down.
+                row_order: Left to right with dome above IC. Reverse polarity marks
+                    projected through board.
+                survey:
+                -   - Sensor
+                    - Passive infrared
+                -   - Output
+                    - Retriggerable
+                -   - Delay
+                    - Seller nominal 8 s
+                -   - Lens
+                    - 10 mm diameter
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Idle current below 50 \xB5A in text versus below 60 \xB5A in table."
+                item: '1005012353861330'
+                observations:
+                - Gallery 1 and 2 share a picture. Dome at one end, bent pins at the
+                    other. D+ and S near the lens are not connector legends. No trimmer
+                    visible.
+                - "Description panel 1 states 4.5\u201320 V, high 3.3 V and low 0\
+                    \ V, retriggerable with nominal 8 s delay \xB130%, 10 mm lens\
+                    \ diameter and range within 3 m."
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before CAD.
+                store: Suzpng Limited Store
+            md5: 9645da412e675522b576bdbfa3c63281
+            md5_6_alpha: 5v2zer
+            md5_6_alpha_legacy: 5v2ze
+            md5_6_alpha_upper: 5V2ZER
+            mounting_holes: []
+            name: electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Motion Pir Hc Sr505 Mini Green
+                Pcb Aliexpress
+            name_space: electronic breakout sensor motion pir hc sr505 mini green
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MOTION PIR HC SR505 MINI GREEN
+                PCB ALIEXPRESS
+            observed_interface:
+                header: Three bent pins opposite lens, function order unknown.
+            open_questions:
+            - Confirm header solder centres and pin order from rear, IC code, exact
+                board and lens clearances and delivered delay.
+            part_number_aliexpress: '1005012353861330'
+            seller_manual:
+                status: 2026-12-31 same link in live item, document unavailable to
+                    research tool. No manual data transferred.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S9a5bbbbab1ac47ce8db3607aa9ff6bb6q.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012353861330.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Controller
+                    - charcoal
+                    - 5
+                    - 8.8
+                    - 0
+                    - 5
+                    - 4
+                    - 1.6
+                -   - C1
+                    - amber
+                    - 5
+                    - 14.35
+                    - 0
+                    - 4.2
+                    - 2.65
+                    - 1.9
+                -   - C2
+                    - amber
+                    - 5
+                    - 18.1
+                    - 0
+                    - 4.2
+                    - 2.65
+                    - 1.9
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Suzpng Limited Store, 1pcs. G1 and G2 repeat S42b519a1a7f. SR505,
+                    S and D+ silk, eight leads, two tan parts and a bent male row.
+                    Expanded description panel Scbeb2ffdf76 states 10 x 23 mm PCB
+                    and 10 mm lens. Three drawing-only contacts.
+                - Seller reports retriggerable high output. Standby limit differs
+                    between text and table. Do not treat D+ by detector as connector
+                    pin legend.
+                option: 1pcs
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Verify minus with meter and check pin legend on sample
+                    before applying power.
+                option: 1pcs
+                primary: https://www.aliexpress.com/item/1005012353861330.html
+                question: Hidden underside header joints and orientation
+                sources:
+                -   finding: DC Load Project 3 image is a modified reverse. Top minus
+                        and bottom plus with pins right, D+ near lower edge. With
+                        dome up, project rear once to front. Interface diagram alone
+                        does not identify face.
+                    match: Rapid 78-4110 p1. Same narrow green HC-SR505, axial dome,
+                        eight leads, two tan capacitors, bent strip and S and D+ detector
+                        marks. Primary silk prefix differs.
+                    status: matched
+                    url: https://static.rapidonline.com/pdf/78-4110_v1.pdf
+                    use: Use physical row and provisional polarity only. Ignore modification
+                        and unrelated component values.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: motion
+            taxonomy_5: pir
+            taxonomy_6: hc_sr505
+            taxonomy_7: mini
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HC-SR505 mini PIR motion sensor
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012353861330.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress
+open_questions:
+- Confirm header solder centres and pin order from rear, IC code, exact board and
+    lens clearances and delivered delay.
+part_number_aliexpress: '1005012353861330'
+seller_manual:
+    status: 2026-12-31 same link in live item, document unavailable to research tool.
+        No manual data transferred.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S9a5bbbbab1ac47ce8db3607aa9ff6bb6q.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012353861330.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Controller
+        - charcoal
+        - 5
+        - 8.8
+        - 0
+        - 5
+        - 4
+        - 1.6
+    -   - C1
+        - amber
+        - 5
+        - 14.35
+        - 0
+        - 4.2
+        - 2.65
+        - 1.9
+    -   - C2
+        - amber
+        - 5
+        - 18.1
+        - 0
+        - 4.2
+        - 2.65
+        - 1.9
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Suzpng Limited Store, 1pcs. G1 and G2 repeat S42b519a1a7f. SR505, S and D+ silk,
+        eight leads, two tan parts and a bent male row. Expanded description panel
+        Scbeb2ffdf76 states 10 x 23 mm PCB and 10 mm lens. Three drawing-only contacts.
+    - Seller reports retriggerable high output. Standby limit differs between text
+        and table. Do not treat D+ by detector as connector pin legend.
+    option: 1pcs
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Verify minus with meter and check pin legend on sample before applying
+        power.
+    option: 1pcs
+    primary: https://www.aliexpress.com/item/1005012353861330.html
+    question: Hidden underside header joints and orientation
+    sources:
+    -   finding: DC Load Project 3 image is a modified reverse. Top minus and bottom
+            plus with pins right, D+ near lower edge. With dome up, project rear once
+            to front. Interface diagram alone does not identify face.
+        match: Rapid 78-4110 p1. Same narrow green HC-SR505, axial dome, eight leads,
+            two tan capacitors, bent strip and S and D+ detector marks. Primary silk
+            prefix differs.
+        status: matched
+        url: https://static.rapidonline.com/pdf/78-4110_v1.pdf
+        use: Use physical row and provisional polarity only. Ignore modification and
+            unrelated component values.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: motion
+taxonomy_4_capital: Motion
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moti
+taxonomy_4_length_5: motio
+taxonomy_4_upper: MOTION
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTI
+taxonomy_4_upper_length_5: MOTIO
+taxonomy_5: pir
+taxonomy_5_capital: Pir
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pi
+taxonomy_5_length_3: pir
+taxonomy_5_length_4: pir
+taxonomy_5_length_5: pir
+taxonomy_5_upper: PIR
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PI
+taxonomy_5_upper_length_3: PIR
+taxonomy_5_upper_length_4: PIR
+taxonomy_5_upper_length_5: PIR
+taxonomy_6: hc_sr505
+taxonomy_6_capital: Hc Sr505
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hc
+taxonomy_6_length_3: hc_
+taxonomy_6_length_4: hc_s
+taxonomy_6_length_5: hc_sr
+taxonomy_6_upper: HC_SR505
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HC
+taxonomy_6_upper_length_3: HC_
+taxonomy_6_upper_length_4: HC_S
+taxonomy_6_upper_length_5: HC_SR
+taxonomy_7: mini
+taxonomy_7_capital: Mini
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mi
+taxonomy_7_length_3: min
+taxonomy_7_length_4: mini
+taxonomy_7_length_5: mini
+taxonomy_7_upper: MINI
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MI
+taxonomy_7_upper_length_3: MIN
+taxonomy_7_upper_length_4: MINI
+taxonomy_7_upper_length_5: MINI
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-SR505 mini PIR motion sensor
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005012353861330.html
