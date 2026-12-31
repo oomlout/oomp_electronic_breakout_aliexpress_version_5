@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[TPS61088 step-up board, 9 V option](../../../../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/working.yaml)**<br>
-40 × 22 mm · Listing only
+**[TPS61088 step-up board, 9 V option](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/)**<br>
+40 × 22 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/"><img width="330" alt="TPS61088 step-up board, 9 V option" src="../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/working.yaml) · `electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/README_AI.md)

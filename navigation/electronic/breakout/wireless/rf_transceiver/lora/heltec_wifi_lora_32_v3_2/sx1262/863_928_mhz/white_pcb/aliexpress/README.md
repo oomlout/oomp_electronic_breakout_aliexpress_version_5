@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml)**<br>
-50.2 × 25.5 mm · Listing only
+**[Heltec WiFi LoRa 32 V3.2, 863–928 MHz](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/)**<br>
+50.2 × 25.5 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/"><img width="330" alt="Heltec WiFi LoRa 32 V3.2, 863–928 MHz" src="../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml) · `electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/README_AI.md)

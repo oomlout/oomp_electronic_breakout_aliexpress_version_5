@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[GY-906 BAA infrared temperature sensor](../../../../../../../../../../../config/part_details/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/working.yaml)**<br>
-11.7 × 16.7 mm · Listing only
+**[GY-906 BAA infrared temperature sensor](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/)**<br>
+11.7 × 16.7 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/"><img width="330" alt="GY-906 BAA infrared temperature sensor" src="../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/working.yaml) · `electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/README_AI.md)

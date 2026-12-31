@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
-**[HC-SR505 mini PIR motion sensor](../../../../../../../../../../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml)**<br>
-10 × 23 mm · Listing only
+**[HC-SR505 mini PIR motion sensor](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/)**<br>
+10 × 23 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/"><img width="330" alt="HC-SR505 mini PIR motion sensor" src="../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml) · `electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../parts/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/README_AI.md)

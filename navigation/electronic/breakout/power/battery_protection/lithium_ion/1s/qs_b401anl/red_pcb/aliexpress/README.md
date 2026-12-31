@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
-**[QS-B401ANL 1S Li-ion protection board](../../../../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/working.yaml)**<br>
-23.6 × 11.3 mm · Listing only
+**[QS-B401ANL 1S Li-ion protection board](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/)**<br>
+23.6 × 11.3 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/"><img width="330" alt="QS-B401ANL 1S Li-ion protection board" src="../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/working.yaml) · `electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/README_AI.md)

@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
-**[5 V 1 A inductive receiver board](../../../../../../../../../../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml)**<br>
-23.5 × 10 mm · Listing only
+**[5 V 1 A inductive receiver board](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/)**<br>
+23.5 × 10 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/"><img width="330" alt="5 V 1 A inductive receiver board" src="../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml) · `electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/README_AI.md)

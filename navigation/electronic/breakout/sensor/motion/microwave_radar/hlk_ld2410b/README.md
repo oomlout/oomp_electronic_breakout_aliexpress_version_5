@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [HLK-LD2410B radar with header](../../../../../../../config/part_details/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress/working.yaml)<br>35 × 7 mm · [Record](with_pin/blue_pcb/aliexpress/) | Listing only |
+|  | [HLK-LD2410B radar with header](../../../../../../../parts/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress/)<br>35 × 7 mm · [Record](with_pin/blue_pcb/aliexpress/) | Listing only |

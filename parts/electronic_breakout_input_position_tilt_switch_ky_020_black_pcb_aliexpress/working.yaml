@@ -1,0 +1,964 @@
+bip_39_2_word_array:
+- harbor
+- account
+bip_39_2_word_no_space: harboraccount
+bip_39_2_word_space: harbor account
+bip_39_2_word_underscore: harbor_account
+bip_39_3_word_array:
+- harbor
+- account
+- sponsor
+bip_39_3_word_no_space: harboraccountsponsor
+bip_39_3_word_space: harbor account sponsor
+bip_39_3_word_underscore: harbor_account_sponsor
+bip_39_4_word_array:
+- harbor
+- account
+- sponsor
+- increase
+bip_39_4_word_no_space: harboraccountsponsorincrease
+bip_39_4_word_space: harbor account sponsor increase
+bip_39_4_word_underscore: harbor_account_sponsor_increase
+bip_39_full_array:
+- harbor
+- account
+- sponsor
+- increase
+- patrol
+- draw
+- middle
+- dolphin
+- entire
+- lion
+- swear
+- picture
+bip_39_full_no_space: harboraccountsponsorincreasepatroldrawmiddledolphinentirelionswearpicture
+bip_39_full_space: harbor account sponsor increase patrol draw middle dolphin entire
+    lion swear picture
+bip_39_full_underscore: harbor_account_sponsor_increase_patrol_draw_middle_dolphin_entire_lion_swear_picture
+breakout_outline:
+    cutouts:
+    -   center:
+        - 3.52
+        - 7.97
+        diameter: 2.45
+    -   center:
+        - 11.61
+        - 8
+        diameter: 2.45
+    outer:
+    -   - 0
+        - 0
+    -   - 15
+        - 0
+    -   - 15
+        - 18.5
+    -   - 0
+        - 18.5
+breakout_pcb_height: 18.5
+breakout_pcb_width: 15
+components:
+-   item: Header
+    marking: Right angle 3
+    quantity: 1
+    status: unmatched
+-   item: Switch
+    marking: Diagonal blue red ends
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: R1 likely 103
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Six apparent spare plated sites
+    quantity: 6
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Black tilt input with a diagonal blue switch, R1 and three right-angle
+    pins.
+directory: parts/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+electronics:
+    function: Black tilt input with a diagonal blue switch, R1 and three right-angle
+        pins.
+    matching_notes: Approximate switch envelope. Two actual switch legs excluded from
+        spare sites. Do not assume extra sites connected.
+    placement_assumption: A up, right angle header exits bottom on front.
+    unknowns: Check centre pin and bias, verify switch state.
+geometry_evidence: Seller 15 mm width. G1 near normal, aspect 241 by 299 px gives
+    18.6. Board to pin end about 25 vs 24 stated. Comparison 15.875 by 19.05. Adopt
+    15 x 18.5 approximate, no tolerance. Outer bores about 36 px. Thickness 1.6 assumed.
+hole_diameter_mm: 2.25
+id: electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+id_no_class: electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+id_no_size: electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+id_no_type: electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+identity_evidence: Black option, G4 matches G1 and the expanded KY-020 title and model
+    details. The blue switch with red ends distinguishes this design from the KY-004
+    button and KY-003 Hall board on similar carriers.
+intake_queue_id: N234
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G1 plastic base midpoint. Pitch nominal, hidden joints.
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 4.96
+        - 16.54
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - S
+        - MID
+        - GND
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 3.6
+        - 0.78
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J2
+        signals:
+        - P1
+        size_mm:
+        - 1.18
+        - 1.18
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.26
+        - 0.76
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J3
+        signals:
+        - P2
+        size_mm:
+        - 1.18
+        - 1.18
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 9.82
+        - 4.4
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J4
+        signals:
+        - P3
+        size_mm:
+        - 1.18
+        - 1.18
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 5.15
+        - 11.07
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J5
+        signals:
+        - P4
+        size_mm:
+        - 1.18
+        - 1.18
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 3.55
+        - 13.8
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J6
+        signals:
+        - P5
+        size_mm:
+        - 1.18
+        - 1.18
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.4
+        - 13.79
+        pads:
+        - 1
+        pitch_mm: 1.18
+        ref: J7
+        signals:
+        - P6
+        size_mm:
+        - 1.18
+        - 1.18
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: G1 six shiny spare positions. Round markers including incomplete
+        rings near A. Verify continuity and occupancy on reverse.
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Outer holes likely mechanical. Inner pair unused openings. Check
+        plating.
+    numbering: Local positions in physical order.
+    orientation: A up, right angle header exits bottom on front.
+    pin_descriptions:
+        GND: Minus return
+        MID: Likely supply, check
+        P1: Spare site 1 unknown
+        P2: Spare site 2 unknown
+        P3: Spare site 3 unknown
+        P4: Spare site 4 unknown
+        P5: Spare site 5 unknown
+        P6: Spare site 6 unknown
+        S: Tilt signal
+    pinout_note: Check centre pin and bias, verify switch state.
+    placement: A up, right angle header exits bottom on front.
+    row_order: Header across then spares by height.
+    survey:
+    -   - Type
+        - KY-020
+    -   - Switch
+        - Tilt
+    -   - R1
+        - 103 likely
+    -   - Pitch
+        - Assumed 2.54
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005013524111289'
+    observations:
+    - G1 with header below shows S at left, no clear centre legend, minus at right.
+        A is printed on the opposite edge. R1 appears marked 103.
+    - "Seller gives hand-measured 24 \xD7 15 \xD7 7 mm size without identifying PCB\
+        \ boundaries. Pins extend well beyond the board. Two large lateral holes and\
+        \ several smaller pads are visible."
+    selected_variant: Black
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105738266 Store
+md5: 69003349b95a1284e312064b90476e52
+md5_10: 69003349b9
+md5_10_upper: 69003349B9
+md5_5: '69003'
+md5_5_upper: '69003'
+md5_6: '690033'
+md5_6_alpha: 43ho3q
+md5_6_alpha_legacy: 43ho3
+md5_6_alpha_upper: 43HO3Q
+md5_6_upper: '690033'
+mounting_holes:
+-   - -5.79
+    - 4.65
+-   - 5.79
+    - 4.7
+name: Electronic Breakout Input Position Tilt Switch Ky 020 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Input Position Tilt Switch Ky 020 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Input Position Tilt Switch Ky 020 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Input Position Tilt Switch Ky 020 Black Pcb Aliexpress
+name_proper: Electronic Breakout Input Position Tilt Switch Ky 020 Black Pcb Aliexpress
+name_space: electronic breakout input position tilt switch ky 020 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT POSITION TILT SWITCH KY 020 BLACK PCB ALIEXPRESS
+observed_interface:
+    reference: G1 switch side, pins down, left to right
+    row:
+    - S
+    - null
+    - '-'
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: harbor account sponsor increase
+            bip_39_4_word_underscore: harbor_account_sponsor_increase
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 3.52
+                    - 7.97
+                    diameter: 2.45
+                -   center:
+                    - 11.61
+                    - 8
+                    diameter: 2.45
+                outer:
+                -   - 0
+                    - 0
+                -   - 15
+                    - 0
+                -   - 15
+                    - 18.5
+                -   - 0
+                    - 18.5
+            breakout_pcb_height: 18.5
+            breakout_pcb_width: 15
+            components:
+            -   item: Header
+                marking: Right angle 3
+                quantity: 1
+                status: unmatched
+            -   item: Switch
+                marking: Diagonal blue red ends
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: R1 likely 103
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Six apparent spare plated sites
+                quantity: 6
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Black tilt input with a diagonal blue switch, R1 and three
+                right-angle pins.
+            directory: parts\electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+            electronics:
+                function: Black tilt input with a diagonal blue switch, R1 and three
+                    right-angle pins.
+                matching_notes: Approximate switch envelope. Two actual switch legs
+                    excluded from spare sites. Do not assume extra sites connected.
+                placement_assumption: A up, right angle header exits bottom on front.
+                unknowns: Check centre pin and bias, verify switch state.
+            geometry_evidence: Seller 15 mm width. G1 near normal, aspect 241 by 299
+                px gives 18.6. Board to pin end about 25 vs 24 stated. Comparison
+                15.875 by 19.05. Adopt 15 x 18.5 approximate, no tolerance. Outer
+                bores about 36 px. Thickness 1.6 assumed.
+            hole_diameter_mm: 2.25
+            identity_evidence: Black option, G4 matches G1 and the expanded KY-020
+                title and model details. The blue switch with red ends distinguishes
+                this design from the KY-004 button and KY-003 Hall board on similar
+                carriers.
+            intake_queue_id: N234
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G1 plastic base midpoint. Pitch nominal, hidden
+                        joints.
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 4.96
+                    - 16.54
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - S
+                    - MID
+                    - GND
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 3.6
+                    - 0.78
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J2
+                    signals:
+                    - P1
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.26
+                    - 0.76
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J3
+                    signals:
+                    - P2
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 9.82
+                    - 4.4
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J4
+                    signals:
+                    - P3
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 5.15
+                    - 11.07
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J5
+                    signals:
+                    - P4
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 3.55
+                    - 13.8
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J6
+                    signals:
+                    - P5
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.4
+                    - 13.79
+                    pads:
+                    - 1
+                    pitch_mm: 1.18
+                    ref: J7
+                    signals:
+                    - P6
+                    size_mm:
+                    - 1.18
+                    - 1.18
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: G1 six shiny spare positions. Round markers including
+                    incomplete rings near A. Verify continuity and occupancy on reverse.
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Outer holes likely mechanical. Inner pair unused openings.
+                    Check plating.
+                numbering: Local positions in physical order.
+                orientation: A up, right angle header exits bottom on front.
+                pin_descriptions:
+                    GND: Minus return
+                    MID: Likely supply, check
+                    P1: Spare site 1 unknown
+                    P2: Spare site 2 unknown
+                    P3: Spare site 3 unknown
+                    P4: Spare site 4 unknown
+                    P5: Spare site 5 unknown
+                    P6: Spare site 6 unknown
+                    S: Tilt signal
+                pinout_note: Check centre pin and bias, verify switch state.
+                placement: A up, right angle header exits bottom on front.
+                row_order: Header across then spares by height.
+                survey:
+                -   - Type
+                    - KY-020
+                -   - Switch
+                    - Tilt
+                -   - R1
+                    - 103 likely
+                -   - Pitch
+                    - Assumed 2.54
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005013524111289'
+                observations:
+                - G1 with header below shows S at left, no clear centre legend, minus
+                    at right. A is printed on the opposite edge. R1 appears marked
+                    103.
+                - "Seller gives hand-measured 24 \xD7 15 \xD7 7 mm size without identifying\
+                    \ PCB boundaries. Pins extend well beyond the board. Two large\
+                    \ lateral holes and several smaller pads are visible."
+                selected_variant: Black
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105738266 Store
+            md5: 69003349b95a1284e312064b90476e52
+            md5_6_alpha: 43ho3q
+            md5_6_alpha_legacy: 43ho3
+            md5_6_alpha_upper: 43HO3Q
+            mounting_holes:
+            -   - -5.79
+                - 4.65
+            -   - 5.79
+                - 4.7
+            name: electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+            name_proper: Electronic Breakout Input Position Tilt Switch Ky 020 Black
+                Pcb Aliexpress
+            name_space: electronic breakout input position tilt switch ky 020 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT POSITION TILT SWITCH KY 020 BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                reference: G1 switch side, pins down, left to right
+                row:
+                - S
+                - null
+                - '-'
+            open_questions:
+            - Separate bare outline from assembled size, identify mounting versus
+                electrical holes, measure pitch and confirm centre pin, contact state
+                and resistor connections.
+            part_number_aliexpress: '1005013524111289'
+            photo_metrology:
+                views:
+                -   corners_px:
+                    -   - 128
+                        - 72
+                    -   - 369
+                        - 61
+                    -   - 380
+                        - 361
+                    -   - 139
+                        - 370
+                    error_px: 3
+                    face: front
+                    image: G1 scaled 520
+                    option: Black
+                    points_px:
+                        C1:
+                        - 189
+                        - 198
+                        C2:
+                        - 319
+                        - 193
+                        H1:
+                        - 158
+                        - 145
+                        H2:
+                        - 344
+                        - 136
+                        J2.1:
+                        - 186
+                        - 82
+                        J3.1:
+                        - 309
+                        - 76
+                        J4.1:
+                        - 288
+                        - 136
+                        J5.1:
+                        - 217
+                        - 247
+                        J6.1:
+                        - 193
+                        - 292
+                        J7.1:
+                        - 319
+                        - 287
+                    size_mm:
+                    - 15
+                    - 18.5
+                    source: Seller width, aspect-derived height. Connector origin
+                        estimated at plastic centre.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005013524111289.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Switch
+                    - blue
+                    - 7.66
+                    - 7.27
+                    - 0
+                    - 7.1
+                    - 8.7
+                    - 5
+                -   - R1
+                    - charcoal
+                    - 7.05
+                    - 13.93
+                    - 0
+                    - 2.7
+                    - 1.2
+                    - 0.85
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Shop1105738266 Store Black, KY-020 listing and model confirmed.
+                    G1 Sfafea1d3dcc, G2 Sfc7b27aa89b and G3 S02f007712b2 repeated
+                    D1-D3. Red ends, R1, S and minus with right angle pins. Hand size
+                    includes projecting pins.
+                option: Black
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Confirm actual joint pitch and circuit.
+                option: Black
+                primary: https://www.aliexpress.com/item/1005013524111289.html
+                question: Bare size and grid
+                sources:
+                -   finding: 0.625 by 0.750 inch board, 0.062 inch thick. Photo 11
+                        rear shows three solder joints and four lateral openings.
+                    match: Blue diagonal switch and right-angle pins, R1, A and unused
+                        grid. White end pieces and pad plating differ.
+                    status: matched
+                    url: https://quagmirerepair.com/products/ky-020-3-pin-tilt-switch-module
+                    use: Aspect and thickness check only. Use primary width and G1
+                        for outline.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: position
+            taxonomy_5: tilt_switch
+            taxonomy_6: ky_020
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-020 tilt switch
+            url_chat: ''
+            variant: Black
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013524111289.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress
+open_questions:
+- Separate bare outline from assembled size, identify mounting versus electrical holes,
+    measure pitch and confirm centre pin, contact state and resistor connections.
+part_number_aliexpress: '1005013524111289'
+photo_metrology:
+    views:
+    -   corners_px:
+        -   - 128
+            - 72
+        -   - 369
+            - 61
+        -   - 380
+            - 361
+        -   - 139
+            - 370
+        error_px: 3
+        face: front
+        image: G1 scaled 520
+        option: Black
+        points_px:
+            C1:
+            - 189
+            - 198
+            C2:
+            - 319
+            - 193
+            H1:
+            - 158
+            - 145
+            H2:
+            - 344
+            - 136
+            J2.1:
+            - 186
+            - 82
+            J3.1:
+            - 309
+            - 76
+            J4.1:
+            - 288
+            - 136
+            J5.1:
+            - 217
+            - 247
+            J6.1:
+            - 193
+            - 292
+            J7.1:
+            - 319
+            - 287
+        size_mm:
+        - 15
+        - 18.5
+        source: Seller width, aspect-derived height. Connector origin estimated at
+            plastic centre.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005013524111289.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Switch
+        - blue
+        - 7.66
+        - 7.27
+        - 0
+        - 7.1
+        - 8.7
+        - 5
+    -   - R1
+        - charcoal
+        - 7.05
+        - 13.93
+        - 0
+        - 2.7
+        - 1.2
+        - 0.85
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Shop1105738266 Store Black, KY-020 listing and model confirmed. G1 Sfafea1d3dcc,
+        G2 Sfc7b27aa89b and G3 S02f007712b2 repeated D1-D3. Red ends, R1, S and minus
+        with right angle pins. Hand size includes projecting pins.
+    option: Black
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Confirm actual joint pitch and circuit.
+    option: Black
+    primary: https://www.aliexpress.com/item/1005013524111289.html
+    question: Bare size and grid
+    sources:
+    -   finding: 0.625 by 0.750 inch board, 0.062 inch thick. Photo 11 rear shows
+            three solder joints and four lateral openings.
+        match: Blue diagonal switch and right-angle pins, R1, A and unused grid. White
+            end pieces and pad plating differ.
+        status: matched
+        url: https://quagmirerepair.com/products/ky-020-3-pin-tilt-switch-module
+        use: Aspect and thickness check only. Use primary width and G1 for outline.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: position
+taxonomy_4_capital: Position
+taxonomy_4_first_letter: p
+taxonomy_4_first_letter_upper: P
+taxonomy_4_length_1: p
+taxonomy_4_length_2: po
+taxonomy_4_length_3: pos
+taxonomy_4_length_4: posi
+taxonomy_4_length_5: posit
+taxonomy_4_upper: POSITION
+taxonomy_4_upper_length_1: P
+taxonomy_4_upper_length_2: PO
+taxonomy_4_upper_length_3: POS
+taxonomy_4_upper_length_4: POSI
+taxonomy_4_upper_length_5: POSIT
+taxonomy_5: tilt_switch
+taxonomy_5_capital: Tilt Switch
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: ti
+taxonomy_5_length_3: til
+taxonomy_5_length_4: tilt
+taxonomy_5_length_5: tilt_
+taxonomy_5_upper: TILT_SWITCH
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TI
+taxonomy_5_upper_length_3: TIL
+taxonomy_5_upper_length_4: TILT
+taxonomy_5_upper_length_5: TILT_
+taxonomy_6: ky_020
+taxonomy_6_capital: Ky 020
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_02
+taxonomy_6_upper: KY_020
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_02
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-020 tilt switch
+url_chat: ''
+variant: Black
+webpage_aliexpress: https://www.aliexpress.com/item/1005013524111289.html

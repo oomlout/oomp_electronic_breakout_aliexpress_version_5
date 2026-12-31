@@ -1,0 +1,509 @@
+bip_39_2_word_array:
+- fetch
+- believe
+bip_39_2_word_no_space: fetchbelieve
+bip_39_2_word_space: fetch believe
+bip_39_2_word_underscore: fetch_believe
+bip_39_3_word_array:
+- fetch
+- believe
+- crane
+bip_39_3_word_no_space: fetchbelievecrane
+bip_39_3_word_space: fetch believe crane
+bip_39_3_word_underscore: fetch_believe_crane
+bip_39_4_word_array:
+- fetch
+- believe
+- crane
+- super
+bip_39_4_word_no_space: fetchbelievecranesuper
+bip_39_4_word_space: fetch believe crane super
+bip_39_4_word_underscore: fetch_believe_crane_super
+bip_39_full_array:
+- fetch
+- believe
+- crane
+- super
+- faint
+- edge
+- clutch
+- domain
+- lamp
+- render
+- join
+- foam
+bip_39_full_no_space: fetchbelievecranesuperfaintedgeclutchdomainlamprenderjoinfoam
+bip_39_full_space: fetch believe crane super faint edge clutch domain lamp render
+    join foam
+bip_39_full_underscore: fetch_believe_crane_super_faint_edge_clutch_domain_lamp_render_join_foam
+breakout_pcb_height: 45.9
+breakout_pcb_width: 22.9
+components:
+-   item: Three-way connector contacts
+    marking: G V S
+    quantity: 3
+    status: unmatched
+-   item: Tactile switches
+    marking: Five buttons
+    quantity: 5
+    status: unmatched
+-   item: Resistors
+    marking: Values unread
+    quantity: 5
+    status: unmatched
+-   item: Three-conductor cable
+    marking: Loose, red black yellow
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Plated
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, connector bottom; contacts use upper-left origin
+    X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 2.5
+description: Five tactile switches share one analogue signal on a three-wire cable.
+directory: parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+electronics:
+    function: Five tactile buttons share an analogue output via resistor network.
+    matching_notes: Selected bare-board option includes 3-wire cable; connector labels
+        G V S visible in front image.
+    unknowns: Resistor values, ADC thresholds, supply limits, connector series and
+        actual 2.5 mm pitch need confirmation.
+geometry_evidence: 'Provisional gallery 5 estimate: PCB approximately 206 x 413 pixels;
+    connector contacts approximately 22.5 pixels apart, assumed seller 2.5 mm pitch,
+    yielding approximately 22.9 x 45.9 mm. Hole centres and diameter estimated from
+    same view; raised contacts, cropping and perspective introduce uncertainty. Thickness
+    and corner radius illustrative. Measure sample before fit.'
+hole_diameter_mm: 4.5
+id: electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+id_no_class: electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+id_no_size: electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+id_no_type: electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+identity_evidence: "Selected 3P Wire w o Housing. Gallery 8 shows the AD Key marking,\
+    \ cross of four switches with a fifth alongside, green three-way connector and\
+    \ loose cable. Unlike the 4\xD74 matrix and LCD keypad shields."
+intake_queue_id: N094
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Three-way connector contacts
+        label_edge: bottom
+        location_basis: Gallery 5 contact centres, 2.5 mm pitch assumed from seller
+            connector description.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 8.8
+        - 39.4
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.5
+        ref: J1
+        signals:
+        - G
+        - V
+        - S
+    kind: mixed
+    mask: Black
+    model_note: Photo-estimated dimensions and connector pitch require physical confirmation.
+    mounting_note: Two hole centres estimated from gallery image.
+    numbering: Connector left to right.
+    orientation: Component face, connector bottom.
+    pin_descriptions:
+        G: Ground return label; verify wiring.
+        S: Analogue key signal; resistor thresholds unverified.
+        V: Supply label; seller claims 5 V, verify limits.
+    pin_names:
+        G: G
+        S: S
+        V: V
+    pinout_note: G V S read from silk; confirm supply voltage and resistor thresholds.
+    placement: Location markers only; cable omitted.
+    row_order: G V S.
+    survey:
+    -   - Switches
+        - Five tactile keys
+    -   - Connector
+        - Three positions G V S
+    -   - Scale
+        - Assumed 2.5 mm connector pitch
+    -   - Geometry
+        - Photo estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005010181873599'
+    observations:
+    - Two plated mounting holes flank the connector. Gallery 5 compares the same face
+        with and without the housing.
+    - Seller lists 5 V, 20 mA and PH2.5-3P. The cable has red, black and yellow conductors.
+    selected_variant: 3P Wire w o Housing
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: SNVI Snvi Store Official Store
+md5: 554294c96cd51e8c8b22077cd6c1e0ad
+md5_10: 554294c96c
+md5_10_upper: 554294C96C
+md5_5: '55429'
+md5_5_upper: '55429'
+md5_6: '554294'
+md5_6_alpha: 3brf8p
+md5_6_alpha_legacy: 3brf8
+md5_6_alpha_upper: 3BRF8P
+md5_6_upper: '554294'
+mounting_holes:
+-   - -7.8
+    - -10.3
+-   - 7.7
+    - -10.3
+name: Electronic Breakout Input Keypad Analog Five Key Black Pcb Aliexpress
+name_no_class: Electronic Breakout Input Keypad Analog Five Key Black Pcb Aliexpress
+name_no_size: Electronic Breakout Input Keypad Analog Five Key Black Pcb Aliexpress
+name_no_type: Electronic Breakout Input Keypad Analog Five Key Black Pcb Aliexpress
+name_proper: Electronic Breakout Input Keypad Analog Five Key Black Pcb Aliexpress
+name_space: electronic breakout input keypad analog five key black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INPUT KEYPAD ANALOG FIVE KEY BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: fetch believe crane super
+            bip_39_4_word_underscore: fetch_believe_crane_super
+            breakout_pcb_height: 45.9
+            breakout_pcb_width: 22.9
+            components:
+            -   item: Three-way connector contacts
+                marking: G V S
+                quantity: 3
+                status: unmatched
+            -   item: Tactile switches
+                marking: Five buttons
+                quantity: 5
+                status: unmatched
+            -   item: Resistors
+                marking: Values unread
+                quantity: 5
+                status: unmatched
+            -   item: Three-conductor cable
+                marking: Loose, red black yellow
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Plated
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, connector bottom; contacts use upper-left
+                origin X right Y down, holes centre-origin X right Y up.
+            corner_radius_mm: 2.5
+            description: Five tactile switches share one analogue signal on a three-wire
+                cable.
+            directory: parts\electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+            electronics:
+                function: Five tactile buttons share an analogue output via resistor
+                    network.
+                matching_notes: Selected bare-board option includes 3-wire cable;
+                    connector labels G V S visible in front image.
+                unknowns: Resistor values, ADC thresholds, supply limits, connector
+                    series and actual 2.5 mm pitch need confirmation.
+            geometry_evidence: 'Provisional gallery 5 estimate: PCB approximately
+                206 x 413 pixels; connector contacts approximately 22.5 pixels apart,
+                assumed seller 2.5 mm pitch, yielding approximately 22.9 x 45.9 mm.
+                Hole centres and diameter estimated from same view; raised contacts,
+                cropping and perspective introduce uncertainty. Thickness and corner
+                radius illustrative. Measure sample before fit.'
+            hole_diameter_mm: 4.5
+            identity_evidence: "Selected 3P Wire w o Housing. Gallery 8 shows the\
+                \ AD Key marking, cross of four switches with a fifth alongside, green\
+                \ three-way connector and loose cable. Unlike the 4\xD74 matrix and\
+                \ LCD keypad shields."
+            intake_queue_id: N094
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Three-way connector contacts
+                    label_edge: bottom
+                    location_basis: Gallery 5 contact centres, 2.5 mm pitch assumed
+                        from seller connector description.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 8.8
+                    - 39.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.5
+                    ref: J1
+                    signals:
+                    - G
+                    - V
+                    - S
+                kind: mixed
+                mask: Black
+                model_note: Photo-estimated dimensions and connector pitch require
+                    physical confirmation.
+                mounting_note: Two hole centres estimated from gallery image.
+                numbering: Connector left to right.
+                orientation: Component face, connector bottom.
+                pin_descriptions:
+                    G: Ground return label; verify wiring.
+                    S: Analogue key signal; resistor thresholds unverified.
+                    V: Supply label; seller claims 5 V, verify limits.
+                pin_names:
+                    G: G
+                    S: S
+                    V: V
+                pinout_note: G V S read from silk; confirm supply voltage and resistor
+                    thresholds.
+                placement: Location markers only; cable omitted.
+                row_order: G V S.
+                survey:
+                -   - Switches
+                    - Five tactile keys
+                -   - Connector
+                    - Three positions G V S
+                -   - Scale
+                    - Assumed 2.5 mm connector pitch
+                -   - Geometry
+                    - Photo estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005010181873599'
+                observations:
+                - Two plated mounting holes flank the connector. Gallery 5 compares
+                    the same face with and without the housing.
+                - Seller lists 5 V, 20 mA and PH2.5-3P. The cable has red, black and
+                    yellow conductors.
+                selected_variant: 3P Wire w o Housing
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: SNVI Snvi Store Official Store
+            md5: 554294c96cd51e8c8b22077cd6c1e0ad
+            md5_6_alpha: 3brf8p
+            md5_6_alpha_legacy: 3brf8
+            md5_6_alpha_upper: 3BRF8P
+            mounting_holes:
+            -   - -7.8
+                - -10.3
+            -   - 7.7
+                - -10.3
+            name: electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+            name_proper: Electronic Breakout Input Keypad Analog Five Key Black Pcb
+                Aliexpress
+            name_space: electronic breakout input keypad analog five key black pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT INPUT KEYPAD ANALOG FIVE KEY BLACK PCB
+                ALIEXPRESS
+            open_questions:
+            - Check connector family, pitch and ground, supply and signal order. Establish
+                resistor values and key voltage thresholds. Verify outline, hole centres,
+                switch travel and actuator locations.
+            part_number_aliexpress: '1005010181873599'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S84297191279a45038364307bb7d079189.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005010181873599.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: SNVI selected 3P Wire w o Housing; enlarged gallery 5 bare
+                    black board shows five switches, AD Key marking, two holes and
+                    green connector labelled G V S left to right.
+                option: 3P Wire w o Housing
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: input
+            taxonomy_4: keypad
+            taxonomy_5: analog
+            taxonomy_6: five_key
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Five-button analogue keypad
+            url_chat: ''
+            variant: 3P Wire w o Housing
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010181873599.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress
+open_questions:
+- Check connector family, pitch and ground, supply and signal order. Establish resistor
+    values and key voltage thresholds. Verify outline, hole centres, switch travel
+    and actuator locations.
+part_number_aliexpress: '1005010181873599'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S84297191279a45038364307bb7d079189.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005010181873599.html
+study_review:
+    checked: '2026-12-29'
+    evidence: SNVI selected 3P Wire w o Housing; enlarged gallery 5 bare black board
+        shows five switches, AD Key marking, two holes and green connector labelled
+        G V S left to right.
+    option: 3P Wire w o Housing
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: input
+taxonomy_3_capital: Input
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: inp
+taxonomy_3_length_4: inpu
+taxonomy_3_length_5: input
+taxonomy_3_upper: INPUT
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INP
+taxonomy_3_upper_length_4: INPU
+taxonomy_3_upper_length_5: INPUT
+taxonomy_4: keypad
+taxonomy_4_capital: Keypad
+taxonomy_4_first_letter: k
+taxonomy_4_first_letter_upper: K
+taxonomy_4_length_1: k
+taxonomy_4_length_2: ke
+taxonomy_4_length_3: key
+taxonomy_4_length_4: keyp
+taxonomy_4_length_5: keypa
+taxonomy_4_upper: KEYPAD
+taxonomy_4_upper_length_1: K
+taxonomy_4_upper_length_2: KE
+taxonomy_4_upper_length_3: KEY
+taxonomy_4_upper_length_4: KEYP
+taxonomy_4_upper_length_5: KEYPA
+taxonomy_5: analog
+taxonomy_5_capital: Analog
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: an
+taxonomy_5_length_3: ana
+taxonomy_5_length_4: anal
+taxonomy_5_length_5: analo
+taxonomy_5_upper: ANALOG
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AN
+taxonomy_5_upper_length_3: ANA
+taxonomy_5_upper_length_4: ANAL
+taxonomy_5_upper_length_5: ANALO
+taxonomy_6: five_key
+taxonomy_6_capital: Five Key
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fi
+taxonomy_6_length_3: fiv
+taxonomy_6_length_4: five
+taxonomy_6_length_5: five_
+taxonomy_6_upper: FIVE_KEY
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FI
+taxonomy_6_upper_length_3: FIV
+taxonomy_6_upper_length_4: FIVE
+taxonomy_6_upper_length_5: FIVE_
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Five-button analogue keypad
+url_chat: ''
+variant: 3P Wire w o Housing
+webpage_aliexpress: https://www.aliexpress.com/item/1005010181873599.html

@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
-**[MH-M18 Bluetooth stereo audio receiver](../../../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/working.yaml)**<br>
-16 × 23 mm · Listing only
+**[MH-M18 Bluetooth stereo audio receiver](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/)**<br>
+16 × 23 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/"><img width="330" alt="MH-M18 Bluetooth stereo audio receiver" src="../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../config/part_details/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/working.yaml) · `electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../parts/electronic_breakout_wireless_bluetooth_audio_receiver_mh_m18_black_pcb_aliexpress/README_AI.md)
