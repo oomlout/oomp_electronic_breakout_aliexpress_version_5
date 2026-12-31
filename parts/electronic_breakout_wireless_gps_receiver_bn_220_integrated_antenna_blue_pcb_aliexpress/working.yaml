@@ -1,0 +1,754 @@
+bip_39_2_word_array:
+- expose
+- embrace
+bip_39_2_word_no_space: exposeembrace
+bip_39_2_word_space: expose embrace
+bip_39_2_word_underscore: expose_embrace
+bip_39_3_word_array:
+- expose
+- embrace
+- once
+bip_39_3_word_no_space: exposeembraceonce
+bip_39_3_word_space: expose embrace once
+bip_39_3_word_underscore: expose_embrace_once
+bip_39_4_word_array:
+- expose
+- embrace
+- once
+- isolate
+bip_39_4_word_no_space: exposeembraceonceisolate
+bip_39_4_word_space: expose embrace once isolate
+bip_39_4_word_underscore: expose_embrace_once_isolate
+bip_39_full_array:
+- expose
+- embrace
+- once
+- isolate
+- gift
+- danger
+- family
+- attitude
+- bring
+- govern
+- science
+- other
+bip_39_full_no_space: exposeembraceonceisolategiftdangerfamilyattitudebringgovernscienceother
+bip_39_full_space: expose embrace once isolate gift danger family attitude bring govern
+    science other
+bip_39_full_underscore: expose_embrace_once_isolate_gift_danger_family_attitude_bring_govern_science_other
+breakout_pcb_height: 20
+breakout_pcb_width: 22
+components:
+-   item: Socket
+    marking: Four way 1 mm side entry
+    quantity: 1
+    status: unmatched
+-   item: Shield
+    marking: BN-220 GPS
+    quantity: 1
+    status: unmatched
+-   item: Antenna
+    marking: 18-A BT
+    quantity: 1
+    status: unmatched
+-   item: Indicators
+    marking: PPS TX
+    quantity: 2
+    status: unmatched
+-   item: Backup
+    marking: Round tabbed device
+    quantity: 1
+    status: unmatched
+-   item: Harness
+    marking: Loose four wires
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Compact blue satellite receiver with a ceramic patch antenna, shield
+    and four-wire cable.
+directory: parts/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+electronics:
+    function: Compact blue satellite receiver with a ceramic patch antenna, shield
+        and four-wire cable.
+    matching_notes: Socket tails only. Confirm retention tabs, series and cable routing.
+        Chipset obscured.
+    placement_assumption: Shield facing up. Cable exits left, LEDs above it.
+    unknowns: Check harness polarity, levels and assembly size.
+geometry_evidence: Seller module size used as estimated bare outline because G6 outermost
+    PCB edges surround shield and patch lies inside in D3. G6 3 mm span projects to
+    2.96. About 6 overall per seller. Assume 1 mm laminate. No tolerance.
+id: electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+identity_evidence: Selected 1PCS BN-220 GPS. G5, G6 and G7 read BN-220 GPS. Four contacts
+    distinguish it from BN-880 with six and the NEO-6M with separate antenna.
+intake_queue_id: N226
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Socket
+        label_edge: left
+        location_basis: G6 tails. BN-220 p3 pin order.
+        location_only: true
+        marker_mm: 0.65
+        pad1_mm:
+        - 5.02
+        - 8.45
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1
+        ref: J1
+        signals:
+        - GND
+        - TX
+        - RX
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No visible mounting bores. Check hidden areas.
+    numbering: Local positions in physical order.
+    orientation: Shield facing up. Cable exits left, LEDs above it.
+    pin_descriptions:
+        GND: Supply return
+        RX: Serial input
+        TX: Serial output
+        VCC: Supply input
+    pinout_note: Check harness polarity, levels and assembly size.
+    placement: Shield facing up. Cable exits left, LEDs above it.
+    row_order: Down from PPS and TX end.
+    survey:
+    -   - Receiver
+        - BN-220
+    -   - Lead
+        - Four wires
+    -   - Pitch
+        - 1 mm
+    -   - Output
+        - Serial
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - G3 G4 and D5 to D8 show the BN-880. Its 28 mm square outline and six-way connector
+        do not apply. Chipset under shield unconfirmed.
+    item: '1005012053037416'
+    observations:
+    - G6 resolves PPS and TX indicators, four solder tails and a small circular part
+        beside the socket. D3 shows antenna marked 18-A BT. No clear mounting bores.
+    - BN-220 text gives 22 x 20 x 6 mm assembly, 1.00 mm four-contact socket, GND,
+        TX output, RX input and VCC. No physical order confirmed.
+    selected_variant: 1PCS BN-220 GPS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1526490 Store
+md5: 50a9126a3b461c6ed4a0751c2ca303ce
+md5_10: 50a9126a3b
+md5_10_upper: 50A9126A3B
+md5_5: 50a91
+md5_5_upper: 50A91
+md5_6: 50a912
+md5_6_alpha: 35atuc
+md5_6_alpha_legacy: 35atu
+md5_6_alpha_upper: 35ATUC
+md5_6_upper: 50A912
+mounting_holes: []
+name: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated Antenna Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated Antenna
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated Antenna
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated Antenna
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated Antenna Blue
+    Pcb Aliexpress
+name_space: electronic breakout wireless gps receiver bn 220 integrated antenna blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS GPS RECEIVER BN 220 INTEGRATED ANTENNA BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    contacts: 4
+    pitch_mm: 1
+    reference: G6 four tails, seller BN-220 text specifies pitch. Signal list not
+        a pad map.
+    signals:
+    - GND
+    - TX
+    - RX
+    - VCC
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: expose embrace once isolate
+            bip_39_4_word_underscore: expose_embrace_once_isolate
+            breakout_pcb_height: 20
+            breakout_pcb_width: 22
+            components:
+            -   item: Socket
+                marking: Four way 1 mm side entry
+                quantity: 1
+                status: unmatched
+            -   item: Shield
+                marking: BN-220 GPS
+                quantity: 1
+                status: unmatched
+            -   item: Antenna
+                marking: 18-A BT
+                quantity: 1
+                status: unmatched
+            -   item: Indicators
+                marking: PPS TX
+                quantity: 2
+                status: unmatched
+            -   item: Backup
+                marking: Round tabbed device
+                quantity: 1
+                status: unmatched
+            -   item: Harness
+                marking: Loose four wires
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Compact blue satellite receiver with a ceramic patch antenna,
+                shield and four-wire cable.
+            directory: parts\electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+            electronics:
+                function: Compact blue satellite receiver with a ceramic patch antenna,
+                    shield and four-wire cable.
+                matching_notes: Socket tails only. Confirm retention tabs, series
+                    and cable routing. Chipset obscured.
+                placement_assumption: Shield facing up. Cable exits left, LEDs above
+                    it.
+                unknowns: Check harness polarity, levels and assembly size.
+            geometry_evidence: Seller module size used as estimated bare outline because
+                G6 outermost PCB edges surround shield and patch lies inside in D3.
+                G6 3 mm span projects to 2.96. About 6 overall per seller. Assume
+                1 mm laminate. No tolerance.
+            identity_evidence: Selected 1PCS BN-220 GPS. G5, G6 and G7 read BN-220
+                GPS. Four contacts distinguish it from BN-880 with six and the NEO-6M
+                with separate antenna.
+            intake_queue_id: N226
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Socket
+                    label_edge: left
+                    location_basis: G6 tails. BN-220 p3 pin order.
+                    location_only: true
+                    marker_mm: 0.65
+                    pad1_mm:
+                    - 5.02
+                    - 8.45
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1
+                    ref: J1
+                    signals:
+                    - GND
+                    - TX
+                    - RX
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No visible mounting bores. Check hidden areas.
+                numbering: Local positions in physical order.
+                orientation: Shield facing up. Cable exits left, LEDs above it.
+                pin_descriptions:
+                    GND: Supply return
+                    RX: Serial input
+                    TX: Serial output
+                    VCC: Supply input
+                pinout_note: Check harness polarity, levels and assembly size.
+                placement: Shield facing up. Cable exits left, LEDs above it.
+                row_order: Down from PPS and TX end.
+                survey:
+                -   - Receiver
+                    - BN-220
+                -   - Lead
+                    - Four wires
+                -   - Pitch
+                    - 1 mm
+                -   - Output
+                    - Serial
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - G3 G4 and D5 to D8 show the BN-880. Its 28 mm square outline and
+                    six-way connector do not apply. Chipset under shield unconfirmed.
+                item: '1005012053037416'
+                observations:
+                - G6 resolves PPS and TX indicators, four solder tails and a small
+                    circular part beside the socket. D3 shows antenna marked 18-A
+                    BT. No clear mounting bores.
+                - BN-220 text gives 22 x 20 x 6 mm assembly, 1.00 mm four-contact
+                    socket, GND, TX output, RX input and VCC. No physical order confirmed.
+                selected_variant: 1PCS BN-220 GPS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1526490 Store
+            md5: 50a9126a3b461c6ed4a0751c2ca303ce
+            md5_6_alpha: 35atuc
+            md5_6_alpha_legacy: 35atu
+            md5_6_alpha_upper: 35ATUC
+            mounting_holes: []
+            name: electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Gps Receiver Bn 220 Integrated
+                Antenna Blue Pcb Aliexpress
+            name_space: electronic breakout wireless gps receiver bn 220 integrated
+                antenna blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS GPS RECEIVER BN 220 INTEGRATED
+                ANTENNA BLUE PCB ALIEXPRESS
+            observed_interface:
+                contacts: 4
+                pitch_mm: 1
+                reference: G6 four tails, seller BN-220 text specifies pitch. Signal
+                    list not a pad map.
+                signals:
+                - GND
+                - TX
+                - RX
+                - VCC
+            open_questions:
+            - Confirm board edges versus antenna and shield overhang, connector type,
+                contact orientation, cable colours and signal levels.
+            part_number_aliexpress: '1005012053037416'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 127
+                        - 210
+                    -   - 476
+                        - 206
+                    -   - 495
+                        - 496
+                    -   - 112
+                        - 502
+                    error_px: 3
+                    face: front
+                    image: G6 scaled 650
+                    option: 1PCS BN-220 GPS
+                    plane:
+                        check_span_mm: 3
+                        check_span_px:
+                        -   - 204
+                            - 326
+                        -   - 203
+                            - 369
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 22
+                            - 0
+                        -   - 22
+                            - 20
+                        -   - 0
+                            - 20
+                        px: *id001
+                    points_px:
+                        J1.1:
+                        - 204
+                        - 326
+                        J1.2:
+                        - 204
+                        - 340
+                        J1.3:
+                        - 203
+                        - 355
+                        J1.4:
+                        - 203
+                        - 369
+                    source: Seller dimensions tested at outer tails.
+            sources:
+                listing: https://www.aliexpress.com/item/1005012053037416.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Shield
+                    - silver
+                    - 13.9
+                    - 10
+                    - 0
+                    - 15.4
+                    - 19
+                    - 2.3
+                -   - Socket
+                    - ivory
+                    - 2.35
+                    - 9.95
+                    - 0
+                    - 4.5
+                    - 7.5
+                    - 2.7
+                -   - PPS
+                    - ivory
+                    - 2.3
+                    - 1.9
+                    - 0
+                    - 1
+                    - 1.8
+                    - 0.8
+                -   - TX
+                    - ivory
+                    - 2.3
+                    - 4.1
+                    - 0
+                    - 1
+                    - 1.7
+                    - 0.8
+                -   - Patch
+                    - ivory
+                    - 11
+                    - 10
+                    - -3.6
+                    - 18
+                    - 18
+                    - 2.6
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Backup
+                    - silver
+                    - 2.65
+                    - 16.4
+                    - 0
+                    - 2.4
+                    - 2
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Shop1526490 Store 1PCS BN-220 GPS selected G5 S7614e46db99. G6 Sf9b3d4fb1ae
+                    indicators, round device, four tails and BN-220 GPS shield. D3
+                    S7dc4f41e4f5 patch and lead. BN220 BN880 mixed specifications.
+                    Use only four-way BN-220 paragraph.
+                option: 1PCS BN-220 GPS
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Confirm polarity and cable continuity before use.
+                option: 1PCS BN-220 GPS
+                primary: https://www.aliexpress.com/item/1005012053037416.html
+                question: Wiring order
+                sources:
+                -   finding: Pin 1 GND at LED end, 2 TX, 3 RX, 4 VCC near round device.
+                        Datasheet supply minimum differs from seller.
+                    match: Beitian p3 shows same shield, PPS and TX end, four solder
+                        tails and round part.
+                    status: matched
+                    url: https://m.media-amazon.com/images/I/91Esa9lD%2B5L.pdf
+                    use: Use provisional mapping by endpoint landmarks.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: gps_receiver
+            taxonomy_5: bn_220
+            taxonomy_6: integrated_antenna
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1
+            title: BN-220 GNSS receiver
+            url_chat: ''
+            variant: 1PCS BN-220 GPS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012053037416.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress
+open_questions:
+- Confirm board edges versus antenna and shield overhang, connector type, contact
+    orientation, cable colours and signal levels.
+part_number_aliexpress: '1005012053037416'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 127
+            - 210
+        -   - 476
+            - 206
+        -   - 495
+            - 496
+        -   - 112
+            - 502
+        error_px: 3
+        face: front
+        image: G6 scaled 650
+        option: 1PCS BN-220 GPS
+        plane:
+            check_span_mm: 3
+            check_span_px:
+            -   - 204
+                - 326
+            -   - 203
+                - 369
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 22
+                - 0
+            -   - 22
+                - 20
+            -   - 0
+                - 20
+            px: *id002
+        points_px:
+            J1.1:
+            - 204
+            - 326
+            J1.2:
+            - 204
+            - 340
+            J1.3:
+            - 203
+            - 355
+            J1.4:
+            - 203
+            - 369
+        source: Seller dimensions tested at outer tails.
+sources:
+    listing: https://www.aliexpress.com/item/1005012053037416.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Shield
+        - silver
+        - 13.9
+        - 10
+        - 0
+        - 15.4
+        - 19
+        - 2.3
+    -   - Socket
+        - ivory
+        - 2.35
+        - 9.95
+        - 0
+        - 4.5
+        - 7.5
+        - 2.7
+    -   - PPS
+        - ivory
+        - 2.3
+        - 1.9
+        - 0
+        - 1
+        - 1.8
+        - 0.8
+    -   - TX
+        - ivory
+        - 2.3
+        - 4.1
+        - 0
+        - 1
+        - 1.7
+        - 0.8
+    -   - Patch
+        - ivory
+        - 11
+        - 10
+        - -3.6
+        - 18
+        - 18
+        - 2.6
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Backup
+        - silver
+        - 2.65
+        - 16.4
+        - 0
+        - 2.4
+        - 2
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Shop1526490 Store 1PCS BN-220 GPS selected G5 S7614e46db99. G6 Sf9b3d4fb1ae
+        indicators, round device, four tails and BN-220 GPS shield. D3 S7dc4f41e4f5
+        patch and lead. BN220 BN880 mixed specifications. Use only four-way BN-220
+        paragraph.
+    option: 1PCS BN-220 GPS
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Confirm polarity and cable continuity before use.
+    option: 1PCS BN-220 GPS
+    primary: https://www.aliexpress.com/item/1005012053037416.html
+    question: Wiring order
+    sources:
+    -   finding: Pin 1 GND at LED end, 2 TX, 3 RX, 4 VCC near round device. Datasheet
+            supply minimum differs from seller.
+        match: Beitian p3 shows same shield, PPS and TX end, four solder tails and
+            round part.
+        status: matched
+        url: https://m.media-amazon.com/images/I/91Esa9lD%2B5L.pdf
+        use: Use provisional mapping by endpoint landmarks.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: gps_receiver
+taxonomy_4_capital: Gps Receiver
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: gp
+taxonomy_4_length_3: gps
+taxonomy_4_length_4: gps_
+taxonomy_4_length_5: gps_r
+taxonomy_4_upper: GPS_RECEIVER
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GP
+taxonomy_4_upper_length_3: GPS
+taxonomy_4_upper_length_4: GPS_
+taxonomy_4_upper_length_5: GPS_R
+taxonomy_5: bn_220
+taxonomy_5_capital: Bn 220
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: bn
+taxonomy_5_length_3: bn_
+taxonomy_5_length_4: bn_2
+taxonomy_5_length_5: bn_22
+taxonomy_5_upper: BN_220
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BN
+taxonomy_5_upper_length_3: BN_
+taxonomy_5_upper_length_4: BN_2
+taxonomy_5_upper_length_5: BN_22
+taxonomy_6: integrated_antenna
+taxonomy_6_capital: Integrated Antenna
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: in
+taxonomy_6_length_3: int
+taxonomy_6_length_4: inte
+taxonomy_6_length_5: integ
+taxonomy_6_upper: INTEGRATED_ANTENNA
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: IN
+taxonomy_6_upper_length_3: INT
+taxonomy_6_upper_length_4: INTE
+taxonomy_6_upper_length_5: INTEG
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1
+title: BN-220 GNSS receiver
+url_chat: ''
+variant: 1PCS BN-220 GPS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012053037416.html

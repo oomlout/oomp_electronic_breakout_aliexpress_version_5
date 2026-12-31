@@ -1,0 +1,814 @@
+bip_39_2_word_array:
+- treat
+- cabin
+bip_39_2_word_no_space: treatcabin
+bip_39_2_word_space: treat cabin
+bip_39_2_word_underscore: treat_cabin
+bip_39_3_word_array:
+- treat
+- cabin
+- law
+bip_39_3_word_no_space: treatcabinlaw
+bip_39_3_word_space: treat cabin law
+bip_39_3_word_underscore: treat_cabin_law
+bip_39_4_word_array:
+- treat
+- cabin
+- law
+- sudden
+bip_39_4_word_no_space: treatcabinlawsudden
+bip_39_4_word_space: treat cabin law sudden
+bip_39_4_word_underscore: treat_cabin_law_sudden
+bip_39_full_array:
+- treat
+- cabin
+- law
+- sudden
+- unhappy
+- moon
+- sing
+- feature
+- worry
+- hire
+- benefit
+- glory
+bip_39_full_no_space: treatcabinlawsuddenunhappymoonsingfeatureworryhirebenefitglory
+bip_39_full_space: treat cabin law sudden unhappy moon sing feature worry hire benefit
+    glory
+bip_39_full_underscore: treat_cabin_law_sudden_unhappy_moon_sing_feature_worry_hire_benefit_glory
+breakout_pcb_height: 36.84
+breakout_pcb_width: 15.58
+components:
+-   item: Header
+    marking: Right angle 4P centre, two unused outer positions
+    quantity: 1
+    status: unmatched
+-   item: Radio
+    marking: Green castellated HC-06
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: Large square IC
+    quantity: 1
+    status: unmatched
+-   item: Memory
+    marking: Likely flash
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Metal can
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: Pale chip
+    quantity: 1
+    status: unmatched
+-   item: Power ICs
+    marking: Small black packages, likely regulation and switching
+    quantity: 2
+    status: unmatched
+-   item: Switch site
+    marking: Unstuffed pair of internal component pads
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Blue serial adapter carrying a green radio module with a printed antenna
+    and four fitted right-angle pins.
+directory: parts/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+electronics:
+    function: Blue serial adapter carrying a green radio module with a printed antenna
+        and four fitted right-angle pins.
+    matching_notes: Right-angle header candidate for pitch only. Outer two unfilled.
+        No validated part number or firmware.
+    placement_assumption: Antenna above. Four male pins exit downward. Empty button
+        site at right.
+    switch_site: Unfitted internal component at right, not a fitted user control.
+        G2 and Currey front show two lands. Front comparison at (723,375) and (723,429)
+        on bounds (558,33)..(744,473), about (13.8,28.6) and (13.8,33.2) mm. No routing
+        assumed. Keep meander clear at upper end.
+    unknowns: Check serial order, logic levels and supply before connection.
+geometry_evidence: Provisional Currey rightmost HC-06 carrier, 186 by 440 px on assumed
+    91 px per 7.62 mm. G2 bare rectangle with same antenna end, visually compatible
+    header and switch placement. Exclude pin extension. Square corners and 1.6 thickness
+    assumed.
+id: electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+identity_evidence: HC-06 selected with G2 and G7 explicitly labelled HC-06. Similar
+    base layout to the existing HC-05 and G1, but only four centre pins fitted, two
+    open end holes, no push button and a different radio assembly.
+intake_queue_id: N189
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G2 and Currey HC-06 rear shared layout.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 1.68
+        - 35.04
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - E1
+        - RXD
+        - TXD
+        - GND
+        - VCC
+        - E6
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No separate mounts. End holes are part of header row.
+    numbering: Local positions in physical order.
+    orientation: Antenna above. Four male pins exit downward. Empty button site at
+        right.
+    pin_descriptions:
+        E1: Open site, STATE on ref
+        E6: Open site, EN on ref
+        GND: Likely ground
+        RXD: Likely UART receive
+        TXD: Likely UART transmit
+        VCC: Likely module supply
+    pinout_note: Check serial order, logic levels and supply before connection.
+    placement: Antenna above. Four male pins exit downward. Empty button site at right.
+    row_order: Six sites left to right. Centre four fitted.
+    survey:
+    -   - Radio
+        - HC-06
+    -   - Interface
+        - Serial
+    -   - Pin order
+        - Conditional
+    -   - Switch
+        - Unfitted
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Description panels 1\u20132 depict an unrelated SR505 PIR. Category says voltage\
+        \ regulator. Neither establishes Bluetooth board details. Title mentions RS232\
+        \ and TTL without defining signal levels."
+    item: '1005006483572858'
+    observations:
+    - Green castellated radio carries two large ICs, metal can and gold meander. Header
+        close-up shows one empty plated site at each end and unpopulated switch pads.
+        Labels and package suffixes indistinct.
+    - G3 and G6 show separate radio modules. No usable rear or dimensioned view of
+        selected carrier.
+    selected_variant: HC-06
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Development Board Module Store
+md5: e7c3f9f7ec4ed51f3252a1fdcd8054b1
+md5_10: e7c3f9f7ec
+md5_10_upper: E7C3F9F7EC
+md5_5: e7c3f
+md5_5_upper: E7C3F
+md5_6: e7c3f9
+md5_6_alpha: 91jw9r
+md5_6_alpha_legacy: 91jw9
+md5_6_alpha_upper: 91JW9R
+md5_6_upper: E7C3F9
+mounting_holes: []
+name: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue Pcb Aliexpress
+name_space: electronic breakout wireless bluetooth serial hc 06 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS BLUETOOTH SERIAL HC 06 BLUE PCB ALIEXPRESS
+observed_interface:
+    header: Six visible sites in one row, centre four fitted, outer two empty. Do
+        not copy HC-05 assignments.
+    switch: Button site empty beside header.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: treat cabin law sudden
+            bip_39_4_word_underscore: treat_cabin_law_sudden
+            breakout_pcb_height: 36.84
+            breakout_pcb_width: 15.58
+            components:
+            -   item: Header
+                marking: Right angle 4P centre, two unused outer positions
+                quantity: 1
+                status: unmatched
+            -   item: Radio
+                marking: Green castellated HC-06
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: Large square IC
+                quantity: 1
+                status: unmatched
+            -   item: Memory
+                marking: Likely flash
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Metal can
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: Pale chip
+                quantity: 1
+                status: unmatched
+            -   item: Power ICs
+                marking: Small black packages, likely regulation and switching
+                quantity: 2
+                status: unmatched
+            -   item: Switch site
+                marking: Unstuffed pair of internal component pads
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Blue serial adapter carrying a green radio module with a
+                printed antenna and four fitted right-angle pins.
+            directory: parts\electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+            electronics:
+                function: Blue serial adapter carrying a green radio module with a
+                    printed antenna and four fitted right-angle pins.
+                matching_notes: Right-angle header candidate for pitch only. Outer
+                    two unfilled. No validated part number or firmware.
+                placement_assumption: Antenna above. Four male pins exit downward.
+                    Empty button site at right.
+                switch_site: Unfitted internal component at right, not a fitted user
+                    control. G2 and Currey front show two lands. Front comparison
+                    at (723,375) and (723,429) on bounds (558,33)..(744,473), about
+                    (13.8,28.6) and (13.8,33.2) mm. No routing assumed. Keep meander
+                    clear at upper end.
+                unknowns: Check serial order, logic levels and supply before connection.
+            geometry_evidence: Provisional Currey rightmost HC-06 carrier, 186 by
+                440 px on assumed 91 px per 7.62 mm. G2 bare rectangle with same antenna
+                end, visually compatible header and switch placement. Exclude pin
+                extension. Square corners and 1.6 thickness assumed.
+            identity_evidence: HC-06 selected with G2 and G7 explicitly labelled HC-06.
+                Similar base layout to the existing HC-05 and G1, but only four centre
+                pins fitted, two open end holes, no push button and a different radio
+                assembly.
+            intake_queue_id: N189
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G2 and Currey HC-06 rear shared layout.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 1.68
+                    - 35.04
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - E1
+                    - RXD
+                    - TXD
+                    - GND
+                    - VCC
+                    - E6
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No separate mounts. End holes are part of header row.
+                numbering: Local positions in physical order.
+                orientation: Antenna above. Four male pins exit downward. Empty button
+                    site at right.
+                pin_descriptions:
+                    E1: Open site, STATE on ref
+                    E6: Open site, EN on ref
+                    GND: Likely ground
+                    RXD: Likely UART receive
+                    TXD: Likely UART transmit
+                    VCC: Likely module supply
+                pinout_note: Check serial order, logic levels and supply before connection.
+                placement: Antenna above. Four male pins exit downward. Empty button
+                    site at right.
+                row_order: Six sites left to right. Centre four fitted.
+                survey:
+                -   - Radio
+                    - HC-06
+                -   - Interface
+                    - Serial
+                -   - Pin order
+                    - Conditional
+                -   - Switch
+                    - Unfitted
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Description panels 1\u20132 depict an unrelated SR505 PIR. Category\
+                    \ says voltage regulator. Neither establishes Bluetooth board\
+                    \ details. Title mentions RS232 and TTL without defining signal\
+                    \ levels."
+                item: '1005006483572858'
+                observations:
+                - Green castellated radio carries two large ICs, metal can and gold
+                    meander. Header close-up shows one empty plated site at each end
+                    and unpopulated switch pads. Labels and package suffixes indistinct.
+                - G3 and G6 show separate radio modules. No usable rear or dimensioned
+                    view of selected carrier.
+                selected_variant: HC-06
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Development Board Module Store
+            md5: e7c3f9f7ec4ed51f3252a1fdcd8054b1
+            md5_6_alpha: 91jw9r
+            md5_6_alpha_legacy: 91jw9
+            md5_6_alpha_upper: 91JW9R
+            mounting_holes: []
+            name: electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Bluetooth Serial Hc 06 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout wireless bluetooth serial hc 06 blue pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS BLUETOOTH SERIAL HC 06 BLUE PCB
+                ALIEXPRESS
+            observed_interface:
+                header: Six visible sites in one row, centre four fitted, outer two
+                    empty. Do not copy HC-05 assignments.
+                switch: Button site empty beside header.
+            open_questions:
+            - Inspect exact HC-06 rear legends, shared PCB revision, optional end
+                pads, radio codes, logic levels and supply, outline and antenna clearances.
+            part_number_aliexpress: '1005006483572858'
+            photo_metrology:
+                provisional:
+                    basis: G2 fitted bent four-way, same gaps to end holes. Reference
+                        91 px for three spaces and 151 px for five supports common
+                        row. 2 mm would reduce width to 12.26 mm, less than comparison
+                        radio width of 13 mm.
+                    limits: Drawing only. Check revision, pitch, bent post length
+                        and both dimensions on sample.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    bounds_px:
+                    - 795
+                    - 32
+                    - 981
+                    - 472
+                    error_px: 3
+                    face: rear
+                    image: Martyn Currey HC-05-HC-06-ZS-040-1600-1024x609.jpg rightmost
+                        HC-06 rear
+                    option: HC-06
+                    pitch_points:
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    points_px:
+                        J1.1:
+                        - 961
+                        - 451
+                        J1.2:
+                        - 931
+                        - 451
+                        J1.3:
+                        - 900
+                        - 450
+                        J1.4:
+                        - 870
+                        - 450
+                        J1.5:
+                        - 840
+                        - 450
+                        J1.6:
+                        - 810
+                        - 450
+                    source: Same header arrangement as G2. Reflect X. Lower joints
+                        between empty rings. Exclude projecting pins and sleeve.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005006483572858.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Radio
+                    - charcoal
+                    - 7.78
+                    - 13.4
+                    - 0
+                    - 13.4
+                    - 26.7
+                    - 1
+                -   - Controller
+                    - charcoal
+                    - 9.2
+                    - 14.2
+                    - 1
+                    - 8.2
+                    - 8.2
+                    - 1.3
+                -   - Memory
+                    - charcoal
+                    - 9.3
+                    - 22.6
+                    - 1
+                    - 8
+                    - 6.3
+                    - 1.3
+                -   - Crystal
+                    - silver
+                    - 3.75
+                    - 11.9
+                    - 1
+                    - 2.5
+                    - 3.1
+                    - 0.9
+                -   - LED
+                    - ivory
+                    - 1.1
+                    - 29.2
+                    - 0
+                    - 1
+                    - 2
+                    - 0.75
+                -   - U1
+                    - charcoal
+                    - 5.98
+                    - 32.5
+                    - 0
+                    - 3
+                    - 1.6
+                    - 1
+                -   - U2
+                    - charcoal
+                    - 11.35
+                    - 32.5
+                    - 0
+                    - 2.2
+                    - 1.4
+                    - 1
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Development Board Module Store. HC-06 selected G7 repeats G2 S755e4af82f6.
+                    Six description IDs match. Voltage regulator category and unrelated
+                    motion sensor panels give no board ratings. G2 right angle 4P
+                    flanked by two empty plated sites, empty button footprint, indicator,
+                    two large radio packages and meander.
+                - Antenna up, header below, empty switch on right. Two small black
+                    packages near header. No usable rear in seller images.
+                option: HC-06
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Check rear legends, pitch and through continuity on actual
+                    unit.
+                option: HC-06
+                primary: https://www.aliexpress.com/item/1005006483572858.html
+                question: Provisional carrier dimensions and serial order
+                sources:
+                -   finding: Rear reads EN VCC GND TXD RXD STATE. Reference warns
+                        both outer positions can lack functionality. Radio passives
+                        and shrink wrap differ.
+                    match: Right HC-06 pair in first comparison photo. Blue 6-site
+                        base with centre four fitted, same empty switch beside end
+                        pad, LED opposite, two black power packages, asymmetric radio
+                        flash and crystal.
+                    status: matched
+                    url: https://www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/
+                    use: Use layout and conditional pin order only. No transfer of
+                        firmware, pin functions at ends or supply limits.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: bluetooth
+            taxonomy_5: serial
+            taxonomy_6: hc_06
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HC-06 four-pin Bluetooth serial carrier
+            url_chat: ''
+            variant: HC-06
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006483572858.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress
+open_questions:
+- Inspect exact HC-06 rear legends, shared PCB revision, optional end pads, radio
+    codes, logic levels and supply, outline and antenna clearances.
+part_number_aliexpress: '1005006483572858'
+photo_metrology:
+    provisional:
+        basis: G2 fitted bent four-way, same gaps to end holes. Reference 91 px for
+            three spaces and 151 px for five supports common row. 2 mm would reduce
+            width to 12.26 mm, less than comparison radio width of 13 mm.
+        limits: Drawing only. Check revision, pitch, bent post length and both dimensions
+            on sample.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        bounds_px:
+        - 795
+        - 32
+        - 981
+        - 472
+        error_px: 3
+        face: rear
+        image: Martyn Currey HC-05-HC-06-ZS-040-1600-1024x609.jpg rightmost HC-06
+            rear
+        option: HC-06
+        pitch_points:
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        points_px:
+            J1.1:
+            - 961
+            - 451
+            J1.2:
+            - 931
+            - 451
+            J1.3:
+            - 900
+            - 450
+            J1.4:
+            - 870
+            - 450
+            J1.5:
+            - 840
+            - 450
+            J1.6:
+            - 810
+            - 450
+        source: Same header arrangement as G2. Reflect X. Lower joints between empty
+            rings. Exclude projecting pins and sleeve.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005006483572858.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Radio
+        - charcoal
+        - 7.78
+        - 13.4
+        - 0
+        - 13.4
+        - 26.7
+        - 1
+    -   - Controller
+        - charcoal
+        - 9.2
+        - 14.2
+        - 1
+        - 8.2
+        - 8.2
+        - 1.3
+    -   - Memory
+        - charcoal
+        - 9.3
+        - 22.6
+        - 1
+        - 8
+        - 6.3
+        - 1.3
+    -   - Crystal
+        - silver
+        - 3.75
+        - 11.9
+        - 1
+        - 2.5
+        - 3.1
+        - 0.9
+    -   - LED
+        - ivory
+        - 1.1
+        - 29.2
+        - 0
+        - 1
+        - 2
+        - 0.75
+    -   - U1
+        - charcoal
+        - 5.98
+        - 32.5
+        - 0
+        - 3
+        - 1.6
+        - 1
+    -   - U2
+        - charcoal
+        - 11.35
+        - 32.5
+        - 0
+        - 2.2
+        - 1.4
+        - 1
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Development Board Module Store. HC-06 selected G7 repeats G2 S755e4af82f6. Six
+        description IDs match. Voltage regulator category and unrelated motion sensor
+        panels give no board ratings. G2 right angle 4P flanked by two empty plated
+        sites, empty button footprint, indicator, two large radio packages and meander.
+    - Antenna up, header below, empty switch on right. Two small black packages near
+        header. No usable rear in seller images.
+    option: HC-06
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Check rear legends, pitch and through continuity on actual unit.
+    option: HC-06
+    primary: https://www.aliexpress.com/item/1005006483572858.html
+    question: Provisional carrier dimensions and serial order
+    sources:
+    -   finding: Rear reads EN VCC GND TXD RXD STATE. Reference warns both outer positions
+            can lack functionality. Radio passives and shrink wrap differ.
+        match: Right HC-06 pair in first comparison photo. Blue 6-site base with centre
+            four fitted, same empty switch beside end pad, LED opposite, two black
+            power packages, asymmetric radio flash and crystal.
+        status: matched
+        url: https://www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/
+        use: Use layout and conditional pin order only. No transfer of firmware, pin
+            functions at ends or supply limits.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: bluetooth
+taxonomy_4_capital: Bluetooth
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: bl
+taxonomy_4_length_3: blu
+taxonomy_4_length_4: blue
+taxonomy_4_length_5: bluet
+taxonomy_4_upper: BLUETOOTH
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BL
+taxonomy_4_upper_length_3: BLU
+taxonomy_4_upper_length_4: BLUE
+taxonomy_4_upper_length_5: BLUET
+taxonomy_5: serial
+taxonomy_5_capital: Serial
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: se
+taxonomy_5_length_3: ser
+taxonomy_5_length_4: seri
+taxonomy_5_length_5: seria
+taxonomy_5_upper: SERIAL
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SE
+taxonomy_5_upper_length_3: SER
+taxonomy_5_upper_length_4: SERI
+taxonomy_5_upper_length_5: SERIA
+taxonomy_6: hc_06
+taxonomy_6_capital: Hc 06
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hc
+taxonomy_6_length_3: hc_
+taxonomy_6_length_4: hc_0
+taxonomy_6_length_5: hc_06
+taxonomy_6_upper: HC_06
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HC
+taxonomy_6_upper_length_3: HC_
+taxonomy_6_upper_length_4: HC_0
+taxonomy_6_upper_length_5: HC_06
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-06 four-pin Bluetooth serial carrier
+url_chat: ''
+variant: HC-06
+webpage_aliexpress: https://www.aliexpress.com/item/1005006483572858.html

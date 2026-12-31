@@ -1,0 +1,595 @@
+bip_39_2_word_array:
+- deliver
+- illegal
+bip_39_2_word_no_space: deliverillegal
+bip_39_2_word_space: deliver illegal
+bip_39_2_word_underscore: deliver_illegal
+bip_39_3_word_array:
+- deliver
+- illegal
+- actress
+bip_39_3_word_no_space: deliverillegalactress
+bip_39_3_word_space: deliver illegal actress
+bip_39_3_word_underscore: deliver_illegal_actress
+bip_39_4_word_array:
+- deliver
+- illegal
+- actress
+- glow
+bip_39_4_word_no_space: deliverillegalactressglow
+bip_39_4_word_space: deliver illegal actress glow
+bip_39_4_word_underscore: deliver_illegal_actress_glow
+bip_39_full_array:
+- deliver
+- illegal
+- actress
+- glow
+- employ
+- budget
+- conduct
+- journey
+- certain
+- teach
+- talent
+- spare
+bip_39_full_no_space: deliverillegalactressglowemploybudgetconductjourneycertainteachtalentspare
+bip_39_full_space: deliver illegal actress glow employ budget conduct journey certain
+    teach talent spare
+bip_39_full_underscore: deliver_illegal_actress_glow_employ_budget_conduct_journey_certain_teach_talent_spare
+breakout_pcb_height: 20
+breakout_pcb_width: 21
+components:
+-   item: Output header contacts
+    marking: G V AO DO
+    quantity: 4
+    status: unmatched
+-   item: Piezo solder contacts
+    marking: Minus top, plus bottom
+    quantity: 2
+    status: unmatched
+-   item: Wired piezo disc
+    marking: Red and black leads
+    quantity: 1
+    status: unmatched
+-   item: Comparator IC
+    marking: Eight-lead, unread
+    quantity: 1
+    status: unmatched
+-   item: Sensitivity trimmer
+    marking: Unverified
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Corner bores
+    quantity: 4
+    status: unmatched
+coordinate_system: Component face, header right, piezo wires left; contact positions
+    upper-left origin X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 0.8
+description: Adjustable vibration detector with analogue and digital outputs and a
+    separate wired piezoelectric element.
+directory: parts/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+electronics:
+    function: Wired piezo vibration detector with analogue and adjustable-threshold
+        digital outputs.
+    matching_notes: Seller describes 5 V supply and active-high digital output, not
+        independently tested.
+    unknowns: Disc diameter and wiring length, comparator marking, output levels,
+        gain, pitch and bore tolerances.
+geometry_evidence: Seller diagram gives 21 x 20 mm; description text says 20.5 x 20.5
+    mm, keep dimensioned diagram as more specific. Approximate front image yields
+    hole centres x 1.9 and 19.0 mm, y 1.7 and 18.3 mm; bores about 2 mm. Header x
+    19 mm y 6.2 mm and piezo contacts x 1.9 mm y 8.8 mm; pitches assumed 2.54 mm.
+    Thickness and corners illustrative, verify sample.
+hole_diameter_mm: 2.0
+id: electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+identity_evidence: Only pictured set. Gallery 1 shows blue four-hole carrier, sensitivity
+    trimmer, four-pin header and wired round piezo element. Distinct from spring-based
+    SW-420.
+intake_queue_id: N101
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Output header contacts
+        label_edge: right
+        location_basis: Gallery dimensioned front view; 2.54 mm pitch assumed, verify.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 19.0
+        - 6.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - G
+        - V
+        - AO
+        - DO
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Piezo solder contacts
+        label_edge: left
+        location_basis: Gallery dimensioned front view; 2.54 mm pitch assumed, verify.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.9
+        - 8.8
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - PNEG
+        - PPOS
+    kind: mixed
+    mask: Blue
+    model_note: Mounting and contact positions estimated; confirm disc clearance separately.
+    mounting_note: Four corner holes estimated from seller diagram.
+    numbering: Each row top to bottom.
+    orientation: Component face, four-pin header right; disc wires left.
+    pin_descriptions:
+        AO: Analogue vibration signal; range unverified.
+        DO: Threshold output; polarity and loading unverified.
+        G: Ground return.
+        PNEG: Piezo disc solder contact labelled minus, black lead.
+        PPOS: Piezo disc solder contact labelled plus, red lead.
+        V: Supply input; seller says 5 V.
+    pin_names:
+        AO: AO
+        DO: DO
+        G: G
+        PNEG: "\u2212"
+        PPOS: +
+        V: V
+    pinout_note: Seller states digital signal active high; verify with sample.
+    placement: Locations only; external disc and wire excluded.
+    row_order: G V AO DO; piezo negative then positive.
+    survey:
+    -   - Sensor
+        - External wired piezo disc
+    -   - Outputs
+        - Analogue and digital
+    -   - Holes
+        - Four corners
+    -   - Geometry
+        - Seller nominal and photo estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Description text gives 20.5 \xD7 20.5 mm versus 21 \xD7 20 mm image. Output\
+        \ drive claim unverified."
+    item: '1005012560966923'
+    observations:
+    - "Description 1 shows red wire to + and black to \u2212 opposite the header,\
+        \ eight-lead IC, indicator and trimmer. Seller describes 5 V, rising analogue\
+        \ voltage with vibration and active-high digital signal."
+    selected_variant: 5V AD/DO piezoelectric sensor and wired disc
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: MAJOR Store
+md5: 3a0e200b31e48e3b0bb3c325bbd375e8
+md5_10: 3a0e200b31
+md5_10_upper: 3A0E200B31
+md5_5: 3a0e2
+md5_5_upper: 3A0E2
+md5_6: 3a0e20
+md5_6_alpha: 29jq8g
+md5_6_alpha_legacy: 29jq8
+md5_6_alpha_upper: 29JQ8G
+md5_6_upper: 3A0E20
+mounting_holes:
+-   - -8.6
+    - 8.3
+-   - 8.5
+    - 8.3
+-   - -8.6
+    - -8.3
+-   - 8.5
+    - -8.3
+name: Electronic Breakout Sensor Vibration Piezoelectric Analog Digital Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Vibration Piezoelectric Analog Digital Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Vibration Piezoelectric Analog Digital Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Vibration Piezoelectric Analog Digital Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Vibration Piezoelectric Analog Digital Blue
+    Pcb Aliexpress
+name_space: electronic breakout sensor vibration piezoelectric analog digital blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR VIBRATION PIEZOELECTRIC ANALOG DIGITAL BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    reference: Description 1 top to bottom, header right. Reverse confirms supply
+        and return.
+    row: G V AO DO
+    signals: Ground, supply, analogue amplitude, digital threshold output.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: deliver illegal actress glow
+            bip_39_4_word_underscore: deliver_illegal_actress_glow
+            breakout_pcb_height: 20
+            breakout_pcb_width: 21
+            components:
+            -   item: Output header contacts
+                marking: G V AO DO
+                quantity: 4
+                status: unmatched
+            -   item: Piezo solder contacts
+                marking: Minus top, plus bottom
+                quantity: 2
+                status: unmatched
+            -   item: Wired piezo disc
+                marking: Red and black leads
+                quantity: 1
+                status: unmatched
+            -   item: Comparator IC
+                marking: Eight-lead, unread
+                quantity: 1
+                status: unmatched
+            -   item: Sensitivity trimmer
+                marking: Unverified
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Corner bores
+                quantity: 4
+                status: unmatched
+            coordinate_system: Component face, header right, piezo wires left; contact
+                positions upper-left origin X right Y down, holes centre-origin X
+                right Y up.
+            corner_radius_mm: 0.8
+            description: Adjustable vibration detector with analogue and digital outputs
+                and a separate wired piezoelectric element.
+            directory: parts\electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+            electronics:
+                function: Wired piezo vibration detector with analogue and adjustable-threshold
+                    digital outputs.
+                matching_notes: Seller describes 5 V supply and active-high digital
+                    output, not independently tested.
+                unknowns: Disc diameter and wiring length, comparator marking, output
+                    levels, gain, pitch and bore tolerances.
+            geometry_evidence: Seller diagram gives 21 x 20 mm; description text says
+                20.5 x 20.5 mm, keep dimensioned diagram as more specific. Approximate
+                front image yields hole centres x 1.9 and 19.0 mm, y 1.7 and 18.3
+                mm; bores about 2 mm. Header x 19 mm y 6.2 mm and piezo contacts x
+                1.9 mm y 8.8 mm; pitches assumed 2.54 mm. Thickness and corners illustrative,
+                verify sample.
+            hole_diameter_mm: 2.0
+            identity_evidence: Only pictured set. Gallery 1 shows blue four-hole carrier,
+                sensitivity trimmer, four-pin header and wired round piezo element.
+                Distinct from spring-based SW-420.
+            intake_queue_id: N101
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Output header contacts
+                    label_edge: right
+                    location_basis: Gallery dimensioned front view; 2.54 mm pitch
+                        assumed, verify.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 19.0
+                    - 6.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - G
+                    - V
+                    - AO
+                    - DO
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Piezo solder contacts
+                    label_edge: left
+                    location_basis: Gallery dimensioned front view; 2.54 mm pitch
+                        assumed, verify.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.9
+                    - 8.8
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - PNEG
+                    - PPOS
+                kind: mixed
+                mask: Blue
+                model_note: Mounting and contact positions estimated; confirm disc
+                    clearance separately.
+                mounting_note: Four corner holes estimated from seller diagram.
+                numbering: Each row top to bottom.
+                orientation: Component face, four-pin header right; disc wires left.
+                pin_descriptions:
+                    AO: Analogue vibration signal; range unverified.
+                    DO: Threshold output; polarity and loading unverified.
+                    G: Ground return.
+                    PNEG: Piezo disc solder contact labelled minus, black lead.
+                    PPOS: Piezo disc solder contact labelled plus, red lead.
+                    V: Supply input; seller says 5 V.
+                pin_names:
+                    AO: AO
+                    DO: DO
+                    G: G
+                    PNEG: "\u2212"
+                    PPOS: +
+                    V: V
+                pinout_note: Seller states digital signal active high; verify with
+                    sample.
+                placement: Locations only; external disc and wire excluded.
+                row_order: G V AO DO; piezo negative then positive.
+                survey:
+                -   - Sensor
+                    - External wired piezo disc
+                -   - Outputs
+                    - Analogue and digital
+                -   - Holes
+                    - Four corners
+                -   - Geometry
+                    - Seller nominal and photo estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Description text gives 20.5 \xD7 20.5 mm versus 21 \xD7 20 mm image.\
+                    \ Output drive claim unverified."
+                item: '1005012560966923'
+                observations:
+                - "Description 1 shows red wire to + and black to \u2212 opposite\
+                    \ the header, eight-lead IC, indicator and trimmer. Seller describes\
+                    \ 5 V, rising analogue voltage with vibration and active-high\
+                    \ digital signal."
+                selected_variant: 5V AD/DO piezoelectric sensor and wired disc
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: MAJOR Store
+            md5: 3a0e200b31e48e3b0bb3c325bbd375e8
+            md5_6_alpha: 29jq8g
+            md5_6_alpha_legacy: 29jq8
+            md5_6_alpha_upper: 29JQ8G
+            mounting_holes:
+            -   - -8.6
+                - 8.3
+            -   - 8.5
+                - 8.3
+            -   - -8.6
+                - -8.3
+            -   - 8.5
+                - -8.3
+            name: electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Vibration Piezoelectric Analog
+                Digital Blue Pcb Aliexpress
+            name_space: electronic breakout sensor vibration piezoelectric analog
+                digital blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR VIBRATION PIEZOELECTRIC ANALOG
+                DIGITAL BLUE PCB ALIEXPRESS
+            observed_interface:
+                reference: Description 1 top to bottom, header right. Reverse confirms
+                    supply and return.
+                row: G V AO DO
+                signals: Ground, supply, analogue amplitude, digital threshold output.
+            open_questions:
+            - Resolve board outline and mounting centres, pitch, disc size and cable
+                clearances. Identify IC and check output levels and polarity.
+            part_number_aliexpress: '1005012560966923'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012560966923.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: MAJOR Store single pictured kit; enlarged dimensioned image
+                    shows blue carrier, four corner holes, 4-pin header, wired piezo
+                    disc, trimmer and two marked solder contacts.
+                option: 5V AD/DO piezoelectric sensor and wired disc
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: vibration
+            taxonomy_5: piezoelectric
+            taxonomy_6: analog_digital
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Piezoelectric vibration sensor with wired disc
+            url_chat: ''
+            variant: 5V AD/DO piezoelectric sensor and wired disc
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012560966923.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_vibration_piezoelectric_analog_digital_blue_pcb_aliexpress
+open_questions:
+- Resolve board outline and mounting centres, pitch, disc size and cable clearances.
+    Identify IC and check output levels and polarity.
+part_number_aliexpress: '1005012560966923'
+sources:
+    listing: https://www.aliexpress.com/item/1005012560966923.html
+study_review:
+    checked: '2026-12-29'
+    evidence: MAJOR Store single pictured kit; enlarged dimensioned image shows blue
+        carrier, four corner holes, 4-pin header, wired piezo disc, trimmer and two
+        marked solder contacts.
+    option: 5V AD/DO piezoelectric sensor and wired disc
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: vibration
+taxonomy_4_capital: Vibration
+taxonomy_4_first_letter: v
+taxonomy_4_first_letter_upper: V
+taxonomy_4_length_1: v
+taxonomy_4_length_2: vi
+taxonomy_4_length_3: vib
+taxonomy_4_length_4: vibr
+taxonomy_4_length_5: vibra
+taxonomy_4_upper: VIBRATION
+taxonomy_4_upper_length_1: V
+taxonomy_4_upper_length_2: VI
+taxonomy_4_upper_length_3: VIB
+taxonomy_4_upper_length_4: VIBR
+taxonomy_4_upper_length_5: VIBRA
+taxonomy_5: piezoelectric
+taxonomy_5_capital: Piezoelectric
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pi
+taxonomy_5_length_3: pie
+taxonomy_5_length_4: piez
+taxonomy_5_length_5: piezo
+taxonomy_5_upper: PIEZOELECTRIC
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PI
+taxonomy_5_upper_length_3: PIE
+taxonomy_5_upper_length_4: PIEZ
+taxonomy_5_upper_length_5: PIEZO
+taxonomy_6: analog_digital
+taxonomy_6_capital: Analog Digital
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: an
+taxonomy_6_length_3: ana
+taxonomy_6_length_4: anal
+taxonomy_6_length_5: analo
+taxonomy_6_upper: ANALOG_DIGITAL
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AN
+taxonomy_6_upper_length_3: ANA
+taxonomy_6_upper_length_4: ANAL
+taxonomy_6_upper_length_5: ANALO
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Piezoelectric vibration sensor with wired disc
+url_chat: ''
+variant: 5V AD/DO piezoelectric sensor and wired disc
+webpage_aliexpress: https://www.aliexpress.com/item/1005012560966923.html

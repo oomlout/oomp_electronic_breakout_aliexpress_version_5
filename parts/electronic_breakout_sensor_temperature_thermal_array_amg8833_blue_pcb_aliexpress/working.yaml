@@ -1,0 +1,1037 @@
+bip_39_2_word_array:
+- rich
+- wish
+bip_39_2_word_no_space: richwish
+bip_39_2_word_space: rich wish
+bip_39_2_word_underscore: rich_wish
+bip_39_3_word_array:
+- rich
+- wish
+- search
+bip_39_3_word_no_space: richwishsearch
+bip_39_3_word_space: rich wish search
+bip_39_3_word_underscore: rich_wish_search
+bip_39_4_word_array:
+- rich
+- wish
+- search
+- grain
+bip_39_4_word_no_space: richwishsearchgrain
+bip_39_4_word_space: rich wish search grain
+bip_39_4_word_underscore: rich_wish_search_grain
+bip_39_full_array:
+- rich
+- wish
+- search
+- grain
+- local
+- gentle
+- stove
+- foam
+- melody
+- surface
+- crawl
+- rebuild
+bip_39_full_no_space: richwishsearchgrainlocalgentlestovefoammelodysurfacecrawlrebuild
+bip_39_full_space: rich wish search grain local gentle stove foam melody surface crawl
+    rebuild
+bip_39_full_underscore: rich_wish_search_grain_local_gentle_stove_foam_melody_surface_crawl_rebuild
+breakout_outline:
+    outer:
+    -   - 2.25
+        - 0
+    -   - 15.75
+        - 0
+    -   to:
+        - 18
+        - 2.25
+        via:
+        - 17.34099
+        - 0.65901
+    -   - 18
+        - 15.75
+    -   to:
+        - 15.75
+        - 18
+        via:
+        - 17.34099
+        - 17.34099
+    -   - 1.58
+        - 18
+    -   - 0
+        - 16.5
+    -   - 0
+        - 2.25
+    -   to:
+        - 2.25
+        - 0
+        via:
+        - 0.65901
+        - 0.65901
+breakout_pcb_height: 18
+breakout_pcb_width: 18
+components:
+-   item: Header
+    marking: Loose six-way strip
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Silver disc, possible fiducial
+    quantity: 1
+    status: unmatched
+-   item: Thermal sensor
+    marking: P and 33, shared AMG8831/8833 carrier
+    quantity: 1
+    status: unmatched
+-   item: Regulator candidate
+    marking: Three leads, reverse
+    quantity: 1
+    status: unmatched
+-   item: Six-lead device
+    marking: Unreadable
+    quantity: 1
+    status: unmatched
+-   item: Resistor array
+    marking: '103'
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: 103 x2 and 220
+    quantity: 3
+    status: unmatched
+-   item: Capacitors
+    marking: Unmarked tan
+    quantity: 6
+    status: unmatched
+coordinate_system: Component view, mm from upper left, +Y down. Mounting centres from
+    board centre, +Y up.
+corner_radius_mm: 0
+description: Square blue thermal sensor carrier with interrupt and address pads, two
+    fixing holes and a loose six-pin strip.
+directory: parts/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+electronics:
+    function: Infrared 8 by 8 array on I2C.
+    matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        has shorter span and rectangular pad one. Survey actual centres only. No exact
+        local sensor match.
+    placement_assumption: Window up, loose strip omitted, pin row at left.
+    unknowns: Verify pitch, disc function, address straps and levels.
+geometry_evidence: G4 arrows 18 mm on both axes. G3 face 305 x 313 px with roughly
+    2.5 px edge and centre uncertainty. Scale axes independently. Six-hole span 229
+    px gives 13.17 mm, 0.47 longer than a 2.54 header across five gaps. G6 shows the
+    same arrangement. G3 clear openings about 49 px, radius corners about 39 px except
+    26 px AD0 chamfer. Custom profile contains all corner estimates. Thickness 1.6
+    mm and custom corner geometry are study assumptions. Verify on sample.
+hole_diameter_mm: 2.85
+id: electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+identity_evidence: Single listing and description specify AMG8833. Gallery 2 can reads
+    P and 33, gallery 7 has ink by AMG8833. Distinct from black MLX90640 board.
+intake_queue_id: N156
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: left
+        location_basis: G3 six centres and G6 reflected holes. Copper and drills not
+            established.
+        location_only: true
+        marker_mm: 1.1
+        pad1_mm:
+        - 1.12
+        - 2.42
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.63
+        ref: J1
+        signals: &id001
+        - VIN
+        - GND
+        - SCL
+        - SDA
+        - INT
+        - AD0
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 12.04
+        - 2.07
+        pads:
+        - 1
+        pitch_mm: 1.05
+        ref: J2
+        signals:
+        - TP
+        size_mm:
+        - 1.05
+        - 1.05
+    kind: mixed
+    land_location_note: Visible land extents are photo estimates. Copper dimensions,
+        plating and drill details unverified.
+    mask: Blue
+    model_note: Drawing only. Copper, drills and strip fit unverified.
+    mounting_note: Two estimated 2.85 mm bores on right. Verify edge clearance.
+    numbering: Local positions in physical order.
+    orientation: Window up, loose strip omitted, pin row at left.
+    pin_descriptions:
+        AD0: Address select, check strap
+        GND: Ground return
+        INT: Interrupt, verify polarity
+        SCL: I2C clock
+        SDA: I2C data
+        TP: Unlabelled upper disc
+        VIN: Supply input
+    pinout_note: Verify pitch, disc function, address straps and levels.
+    placement: Window up, loose strip omitted, pin row at left.
+    row_order: VIN down to AD0, then the isolated disc.
+    survey:
+    -   - Array
+        - 8 x 8 infrared
+    -   - Window
+        - Offset right
+    -   - Header
+        - Separate strip
+    -   - Study
+        - Locations only
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Shared board silk names AMG8831 and AMG8833. Gallery 3 boxes blank. Use marked
+        example for model identity.
+    item: '1005006574741252'
+    observations:
+    - "Seller specifies I2C, 64 readings, up to 10 Hz, 0 to 80 \xB0C, \xB12.5 \xB0\
+        C and 3 to 5 V board supply."
+    - Gallery 3 front has chamfer at AD0 corner. Gallery 6 shows regulator-side parts.
+    selected_variant: Single AMG8833 8x8 sensor with separate six-pin strip
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Your Cee
+md5: b95f930832c834c275aad08a9b44cad9
+md5_10: b95f930832
+md5_10_upper: B95F930832
+md5_5: b95f9
+md5_5_upper: B95F9
+md5_6: b95f93
+md5_6_alpha: 78dxvp
+md5_6_alpha_legacy: 78dxv
+md5_6_alpha_upper: 78DXVP
+md5_6_upper: B95F93
+mounting_holes:
+-   - 6.29
+    - 6.99
+-   - 6.4
+    - -6.7
+name: Electronic Breakout Sensor Temperature Thermal Array Amg8833 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Temperature Thermal Array Amg8833 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Temperature Thermal Array Amg8833 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Temperature Thermal Array Amg8833 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Temperature Thermal Array Amg8833 Blue Pcb
+    Aliexpress
+name_space: electronic breakout sensor temperature thermal array amg8833 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE THERMAL ARRAY AMG8833 BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    pins: *id001
+    reference: Gallery 3 component side, left edge top down
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: rich wish search grain
+            bip_39_4_word_underscore: rich_wish_search_grain
+            breakout_outline:
+                outer:
+                -   - 2.25
+                    - 0
+                -   - 15.75
+                    - 0
+                -   to:
+                    - 18
+                    - 2.25
+                    via:
+                    - 17.34099
+                    - 0.65901
+                -   - 18
+                    - 15.75
+                -   to:
+                    - 15.75
+                    - 18
+                    via:
+                    - 17.34099
+                    - 17.34099
+                -   - 1.58
+                    - 18
+                -   - 0
+                    - 16.5
+                -   - 0
+                    - 2.25
+                -   to:
+                    - 2.25
+                    - 0
+                    via:
+                    - 0.65901
+                    - 0.65901
+            breakout_pcb_height: 18
+            breakout_pcb_width: 18
+            components:
+            -   item: Header
+                marking: Loose six-way strip
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Silver disc, possible fiducial
+                quantity: 1
+                status: unmatched
+            -   item: Thermal sensor
+                marking: P and 33, shared AMG8831/8833 carrier
+                quantity: 1
+                status: unmatched
+            -   item: Regulator candidate
+                marking: Three leads, reverse
+                quantity: 1
+                status: unmatched
+            -   item: Six-lead device
+                marking: Unreadable
+                quantity: 1
+                status: unmatched
+            -   item: Resistor array
+                marking: '103'
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: 103 x2 and 220
+                quantity: 3
+                status: unmatched
+            -   item: Capacitors
+                marking: Unmarked tan
+                quantity: 6
+                status: unmatched
+            coordinate_system: Component view, mm from upper left, +Y down. Mounting
+                centres from board centre, +Y up.
+            corner_radius_mm: 0
+            description: Square blue thermal sensor carrier with interrupt and address
+                pads, two fixing holes and a loose six-pin strip.
+            directory: parts\electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+            electronics:
+                function: Infrared 8 by 8 array on I2C.
+                matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    has shorter span and rectangular pad one. Survey actual centres
+                    only. No exact local sensor match.
+                placement_assumption: Window up, loose strip omitted, pin row at left.
+                unknowns: Verify pitch, disc function, address straps and levels.
+            geometry_evidence: G4 arrows 18 mm on both axes. G3 face 305 x 313 px
+                with roughly 2.5 px edge and centre uncertainty. Scale axes independently.
+                Six-hole span 229 px gives 13.17 mm, 0.47 longer than a 2.54 header
+                across five gaps. G6 shows the same arrangement. G3 clear openings
+                about 49 px, radius corners about 39 px except 26 px AD0 chamfer.
+                Custom profile contains all corner estimates. Thickness 1.6 mm and
+                custom corner geometry are study assumptions. Verify on sample.
+            hole_diameter_mm: 2.85
+            identity_evidence: Single listing and description specify AMG8833. Gallery
+                2 can reads P and 33, gallery 7 has ink by AMG8833. Distinct from
+                black MLX90640 board.
+            intake_queue_id: N156
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G3 six centres and G6 reflected holes. Copper
+                        and drills not established.
+                    location_only: true
+                    marker_mm: 1.1
+                    pad1_mm:
+                    - 1.12
+                    - 2.42
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.63
+                    ref: J1
+                    signals: &id002
+                    - VIN
+                    - GND
+                    - SCL
+                    - SDA
+                    - INT
+                    - AD0
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 12.04
+                    - 2.07
+                    pads:
+                    - 1
+                    pitch_mm: 1.05
+                    ref: J2
+                    signals:
+                    - TP
+                    size_mm:
+                    - 1.05
+                    - 1.05
+                kind: mixed
+                land_location_note: Visible land extents are photo estimates. Copper
+                    dimensions, plating and drill details unverified.
+                mask: Blue
+                model_note: Drawing only. Copper, drills and strip fit unverified.
+                mounting_note: Two estimated 2.85 mm bores on right. Verify edge clearance.
+                numbering: Local positions in physical order.
+                orientation: Window up, loose strip omitted, pin row at left.
+                pin_descriptions:
+                    AD0: Address select, check strap
+                    GND: Ground return
+                    INT: Interrupt, verify polarity
+                    SCL: I2C clock
+                    SDA: I2C data
+                    TP: Unlabelled upper disc
+                    VIN: Supply input
+                pinout_note: Verify pitch, disc function, address straps and levels.
+                placement: Window up, loose strip omitted, pin row at left.
+                row_order: VIN down to AD0, then the isolated disc.
+                survey:
+                -   - Array
+                    - 8 x 8 infrared
+                -   - Window
+                    - Offset right
+                -   - Header
+                    - Separate strip
+                -   - Study
+                    - Locations only
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Shared board silk names AMG8831 and AMG8833. Gallery 3 boxes blank.
+                    Use marked example for model identity.
+                item: '1005006574741252'
+                observations:
+                - "Seller specifies I2C, 64 readings, up to 10 Hz, 0 to 80 \xB0C,\
+                    \ \xB12.5 \xB0C and 3 to 5 V board supply."
+                - Gallery 3 front has chamfer at AD0 corner. Gallery 6 shows regulator-side
+                    parts.
+                selected_variant: Single AMG8833 8x8 sensor with separate six-pin
+                    strip
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Your Cee
+            md5: b95f930832c834c275aad08a9b44cad9
+            md5_6_alpha: 78dxvp
+            md5_6_alpha_legacy: 78dxv
+            md5_6_alpha_upper: 78DXVP
+            mounting_holes:
+            -   - 6.29
+                - 6.99
+            -   - 6.4
+                - -6.7
+            name: electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Temperature Thermal Array Amg8833
+                Blue Pcb Aliexpress
+            name_space: electronic breakout sensor temperature thermal array amg8833
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE THERMAL ARRAY AMG8833
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                pins: *id002
+                reference: Gallery 3 component side, left edge top down
+            open_questions:
+            - Confirm sensor body and aperture offset, chamfer and radii, thickness,
+                hole centres and drill sizes, header pitch and address selection.
+            part_number_aliexpress: '1005006574741252'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 257
+                    - 240
+                    - 562
+                    - 553
+                    error_px: 2.5
+                    face: front
+                    image: G3 Sbf0ef4e29 800 square
+                    option: Single AMG8833 8x8 sensor with separate six-pin strip
+                    points_px:
+                        H1:
+                        - 516
+                        - 275
+                        H2:
+                        - 518
+                        - 513
+                        J1.1:
+                        - 276
+                        - 282
+                        J1.2:
+                        - 276
+                        - 328
+                        J1.3:
+                        - 277
+                        - 374
+                        J1.4:
+                        - 277
+                        - 419
+                        J1.5:
+                        - 277
+                        - 465
+                        J1.6:
+                        - 277
+                        - 511
+                        J2.1:
+                        - 461
+                        - 276
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    size_mm:
+                    - 18
+                    - 18
+                    source: G4 bare dimension arrows, G3 component view.
+                    straight_on: true
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sb38507b1452d4752b2a30739bbd975baB.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005006574741252.html
+            study_geometry:
+                basis: G3 sensor base, can and dark aperture projected separately.
+                    G6 components reflected in Y. Heights illustrative. Thin disc
+                    and pin markers for location only.
+                boxes:
+                -   - Base
+                    - graphite
+                    - 11.04
+                    - 8.9
+                    - 0
+                    - 12.3
+                    - 8.75
+                    - 0.95
+                -   - Can
+                    - silver
+                    - 11.04
+                    - 8.9
+                    - 0.95
+                    - 10.3
+                    - 6.7
+                    - 2.35
+                -   - Window
+                    - charcoal
+                    - 13.32
+                    - 8.76
+                    - 3.3
+                    - 2.7
+                    - 2.7
+                    - 0.05
+                -   - Rear0
+                    - charcoal
+                    - 6.1
+                    - 8.6
+                    - -2.7
+                    - 2
+                    - 2.05
+                    - 1.1
+                -   - Rear1
+                    - charcoal
+                    - 5.8
+                    - 5.75
+                    - -2.7
+                    - 3
+                    - 1.25
+                    - 1.1
+                -   - Rear2
+                    - charcoal
+                    - 6.6
+                    - 2.55
+                    - -2.7
+                    - 1.65
+                    - 3
+                    - 1.1
+                -   - Chip0
+                    - ivory
+                    - 3.3
+                    - 2.55
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip1
+                    - ivory
+                    - 9
+                    - 2.55
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip2
+                    - ivory
+                    - 10.6
+                    - 2.55
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip3
+                    - ivory
+                    - 12.25
+                    - 2.55
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip4
+                    - ivory
+                    - 8.9
+                    - 9.3
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip5
+                    - ivory
+                    - 12.15
+                    - 9.3
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip6
+                    - graphite
+                    - 3.4
+                    - 11.8
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip7
+                    - graphite
+                    - 5.1
+                    - 11.8
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                -   - Chip8
+                    - graphite
+                    - 10.6
+                    - 9.3
+                    - -2.3
+                    - 0.92
+                    - 2.2
+                    - 0.7
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Your Cee, single AMG8833 plus separate strip. Live G2-7 IDs match
+                    registration. G2 shows six holes and P/33 can, G7 identifies AMG8833
+                    on shared AMG8831/33 silk. G4 repeated in description 2. Specifications
+                    list 3 to 5 V, description I2C and 64 readings.
+                - G3 left row VIN to AD0. Separate unlabelled silver dot within upper
+                    mask opening. G6 reverse reflected vertically to keep header left
+                    and chamfer by AD0, two 103 chips, 220, 103 array and active devices.
+                    No second external row.
+                option: Single AMG8833 8x8 sensor with separate six-pin strip
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: temperature
+            taxonomy_5: thermal_array
+            taxonomy_6: amg8833
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "AMG8833 8 \xD7 8 infrared array"
+            url_chat: ''
+            variant: Single AMG8833 8x8 sensor with separate six-pin strip
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006574741252.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress
+open_questions:
+- Confirm sensor body and aperture offset, chamfer and radii, thickness, hole centres
+    and drill sizes, header pitch and address selection.
+part_number_aliexpress: '1005006574741252'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 257
+        - 240
+        - 562
+        - 553
+        error_px: 2.5
+        face: front
+        image: G3 Sbf0ef4e29 800 square
+        option: Single AMG8833 8x8 sensor with separate six-pin strip
+        points_px:
+            H1:
+            - 516
+            - 275
+            H2:
+            - 518
+            - 513
+            J1.1:
+            - 276
+            - 282
+            J1.2:
+            - 276
+            - 328
+            J1.3:
+            - 277
+            - 374
+            J1.4:
+            - 277
+            - 419
+            J1.5:
+            - 277
+            - 465
+            J1.6:
+            - 277
+            - 511
+            J2.1:
+            - 461
+            - 276
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        size_mm:
+        - 18
+        - 18
+        source: G4 bare dimension arrows, G3 component view.
+        straight_on: true
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sb38507b1452d4752b2a30739bbd975baB.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005006574741252.html
+study_geometry:
+    basis: G3 sensor base, can and dark aperture projected separately. G6 components
+        reflected in Y. Heights illustrative. Thin disc and pin markers for location
+        only.
+    boxes:
+    -   - Base
+        - graphite
+        - 11.04
+        - 8.9
+        - 0
+        - 12.3
+        - 8.75
+        - 0.95
+    -   - Can
+        - silver
+        - 11.04
+        - 8.9
+        - 0.95
+        - 10.3
+        - 6.7
+        - 2.35
+    -   - Window
+        - charcoal
+        - 13.32
+        - 8.76
+        - 3.3
+        - 2.7
+        - 2.7
+        - 0.05
+    -   - Rear0
+        - charcoal
+        - 6.1
+        - 8.6
+        - -2.7
+        - 2
+        - 2.05
+        - 1.1
+    -   - Rear1
+        - charcoal
+        - 5.8
+        - 5.75
+        - -2.7
+        - 3
+        - 1.25
+        - 1.1
+    -   - Rear2
+        - charcoal
+        - 6.6
+        - 2.55
+        - -2.7
+        - 1.65
+        - 3
+        - 1.1
+    -   - Chip0
+        - ivory
+        - 3.3
+        - 2.55
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip1
+        - ivory
+        - 9
+        - 2.55
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip2
+        - ivory
+        - 10.6
+        - 2.55
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip3
+        - ivory
+        - 12.25
+        - 2.55
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip4
+        - ivory
+        - 8.9
+        - 9.3
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip5
+        - ivory
+        - 12.15
+        - 9.3
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip6
+        - graphite
+        - 3.4
+        - 11.8
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip7
+        - graphite
+        - 5.1
+        - 11.8
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    -   - Chip8
+        - graphite
+        - 10.6
+        - 9.3
+        - -2.3
+        - 0.92
+        - 2.2
+        - 0.7
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Your Cee, single AMG8833 plus separate strip. Live G2-7 IDs match registration.
+        G2 shows six holes and P/33 can, G7 identifies AMG8833 on shared AMG8831/33
+        silk. G4 repeated in description 2. Specifications list 3 to 5 V, description
+        I2C and 64 readings.
+    - G3 left row VIN to AD0. Separate unlabelled silver dot within upper mask opening.
+        G6 reverse reflected vertically to keep header left and chamfer by AD0, two
+        103 chips, 220, 103 array and active devices. No second external row.
+    option: Single AMG8833 8x8 sensor with separate six-pin strip
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: temperature
+taxonomy_4_capital: Temperature
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: te
+taxonomy_4_length_3: tem
+taxonomy_4_length_4: temp
+taxonomy_4_length_5: tempe
+taxonomy_4_upper: TEMPERATURE
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TE
+taxonomy_4_upper_length_3: TEM
+taxonomy_4_upper_length_4: TEMP
+taxonomy_4_upper_length_5: TEMPE
+taxonomy_5: thermal_array
+taxonomy_5_capital: Thermal Array
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: the
+taxonomy_5_length_4: ther
+taxonomy_5_length_5: therm
+taxonomy_5_upper: THERMAL_ARRAY
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THE
+taxonomy_5_upper_length_4: THER
+taxonomy_5_upper_length_5: THERM
+taxonomy_6: amg8833
+taxonomy_6_capital: Amg8833
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: am
+taxonomy_6_length_3: amg
+taxonomy_6_length_4: amg8
+taxonomy_6_length_5: amg88
+taxonomy_6_upper: AMG8833
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AM
+taxonomy_6_upper_length_3: AMG
+taxonomy_6_upper_length_4: AMG8
+taxonomy_6_upper_length_5: AMG88
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "AMG8833 8 \xD7 8 infrared array"
+url_chat: ''
+variant: Single AMG8833 8x8 sensor with separate six-pin strip
+webpage_aliexpress: https://www.aliexpress.com/item/1005006574741252.html

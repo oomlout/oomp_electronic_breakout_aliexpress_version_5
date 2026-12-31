@@ -1,0 +1,656 @@
+bip_39_2_word_array:
+- jazz
+- trip
+bip_39_2_word_no_space: jazztrip
+bip_39_2_word_space: jazz trip
+bip_39_2_word_underscore: jazz_trip
+bip_39_3_word_array:
+- jazz
+- trip
+- mango
+bip_39_3_word_no_space: jazztripmango
+bip_39_3_word_space: jazz trip mango
+bip_39_3_word_underscore: jazz_trip_mango
+bip_39_4_word_array:
+- jazz
+- trip
+- mango
+- danger
+bip_39_4_word_no_space: jazztripmangodanger
+bip_39_4_word_space: jazz trip mango danger
+bip_39_4_word_underscore: jazz_trip_mango_danger
+bip_39_full_array:
+- jazz
+- trip
+- mango
+- danger
+- rally
+- top
+- absorb
+- brush
+- lava
+- destroy
+- day
+- patrol
+bip_39_full_no_space: jazztripmangodangerrallytopabsorbbrushlavadestroydaypatrol
+bip_39_full_space: jazz trip mango danger rally top absorb brush lava destroy day
+    patrol
+bip_39_full_underscore: jazz_trip_mango_danger_rally_top_absorb_brush_lava_destroy_day_patrol
+breakout_pcb_height: 18.8
+breakout_pcb_width: 15
+components:
+-   item: Header contacts
+    marking: Minus, unlabelled, S
+    quantity: 3
+    status: unmatched
+-   item: Upper unpopulated contacts
+    marking: Connectivity unknown
+    quantity: 3
+    status: unmatched
+-   item: Lower unpopulated contacts
+    marking: Connectivity unknown
+    quantity: 3
+    status: unmatched
+-   item: Temperature sensor
+    marking: DS18B20 per seller; unread
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: '472'
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: L
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Upper corners
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, sensor above and header below; contacts upper-left
+    origin X right Y down, holes centre-origin X right Y up.
+corner_radius_mm: 0.1
+description: Three-pin temperature module with a board-mounted 1-Wire sensor.
+directory: parts/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+electronics:
+    function: Board-mounted 1-Wire temperature sensor, DS18B20 per listing.
+    matching_notes: HW-477 marking and 472 resistor visible; sensor marking unreadable.
+    unknowns: Unlabelled middle header pin and spare pad connectivity, sensor identity,
+        pull-up topology and supply limits require verification.
+geometry_evidence: Seller description drawing nominal 15 x 18.8 mm, excluding projecting
+    sensor. Gallery 5 photo approximate header and exposed pad pitch 2.54 mm; hole
+    centres about x 2.65 and 13 mm, y 2.25 mm and bores about 2.5 mm. Header first
+    contact x 5.2 y 16.2 mm; spare rows x 5.1 y 8.1 and 11.5 mm. Thickness and corners
+    illustrative; verify dimensions and hole centres.
+hole_diameter_mm: 2.5
+id: electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+identity_evidence: Single item titled KY-001 DS18B20. Galleries 2 and 5 show HW-477
+    marking under projecting three-lead sensor, two mounting holes, indicator and
+    right-angle header. Distinct from existing remote probe screw adapter.
+intake_queue_id: N112
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header contacts
+        label_edge: bottom
+        location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 5.2
+        - 16.2
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - MID
+        - S
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Upper unpopulated contacts
+        label_edge: top
+        location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 5.1
+        - 8.1
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - U1
+        - U2
+        - U3
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Lower unpopulated contacts
+        label_edge: bottom
+        location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 5.1
+        - 11.5
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - L1
+        - L2
+        - L3
+    kind: mixed
+    mask: Black
+    model_note: Sensor projects beyond PCB; actual package and clearance unverified.
+    mounting_note: Two upper holes estimated from photograph.
+    numbering: Rows left to right.
+    orientation: Component face, sensor above and header below.
+    pin_descriptions:
+        GND: Minus-labelled contact; verify ground.
+        L1: Unpopulated contact; continuity and function unknown.
+        L2: Unpopulated contact; continuity and function unknown.
+        L3: Unpopulated contact; continuity and function unknown.
+        MID: Unlabelled centre contact; likely supply but unverified.
+        S: Sensor signal label; protocol per seller 1-Wire.
+        U1: Unpopulated contact; continuity and function unknown.
+        U2: Unpopulated contact; continuity and function unknown.
+        U3: Unpopulated contact; continuity and function unknown.
+    pin_names:
+        GND: GND
+        L1: L1
+        L2: L2
+        L3: L3
+        MID: MID
+        S: S
+        U1: U1
+        U2: U2
+        U3: U3
+    pinout_note: Do not assume unlabelled centre contact or spare-row connectivity.
+    placement: Contact locations only.
+    row_order: Header then upper and lower unpopulated rows.
+    survey:
+    -   - Sensor
+        - DS18B20 per seller
+    -   - Board
+        - HW-477
+    -   - Mounting
+        - Two holes
+    -   - Extra contacts
+        - Two rows, functions unknown
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Some description text refers to threaded probes absent in photos. Device face
+        marking unreadable.
+    item: '1005013400777029'
+    observations:
+    - "R1 marked 472 beside indicator L. Two unpopulated three-pad rows. Gallery 6\
+        \ confirms two large holes. Seller lists 3\u20135 V and 1.2 g."
+    selected_variant: KY-001 3pin DS18B20 temperature module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: WAVGAT Official Store
+md5: 777d1a1c9bbb15c9c030e97dc784e050
+md5_10: 777d1a1c9b
+md5_10_upper: 777D1A1C9B
+md5_5: 777d1
+md5_5_upper: 777D1
+md5_6: 777d1a
+md5_6_alpha: 4nuaie
+md5_6_alpha_legacy: 4nuai
+md5_6_alpha_upper: 4NUAIE
+md5_6_upper: 777D1A
+mounting_holes:
+-   - -4.85
+    - 7.15
+-   - 5.5
+    - 7.15
+name: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky 001 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky 001 Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky 001 Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky 001 Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky 001 Black
+    Pcb Aliexpress
+name_space: electronic breakout sensor temperature one wire ds18b20 ky 001 black pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE ONE WIRE DS18B20 KY 001 BLACK PCB
+    ALIEXPRESS
+observed_interface:
+    reference: Gallery 5 component side, sensor up and header below from left
+    row: "\u2212, unlabelled, S"
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: jazz trip mango danger
+            bip_39_4_word_underscore: jazz_trip_mango_danger
+            breakout_pcb_height: 18.8
+            breakout_pcb_width: 15
+            components:
+            -   item: Header contacts
+                marking: Minus, unlabelled, S
+                quantity: 3
+                status: unmatched
+            -   item: Upper unpopulated contacts
+                marking: Connectivity unknown
+                quantity: 3
+                status: unmatched
+            -   item: Lower unpopulated contacts
+                marking: Connectivity unknown
+                quantity: 3
+                status: unmatched
+            -   item: Temperature sensor
+                marking: DS18B20 per seller; unread
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: '472'
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: L
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Upper corners
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, sensor above and header below; contacts
+                upper-left origin X right Y down, holes centre-origin X right Y up.
+            corner_radius_mm: 0.1
+            description: Three-pin temperature module with a board-mounted 1-Wire
+                sensor.
+            directory: parts\electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+            electronics:
+                function: Board-mounted 1-Wire temperature sensor, DS18B20 per listing.
+                matching_notes: HW-477 marking and 472 resistor visible; sensor marking
+                    unreadable.
+                unknowns: Unlabelled middle header pin and spare pad connectivity,
+                    sensor identity, pull-up topology and supply limits require verification.
+            geometry_evidence: Seller description drawing nominal 15 x 18.8 mm, excluding
+                projecting sensor. Gallery 5 photo approximate header and exposed
+                pad pitch 2.54 mm; hole centres about x 2.65 and 13 mm, y 2.25 mm
+                and bores about 2.5 mm. Header first contact x 5.2 y 16.2 mm; spare
+                rows x 5.1 y 8.1 and 11.5 mm. Thickness and corners illustrative;
+                verify dimensions and hole centres.
+            hole_diameter_mm: 2.5
+            identity_evidence: Single item titled KY-001 DS18B20. Galleries 2 and
+                5 show HW-477 marking under projecting three-lead sensor, two mounting
+                holes, indicator and right-angle header. Distinct from existing remote
+                probe screw adapter.
+            intake_queue_id: N112
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header contacts
+                    label_edge: bottom
+                    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 5.2
+                    - 16.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - MID
+                    - S
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Upper unpopulated contacts
+                    label_edge: top
+                    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 5.1
+                    - 8.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - U1
+                    - U2
+                    - U3
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Lower unpopulated contacts
+                    label_edge: bottom
+                    location_basis: Gallery 5 photo estimate; 2.54 mm assumed pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 5.1
+                    - 11.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - L1
+                    - L2
+                    - L3
+                kind: mixed
+                mask: Black
+                model_note: Sensor projects beyond PCB; actual package and clearance
+                    unverified.
+                mounting_note: Two upper holes estimated from photograph.
+                numbering: Rows left to right.
+                orientation: Component face, sensor above and header below.
+                pin_descriptions:
+                    GND: Minus-labelled contact; verify ground.
+                    L1: Unpopulated contact; continuity and function unknown.
+                    L2: Unpopulated contact; continuity and function unknown.
+                    L3: Unpopulated contact; continuity and function unknown.
+                    MID: Unlabelled centre contact; likely supply but unverified.
+                    S: Sensor signal label; protocol per seller 1-Wire.
+                    U1: Unpopulated contact; continuity and function unknown.
+                    U2: Unpopulated contact; continuity and function unknown.
+                    U3: Unpopulated contact; continuity and function unknown.
+                pin_names:
+                    GND: GND
+                    L1: L1
+                    L2: L2
+                    L3: L3
+                    MID: MID
+                    S: S
+                    U1: U1
+                    U2: U2
+                    U3: U3
+                pinout_note: Do not assume unlabelled centre contact or spare-row
+                    connectivity.
+                placement: Contact locations only.
+                row_order: Header then upper and lower unpopulated rows.
+                survey:
+                -   - Sensor
+                    - DS18B20 per seller
+                -   - Board
+                    - HW-477
+                -   - Mounting
+                    - Two holes
+                -   - Extra contacts
+                    - Two rows, functions unknown
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Some description text refers to threaded probes absent in photos.
+                    Device face marking unreadable.
+                item: '1005013400777029'
+                observations:
+                - "R1 marked 472 beside indicator L. Two unpopulated three-pad rows.\
+                    \ Gallery 6 confirms two large holes. Seller lists 3\u20135 V\
+                    \ and 1.2 g."
+                selected_variant: KY-001 3pin DS18B20 temperature module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: WAVGAT Official Store
+            md5: 777d1a1c9bbb15c9c030e97dc784e050
+            md5_6_alpha: 4nuaie
+            md5_6_alpha_legacy: 4nuai
+            md5_6_alpha_upper: 4NUAIE
+            mounting_holes:
+            -   - -4.85
+                - 7.15
+            -   - 5.5
+                - 7.15
+            name: electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Temperature One Wire Ds18B20 Ky
+                001 Black Pcb Aliexpress
+            name_space: electronic breakout sensor temperature one wire ds18b20 ky
+                001 black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE ONE WIRE DS18B20 KY
+                001 BLACK PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 5 component side, sensor up and header below from
+                    left
+                row: "\u2212, unlabelled, S"
+            open_questions:
+            - Verify fitted device and centre supply pin, pull-up arrangement, extra
+                pad nets, bore positions, pitch, overhang and body height.
+            part_number_aliexpress: '1005013400777029'
+            sources:
+                listing: https://www.aliexpress.com/item/1005013400777029.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: WAVGAT KY-001 listing shows HW-477 black carrier, projecting
+                    three-lead sensor, three-pin right-angle header, two unused three-pad
+                    rows, two large holes, indicator and 472 resistor.
+                option: KY-001 3pin DS18B20 temperature module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: temperature
+            taxonomy_5: one_wire
+            taxonomy_6: ds18b20
+            taxonomy_7: ky_001
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-001 DS18B20 temperature sensor
+            url_chat: ''
+            variant: KY-001 3pin DS18B20 temperature module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013400777029.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_temperature_one_wire_ds18b20_ky_001_black_pcb_aliexpress
+open_questions:
+- Verify fitted device and centre supply pin, pull-up arrangement, extra pad nets,
+    bore positions, pitch, overhang and body height.
+part_number_aliexpress: '1005013400777029'
+sources:
+    listing: https://www.aliexpress.com/item/1005013400777029.html
+study_review:
+    checked: '2026-12-29'
+    evidence: WAVGAT KY-001 listing shows HW-477 black carrier, projecting three-lead
+        sensor, three-pin right-angle header, two unused three-pad rows, two large
+        holes, indicator and 472 resistor.
+    option: KY-001 3pin DS18B20 temperature module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: temperature
+taxonomy_4_capital: Temperature
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: te
+taxonomy_4_length_3: tem
+taxonomy_4_length_4: temp
+taxonomy_4_length_5: tempe
+taxonomy_4_upper: TEMPERATURE
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TE
+taxonomy_4_upper_length_3: TEM
+taxonomy_4_upper_length_4: TEMP
+taxonomy_4_upper_length_5: TEMPE
+taxonomy_5: one_wire
+taxonomy_5_capital: One Wire
+taxonomy_5_first_letter: o
+taxonomy_5_first_letter_upper: O
+taxonomy_5_length_1: o
+taxonomy_5_length_2: 'on'
+taxonomy_5_length_3: one
+taxonomy_5_length_4: one_
+taxonomy_5_length_5: one_w
+taxonomy_5_upper: ONE_WIRE
+taxonomy_5_upper_length_1: O
+taxonomy_5_upper_length_2: 'ON'
+taxonomy_5_upper_length_3: ONE
+taxonomy_5_upper_length_4: ONE_
+taxonomy_5_upper_length_5: ONE_W
+taxonomy_6: ds18b20
+taxonomy_6_capital: Ds18B20
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: ds
+taxonomy_6_length_3: ds1
+taxonomy_6_length_4: ds18
+taxonomy_6_length_5: ds18b
+taxonomy_6_upper: DS18B20
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DS
+taxonomy_6_upper_length_3: DS1
+taxonomy_6_upper_length_4: DS18
+taxonomy_6_upper_length_5: DS18B
+taxonomy_7: ky_001
+taxonomy_7_capital: Ky 001
+taxonomy_7_first_letter: k
+taxonomy_7_first_letter_upper: K
+taxonomy_7_length_1: k
+taxonomy_7_length_2: ky
+taxonomy_7_length_3: ky_
+taxonomy_7_length_4: ky_0
+taxonomy_7_length_5: ky_00
+taxonomy_7_upper: KY_001
+taxonomy_7_upper_length_1: K
+taxonomy_7_upper_length_2: KY
+taxonomy_7_upper_length_3: KY_
+taxonomy_7_upper_length_4: KY_0
+taxonomy_7_upper_length_5: KY_00
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-001 DS18B20 temperature sensor
+url_chat: ''
+variant: KY-001 3pin DS18B20 temperature module
+webpage_aliexpress: https://www.aliexpress.com/item/1005013400777029.html

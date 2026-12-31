@@ -1,0 +1,532 @@
+bip_39_2_word_array:
+- patient
+- record
+bip_39_2_word_no_space: patientrecord
+bip_39_2_word_space: patient record
+bip_39_2_word_underscore: patient_record
+bip_39_3_word_array:
+- patient
+- record
+- dust
+bip_39_3_word_no_space: patientrecorddust
+bip_39_3_word_space: patient record dust
+bip_39_3_word_underscore: patient_record_dust
+bip_39_4_word_array:
+- patient
+- record
+- dust
+- dog
+bip_39_4_word_no_space: patientrecorddustdog
+bip_39_4_word_space: patient record dust dog
+bip_39_4_word_underscore: patient_record_dust_dog
+bip_39_full_array:
+- patient
+- record
+- dust
+- dog
+- race
+- rotate
+- tornado
+- trend
+- bunker
+- empty
+- double
+- february
+bip_39_full_no_space: patientrecorddustdogracerotatetornadotrendbunkeremptydoublefebruary
+bip_39_full_space: patient record dust dog race rotate tornado trend bunker empty
+    double february
+bip_39_full_underscore: patient_record_dust_dog_race_rotate_tornado_trend_bunker_empty_double_february
+breakout_pcb_height: 11
+breakout_pcb_width: 27
+components:
+-   item: Header contacts
+    marking: VCC GND SIG
+    quantity: 3
+    status: unmatched
+-   item: UV detector
+    marking: GUVA-S12SD per seller; white optical package
+    quantity: 1
+    status: unmatched
+-   item: Amplifier
+    marking: LM358 appears on package
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Adjacent to detector
+    quantity: 2
+    status: unmatched
+-   item: Small passives
+    marking: Values unread
+    status: unmatched
+-   item: Loose pin strip
+    marking: Three pins
+    quantity: 1
+    status: unmatched
+coordinate_system: Component face, detector and holes left, contacts right. Contacts
+    use upper-left origin X right Y down; holes use board-centre origin X right Y
+    up.
+corner_radius_mm: 0
+description: Analogue ultraviolet detector with an amplifier and three-pin interface.
+directory: parts/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+electronics:
+    function: Analogue UV detection module with photodiode and amplifier.
+    matching_notes: GUVA-S12SD seller identification; amplifier appears marked LM358.
+    unknowns: Spectral response, calibration, exact amplifier suffix and safe supply
+        range need independent verification.
+geometry_evidence: Seller states 27 x 11 mm. Approximate hole centres x=2.5 y=2.5
+    and 8.5 mm, hole diameter 3 mm, and contact row x=25 y=2.96 mm against listing
+    photographs; 2.54 mm pitch assumed. Optical package near x=7 y=5.5 mm. Thickness,
+    hole dimensions, locations and package height estimated; measure actual item.
+hole_diameter_mm: 3.0
+id: electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+identity_evidence: Sole GUVA-S12SD listing. Gallery 1 shows white optical package
+    between two mounting holes and eight-lead amplifier, with a loose header. Different
+    carrier and optical package from TEMT6000.
+intake_queue_id: N127
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header contacts
+        label_edge: right
+        location_basis: Photograph estimate; 2.54 mm pitch assumed.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 25
+        - 2.96
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - SIG
+    kind: mixed
+    mask: Purple
+    model_note: Optical package envelope is approximate; preserve optical clearance.
+    mounting_note: Two holes estimated from photograph, actual dimensions unverified.
+    numbering: Header top to bottom.
+    orientation: Component face, detector left and header right.
+    pin_descriptions:
+        GND: Ground reference.
+        SIG: Analogue sensor output; calibration and direction need verification.
+        VCC: Supply input; operating limits unverified.
+    pin_names:
+        GND: GND
+        SIG: SIG
+        VCC: VCC
+    pinout_note: Verify supply and analogue scale before use.
+    placement: Contact locations only; loose header omitted.
+    row_order: VCC GND SIG.
+    survey:
+    -   - Sensor
+        - GUVA-S12SD per seller
+    -   - Interface
+        - Three contacts, analogue signal
+    -   - Holes
+        - Two beside optical detector
+    -   - Geometry
+        - Seller outline; positions estimated
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005010022028049'
+    observations:
+    - "Gallery 1 amplifier marking appears LM358. Gallery 3 reverse shows CJMCU. Seller\
+        \ specifies 240\u2013370 nm and 2.5\u20135 V."
+    selected_variant: GUVA-S12SD module and three-pin strip
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Yi Chuang Xin Cheng Store
+md5: a1167911204b0778795f401e692506aa
+md5_10: a116791120
+md5_10_upper: A116791120
+md5_5: a1167
+md5_5_upper: A1167
+md5_6: a11679
+md5_6_alpha: 6a9vde
+md5_6_alpha_legacy: 6a9vd
+md5_6_alpha_upper: 6A9VDE
+md5_6_upper: A11679
+mounting_holes:
+-   - -11.0
+    - 3.0
+-   - -11.0
+    - -3.0
+name: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd Purple Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd Purple Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd Purple Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd Purple Pcb Aliexpress
+name_space: electronic breakout sensor ultraviolet analog guva s12sd purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ULTRAVIOLET ANALOG GUVA S12SD PURPLE PCB ALIEXPRESS
+observed_interface:
+    reference: Gallery 1 component face with contacts at right, top to bottom
+    row: VCC GND SIG
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: patient record dust dog
+            bip_39_4_word_underscore: patient_record_dust_dog
+            breakout_pcb_height: 11
+            breakout_pcb_width: 27
+            components:
+            -   item: Header contacts
+                marking: VCC GND SIG
+                quantity: 3
+                status: unmatched
+            -   item: UV detector
+                marking: GUVA-S12SD per seller; white optical package
+                quantity: 1
+                status: unmatched
+            -   item: Amplifier
+                marking: LM358 appears on package
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Adjacent to detector
+                quantity: 2
+                status: unmatched
+            -   item: Small passives
+                marking: Values unread
+                status: unmatched
+            -   item: Loose pin strip
+                marking: Three pins
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component face, detector and holes left, contacts right.
+                Contacts use upper-left origin X right Y down; holes use board-centre
+                origin X right Y up.
+            corner_radius_mm: 0
+            description: Analogue ultraviolet detector with an amplifier and three-pin
+                interface.
+            directory: parts\electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+            electronics:
+                function: Analogue UV detection module with photodiode and amplifier.
+                matching_notes: GUVA-S12SD seller identification; amplifier appears
+                    marked LM358.
+                unknowns: Spectral response, calibration, exact amplifier suffix and
+                    safe supply range need independent verification.
+            geometry_evidence: Seller states 27 x 11 mm. Approximate hole centres
+                x=2.5 y=2.5 and 8.5 mm, hole diameter 3 mm, and contact row x=25 y=2.96
+                mm against listing photographs; 2.54 mm pitch assumed. Optical package
+                near x=7 y=5.5 mm. Thickness, hole dimensions, locations and package
+                height estimated; measure actual item.
+            hole_diameter_mm: 3.0
+            identity_evidence: Sole GUVA-S12SD listing. Gallery 1 shows white optical
+                package between two mounting holes and eight-lead amplifier, with
+                a loose header. Different carrier and optical package from TEMT6000.
+            intake_queue_id: N127
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header contacts
+                    label_edge: right
+                    location_basis: Photograph estimate; 2.54 mm pitch assumed.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 25
+                    - 2.96
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - SIG
+                kind: mixed
+                mask: Purple
+                model_note: Optical package envelope is approximate; preserve optical
+                    clearance.
+                mounting_note: Two holes estimated from photograph, actual dimensions
+                    unverified.
+                numbering: Header top to bottom.
+                orientation: Component face, detector left and header right.
+                pin_descriptions:
+                    GND: Ground reference.
+                    SIG: Analogue sensor output; calibration and direction need verification.
+                    VCC: Supply input; operating limits unverified.
+                pin_names:
+                    GND: GND
+                    SIG: SIG
+                    VCC: VCC
+                pinout_note: Verify supply and analogue scale before use.
+                placement: Contact locations only; loose header omitted.
+                row_order: VCC GND SIG.
+                survey:
+                -   - Sensor
+                    - GUVA-S12SD per seller
+                -   - Interface
+                    - Three contacts, analogue signal
+                -   - Holes
+                    - Two beside optical detector
+                -   - Geometry
+                    - Seller outline; positions estimated
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005010022028049'
+                observations:
+                - "Gallery 1 amplifier marking appears LM358. Gallery 3 reverse shows\
+                    \ CJMCU. Seller specifies 240\u2013370 nm and 2.5\u20135 V."
+                selected_variant: GUVA-S12SD module and three-pin strip
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Yi Chuang Xin Cheng Store
+            md5: a1167911204b0778795f401e692506aa
+            md5_6_alpha: 6a9vde
+            md5_6_alpha_legacy: 6a9vd
+            md5_6_alpha_upper: 6A9VDE
+            mounting_holes:
+            -   - -11.0
+                - 3.0
+            -   - -11.0
+                - -3.0
+            name: electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Ultraviolet Analog Guva S12Sd
+                Purple Pcb Aliexpress
+            name_space: electronic breakout sensor ultraviolet analog guva s12sd purple
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ULTRAVIOLET ANALOG GUVA S12SD PURPLE
+                PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 1 component face with contacts at right, top to
+                    bottom
+                row: VCC GND SIG
+            open_questions:
+            - Verify sensor identity, amplifier suffix and scaling. Measure holes,
+                contacts, sensor window location and optical clearance.
+            part_number_aliexpress: '1005010022028049'
+            sources:
+                listing: https://www.aliexpress.com/item/1005010022028049.html
+            study_geometry:
+                basis: White detector package approximate envelope from photograph;
+                    actual optical window and height unmeasured.
+                boxes:
+                -   - Detector
+                    - white
+                    - 7
+                    - 5.5
+                    - 0
+                    - 3
+                    - 3
+                    - 2
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Single GUVA-S12SD listing; gallery shows purple rectangular\
+                    \ board, white optical detector between two holes, LM358 amplifier\
+                    \ and loose three-pin strip. Seller states 27 x 11 mm and 240\u2013\
+                    370 nm."
+                option: GUVA-S12SD module and three-pin strip
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: ultraviolet
+            taxonomy_5: analog
+            taxonomy_6: guva_s12sd
+            taxonomy_7: purple_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GUVA-S12SD UV sensor
+            url_chat: ''
+            variant: GUVA-S12SD module and three-pin strip
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010022028049.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress
+open_questions:
+- Verify sensor identity, amplifier suffix and scaling. Measure holes, contacts, sensor
+    window location and optical clearance.
+part_number_aliexpress: '1005010022028049'
+sources:
+    listing: https://www.aliexpress.com/item/1005010022028049.html
+study_geometry:
+    basis: White detector package approximate envelope from photograph; actual optical
+        window and height unmeasured.
+    boxes:
+    -   - Detector
+        - white
+        - 7
+        - 5.5
+        - 0
+        - 3
+        - 3
+        - 2
+study_review:
+    checked: '2026-12-29'
+    evidence: "Single GUVA-S12SD listing; gallery shows purple rectangular board,\
+        \ white optical detector between two holes, LM358 amplifier and loose three-pin\
+        \ strip. Seller states 27 x 11 mm and 240\u2013370 nm."
+    option: GUVA-S12SD module and three-pin strip
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: ultraviolet
+taxonomy_4_capital: Ultraviolet
+taxonomy_4_first_letter: u
+taxonomy_4_first_letter_upper: U
+taxonomy_4_length_1: u
+taxonomy_4_length_2: ul
+taxonomy_4_length_3: ult
+taxonomy_4_length_4: ultr
+taxonomy_4_length_5: ultra
+taxonomy_4_upper: ULTRAVIOLET
+taxonomy_4_upper_length_1: U
+taxonomy_4_upper_length_2: UL
+taxonomy_4_upper_length_3: ULT
+taxonomy_4_upper_length_4: ULTR
+taxonomy_4_upper_length_5: ULTRA
+taxonomy_5: analog
+taxonomy_5_capital: Analog
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: an
+taxonomy_5_length_3: ana
+taxonomy_5_length_4: anal
+taxonomy_5_length_5: analo
+taxonomy_5_upper: ANALOG
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AN
+taxonomy_5_upper_length_3: ANA
+taxonomy_5_upper_length_4: ANAL
+taxonomy_5_upper_length_5: ANALO
+taxonomy_6: guva_s12sd
+taxonomy_6_capital: Guva S12Sd
+taxonomy_6_first_letter: g
+taxonomy_6_first_letter_upper: G
+taxonomy_6_length_1: g
+taxonomy_6_length_2: gu
+taxonomy_6_length_3: guv
+taxonomy_6_length_4: guva
+taxonomy_6_length_5: guva_
+taxonomy_6_upper: GUVA_S12SD
+taxonomy_6_upper_length_1: G
+taxonomy_6_upper_length_2: GU
+taxonomy_6_upper_length_3: GUV
+taxonomy_6_upper_length_4: GUVA
+taxonomy_6_upper_length_5: GUVA_
+taxonomy_7: purple_pcb
+taxonomy_7_capital: Purple Pcb
+taxonomy_7_first_letter: p
+taxonomy_7_first_letter_upper: P
+taxonomy_7_length_1: p
+taxonomy_7_length_2: pu
+taxonomy_7_length_3: pur
+taxonomy_7_length_4: purp
+taxonomy_7_length_5: purpl
+taxonomy_7_upper: PURPLE_PCB
+taxonomy_7_upper_length_1: P
+taxonomy_7_upper_length_2: PU
+taxonomy_7_upper_length_3: PUR
+taxonomy_7_upper_length_4: PURP
+taxonomy_7_upper_length_5: PURPL
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GUVA-S12SD UV sensor
+url_chat: ''
+variant: GUVA-S12SD module and three-pin strip
+webpage_aliexpress: https://www.aliexpress.com/item/1005010022028049.html

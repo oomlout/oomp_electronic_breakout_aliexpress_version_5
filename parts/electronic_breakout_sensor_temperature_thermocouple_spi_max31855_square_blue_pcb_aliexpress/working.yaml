@@ -1,0 +1,841 @@
+bip_39_2_word_array:
+- coffee
+- laugh
+bip_39_2_word_no_space: coffeelaugh
+bip_39_2_word_space: coffee laugh
+bip_39_2_word_underscore: coffee_laugh
+bip_39_3_word_array:
+- coffee
+- laugh
+- series
+bip_39_3_word_no_space: coffeelaughseries
+bip_39_3_word_space: coffee laugh series
+bip_39_3_word_underscore: coffee_laugh_series
+bip_39_4_word_array:
+- coffee
+- laugh
+- series
+- script
+bip_39_4_word_no_space: coffeelaughseriesscript
+bip_39_4_word_space: coffee laugh series script
+bip_39_4_word_underscore: coffee_laugh_series_script
+bip_39_full_array:
+- coffee
+- laugh
+- series
+- script
+- patient
+- weekend
+- moral
+- donate
+- what
+- security
+- enforce
+- film
+bip_39_full_no_space: coffeelaughseriesscriptpatientweekendmoraldonatewhatsecurityenforcefilm
+bip_39_full_space: coffee laugh series script patient weekend moral donate what security
+    enforce film
+bip_39_full_underscore: coffee_laugh_series_script_patient_weekend_moral_donate_what_security_enforce_film
+breakout_outline:
+    outer:
+    -   - 1.05
+        - 0
+    -   - 19.05
+        - 0
+    -   to:
+        - 20.1
+        - 1.05
+        via:
+        - 19.44
+        - 0.66
+    -   - 20.1
+        - 19.05
+    -   to:
+        - 19.05
+        - 20.1
+        via:
+        - 19.44
+        - 19.44
+    -   - 1.05
+        - 20.1
+    -   to:
+        - 0
+        - 19.05
+        via:
+        - 0.66
+        - 19.44
+    -   - 0
+        - 1.05
+    -   to:
+        - 1.05
+        - 0
+        via:
+        - 0.66
+        - 0.66
+breakout_pcb_height: 20.1
+breakout_pcb_width: 20.1
+components:
+-   item: Header
+    marking: Black loose 5P
+    quantity: 1
+    status: unmatched
+-   item: Terminal
+    marking: Green loose 2P
+    quantity: 1
+    status: unmatched
+-   item: Converter
+    marking: SO8 MAX31855 per selection, code unclear
+    quantity: 1
+    status: unmatched
+-   item: Passive
+    marking: Likely ceramic bypass
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Square blue thermocouple board with a five-pad digital interface and
+    a separate two-pole terminal block.
+directory: parts/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+electronics:
+    function: Square blue thermocouple board with a five-pad digital interface and
+        a separate two-pole terminal block.
+    matching_notes: Loose parts and drills unverified. Nominal 2.54 and 3.5. Seller
+        accessories shown separately.
+    placement_assumption: Ground upper left. Red minus upper right. Block assumed
+        to open right.
+    unknowns: Verify chip ID, logic voltage, probe and conversion range.
+geometry_evidence: G7 upper square and D1, arrows between opposite outer edges with
+    header on left. Millimetres, tolerance unstated. Lower drawing belongs to rectangle.
+    G7 upper 407 px spans. Four openings about 52 px. Asymmetric mounting pattern.
+    Corner reliefs about 1.05 mm along each side, concave arc estimates supported
+    by G8 lower edge. Pitches from 210 px across four spaces and 72 px across one.
+    Assume 1.6 mm laminate.
+hole_diameter_mm: 2.55
+id: electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+identity_evidence: Selected and read back Square MAX31855. G8 matches G5 and upper
+    G7. Four holes, unlike the single central bore and fitted connectors of the catalogue
+    MAX6675. Excluded the rectangle and both probe bundles.
+intake_queue_id: N203
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: left
+        location_basis: G7 silk and five slots
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 2
+        - 4.77
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - VCC
+        - DO
+        - CS
+        - CLK
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal
+        label_edge: right
+        location_basis: G7 Red above Yellow
+        location_only: true
+        marker_mm: 1.4
+        pad1_mm:
+        - 16.3
+        - 8.05
+        pads:
+        - 1
+        - 2
+        pitch_mm: 3.5
+        ref: J2
+        signals:
+        - T-
+        - T+
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four bores about 11.8 by 15.6 mm apart. Check head clearance.
+    numbering: Local positions in physical order.
+    orientation: Ground upper left. Red minus upper right. Block assumed to open right.
+    pin_descriptions:
+        CLK: Serial clock
+        CS: Chip select
+        DO: Serial data out
+        GND: Ground return
+        T+: Yellow positive per silk
+        T-: Red negative per silk
+        VCC: Supply, verify level
+    pinout_note: Verify chip ID, logic voltage, probe and conversion range.
+    placement: Ground upper left. Red minus upper right. Block assumed to open right.
+    row_order: Both sides down from top.
+    survey:
+    -   - Option
+        - Square MAX31855
+    -   - Bus
+        - SPI
+    -   - Input
+        - K type per seller
+    -   - Parts
+        - Loose connectors
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Dual silk and faint IC top code cannot confirm the populated part. D1 claims
+        regulation and level conversion without clear evidence in G5 or G8. Title
+        and seller temperature ranges differ.
+    item: '1005006209059594'
+    observations:
+    - G8 shows MAX6675 and MAX31855 legends, eight leads and one chip passive. Green
+        block and five-pin header supplied loose in photo.
+    - G7 resolves Red minus and Yellow plus at right, GND through CLK at left. D1
+        describes SPI and unsoldered accessories.
+    selected_variant: Square MAX31855
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: DIY-Victor Store
+md5: 2d2fb31060da11f223ea08f9d85928ab
+md5_10: 2d2fb31060
+md5_10_upper: 2D2FB31060
+md5_5: 2d2fb
+md5_5_upper: 2D2FB
+md5_6: 2d2fb3
+md5_6_alpha: 1rgz7z
+md5_6_alpha_legacy: 1rgz7
+md5_6_alpha_upper: 1RGZ7Z
+md5_6_upper: 2D2FB3
+mounting_holes:
+-   - -4.2
+    - 7.99
+-   - 7.58
+    - 7.99
+-   - -4.2
+    - -7.6
+-   - 7.58
+    - -7.6
+name: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855 Square Blue
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855 Square
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855 Square
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855 Square
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855 Square
+    Blue Pcb Aliexpress
+name_space: electronic breakout sensor temperature thermocouple spi max31855 square
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE THERMOCOUPLE SPI MAX31855 SQUARE
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    left:
+    - GND
+    - VCC
+    - DO
+    - CS
+    - CLK
+    reference: G7 upper component view, each side top to bottom
+    right:
+    - Red -
+    - Yellow +
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: coffee laugh series script
+            bip_39_4_word_underscore: coffee_laugh_series_script
+            breakout_outline:
+                outer:
+                -   - 1.05
+                    - 0
+                -   - 19.05
+                    - 0
+                -   to:
+                    - 20.1
+                    - 1.05
+                    via:
+                    - 19.44
+                    - 0.66
+                -   - 20.1
+                    - 19.05
+                -   to:
+                    - 19.05
+                    - 20.1
+                    via:
+                    - 19.44
+                    - 19.44
+                -   - 1.05
+                    - 20.1
+                -   to:
+                    - 0
+                    - 19.05
+                    via:
+                    - 0.66
+                    - 19.44
+                -   - 0
+                    - 1.05
+                -   to:
+                    - 1.05
+                    - 0
+                    via:
+                    - 0.66
+                    - 0.66
+            breakout_pcb_height: 20.1
+            breakout_pcb_width: 20.1
+            components:
+            -   item: Header
+                marking: Black loose 5P
+                quantity: 1
+                status: unmatched
+            -   item: Terminal
+                marking: Green loose 2P
+                quantity: 1
+                status: unmatched
+            -   item: Converter
+                marking: SO8 MAX31855 per selection, code unclear
+                quantity: 1
+                status: unmatched
+            -   item: Passive
+                marking: Likely ceramic bypass
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Square blue thermocouple board with a five-pad digital interface
+                and a separate two-pole terminal block.
+            directory: parts\electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+            electronics:
+                function: Square blue thermocouple board with a five-pad digital interface
+                    and a separate two-pole terminal block.
+                matching_notes: Loose parts and drills unverified. Nominal 2.54 and
+                    3.5. Seller accessories shown separately.
+                placement_assumption: Ground upper left. Red minus upper right. Block
+                    assumed to open right.
+                unknowns: Verify chip ID, logic voltage, probe and conversion range.
+            geometry_evidence: G7 upper square and D1, arrows between opposite outer
+                edges with header on left. Millimetres, tolerance unstated. Lower
+                drawing belongs to rectangle. G7 upper 407 px spans. Four openings
+                about 52 px. Asymmetric mounting pattern. Corner reliefs about 1.05
+                mm along each side, concave arc estimates supported by G8 lower edge.
+                Pitches from 210 px across four spaces and 72 px across one. Assume
+                1.6 mm laminate.
+            hole_diameter_mm: 2.55
+            identity_evidence: Selected and read back Square MAX31855. G8 matches
+                G5 and upper G7. Four holes, unlike the single central bore and fitted
+                connectors of the catalogue MAX6675. Excluded the rectangle and both
+                probe bundles.
+            intake_queue_id: N203
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G7 silk and five slots
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 2
+                    - 4.77
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                    - DO
+                    - CS
+                    - CLK
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal
+                    label_edge: right
+                    location_basis: G7 Red above Yellow
+                    location_only: true
+                    marker_mm: 1.4
+                    pad1_mm:
+                    - 16.3
+                    - 8.05
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 3.5
+                    ref: J2
+                    signals:
+                    - T-
+                    - T+
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four bores about 11.8 by 15.6 mm apart. Check head
+                    clearance.
+                numbering: Local positions in physical order.
+                orientation: Ground upper left. Red minus upper right. Block assumed
+                    to open right.
+                pin_descriptions:
+                    CLK: Serial clock
+                    CS: Chip select
+                    DO: Serial data out
+                    GND: Ground return
+                    T+: Yellow positive per silk
+                    T-: Red negative per silk
+                    VCC: Supply, verify level
+                pinout_note: Verify chip ID, logic voltage, probe and conversion range.
+                placement: Ground upper left. Red minus upper right. Block assumed
+                    to open right.
+                row_order: Both sides down from top.
+                survey:
+                -   - Option
+                    - Square MAX31855
+                -   - Bus
+                    - SPI
+                -   - Input
+                    - K type per seller
+                -   - Parts
+                    - Loose connectors
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Dual silk and faint IC top code cannot confirm the populated part.
+                    D1 claims regulation and level conversion without clear evidence
+                    in G5 or G8. Title and seller temperature ranges differ.
+                item: '1005006209059594'
+                observations:
+                - G8 shows MAX6675 and MAX31855 legends, eight leads and one chip
+                    passive. Green block and five-pin header supplied loose in photo.
+                - G7 resolves Red minus and Yellow plus at right, GND through CLK
+                    at left. D1 describes SPI and unsoldered accessories.
+                selected_variant: Square MAX31855
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: DIY-Victor Store
+            md5: 2d2fb31060da11f223ea08f9d85928ab
+            md5_6_alpha: 1rgz7z
+            md5_6_alpha_legacy: 1rgz7
+            md5_6_alpha_upper: 1RGZ7Z
+            mounting_holes:
+            -   - -4.2
+                - 7.99
+            -   - 7.58
+                - 7.99
+            -   - -4.2
+                - -7.6
+            -   - 7.58
+                - -7.6
+            name: electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Temperature Thermocouple Spi Max31855
+                Square Blue Pcb Aliexpress
+            name_space: electronic breakout sensor temperature thermocouple spi max31855
+                square blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE THERMOCOUPLE SPI MAX31855
+                SQUARE BLUE PCB ALIEXPRESS
+            observed_interface:
+                left:
+                - GND
+                - VCC
+                - DO
+                - CS
+                - CLK
+                reference: G7 upper component view, each side top to bottom
+                right:
+                - Red -
+                - Yellow +
+            open_questions:
+            - Verify fitted chip suffix, logic levels, polarity and range, corner
+                profile, bores, terminal pitch and connector fit.
+            part_number_aliexpress: '1005006209059594'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 278
+                    - 83
+                    - 685
+                    - 490
+                    error_px: 3
+                    face: front
+                    image: G7 upper 960 square
+                    option: Square MAX31855
+                    points_px:
+                        H1:
+                        - 397
+                        - 125
+                        H2:
+                        - 635
+                        - 125
+                        H3:
+                        - 399
+                        - 442
+                        H4:
+                        - 637
+                        - 440
+                        J1.1:
+                        - 319
+                        - 177
+                        J1.2:
+                        - 319
+                        - 229
+                        J1.3:
+                        - 319
+                        - 282
+                        J1.4:
+                        - 319
+                        - 335
+                        J1.5:
+                        - 319
+                        - 387
+                        J2.1:
+                        - 608
+                        - 245
+                        J2.2:
+                        - 608
+                        - 317
+                    size_mm:
+                    - 20.1
+                    - 20.1
+                    source: Square PCB arrows. Read openings excluding solder rings.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005006209059594.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Converter
+                    - charcoal
+                    - 9.55
+                    - 10
+                    - 0
+                    - 5
+                    - 3.9
+                    - 1.6
+                -   - Cap
+                    - amber
+                    - 10
+                    - 4.2
+                    - 0
+                    - 2.05
+                    - 1.25
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - DIY-Victor Store, Square MAX31855 selected G8 S597b2f97507. G7 Sc58f1a6ce38
+                    upper only. Expanded text claims regulation and level shifting.
+                    Original D1 image S524982d8937 now appears at end of description.
+                - Four bores and corner scallops. Dual MAX6675 and MAX31855 silk,
+                    IC code inconclusive. One visible passive. No evidence to rely
+                    on 5 V logic compatibility. Header and green terminal loose.
+                option: Square MAX31855
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: temperature
+            taxonomy_5: thermocouple
+            taxonomy_6: spi
+            taxonomy_7: max31855
+            taxonomy_8: square
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: Square MAX31855 K-type thermocouple carrier
+            url_chat: ''
+            variant: Square MAX31855
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006209059594.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress
+open_questions:
+- Verify fitted chip suffix, logic levels, polarity and range, corner profile, bores,
+    terminal pitch and connector fit.
+part_number_aliexpress: '1005006209059594'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 278
+        - 83
+        - 685
+        - 490
+        error_px: 3
+        face: front
+        image: G7 upper 960 square
+        option: Square MAX31855
+        points_px:
+            H1:
+            - 397
+            - 125
+            H2:
+            - 635
+            - 125
+            H3:
+            - 399
+            - 442
+            H4:
+            - 637
+            - 440
+            J1.1:
+            - 319
+            - 177
+            J1.2:
+            - 319
+            - 229
+            J1.3:
+            - 319
+            - 282
+            J1.4:
+            - 319
+            - 335
+            J1.5:
+            - 319
+            - 387
+            J2.1:
+            - 608
+            - 245
+            J2.2:
+            - 608
+            - 317
+        size_mm:
+        - 20.1
+        - 20.1
+        source: Square PCB arrows. Read openings excluding solder rings.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005006209059594.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Converter
+        - charcoal
+        - 9.55
+        - 10
+        - 0
+        - 5
+        - 3.9
+        - 1.6
+    -   - Cap
+        - amber
+        - 10
+        - 4.2
+        - 0
+        - 2.05
+        - 1.25
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - DIY-Victor Store, Square MAX31855 selected G8 S597b2f97507. G7 Sc58f1a6ce38
+        upper only. Expanded text claims regulation and level shifting. Original D1
+        image S524982d8937 now appears at end of description.
+    - Four bores and corner scallops. Dual MAX6675 and MAX31855 silk, IC code inconclusive.
+        One visible passive. No evidence to rely on 5 V logic compatibility. Header
+        and green terminal loose.
+    option: Square MAX31855
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: temperature
+taxonomy_4_capital: Temperature
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: te
+taxonomy_4_length_3: tem
+taxonomy_4_length_4: temp
+taxonomy_4_length_5: tempe
+taxonomy_4_upper: TEMPERATURE
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TE
+taxonomy_4_upper_length_3: TEM
+taxonomy_4_upper_length_4: TEMP
+taxonomy_4_upper_length_5: TEMPE
+taxonomy_5: thermocouple
+taxonomy_5_capital: Thermocouple
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: th
+taxonomy_5_length_3: the
+taxonomy_5_length_4: ther
+taxonomy_5_length_5: therm
+taxonomy_5_upper: THERMOCOUPLE
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TH
+taxonomy_5_upper_length_3: THE
+taxonomy_5_upper_length_4: THER
+taxonomy_5_upper_length_5: THERM
+taxonomy_6: spi
+taxonomy_6_capital: Spi
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spi
+taxonomy_6_length_4: spi
+taxonomy_6_length_5: spi
+taxonomy_6_upper: SPI
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPI
+taxonomy_6_upper_length_4: SPI
+taxonomy_6_upper_length_5: SPI
+taxonomy_7: max31855
+taxonomy_7_capital: Max31855
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: ma
+taxonomy_7_length_3: max
+taxonomy_7_length_4: max3
+taxonomy_7_length_5: max31
+taxonomy_7_upper: MAX31855
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MA
+taxonomy_7_upper_length_3: MAX
+taxonomy_7_upper_length_4: MAX3
+taxonomy_7_upper_length_5: MAX31
+taxonomy_8: square
+taxonomy_8_capital: Square
+taxonomy_8_first_letter: s
+taxonomy_8_first_letter_upper: S
+taxonomy_8_length_1: s
+taxonomy_8_length_2: sq
+taxonomy_8_length_3: squ
+taxonomy_8_length_4: squa
+taxonomy_8_length_5: squar
+taxonomy_8_upper: SQUARE
+taxonomy_8_upper_length_1: S
+taxonomy_8_upper_length_2: SQ
+taxonomy_8_upper_length_3: SQU
+taxonomy_8_upper_length_4: SQUA
+taxonomy_8_upper_length_5: SQUAR
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: Square MAX31855 K-type thermocouple carrier
+url_chat: ''
+variant: Square MAX31855
+webpage_aliexpress: https://www.aliexpress.com/item/1005006209059594.html

@@ -1,0 +1,1149 @@
+bip_39_2_word_array:
+- fancy
+- melody
+bip_39_2_word_no_space: fancymelody
+bip_39_2_word_space: fancy melody
+bip_39_2_word_underscore: fancy_melody
+bip_39_3_word_array:
+- fancy
+- melody
+- mimic
+bip_39_3_word_no_space: fancymelodymimic
+bip_39_3_word_space: fancy melody mimic
+bip_39_3_word_underscore: fancy_melody_mimic
+bip_39_4_word_array:
+- fancy
+- melody
+- mimic
+- sorry
+bip_39_4_word_no_space: fancymelodymimicsorry
+bip_39_4_word_space: fancy melody mimic sorry
+bip_39_4_word_underscore: fancy_melody_mimic_sorry
+bip_39_full_array:
+- fancy
+- melody
+- mimic
+- sorry
+- dance
+- congress
+- pond
+- cupboard
+- inner
+- sheriff
+- custom
+- south
+bip_39_full_no_space: fancymelodymimicsorrydancecongresspondcupboardinnersheriffcustomsouth
+bip_39_full_space: fancy melody mimic sorry dance congress pond cupboard inner sheriff
+    custom south
+bip_39_full_underscore: fancy_melody_mimic_sorry_dance_congress_pond_cupboard_inner_sheriff_custom_south
+breakout_outline:
+    cutouts:
+    -   center:
+        - 7.83
+        - 3
+        diameter: 2.3
+    -   center:
+        - 7.83
+        - 11
+        diameter: 2.3
+    outer:
+    -   - 0
+        - 0
+    -   - 18
+        - 0
+    -   - 18
+        - 14
+    -   - 0
+        - 14
+breakout_pcb_height: 14
+breakout_pcb_width: 18
+components:
+-   item: Header
+    marking: Bent three pins
+    quantity: 1
+    status: unmatched
+-   item: Sensor
+    marking: Clear diagonal spring
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: R1 103
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Eight spare holes and R1 rear pads
+    quantity: 10
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Black three-pin board with a diagonal spring switch in a clear housing
+    and a resistor marked 103.
+directory: parts/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+electronics:
+    function: Black three-pin board with a diagonal spring switch in a clear housing
+        and a resistor marked 103.
+    matching_notes: Spring bounding box includes diagonal clearance. Rear R1 sites
+        near spare holes, verify nets.
+    placement_assumption: Header to right, minus uppermost.
+    unknowns: Verify centre pin, contact state and screw space.
+geometry_evidence: G6 dimensions chosen over 19 x 15 text. G7 285 by 229, solder span
+    84 px gives 5.14 rather than 5.50, closer to nominal 5.08. Large bores about 37
+    px. Assume 1.6 thickness. G6 clear body projects about 3 mm above and 1 mm past
+    left.
+hole_diameter_mm: 2.3
+id: electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+identity_evidence: "Your Cee 1pc option. Seller PDF identifies KY-031 and the same\
+    \ item number. G4\u2013G7 show the transparent spring, unlike the blue KY-020\
+    \ tilt switch or SW-420 comparator board. G1 illustrates the five-piece quantity."
+intake_queue_id: N247
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header
+        label_edge: right
+        location_basis: G7 solder row and G6 texts
+        location_only: true
+        marker_mm: 1.2
+        pad1_mm:
+        - 16.5
+        - 4.43
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - NEG
+        - MID
+        - S
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 0.69
+        - 3.12
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J2
+        signals:
+        - P1
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 0.76
+        - 10.82
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J3
+        signals:
+        - P2
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 7.96
+        - 5.14
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J4
+        signals:
+        - P3
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 7.96
+        - 8.68
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J5
+        signals:
+        - P4
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.31
+        - 4.71
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J6
+        signals:
+        - P5
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 11.31
+        - 9.29
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J7
+        signals:
+        - P6
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 13.89
+        - 3.12
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J8
+        signals:
+        - P7
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: circle
+        pad1_mm:
+        - 13.89
+        - 10.82
+        pads:
+        - 1
+        pitch_mm: 1.07
+        ref: J9
+        signals:
+        - P8
+        size_mm:
+        - 1.07
+        - 1.07
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 13.64
+        - 5.07
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J10
+        signals:
+        - P9
+        size_mm:
+        - 1.45
+        - 1.45
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 13.64
+        - 7.09
+        pads:
+        - 1
+        pitch_mm: 1.45
+        ref: J11
+        signals:
+        - P10
+        size_mm:
+        - 1.45
+        - 1.45
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: G7 rear. Round hole markers approximate. R1 pads projected.
+        Spring joints 419 270 and 419 347 excluded.
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Outer pair potential mounting only. Inner openings under spring.
+        Check access before use.
+    numbering: Local positions in physical order.
+    orientation: Header to right, minus uppermost.
+    pin_descriptions:
+        MID: Likely supply, check
+        NEG: Minus return
+        P1: Spare hole 1
+        P10: Rear R1 end 2
+        P2: Spare hole 2
+        P3: Spare hole 3
+        P4: Spare hole 4
+        P5: Spare hole 5
+        P6: Spare hole 6
+        P7: Spare hole 7
+        P8: Spare hole 8
+        P9: Rear R1 end 1
+        S: Knock signal
+    pin_names:
+        NEG: '-'
+    pinout_note: Verify centre pin, contact state and screw space.
+    placement: Header to right, minus uppermost.
+    row_order: J1 down, spare pairs down from left, rear R1.
+    survey:
+    -   - Sensor
+        - KY-031
+    -   - R1
+        - '103'
+    -   - Supply
+        - 5 V claimed
+    -   - Header
+        - Bent
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Seller text states PCB 19 \xD7 15 mm. G6 and D1 explicitly dimension PCB edges\
+        \ 18 \xD7 14 mm. TQFP category unsupported by photos."
+    item: '1005001688030454'
+    observations:
+    - G6 with header to right shows minus at top, S at bottom and R1 marked 103. G7
+        rear has a square pad at the minus end, a vacant resistor footprint and several
+        unused holes.
+    - Seller claims 5 V operation and a low signal on impact. G4 shows a bent header
+        and a housing projecting beyond PCB edges.
+    selected_variant: 1pc
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: Your Cee
+md5: 52f1523367b3745e29f1ae7478b0da68
+md5_10: 52f1523367
+md5_10_upper: 52F1523367
+md5_5: 52f15
+md5_5_upper: 52F15
+md5_6: 52f152
+md5_6_alpha: 38i8is
+md5_6_alpha_legacy: 38i8i
+md5_6_alpha_upper: 38I8IS
+md5_6_upper: 52F152
+mounting_holes:
+-   - -4.33
+    - 5.65
+-   - -4.33
+    - -5.78
+name: Electronic Breakout Sensor Vibration Knock Switch Ky 031 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Vibration Knock Switch Ky 031 Black Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Vibration Knock Switch Ky 031 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Vibration Knock Switch Ky 031 Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Vibration Knock Switch Ky 031 Black Pcb Aliexpress
+name_space: electronic breakout sensor vibration knock switch ky 031 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR VIBRATION KNOCK SWITCH KY 031 BLACK PCB ALIEXPRESS
+observed_interface:
+    reference: G6 spring facing viewer, header at right from top down
+    row:
+    - '-'
+    - null
+    - S
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: fancy melody mimic sorry
+            bip_39_4_word_underscore: fancy_melody_mimic_sorry
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 7.83
+                    - 3
+                    diameter: 2.3
+                -   center:
+                    - 7.83
+                    - 11
+                    diameter: 2.3
+                outer:
+                -   - 0
+                    - 0
+                -   - 18
+                    - 0
+                -   - 18
+                    - 14
+                -   - 0
+                    - 14
+            breakout_pcb_height: 14
+            breakout_pcb_width: 18
+            components:
+            -   item: Header
+                marking: Bent three pins
+                quantity: 1
+                status: unmatched
+            -   item: Sensor
+                marking: Clear diagonal spring
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: R1 103
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Eight spare holes and R1 rear pads
+                quantity: 10
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Black three-pin board with a diagonal spring switch in a
+                clear housing and a resistor marked 103.
+            directory: parts\electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+            electronics:
+                function: Black three-pin board with a diagonal spring switch in a
+                    clear housing and a resistor marked 103.
+                matching_notes: Spring bounding box includes diagonal clearance. Rear
+                    R1 sites near spare holes, verify nets.
+                placement_assumption: Header to right, minus uppermost.
+                unknowns: Verify centre pin, contact state and screw space.
+            geometry_evidence: G6 dimensions chosen over 19 x 15 text. G7 285 by 229,
+                solder span 84 px gives 5.14 rather than 5.50, closer to nominal 5.08.
+                Large bores about 37 px. Assume 1.6 thickness. G6 clear body projects
+                about 3 mm above and 1 mm past left.
+            hole_diameter_mm: 2.3
+            identity_evidence: "Your Cee 1pc option. Seller PDF identifies KY-031\
+                \ and the same item number. G4\u2013G7 show the transparent spring,\
+                \ unlike the blue KY-020 tilt switch or SW-420 comparator board. G1\
+                \ illustrates the five-piece quantity."
+            intake_queue_id: N247
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G7 solder row and G6 texts
+                    location_only: true
+                    marker_mm: 1.2
+                    pad1_mm:
+                    - 16.5
+                    - 4.43
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - NEG
+                    - MID
+                    - S
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 0.69
+                    - 3.12
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J2
+                    signals:
+                    - P1
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 0.76
+                    - 10.82
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J3
+                    signals:
+                    - P2
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 7.96
+                    - 5.14
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J4
+                    signals:
+                    - P3
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 7.96
+                    - 8.68
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J5
+                    signals:
+                    - P4
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.31
+                    - 4.71
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J6
+                    signals:
+                    - P5
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 11.31
+                    - 9.29
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J7
+                    signals:
+                    - P6
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 13.89
+                    - 3.12
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J8
+                    signals:
+                    - P7
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: circle
+                    pad1_mm:
+                    - 13.89
+                    - 10.82
+                    pads:
+                    - 1
+                    pitch_mm: 1.07
+                    ref: J9
+                    signals:
+                    - P8
+                    size_mm:
+                    - 1.07
+                    - 1.07
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 13.64
+                    - 5.07
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J10
+                    signals:
+                    - P9
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 13.64
+                    - 7.09
+                    pads:
+                    - 1
+                    pitch_mm: 1.45
+                    ref: J11
+                    signals:
+                    - P10
+                    size_mm:
+                    - 1.45
+                    - 1.45
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: G7 rear. Round hole markers approximate. R1 pads
+                    projected. Spring joints 419 270 and 419 347 excluded.
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Outer pair potential mounting only. Inner openings
+                    under spring. Check access before use.
+                numbering: Local positions in physical order.
+                orientation: Header to right, minus uppermost.
+                pin_descriptions:
+                    MID: Likely supply, check
+                    NEG: Minus return
+                    P1: Spare hole 1
+                    P10: Rear R1 end 2
+                    P2: Spare hole 2
+                    P3: Spare hole 3
+                    P4: Spare hole 4
+                    P5: Spare hole 5
+                    P6: Spare hole 6
+                    P7: Spare hole 7
+                    P8: Spare hole 8
+                    P9: Rear R1 end 1
+                    S: Knock signal
+                pin_names:
+                    NEG: '-'
+                pinout_note: Verify centre pin, contact state and screw space.
+                placement: Header to right, minus uppermost.
+                row_order: J1 down, spare pairs down from left, rear R1.
+                survey:
+                -   - Sensor
+                    - KY-031
+                -   - R1
+                    - '103'
+                -   - Supply
+                    - 5 V claimed
+                -   - Header
+                    - Bent
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Seller text states PCB 19 \xD7 15 mm. G6 and D1 explicitly dimension\
+                    \ PCB edges 18 \xD7 14 mm. TQFP category unsupported by photos."
+                item: '1005001688030454'
+                observations:
+                - G6 with header to right shows minus at top, S at bottom and R1 marked
+                    103. G7 rear has a square pad at the minus end, a vacant resistor
+                    footprint and several unused holes.
+                - Seller claims 5 V operation and a low signal on impact. G4 shows
+                    a bent header and a housing projecting beyond PCB edges.
+                selected_variant: 1pc
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: Your Cee
+            md5: 52f1523367b3745e29f1ae7478b0da68
+            md5_6_alpha: 38i8is
+            md5_6_alpha_legacy: 38i8i
+            md5_6_alpha_upper: 38I8IS
+            mounting_holes:
+            -   - -4.33
+                - 5.65
+            -   - -4.33
+                - -5.78
+            name: electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Vibration Knock Switch Ky 031
+                Black Pcb Aliexpress
+            name_space: electronic breakout sensor vibration knock switch ky 031 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR VIBRATION KNOCK SWITCH KY 031 BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                reference: G6 spring facing viewer, header at right from top down
+                row:
+                - '-'
+                - null
+                - S
+            open_questions:
+            - Check outline and drill locations, distinguish optional pads from mounting
+                holes, measure spring housing clearance, confirm header pitch, centre
+                contact and output polarity.
+            part_number_aliexpress: '1005001688030454'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 207
+                    - 195
+                    - 492
+                    - 424
+                    error_px: 3
+                    face: rear
+                    image: G7 scaled 640 wide
+                    option: 1pc
+                    points_px:
+                        C1:
+                        - 368
+                        - 244
+                        C2:
+                        - 368
+                        - 375
+                        H1:
+                        - 418
+                        - 217
+                        H2:
+                        - 418
+                        - 404
+                        J1.1:
+                        - 231
+                        - 266
+                        J1.2:
+                        - 231
+                        - 309
+                        J1.3:
+                        - 231
+                        - 350
+                        J10.1:
+                        - 276
+                        - 278
+                        J11.1:
+                        - 276
+                        - 311
+                        J2.1:
+                        - 481
+                        - 246
+                        J3.1:
+                        - 480
+                        - 372
+                        J4.1:
+                        - 366
+                        - 279
+                        J5.1:
+                        - 366
+                        - 337
+                        J6.1:
+                        - 313
+                        - 272
+                        J7.1:
+                        - 313
+                        - 347
+                        J8.1:
+                        - 272
+                        - 246
+                        J9.1:
+                        - 272
+                        - 372
+                    size_mm:
+                    - 18
+                    - 14
+                    source: G6 size. Reflect G7 X.
+                    straight_on: true
+            seller_manual:
+                status: Page 1 confirms KY-031 and item number 1005001688030454. No
+                    dimension reconciliation.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S000b7264513846919e8d2b0261730115O.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005001688030454.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Spring
+                    - ivory
+                    - 5.5
+                    - 6.1
+                    - 0
+                    - 12.8
+                    - 18
+                    - 6
+                -   - R1
+                    - charcoal
+                    - 13.5
+                    - 6.1
+                    - 0
+                    - 1.25
+                    - 2.8
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Your Cee 1pc, G6 H02459767d4b and D1 Hc877cbf119e PCB arrows. G7
+                    H4d7bf037f24 spring joints and spare holes. G4 H5ee2f46dfe0 overhang.
+                    Seller 5 V and low on tap untested. KY-031 manual retained. No
+                    TQFP claim used.
+                option: 1pc
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: vibration
+            taxonomy_5: knock_switch
+            taxonomy_6: ky_031
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-031 mechanical knock switch
+            url_chat: ''
+            variant: 1pc
+            webpage_aliexpress: https://www.aliexpress.com/item/1005001688030454.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress
+open_questions:
+- Check outline and drill locations, distinguish optional pads from mounting holes,
+    measure spring housing clearance, confirm header pitch, centre contact and output
+    polarity.
+part_number_aliexpress: '1005001688030454'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 207
+        - 195
+        - 492
+        - 424
+        error_px: 3
+        face: rear
+        image: G7 scaled 640 wide
+        option: 1pc
+        points_px:
+            C1:
+            - 368
+            - 244
+            C2:
+            - 368
+            - 375
+            H1:
+            - 418
+            - 217
+            H2:
+            - 418
+            - 404
+            J1.1:
+            - 231
+            - 266
+            J1.2:
+            - 231
+            - 309
+            J1.3:
+            - 231
+            - 350
+            J10.1:
+            - 276
+            - 278
+            J11.1:
+            - 276
+            - 311
+            J2.1:
+            - 481
+            - 246
+            J3.1:
+            - 480
+            - 372
+            J4.1:
+            - 366
+            - 279
+            J5.1:
+            - 366
+            - 337
+            J6.1:
+            - 313
+            - 272
+            J7.1:
+            - 313
+            - 347
+            J8.1:
+            - 272
+            - 246
+            J9.1:
+            - 272
+            - 372
+        size_mm:
+        - 18
+        - 14
+        source: G6 size. Reflect G7 X.
+        straight_on: true
+seller_manual:
+    status: Page 1 confirms KY-031 and item number 1005001688030454. No dimension
+        reconciliation.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S000b7264513846919e8d2b0261730115O.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005001688030454.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Spring
+        - ivory
+        - 5.5
+        - 6.1
+        - 0
+        - 12.8
+        - 18
+        - 6
+    -   - R1
+        - charcoal
+        - 13.5
+        - 6.1
+        - 0
+        - 1.25
+        - 2.8
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Your Cee 1pc, G6 H02459767d4b and D1 Hc877cbf119e PCB arrows. G7 H4d7bf037f24
+        spring joints and spare holes. G4 H5ee2f46dfe0 overhang. Seller 5 V and low
+        on tap untested. KY-031 manual retained. No TQFP claim used.
+    option: 1pc
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: vibration
+taxonomy_4_capital: Vibration
+taxonomy_4_first_letter: v
+taxonomy_4_first_letter_upper: V
+taxonomy_4_length_1: v
+taxonomy_4_length_2: vi
+taxonomy_4_length_3: vib
+taxonomy_4_length_4: vibr
+taxonomy_4_length_5: vibra
+taxonomy_4_upper: VIBRATION
+taxonomy_4_upper_length_1: V
+taxonomy_4_upper_length_2: VI
+taxonomy_4_upper_length_3: VIB
+taxonomy_4_upper_length_4: VIBR
+taxonomy_4_upper_length_5: VIBRA
+taxonomy_5: knock_switch
+taxonomy_5_capital: Knock Switch
+taxonomy_5_first_letter: k
+taxonomy_5_first_letter_upper: K
+taxonomy_5_length_1: k
+taxonomy_5_length_2: kn
+taxonomy_5_length_3: kno
+taxonomy_5_length_4: knoc
+taxonomy_5_length_5: knock
+taxonomy_5_upper: KNOCK_SWITCH
+taxonomy_5_upper_length_1: K
+taxonomy_5_upper_length_2: KN
+taxonomy_5_upper_length_3: KNO
+taxonomy_5_upper_length_4: KNOC
+taxonomy_5_upper_length_5: KNOCK
+taxonomy_6: ky_031
+taxonomy_6_capital: Ky 031
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_03
+taxonomy_6_upper: KY_031
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_03
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-031 mechanical knock switch
+url_chat: ''
+variant: 1pc
+webpage_aliexpress: https://www.aliexpress.com/item/1005001688030454.html

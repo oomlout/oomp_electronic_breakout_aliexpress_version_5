@@ -1,0 +1,721 @@
+bip_39_2_word_array:
+- dinosaur
+- ethics
+bip_39_2_word_no_space: dinosaurethics
+bip_39_2_word_space: dinosaur ethics
+bip_39_2_word_underscore: dinosaur_ethics
+bip_39_3_word_array:
+- dinosaur
+- ethics
+- hurry
+bip_39_3_word_no_space: dinosaurethicshurry
+bip_39_3_word_space: dinosaur ethics hurry
+bip_39_3_word_underscore: dinosaur_ethics_hurry
+bip_39_4_word_array:
+- dinosaur
+- ethics
+- hurry
+- network
+bip_39_4_word_no_space: dinosaurethicshurrynetwork
+bip_39_4_word_space: dinosaur ethics hurry network
+bip_39_4_word_underscore: dinosaur_ethics_hurry_network
+bip_39_full_array:
+- dinosaur
+- ethics
+- hurry
+- network
+- exist
+- stumble
+- moment
+- arctic
+- deliver
+- typical
+- timber
+- middle
+bip_39_full_no_space: dinosaurethicshurrynetworkexiststumblemomentarcticdelivertypicaltimbermiddle
+bip_39_full_space: dinosaur ethics hurry network exist stumble moment arctic deliver
+    typical timber middle
+bip_39_full_underscore: dinosaur_ethics_hurry_network_exist_stumble_moment_arctic_deliver_typical_timber_middle
+breakout_pcb_height: 31.2
+breakout_pcb_width: 42
+components:
+-   item: TDS probe contacts
+    marking: 2 1
+    quantity: 2
+    status: unmatched
+-   item: Temperature contacts
+    marking: "\u2212 T +"
+    quantity: 3
+    status: unmatched
+-   item: Host contacts
+    marking: "AO T1 \u2212 +"
+    quantity: 4
+    status: unmatched
+-   item: Probe sockets
+    marking: XH-2.54 per seller
+    quantity: 2
+    status: unmatched
+-   item: ICs
+    marking: U1 U2 fourteen-lead; U4 U5 smaller, markings unread
+    status: unmatched
+-   item: Mounting holes
+    marking: Corners
+    quantity: 4
+    status: unmatched
+-   item: TDS probe
+    marking: Separate two-electrode probe shown
+    quantity: 1
+    status: unmatched
+coordinate_system: Component face, probe sockets left. Contact coordinates X right
+    Y down from upper-left; holes X right Y up from centre.
+corner_radius_mm: 0
+description: Conductivity probe interface with analogue output and a separate temperature
+    sensor connection.
+directory: parts/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+electronics:
+    function: TDS probe interface with analogue output and separate temperature-sensor
+        connection.
+    matching_notes: Seller claims AC probe excitation and external temperature sensor;
+        DS18B20 sensor not shown as supplied.
+    unknowns: IC markings, calibration, compensation method and operating limits unverified.
+geometry_evidence:
+    basis: Nominal seller dimensions 42 x 31.2 mm. Gallery 5 front gives estimated
+        holes 2.5 mm inset, roughly 3 mm bore; socket contact row centres x 2.7 y
+        8.8 and 18.0 mm, host row x 39.2 y 12.1 mm. 2.54 mm pitch taken from seller
+        socket type and assumed for host. Socket and IC envelopes, thickness and bore
+        are approximate.
+    uncertainty: Measure connector placement, holes, PCB thickness and cable clearance
+        on actual board.
+hole_diameter_mm: 3.0
+id: electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+identity_evidence: 1pcs selected. Gallery 7 shows blue interface and two-electrode
+    probe. Gallery 5 marked TDS BOARD V1.0, two probe sockets and four host pads.
+    Distinct from DS18B20-only adapter.
+intake_queue_id: N140
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: TDS probe contacts
+        label_edge: left
+        location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm
+            pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 2.7
+        - 8.8
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - PROBE2
+        - PROBE1
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Temperature contacts
+        label_edge: left
+        location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm
+            pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 2.7
+        - 18
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - TEMP_NEG
+        - TEMP_T
+        - TEMP_POS
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Host contacts
+        label_edge: right
+        location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm
+            pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 39.2
+        - 12.1
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - AO
+        - T1
+        - GND
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Socket envelopes approximate; mating clearance unverified.
+    mounting_note: Four holes estimated from image; drill size unverified.
+    numbering: Each group top to bottom.
+    orientation: Component face, sockets left and host lands right.
+    pin_descriptions:
+        AO: Analogue TDS output; scaling unverified.
+        GND: Host ground marking.
+        PROBE1: TDS probe contact 1; excitation unverified.
+        PROBE2: TDS probe contact 2; excitation unverified.
+        T1: Temperature signal label; routing unverified.
+        TEMP_NEG: Temperature sensor negative marking; verify wiring.
+        TEMP_POS: Temperature sensor positive marking; verify supply.
+        TEMP_T: Temperature sensor signal marking; verify compatibility.
+        VCC: Host positive supply marking; limits unverified.
+    pin_names:
+        AO: AO
+        GND: "\u2212"
+        PROBE1: '1'
+        PROBE2: '2'
+        T1: T1
+        TEMP_NEG: "\u2212"
+        TEMP_POS: +
+        TEMP_T: T
+        VCC: +
+    pinout_note: Verify probe connections, sensor supply and calibration.
+    placement: Contact locations estimated; socket contact footprints omitted.
+    row_order: "Probe 2 1; temperature \u2212 T +; host AO T1 \u2212 +."
+    survey:
+    -   - Function
+        - TDS analogue interface
+    -   - Probe
+        - Two-contact conductivity probe
+    -   - Temperature
+        - Three-contact external sensor
+    -   - Geometry
+        - Seller outline and photo estimates
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005007511446508'
+    observations:
+    - "Four corner holes, U1 and U2 fourteen-lead packages, U4 and U5 near lower edge.\
+        \ Seller claims AC excitation, 3.3\u20135 V supply and 0\u20132.3 V output.\
+        \ Additional DS18B20 not pictured as supplied."
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Hornaxy Electronic Store
+md5: 3e69b5beca64fdaf63b8593a1d7f88c6
+md5_10: 3e69b5beca
+md5_10_upper: 3E69B5BECA
+md5_5: 3e69b
+md5_5_upper: 3E69B
+md5_6: 3e69b5
+md5_6_alpha: 2fo39i
+md5_6_alpha_legacy: 2fo39
+md5_6_alpha_upper: 2FO39I
+md5_6_upper: 3E69B5
+mounting_holes:
+-   - -18.5
+    - 13.1
+-   - 18.5
+    - 13.1
+-   - -18.5
+    - -13.1
+-   - 18.5
+    - -13.1
+name: Electronic Breakout Sensor Water Quality Tds Analog V1 0 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Water Quality Tds Analog V1 0 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Water Quality Tds Analog V1 0 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Water Quality Tds Analog V1 0 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Water Quality Tds Analog V1 0 Blue Pcb Aliexpress
+name_space: electronic breakout sensor water quality tds analog v1 0 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR WATER QUALITY TDS ANALOG V1 0 BLUE PCB ALIEXPRESS
+observed_interface:
+    left_lower: "\u2212 T + (temperature)"
+    left_upper: 2 1 (TDS probe)
+    reference: Gallery 5 top to bottom per group
+    right: "AO T1 \u2212 +"
+    seller_socket_type: XH-2.54 two and three position
+    signals: Analogue reading, external temperature signal, return, supply
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: dinosaur ethics hurry network
+            bip_39_4_word_underscore: dinosaur_ethics_hurry_network
+            breakout_pcb_height: 31.2
+            breakout_pcb_width: 42
+            components:
+            -   item: TDS probe contacts
+                marking: 2 1
+                quantity: 2
+                status: unmatched
+            -   item: Temperature contacts
+                marking: "\u2212 T +"
+                quantity: 3
+                status: unmatched
+            -   item: Host contacts
+                marking: "AO T1 \u2212 +"
+                quantity: 4
+                status: unmatched
+            -   item: Probe sockets
+                marking: XH-2.54 per seller
+                quantity: 2
+                status: unmatched
+            -   item: ICs
+                marking: U1 U2 fourteen-lead; U4 U5 smaller, markings unread
+                status: unmatched
+            -   item: Mounting holes
+                marking: Corners
+                quantity: 4
+                status: unmatched
+            -   item: TDS probe
+                marking: Separate two-electrode probe shown
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component face, probe sockets left. Contact coordinates
+                X right Y down from upper-left; holes X right Y up from centre.
+            corner_radius_mm: 0
+            description: Conductivity probe interface with analogue output and a separate
+                temperature sensor connection.
+            directory: parts\electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+            electronics:
+                function: TDS probe interface with analogue output and separate temperature-sensor
+                    connection.
+                matching_notes: Seller claims AC probe excitation and external temperature
+                    sensor; DS18B20 sensor not shown as supplied.
+                unknowns: IC markings, calibration, compensation method and operating
+                    limits unverified.
+            geometry_evidence:
+                basis: Nominal seller dimensions 42 x 31.2 mm. Gallery 5 front gives
+                    estimated holes 2.5 mm inset, roughly 3 mm bore; socket contact
+                    row centres x 2.7 y 8.8 and 18.0 mm, host row x 39.2 y 12.1 mm.
+                    2.54 mm pitch taken from seller socket type and assumed for host.
+                    Socket and IC envelopes, thickness and bore are approximate.
+                uncertainty: Measure connector placement, holes, PCB thickness and
+                    cable clearance on actual board.
+            hole_diameter_mm: 3.0
+            identity_evidence: 1pcs selected. Gallery 7 shows blue interface and two-electrode
+                probe. Gallery 5 marked TDS BOARD V1.0, two probe sockets and four
+                host pads. Distinct from DS18B20-only adapter.
+            intake_queue_id: N140
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: TDS probe contacts
+                    label_edge: left
+                    location_basis: Seller board dimensions and photo-estimated centre;
+                        2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 2.7
+                    - 8.8
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - PROBE2
+                    - PROBE1
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Temperature contacts
+                    label_edge: left
+                    location_basis: Seller board dimensions and photo-estimated centre;
+                        2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 2.7
+                    - 18
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - TEMP_NEG
+                    - TEMP_T
+                    - TEMP_POS
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Host contacts
+                    label_edge: right
+                    location_basis: Seller board dimensions and photo-estimated centre;
+                        2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 39.2
+                    - 12.1
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - AO
+                    - T1
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Socket envelopes approximate; mating clearance unverified.
+                mounting_note: Four holes estimated from image; drill size unverified.
+                numbering: Each group top to bottom.
+                orientation: Component face, sockets left and host lands right.
+                pin_descriptions:
+                    AO: Analogue TDS output; scaling unverified.
+                    GND: Host ground marking.
+                    PROBE1: TDS probe contact 1; excitation unverified.
+                    PROBE2: TDS probe contact 2; excitation unverified.
+                    T1: Temperature signal label; routing unverified.
+                    TEMP_NEG: Temperature sensor negative marking; verify wiring.
+                    TEMP_POS: Temperature sensor positive marking; verify supply.
+                    TEMP_T: Temperature sensor signal marking; verify compatibility.
+                    VCC: Host positive supply marking; limits unverified.
+                pin_names:
+                    AO: AO
+                    GND: "\u2212"
+                    PROBE1: '1'
+                    PROBE2: '2'
+                    T1: T1
+                    TEMP_NEG: "\u2212"
+                    TEMP_POS: +
+                    TEMP_T: T
+                    VCC: +
+                pinout_note: Verify probe connections, sensor supply and calibration.
+                placement: Contact locations estimated; socket contact footprints
+                    omitted.
+                row_order: "Probe 2 1; temperature \u2212 T +; host AO T1 \u2212 +."
+                survey:
+                -   - Function
+                    - TDS analogue interface
+                -   - Probe
+                    - Two-contact conductivity probe
+                -   - Temperature
+                    - Three-contact external sensor
+                -   - Geometry
+                    - Seller outline and photo estimates
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005007511446508'
+                observations:
+                - "Four corner holes, U1 and U2 fourteen-lead packages, U4 and U5\
+                    \ near lower edge. Seller claims AC excitation, 3.3\u20135 V supply\
+                    \ and 0\u20132.3 V output. Additional DS18B20 not pictured as\
+                    \ supplied."
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Hornaxy Electronic Store
+            md5: 3e69b5beca64fdaf63b8593a1d7f88c6
+            md5_6_alpha: 2fo39i
+            md5_6_alpha_legacy: 2fo39
+            md5_6_alpha_upper: 2FO39I
+            mounting_holes:
+            -   - -18.5
+                - 13.1
+            -   - 18.5
+                - 13.1
+            -   - -18.5
+                - -13.1
+            -   - 18.5
+                - -13.1
+            name: electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Water Quality Tds Analog V1 0
+                Blue Pcb Aliexpress
+            name_space: electronic breakout sensor water quality tds analog v1 0 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR WATER QUALITY TDS ANALOG V1 0 BLUE
+                PCB ALIEXPRESS
+            observed_interface:
+                left_lower: "\u2212 T + (temperature)"
+                left_upper: 2 1 (TDS probe)
+                reference: Gallery 5 top to bottom per group
+                right: "AO T1 \u2212 +"
+                seller_socket_type: XH-2.54 two and three position
+                signals: Analogue reading, external temperature signal, return, supply
+            open_questions:
+            - Verify connector pitch, pin offsets, probe clearance and bore diameters.
+                Identify fitted ICs, check compensation signal and sensor calibration.
+            part_number_aliexpress: '1005007511446508'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S61e8af37a73b409c82b25c8554460a41S.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005007511446508.html
+            study_geometry:
+                basis: Two socket bodies estimated from gallery; cable opening and
+                    component heights illustrative.
+                boxes:
+                -   - ProbeSocket
+                    - white
+                    - 1
+                    - 10
+                    - 0
+                    - 5
+                    - 6
+                    - 5
+                -   - TempSocket
+                    - white
+                    - 1
+                    - 20.5
+                    - 0
+                    - 5
+                    - 8
+                    - 5
+            study_review:
+                checked: '2026-12-30'
+                evidence: 1pcs selected. Gallery 5 component face shows blue TDS BOARD
+                    V1.0, four corner holes, 2- and 3-way probe sockets on left and
+                    four host lands on right. Seller states nominal 42 x 31.2 mm.
+                option: 1pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: water_quality
+            taxonomy_5: tds
+            taxonomy_6: analog
+            taxonomy_7: v1_0
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TDS Board V1.0 analogue interface
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007511446508.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress
+open_questions:
+- Verify connector pitch, pin offsets, probe clearance and bore diameters. Identify
+    fitted ICs, check compensation signal and sensor calibration.
+part_number_aliexpress: '1005007511446508'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S61e8af37a73b409c82b25c8554460a41S.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005007511446508.html
+study_geometry:
+    basis: Two socket bodies estimated from gallery; cable opening and component heights
+        illustrative.
+    boxes:
+    -   - ProbeSocket
+        - white
+        - 1
+        - 10
+        - 0
+        - 5
+        - 6
+        - 5
+    -   - TempSocket
+        - white
+        - 1
+        - 20.5
+        - 0
+        - 5
+        - 8
+        - 5
+study_review:
+    checked: '2026-12-30'
+    evidence: 1pcs selected. Gallery 5 component face shows blue TDS BOARD V1.0, four
+        corner holes, 2- and 3-way probe sockets on left and four host lands on right.
+        Seller states nominal 42 x 31.2 mm.
+    option: 1pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: water_quality
+taxonomy_4_capital: Water Quality
+taxonomy_4_first_letter: w
+taxonomy_4_first_letter_upper: W
+taxonomy_4_length_1: w
+taxonomy_4_length_2: wa
+taxonomy_4_length_3: wat
+taxonomy_4_length_4: wate
+taxonomy_4_length_5: water
+taxonomy_4_upper: WATER_QUALITY
+taxonomy_4_upper_length_1: W
+taxonomy_4_upper_length_2: WA
+taxonomy_4_upper_length_3: WAT
+taxonomy_4_upper_length_4: WATE
+taxonomy_4_upper_length_5: WATER
+taxonomy_5: tds
+taxonomy_5_capital: Tds
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: td
+taxonomy_5_length_3: tds
+taxonomy_5_length_4: tds
+taxonomy_5_length_5: tds
+taxonomy_5_upper: TDS
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TD
+taxonomy_5_upper_length_3: TDS
+taxonomy_5_upper_length_4: TDS
+taxonomy_5_upper_length_5: TDS
+taxonomy_6: analog
+taxonomy_6_capital: Analog
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: an
+taxonomy_6_length_3: ana
+taxonomy_6_length_4: anal
+taxonomy_6_length_5: analo
+taxonomy_6_upper: ANALOG
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AN
+taxonomy_6_upper_length_3: ANA
+taxonomy_6_upper_length_4: ANAL
+taxonomy_6_upper_length_5: ANALO
+taxonomy_7: v1_0
+taxonomy_7_capital: V1 0
+taxonomy_7_first_letter: v
+taxonomy_7_first_letter_upper: V
+taxonomy_7_length_1: v
+taxonomy_7_length_2: v1
+taxonomy_7_length_3: v1_
+taxonomy_7_length_4: v1_0
+taxonomy_7_length_5: v1_0
+taxonomy_7_upper: V1_0
+taxonomy_7_upper_length_1: V
+taxonomy_7_upper_length_2: V1
+taxonomy_7_upper_length_3: V1_
+taxonomy_7_upper_length_4: V1_0
+taxonomy_7_upper_length_5: V1_0
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TDS Board V1.0 analogue interface
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005007511446508.html

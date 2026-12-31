@@ -1,0 +1,526 @@
+bip_39_2_word_array:
+- anger
+- cook
+bip_39_2_word_no_space: angercook
+bip_39_2_word_space: anger cook
+bip_39_2_word_underscore: anger_cook
+bip_39_3_word_array:
+- anger
+- cook
+- fresh
+bip_39_3_word_no_space: angercookfresh
+bip_39_3_word_space: anger cook fresh
+bip_39_3_word_underscore: anger_cook_fresh
+bip_39_4_word_array:
+- anger
+- cook
+- fresh
+- maple
+bip_39_4_word_no_space: angercookfreshmaple
+bip_39_4_word_space: anger cook fresh maple
+bip_39_4_word_underscore: anger_cook_fresh_maple
+bip_39_full_array:
+- anger
+- cook
+- fresh
+- maple
+- bacon
+- inmate
+- fancy
+- print
+- anger
+- despair
+- hello
+- future
+bip_39_full_no_space: angercookfreshmaplebaconinmatefancyprintangerdespairhellofuture
+bip_39_full_space: anger cook fresh maple bacon inmate fancy print anger despair hello
+    future
+bip_39_full_underscore: anger_cook_fresh_maple_bacon_inmate_fancy_print_anger_despair_hello_future
+breakout_pcb_height: 16.7
+breakout_pcb_width: 11.7
+components:
+-   item: Sensor
+    marking: Metal can, seller MLX90614ESF-BAA
+    quantity: 1
+    status: unmatched
+-   item: Header contacts
+    marking: VIN GND SCL SDA
+    quantity: 4
+    status: unmatched
+coordinate_system: Sensor can up, contacts along bottom, +X right and +Y down.
+corner_radius_mm: 0
+description: "Contactless temperature breakout with a low-profile metal sensor can,\
+    \ two mounting holes and a four-pin I\xB2C connection."
+directory: parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+electronics:
+    function: Non-contact infrared temperature sensor with I2C interface.
+    matching_notes: Seller identifies MLX90614ESF-BAA; can marking is unreadable.
+    placement_assumption: Sensor can on front; loose header not modelled.
+    unknowns: Exact sensor suffix, regulator, supply and pull-ups require verification.
+geometry_evidence:
+    estimate: The seller gives a nominal 16.7 by 11.7 mm assembly outline, which is
+        used provisionally for the PCB. Contact row centres are approximated from
+        the option photograph and a plausible 2.54 mm pitch for the loose header.
+        The 1.6 mm thickness and square corners are illustrative. Verify board edges,
+        hole positions and pitch on a sample.
+    registration: "Selected gallery 7 gives L \xD7 W \xD7 H. Header along bottom short\
+        \ edge as in panel 3, 5.7 mm nominal assembly height. Tolerances unknown."
+id: electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+identity_evidence: GY-906-BAA in gallery 7 and description panel 3 shows the bare
+    metal package. BCC and DCI in galleries 8 and 9 have tall black optics. Unique
+    in the current temperature range.
+intake_queue_id: N038
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header contacts
+        label_edge: bottom
+        location_basis: Option photograph and 2.54 mm candidate loose header; actual
+            dimensions require sample verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 2.04
+        - 15.25
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VIN
+        - GND
+        - SCL
+        - SDA
+    kind: mixed
+    mask: Blue
+    model_note: Approximate outline and contact markers only. No contact copper or
+        drill size established.
+    mounting_note: The option image shows at least one opening. Number, location and
+        drill diameters are not established, so mounting holes are not modelled.
+    numbering: Left to right.
+    orientation: Sensor up, contact edge at bottom.
+    pin_descriptions:
+        GND: Ground return label.
+        SCL: I2C clock label. Verify voltage and pull-ups.
+        SDA: I2C data label. Verify voltage and pull-ups.
+        VIN: Supply input label. Voltage limits unverified.
+    pinout_note: Verify supply voltage, pin order and pull-up circuitry on the actual
+        board.
+    placement: Loose header omitted.
+    row_order: VIN GND SCL SDA
+    survey:
+    -   - Orientation
+        - Sensor can up
+    -   - Contact row
+        - VIN GND SCL SDA
+    -   - Scale
+        - Seller nominal
+    -   - Scope
+        - Provisional contacts
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005005995826372'
+    observations:
+    - Option image labels 16.7 by 11.7 by 5.7 mm and 3 g, loose straight header. Gallery
+        4 shows reverse circuitry and GY-906 on the family boards.
+    - "Seller associates BAA with MLX90614ESF-BAA and claims 3\u20135 V regulated\
+        \ input and IIC. Sensor suffix not legible on the can."
+    selected_variant: GY-906-BAA
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Shenzhen Chip Store
+md5: 08a5f57343c114e894bd5608a781ab2f
+md5_10: 08a5f57343
+md5_10_upper: 08A5F57343
+md5_5: 08a5f
+md5_5_upper: 08A5F
+md5_6: 08a5f5
+md5_6_alpha: c5bpnx
+md5_6_alpha_legacy: c5bp
+md5_6_alpha_upper: C5BPNX
+md5_6_upper: 08A5F5
+mounting_holes: []
+name: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf Baa Gy 906 Blue
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf Baa
+    Gy 906 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf Baa
+    Gy 906 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf Baa
+    Gy 906 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf Baa Gy
+    906 Blue Pcb Aliexpress
+name_space: electronic breakout sensor temperature infrared i2c mlx90614esf baa gy
+    906 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE INFRARED I2C MLX90614ESF BAA GY
+    906 BLUE PCB ALIEXPRESS
+observed_interface:
+    left_to_right: VIN GND SCL SDA
+    reference: Description 3, sensor facing viewer with four pads along bottom.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: anger cook fresh maple
+            bip_39_4_word_underscore: anger_cook_fresh_maple
+            breakout_pcb_height: 16.7
+            breakout_pcb_width: 11.7
+            components:
+            -   item: Sensor
+                marking: Metal can, seller MLX90614ESF-BAA
+                quantity: 1
+                status: unmatched
+            -   item: Header contacts
+                marking: VIN GND SCL SDA
+                quantity: 4
+                status: unmatched
+            coordinate_system: Sensor can up, contacts along bottom, +X right and
+                +Y down.
+            corner_radius_mm: 0
+            description: "Contactless temperature breakout with a low-profile metal\
+                \ sensor can, two mounting holes and a four-pin I\xB2C connection."
+            directory: parts\electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+            electronics:
+                function: Non-contact infrared temperature sensor with I2C interface.
+                matching_notes: Seller identifies MLX90614ESF-BAA; can marking is
+                    unreadable.
+                placement_assumption: Sensor can on front; loose header not modelled.
+                unknowns: Exact sensor suffix, regulator, supply and pull-ups require
+                    verification.
+            geometry_evidence:
+                estimate: The seller gives a nominal 16.7 by 11.7 mm assembly outline,
+                    which is used provisionally for the PCB. Contact row centres are
+                    approximated from the option photograph and a plausible 2.54 mm
+                    pitch for the loose header. The 1.6 mm thickness and square corners
+                    are illustrative. Verify board edges, hole positions and pitch
+                    on a sample.
+                registration: "Selected gallery 7 gives L \xD7 W \xD7 H. Header along\
+                    \ bottom short edge as in panel 3, 5.7 mm nominal assembly height.\
+                    \ Tolerances unknown."
+            identity_evidence: GY-906-BAA in gallery 7 and description panel 3 shows
+                the bare metal package. BCC and DCI in galleries 8 and 9 have tall
+                black optics. Unique in the current temperature range.
+            intake_queue_id: N038
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header contacts
+                    label_edge: bottom
+                    location_basis: Option photograph and 2.54 mm candidate loose
+                        header; actual dimensions require sample verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 2.04
+                    - 15.25
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VIN
+                    - GND
+                    - SCL
+                    - SDA
+                kind: mixed
+                mask: Blue
+                model_note: Approximate outline and contact markers only. No contact
+                    copper or drill size established.
+                mounting_note: The option image shows at least one opening. Number,
+                    location and drill diameters are not established, so mounting
+                    holes are not modelled.
+                numbering: Left to right.
+                orientation: Sensor up, contact edge at bottom.
+                pin_descriptions:
+                    GND: Ground return label.
+                    SCL: I2C clock label. Verify voltage and pull-ups.
+                    SDA: I2C data label. Verify voltage and pull-ups.
+                    VIN: Supply input label. Voltage limits unverified.
+                pinout_note: Verify supply voltage, pin order and pull-up circuitry
+                    on the actual board.
+                placement: Loose header omitted.
+                row_order: VIN GND SCL SDA
+                survey:
+                -   - Orientation
+                    - Sensor can up
+                -   - Contact row
+                    - VIN GND SCL SDA
+                -   - Scale
+                    - Seller nominal
+                -   - Scope
+                    - Provisional contacts
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005005995826372'
+                observations:
+                - Option image labels 16.7 by 11.7 by 5.7 mm and 3 g, loose straight
+                    header. Gallery 4 shows reverse circuitry and GY-906 on the family
+                    boards.
+                - "Seller associates BAA with MLX90614ESF-BAA and claims 3\u20135\
+                    \ V regulated input and IIC. Sensor suffix not legible on the\
+                    \ can."
+                selected_variant: GY-906-BAA
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Shenzhen Chip Store
+            md5: 08a5f57343c114e894bd5608a781ab2f
+            md5_6_alpha: c5bpnx
+            md5_6_alpha_legacy: c5bp
+            md5_6_alpha_upper: C5BPNX
+            mounting_holes: []
+            name: electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Temperature Infrared I2C Mlx90614Esf
+                Baa Gy 906 Blue Pcb Aliexpress
+            name_space: electronic breakout sensor temperature infrared i2c mlx90614esf
+                baa gy 906 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE INFRARED I2C MLX90614ESF
+                BAA GY 906 BLUE PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: VIN GND SCL SDA
+                reference: Description 3, sensor facing viewer with four pads along
+                    bottom.
+            open_questions:
+            - Confirm package code, hole diameters and offsets, pin pitch, regulator
+                and pull-up circuit, sensor height and manual applicability.
+            part_number_aliexpress: '1005005995826372'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S893c74ef7d60415cae7ae88c53e7306fB.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005005995826372.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Shenzhen Chip Store listing shows GY-906-BAA selected.
+                    The selected option image has a bare metal sensor can and loose
+                    four-pin header, distinct from the BCC and DCI black optic variants.
+                option: GY-906-BAA
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: temperature
+            taxonomy_5: infrared
+            taxonomy_6: i2c
+            taxonomy_7: mlx90614esf_baa
+            taxonomy_8: gy_906
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: GY-906 BAA infrared temperature sensor
+            url_chat: ''
+            variant: GY-906-BAA
+            webpage_aliexpress: https://www.aliexpress.com/item/1005005995826372.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress
+open_questions:
+- Confirm package code, hole diameters and offsets, pin pitch, regulator and pull-up
+    circuit, sensor height and manual applicability.
+part_number_aliexpress: '1005005995826372'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S893c74ef7d60415cae7ae88c53e7306fB.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005005995826372.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Shenzhen Chip Store listing shows GY-906-BAA selected. The selected
+        option image has a bare metal sensor can and loose four-pin header, distinct
+        from the BCC and DCI black optic variants.
+    option: GY-906-BAA
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: temperature
+taxonomy_4_capital: Temperature
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: te
+taxonomy_4_length_3: tem
+taxonomy_4_length_4: temp
+taxonomy_4_length_5: tempe
+taxonomy_4_upper: TEMPERATURE
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TE
+taxonomy_4_upper_length_3: TEM
+taxonomy_4_upper_length_4: TEMP
+taxonomy_4_upper_length_5: TEMPE
+taxonomy_5: infrared
+taxonomy_5_capital: Infrared
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: in
+taxonomy_5_length_3: inf
+taxonomy_5_length_4: infr
+taxonomy_5_length_5: infra
+taxonomy_5_upper: INFRARED
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: IN
+taxonomy_5_upper_length_3: INF
+taxonomy_5_upper_length_4: INFR
+taxonomy_5_upper_length_5: INFRA
+taxonomy_6: i2c
+taxonomy_6_capital: I2C
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2c
+taxonomy_6_length_4: i2c
+taxonomy_6_length_5: i2c
+taxonomy_6_upper: I2C
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2C
+taxonomy_6_upper_length_4: I2C
+taxonomy_6_upper_length_5: I2C
+taxonomy_7: mlx90614esf_baa
+taxonomy_7_capital: Mlx90614Esf Baa
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: ml
+taxonomy_7_length_3: mlx
+taxonomy_7_length_4: mlx9
+taxonomy_7_length_5: mlx90
+taxonomy_7_upper: MLX90614ESF_BAA
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: ML
+taxonomy_7_upper_length_3: MLX
+taxonomy_7_upper_length_4: MLX9
+taxonomy_7_upper_length_5: MLX90
+taxonomy_8: gy_906
+taxonomy_8_capital: Gy 906
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gy
+taxonomy_8_length_3: gy_
+taxonomy_8_length_4: gy_9
+taxonomy_8_length_5: gy_90
+taxonomy_8_upper: GY_906
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GY
+taxonomy_8_upper_length_3: GY_
+taxonomy_8_upper_length_4: GY_9
+taxonomy_8_upper_length_5: GY_90
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: GY-906 BAA infrared temperature sensor
+url_chat: ''
+variant: GY-906-BAA
+webpage_aliexpress: https://www.aliexpress.com/item/1005005995826372.html

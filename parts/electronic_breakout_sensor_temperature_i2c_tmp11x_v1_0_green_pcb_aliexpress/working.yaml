@@ -1,0 +1,705 @@
+bip_39_2_word_array:
+- wet
+- muscle
+bip_39_2_word_no_space: wetmuscle
+bip_39_2_word_space: wet muscle
+bip_39_2_word_underscore: wet_muscle
+bip_39_3_word_array:
+- wet
+- muscle
+- begin
+bip_39_3_word_no_space: wetmusclebegin
+bip_39_3_word_space: wet muscle begin
+bip_39_3_word_underscore: wet_muscle_begin
+bip_39_4_word_array:
+- wet
+- muscle
+- begin
+- fragile
+bip_39_4_word_no_space: wetmusclebeginfragile
+bip_39_4_word_space: wet muscle begin fragile
+bip_39_4_word_underscore: wet_muscle_begin_fragile
+bip_39_full_array:
+- wet
+- muscle
+- begin
+- fragile
+- answer
+- maze
+- bless
+- differ
+- cargo
+- erosion
+- worry
+- badge
+bip_39_full_no_space: wetmusclebeginfragileanswermazeblessdiffercargoerosionworrybadge
+bip_39_full_space: wet muscle begin fragile answer maze bless differ cargo erosion
+    worry badge
+bip_39_full_underscore: wet_muscle_begin_fragile_answer_maze_bless_differ_cargo_erosion_worry_badge
+breakout_outline:
+    outer:
+    -   - 0
+        - 0
+    -   - 13
+        - 0
+    -   - 13
+        - 11
+    -   - 9.063
+        - 11
+    -   - 9.063
+        - 31.196
+    -   - 8.063
+        - 32.196
+    -   - 4.937
+        - 32.196
+    -   - 3.937
+        - 31.196
+    -   - 3.937
+        - 11
+    -   - 0
+        - 11
+breakout_pcb_height: 32.196
+breakout_pcb_width: 13
+components:
+-   item: Header
+    marking: Yellow right-angle five pins
+    quantity: 1
+    status: unmatched
+-   item: Temperature sensor
+    marking: Unmarked rectangular tip IC
+    quantity: 1
+    status: unmatched
+-   item: Tip capacitor
+    marking: Ceramic
+    quantity: 1
+    status: unmatched
+-   item: Indicator candidate
+    marking: White LED shape
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: Resistor arrays, jumpers and capacitors
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Green I2C probe with a narrow sensor tongue and a five-pin right-angle
+    header. Selected TMP117 package identity unconfirmed.
+directory: parts/electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+electronics:
+    function: Green I2C probe with a narrow sensor tongue and a five-pin right-angle
+        header. Selected TMP117 package identity unconfirmed.
+    matching_notes: Five bent pins. Approximate projection 8 mm per assembly size.
+        Verify insulator and shoulder.
+    placement_assumption: Sensor facing viewer. Pins project above, probe tip below.
+    unknowns: Verify package, address straps and ALT function.
+geometry_evidence: Seller drawing native 1004 by 1001, width 13, length 32.196, centred
+    stem 5.126, 11 mm head and pitch 2.54. Approximate 1 mm tip chamfers, 1.85 setback.
+    Ignore seller decimal precision for fit. Assume thickness 1.6.
+id: electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+identity_evidence: Enjoying Goods Store TMP117 choice has a small rectangular tip
+    device on a TMP11X V1.0 probe. G3 labelled back and dimensioned PCB drawing match
+    the head, angled header and vias. No other probe here shares the design.
+intake_queue_id: N241
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: top
+        location_basis: Seller drawing centres and G3 rear labels
+        location_only: true
+        marker_mm: 1.3
+        pad1_mm:
+        - 1.42
+        - 1.85
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VDD
+        - GND
+        - ALT
+        - SCL
+        - SDA
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Small circles are vias. No free mount seen.
+    numbering: Local positions in physical order.
+    orientation: Sensor facing viewer. Pins project above, probe tip below.
+    pin_descriptions:
+        ALT: Alert line
+        GND: Common return
+        SCL: I2C clock
+        SDA: I2C data
+        VDD: Sensor supply
+    pinout_note: Verify package, address straps and ALT function.
+    placement: Sensor facing viewer. Pins project above, probe tip below.
+    row_order: Across top from VDD.
+    survey:
+    -   - Board
+        - TMP11X V1.0
+    -   - Option
+        - TMP117
+    -   - Bus
+        - I2C
+    -   - Device ID
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-31'
+    conflicts:
+    - Seller offers TMP117 and TMP119. Small device on TMP117 photo does not look
+        like specified TMP117AIDRVR. Preserve seller choice and use visible PCB identifier
+        only. Stated 40 mm includes bent pins.
+    item: '1005013683687449'
+    observations:
+    - G6 S3150896f97b selected front shows TMP11X V1.0. G3 S353f81aad5b back reads
+        SDA SCL ALT GND VDD. Description drawing shows stepped profile with chamfered
+        tip.
+    selected_variant: TMP117
+    source: Exact AliExpress listing in one visible in-app tab, option check, gallery
+        inspection and expanded seller sections. Supplementary material separately
+        identified.
+    store: Enjoying Goods Store
+md5: f99230512e309b1305e9ee22a997f708
+md5_10: f99230512e
+md5_10_upper: F99230512E
+md5_5: f9923
+md5_5_upper: F9923
+md5_6: f99230
+md5_6_alpha: 9qka8w
+md5_6_alpha_legacy: 9qka8
+md5_6_alpha_upper: 9QKA8W
+md5_6_upper: F99230
+mounting_holes: []
+name: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green Pcb Aliexpress
+name_space: electronic breakout sensor temperature i2c tmp11x v1 0 green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE I2C TMP11X V1 0 GREEN PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: wet muscle begin fragile
+            bip_39_4_word_underscore: wet_muscle_begin_fragile
+            breakout_outline:
+                outer:
+                -   - 0
+                    - 0
+                -   - 13
+                    - 0
+                -   - 13
+                    - 11
+                -   - 9.063
+                    - 11
+                -   - 9.063
+                    - 31.196
+                -   - 8.063
+                    - 32.196
+                -   - 4.937
+                    - 32.196
+                -   - 3.937
+                    - 31.196
+                -   - 3.937
+                    - 11
+                -   - 0
+                    - 11
+            breakout_pcb_height: 32.196
+            breakout_pcb_width: 13
+            components:
+            -   item: Header
+                marking: Yellow right-angle five pins
+                quantity: 1
+                status: unmatched
+            -   item: Temperature sensor
+                marking: Unmarked rectangular tip IC
+                quantity: 1
+                status: unmatched
+            -   item: Tip capacitor
+                marking: Ceramic
+                quantity: 1
+                status: unmatched
+            -   item: Indicator candidate
+                marking: White LED shape
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: Resistor arrays, jumpers and capacitors
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Green I2C probe with a narrow sensor tongue and a five-pin
+                right-angle header. Selected TMP117 package identity unconfirmed.
+            directory: parts\electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+            electronics:
+                function: Green I2C probe with a narrow sensor tongue and a five-pin
+                    right-angle header. Selected TMP117 package identity unconfirmed.
+                matching_notes: Five bent pins. Approximate projection 8 mm per assembly
+                    size. Verify insulator and shoulder.
+                placement_assumption: Sensor facing viewer. Pins project above, probe
+                    tip below.
+                unknowns: Verify package, address straps and ALT function.
+            geometry_evidence: Seller drawing native 1004 by 1001, width 13, length
+                32.196, centred stem 5.126, 11 mm head and pitch 2.54. Approximate
+                1 mm tip chamfers, 1.85 setback. Ignore seller decimal precision for
+                fit. Assume thickness 1.6.
+            identity_evidence: Enjoying Goods Store TMP117 choice has a small rectangular
+                tip device on a TMP11X V1.0 probe. G3 labelled back and dimensioned
+                PCB drawing match the head, angled header and vias. No other probe
+                here shares the design.
+            intake_queue_id: N241
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: top
+                    location_basis: Seller drawing centres and G3 rear labels
+                    location_only: true
+                    marker_mm: 1.3
+                    pad1_mm:
+                    - 1.42
+                    - 1.85
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VDD
+                    - GND
+                    - ALT
+                    - SCL
+                    - SDA
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Small circles are vias. No free mount seen.
+                numbering: Local positions in physical order.
+                orientation: Sensor facing viewer. Pins project above, probe tip below.
+                pin_descriptions:
+                    ALT: Alert line
+                    GND: Common return
+                    SCL: I2C clock
+                    SDA: I2C data
+                    VDD: Sensor supply
+                pinout_note: Verify package, address straps and ALT function.
+                placement: Sensor facing viewer. Pins project above, probe tip below.
+                row_order: Across top from VDD.
+                survey:
+                -   - Board
+                    - TMP11X V1.0
+                -   - Option
+                    - TMP117
+                -   - Bus
+                    - I2C
+                -   - Device ID
+                    - Unverified
+            listing_review:
+                checked: '2026-12-31'
+                conflicts:
+                - Seller offers TMP117 and TMP119. Small device on TMP117 photo does
+                    not look like specified TMP117AIDRVR. Preserve seller choice and
+                    use visible PCB identifier only. Stated 40 mm includes bent pins.
+                item: '1005013683687449'
+                observations:
+                - G6 S3150896f97b selected front shows TMP11X V1.0. G3 S353f81aad5b
+                    back reads SDA SCL ALT GND VDD. Description drawing shows stepped
+                    profile with chamfered tip.
+                selected_variant: TMP117
+                source: Exact AliExpress listing in one visible in-app tab, option
+                    check, gallery inspection and expanded seller sections. Supplementary
+                    material separately identified.
+                store: Enjoying Goods Store
+            md5: f99230512e309b1305e9ee22a997f708
+            md5_6_alpha: 9qka8w
+            md5_6_alpha_legacy: 9qka8
+            md5_6_alpha_upper: 9QKA8W
+            mounting_holes: []
+            name: electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Temperature I2C Tmp11X V1 0 Green
+                Pcb Aliexpress
+            name_space: electronic breakout sensor temperature i2c tmp11x v1 0 green
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR TEMPERATURE I2C TMP11X V1 0 GREEN
+                PCB ALIEXPRESS
+            open_questions:
+            - Check device ID, thermal accuracy, address options and pin levels. Confirm
+                pin extension.
+            part_number_aliexpress: '1005013683687449'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 362
+                    - 152
+                    - 638
+                    - 834
+                    error_px: 4
+                    face: front
+                    image: Seller PCB drawing a0ab69f233b3f4ae.jpeg 1004 by 1001
+                    option: TMP117
+                    points_px:
+                        J1.1:
+                        - 395
+                        - 191
+                        J1.2:
+                        - 449
+                        - 191
+                        J1.3:
+                        - 503
+                        - 191
+                        J1.4:
+                        - 556
+                        - 191
+                        J1.5:
+                        - 610
+                        - 191
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                    size_mm:
+                    - 13
+                    - 32.196
+                    source: Dimensioned description image. G3 reverse confirms spacing
+                        and key.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005013683687449.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Tip
+                    - charcoal
+                    - 6.5
+                    - 29.4
+                    - 0
+                    - 1.1
+                    - 1.52
+                    - 0.55
+                -   - Cap
+                    - amber
+                    - 6.5
+                    - 25.6
+                    - 0
+                    - 1.7
+                    - 0.9
+                    - 0.9
+                -   - LED
+                    - ivory
+                    - 1.23
+                    - 4.9
+                    - 0
+                    - 1.4
+                    - 1.6
+                    - 0.95
+                -   - Passives
+                    - charcoal
+                    - 7.5
+                    - 5
+                    - 0
+                    - 9.7
+                    - 2.35
+                    - 0.7
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Enjoying Goods Store TMP117 selected. G6 small dark rectangle near
+                    chamfer on TMP11X V1.0. G3 rear SDA SCL ALT GND VDD read left
+                    to right with pins above, mirrored to front. Seller drawing shows
+                    five contacts and 11 mm head.
+                - Prior check of TI product pages https://www.ti.com/product/TMP117
+                    and https://www.ti.com/product/TMP119 left DRV versus YBG unresolved.
+                    Sensor envelope follows G6 only. No accuracy claim.
+                option: TMP117
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: temperature
+            taxonomy_5: i2c
+            taxonomy_6: tmp11x_v1_0
+            taxonomy_7: green_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TMP11X V1.0 temperature probe carrier sold as TMP117
+            url_chat: ''
+            variant: TMP117
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013683687449.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress
+open_questions:
+- Check device ID, thermal accuracy, address options and pin levels. Confirm pin extension.
+part_number_aliexpress: '1005013683687449'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 362
+        - 152
+        - 638
+        - 834
+        error_px: 4
+        face: front
+        image: Seller PCB drawing a0ab69f233b3f4ae.jpeg 1004 by 1001
+        option: TMP117
+        points_px:
+            J1.1:
+            - 395
+            - 191
+            J1.2:
+            - 449
+            - 191
+            J1.3:
+            - 503
+            - 191
+            J1.4:
+            - 556
+            - 191
+            J1.5:
+            - 610
+            - 191
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+        size_mm:
+        - 13
+        - 32.196
+        source: Dimensioned description image. G3 reverse confirms spacing and key.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005013683687449.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Tip
+        - charcoal
+        - 6.5
+        - 29.4
+        - 0
+        - 1.1
+        - 1.52
+        - 0.55
+    -   - Cap
+        - amber
+        - 6.5
+        - 25.6
+        - 0
+        - 1.7
+        - 0.9
+        - 0.9
+    -   - LED
+        - ivory
+        - 1.23
+        - 4.9
+        - 0
+        - 1.4
+        - 1.6
+        - 0.95
+    -   - Passives
+        - charcoal
+        - 7.5
+        - 5
+        - 0
+        - 9.7
+        - 2.35
+        - 0.7
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Enjoying Goods Store TMP117 selected. G6 small dark rectangle near chamfer on
+        TMP11X V1.0. G3 rear SDA SCL ALT GND VDD read left to right with pins above,
+        mirrored to front. Seller drawing shows five contacts and 11 mm head.
+    - Prior check of TI product pages https://www.ti.com/product/TMP117 and https://www.ti.com/product/TMP119
+        left DRV versus YBG unresolved. Sensor envelope follows G6 only. No accuracy
+        claim.
+    option: TMP117
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: temperature
+taxonomy_4_capital: Temperature
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: te
+taxonomy_4_length_3: tem
+taxonomy_4_length_4: temp
+taxonomy_4_length_5: tempe
+taxonomy_4_upper: TEMPERATURE
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TE
+taxonomy_4_upper_length_3: TEM
+taxonomy_4_upper_length_4: TEMP
+taxonomy_4_upper_length_5: TEMPE
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: tmp11x_v1_0
+taxonomy_6_capital: Tmp11X V1 0
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tm
+taxonomy_6_length_3: tmp
+taxonomy_6_length_4: tmp1
+taxonomy_6_length_5: tmp11
+taxonomy_6_upper: TMP11X_V1_0
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TM
+taxonomy_6_upper_length_3: TMP
+taxonomy_6_upper_length_4: TMP1
+taxonomy_6_upper_length_5: TMP11
+taxonomy_7: green_pcb
+taxonomy_7_capital: Green Pcb
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gr
+taxonomy_7_length_3: gre
+taxonomy_7_length_4: gree
+taxonomy_7_length_5: green
+taxonomy_7_upper: GREEN_PCB
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GR
+taxonomy_7_upper_length_3: GRE
+taxonomy_7_upper_length_4: GREE
+taxonomy_7_upper_length_5: GREEN
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TMP11X V1.0 temperature probe carrier sold as TMP117
+url_chat: ''
+variant: TMP117
+webpage_aliexpress: https://www.aliexpress.com/item/1005013683687449.html
