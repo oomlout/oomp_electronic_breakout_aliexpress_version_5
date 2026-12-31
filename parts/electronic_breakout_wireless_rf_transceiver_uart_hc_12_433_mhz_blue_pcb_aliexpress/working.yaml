@@ -1,0 +1,534 @@
+bip_39_2_word_array:
+- theory
+- detect
+bip_39_2_word_no_space: theorydetect
+bip_39_2_word_space: theory detect
+bip_39_2_word_underscore: theory_detect
+bip_39_3_word_array:
+- theory
+- detect
+- absent
+bip_39_3_word_no_space: theorydetectabsent
+bip_39_3_word_space: theory detect absent
+bip_39_3_word_underscore: theory_detect_absent
+bip_39_4_word_array:
+- theory
+- detect
+- absent
+- pipe
+bip_39_4_word_no_space: theorydetectabsentpipe
+bip_39_4_word_space: theory detect absent pipe
+bip_39_4_word_underscore: theory_detect_absent_pipe
+bip_39_full_array:
+- theory
+- detect
+- absent
+- pipe
+- lucky
+- dress
+- ostrich
+- evolve
+- meadow
+- tape
+- tip
+- thrive
+bip_39_full_no_space: theorydetectabsentpipeluckydressostrichevolvemeadowtapetipthrive
+bip_39_full_space: theory detect absent pipe lucky dress ostrich evolve meadow tape
+    tip thrive
+bip_39_full_underscore: theory_detect_absent_pipe_lucky_dress_ostrich_evolve_meadow_tape_tip_thrive
+breakout_pcb_height: 27.4
+breakout_pcb_width: 13.2
+components:
+-   item: Host contacts
+    marking: VCC GND RXD TXD SET
+    quantity: 5
+    status: unmatched
+-   item: Antenna socket
+    marking: ANT1
+    quantity: 1
+    status: unmatched
+-   item: Radio and control ICs
+    marking: Unverified
+    quantity: 2
+    status: unmatched
+coordinate_system: Component side, antenna up and host contacts down; X right and
+    Y down.
+corner_radius_mm: 0
+description: Sub-GHz serial transceiver with five host contacts, a miniature antenna
+    socket and an alternative spring antenna pad.
+directory: parts/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+electronics:
+    function: 433 MHz UART radio transceiver module.
+    matching_notes: Seller reports HC-12. Five contacts and antenna socket match listing.
+    unknowns: Radio IC marking, antenna socket model and supply range require confirmation.
+geometry_evidence: Gallery 2 and description 10 drawing, corroborated by panel 5.
+    Antenna up, host row down. Tolerances unknown. Thickness 1.6 mm, square corners
+    and 2.54 mm host pitch are provisional; pad positions are estimated.
+id: electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+identity_evidence: HC-12 5PCS. Panel 1 reverse reads HC-12 and www.hc01.com. Five
+    castellated contacts, HC logo and ANT1 socket match the gallery, distinct from
+    the SPI CC1101 board. One module modelled per pack.
+intake_queue_id: N054
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Host contacts
+        label_edge: bottom
+        location_basis: Estimated from seller geometry and a provisional 2.54 mm pitch,
+            not measured.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.52
+        - 26.0
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - RXD
+        - TXD
+        - SET
+    kind: mixed
+    mask: Blue
+    model_note: Approximate host locations. Castellations, antenna socket, spring
+        pad and keepout need verification before CAD.
+    mounting_note: No dedicated mounting holes apparent; seller drawing mentions a
+        separate NC fixing pad.
+    numbering: Host row left to right.
+    orientation: Antenna at top, host contacts bottom.
+    pin_descriptions:
+        GND: Common ground.
+        RXD: UART data input.
+        SET: Low selects AT command mode.
+        TXD: UART data output.
+        VCC: Supply input; seller voltage ranges conflict.
+    pin_names:
+        GND: GND
+        RXD: RXD
+        SET: SET
+        TXD: TXD
+        VCC: VCC
+    pinout_note: Verify power range and pad order against the actual module.
+    placement: Location markers only.
+    row_order: Host row.
+    survey:
+    -   - Radio
+        - 433 MHz nominal
+    -   - Host
+        - Five UART and control pads
+    -   - Antenna
+        - Socket and alternative spring pad
+    -   - Scope
+        - Locations provisional
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Panel 5 gives 3.2\u20135.5 V operating voltage but panel 11 gives 3.3\u2013\
+        5 V input. Range and power claims are unverified."
+    item: '1005012000106568'
+    observations:
+    - "Seller table 5 lists 433.4\u2013473.0 MHz and 4 mm assembly height. Panel 10\
+        \ marks the separate spring length 25.5 mm."
+    - Panel 11 labels ANT1 IPEX20279-001E-03, ANT2 for spring, adjacent ground pads
+        and a separate NC fixing pad.
+    selected_variant: HC-12 5PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: RJD Tech Store
+md5: e0478c02d2a84a85673a7189bbbb8a70
+md5_10: e0478c02d2
+md5_10_upper: E0478C02D2
+md5_5: e0478
+md5_5_upper: E0478
+md5_6: e0478c
+md5_6_alpha: 8r1ccw
+md5_6_alpha_legacy: 8r1cc
+md5_6_alpha_upper: 8R1CCW
+md5_6_upper: E0478C
+mounting_holes: []
+name: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433 Mhz Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433 Mhz Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433 Mhz Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433 Mhz Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433 Mhz Blue Pcb
+    Aliexpress
+name_space: electronic breakout wireless rf transceiver uart hc 12 433 mhz blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER UART HC 12 433 MHZ BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    left_to_right: VCC GND RXD TXD SET
+    reference: Panel 11 component side, bottom edge from left.
+    signals:
+        GND: Common ground
+        RXD: UART input
+        SET: Active-low AT command mode
+        TXD: UART output
+        VCC: Supply input
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: theory detect absent pipe
+            bip_39_4_word_underscore: theory_detect_absent_pipe
+            breakout_pcb_height: 27.4
+            breakout_pcb_width: 13.2
+            components:
+            -   item: Host contacts
+                marking: VCC GND RXD TXD SET
+                quantity: 5
+                status: unmatched
+            -   item: Antenna socket
+                marking: ANT1
+                quantity: 1
+                status: unmatched
+            -   item: Radio and control ICs
+                marking: Unverified
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component side, antenna up and host contacts down;
+                X right and Y down.
+            corner_radius_mm: 0
+            description: Sub-GHz serial transceiver with five host contacts, a miniature
+                antenna socket and an alternative spring antenna pad.
+            directory: parts\electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+            electronics:
+                function: 433 MHz UART radio transceiver module.
+                matching_notes: Seller reports HC-12. Five contacts and antenna socket
+                    match listing.
+                unknowns: Radio IC marking, antenna socket model and supply range
+                    require confirmation.
+            geometry_evidence: Gallery 2 and description 10 drawing, corroborated
+                by panel 5. Antenna up, host row down. Tolerances unknown. Thickness
+                1.6 mm, square corners and 2.54 mm host pitch are provisional; pad
+                positions are estimated.
+            identity_evidence: HC-12 5PCS. Panel 1 reverse reads HC-12 and www.hc01.com.
+                Five castellated contacts, HC logo and ANT1 socket match the gallery,
+                distinct from the SPI CC1101 board. One module modelled per pack.
+            intake_queue_id: N054
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Host contacts
+                    label_edge: bottom
+                    location_basis: Estimated from seller geometry and a provisional
+                        2.54 mm pitch, not measured.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.52
+                    - 26.0
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - RXD
+                    - TXD
+                    - SET
+                kind: mixed
+                mask: Blue
+                model_note: Approximate host locations. Castellations, antenna socket,
+                    spring pad and keepout need verification before CAD.
+                mounting_note: No dedicated mounting holes apparent; seller drawing
+                    mentions a separate NC fixing pad.
+                numbering: Host row left to right.
+                orientation: Antenna at top, host contacts bottom.
+                pin_descriptions:
+                    GND: Common ground.
+                    RXD: UART data input.
+                    SET: Low selects AT command mode.
+                    TXD: UART data output.
+                    VCC: Supply input; seller voltage ranges conflict.
+                pin_names:
+                    GND: GND
+                    RXD: RXD
+                    SET: SET
+                    TXD: TXD
+                    VCC: VCC
+                pinout_note: Verify power range and pad order against the actual module.
+                placement: Location markers only.
+                row_order: Host row.
+                survey:
+                -   - Radio
+                    - 433 MHz nominal
+                -   - Host
+                    - Five UART and control pads
+                -   - Antenna
+                    - Socket and alternative spring pad
+                -   - Scope
+                    - Locations provisional
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Panel 5 gives 3.2\u20135.5 V operating voltage but panel 11 gives\
+                    \ 3.3\u20135 V input. Range and power claims are unverified."
+                item: '1005012000106568'
+                observations:
+                - "Seller table 5 lists 433.4\u2013473.0 MHz and 4 mm assembly height.\
+                    \ Panel 10 marks the separate spring length 25.5 mm."
+                - Panel 11 labels ANT1 IPEX20279-001E-03, ANT2 for spring, adjacent
+                    ground pads and a separate NC fixing pad.
+                selected_variant: HC-12 5PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: RJD Tech Store
+            md5: e0478c02d2a84a85673a7189bbbb8a70
+            md5_6_alpha: 8r1ccw
+            md5_6_alpha_legacy: 8r1cc
+            md5_6_alpha_upper: 8R1CCW
+            mounting_holes: []
+            name: electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Rf Transceiver Uart Hc 12 433
+                Mhz Blue Pcb Aliexpress
+            name_space: electronic breakout wireless rf transceiver uart hc 12 433
+                mhz blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER UART HC 12 433
+                MHZ BLUE PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: VCC GND RXD TXD SET
+                reference: Panel 11 component side, bottom edge from left.
+                signals:
+                    GND: Common ground
+                    RXD: UART input
+                    SET: Active-low AT command mode
+                    TXD: UART output
+                    VCC: Supply input
+            open_questions:
+            - Confirm pad centres, castellations, NC fixing, antenna keepout and socket,
+                IC markings, voltage range and radio revision.
+            part_number_aliexpress: '1005012000106568'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S4f6550bcbefb4d4b89009ba3305a79b3U.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012000106568.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live RJD Tech Store listing shows HC-12 5PCS selected and
+                    the blue five-contact module with miniature antenna socket. One
+                    module represents the pack.
+                option: HC-12 5PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: rf_transceiver
+            taxonomy_5: uart
+            taxonomy_6: hc_12
+            taxonomy_7: 433_mhz
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HC-12 UART radio module
+            url_chat: ''
+            variant: HC-12 5PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012000106568.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_rf_transceiver_uart_hc_12_433_mhz_blue_pcb_aliexpress
+open_questions:
+- Confirm pad centres, castellations, NC fixing, antenna keepout and socket, IC markings,
+    voltage range and radio revision.
+part_number_aliexpress: '1005012000106568'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S4f6550bcbefb4d4b89009ba3305a79b3U.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012000106568.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live RJD Tech Store listing shows HC-12 5PCS selected and the blue five-contact
+        module with miniature antenna socket. One module represents the pack.
+    option: HC-12 5PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: rf_transceiver
+taxonomy_4_capital: Rf Transceiver
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rf
+taxonomy_4_length_3: rf_
+taxonomy_4_length_4: rf_t
+taxonomy_4_length_5: rf_tr
+taxonomy_4_upper: RF_TRANSCEIVER
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RF
+taxonomy_4_upper_length_3: RF_
+taxonomy_4_upper_length_4: RF_T
+taxonomy_4_upper_length_5: RF_TR
+taxonomy_5: uart
+taxonomy_5_capital: Uart
+taxonomy_5_first_letter: u
+taxonomy_5_first_letter_upper: U
+taxonomy_5_length_1: u
+taxonomy_5_length_2: ua
+taxonomy_5_length_3: uar
+taxonomy_5_length_4: uart
+taxonomy_5_length_5: uart
+taxonomy_5_upper: UART
+taxonomy_5_upper_length_1: U
+taxonomy_5_upper_length_2: UA
+taxonomy_5_upper_length_3: UAR
+taxonomy_5_upper_length_4: UART
+taxonomy_5_upper_length_5: UART
+taxonomy_6: hc_12
+taxonomy_6_capital: Hc 12
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: hc
+taxonomy_6_length_3: hc_
+taxonomy_6_length_4: hc_1
+taxonomy_6_length_5: hc_12
+taxonomy_6_upper: HC_12
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HC
+taxonomy_6_upper_length_3: HC_
+taxonomy_6_upper_length_4: HC_1
+taxonomy_6_upper_length_5: HC_12
+taxonomy_7: 433_mhz
+taxonomy_7_capital: 433 Mhz
+taxonomy_7_first_letter: '4'
+taxonomy_7_first_letter_upper: '4'
+taxonomy_7_length_1: '4'
+taxonomy_7_length_2: '43'
+taxonomy_7_length_3: '433'
+taxonomy_7_length_4: '433_'
+taxonomy_7_length_5: 433_m
+taxonomy_7_upper: 433_MHZ
+taxonomy_7_upper_length_1: '4'
+taxonomy_7_upper_length_2: '43'
+taxonomy_7_upper_length_3: '433'
+taxonomy_7_upper_length_4: '433_'
+taxonomy_7_upper_length_5: 433_M
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HC-12 UART radio module
+url_chat: ''
+variant: HC-12 5PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012000106568.html

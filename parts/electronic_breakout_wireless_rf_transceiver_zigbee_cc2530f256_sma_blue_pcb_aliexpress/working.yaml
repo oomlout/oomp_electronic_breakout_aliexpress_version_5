@@ -1,0 +1,1452 @@
+bip_39_2_word_array:
+- since
+- glare
+bip_39_2_word_no_space: sinceglare
+bip_39_2_word_space: since glare
+bip_39_2_word_underscore: since_glare
+bip_39_3_word_array:
+- since
+- glare
+- pear
+bip_39_3_word_no_space: sinceglarepear
+bip_39_3_word_space: since glare pear
+bip_39_3_word_underscore: since_glare_pear
+bip_39_4_word_array:
+- since
+- glare
+- pear
+- penalty
+bip_39_4_word_no_space: sinceglarepearpenalty
+bip_39_4_word_space: since glare pear penalty
+bip_39_4_word_underscore: since_glare_pear_penalty
+bip_39_full_array:
+- since
+- glare
+- pear
+- penalty
+- vapor
+- jar
+- damp
+- rebuild
+- actress
+- just
+- labor
+- company
+bip_39_full_no_space: sinceglarepearpenaltyvaporjardamprebuildactressjustlaborcompany
+bip_39_full_space: since glare pear penalty vapor jar damp rebuild actress just labor
+    company
+bip_39_full_underscore: since_glare_pear_penalty_vapor_jar_damp_rebuild_actress_just_labor_company
+breakout_pcb_height: 26.15
+breakout_pcb_width: 26.09
+components:
+-   item: Header
+    marking: Two 2 by 6 rear strips
+    quantity: 2
+    status: unmatched
+-   item: Solder lands
+    marking: SMA centre and four shell legs
+    quantity: 5
+    status: unmatched
+-   item: RF connector
+    marking: SMA style edge mount
+    quantity: 1
+    status: unmatched
+-   item: Radio
+    marking: CC2530 F256
+    quantity: 1
+    status: unmatched
+-   item: Crystals
+    marking: Two metal cans
+    quantity: 2
+    status: unmatched
+-   item: Antenna
+    marking: Separate hinged whip
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: RF matching chips and decoupling
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Square blue Zigbee module with two underside header banks and a threaded
+    antenna connector.
+directory: parts/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+electronics:
+    function: Square blue Zigbee module with two underside header banks and a threaded
+        antenna connector.
+    matching_notes: One 6P OOMP row for provisional pitch, not an asserted dual footprint.
+        electronic_connector_sma_edge_mount lacks confirmed footprint.
+    placement_assumption: CC2530 side. Antenna above, headers on reverse.
+    unknowns: Verify SMA, supply, clocks and pin pitch.
+geometry_evidence: G2 straight, 380 by 381 px divided by 185 px over five intervals.
+    G4 corroborates spacing. G3 bare outline 378 x 381, reflective via matches. Approximated
+    square corners, 1.6 mm thickness. Connector nose extends about 9 mm beyond top.
+id: electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+identity_evidence: Single pictured module. G2 resolves CC2530 F256 and zigbee silk.
+    G3 and G5 show two 2 by 6 headers. Distinct from the CC1101 and SX1278 radio boards.
+intake_queue_id: N216
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: left
+        location_basis: G2 solder side and G3 printed bank.
+        location_only: true
+        marker_mm: 1.45
+        pad1_mm:
+        - 1.54
+        - 11.15
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - G1
+        - P21
+        - P17
+        - P15
+        - P13
+        - P11
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: left
+        location_basis: G2 solder side and G3 printed bank.
+        location_only: true
+        marker_mm: 1.45
+        pad1_mm:
+        - 4.07
+        - 11.15
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - P22
+        - P20
+        - P16
+        - P14
+        - P12
+        - P10
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: right
+        location_basis: G2 solder side and G3 printed bank.
+        location_only: true
+        marker_mm: 1.45
+        pad1_mm:
+        - 21.94
+        - 11.15
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - G2
+        - RST
+        - P00
+        - P02
+        - P04
+        - P06
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: right
+        location_basis: G2 solder side and G3 printed bank.
+        location_only: true
+        marker_mm: 1.45
+        pad1_mm:
+        - 24.48
+        - 11.15
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - V1
+        - V2
+        - P01
+        - P03
+        - P05
+        - P07
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 10.37
+        - 3.11
+        pads:
+        - 1
+        pitch_mm: 1.25
+        ref: J5
+        signals:
+        - FL
+        size_mm:
+        - 1.25
+        - 3.3
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 12.98
+        - 3.11
+        pads:
+        - 1
+        pitch_mm: 1.25
+        ref: J6
+        signals:
+        - RF
+        size_mm:
+        - 1.25
+        - 3.3
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 15.52
+        - 3.11
+        pads:
+        - 1
+        pitch_mm: 1.25
+        ref: J7
+        signals:
+        - FR
+        size_mm:
+        - 1.25
+        - 3.3
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 10.67
+        - 3.11
+        pads:
+        - 1
+        pitch_mm: 1.25
+        ref: J8
+        signals:
+        - RL
+        size_mm:
+        - 1.25
+        - 3.3
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 15.49
+        - 3.11
+        pads:
+        - 1
+        pitch_mm: 1.25
+        ref: J9
+        signals:
+        - RR
+        size_mm:
+        - 1.25
+        - 3.3
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: Three front and two rear solder tails. Project G2 rear-independent
+        front x using (x-290)/380, y using (y-531)/381. G3 rear (669-x)/379, (y-532)/381.
+        Front and rear tabs overlap in projection. Apparent differences below reading
+        accuracy. Approximate extents. Confirm metal body and drill details.
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No dedicated bores. Do not use via arrays for mounting.
+    numbering: Local positions in physical order.
+    orientation: CC2530 side. Antenna above, headers on reverse.
+    pin_descriptions:
+        FL: Front left shell
+        FR: Front right shell
+        G1: Ground, first bank
+        G2: Ground, second bank
+        P00: Port 0 bit 0
+        P01: Port 0 bit 1
+        P02: Port 0 bit 2
+        P03: Port 0 bit 3
+        P04: Port 0 bit 4
+        P05: Port 0 bit 5
+        P06: Port 0 bit 6
+        P07: Port 0 bit 7
+        P10: Port 1 bit 0
+        P11: Port 1 bit 1
+        P12: Port 1 bit 2
+        P13: Port 1 bit 3
+        P14: Port 1 bit 4
+        P15: Port 1 bit 5
+        P16: Port 1 bit 6
+        P17: Port 1 bit 7
+        P20: Port 2 bit 0
+        P21: Port 2 bit 1
+        P22: Port 2 bit 2
+        RF: RF centre conductor
+        RL: Rear left projected
+        RR: Rear right projected
+        RST: Reset input
+        V1: Upper VCC supply
+        V2: Lower VCC supply
+    pin_names:
+        G1: GND
+        G2: GND
+        V1: VCC
+        V2: VCC
+    pinout_note: Verify SMA, supply, clocks and pin pitch.
+    placement: CC2530 side. Antenna above, headers on reverse.
+    row_order: Header columns from left down. SMA front then rear projected.
+    split_faces: true
+    survey:
+    -   - Radio
+        - CC2530 F256
+    -   - Host
+        - Two 2 by 6
+    -   - Antenna
+        - Edge mount
+    -   - Pitch
+        - Assumed 2.54
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller temperature ranges differ. Supply, clock and RF claims unverified.
+    item: '1005009299352892'
+    observations:
+    - G1 through G6 show front, rear and separate hinged antenna. G7 is a brand panel.
+        Antenna connector projects beyond the board.
+    - G3 shows power, reset and port names alongside both banks. No dedicated mounting
+        bores visible.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: TENSTAR ROBOT Store
+md5: c92c5a88514f16ee8dcd9a02cf2df117
+md5_10: c92c5a8851
+md5_10_upper: C92C5A8851
+md5_5: c92c5
+md5_5_upper: C92C5
+md5_6: c92c5a
+md5_6_alpha: 7ukwqj
+md5_6_alpha_legacy: 7ukwq
+md5_6_alpha_upper: 7UKWQJ
+md5_6_upper: C92C5A
+mounting_holes: []
+name: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256 Sma Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256 Sma Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256 Sma Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256 Sma Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256 Sma Blue
+    Pcb Aliexpress
+name_space: electronic breakout wireless rf transceiver zigbee cc2530f256 sma blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER ZIGBEE CC2530F256 SMA BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    left:
+    -   - VCC
+        - GND
+    -   - VCC
+        - RST
+    -   - P01
+        - P00
+    -   - P03
+        - P02
+    -   - P05
+        - P04
+    -   - P07
+        - P06
+    reference: G3 rear with antenna up. Row pairs from top down as printed, left to
+        right. Reflect before mapping to front.
+    right:
+    -   - P22
+        - GND
+    -   - P20
+        - P21
+    -   - P16
+        - P17
+    -   - P14
+        - P15
+    -   - P12
+        - P13
+    -   - P10
+        - P11
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: since glare pear penalty
+            bip_39_4_word_underscore: since_glare_pear_penalty
+            breakout_pcb_height: 26.15
+            breakout_pcb_width: 26.09
+            components:
+            -   item: Header
+                marking: Two 2 by 6 rear strips
+                quantity: 2
+                status: unmatched
+            -   item: Solder lands
+                marking: SMA centre and four shell legs
+                quantity: 5
+                status: unmatched
+            -   item: RF connector
+                marking: SMA style edge mount
+                quantity: 1
+                status: unmatched
+            -   item: Radio
+                marking: CC2530 F256
+                quantity: 1
+                status: unmatched
+            -   item: Crystals
+                marking: Two metal cans
+                quantity: 2
+                status: unmatched
+            -   item: Antenna
+                marking: Separate hinged whip
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: RF matching chips and decoupling
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Square blue Zigbee module with two underside header banks
+                and a threaded antenna connector.
+            directory: parts\electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+            electronics:
+                function: Square blue Zigbee module with two underside header banks
+                    and a threaded antenna connector.
+                matching_notes: One 6P OOMP row for provisional pitch, not an asserted
+                    dual footprint. electronic_connector_sma_edge_mount lacks confirmed
+                    footprint.
+                placement_assumption: CC2530 side. Antenna above, headers on reverse.
+                unknowns: Verify SMA, supply, clocks and pin pitch.
+            geometry_evidence: G2 straight, 380 by 381 px divided by 185 px over five
+                intervals. G4 corroborates spacing. G3 bare outline 378 x 381, reflective
+                via matches. Approximated square corners, 1.6 mm thickness. Connector
+                nose extends about 9 mm beyond top.
+            identity_evidence: Single pictured module. G2 resolves CC2530 F256 and
+                zigbee silk. G3 and G5 show two 2 by 6 headers. Distinct from the
+                CC1101 and SX1278 radio boards.
+            intake_queue_id: N216
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G2 solder side and G3 printed bank.
+                    location_only: true
+                    marker_mm: 1.45
+                    pad1_mm:
+                    - 1.54
+                    - 11.15
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - G1
+                    - P21
+                    - P17
+                    - P15
+                    - P13
+                    - P11
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G2 solder side and G3 printed bank.
+                    location_only: true
+                    marker_mm: 1.45
+                    pad1_mm:
+                    - 4.07
+                    - 11.15
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - P22
+                    - P20
+                    - P16
+                    - P14
+                    - P12
+                    - P10
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G2 solder side and G3 printed bank.
+                    location_only: true
+                    marker_mm: 1.45
+                    pad1_mm:
+                    - 21.94
+                    - 11.15
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - G2
+                    - RST
+                    - P00
+                    - P02
+                    - P04
+                    - P06
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G2 solder side and G3 printed bank.
+                    location_only: true
+                    marker_mm: 1.45
+                    pad1_mm:
+                    - 24.48
+                    - 11.15
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - V1
+                    - V2
+                    - P01
+                    - P03
+                    - P05
+                    - P07
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 10.37
+                    - 3.11
+                    pads:
+                    - 1
+                    pitch_mm: 1.25
+                    ref: J5
+                    signals:
+                    - FL
+                    size_mm:
+                    - 1.25
+                    - 3.3
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 12.98
+                    - 3.11
+                    pads:
+                    - 1
+                    pitch_mm: 1.25
+                    ref: J6
+                    signals:
+                    - RF
+                    size_mm:
+                    - 1.25
+                    - 3.3
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 15.52
+                    - 3.11
+                    pads:
+                    - 1
+                    pitch_mm: 1.25
+                    ref: J7
+                    signals:
+                    - FR
+                    size_mm:
+                    - 1.25
+                    - 3.3
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 10.67
+                    - 3.11
+                    pads:
+                    - 1
+                    pitch_mm: 1.25
+                    ref: J8
+                    signals:
+                    - RL
+                    size_mm:
+                    - 1.25
+                    - 3.3
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 15.49
+                    - 3.11
+                    pads:
+                    - 1
+                    pitch_mm: 1.25
+                    ref: J9
+                    signals:
+                    - RR
+                    size_mm:
+                    - 1.25
+                    - 3.3
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: Three front and two rear solder tails. Project
+                    G2 rear-independent front x using (x-290)/380, y using (y-531)/381.
+                    G3 rear (669-x)/379, (y-532)/381. Front and rear tabs overlap
+                    in projection. Apparent differences below reading accuracy. Approximate
+                    extents. Confirm metal body and drill details.
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No dedicated bores. Do not use via arrays for mounting.
+                numbering: Local positions in physical order.
+                orientation: CC2530 side. Antenna above, headers on reverse.
+                pin_descriptions:
+                    FL: Front left shell
+                    FR: Front right shell
+                    G1: Ground, first bank
+                    G2: Ground, second bank
+                    P00: Port 0 bit 0
+                    P01: Port 0 bit 1
+                    P02: Port 0 bit 2
+                    P03: Port 0 bit 3
+                    P04: Port 0 bit 4
+                    P05: Port 0 bit 5
+                    P06: Port 0 bit 6
+                    P07: Port 0 bit 7
+                    P10: Port 1 bit 0
+                    P11: Port 1 bit 1
+                    P12: Port 1 bit 2
+                    P13: Port 1 bit 3
+                    P14: Port 1 bit 4
+                    P15: Port 1 bit 5
+                    P16: Port 1 bit 6
+                    P17: Port 1 bit 7
+                    P20: Port 2 bit 0
+                    P21: Port 2 bit 1
+                    P22: Port 2 bit 2
+                    RF: RF centre conductor
+                    RL: Rear left projected
+                    RR: Rear right projected
+                    RST: Reset input
+                    V1: Upper VCC supply
+                    V2: Lower VCC supply
+                pin_names:
+                    G1: GND
+                    G2: GND
+                    V1: VCC
+                    V2: VCC
+                pinout_note: Verify SMA, supply, clocks and pin pitch.
+                placement: CC2530 side. Antenna above, headers on reverse.
+                row_order: Header columns from left down. SMA front then rear projected.
+                split_faces: true
+                survey:
+                -   - Radio
+                    - CC2530 F256
+                -   - Host
+                    - Two 2 by 6
+                -   - Antenna
+                    - Edge mount
+                -   - Pitch
+                    - Assumed 2.54
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller temperature ranges differ. Supply, clock and RF claims unverified.
+                item: '1005009299352892'
+                observations:
+                - G1 through G6 show front, rear and separate hinged antenna. G7 is
+                    a brand panel. Antenna connector projects beyond the board.
+                - G3 shows power, reset and port names alongside both banks. No dedicated
+                    mounting bores visible.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: TENSTAR ROBOT Store
+            md5: c92c5a88514f16ee8dcd9a02cf2df117
+            md5_6_alpha: 7ukwqj
+            md5_6_alpha_legacy: 7ukwq
+            md5_6_alpha_upper: 7UKWQJ
+            mounting_holes: []
+            name: electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Rf Transceiver Zigbee Cc2530F256
+                Sma Blue Pcb Aliexpress
+            name_space: electronic breakout wireless rf transceiver zigbee cc2530f256
+                sma blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER ZIGBEE CC2530F256
+                SMA BLUE PCB ALIEXPRESS
+            observed_interface:
+                left:
+                -   - VCC
+                    - GND
+                -   - VCC
+                    - RST
+                -   - P01
+                    - P00
+                -   - P03
+                    - P02
+                -   - P05
+                    - P04
+                -   - P07
+                    - P06
+                reference: G3 rear with antenna up. Row pairs from top down as printed,
+                    left to right. Reflect before mapping to front.
+                right:
+                -   - P22
+                    - GND
+                -   - P20
+                    - P21
+                -   - P16
+                    - P17
+                -   - P14
+                    - P15
+                -   - P12
+                    - P13
+                -   - P10
+                    - P11
+            open_questions:
+            - Check row pitch, underside pin orientation, connector gender, dimensions,
+                clearances and firmware configuration.
+            part_number_aliexpress: '1005009299352892'
+            photo_metrology:
+                provisional:
+                    basis: One column of rear straight strip. Cross pitch 37 px. At
+                        2 mm the 90 px controller would be 4.86 mm and threaded nose
+                        4 mm. 2.54 fits package proportions better.
+                    limits: Drawing only. Check pitch, edge offsets and outline on
+                        a sample. Lengths scale with actual pitch divided by assumed
+                        pitch.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: y
+                    bounds_px:
+                    - 290
+                    - 531
+                    - 670
+                    - 912
+                    error_px: 3
+                    face: front
+                    image: G2 native 1000
+                    option: Single pictured module
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    - J1.5
+                    - J1.6
+                    points_px:
+                        J1.1:
+                        - 312
+                        - 695
+                        J1.2:
+                        - 312
+                        - 732
+                        J1.3:
+                        - 312
+                        - 769
+                        J1.4:
+                        - 311
+                        - 806
+                        J1.5:
+                        - 311
+                        - 843
+                        J1.6:
+                        - 311
+                        - 880
+                        J2.1:
+                        - 349
+                        - 695
+                        J2.2:
+                        - 349
+                        - 732
+                        J2.3:
+                        - 349
+                        - 769
+                        J2.4:
+                        - 349
+                        - 806
+                        J2.5:
+                        - 349
+                        - 843
+                        J2.6:
+                        - 349
+                        - 880
+                        J3.1:
+                        - 608
+                        - 694
+                        J3.2:
+                        - 608
+                        - 731
+                        J3.3:
+                        - 608
+                        - 768
+                        J3.4:
+                        - 608
+                        - 805
+                        J3.5:
+                        - 608
+                        - 842
+                        J3.6:
+                        - 609
+                        - 879
+                        J4.1:
+                        - 645
+                        - 694
+                        J4.2:
+                        - 645
+                        - 731
+                        J4.3:
+                        - 645
+                        - 768
+                        J4.4:
+                        - 645
+                        - 805
+                        J4.5:
+                        - 645
+                        - 842
+                        J4.6:
+                        - 645
+                        - 879
+                        J5.1:
+                        - 441
+                        - 577
+                        J6.1:
+                        - 479
+                        - 577
+                        J7.1:
+                        - 516
+                        - 577
+                        VB:
+                        - 550
+                        - 890
+                        VL:
+                        - 317
+                        - 546
+                        VR:
+                        - 645
+                        - 546
+                    source: 2 by 6 solder centres. Lower right partially occluded
+                        but centre visible.
+                    straight_on: true
+                -   bounds_px:
+                    - 290
+                    - 532
+                    - 669
+                    - 913
+                    error_px: 3
+                    face: rear
+                    image: G3 native 1000
+                    option: Single pictured module
+                    paired_bounds:
+                        checks:
+                        - VL
+                        - VR
+                        - VB
+                        image: G2 native 1000
+                        max_error_mm: 0.45
+                    points_px:
+                        J8.1:
+                        - 514
+                        - 579
+                        J9.1:
+                        - 444
+                        - 579
+                        VB:
+                        - 409
+                        - 890
+                        VL:
+                        - 640
+                        - 547
+                        VR:
+                        - 313
+                        - 547
+                    source: Reflect X. Use via centres, not header tips.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005009299352892.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Radio
+                    - charcoal
+                    - 12.95
+                    - 19.0
+                    - 0
+                    - 6.2
+                    - 6.2
+                    - 1
+                -   - Y1
+                    - silver
+                    - 7.87
+                    - 10.6
+                    - 0
+                    - 3.5
+                    - 1.4
+                    - 0.9
+                -   - Y2
+                    - silver
+                    - 18
+                    - 11.5
+                    - 0
+                    - 2.7
+                    - 3.2
+                    - 1
+                -   - SMA
+                    - silver
+                    - 12.96
+                    - -4.5
+                    - -3.65
+                    - 6.25
+                    - 9
+                    - 6.3
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - TENSTAR ROBOT Store. CC2530F256 single picture. G2 S592f222eb29
+                    top reads CC2530 F256. G3 S845e5af7b3c mirrored rear labelled
+                    rows. G4 shows complete solder array including lower right partly
+                    covered in G2. D1 same ID as G6. Supply 3.3 V specification, other
+                    limits not verified.
+                - G2 three SMA joints, G3 two rear shell legs. Board has tiny via
+                    fields and no separate bore. Front first bank corresponds to rear
+                    right. Align top corner vias and lone via at bottom. Antenna not
+                    included in board outline.
+                option: Single pictured module
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Measure pitch and SMA post overhang.
+                option: Single pictured module
+                primary: https://www.aliexpress.com/item/1005009299352892.html
+                question: Scale and geometry
+                sources:
+                -   finding: XBee compatible header option.
+                    match: Same chip family but XBee compatible geometry not established
+                        on TENSTAR.
+                    status: conflict
+                    url: https://www.waveshare.com/core2530-b.htm
+                    use: No transfer. Use primary photograph and provisional pitch.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: rf_transceiver
+            taxonomy_5: zigbee
+            taxonomy_6: cc2530f256
+            taxonomy_7: sma
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: CC2530F256 Zigbee core board
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009299352892.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress
+open_questions:
+- Check row pitch, underside pin orientation, connector gender, dimensions, clearances
+    and firmware configuration.
+part_number_aliexpress: '1005009299352892'
+photo_metrology:
+    provisional:
+        basis: One column of rear straight strip. Cross pitch 37 px. At 2 mm the 90
+            px controller would be 4.86 mm and threaded nose 4 mm. 2.54 fits package
+            proportions better.
+        limits: Drawing only. Check pitch, edge offsets and outline on a sample. Lengths
+            scale with actual pitch divided by assumed pitch.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: y
+        bounds_px:
+        - 290
+        - 531
+        - 670
+        - 912
+        error_px: 3
+        face: front
+        image: G2 native 1000
+        option: Single pictured module
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+        points_px:
+            J1.1:
+            - 312
+            - 695
+            J1.2:
+            - 312
+            - 732
+            J1.3:
+            - 312
+            - 769
+            J1.4:
+            - 311
+            - 806
+            J1.5:
+            - 311
+            - 843
+            J1.6:
+            - 311
+            - 880
+            J2.1:
+            - 349
+            - 695
+            J2.2:
+            - 349
+            - 732
+            J2.3:
+            - 349
+            - 769
+            J2.4:
+            - 349
+            - 806
+            J2.5:
+            - 349
+            - 843
+            J2.6:
+            - 349
+            - 880
+            J3.1:
+            - 608
+            - 694
+            J3.2:
+            - 608
+            - 731
+            J3.3:
+            - 608
+            - 768
+            J3.4:
+            - 608
+            - 805
+            J3.5:
+            - 608
+            - 842
+            J3.6:
+            - 609
+            - 879
+            J4.1:
+            - 645
+            - 694
+            J4.2:
+            - 645
+            - 731
+            J4.3:
+            - 645
+            - 768
+            J4.4:
+            - 645
+            - 805
+            J4.5:
+            - 645
+            - 842
+            J4.6:
+            - 645
+            - 879
+            J5.1:
+            - 441
+            - 577
+            J6.1:
+            - 479
+            - 577
+            J7.1:
+            - 516
+            - 577
+            VB:
+            - 550
+            - 890
+            VL:
+            - 317
+            - 546
+            VR:
+            - 645
+            - 546
+        source: 2 by 6 solder centres. Lower right partially occluded but centre visible.
+        straight_on: true
+    -   bounds_px:
+        - 290
+        - 532
+        - 669
+        - 913
+        error_px: 3
+        face: rear
+        image: G3 native 1000
+        option: Single pictured module
+        paired_bounds:
+            checks:
+            - VL
+            - VR
+            - VB
+            image: G2 native 1000
+            max_error_mm: 0.45
+        points_px:
+            J8.1:
+            - 514
+            - 579
+            J9.1:
+            - 444
+            - 579
+            VB:
+            - 409
+            - 890
+            VL:
+            - 640
+            - 547
+            VR:
+            - 313
+            - 547
+        source: Reflect X. Use via centres, not header tips.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005009299352892.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Radio
+        - charcoal
+        - 12.95
+        - 19.0
+        - 0
+        - 6.2
+        - 6.2
+        - 1
+    -   - Y1
+        - silver
+        - 7.87
+        - 10.6
+        - 0
+        - 3.5
+        - 1.4
+        - 0.9
+    -   - Y2
+        - silver
+        - 18
+        - 11.5
+        - 0
+        - 2.7
+        - 3.2
+        - 1
+    -   - SMA
+        - silver
+        - 12.96
+        - -4.5
+        - -3.65
+        - 6.25
+        - 9
+        - 6.3
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - TENSTAR ROBOT Store. CC2530F256 single picture. G2 S592f222eb29 top reads CC2530
+        F256. G3 S845e5af7b3c mirrored rear labelled rows. G4 shows complete solder
+        array including lower right partly covered in G2. D1 same ID as G6. Supply
+        3.3 V specification, other limits not verified.
+    - G2 three SMA joints, G3 two rear shell legs. Board has tiny via fields and no
+        separate bore. Front first bank corresponds to rear right. Align top corner
+        vias and lone via at bottom. Antenna not included in board outline.
+    option: Single pictured module
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Measure pitch and SMA post overhang.
+    option: Single pictured module
+    primary: https://www.aliexpress.com/item/1005009299352892.html
+    question: Scale and geometry
+    sources:
+    -   finding: XBee compatible header option.
+        match: Same chip family but XBee compatible geometry not established on TENSTAR.
+        status: conflict
+        url: https://www.waveshare.com/core2530-b.htm
+        use: No transfer. Use primary photograph and provisional pitch.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: rf_transceiver
+taxonomy_4_capital: Rf Transceiver
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rf
+taxonomy_4_length_3: rf_
+taxonomy_4_length_4: rf_t
+taxonomy_4_length_5: rf_tr
+taxonomy_4_upper: RF_TRANSCEIVER
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RF
+taxonomy_4_upper_length_3: RF_
+taxonomy_4_upper_length_4: RF_T
+taxonomy_4_upper_length_5: RF_TR
+taxonomy_5: zigbee
+taxonomy_5_capital: Zigbee
+taxonomy_5_first_letter: z
+taxonomy_5_first_letter_upper: Z
+taxonomy_5_length_1: z
+taxonomy_5_length_2: zi
+taxonomy_5_length_3: zig
+taxonomy_5_length_4: zigb
+taxonomy_5_length_5: zigbe
+taxonomy_5_upper: ZIGBEE
+taxonomy_5_upper_length_1: Z
+taxonomy_5_upper_length_2: ZI
+taxonomy_5_upper_length_3: ZIG
+taxonomy_5_upper_length_4: ZIGB
+taxonomy_5_upper_length_5: ZIGBE
+taxonomy_6: cc2530f256
+taxonomy_6_capital: Cc2530F256
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: cc
+taxonomy_6_length_3: cc2
+taxonomy_6_length_4: cc25
+taxonomy_6_length_5: cc253
+taxonomy_6_upper: CC2530F256
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CC
+taxonomy_6_upper_length_3: CC2
+taxonomy_6_upper_length_4: CC25
+taxonomy_6_upper_length_5: CC253
+taxonomy_7: sma
+taxonomy_7_capital: Sma
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: sm
+taxonomy_7_length_3: sma
+taxonomy_7_length_4: sma
+taxonomy_7_length_5: sma
+taxonomy_7_upper: SMA
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SM
+taxonomy_7_upper_length_3: SMA
+taxonomy_7_upper_length_4: SMA
+taxonomy_7_upper_length_5: SMA
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: CC2530F256 Zigbee core board
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005009299352892.html

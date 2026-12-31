@@ -36,6 +36,24 @@ def sample():
                 study_geometry=dict(contact_relief_mm=.04))
 
 
+@pytest.mark.parametrize("relief", [None, .05, 0])
+def test_display_relief_default_and_override(tmp_path, monkeypatch, relief):
+    board = sample()
+    if relief is None:
+        del board["study_geometry"]
+    else:
+        board["study_geometry"]["contact_relief_mm"] = relief
+    markers = []
+    monkeypatch.setattr("breakout_envelopes.write_step", lambda spec, path: markers.extend(spec["cylinders"]))
+    if relief == 0:
+        with pytest.raises(ValueError, match="contact_relief_mm"):
+            build(board, tmp_path, tmp_path, tmp_path)
+        return
+    build(board, tmp_path, tmp_path, tmp_path)
+    assert {m[-1] for m in markers} == {relief if relief is not None else .04}
+    assert "cylinders" not in board.get("study_geometry", {})
+
+
 @pytest.mark.parametrize("face",["front","rear"])
 def test_tab_text_follows_drawing_face(tmp_path,monkeypatch,face):
     board=sample()

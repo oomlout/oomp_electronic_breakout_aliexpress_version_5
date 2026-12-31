@@ -1,0 +1,1066 @@
+bip_39_2_word_array:
+- hard
+- figure
+bip_39_2_word_no_space: hardfigure
+bip_39_2_word_space: hard figure
+bip_39_2_word_underscore: hard_figure
+bip_39_3_word_array:
+- hard
+- figure
+- dance
+bip_39_3_word_no_space: hardfiguredance
+bip_39_3_word_space: hard figure dance
+bip_39_3_word_underscore: hard_figure_dance
+bip_39_4_word_array:
+- hard
+- figure
+- dance
+- chapter
+bip_39_4_word_no_space: hardfiguredancechapter
+bip_39_4_word_space: hard figure dance chapter
+bip_39_4_word_underscore: hard_figure_dance_chapter
+bip_39_full_array:
+- hard
+- figure
+- dance
+- chapter
+- garment
+- response
+- pill
+- purchase
+- shell
+- coral
+- you
+- bind
+bip_39_full_no_space: hardfiguredancechaptergarmentresponsepillpurchaseshellcoralyoubind
+bip_39_full_space: hard figure dance chapter garment response pill purchase shell
+    coral you bind
+bip_39_full_underscore: hard_figure_dance_chapter_garment_response_pill_purchase_shell_coral_you_bind
+breakout_pcb_height: 25.5
+breakout_pcb_width: 50.2
+candidate_rear_labels:
+    bottom_left_to_right:
+    - '19'
+    - '20'
+    - '21'
+    - '26'
+    - '48'
+    - '47'
+    - '33'
+    - '34'
+    - '35'
+    - '36'
+    - '0'
+    - RST
+    - TX
+    - RX
+    - Ve
+    - Ve
+    - 5V
+    - GND
+    orientation: Rear face viewed directly, USB at right. Reverse the row directions
+        when mapping to the front face with USB at left.
+    qualification: Read from the reference photograph. Compare against the selected
+        listing and verify duplicated power labels and physical orientation before
+        treating as a final pinout.
+    source: https://www.rigpix.com/rfboards/heltec_v3_2_back_lrg.jpg
+    top_left_to_right:
+    - '7'
+    - '6'
+    - '5'
+    - '4'
+    - '3'
+    - '2'
+    - '1'
+    - '38'
+    - '39'
+    - '40'
+    - '41'
+    - '42'
+    - '45'
+    - '46'
+    - '37'
+    - 3V3
+    - 3V3
+    - GND
+components:
+-   item: Header contacts
+    marking: 18 contacts on each long edge
+    quantity: 36
+    status: unmatched
+-   item: OLED display
+    marking: Heltec display
+    quantity: 1
+    status: unmatched
+-   item: Controller
+    marking: ESP32-S3 claimed
+    quantity: 1
+    status: unmatched
+-   item: Radio
+    marking: SX1262 claimed
+    quantity: 1
+    status: unmatched
+-   item: USB connector
+    marking: USB-C
+    quantity: 1
+    status: unmatched
+coordinate_system: Front face, USB-C left, +x right and +y down. Two contact rows
+    described left to right.
+corner_radius_mm: 0
+description: White LoRa development board with OLED, USB-C, PRG and RST buttons and
+    an external antenna connection.
+directory: parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+electronics:
+    function: ESP32-S3 Wi-Fi and LoRa development board with OLED
+    matching_notes: Seller identifies ESP32-S3FN8, SX1262 and CP2102. Exact component
+        markings require a sample.
+    placement_assumption: Loose headers omitted. OLED shown on front, controller and
+        USB bridge on rear.
+    unknowns: PCB thickness, contact drills, antenna tuning, power path and component
+        packages unverified.
+geometry_evidence:
+    estimate: Nominal 50.2 x 25.5 mm seller V3 drawing, with approximate 3.4 mm end
+        inset and 1.2 mm edge inset read from the rear V3.2 photo. Row pitch 2.54
+        mm from loose headers. Straight rectangular outline omits end chamfers. Assumed
+        1.6 mm thickness and zero radius pending measurement. Contact markers do not
+        establish copper or drilled fit.
+    registration: Description drawing 10, USB left OLED up, spans to projecting right
+        edge excluding USB. Tolerance unstated. Verify V3.2 contour against drawing
+        marked V3.
+id: electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+identity_evidence: 1PC, 863-928MHz. Gallery 7 and panel 11 show V3 and V3.2 on the
+    projecting end. Distinct OLED and two long rows distinguish from standalone radio
+    modules.
+intake_queue_id: N035
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_18
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Approximate from V3.2 rear image and seller nominal outline.
+            Loose 2.54 mm headers in selected listing.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 3.4
+        - 1.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - J1P1
+        - J1P2
+        - J1P3
+        - J1P4
+        - J1P5
+        - J1P6
+        - J1P7
+        - J1P8
+        - J1P9
+        - J1P10
+        - J1P11
+        - J1P12
+        - J1P13
+        - J1P14
+        - J1P15
+        - J1P16
+        - J1P17
+        - J1P18
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_18
+        inventory_item: Header contacts
+        label_edge: bottom
+        location_basis: Approximate from V3.2 rear image and seller nominal outline.
+            Loose 2.54 mm headers in selected listing.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 3.4
+        - 24.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        - 12
+        - 13
+        - 14
+        - 15
+        - 16
+        - 17
+        - 18
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - J2P1
+        - J2P2
+        - J2P3
+        - J2P4
+        - J2P5
+        - J2P6
+        - J2P7
+        - J2P8
+        - J2P9
+        - J2P10
+        - J2P11
+        - J2P12
+        - J2P13
+        - J2P14
+        - J2P15
+        - J2P16
+        - J2P17
+        - J2P18
+    kind: mixed
+    mask: White
+    model_note: Contact locations and board outline are illustrative. No copper or
+        drill sizes are established.
+    mounting_note: No separate PCB mounting holes identified. Visible screw heads
+        retain the display assembly, their function and hole sizes remain unverified.
+    numbering: Each row left to right.
+    orientation: Front face, USB-C left and display up.
+    pin_descriptions:
+        J1P1: Printed GND on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P10: Printed 35 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P11: Printed 34 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P12: Printed 33 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P13: Printed 47 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P14: Printed 48 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P15: Printed 26 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P16: Printed 21 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P17: Printed 20 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P18: Printed 19 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P2: Printed 5V on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P3: Printed Ve on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P4: Printed Ve on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P5: Printed RX on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P6: Printed TX on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P7: Printed RST on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J1P8: Printed 0 on the candidate V3.2 rear image; verify orientation and function
+            on the delivered board.
+        J1P9: Printed 36 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P1: Printed GND on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P10: Printed 39 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P11: Printed 38 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P12: Printed 1 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P13: Printed 2 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P14: Printed 3 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P15: Printed 4 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P16: Printed 5 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P17: Printed 6 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P18: Printed 7 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P2: Printed 3V3 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P3: Printed 3V3 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P4: Printed 37 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P5: Printed 46 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P6: Printed 45 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P7: Printed 42 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P8: Printed 41 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+        J2P9: Printed 40 on the candidate V3.2 rear image; verify orientation and
+            function on the delivered board.
+    pin_names:
+        J1P1: GND
+        J1P10: '35'
+        J1P11: '34'
+        J1P12: '33'
+        J1P13: '47'
+        J1P14: '48'
+        J1P15: '26'
+        J1P16: '21'
+        J1P17: '20'
+        J1P18: '19'
+        J1P2: 5V
+        J1P3: Ve
+        J1P4: Ve
+        J1P5: RX
+        J1P6: TX
+        J1P7: RST
+        J1P8: '0'
+        J1P9: '36'
+        J2P1: GND
+        J2P10: '39'
+        J2P11: '38'
+        J2P12: '1'
+        J2P13: '2'
+        J2P14: '3'
+        J2P15: '4'
+        J2P16: '5'
+        J2P17: '6'
+        J2P18: '7'
+        J2P2: 3V3
+        J2P3: 3V3
+        J2P4: '37'
+        J2P5: '46'
+        J2P6: '45'
+        J2P7: '42'
+        J2P8: '41'
+        J2P9: '40'
+    pinout_note: Rear V3.2 candidate labels are mirrored to front; check label order,
+        electrical functions and duplicated supply contacts on a sample.
+    placement: Loose headers excluded.
+    row_order: J1 top, J2 bottom. Rear reference mirrored to front.
+    survey:
+    -   - Orientation
+        - USB-C left
+    -   - Rows
+        - Two 18-position rows
+    -   - Display
+        - OLED on front
+    -   - Scope
+        - Provisional contacts
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Title specifies 915 MHz, option covers 863\u2013928 MHz. Shared option photo\
+        \ cannot establish antenna tuning. Panels 8 and 9 did not load."
+    item: '1005012465277597'
+    observations:
+    - Seller names ESP32-S3FN8, SX1262, CP2102, IPEX V1, SH1.25 two-pin battery connection
+        and 0.96 inch 128 by 64 display.
+    - Panel 10 labels 33.28 and 27.28 mm display lengths, 18.56 mm height, 10.2 mm
+        assembly thickness and 5 mm display projection. Two loose 18-pin strips, lead
+        and antenna pictured.
+    selected_variant: 1PC, 863-928MHz
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: JUYOFA Store
+md5: 692ac0dd1335ff6f693571c56607fc8b
+md5_10: 692ac0dd13
+md5_10_upper: 692AC0DD13
+md5_5: 692ac
+md5_5_upper: 692AC
+md5_6: 692ac0
+md5_6_alpha: 43q2op
+md5_6_alpha_legacy: 43q2o
+md5_6_alpha_upper: 43Q2OP
+md5_6_upper: 692AC0
+mounting_holes: []
+name: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi Lora 32 V3 2 Sx1262
+    863 928 Mhz White Pcb Aliexpress
+name_no_class: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi Lora 32
+    V3 2 Sx1262 863 928 Mhz White Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi Lora 32
+    V3 2 Sx1262 863 928 Mhz White Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi Lora 32
+    V3 2 Sx1262 863 928 Mhz White Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi Lora 32
+    V3 2 Sx1262 863 928 Mhz White Pcb Aliexpress
+name_space: electronic breakout wireless rf transceiver lora heltec wifi lora 32 v3
+    2 sx1262 863 928 mhz white pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER LORA HELTEC WIFI LORA 32 V3
+    2 SX1262 863 928 MHZ WHITE PCB ALIEXPRESS
+observed_interface:
+    pitch_mm: 2.54
+    positions_per_row: 18
+    reference: Seller drawing 10 and packing list.
+    rows: 2
+    span_mm: 43.18
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: hard figure dance chapter
+            bip_39_4_word_underscore: hard_figure_dance_chapter
+            breakout_pcb_height: 25.5
+            breakout_pcb_width: 50.2
+            candidate_rear_labels:
+                bottom_left_to_right:
+                - '19'
+                - '20'
+                - '21'
+                - '26'
+                - '48'
+                - '47'
+                - '33'
+                - '34'
+                - '35'
+                - '36'
+                - '0'
+                - RST
+                - TX
+                - RX
+                - Ve
+                - Ve
+                - 5V
+                - GND
+                orientation: Rear face viewed directly, USB at right. Reverse the
+                    row directions when mapping to the front face with USB at left.
+                qualification: Read from the reference photograph. Compare against
+                    the selected listing and verify duplicated power labels and physical
+                    orientation before treating as a final pinout.
+                source: https://www.rigpix.com/rfboards/heltec_v3_2_back_lrg.jpg
+                top_left_to_right:
+                - '7'
+                - '6'
+                - '5'
+                - '4'
+                - '3'
+                - '2'
+                - '1'
+                - '38'
+                - '39'
+                - '40'
+                - '41'
+                - '42'
+                - '45'
+                - '46'
+                - '37'
+                - 3V3
+                - 3V3
+                - GND
+            components:
+            -   item: Header contacts
+                marking: 18 contacts on each long edge
+                quantity: 36
+                status: unmatched
+            -   item: OLED display
+                marking: Heltec display
+                quantity: 1
+                status: unmatched
+            -   item: Controller
+                marking: ESP32-S3 claimed
+                quantity: 1
+                status: unmatched
+            -   item: Radio
+                marking: SX1262 claimed
+                quantity: 1
+                status: unmatched
+            -   item: USB connector
+                marking: USB-C
+                quantity: 1
+                status: unmatched
+            coordinate_system: Front face, USB-C left, +x right and +y down. Two contact
+                rows described left to right.
+            corner_radius_mm: 0
+            description: White LoRa development board with OLED, USB-C, PRG and RST
+                buttons and an external antenna connection.
+            directory: parts\electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+            electronics:
+                function: ESP32-S3 Wi-Fi and LoRa development board with OLED
+                matching_notes: Seller identifies ESP32-S3FN8, SX1262 and CP2102.
+                    Exact component markings require a sample.
+                placement_assumption: Loose headers omitted. OLED shown on front,
+                    controller and USB bridge on rear.
+                unknowns: PCB thickness, contact drills, antenna tuning, power path
+                    and component packages unverified.
+            geometry_evidence:
+                estimate: Nominal 50.2 x 25.5 mm seller V3 drawing, with approximate
+                    3.4 mm end inset and 1.2 mm edge inset read from the rear V3.2
+                    photo. Row pitch 2.54 mm from loose headers. Straight rectangular
+                    outline omits end chamfers. Assumed 1.6 mm thickness and zero
+                    radius pending measurement. Contact markers do not establish copper
+                    or drilled fit.
+                registration: Description drawing 10, USB left OLED up, spans to projecting
+                    right edge excluding USB. Tolerance unstated. Verify V3.2 contour
+                    against drawing marked V3.
+            identity_evidence: 1PC, 863-928MHz. Gallery 7 and panel 11 show V3 and
+                V3.2 on the projecting end. Distinct OLED and two long rows distinguish
+                from standalone radio modules.
+            intake_queue_id: N035
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_18
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Approximate from V3.2 rear image and seller nominal
+                        outline. Loose 2.54 mm headers in selected listing.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 3.4
+                    - 1.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    - 16
+                    - 17
+                    - 18
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - J1P1
+                    - J1P2
+                    - J1P3
+                    - J1P4
+                    - J1P5
+                    - J1P6
+                    - J1P7
+                    - J1P8
+                    - J1P9
+                    - J1P10
+                    - J1P11
+                    - J1P12
+                    - J1P13
+                    - J1P14
+                    - J1P15
+                    - J1P16
+                    - J1P17
+                    - J1P18
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_18
+                    inventory_item: Header contacts
+                    label_edge: bottom
+                    location_basis: Approximate from V3.2 rear image and seller nominal
+                        outline. Loose 2.54 mm headers in selected listing.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 3.4
+                    - 24.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    - 12
+                    - 13
+                    - 14
+                    - 15
+                    - 16
+                    - 17
+                    - 18
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - J2P1
+                    - J2P2
+                    - J2P3
+                    - J2P4
+                    - J2P5
+                    - J2P6
+                    - J2P7
+                    - J2P8
+                    - J2P9
+                    - J2P10
+                    - J2P11
+                    - J2P12
+                    - J2P13
+                    - J2P14
+                    - J2P15
+                    - J2P16
+                    - J2P17
+                    - J2P18
+                kind: mixed
+                mask: White
+                model_note: Contact locations and board outline are illustrative.
+                    No copper or drill sizes are established.
+                mounting_note: No separate PCB mounting holes identified. Visible
+                    screw heads retain the display assembly, their function and hole
+                    sizes remain unverified.
+                numbering: Each row left to right.
+                orientation: Front face, USB-C left and display up.
+                pin_descriptions:
+                    J1P1: Printed GND on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P10: Printed 35 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P11: Printed 34 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P12: Printed 33 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P13: Printed 47 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P14: Printed 48 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P15: Printed 26 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P16: Printed 21 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P17: Printed 20 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P18: Printed 19 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P2: Printed 5V on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P3: Printed Ve on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P4: Printed Ve on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P5: Printed RX on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P6: Printed TX on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P7: Printed RST on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P8: Printed 0 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J1P9: Printed 36 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P1: Printed GND on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P10: Printed 39 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P11: Printed 38 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P12: Printed 1 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P13: Printed 2 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P14: Printed 3 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P15: Printed 4 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P16: Printed 5 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P17: Printed 6 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P18: Printed 7 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P2: Printed 3V3 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P3: Printed 3V3 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P4: Printed 37 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P5: Printed 46 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P6: Printed 45 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P7: Printed 42 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P8: Printed 41 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                    J2P9: Printed 40 on the candidate V3.2 rear image; verify orientation
+                        and function on the delivered board.
+                pin_names:
+                    J1P1: GND
+                    J1P10: '35'
+                    J1P11: '34'
+                    J1P12: '33'
+                    J1P13: '47'
+                    J1P14: '48'
+                    J1P15: '26'
+                    J1P16: '21'
+                    J1P17: '20'
+                    J1P18: '19'
+                    J1P2: 5V
+                    J1P3: Ve
+                    J1P4: Ve
+                    J1P5: RX
+                    J1P6: TX
+                    J1P7: RST
+                    J1P8: '0'
+                    J1P9: '36'
+                    J2P1: GND
+                    J2P10: '39'
+                    J2P11: '38'
+                    J2P12: '1'
+                    J2P13: '2'
+                    J2P14: '3'
+                    J2P15: '4'
+                    J2P16: '5'
+                    J2P17: '6'
+                    J2P18: '7'
+                    J2P2: 3V3
+                    J2P3: 3V3
+                    J2P4: '37'
+                    J2P5: '46'
+                    J2P6: '45'
+                    J2P7: '42'
+                    J2P8: '41'
+                    J2P9: '40'
+                pinout_note: Rear V3.2 candidate labels are mirrored to front; check
+                    label order, electrical functions and duplicated supply contacts
+                    on a sample.
+                placement: Loose headers excluded.
+                row_order: J1 top, J2 bottom. Rear reference mirrored to front.
+                survey:
+                -   - Orientation
+                    - USB-C left
+                -   - Rows
+                    - Two 18-position rows
+                -   - Display
+                    - OLED on front
+                -   - Scope
+                    - Provisional contacts
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Title specifies 915 MHz, option covers 863\u2013928 MHz. Shared\
+                    \ option photo cannot establish antenna tuning. Panels 8 and 9\
+                    \ did not load."
+                item: '1005012465277597'
+                observations:
+                - Seller names ESP32-S3FN8, SX1262, CP2102, IPEX V1, SH1.25 two-pin
+                    battery connection and 0.96 inch 128 by 64 display.
+                - Panel 10 labels 33.28 and 27.28 mm display lengths, 18.56 mm height,
+                    10.2 mm assembly thickness and 5 mm display projection. Two loose
+                    18-pin strips, lead and antenna pictured.
+                selected_variant: 1PC, 863-928MHz
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: JUYOFA Store
+            md5: 692ac0dd1335ff6f693571c56607fc8b
+            md5_6_alpha: 43q2op
+            md5_6_alpha_legacy: 43q2o
+            md5_6_alpha_upper: 43Q2OP
+            mounting_holes: []
+            name: electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Rf Transceiver Lora Heltec Wifi
+                Lora 32 V3 2 Sx1262 863 928 Mhz White Pcb Aliexpress
+            name_space: electronic breakout wireless rf transceiver lora heltec wifi
+                lora 32 v3 2 sx1262 863 928 mhz white pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER LORA HELTEC WIFI
+                LORA 32 V3 2 SX1262 863 928 MHZ WHITE PCB ALIEXPRESS
+            observed_interface:
+                pitch_mm: 2.54
+                positions_per_row: 18
+                reference: Seller drawing 10 and packing list.
+                rows: 2
+                span_mm: 43.18
+            open_questions:
+            - Check V3.2 pin map, endpoints, row spacing, drill sizes, stepped contour,
+                underside clearances and manual revision. Confirm the RF variant from
+                matching evidence.
+            part_number_aliexpress: '1005012465277597'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S519a9e9adef14ce68863634c2d6869868.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012465277597.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live JUYOFA Store listing displays the 1PC and 863-928MHz
+                    options. The main image shows the white Heltec V3.2 board with
+                    USB-C, OLED, two long contact rows, separate headers and antenna.
+                option: 1PC, 863-928MHz
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Compare each rear label and the board contour with the
+                    selected listing, then map the contacts to the source interface.
+                option: 1PC, 863-928MHz
+                primary: https://www.aliexpress.com/item/1005012465277597.html
+                question: Find the rear pin labels and geometry for the V3.2 board.
+                sources:
+                -   finding: Front and rear photographs, nominal overall dimensions
+                        of 50 by 26 by 10 mm and a linked V3.2 manual.
+                    match: V3.2 white board with OLED, USB-C, two 18-contact rows
+                        and 863-928 MHz range. Compare both faces and connector orientation
+                        before using individual details.
+                    status: candidate
+                    url: https://www.rigpix.com/rfboards/heltec_wifilora32v3hf.htm
+                    use: Candidate pin-label and dimensional corroboration, subject
+                        to comparison with the selected listing.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: rf_transceiver
+            taxonomy_5: lora
+            taxonomy_6: heltec_wifi_lora_32_v3_2
+            taxonomy_7: sx1262
+            taxonomy_8: 863_928_mhz
+            taxonomy_9: white_pcb
+            thickness_mm: 1.6
+            title: "Heltec WiFi LoRa 32 V3.2, 863\u2013928 MHz"
+            url_chat: ''
+            variant: 1PC, 863-928MHz
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012465277597.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress
+open_questions:
+- Check V3.2 pin map, endpoints, row spacing, drill sizes, stepped contour, underside
+    clearances and manual revision. Confirm the RF variant from matching evidence.
+part_number_aliexpress: '1005012465277597'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S519a9e9adef14ce68863634c2d6869868.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012465277597.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live JUYOFA Store listing displays the 1PC and 863-928MHz options. The
+        main image shows the white Heltec V3.2 board with USB-C, OLED, two long contact
+        rows, separate headers and antenna.
+    option: 1PC, 863-928MHz
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Compare each rear label and the board contour with the selected listing,
+        then map the contacts to the source interface.
+    option: 1PC, 863-928MHz
+    primary: https://www.aliexpress.com/item/1005012465277597.html
+    question: Find the rear pin labels and geometry for the V3.2 board.
+    sources:
+    -   finding: Front and rear photographs, nominal overall dimensions of 50 by 26
+            by 10 mm and a linked V3.2 manual.
+        match: V3.2 white board with OLED, USB-C, two 18-contact rows and 863-928
+            MHz range. Compare both faces and connector orientation before using individual
+            details.
+        status: candidate
+        url: https://www.rigpix.com/rfboards/heltec_wifilora32v3hf.htm
+        use: Candidate pin-label and dimensional corroboration, subject to comparison
+            with the selected listing.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: rf_transceiver
+taxonomy_4_capital: Rf Transceiver
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rf
+taxonomy_4_length_3: rf_
+taxonomy_4_length_4: rf_t
+taxonomy_4_length_5: rf_tr
+taxonomy_4_upper: RF_TRANSCEIVER
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RF
+taxonomy_4_upper_length_3: RF_
+taxonomy_4_upper_length_4: RF_T
+taxonomy_4_upper_length_5: RF_TR
+taxonomy_5: lora
+taxonomy_5_capital: Lora
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: lo
+taxonomy_5_length_3: lor
+taxonomy_5_length_4: lora
+taxonomy_5_length_5: lora
+taxonomy_5_upper: LORA
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LO
+taxonomy_5_upper_length_3: LOR
+taxonomy_5_upper_length_4: LORA
+taxonomy_5_upper_length_5: LORA
+taxonomy_6: heltec_wifi_lora_32_v3_2
+taxonomy_6_capital: Heltec Wifi Lora 32 V3.2
+taxonomy_6_first_letter: h
+taxonomy_6_first_letter_upper: H
+taxonomy_6_length_1: h
+taxonomy_6_length_2: he
+taxonomy_6_length_3: hel
+taxonomy_6_length_4: helt
+taxonomy_6_length_5: helte
+taxonomy_6_upper: HELTEC_WIFI_LORA_32_V3_2
+taxonomy_6_upper_length_1: H
+taxonomy_6_upper_length_2: HE
+taxonomy_6_upper_length_3: HEL
+taxonomy_6_upper_length_4: HELT
+taxonomy_6_upper_length_5: HELTE
+taxonomy_7: sx1262
+taxonomy_7_capital: Sx1262
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: sx
+taxonomy_7_length_3: sx1
+taxonomy_7_length_4: sx12
+taxonomy_7_length_5: sx126
+taxonomy_7_upper: SX1262
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SX
+taxonomy_7_upper_length_3: SX1
+taxonomy_7_upper_length_4: SX12
+taxonomy_7_upper_length_5: SX126
+taxonomy_8: 863_928_mhz
+taxonomy_8_capital: 863.928 Mhz
+taxonomy_8_first_letter: '8'
+taxonomy_8_first_letter_upper: '8'
+taxonomy_8_length_1: '8'
+taxonomy_8_length_2: '86'
+taxonomy_8_length_3: '863'
+taxonomy_8_length_4: '863_'
+taxonomy_8_length_5: '863_9'
+taxonomy_8_upper: 863_928_MHZ
+taxonomy_8_upper_length_1: '8'
+taxonomy_8_upper_length_2: '86'
+taxonomy_8_upper_length_3: '863'
+taxonomy_8_upper_length_4: '863_'
+taxonomy_8_upper_length_5: '863_9'
+taxonomy_9: white_pcb
+taxonomy_9_capital: White Pcb
+taxonomy_9_first_letter: w
+taxonomy_9_first_letter_upper: W
+taxonomy_9_length_1: w
+taxonomy_9_length_2: wh
+taxonomy_9_length_3: whi
+taxonomy_9_length_4: whit
+taxonomy_9_length_5: white
+taxonomy_9_upper: WHITE_PCB
+taxonomy_9_upper_length_1: W
+taxonomy_9_upper_length_2: WH
+taxonomy_9_upper_length_3: WHI
+taxonomy_9_upper_length_4: WHIT
+taxonomy_9_upper_length_5: WHITE
+thickness_mm: 1.6
+title: "Heltec WiFi LoRa 32 V3.2, 863\u2013928 MHz"
+url_chat: ''
+variant: 1PC, 863-928MHz
+webpage_aliexpress: https://www.aliexpress.com/item/1005012465277597.html

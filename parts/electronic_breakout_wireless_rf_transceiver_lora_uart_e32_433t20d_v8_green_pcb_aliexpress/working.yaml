@@ -1,0 +1,855 @@
+bip_39_2_word_array:
+- vessel
+- remain
+bip_39_2_word_no_space: vesselremain
+bip_39_2_word_space: vessel remain
+bip_39_2_word_underscore: vessel_remain
+bip_39_3_word_array:
+- vessel
+- remain
+- bomb
+bip_39_3_word_no_space: vesselremainbomb
+bip_39_3_word_space: vessel remain bomb
+bip_39_3_word_underscore: vessel_remain_bomb
+bip_39_4_word_array:
+- vessel
+- remain
+- bomb
+- enlist
+bip_39_4_word_no_space: vesselremainbombenlist
+bip_39_4_word_space: vessel remain bomb enlist
+bip_39_4_word_underscore: vessel_remain_bomb_enlist
+bip_39_full_array:
+- vessel
+- remain
+- bomb
+- enlist
+- spare
+- axis
+- cost
+- exclude
+- obey
+- tobacco
+- parade
+- chalk
+bip_39_full_no_space: vesselremainbombenlistspareaxiscostexcludeobeytobaccoparadechalk
+bip_39_full_space: vessel remain bomb enlist spare axis cost exclude obey tobacco
+    parade chalk
+bip_39_full_underscore: vessel_remain_bomb_enlist_spare_axis_cost_exclude_obey_tobacco_parade_chalk
+breakout_pcb_height: 36
+breakout_pcb_width: 21
+components:
+-   item: UART header
+    marking: Seven rear posts, D7
+    quantity: 1
+    status: unmatched
+-   item: RF module shield
+    marking: E32-433T20D Version V8. Internal parts hidden.
+    quantity: 1
+    status: unmatched
+-   item: Antenna connector
+    marking: SMA-K
+    quantity: 1
+    status: unmatched
+-   item: Separate antenna
+    marking: TX433-JKD-20P
+    quantity: 1
+    status: unmatched
+coordinate_system: Component view, mm from upper left, +Y down. Mounting centres from
+    board centre, +Y up.
+corner_radius_mm: 0
+description: Shielded 433 MHz UART radio with seven-pin interface and edge SMA-K antenna
+    connector.
+directory: parts/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+electronics:
+    function: Shielded UART LoRa transceiver.
+    matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+        agrees in spacing, but fitted rear post length and drill pattern unknown.
+        electronic_connector_sma_edge_mount tab pattern unverified.
+    placement_assumption: Shield up, SMA pointing down, host pins underneath.
+    unknowns: Check logic levels, fixing holes and RF connector fit.
+geometry_evidence:
+    drawing:
+        outline_tolerance_mm: 0.1
+        pin_10_mm:
+        - 3.5
+        - 33
+        pin_1_mm:
+        - 2.88
+        - 1.5
+        pitch_mm: 2.54
+        side_view: "4.2, 11.0 and 12.8 mm assembly dimensions each \xB10.1 mm. Do\
+            \ not treat as board thickness."
+        sma_axis_x_mm: 15.6
+        sma_diameter_mm: 6.2
+        sma_extension_mm: 12.5
+        sma_threaded_length_mm: 11.1
+        source: Description panel 7 product drawing. Outline excludes SMA. Coordinates
+            in mm on reverse as drawn with SMA down, origin top left, x right y down.
+    study: D7 explicit dimension arrows take precedence over schematic spacing. Shield
+        up, SMA down. Mirror reverse X once. Pin 7 at 21 - 2.88 - 6 x 2.54 = 2.88.
+        Fixing holes 8-10 at X 12.42, 14.96, 17.50 and Y 33. G1 800 px view shows
+        roughly 9 px clear openings against 22 px pitch, hence about 1 mm diameter
+        with several tenths uncertainty. Do not assume a screw fit. Thickness 1.2
+        mm and corner radius 0 mm are study assumptions. Verify on sample.
+hole_diameter_mm: 1.0
+id: electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+id_no_class: electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+id_no_size: electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+id_no_type: electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+identity_evidence: Single selection. Both gallery pictures read E32-433T20D, Version
+    V8, EBYTE. Separate TX433-JKD-20P antenna in gallery 1. Distinct from RA-02, HC-12
+    and Heltec layouts.
+intake_queue_id: N148
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_7
+        inventory_item: UART header
+        label_edge: top
+        location_basis: D7 pin 1 inset and pitch. Rear header projected to front.
+        location_only: true
+        marker_mm: 1.3
+        pad1_mm:
+        - 2.88
+        - 1.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - VCC
+        - AUX
+        - TXD
+        - RXD
+        - M1
+        - M0
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Copper, drills and strip fit unverified.
+    mounting_note: H1 to H3 are module 8 to 10. Estimated clear bores.
+    numbering: Local positions in physical order.
+    orientation: Shield up, SMA pointing down, host pins underneath.
+    pin_descriptions:
+        AUX: 5 Module status output
+        GND: 7 Ground
+        M0: 1 Mode input 0
+        M1: 2 Mode input 1
+        RXD: 3 UART input
+        TXD: 4 UART output
+        VCC: 6 Supply
+    pinout_note: Check logic levels, fixing holes and RF connector fit.
+    placement: Shield up, SMA pointing down, host pins underneath.
+    port_label: SMA-K
+    row_order: Top left to right is module 7 through 1.
+    survey:
+    -   - Interface
+        - UART and mode pins
+    -   - Antenna
+        - SMA-K down
+    -   - Host
+        - 7 at upper left
+    -   - Fixings
+        - 8 to 10 estimated
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Title says 3 km, seller table gives a 5 km test under stated conditions. Neither
+        is a guaranteed range.
+    item: '1005003527231688'
+    observations:
+    - Seller specifies 410 to 441 MHz, 433 MHz default, 20 dBm, UART at 9600 by default.
+        Supply 2.3 to 5.5 V and logic level 3.0 to 3.6 V per seller.
+    - Shield side has pins 7 to 1 from left to right with SMA down. Three vacant numbered
+        positions shown alongside antenna.
+    selected_variant: Single E32-433T20D 433 MHz with pictured antenna
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: CDSENET Official Store
+md5: f316b064a56d0621cc2a7797fc668012
+md5_10: f316b064a5
+md5_10_upper: F316B064A5
+md5_5: f316b
+md5_5_upper: F316B
+md5_6: f316b0
+md5_6_alpha: 9hghcw
+md5_6_alpha_legacy: 9hghc
+md5_6_alpha_upper: 9HGHCW
+md5_6_upper: F316B0
+mounting_holes:
+-   - 1.92
+    - -15
+-   - 4.46
+    - -15
+-   - 7
+    - -15
+name: Electronic Breakout Wireless Rf Transceiver Lora Uart E32 433T20D V8 Green Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Wireless Rf Transceiver Lora Uart E32 433T20D V8
+    Green Pcb Aliexpress
+name_no_size: Electronic Breakout Wireless Rf Transceiver Lora Uart E32 433T20D V8
+    Green Pcb Aliexpress
+name_no_type: Electronic Breakout Wireless Rf Transceiver Lora Uart E32 433T20D V8
+    Green Pcb Aliexpress
+name_proper: Electronic Breakout Wireless Rf Transceiver Lora Uart E32 433T20D V8
+    Green Pcb Aliexpress
+name_space: electronic breakout wireless rf transceiver lora uart e32 433t20d v8 green
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER LORA UART E32 433T20D V8 GREEN
+    PCB ALIEXPRESS
+observed_interface:
+    auxiliary_left_to_right:
+    - 10
+    - 9
+    - 8
+    pins:
+    - M0
+    - M1
+    - RXD
+    - TXD
+    - AUX
+    - VCC
+    - GND
+    reference: Panels 7 and 8, underside, main row left to right starting at 1
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: vessel remain bomb enlist
+            bip_39_4_word_underscore: vessel_remain_bomb_enlist
+            breakout_pcb_height: 36
+            breakout_pcb_width: 21
+            components:
+            -   item: UART header
+                marking: Seven rear posts, D7
+                quantity: 1
+                status: unmatched
+            -   item: RF module shield
+                marking: E32-433T20D Version V8. Internal parts hidden.
+                quantity: 1
+                status: unmatched
+            -   item: Antenna connector
+                marking: SMA-K
+                quantity: 1
+                status: unmatched
+            -   item: Separate antenna
+                marking: TX433-JKD-20P
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component view, mm from upper left, +Y down. Mounting
+                centres from board centre, +Y up.
+            corner_radius_mm: 0
+            description: Shielded 433 MHz UART radio with seven-pin interface and
+                edge SMA-K antenna connector.
+            directory: parts\electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+            electronics:
+                function: Shielded UART LoRa transceiver.
+                matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+                    agrees in spacing, but fitted rear post length and drill pattern
+                    unknown. electronic_connector_sma_edge_mount tab pattern unverified.
+                placement_assumption: Shield up, SMA pointing down, host pins underneath.
+                unknowns: Check logic levels, fixing holes and RF connector fit.
+            geometry_evidence:
+                drawing:
+                    outline_tolerance_mm: 0.1
+                    pin_10_mm:
+                    - 3.5
+                    - 33
+                    pin_1_mm:
+                    - 2.88
+                    - 1.5
+                    pitch_mm: 2.54
+                    side_view: "4.2, 11.0 and 12.8 mm assembly dimensions each \xB1\
+                        0.1 mm. Do not treat as board thickness."
+                    sma_axis_x_mm: 15.6
+                    sma_diameter_mm: 6.2
+                    sma_extension_mm: 12.5
+                    sma_threaded_length_mm: 11.1
+                    source: Description panel 7 product drawing. Outline excludes
+                        SMA. Coordinates in mm on reverse as drawn with SMA down,
+                        origin top left, x right y down.
+                study: D7 explicit dimension arrows take precedence over schematic
+                    spacing. Shield up, SMA down. Mirror reverse X once. Pin 7 at
+                    21 - 2.88 - 6 x 2.54 = 2.88. Fixing holes 8-10 at X 12.42, 14.96,
+                    17.50 and Y 33. G1 800 px view shows roughly 9 px clear openings
+                    against 22 px pitch, hence about 1 mm diameter with several tenths
+                    uncertainty. Do not assume a screw fit. Thickness 1.2 mm and corner
+                    radius 0 mm are study assumptions. Verify on sample.
+            hole_diameter_mm: 1.0
+            identity_evidence: Single selection. Both gallery pictures read E32-433T20D,
+                Version V8, EBYTE. Separate TX433-JKD-20P antenna in gallery 1. Distinct
+                from RA-02, HC-12 and Heltec layouts.
+            intake_queue_id: N148
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_7
+                    inventory_item: UART header
+                    label_edge: top
+                    location_basis: D7 pin 1 inset and pitch. Rear header projected
+                        to front.
+                    location_only: true
+                    marker_mm: 1.3
+                    pad1_mm:
+                    - 2.88
+                    - 1.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - VCC
+                    - AUX
+                    - TXD
+                    - RXD
+                    - M1
+                    - M0
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Copper, drills and strip fit unverified.
+                mounting_note: H1 to H3 are module 8 to 10. Estimated clear bores.
+                numbering: Local positions in physical order.
+                orientation: Shield up, SMA pointing down, host pins underneath.
+                pin_descriptions:
+                    AUX: 5 Module status output
+                    GND: 7 Ground
+                    M0: 1 Mode input 0
+                    M1: 2 Mode input 1
+                    RXD: 3 UART input
+                    TXD: 4 UART output
+                    VCC: 6 Supply
+                pinout_note: Check logic levels, fixing holes and RF connector fit.
+                placement: Shield up, SMA pointing down, host pins underneath.
+                port_label: SMA-K
+                row_order: Top left to right is module 7 through 1.
+                survey:
+                -   - Interface
+                    - UART and mode pins
+                -   - Antenna
+                    - SMA-K down
+                -   - Host
+                    - 7 at upper left
+                -   - Fixings
+                    - 8 to 10 estimated
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Title says 3 km, seller table gives a 5 km test under stated conditions.
+                    Neither is a guaranteed range.
+                item: '1005003527231688'
+                observations:
+                - Seller specifies 410 to 441 MHz, 433 MHz default, 20 dBm, UART at
+                    9600 by default. Supply 2.3 to 5.5 V and logic level 3.0 to 3.6
+                    V per seller.
+                - Shield side has pins 7 to 1 from left to right with SMA down. Three
+                    vacant numbered positions shown alongside antenna.
+                selected_variant: Single E32-433T20D 433 MHz with pictured antenna
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: CDSENET Official Store
+            md5: f316b064a56d0621cc2a7797fc668012
+            md5_6_alpha: 9hghcw
+            md5_6_alpha_legacy: 9hghc
+            md5_6_alpha_upper: 9HGHCW
+            mounting_holes:
+            -   - 1.92
+                - -15
+            -   - 4.46
+                - -15
+            -   - 7
+                - -15
+            name: electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+            name_proper: Electronic Breakout Wireless Rf Transceiver Lora Uart E32
+                433T20D V8 Green Pcb Aliexpress
+            name_space: electronic breakout wireless rf transceiver lora uart e32
+                433t20d v8 green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT WIRELESS RF TRANSCEIVER LORA UART E32
+                433T20D V8 GREEN PCB ALIEXPRESS
+            observed_interface:
+                auxiliary_left_to_right:
+                - 10
+                - 9
+                - 8
+                pins:
+                - M0
+                - M1
+                - RXD
+                - TXD
+                - AUX
+                - VCC
+                - GND
+                reference: Panels 7 and 8, underside, main row left to right starting
+                    at 1
+            open_questions:
+            - Verify V8 fixing diameters, stack, mode configuration, logic levels
+                and SMA clearance.
+            part_number_aliexpress: '1005003527231688'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S175389c539de4543a2109cfae9dea9adJ.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005003527231688.html
+            study_geometry:
+                basis: D7 shield approx 139/155 of width and 209/280 of length. Height
+                    from 4.2 stack less assumed PCB. SMA barrel diameter and extension
+                    per D7. Flange and Z illustrative. Rear header envelope estimated
+                    from side view. Marker relief display only. Antenna omitted.
+                boxes:
+                -   - RFShield
+                    - silver
+                    - 10.5
+                    - 17.1
+                    - 0
+                    - 18.8
+                    - 26.85
+                    - 3
+                -   - RearStrip
+                    - charcoal
+                    - 10.5
+                    - 1.5
+                    - -3.7
+                    - 17.78
+                    - 2.5
+                    - 2.5
+                -   - Post7
+                    - silver
+                    - 2.88
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post6
+                    - silver
+                    - 5.42
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post5
+                    - silver
+                    - 7.96
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post4
+                    - silver
+                    - 10.5
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post3
+                    - silver
+                    - 13.04
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post2
+                    - silver
+                    - 15.579999999999998
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Post1
+                    - silver
+                    - 18.12
+                    - 1.5
+                    - -9.9
+                    - 0.64
+                    - 0.64
+                    - 6.2
+                -   - Flange
+                    - amber
+                    - 5.4
+                    - 36.7
+                    - -3.85
+                    - 7
+                    - 1.4
+                    - 6.5
+                contact_relief_mm: 0.04
+                shafts:
+                -   - SMA
+                    - amber
+                    - 5.4
+                    - 48.5
+                    - -0.6
+                    - 3.1
+                    - 11.1
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - CDSENET Official Store. Single listing without option selector.
+                    G1 radio plus TX433-JKD-20P, G2 EBYTE Version V8. Live gallery
+                    and eight unlinked panel IDs match capture. Specifications identify
+                    21 x 36 mm, UART and SMA-K.
+                - D7 drawing gives physical numbering and pin offsets, D8 UART circuit
+                    gives signal order. Two tiny rings near the G1 corner are separate
+                    from the three fixing holes, purpose unknown.
+                option: Single E32-433T20D 433 MHz with pictured antenna
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Confirm holes on V8 sample.
+                option: Single E32-433T20D 433 MHz with pictured antenna
+                primary: https://www.aliexpress.com/item/1005003527231688.html
+                question: Are 8 to 10 electrical?
+                sources:
+                -   finding: Ebyte pin table lists 8 to 10 as fixing holes. M0 and
+                        M1 select mode. AUX indicates status.
+                    match: E32-433T20D 7+3 numbering and UART circuit agree with D7
+                        and D8. V8 suffix not confirmed.
+                    status: matched
+                    url: https://www.blizzcartz.com/files/Data%20Sheets/IoT%20and%20Wireless/LoRa_Module/E32-433T20D_Ebyte.pdf#page=8
+                    use: Pin roles only. No inferred drill size or electrical connection
+                        to fixings.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: wireless
+            taxonomy_4: rf_transceiver
+            taxonomy_5: lora
+            taxonomy_6: uart
+            taxonomy_7: e32_433t20d
+            taxonomy_8: v8
+            taxonomy_9: green_pcb
+            thickness_mm: 1.2
+            title: Ebyte E32-433T20D V8 UART LoRa radio
+            url_chat: ''
+            variant: Single E32-433T20D 433 MHz with pictured antenna
+            webpage_aliexpress: https://www.aliexpress.com/item/1005003527231688.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress
+open_questions:
+- Verify V8 fixing diameters, stack, mode configuration, logic levels and SMA clearance.
+part_number_aliexpress: '1005003527231688'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S175389c539de4543a2109cfae9dea9adJ.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005003527231688.html
+study_geometry:
+    basis: D7 shield approx 139/155 of width and 209/280 of length. Height from 4.2
+        stack less assumed PCB. SMA barrel diameter and extension per D7. Flange and
+        Z illustrative. Rear header envelope estimated from side view. Marker relief
+        display only. Antenna omitted.
+    boxes:
+    -   - RFShield
+        - silver
+        - 10.5
+        - 17.1
+        - 0
+        - 18.8
+        - 26.85
+        - 3
+    -   - RearStrip
+        - charcoal
+        - 10.5
+        - 1.5
+        - -3.7
+        - 17.78
+        - 2.5
+        - 2.5
+    -   - Post7
+        - silver
+        - 2.88
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post6
+        - silver
+        - 5.42
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post5
+        - silver
+        - 7.96
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post4
+        - silver
+        - 10.5
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post3
+        - silver
+        - 13.04
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post2
+        - silver
+        - 15.579999999999998
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Post1
+        - silver
+        - 18.12
+        - 1.5
+        - -9.9
+        - 0.64
+        - 0.64
+        - 6.2
+    -   - Flange
+        - amber
+        - 5.4
+        - 36.7
+        - -3.85
+        - 7
+        - 1.4
+        - 6.5
+    contact_relief_mm: 0.04
+    shafts:
+    -   - SMA
+        - amber
+        - 5.4
+        - 48.5
+        - -0.6
+        - 3.1
+        - 11.1
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - CDSENET Official Store. Single listing without option selector. G1 radio plus
+        TX433-JKD-20P, G2 EBYTE Version V8. Live gallery and eight unlinked panel
+        IDs match capture. Specifications identify 21 x 36 mm, UART and SMA-K.
+    - D7 drawing gives physical numbering and pin offsets, D8 UART circuit gives signal
+        order. Two tiny rings near the G1 corner are separate from the three fixing
+        holes, purpose unknown.
+    option: Single E32-433T20D 433 MHz with pictured antenna
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Confirm holes on V8 sample.
+    option: Single E32-433T20D 433 MHz with pictured antenna
+    primary: https://www.aliexpress.com/item/1005003527231688.html
+    question: Are 8 to 10 electrical?
+    sources:
+    -   finding: Ebyte pin table lists 8 to 10 as fixing holes. M0 and M1 select mode.
+            AUX indicates status.
+        match: E32-433T20D 7+3 numbering and UART circuit agree with D7 and D8. V8
+            suffix not confirmed.
+        status: matched
+        url: https://www.blizzcartz.com/files/Data%20Sheets/IoT%20and%20Wireless/LoRa_Module/E32-433T20D_Ebyte.pdf#page=8
+        use: Pin roles only. No inferred drill size or electrical connection to fixings.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: wireless
+taxonomy_3_capital: Wireless
+taxonomy_3_first_letter: w
+taxonomy_3_first_letter_upper: W
+taxonomy_3_length_1: w
+taxonomy_3_length_2: wi
+taxonomy_3_length_3: wir
+taxonomy_3_length_4: wire
+taxonomy_3_length_5: wirel
+taxonomy_3_upper: WIRELESS
+taxonomy_3_upper_length_1: W
+taxonomy_3_upper_length_2: WI
+taxonomy_3_upper_length_3: WIR
+taxonomy_3_upper_length_4: WIRE
+taxonomy_3_upper_length_5: WIREL
+taxonomy_4: rf_transceiver
+taxonomy_4_capital: Rf Transceiver
+taxonomy_4_first_letter: r
+taxonomy_4_first_letter_upper: R
+taxonomy_4_length_1: r
+taxonomy_4_length_2: rf
+taxonomy_4_length_3: rf_
+taxonomy_4_length_4: rf_t
+taxonomy_4_length_5: rf_tr
+taxonomy_4_upper: RF_TRANSCEIVER
+taxonomy_4_upper_length_1: R
+taxonomy_4_upper_length_2: RF
+taxonomy_4_upper_length_3: RF_
+taxonomy_4_upper_length_4: RF_T
+taxonomy_4_upper_length_5: RF_TR
+taxonomy_5: lora
+taxonomy_5_capital: Lora
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: lo
+taxonomy_5_length_3: lor
+taxonomy_5_length_4: lora
+taxonomy_5_length_5: lora
+taxonomy_5_upper: LORA
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LO
+taxonomy_5_upper_length_3: LOR
+taxonomy_5_upper_length_4: LORA
+taxonomy_5_upper_length_5: LORA
+taxonomy_6: uart
+taxonomy_6_capital: Uart
+taxonomy_6_first_letter: u
+taxonomy_6_first_letter_upper: U
+taxonomy_6_length_1: u
+taxonomy_6_length_2: ua
+taxonomy_6_length_3: uar
+taxonomy_6_length_4: uart
+taxonomy_6_length_5: uart
+taxonomy_6_upper: UART
+taxonomy_6_upper_length_1: U
+taxonomy_6_upper_length_2: UA
+taxonomy_6_upper_length_3: UAR
+taxonomy_6_upper_length_4: UART
+taxonomy_6_upper_length_5: UART
+taxonomy_7: e32_433t20d
+taxonomy_7_capital: E32.433T20D
+taxonomy_7_first_letter: e
+taxonomy_7_first_letter_upper: E
+taxonomy_7_length_1: e
+taxonomy_7_length_2: e3
+taxonomy_7_length_3: e32
+taxonomy_7_length_4: e32_
+taxonomy_7_length_5: e32_4
+taxonomy_7_upper: E32_433T20D
+taxonomy_7_upper_length_1: E
+taxonomy_7_upper_length_2: E3
+taxonomy_7_upper_length_3: E32
+taxonomy_7_upper_length_4: E32_
+taxonomy_7_upper_length_5: E32_4
+taxonomy_8: v8
+taxonomy_8_capital: V8
+taxonomy_8_first_letter: v
+taxonomy_8_first_letter_upper: V
+taxonomy_8_length_1: v
+taxonomy_8_length_2: v8
+taxonomy_8_length_3: v8
+taxonomy_8_length_4: v8
+taxonomy_8_length_5: v8
+taxonomy_8_upper: V8
+taxonomy_8_upper_length_1: V
+taxonomy_8_upper_length_2: V8
+taxonomy_8_upper_length_3: V8
+taxonomy_8_upper_length_4: V8
+taxonomy_8_upper_length_5: V8
+taxonomy_9: green_pcb
+taxonomy_9_capital: Green Pcb
+taxonomy_9_first_letter: g
+taxonomy_9_first_letter_upper: G
+taxonomy_9_length_1: g
+taxonomy_9_length_2: gr
+taxonomy_9_length_3: gre
+taxonomy_9_length_4: gree
+taxonomy_9_length_5: green
+taxonomy_9_upper: GREEN_PCB
+taxonomy_9_upper_length_1: G
+taxonomy_9_upper_length_2: GR
+taxonomy_9_upper_length_3: GRE
+taxonomy_9_upper_length_4: GREE
+taxonomy_9_upper_length_5: GREEN
+thickness_mm: 1.2
+title: Ebyte E32-433T20D V8 UART LoRa radio
+url_chat: ''
+variant: Single E32-433T20D 433 MHz with pictured antenna
+webpage_aliexpress: https://www.aliexpress.com/item/1005003527231688.html

@@ -1,5 +1,6 @@
 from pathlib import Path
 from kicad_agents.oomp_library import parts_path
+from kicad_agents.installation import kicad_root
 from tempfile import TemporaryDirectory
 import unittest
 import yaml
@@ -168,7 +169,7 @@ class MixedConnectorTests(unittest.TestCase):
         self.assertEqual(len(guide.findall('.//{*}circle')), 2 + len(row['signals']))
         with TemporaryDirectory() as tmp:
             target = Path(tmp)
-            build(self.board, target, parts_path(ROOT), Path('C:/Program Files/KiCad/10.99/share/kicad'))
+            build(self.board, target, parts_path(ROOT), kicad_root() / 'share/kicad')
             pcb = (target/'working.kicad_pcb').read_text(encoding='utf-8')
             self.assertNotIn('(model ', pcb)
             self.assertEqual(pcb.count('(pad "'), len(row['signals']))
@@ -209,7 +210,7 @@ class MixedConnectorTests(unittest.TestCase):
     def test_kicad_maps_physical_contacts_to_local_pads(self):
         with TemporaryDirectory() as tmp:
             target = Path(tmp)
-            build(self.board, target, parts_path(ROOT), Path('C:/Program Files/KiCad/10.99/share/kicad'))
+            build(self.board, target, parts_path(ROOT), kicad_root() / 'share/kicad')
             pcb=(target/'working.kicad_pcb').read_text(encoding='utf-8')
             sch=(target/'working.kicad_sch').read_text(encoding='utf-8')
             self.assertRegex(pcb, r'\(pad "3"[^\n]*\(net "/NC1"\)')
@@ -228,7 +229,7 @@ class MixedConnectorTests(unittest.TestCase):
         self.board.pop('study_geometry', None)
         with TemporaryDirectory() as tmp:
             target = Path(tmp)
-            build(self.board, target, parts_path(ROOT), Path('C:/Program Files/KiCad/10.99/share/kicad'))
+            build(self.board, target, parts_path(ROOT), kicad_root() / 'share/kicad')
             pcb = (target/'working.kicad_pcb').read_text(encoding='utf-8')
             sch = (target/'working.kicad_sch').read_text(encoding='utf-8')
             self.assertIn('(pad "1" smd rect', pcb)
