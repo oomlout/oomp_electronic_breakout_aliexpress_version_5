@@ -1,0 +1,1358 @@
+bip_39_2_word_array:
+- awkward
+- explain
+bip_39_2_word_no_space: awkwardexplain
+bip_39_2_word_space: awkward explain
+bip_39_2_word_underscore: awkward_explain
+bip_39_3_word_array:
+- awkward
+- explain
+- rally
+bip_39_3_word_no_space: awkwardexplainrally
+bip_39_3_word_space: awkward explain rally
+bip_39_3_word_underscore: awkward_explain_rally
+bip_39_4_word_array:
+- awkward
+- explain
+- rally
+- mad
+bip_39_4_word_no_space: awkwardexplainrallymad
+bip_39_4_word_space: awkward explain rally mad
+bip_39_4_word_underscore: awkward_explain_rally_mad
+bip_39_full_array:
+- awkward
+- explain
+- rally
+- mad
+- quick
+- shoot
+- luggage
+- great
+- base
+- alley
+- record
+- absurd
+bip_39_full_no_space: awkwardexplainrallymadquickshootluggagegreatbasealleyrecordabsurd
+bip_39_full_space: awkward explain rally mad quick shoot luggage great base alley
+    record absurd
+bip_39_full_underscore: awkward_explain_rally_mad_quick_shoot_luggage_great_base_alley_record_absurd
+breakout_pcb_height: 27.94
+breakout_pcb_width: 38.1
+components:
+-   item: Header
+    marking: Two eleven-position rows, loose strip
+    quantity: 2
+    status: unmatched
+-   item: Cap option
+    marking: Unfilled polarized through pair
+    quantity: 1
+    status: unmatched
+-   item: Mode links
+    marking: One empty, one zero marked
+    quantity: 2
+    status: unmatched
+-   item: Driver
+    marking: TMC5160-TA per rear
+    quantity: 1
+    status: unmatched
+-   item: MOSFETs
+    marking: AO4882 candidates
+    quantity: 4
+    status: unmatched
+-   item: Sense
+    marking: 080 apparent marking
+    quantity: 2
+    status: unmatched
+-   item: Bulk ceramics
+    marking: Near VS
+    quantity: 2
+    status: unmatched
+-   item: Heatsink
+    marking: Loose blue finned
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0.5
+description: White stepper driver carrier with separate power devices, encoder and
+    reference inputs, and serial control pads.
+directory: parts/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+electronics:
+    function: White stepper driver carrier with separate power devices, encoder and
+        reference inputs, and serial control pads.
+    matching_notes: No confirmed strip or cap drill dimensions. Thermal field behind
+        controller in G3 about 4.5 mm square centred near (11.6,13.3) projected through
+        front. Keep clear.
+    placement_assumption: Front, VCC_IO upper left, VS upper right. Loose heatsink
+        not placed.
+    unknowns: Verify mode links, sense values, thermal path and voltage limits.
+geometry_evidence: Reference inch outline and grid converted to mm. G2 tangent corners,
+    left row span 25.25 mm, right 25.59 mm against 25.4. Observed row spacing about
+    35.6. G2 mode pads estimated individually. Small corner breaks approximated R0.5
+    and 1.6 mm nominal laminate.
+id: electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+id_no_class: electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+id_no_size: electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+id_no_type: electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+identity_evidence: Single 1pcs choice. G2 front TMC5160-BOB-V1.2 and G3 rear TMC5160
+    BOB 1.2 with Chip TMC5160-TA. Eleven positions per side, unpopulated polarity
+    pair and four power packages distinguish it from TMC2209 and eight-per-side StepStick
+    carriers.
+intake_queue_id: N194
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_11
+        inventory_item: Header
+        label_edge: left
+        location_basis: G2 left
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 1.27
+        - 1.27
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC_IO
+        - G1
+        - CSN
+        - SCK
+        - SDI
+        - SDO
+        - G2
+        - CLK16
+        - DRV_ENN
+        - REFL
+        - REFR
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_11
+        inventory_item: Header
+        label_edge: right
+        location_basis: G2 right
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 36.83
+        - 1.27
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        - 11
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VS
+        - G3
+        - B2
+        - B1
+        - A2
+        - A1
+        - G4
+        - DIAG0
+        - ENCA
+        - ENCB
+        - ENCN
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Cap option
+        label_edge: top
+        location_basis: G2 plus left, G3 confirms both holes
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 27.87
+        - 11.03
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - C+
+        - C-
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Mode links
+        label_edge: bottom
+        location_basis: Empty select site near CLK16
+        location_only: true
+        marker_mm: 0.72
+        pad1_mm:
+        - 5.25
+        - 19.49
+        pads:
+        - 1
+        - 2
+        pitch_mm: 1.71
+        ref: J4
+        signals:
+        - U1
+        - U2
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Mode links
+        label_edge: bottom
+        location_basis: Adjacent 0 link near DRV_ENN
+        location_only: true
+        marker_mm: 0.72
+        pad1_mm:
+        - 6.85
+        - 19.29
+        pads:
+        - 1
+        - 2
+        pitch_mm: 1.92
+        ref: J5
+        signals:
+        - L1
+        - L2
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    mask: White
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No separate mounts. Allow underside thermal clearance.
+    numbering: Local positions in physical order.
+    orientation: Front, VCC_IO upper left, VS upper right. Loose heatsink not placed.
+    pin_descriptions:
+        A1: Winding A end 1
+        A2: Winding A end 2
+        B1: Winding B end 1
+        B2: Winding B end 2
+        C+: Optional cap positive
+        C-: Optional cap negative
+        CLK16: Clock select or input
+        CSN: SPI select low
+        DIAG0: Diagnostic output 0
+        DRV_ENN: Driver enable low
+        ENCA: Encoder channel A
+        ENCB: Encoder channel B
+        ENCN: Encoder index
+        G1: Ground return
+        G2: Ground return
+        G3: Ground return
+        G4: Ground return
+        L1: Linked mode pad upper
+        L2: Linked mode pad lower
+        REFL: Left limit or step
+        REFR: Right limit or direction
+        SCK: SPI clock
+        SDI: SPI data input
+        SDO: SPI data output
+        U1: Empty mode pad upper
+        U2: Empty mode pad lower
+        VCC_IO: Logic supply
+        VS: Motor supply
+    pin_names:
+        G1: GND
+        G2: GND
+        G3: GND
+        G4: GND
+    pinout_note: Verify mode links, sense values, thermal path and voltage limits.
+    placement: Front, VCC_IO upper left, VS upper right. Loose heatsink not placed.
+    row_order: Down left, down right, across capacitor, then down each link.
+    survey:
+    -   - Driver
+        - TMC5160-TA
+    -   - Control
+        - SPI
+    -   - Option
+        - Mode links
+    -   - Revision
+        - BOB 1.2
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Audio equipment category conflicts with the stepper board photos and title.
+    item: '1005012041940583'
+    observations:
+    - "G1 shows loose black strip and blue finned heatsink. G2\u20133 mirrored views\
+        \ show plated edge rows and a separate two-hole circular footprint. Rear has\
+        \ exposed square via field."
+    - "Rear supply and phase claims 9\u201336 V and 2.8 A RMS are silk only. Expanded\
+        \ seller panels repeat first three views."
+    selected_variant: 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: AllChip Electronics Store
+md5: 10ca12c542dafb8d21333112e0d2cf00
+md5_10: 10ca12c542
+md5_10_upper: 10CA12C542
+md5_5: 10ca1
+md5_5_upper: 10CA1
+md5_6: 10ca12
+md5_6_alpha: nl02wr
+md5_6_alpha_legacy: nl02
+md5_6_alpha_upper: NL02WR
+md5_6_upper: 10CA12
+mounting_holes: []
+name: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob V1 2 White Pcb Aliexpress
+name_no_class: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob V1 2 White
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob V1 2 White
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob V1 2 White
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob V1 2 White
+    Pcb Aliexpress
+name_space: electronic breakout output motor stepper driver tmc5160 bob v1 2 white
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR STEPPER DRIVER TMC5160 BOB V1 2 WHITE
+    PCB ALIEXPRESS
+observed_interface:
+    internal:
+    - +
+    - '-'
+    left:
+    - VCC_IO
+    - GND
+    - CSN
+    - SCK
+    - SDI
+    - SDO
+    - GND
+    - CLK16
+    - DRV_ENN
+    - REFL
+    - REFR
+    orientation: G2 front with VCC_IO top left and VS top right. Read down each edge.
+        G3 rear reflected once.
+    right:
+    - VS
+    - GND
+    - B2
+    - B1
+    - A2
+    - A1
+    - GND
+    - DIAG0
+    - ENCA
+    - ENCB
+    - ENCN
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: awkward explain rally mad
+            bip_39_4_word_underscore: awkward_explain_rally_mad
+            breakout_pcb_height: 27.94
+            breakout_pcb_width: 38.1
+            components:
+            -   item: Header
+                marking: Two eleven-position rows, loose strip
+                quantity: 2
+                status: unmatched
+            -   item: Cap option
+                marking: Unfilled polarized through pair
+                quantity: 1
+                status: unmatched
+            -   item: Mode links
+                marking: One empty, one zero marked
+                quantity: 2
+                status: unmatched
+            -   item: Driver
+                marking: TMC5160-TA per rear
+                quantity: 1
+                status: unmatched
+            -   item: MOSFETs
+                marking: AO4882 candidates
+                quantity: 4
+                status: unmatched
+            -   item: Sense
+                marking: 080 apparent marking
+                quantity: 2
+                status: unmatched
+            -   item: Bulk ceramics
+                marking: Near VS
+                quantity: 2
+                status: unmatched
+            -   item: Heatsink
+                marking: Loose blue finned
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0.5
+            description: White stepper driver carrier with separate power devices,
+                encoder and reference inputs, and serial control pads.
+            directory: parts\electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+            electronics:
+                function: White stepper driver carrier with separate power devices,
+                    encoder and reference inputs, and serial control pads.
+                matching_notes: No confirmed strip or cap drill dimensions. Thermal
+                    field behind controller in G3 about 4.5 mm square centred near
+                    (11.6,13.3) projected through front. Keep clear.
+                placement_assumption: Front, VCC_IO upper left, VS upper right. Loose
+                    heatsink not placed.
+                unknowns: Verify mode links, sense values, thermal path and voltage
+                    limits.
+            geometry_evidence: Reference inch outline and grid converted to mm. G2
+                tangent corners, left row span 25.25 mm, right 25.59 mm against 25.4.
+                Observed row spacing about 35.6. G2 mode pads estimated individually.
+                Small corner breaks approximated R0.5 and 1.6 mm nominal laminate.
+            identity_evidence: Single 1pcs choice. G2 front TMC5160-BOB-V1.2 and G3
+                rear TMC5160 BOB 1.2 with Chip TMC5160-TA. Eleven positions per side,
+                unpopulated polarity pair and four power packages distinguish it from
+                TMC2209 and eight-per-side StepStick carriers.
+            intake_queue_id: N194
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_11
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G2 left
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 1.27
+                    - 1.27
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC_IO
+                    - G1
+                    - CSN
+                    - SCK
+                    - SDI
+                    - SDO
+                    - G2
+                    - CLK16
+                    - DRV_ENN
+                    - REFL
+                    - REFR
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_11
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G2 right
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 36.83
+                    - 1.27
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    - 11
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VS
+                    - G3
+                    - B2
+                    - B1
+                    - A2
+                    - A1
+                    - G4
+                    - DIAG0
+                    - ENCA
+                    - ENCB
+                    - ENCN
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Cap option
+                    label_edge: top
+                    location_basis: G2 plus left, G3 confirms both holes
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 27.87
+                    - 11.03
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - C+
+                    - C-
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Mode links
+                    label_edge: bottom
+                    location_basis: Empty select site near CLK16
+                    location_only: true
+                    marker_mm: 0.72
+                    pad1_mm:
+                    - 5.25
+                    - 19.49
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 1.71
+                    ref: J4
+                    signals:
+                    - U1
+                    - U2
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Mode links
+                    label_edge: bottom
+                    location_basis: Adjacent 0 link near DRV_ENN
+                    location_only: true
+                    marker_mm: 0.72
+                    pad1_mm:
+                    - 6.85
+                    - 19.29
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 1.92
+                    ref: J5
+                    signals:
+                    - L1
+                    - L2
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                mask: White
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No separate mounts. Allow underside thermal clearance.
+                numbering: Local positions in physical order.
+                orientation: Front, VCC_IO upper left, VS upper right. Loose heatsink
+                    not placed.
+                pin_descriptions:
+                    A1: Winding A end 1
+                    A2: Winding A end 2
+                    B1: Winding B end 1
+                    B2: Winding B end 2
+                    C+: Optional cap positive
+                    C-: Optional cap negative
+                    CLK16: Clock select or input
+                    CSN: SPI select low
+                    DIAG0: Diagnostic output 0
+                    DRV_ENN: Driver enable low
+                    ENCA: Encoder channel A
+                    ENCB: Encoder channel B
+                    ENCN: Encoder index
+                    G1: Ground return
+                    G2: Ground return
+                    G3: Ground return
+                    G4: Ground return
+                    L1: Linked mode pad upper
+                    L2: Linked mode pad lower
+                    REFL: Left limit or step
+                    REFR: Right limit or direction
+                    SCK: SPI clock
+                    SDI: SPI data input
+                    SDO: SPI data output
+                    U1: Empty mode pad upper
+                    U2: Empty mode pad lower
+                    VCC_IO: Logic supply
+                    VS: Motor supply
+                pin_names:
+                    G1: GND
+                    G2: GND
+                    G3: GND
+                    G4: GND
+                pinout_note: Verify mode links, sense values, thermal path and voltage
+                    limits.
+                placement: Front, VCC_IO upper left, VS upper right. Loose heatsink
+                    not placed.
+                row_order: Down left, down right, across capacitor, then down each
+                    link.
+                survey:
+                -   - Driver
+                    - TMC5160-TA
+                -   - Control
+                    - SPI
+                -   - Option
+                    - Mode links
+                -   - Revision
+                    - BOB 1.2
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Audio equipment category conflicts with the stepper board photos
+                    and title.
+                item: '1005012041940583'
+                observations:
+                - "G1 shows loose black strip and blue finned heatsink. G2\u20133\
+                    \ mirrored views show plated edge rows and a separate two-hole\
+                    \ circular footprint. Rear has exposed square via field."
+                - "Rear supply and phase claims 9\u201336 V and 2.8 A RMS are silk\
+                    \ only. Expanded seller panels repeat first three views."
+                selected_variant: 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: AllChip Electronics Store
+            md5: 10ca12c542dafb8d21333112e0d2cf00
+            md5_6_alpha: nl02wr
+            md5_6_alpha_legacy: nl02
+            md5_6_alpha_upper: NL02WR
+            mounting_holes: []
+            name: electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+            name_proper: Electronic Breakout Output Motor Stepper Driver Tmc5160 Bob
+                V1 2 White Pcb Aliexpress
+            name_space: electronic breakout output motor stepper driver tmc5160 bob
+                v1 2 white pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR STEPPER DRIVER TMC5160 BOB
+                V1 2 WHITE PCB ALIEXPRESS
+            observed_interface:
+                internal:
+                - +
+                - '-'
+                left:
+                - VCC_IO
+                - GND
+                - CSN
+                - SCK
+                - SDI
+                - SDO
+                - GND
+                - CLK16
+                - DRV_ENN
+                - REFL
+                - REFR
+                orientation: G2 front with VCC_IO top left and VS top right. Read
+                    down each edge. G3 rear reflected once.
+                right:
+                - VS
+                - GND
+                - B2
+                - B1
+                - A2
+                - A1
+                - GND
+                - DIAG0
+                - ENCA
+                - ENCB
+                - ENCN
+            open_questions:
+            - Confirm row pitch and spacing, CLK lettering, thermal land access, polarity
+                pair function, package markings, strip quantity, physical outline
+                and heatsink clearance.
+            part_number_aliexpress: '1005012041940583'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 347
+                        - 131
+                    -   - 731
+                        - 418
+                    -   - 456
+                        - 658
+                    -   - 70
+                        - 350
+                    error_px: 3
+                    face: front
+                    image: G2 800 square
+                    option: 1pcs
+                    plane:
+                        check_span_mm: 25.4
+                        check_span_px:
+                        -   - 347
+                            - 151
+                        -   - 96
+                            - 349
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 38.1
+                            - 0
+                        -   - 38.1
+                            - 27.94
+                        -   - 0
+                            - 27.94
+                        px: *id001
+                    points_px:
+                        J1.1:
+                        - 347
+                        - 151
+                        J1.10:
+                        - 122
+                        - 328
+                        J1.11:
+                        - 96
+                        - 349
+                        J1.2:
+                        - 323
+                        - 170
+                        J1.3:
+                        - 298
+                        - 190
+                        J1.4:
+                        - 274
+                        - 209
+                        J1.5:
+                        - 249
+                        - 228
+                        J1.6:
+                        - 224
+                        - 248
+                        J1.7:
+                        - 198
+                        - 268
+                        J1.8:
+                        - 173
+                        - 288
+                        J1.9:
+                        - 147
+                        - 308
+                        J2.1:
+                        - 706
+                        - 419
+                        J2.10:
+                        - 481
+                        - 616
+                        J2.11:
+                        - 455
+                        - 639
+                        J2.2:
+                        - 682
+                        - 440
+                        J2.3:
+                        - 658
+                        - 461
+                        J2.4:
+                        - 633
+                        - 483
+                        J2.5:
+                        - 608
+                        - 505
+                        J2.6:
+                        - 583
+                        - 526
+                        J2.7:
+                        - 558
+                        - 548
+                        J2.8:
+                        - 532
+                        - 571
+                        J2.9:
+                        - 507
+                        - 594
+                        J3.1:
+                        - 518
+                        - 429
+                        J3.2:
+                        - 545
+                        - 449
+                        J4.1:
+                        - 207
+                        - 322
+                        J4.2:
+                        - 190
+                        - 336
+                        J5.1:
+                        - 225
+                        - 333
+                        J5.2:
+                        - 205
+                        - 348
+                    source: TRINAMIC BOB outline and 10 intervals left row held out.
+            sources:
+                listing: https://www.aliexpress.com/item/1005012041940583.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Controller
+                    - charcoal
+                    - 11.59
+                    - 13.32
+                    - 0
+                    - 7
+                    - 7
+                    - 1.2
+                -   - Q1
+                    - charcoal
+                    - 17.54
+                    - 2.9
+                    - 0
+                    - 4.9
+                    - 4
+                    - 1.7
+                -   - Q2
+                    - charcoal
+                    - 25.69
+                    - 2.75
+                    - 0
+                    - 4.9
+                    - 4
+                    - 1.7
+                -   - Q3
+                    - charcoal
+                    - 18.02
+                    - 24.83
+                    - 0
+                    - 4.9
+                    - 4
+                    - 1.7
+                -   - Q4
+                    - charcoal
+                    - 25.99
+                    - 23.87
+                    - 0
+                    - 4.9
+                    - 4
+                    - 1.7
+                -   - Sense A
+                    - charcoal
+                    - 12
+                    - 1.82
+                    - 0
+                    - 3.2
+                    - 1.6
+                    - 0.6
+                -   - Sense B
+                    - charcoal
+                    - 12.49
+                    - 25.67
+                    - 0
+                    - 3.2
+                    - 1.6
+                    - 0.6
+                -   - Bulk pair
+                    - amber
+                    - 31.66
+                    - 2.49
+                    - 0
+                    - 4.4
+                    - 3.2
+                    - 1.6
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - AllChip Electronics Store 1pcs. G2 S11bfe822087 TMC5160-BOB-V1.2
+                    and G3 S2b28427f994 rear BOB 1.2 CLK16. Expanded D1 to D3 match.
+                    Audio category disregarded. Loose heat sink separate.
+                - G2 zoom near DRV_ENN shows unstuffed pads then 0 link. Plus sign
+                    adjacent to left hole of unfilled capacitor. G3 gold thermal field
+                    with vias behind IC. Treat as thermal feature. No mounting bores.
+                option: 1pcs
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Check row span and resistor identity on sample.
+                option: 1pcs
+                primary: https://www.aliexpress.com/item/1005012041940583.html
+                question: Pitch, outline, pin names and mode option
+                sources:
+                -   finding: 1.5 by 1.1 inches. Two rows of eleven on 0.1 inch pitch.
+                        CLK16. Optional 150 uF low ESR electrolytic. R2 alone selects
+                        internal ramp, R1 alone step and direction.
+                    match: TRINAMIC BOB, 22 contacts in same order, matching supply
+                        and phase silk, four SOP8 packages, polarized radial footprint.
+                    status: matched
+                    url: https://www.analog.com/media/en/technical-documentation/data-sheets/tmc5160-bob_datasheet_rev1.10.pdf
+                    use: Use reference outline, names and pitch, verify mode and voltage
+                        ratings separately.
+            -   checked: '2026-12-31'
+                next_check: Confirm FET suffix and sense values.
+                option: 1pcs
+                primary: https://www.aliexpress.com/item/1005012041940583.html
+                question: Confirm controller and bridge family
+                sources:
+                -   finding: Schematic and BOM show TMC5160-TA, Q1 to Q4 AO4882 and
+                        R11 R12 75 milliohm.
+                    match: Analog Devices TMC5160_BOB_V1_2 reference matches both
+                        silk versions, CLK16 and control names.
+                    status: matched
+                    url: https://www.analog.com/media/en/evaluation-documentation/evaluation-design-files/tmc5160_bob_layout_data_v1.2.pdf
+                    use: Component families only. G2 sense markings appear 080, do
+                        not assume reference current scaling.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: motor
+            taxonomy_5: stepper
+            taxonomy_6: driver
+            taxonomy_7: tmc5160
+            taxonomy_8: bob_v1_2
+            taxonomy_9: white_pcb
+            thickness_mm: 1.6
+            title: TMC5160-BOB V1.2 stepper controller
+            url_chat: ''
+            variant: 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012041940583.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress
+open_questions:
+- Confirm row pitch and spacing, CLK lettering, thermal land access, polarity pair
+    function, package markings, strip quantity, physical outline and heatsink clearance.
+part_number_aliexpress: '1005012041940583'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 347
+            - 131
+        -   - 731
+            - 418
+        -   - 456
+            - 658
+        -   - 70
+            - 350
+        error_px: 3
+        face: front
+        image: G2 800 square
+        option: 1pcs
+        plane:
+            check_span_mm: 25.4
+            check_span_px:
+            -   - 347
+                - 151
+            -   - 96
+                - 349
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 38.1
+                - 0
+            -   - 38.1
+                - 27.94
+            -   - 0
+                - 27.94
+            px: *id002
+        points_px:
+            J1.1:
+            - 347
+            - 151
+            J1.10:
+            - 122
+            - 328
+            J1.11:
+            - 96
+            - 349
+            J1.2:
+            - 323
+            - 170
+            J1.3:
+            - 298
+            - 190
+            J1.4:
+            - 274
+            - 209
+            J1.5:
+            - 249
+            - 228
+            J1.6:
+            - 224
+            - 248
+            J1.7:
+            - 198
+            - 268
+            J1.8:
+            - 173
+            - 288
+            J1.9:
+            - 147
+            - 308
+            J2.1:
+            - 706
+            - 419
+            J2.10:
+            - 481
+            - 616
+            J2.11:
+            - 455
+            - 639
+            J2.2:
+            - 682
+            - 440
+            J2.3:
+            - 658
+            - 461
+            J2.4:
+            - 633
+            - 483
+            J2.5:
+            - 608
+            - 505
+            J2.6:
+            - 583
+            - 526
+            J2.7:
+            - 558
+            - 548
+            J2.8:
+            - 532
+            - 571
+            J2.9:
+            - 507
+            - 594
+            J3.1:
+            - 518
+            - 429
+            J3.2:
+            - 545
+            - 449
+            J4.1:
+            - 207
+            - 322
+            J4.2:
+            - 190
+            - 336
+            J5.1:
+            - 225
+            - 333
+            J5.2:
+            - 205
+            - 348
+        source: TRINAMIC BOB outline and 10 intervals left row held out.
+sources:
+    listing: https://www.aliexpress.com/item/1005012041940583.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Controller
+        - charcoal
+        - 11.59
+        - 13.32
+        - 0
+        - 7
+        - 7
+        - 1.2
+    -   - Q1
+        - charcoal
+        - 17.54
+        - 2.9
+        - 0
+        - 4.9
+        - 4
+        - 1.7
+    -   - Q2
+        - charcoal
+        - 25.69
+        - 2.75
+        - 0
+        - 4.9
+        - 4
+        - 1.7
+    -   - Q3
+        - charcoal
+        - 18.02
+        - 24.83
+        - 0
+        - 4.9
+        - 4
+        - 1.7
+    -   - Q4
+        - charcoal
+        - 25.99
+        - 23.87
+        - 0
+        - 4.9
+        - 4
+        - 1.7
+    -   - Sense A
+        - charcoal
+        - 12
+        - 1.82
+        - 0
+        - 3.2
+        - 1.6
+        - 0.6
+    -   - Sense B
+        - charcoal
+        - 12.49
+        - 25.67
+        - 0
+        - 3.2
+        - 1.6
+        - 0.6
+    -   - Bulk pair
+        - amber
+        - 31.66
+        - 2.49
+        - 0
+        - 4.4
+        - 3.2
+        - 1.6
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - AllChip Electronics Store 1pcs. G2 S11bfe822087 TMC5160-BOB-V1.2 and G3 S2b28427f994
+        rear BOB 1.2 CLK16. Expanded D1 to D3 match. Audio category disregarded. Loose
+        heat sink separate.
+    - G2 zoom near DRV_ENN shows unstuffed pads then 0 link. Plus sign adjacent to
+        left hole of unfilled capacitor. G3 gold thermal field with vias behind IC.
+        Treat as thermal feature. No mounting bores.
+    option: 1pcs
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Check row span and resistor identity on sample.
+    option: 1pcs
+    primary: https://www.aliexpress.com/item/1005012041940583.html
+    question: Pitch, outline, pin names and mode option
+    sources:
+    -   finding: 1.5 by 1.1 inches. Two rows of eleven on 0.1 inch pitch. CLK16. Optional
+            150 uF low ESR electrolytic. R2 alone selects internal ramp, R1 alone
+            step and direction.
+        match: TRINAMIC BOB, 22 contacts in same order, matching supply and phase
+            silk, four SOP8 packages, polarized radial footprint.
+        status: matched
+        url: https://www.analog.com/media/en/technical-documentation/data-sheets/tmc5160-bob_datasheet_rev1.10.pdf
+        use: Use reference outline, names and pitch, verify mode and voltage ratings
+            separately.
+-   checked: '2026-12-31'
+    next_check: Confirm FET suffix and sense values.
+    option: 1pcs
+    primary: https://www.aliexpress.com/item/1005012041940583.html
+    question: Confirm controller and bridge family
+    sources:
+    -   finding: Schematic and BOM show TMC5160-TA, Q1 to Q4 AO4882 and R11 R12 75
+            milliohm.
+        match: Analog Devices TMC5160_BOB_V1_2 reference matches both silk versions,
+            CLK16 and control names.
+        status: matched
+        url: https://www.analog.com/media/en/evaluation-documentation/evaluation-design-files/tmc5160_bob_layout_data_v1.2.pdf
+        use: Component families only. G2 sense markings appear 080, do not assume
+            reference current scaling.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: motor
+taxonomy_4_capital: Motor
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moto
+taxonomy_4_length_5: motor
+taxonomy_4_upper: MOTOR
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTO
+taxonomy_4_upper_length_5: MOTOR
+taxonomy_5: stepper
+taxonomy_5_capital: Stepper
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: st
+taxonomy_5_length_3: ste
+taxonomy_5_length_4: step
+taxonomy_5_length_5: stepp
+taxonomy_5_upper: STEPPER
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: ST
+taxonomy_5_upper_length_3: STE
+taxonomy_5_upper_length_4: STEP
+taxonomy_5_upper_length_5: STEPP
+taxonomy_6: driver
+taxonomy_6_capital: Driver
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dr
+taxonomy_6_length_3: dri
+taxonomy_6_length_4: driv
+taxonomy_6_length_5: drive
+taxonomy_6_upper: DRIVER
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DR
+taxonomy_6_upper_length_3: DRI
+taxonomy_6_upper_length_4: DRIV
+taxonomy_6_upper_length_5: DRIVE
+taxonomy_7: tmc5160
+taxonomy_7_capital: Tmc5160
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: tm
+taxonomy_7_length_3: tmc
+taxonomy_7_length_4: tmc5
+taxonomy_7_length_5: tmc51
+taxonomy_7_upper: TMC5160
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TM
+taxonomy_7_upper_length_3: TMC
+taxonomy_7_upper_length_4: TMC5
+taxonomy_7_upper_length_5: TMC51
+taxonomy_8: bob_v1_2
+taxonomy_8_capital: Bob V1.2
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bo
+taxonomy_8_length_3: bob
+taxonomy_8_length_4: bob_
+taxonomy_8_length_5: bob_v
+taxonomy_8_upper: BOB_V1_2
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BO
+taxonomy_8_upper_length_3: BOB
+taxonomy_8_upper_length_4: BOB_
+taxonomy_8_upper_length_5: BOB_V
+taxonomy_9: white_pcb
+taxonomy_9_capital: White Pcb
+taxonomy_9_first_letter: w
+taxonomy_9_first_letter_upper: W
+taxonomy_9_length_1: w
+taxonomy_9_length_2: wh
+taxonomy_9_length_3: whi
+taxonomy_9_length_4: whit
+taxonomy_9_length_5: white
+taxonomy_9_upper: WHITE_PCB
+taxonomy_9_upper_length_1: W
+taxonomy_9_upper_length_2: WH
+taxonomy_9_upper_length_3: WHI
+taxonomy_9_upper_length_4: WHIT
+taxonomy_9_upper_length_5: WHITE
+thickness_mm: 1.6
+title: TMC5160-BOB V1.2 stepper controller
+url_chat: ''
+variant: 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005012041940583.html

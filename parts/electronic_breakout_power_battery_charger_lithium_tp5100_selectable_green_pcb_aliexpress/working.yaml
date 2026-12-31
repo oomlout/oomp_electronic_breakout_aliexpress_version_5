@@ -1,0 +1,690 @@
+bip_39_2_word_array:
+- stay
+- success
+bip_39_2_word_no_space: staysuccess
+bip_39_2_word_space: stay success
+bip_39_2_word_underscore: stay_success
+bip_39_3_word_array:
+- stay
+- success
+- limb
+bip_39_3_word_no_space: staysuccesslimb
+bip_39_3_word_space: stay success limb
+bip_39_3_word_underscore: stay_success_limb
+bip_39_4_word_array:
+- stay
+- success
+- limb
+- typical
+bip_39_4_word_no_space: staysuccesslimbtypical
+bip_39_4_word_space: stay success limb typical
+bip_39_4_word_underscore: stay_success_limb_typical
+bip_39_full_array:
+- stay
+- success
+- limb
+- typical
+- time
+- adapt
+- analyst
+- polar
+- crime
+- gather
+- plunge
+- hard
+bip_39_full_no_space: staysuccesslimbtypicaltimeadaptanalystpolarcrimegatherplungehard
+bip_39_full_space: stay success limb typical time adapt analyst polar crime gather
+    plunge hard
+bip_39_full_underscore: stay_success_limb_typical_time_adapt_analyst_polar_crime_gather_plunge_hard
+breakout_pcb_height: 17.2
+breakout_pcb_width: 25
+components:
+-   item: Input corner contacts
+    marking: Input minus and plus
+    quantity: 2
+    status: unmatched
+-   item: Battery corner contacts
+    marking: Battery minus and plus
+    quantity: 2
+    status: unmatched
+-   item: SET link pads
+    marking: SET open
+    quantity: 2
+    status: unmatched
+-   item: Additional contacts
+    marking: Unverified
+    quantity: 3
+    status: unmatched
+-   item: Charge controller
+    marking: TP5100
+    quantity: 1
+    status: unmatched
+-   item: Inductor
+    marking: '220'
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side, inductor left and SET top right; X right, Y down.
+corner_radius_mm: 0
+description: Green charger module with an open SET link, solder connections and status
+    indicator.
+directory: parts/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+electronics:
+    function: Selectable single or two-cell lithium charger per seller.
+    matching_notes: TP5100 marking visible in description and 220 inductor on selected
+        board.
+    unknowns: SET mapping, charging current and voltage ranges are disputed or untested.
+geometry_evidence: Description panel 2 lower figure, component side with SET top right,
+    tolerance unknown. PCB thickness and square outline illustrative; contact centre
+    positions and SET pitch estimated from photo.
+id: electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+id_no_class: electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+id_no_size: electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+id_no_type: electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+identity_evidence: Single TP5100 module. Panel 2 confirms TP5100 1951 and separate
+    unbridged SET pads at upper right. Distinct from the CN3065 and TP4056 modules.
+    No factory two-cell configuration confirmed.
+intake_queue_id: N071
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Input corner contacts
+        label_edge: left
+        location_basis: Estimated from selected image; pad spacing and connections
+            need verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.4
+        - 1.3
+        pads:
+        - 1
+        - 2
+        pitch_mm: 14.6
+        ref: J1
+        signals:
+        - IN_N
+        - IN_P
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Battery corner contacts
+        label_edge: right
+        location_basis: Estimated from selected image; pad spacing and connections
+            need verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 23.6
+        - 1.3
+        pads:
+        - 1
+        - 2
+        pitch_mm: 14.6
+        ref: J2
+        signals:
+        - BAT_N
+        - BAT_P
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: SET link pads
+        label_edge: top
+        location_basis: Estimated from selected image; pad spacing and connections
+            need verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 19
+        - 1.5
+        pads:
+        - 1
+        - 2
+        pitch_mm: 1.5
+        ref: J3
+        signals:
+        - SET1
+        - SET2
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Additional contacts
+        label_edge: left
+        location_basis: Estimated from selected image; pad spacing and connections
+            need verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.8
+        - 5.2
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.1
+        ref: J4
+        signals:
+        - X1
+        - X2
+        - X3
+    kind: mixed
+    mask: Green
+    model_note: Positions and shape of solder contacts are illustrative; no mounting
+        apertures claimed.
+    mounting_note: Four plated corner contacts are electrical, not mounting holes.
+    numbering: Corner and extra rows top to bottom; SET left to right.
+    orientation: Inductor left, SET upper right.
+    pin_descriptions:
+        BAT_N: Battery negative per seller diagram; confirm physical polarity.
+        BAT_P: Battery positive per seller diagram; mode and voltage unverified.
+        IN_N: Input negative per seller diagram; confirm physical polarity.
+        IN_P: Input positive per seller diagram; input rating disputed.
+        SET1: First SET solder pad; link function unverified.
+        SET2: Second SET solder pad; link function unverified.
+        X1: Additional contact; function unverified.
+        X2: Additional contact; function unverified.
+        X3: Additional contact; function unverified.
+    pin_names:
+        BAT_N: "BAT\u2212"
+        BAT_P: BAT+
+        IN_N: "IN\u2212"
+        IN_P: IN+
+        SET1: SET1
+        SET2: SET2
+        X1: X1
+        X2: X2
+        X3: X3
+    pinout_note: Confirm polarity, voltage, current and SET mode on actual board before
+        use.
+    placement: Location markers only.
+    row_order: Input, battery, SET, extra pads.
+    survey:
+    -   - Controller
+        - TP5100
+    -   - Mode
+        - SET link open, mapping unverified
+    -   - Input
+        - Ratings conflict
+    -   - Contacts
+        - Four corner electrical pads
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Panel 2 prints 4.8 V beside SET, conflicting with 8.4 V in panel 1. Panel 2\
+        \ indicates 5\u201318 V input while rear reads 5\u201315 V. Indicator colour\
+        \ descriptions also differ. Do not infer a charging configuration from the\
+        \ illustration."
+    item: '1005013762437255'
+    observations:
+    - 220 inductor, SS34, two R100 components, 1101 marking and three additional contacts.
+        The four plated corners are electrical connections.
+    - "Panel 1 names a 4 \xD7 4 mm QFN16 package and 4.2/8.4 V modes. Actual charging\
+        \ behaviour untested."
+    selected_variant: Single TP5100 selectable 4.2V / 8.4V module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Electronic Components Specialty Store
+md5: d4fb0a0775fe240602153b338c0e9bb4
+md5_10: d4fb0a0775
+md5_10_upper: D4FB0A0775
+md5_5: d4fb0
+md5_5_upper: D4FB0
+md5_6: d4fb0a
+md5_6_alpha: 8b5zei
+md5_6_alpha_legacy: 8b5ze
+md5_6_alpha_upper: 8B5ZEI
+md5_6_upper: D4FB0A
+mounting_holes: []
+name: Electronic Breakout Power Battery Charger Lithium Tp5100 Selectable Green Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Power Battery Charger Lithium Tp5100 Selectable
+    Green Pcb Aliexpress
+name_no_size: Electronic Breakout Power Battery Charger Lithium Tp5100 Selectable
+    Green Pcb Aliexpress
+name_no_type: Electronic Breakout Power Battery Charger Lithium Tp5100 Selectable
+    Green Pcb Aliexpress
+name_proper: Electronic Breakout Power Battery Charger Lithium Tp5100 Selectable Green
+    Pcb Aliexpress
+name_space: electronic breakout power battery charger lithium tp5100 selectable green
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM TP5100 SELECTABLE GREEN
+    PCB ALIEXPRESS
+observed_interface:
+    left_top_down: Input negative, input positive at corners
+    reference: Panel 2 upper figure, inductor at left.
+    right_top_down: Battery negative, battery positive at corners
+    set: Visibly open. Function mapping unresolved.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: stay success limb typical
+            bip_39_4_word_underscore: stay_success_limb_typical
+            breakout_pcb_height: 17.2
+            breakout_pcb_width: 25
+            components:
+            -   item: Input corner contacts
+                marking: Input minus and plus
+                quantity: 2
+                status: unmatched
+            -   item: Battery corner contacts
+                marking: Battery minus and plus
+                quantity: 2
+                status: unmatched
+            -   item: SET link pads
+                marking: SET open
+                quantity: 2
+                status: unmatched
+            -   item: Additional contacts
+                marking: Unverified
+                quantity: 3
+                status: unmatched
+            -   item: Charge controller
+                marking: TP5100
+                quantity: 1
+                status: unmatched
+            -   item: Inductor
+                marking: '220'
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side, inductor left and SET top right; X
+                right, Y down.
+            corner_radius_mm: 0
+            description: Green charger module with an open SET link, solder connections
+                and status indicator.
+            directory: parts\electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+            electronics:
+                function: Selectable single or two-cell lithium charger per seller.
+                matching_notes: TP5100 marking visible in description and 220 inductor
+                    on selected board.
+                unknowns: SET mapping, charging current and voltage ranges are disputed
+                    or untested.
+            geometry_evidence: Description panel 2 lower figure, component side with
+                SET top right, tolerance unknown. PCB thickness and square outline
+                illustrative; contact centre positions and SET pitch estimated from
+                photo.
+            identity_evidence: Single TP5100 module. Panel 2 confirms TP5100 1951
+                and separate unbridged SET pads at upper right. Distinct from the
+                CN3065 and TP4056 modules. No factory two-cell configuration confirmed.
+            intake_queue_id: N071
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Input corner contacts
+                    label_edge: left
+                    location_basis: Estimated from selected image; pad spacing and
+                        connections need verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.4
+                    - 1.3
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 14.6
+                    ref: J1
+                    signals:
+                    - IN_N
+                    - IN_P
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Battery corner contacts
+                    label_edge: right
+                    location_basis: Estimated from selected image; pad spacing and
+                        connections need verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 23.6
+                    - 1.3
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 14.6
+                    ref: J2
+                    signals:
+                    - BAT_N
+                    - BAT_P
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: SET link pads
+                    label_edge: top
+                    location_basis: Estimated from selected image; pad spacing and
+                        connections need verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 19
+                    - 1.5
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 1.5
+                    ref: J3
+                    signals:
+                    - SET1
+                    - SET2
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Additional contacts
+                    label_edge: left
+                    location_basis: Estimated from selected image; pad spacing and
+                        connections need verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.8
+                    - 5.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.1
+                    ref: J4
+                    signals:
+                    - X1
+                    - X2
+                    - X3
+                kind: mixed
+                mask: Green
+                model_note: Positions and shape of solder contacts are illustrative;
+                    no mounting apertures claimed.
+                mounting_note: Four plated corner contacts are electrical, not mounting
+                    holes.
+                numbering: Corner and extra rows top to bottom; SET left to right.
+                orientation: Inductor left, SET upper right.
+                pin_descriptions:
+                    BAT_N: Battery negative per seller diagram; confirm physical polarity.
+                    BAT_P: Battery positive per seller diagram; mode and voltage unverified.
+                    IN_N: Input negative per seller diagram; confirm physical polarity.
+                    IN_P: Input positive per seller diagram; input rating disputed.
+                    SET1: First SET solder pad; link function unverified.
+                    SET2: Second SET solder pad; link function unverified.
+                    X1: Additional contact; function unverified.
+                    X2: Additional contact; function unverified.
+                    X3: Additional contact; function unverified.
+                pin_names:
+                    BAT_N: "BAT\u2212"
+                    BAT_P: BAT+
+                    IN_N: "IN\u2212"
+                    IN_P: IN+
+                    SET1: SET1
+                    SET2: SET2
+                    X1: X1
+                    X2: X2
+                    X3: X3
+                pinout_note: Confirm polarity, voltage, current and SET mode on actual
+                    board before use.
+                placement: Location markers only.
+                row_order: Input, battery, SET, extra pads.
+                survey:
+                -   - Controller
+                    - TP5100
+                -   - Mode
+                    - SET link open, mapping unverified
+                -   - Input
+                    - Ratings conflict
+                -   - Contacts
+                    - Four corner electrical pads
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Panel 2 prints 4.8 V beside SET, conflicting with 8.4 V in panel\
+                    \ 1. Panel 2 indicates 5\u201318 V input while rear reads 5\u2013\
+                    15 V. Indicator colour descriptions also differ. Do not infer\
+                    \ a charging configuration from the illustration."
+                item: '1005013762437255'
+                observations:
+                - 220 inductor, SS34, two R100 components, 1101 marking and three
+                    additional contacts. The four plated corners are electrical connections.
+                - "Panel 1 names a 4 \xD7 4 mm QFN16 package and 4.2/8.4 V modes.\
+                    \ Actual charging behaviour untested."
+                selected_variant: Single TP5100 selectable 4.2V / 8.4V module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Electronic Components Specialty Store
+            md5: d4fb0a0775fe240602153b338c0e9bb4
+            md5_6_alpha: 8b5zei
+            md5_6_alpha_legacy: 8b5ze
+            md5_6_alpha_upper: 8B5ZEI
+            mounting_holes: []
+            name: electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+            name_proper: Electronic Breakout Power Battery Charger Lithium Tp5100
+                Selectable Green Pcb Aliexpress
+            name_space: electronic breakout power battery charger lithium tp5100 selectable
+                green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM TP5100 SELECTABLE
+                GREEN PCB ALIEXPRESS
+            observed_interface:
+                left_top_down: Input negative, input positive at corners
+                reference: Panel 2 upper figure, inductor at left.
+                right_top_down: Battery negative, battery positive at corners
+                set: Visibly open. Function mapping unresolved.
+            open_questions:
+            - Verify SET circuit and voltage options with matching controller documentation
+                and board traces. Check actual ratings, shunt network, pad spacing
+                and extra contacts.
+            part_number_aliexpress: '1005013762437255'
+            sources:
+                listing: https://www.aliexpress.com/item/1005013762437255.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Live Electronic Components Specialty listing shows green\
+                    \ TP5100 module, 220 inductor, four plated corner contacts and\
+                    \ open SET pads. Reverse shows 5\u201315V."
+                option: Single TP5100 selectable 4.2V / 8.4V module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: battery_charger
+            taxonomy_5: lithium
+            taxonomy_6: tp5100
+            taxonomy_7: selectable
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TP5100 selectable lithium charger
+            url_chat: ''
+            variant: Single TP5100 selectable 4.2V / 8.4V module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013762437255.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_battery_charger_lithium_tp5100_selectable_green_pcb_aliexpress
+open_questions:
+- Verify SET circuit and voltage options with matching controller documentation and
+    board traces. Check actual ratings, shunt network, pad spacing and extra contacts.
+part_number_aliexpress: '1005013762437255'
+sources:
+    listing: https://www.aliexpress.com/item/1005013762437255.html
+study_review:
+    checked: '2026-12-29'
+    evidence: "Live Electronic Components Specialty listing shows green TP5100 module,\
+        \ 220 inductor, four plated corner contacts and open SET pads. Reverse shows\
+        \ 5\u201315V."
+    option: Single TP5100 selectable 4.2V / 8.4V module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: battery_charger
+taxonomy_4_capital: Battery Charger
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bat
+taxonomy_4_length_4: batt
+taxonomy_4_length_5: batte
+taxonomy_4_upper: BATTERY_CHARGER
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAT
+taxonomy_4_upper_length_4: BATT
+taxonomy_4_upper_length_5: BATTE
+taxonomy_5: lithium
+taxonomy_5_capital: Lithium
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lit
+taxonomy_5_length_4: lith
+taxonomy_5_length_5: lithi
+taxonomy_5_upper: LITHIUM
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIT
+taxonomy_5_upper_length_4: LITH
+taxonomy_5_upper_length_5: LITHI
+taxonomy_6: tp5100
+taxonomy_6_capital: Tp5100
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tp
+taxonomy_6_length_3: tp5
+taxonomy_6_length_4: tp51
+taxonomy_6_length_5: tp510
+taxonomy_6_upper: TP5100
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TP
+taxonomy_6_upper_length_3: TP5
+taxonomy_6_upper_length_4: TP51
+taxonomy_6_upper_length_5: TP510
+taxonomy_7: selectable
+taxonomy_7_capital: Selectable
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: se
+taxonomy_7_length_3: sel
+taxonomy_7_length_4: sele
+taxonomy_7_length_5: selec
+taxonomy_7_upper: SELECTABLE
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SE
+taxonomy_7_upper_length_3: SEL
+taxonomy_7_upper_length_4: SELE
+taxonomy_7_upper_length_5: SELEC
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TP5100 selectable lithium charger
+url_chat: ''
+variant: Single TP5100 selectable 4.2V / 8.4V module
+webpage_aliexpress: https://www.aliexpress.com/item/1005013762437255.html

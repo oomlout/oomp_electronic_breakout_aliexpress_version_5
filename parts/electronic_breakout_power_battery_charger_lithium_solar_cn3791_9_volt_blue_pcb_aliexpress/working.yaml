@@ -1,0 +1,767 @@
+bip_39_2_word_array:
+- camera
+- pigeon
+bip_39_2_word_no_space: camerapigeon
+bip_39_2_word_space: camera pigeon
+bip_39_2_word_underscore: camera_pigeon
+bip_39_3_word_array:
+- camera
+- pigeon
+- demise
+bip_39_3_word_no_space: camerapigeondemise
+bip_39_3_word_space: camera pigeon demise
+bip_39_3_word_underscore: camera_pigeon_demise
+bip_39_4_word_array:
+- camera
+- pigeon
+- demise
+- canal
+bip_39_4_word_no_space: camerapigeondemisecanal
+bip_39_4_word_space: camera pigeon demise canal
+bip_39_4_word_underscore: camera_pigeon_demise_canal
+bip_39_full_array:
+- camera
+- pigeon
+- demise
+- canal
+- custom
+- faint
+- drift
+- blade
+- enter
+- execute
+- because
+- simple
+bip_39_full_no_space: camerapigeondemisecanalcustomfaintdriftbladeenterexecutebecausesimple
+bip_39_full_space: camera pigeon demise canal custom faint drift blade enter execute
+    because simple
+bip_39_full_underscore: camera_pigeon_demise_canal_custom_faint_drift_blade_enter_execute_because_simple
+breakout_pcb_height: 20
+breakout_pcb_width: 45
+components:
+-   item: Battery sockets
+    marking: BAT
+    quantity: 2
+    status: unmatched
+-   item: Solar input sockets
+    marking: IN
+    quantity: 2
+    status: unmatched
+-   item: Solder contacts
+    marking: BAT GND GND VCC
+    quantity: 4
+    status: unmatched
+-   item: Charge controller
+    marking: CN3791 per seller
+    quantity: 1
+    status: unmatched
+-   item: Inductor
+    marking: '100'
+    quantity: 1
+    status: unmatched
+-   item: Status LEDs
+    marking: OK CH
+    quantity: 2
+    status: unmatched
+coordinate_system: Component side, four pads at top, BAT sockets left and IN sockets
+    right; X right and Y down.
+corner_radius_mm: 0
+description: Blue single-cell charger with paired input and battery sockets, status
+    indicators and a four-pad connection row.
+directory: parts/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+electronics:
+    function: Solar charger for nominal single lithium cell, 9 V panel option.
+    matching_notes: Selected 9V, but front images reused and divider programming unverified.
+    unknowns: Charge current, panel operating point, protection and socket polarity
+        unverified.
+geometry_evidence: Panel 1 arrows, gallery 6 and seller dimensions. Long edge horizontal,
+    no tolerance. Seller weight 8.85 g includes leads. Thickness, square corners and
+    connector centres are provisional estimates. Seller describes PH2.0 sockets, but
+    polarity and spacing must be checked.
+id: electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+id_no_class: electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+id_no_size: electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+id_no_type: electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+identity_evidence: 9V selected in gallery 7 and panel 3. Gallery 2 reverse reads CN3791
+    MPPT Solar Charger v1.0 and has a 9V tick. Four two-pin sockets distinguish this
+    design from the Micro-USB CN3065. Exclude the other voltage options.
+intake_queue_id: N076
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Battery sockets
+        label_edge: left
+        location_basis: Estimated from selected photo; seller describes PH2.0 sockets.
+            Verify pitch, centre and polarity.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 3
+        - 4
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J1
+        signals:
+        - B11
+        - B12
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Battery sockets
+        label_edge: left
+        location_basis: Estimated from selected photo; seller describes PH2.0 sockets.
+            Verify pitch, centre and polarity.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 3
+        - 12
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J2
+        signals:
+        - B21
+        - B22
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Solar input sockets
+        label_edge: right
+        location_basis: Estimated from selected photo; seller describes PH2.0 sockets.
+            Verify pitch, centre and polarity.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 42
+        - 4
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J3
+        signals:
+        - I11
+        - I12
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Solar input sockets
+        label_edge: right
+        location_basis: Estimated from selected photo; seller describes PH2.0 sockets.
+            Verify pitch, centre and polarity.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 42
+        - 12
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J4
+        signals:
+        - I21
+        - I22
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Solder contacts
+        label_edge: top
+        location_basis: Estimated from photo; pitch and pad centre unmeasured.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 18
+        - 1.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J5
+        signals:
+        - BAT
+        - GND1
+        - GND2
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Socket centres and pad row pitch are illustrative; no matched socket
+        footprint.
+    mounting_note: No dedicated mounting holes identified in listing photographs.
+    numbering: Sockets top to bottom, pad row left to right.
+    orientation: Pad row at top; BAT sockets left, IN sockets right.
+    pin_descriptions:
+        B11: Battery socket contact; polarity and connection unverified.
+        B12: Battery socket contact; polarity and connection unverified.
+        B21: Battery socket contact; polarity and connection unverified.
+        B22: Battery socket contact; polarity and connection unverified.
+        BAT: Battery pad label; verify polarity and voltage.
+        GND1: First ground pad label; connectivity unverified.
+        GND2: Second ground pad label; connectivity unverified.
+        I11: Input socket contact; polarity and connection unverified.
+        I12: Input socket contact; polarity and connection unverified.
+        I21: Input socket contact; polarity and connection unverified.
+        I22: Input socket contact; polarity and connection unverified.
+        VCC: Input supply pad label; confirm voltage.
+    pin_names:
+        B11: B11
+        B12: B12
+        B21: B21
+        B22: B22
+        BAT: BAT
+        GND1: GND
+        GND2: GND
+        I11: I11
+        I12: I12
+        I21: I21
+        I22: I22
+        VCC: VCC
+    pinout_note: Socket pin polarity and duplicate connections require confirmation
+        before power is applied.
+    placement: Location markers only.
+    row_order: Battery sockets, input sockets, solder pads.
+    survey:
+    -   - Option
+        - 9 V panel
+    -   - Battery
+        - Single lithium cell per seller
+    -   - Sockets
+        - Four two-pin
+    -   - Polarity
+        - Verify each socket
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Generic specifications show Rated Voltage 12V for every choice. Option readback,
+        9V badge and reverse tick support 9V. Front photography is reused, so divider
+        population and actual voltage are unverified.
+    item: '1005012217950914'
+    observations:
+    - Photos show an apparent HW-032 legend, R050 shunt, 100 inductor, 47 50V capacitor,
+        OK and CH indicators. Seller describes PH2.0/JST connections and nominal single-cell
+        output.
+    selected_variant: 9V
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Susan Digital Store
+md5: 20b494e9108368a3d0b0b84b69e44f64
+md5_10: 20b494e910
+md5_10_upper: 20B494E910
+md5_5: 20b49
+md5_5_upper: 20B49
+md5_6: 20b494
+md5_6_alpha: 19xucm
+md5_6_alpha_legacy: 19xuc
+md5_6_alpha_upper: 19XUCM
+md5_6_upper: 20B494
+mounting_holes: []
+name: Electronic Breakout Power Battery Charger Lithium Solar Cn3791 9 Volt Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Power Battery Charger Lithium Solar Cn3791 9 Volt
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Power Battery Charger Lithium Solar Cn3791 9 Volt
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Power Battery Charger Lithium Solar Cn3791 9 Volt
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Power Battery Charger Lithium Solar Cn3791 9 Volt
+    Blue Pcb Aliexpress
+name_space: electronic breakout power battery charger lithium solar cn3791 9 volt
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM SOLAR CN3791 9 VOLT
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    left: Two BAT sockets
+    reference: Gallery 7 component view, pads at top.
+    right: Two IN sockets
+    top_left_to_right: BAT GND GND VCC
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: camera pigeon demise canal
+            bip_39_4_word_underscore: camera_pigeon_demise_canal
+            breakout_pcb_height: 20
+            breakout_pcb_width: 45
+            components:
+            -   item: Battery sockets
+                marking: BAT
+                quantity: 2
+                status: unmatched
+            -   item: Solar input sockets
+                marking: IN
+                quantity: 2
+                status: unmatched
+            -   item: Solder contacts
+                marking: BAT GND GND VCC
+                quantity: 4
+                status: unmatched
+            -   item: Charge controller
+                marking: CN3791 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Inductor
+                marking: '100'
+                quantity: 1
+                status: unmatched
+            -   item: Status LEDs
+                marking: OK CH
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component side, four pads at top, BAT sockets left
+                and IN sockets right; X right and Y down.
+            corner_radius_mm: 0
+            description: Blue single-cell charger with paired input and battery sockets,
+                status indicators and a four-pad connection row.
+            directory: parts\electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+            electronics:
+                function: Solar charger for nominal single lithium cell, 9 V panel
+                    option.
+                matching_notes: Selected 9V, but front images reused and divider programming
+                    unverified.
+                unknowns: Charge current, panel operating point, protection and socket
+                    polarity unverified.
+            geometry_evidence: Panel 1 arrows, gallery 6 and seller dimensions. Long
+                edge horizontal, no tolerance. Seller weight 8.85 g includes leads.
+                Thickness, square corners and connector centres are provisional estimates.
+                Seller describes PH2.0 sockets, but polarity and spacing must be checked.
+            identity_evidence: 9V selected in gallery 7 and panel 3. Gallery 2 reverse
+                reads CN3791 MPPT Solar Charger v1.0 and has a 9V tick. Four two-pin
+                sockets distinguish this design from the Micro-USB CN3065. Exclude
+                the other voltage options.
+            intake_queue_id: N076
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Battery sockets
+                    label_edge: left
+                    location_basis: Estimated from selected photo; seller describes
+                        PH2.0 sockets. Verify pitch, centre and polarity.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 3
+                    - 4
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J1
+                    signals:
+                    - B11
+                    - B12
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Battery sockets
+                    label_edge: left
+                    location_basis: Estimated from selected photo; seller describes
+                        PH2.0 sockets. Verify pitch, centre and polarity.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 3
+                    - 12
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J2
+                    signals:
+                    - B21
+                    - B22
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Solar input sockets
+                    label_edge: right
+                    location_basis: Estimated from selected photo; seller describes
+                        PH2.0 sockets. Verify pitch, centre and polarity.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 42
+                    - 4
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J3
+                    signals:
+                    - I11
+                    - I12
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Solar input sockets
+                    label_edge: right
+                    location_basis: Estimated from selected photo; seller describes
+                        PH2.0 sockets. Verify pitch, centre and polarity.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 42
+                    - 12
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J4
+                    signals:
+                    - I21
+                    - I22
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Solder contacts
+                    label_edge: top
+                    location_basis: Estimated from photo; pitch and pad centre unmeasured.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 18
+                    - 1.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J5
+                    signals:
+                    - BAT
+                    - GND1
+                    - GND2
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Socket centres and pad row pitch are illustrative; no
+                    matched socket footprint.
+                mounting_note: No dedicated mounting holes identified in listing photographs.
+                numbering: Sockets top to bottom, pad row left to right.
+                orientation: Pad row at top; BAT sockets left, IN sockets right.
+                pin_descriptions:
+                    B11: Battery socket contact; polarity and connection unverified.
+                    B12: Battery socket contact; polarity and connection unverified.
+                    B21: Battery socket contact; polarity and connection unverified.
+                    B22: Battery socket contact; polarity and connection unverified.
+                    BAT: Battery pad label; verify polarity and voltage.
+                    GND1: First ground pad label; connectivity unverified.
+                    GND2: Second ground pad label; connectivity unverified.
+                    I11: Input socket contact; polarity and connection unverified.
+                    I12: Input socket contact; polarity and connection unverified.
+                    I21: Input socket contact; polarity and connection unverified.
+                    I22: Input socket contact; polarity and connection unverified.
+                    VCC: Input supply pad label; confirm voltage.
+                pin_names:
+                    B11: B11
+                    B12: B12
+                    B21: B21
+                    B22: B22
+                    BAT: BAT
+                    GND1: GND
+                    GND2: GND
+                    I11: I11
+                    I12: I12
+                    I21: I21
+                    I22: I22
+                    VCC: VCC
+                pinout_note: Socket pin polarity and duplicate connections require
+                    confirmation before power is applied.
+                placement: Location markers only.
+                row_order: Battery sockets, input sockets, solder pads.
+                survey:
+                -   - Option
+                    - 9 V panel
+                -   - Battery
+                    - Single lithium cell per seller
+                -   - Sockets
+                    - Four two-pin
+                -   - Polarity
+                    - Verify each socket
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Generic specifications show Rated Voltage 12V for every choice.
+                    Option readback, 9V badge and reverse tick support 9V. Front photography
+                    is reused, so divider population and actual voltage are unverified.
+                item: '1005012217950914'
+                observations:
+                - Photos show an apparent HW-032 legend, R050 shunt, 100 inductor,
+                    47 50V capacitor, OK and CH indicators. Seller describes PH2.0/JST
+                    connections and nominal single-cell output.
+                selected_variant: 9V
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Susan Digital Store
+            md5: 20b494e9108368a3d0b0b84b69e44f64
+            md5_6_alpha: 19xucm
+            md5_6_alpha_legacy: 19xuc
+            md5_6_alpha_upper: 19XUCM
+            mounting_holes: []
+            name: electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Power Battery Charger Lithium Solar Cn3791
+                9 Volt Blue Pcb Aliexpress
+            name_space: electronic breakout power battery charger lithium solar cn3791
+                9 volt blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM SOLAR CN3791
+                9 VOLT BLUE PCB ALIEXPRESS
+            observed_interface:
+                left: Two BAT sockets
+                reference: Gallery 7 component view, pads at top.
+                right: Two IN sockets
+                top_left_to_right: BAT GND GND VCC
+            open_questions:
+            - Check programming resistors, HW marking, charger current, pad and socket
+                geometry, polarity and matching manual.
+            part_number_aliexpress: '1005012217950914'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S5f6fa08f87644ce2a7d3043517466ce3R.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012217950914.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Susan Digital listing has 9V selected. Blue CN3791
+                    carrier has two battery sockets, two input sockets and a separate
+                    pad row.
+                option: 9V
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: battery_charger
+            taxonomy_5: lithium
+            taxonomy_6: solar
+            taxonomy_7: cn3791
+            taxonomy_8: 9_volt
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: CN3791 solar charger for a 9 V panel
+            url_chat: ''
+            variant: 9V
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012217950914.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_battery_charger_lithium_solar_cn3791_9_volt_blue_pcb_aliexpress
+open_questions:
+- Check programming resistors, HW marking, charger current, pad and socket geometry,
+    polarity and matching manual.
+part_number_aliexpress: '1005012217950914'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S5f6fa08f87644ce2a7d3043517466ce3R.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012217950914.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Susan Digital listing has 9V selected. Blue CN3791 carrier has
+        two battery sockets, two input sockets and a separate pad row.
+    option: 9V
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: battery_charger
+taxonomy_4_capital: Battery Charger
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bat
+taxonomy_4_length_4: batt
+taxonomy_4_length_5: batte
+taxonomy_4_upper: BATTERY_CHARGER
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAT
+taxonomy_4_upper_length_4: BATT
+taxonomy_4_upper_length_5: BATTE
+taxonomy_5: lithium
+taxonomy_5_capital: Lithium
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lit
+taxonomy_5_length_4: lith
+taxonomy_5_length_5: lithi
+taxonomy_5_upper: LITHIUM
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIT
+taxonomy_5_upper_length_4: LITH
+taxonomy_5_upper_length_5: LITHI
+taxonomy_6: solar
+taxonomy_6_capital: Solar
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: so
+taxonomy_6_length_3: sol
+taxonomy_6_length_4: sola
+taxonomy_6_length_5: solar
+taxonomy_6_upper: SOLAR
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SO
+taxonomy_6_upper_length_3: SOL
+taxonomy_6_upper_length_4: SOLA
+taxonomy_6_upper_length_5: SOLAR
+taxonomy_7: cn3791
+taxonomy_7_capital: Cn3791
+taxonomy_7_first_letter: c
+taxonomy_7_first_letter_upper: C
+taxonomy_7_length_1: c
+taxonomy_7_length_2: cn
+taxonomy_7_length_3: cn3
+taxonomy_7_length_4: cn37
+taxonomy_7_length_5: cn379
+taxonomy_7_upper: CN3791
+taxonomy_7_upper_length_1: C
+taxonomy_7_upper_length_2: CN
+taxonomy_7_upper_length_3: CN3
+taxonomy_7_upper_length_4: CN37
+taxonomy_7_upper_length_5: CN379
+taxonomy_8: 9_volt
+taxonomy_8_capital: 9 Volt
+taxonomy_8_first_letter: '9'
+taxonomy_8_first_letter_upper: '9'
+taxonomy_8_length_1: '9'
+taxonomy_8_length_2: '9_'
+taxonomy_8_length_3: 9_v
+taxonomy_8_length_4: 9_vo
+taxonomy_8_length_5: 9_vol
+taxonomy_8_upper: 9_VOLT
+taxonomy_8_upper_length_1: '9'
+taxonomy_8_upper_length_2: '9_'
+taxonomy_8_upper_length_3: 9_V
+taxonomy_8_upper_length_4: 9_VO
+taxonomy_8_upper_length_5: 9_VOL
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: CN3791 solar charger for a 9 V panel
+url_chat: ''
+variant: 9V
+webpage_aliexpress: https://www.aliexpress.com/item/1005012217950914.html

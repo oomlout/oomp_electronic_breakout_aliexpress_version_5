@@ -1,0 +1,561 @@
+bip_39_2_word_array:
+- forget
+- ship
+bip_39_2_word_no_space: forgetship
+bip_39_2_word_space: forget ship
+bip_39_2_word_underscore: forget_ship
+bip_39_3_word_array:
+- forget
+- ship
+- tissue
+bip_39_3_word_no_space: forgetshiptissue
+bip_39_3_word_space: forget ship tissue
+bip_39_3_word_underscore: forget_ship_tissue
+bip_39_4_word_array:
+- forget
+- ship
+- tissue
+- update
+bip_39_4_word_no_space: forgetshiptissueupdate
+bip_39_4_word_space: forget ship tissue update
+bip_39_4_word_underscore: forget_ship_tissue_update
+bip_39_full_array:
+- forget
+- ship
+- tissue
+- update
+- defense
+- orange
+- craft
+- lonely
+- dove
+- diary
+- stable
+- rifle
+bip_39_full_no_space: forgetshiptissueupdatedefenseorangecraftlonelydovediarystablerifle
+bip_39_full_space: forget ship tissue update defense orange craft lonely dove diary
+    stable rifle
+bip_39_full_underscore: forget_ship_tissue_update_defense_orange_craft_lonely_dove_diary_stable_rifle
+breakout_pcb_height: 13.2
+breakout_pcb_width: 18.2
+components:
+-   item: Header contacts
+    marking: VCC DGND SDATA SCLK FSYNC AGND OUT on reverse
+    quantity: 7
+    status: unmatched
+-   item: DDS generator IC
+    marking: AD9833 per listing
+    quantity: 1
+    status: unmatched
+-   item: Oscillator
+    marking: T250
+    quantity: 1
+    status: unmatched
+-   item: Loose header strip
+    marking: Seven contacts
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Unthreaded
+    quantity: 2
+    status: unmatched
+coordinate_system: Front component face, header along top. X right, Y down for contacts;
+    hole coordinates centre-origin X right, Y up.
+corner_radius_mm: 0.2
+description: Serially programmable waveform source with a seven-pin interface and
+    onboard oscillator.
+directory: parts/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+electronics:
+    function: Programmable serial DDS waveform generator, AD9833 per seller.
+    matching_notes: Front marked AD 9833/9837, reverse GY-9833/GY-9837; oscillator
+        metal can marked T250.
+    unknowns: Actual chip suffix and supply limits require confirmation; seller attributes
+        conflict with description.
+geometry_evidence: Seller dimensioned drawing gives 18.2 x 13.2 mm; text says 18.3
+    x 12.5 mm. Use dimensioned view as more specific. Photo estimates header x 1.5
+    mm and y 1.3 mm, 2.54 mm assumed pitch; hole centres x 2.9 and 15.5 mm and y 10.4
+    mm, bores about 3.4 mm. Thickness and corner radius illustrative; verify fit on
+    sample.
+hole_diameter_mm: 3.4
+id: electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+identity_evidence: 1PCS selected. Gallery 7 shows a blue ten-lead IC board with metal
+    oscillator, two large holes and loose header. AD9833 in title, shared AD 9833/9837
+    silkscreen on front and GY-9833/GY-9837 on reverse.
+intake_queue_id: N092
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_7
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Seven contacts estimated from dimensioned front photo, assumed
+            2.54 mm pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.5
+        - 1.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - OUT
+        - AGND
+        - FSYNC
+        - SCLK
+        - SDATA
+        - DGND
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Physical dimensions and hole diameters need measurement.
+    mounting_note: Two lower corner holes estimated from dimensioned image.
+    numbering: Header left to right viewed from front; reverse-side labels are mirrored
+        to this view.
+    orientation: Front component side with contact row at top.
+    pin_descriptions:
+        AGND: Analogue ground label; verify relation to digital ground.
+        DGND: Digital ground label; verify relation to analogue ground.
+        FSYNC: Serial frame synchronisation input.
+        OUT: Waveform output; amplitude and load limits unverified.
+        SCLK: Serial clock input.
+        SDATA: Serial data input.
+        VCC: Supply label; allowable voltage is disputed by seller.
+    pin_names:
+        AGND: AGND
+        DGND: DGND
+        FSYNC: FSYNC
+        OUT: OUT
+        SCLK: SCLK
+        SDATA: SDATA
+        VCC: VCC
+    pinout_note: Verify supply limits and analogue and digital grounds before use.
+    placement: Location markers only; loose header omitted.
+    row_order: OUT to VCC.
+    survey:
+    -   - DDS
+        - AD9833 per listing
+    -   - Clock
+        - T250 marking
+    -   - Header
+        - Seven contacts
+    -   - Geometry
+        - Seller diagram; estimated holes
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Plain text gives 18.3 \xD7 12.5 mm, conflicting with the labelled 18.2 \xD7\
+        \ 13.2 drawing. Supply attribute 1.7\u20132.8 V also appears as input high\
+        \ voltage in text which gives 2.3\u20135.5 V supply."
+    item: '1005006690938965'
+    observations:
+    - Gallery 6 and description 2 show matching front and reverse layouts. Digital
+        and analogue grounds have separate pins.
+    selected_variant: 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Sincere Company Store
+md5: 5b58c38b774397378c841d41c7ab4f5c
+md5_10: 5b58c38b77
+md5_10_upper: 5B58C38B77
+md5_5: 5b58c
+md5_5_upper: 5B58C
+md5_6: 5b58c3
+md5_6_alpha: 3kb7nc
+md5_6_alpha_legacy: 3kb7n
+md5_6_alpha_upper: 3KB7NC
+md5_6_upper: 5B58C3
+mounting_holes:
+-   - -6.2
+    - -3.8
+-   - 6.4
+    - -3.8
+name: Electronic Breakout Output Waveform Generator Dds Ad9833 Gy 9833 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Waveform Generator Dds Ad9833 Gy 9833 Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Waveform Generator Dds Ad9833 Gy 9833 Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Waveform Generator Dds Ad9833 Gy 9833 Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Waveform Generator Dds Ad9833 Gy 9833 Blue
+    Pcb Aliexpress
+name_space: electronic breakout output waveform generator dds ad9833 gy 9833 blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT WAVEFORM GENERATOR DDS AD9833 GY 9833 BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    reference: Description 2 reverse, header at top left to right
+    row: VCC DGND SDATA SCLK FSYNC AGND OUT
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: forget ship tissue update
+            bip_39_4_word_underscore: forget_ship_tissue_update
+            breakout_pcb_height: 13.2
+            breakout_pcb_width: 18.2
+            components:
+            -   item: Header contacts
+                marking: VCC DGND SDATA SCLK FSYNC AGND OUT on reverse
+                quantity: 7
+                status: unmatched
+            -   item: DDS generator IC
+                marking: AD9833 per listing
+                quantity: 1
+                status: unmatched
+            -   item: Oscillator
+                marking: T250
+                quantity: 1
+                status: unmatched
+            -   item: Loose header strip
+                marking: Seven contacts
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Unthreaded
+                quantity: 2
+                status: unmatched
+            coordinate_system: Front component face, header along top. X right, Y
+                down for contacts; hole coordinates centre-origin X right, Y up.
+            corner_radius_mm: 0.2
+            description: Serially programmable waveform source with a seven-pin interface
+                and onboard oscillator.
+            directory: parts\electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+            electronics:
+                function: Programmable serial DDS waveform generator, AD9833 per seller.
+                matching_notes: Front marked AD 9833/9837, reverse GY-9833/GY-9837;
+                    oscillator metal can marked T250.
+                unknowns: Actual chip suffix and supply limits require confirmation;
+                    seller attributes conflict with description.
+            geometry_evidence: Seller dimensioned drawing gives 18.2 x 13.2 mm; text
+                says 18.3 x 12.5 mm. Use dimensioned view as more specific. Photo
+                estimates header x 1.5 mm and y 1.3 mm, 2.54 mm assumed pitch; hole
+                centres x 2.9 and 15.5 mm and y 10.4 mm, bores about 3.4 mm. Thickness
+                and corner radius illustrative; verify fit on sample.
+            hole_diameter_mm: 3.4
+            identity_evidence: 1PCS selected. Gallery 7 shows a blue ten-lead IC board
+                with metal oscillator, two large holes and loose header. AD9833 in
+                title, shared AD 9833/9837 silkscreen on front and GY-9833/GY-9837
+                on reverse.
+            intake_queue_id: N092
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_7
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Seven contacts estimated from dimensioned front
+                        photo, assumed 2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.5
+                    - 1.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - OUT
+                    - AGND
+                    - FSYNC
+                    - SCLK
+                    - SDATA
+                    - DGND
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Physical dimensions and hole diameters need measurement.
+                mounting_note: Two lower corner holes estimated from dimensioned image.
+                numbering: Header left to right viewed from front; reverse-side labels
+                    are mirrored to this view.
+                orientation: Front component side with contact row at top.
+                pin_descriptions:
+                    AGND: Analogue ground label; verify relation to digital ground.
+                    DGND: Digital ground label; verify relation to analogue ground.
+                    FSYNC: Serial frame synchronisation input.
+                    OUT: Waveform output; amplitude and load limits unverified.
+                    SCLK: Serial clock input.
+                    SDATA: Serial data input.
+                    VCC: Supply label; allowable voltage is disputed by seller.
+                pin_names:
+                    AGND: AGND
+                    DGND: DGND
+                    FSYNC: FSYNC
+                    OUT: OUT
+                    SCLK: SCLK
+                    SDATA: SDATA
+                    VCC: VCC
+                pinout_note: Verify supply limits and analogue and digital grounds
+                    before use.
+                placement: Location markers only; loose header omitted.
+                row_order: OUT to VCC.
+                survey:
+                -   - DDS
+                    - AD9833 per listing
+                -   - Clock
+                    - T250 marking
+                -   - Header
+                    - Seven contacts
+                -   - Geometry
+                    - Seller diagram; estimated holes
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Plain text gives 18.3 \xD7 12.5 mm, conflicting with the labelled\
+                    \ 18.2 \xD7 13.2 drawing. Supply attribute 1.7\u20132.8 V also\
+                    \ appears as input high voltage in text which gives 2.3\u2013\
+                    5.5 V supply."
+                item: '1005006690938965'
+                observations:
+                - Gallery 6 and description 2 show matching front and reverse layouts.
+                    Digital and analogue grounds have separate pins.
+                selected_variant: 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Sincere Company Store
+            md5: 5b58c38b774397378c841d41c7ab4f5c
+            md5_6_alpha: 3kb7nc
+            md5_6_alpha_legacy: 3kb7n
+            md5_6_alpha_upper: 3KB7NC
+            mounting_holes:
+            -   - -6.2
+                - -3.8
+            -   - 6.4
+                - -3.8
+            name: electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Waveform Generator Dds Ad9833
+                Gy 9833 Blue Pcb Aliexpress
+            name_space: electronic breakout output waveform generator dds ad9833 gy
+                9833 blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT WAVEFORM GENERATOR DDS AD9833 GY
+                9833 BLUE PCB ALIEXPRESS
+            observed_interface:
+                reference: Description 2 reverse, header at top left to right
+                row: VCC DGND SDATA SCLK FSYNC AGND OUT
+            open_questions:
+            - Confirm fitted DDS and oscillator, board dimensions, hole centres and
+                diameters, pin offsets and supply limits.
+            part_number_aliexpress: '1005006690938965'
+            sources:
+                listing: https://www.aliexpress.com/item/1005006690938965.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Sincere Company Store selected 1PCS, gallery dimensioned
+                    front and reverse show matching GY-9833/9837 carrier, seven contact
+                    holes and two large mounting holes.
+                option: 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: waveform_generator
+            taxonomy_5: dds
+            taxonomy_6: ad9833
+            taxonomy_7: gy_9833
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: GY-9833 AD9833 waveform generator
+            url_chat: ''
+            variant: 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006690938965.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress
+open_questions:
+- Confirm fitted DDS and oscillator, board dimensions, hole centres and diameters,
+    pin offsets and supply limits.
+part_number_aliexpress: '1005006690938965'
+sources:
+    listing: https://www.aliexpress.com/item/1005006690938965.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Sincere Company Store selected 1PCS, gallery dimensioned front and reverse
+        show matching GY-9833/9837 carrier, seven contact holes and two large mounting
+        holes.
+    option: 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: waveform_generator
+taxonomy_4_capital: Waveform Generator
+taxonomy_4_first_letter: w
+taxonomy_4_first_letter_upper: W
+taxonomy_4_length_1: w
+taxonomy_4_length_2: wa
+taxonomy_4_length_3: wav
+taxonomy_4_length_4: wave
+taxonomy_4_length_5: wavef
+taxonomy_4_upper: WAVEFORM_GENERATOR
+taxonomy_4_upper_length_1: W
+taxonomy_4_upper_length_2: WA
+taxonomy_4_upper_length_3: WAV
+taxonomy_4_upper_length_4: WAVE
+taxonomy_4_upper_length_5: WAVEF
+taxonomy_5: dds
+taxonomy_5_capital: Dds
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: dd
+taxonomy_5_length_3: dds
+taxonomy_5_length_4: dds
+taxonomy_5_length_5: dds
+taxonomy_5_upper: DDS
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DD
+taxonomy_5_upper_length_3: DDS
+taxonomy_5_upper_length_4: DDS
+taxonomy_5_upper_length_5: DDS
+taxonomy_6: ad9833
+taxonomy_6_capital: Ad9833
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: ad
+taxonomy_6_length_3: ad9
+taxonomy_6_length_4: ad98
+taxonomy_6_length_5: ad983
+taxonomy_6_upper: AD9833
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AD
+taxonomy_6_upper_length_3: AD9
+taxonomy_6_upper_length_4: AD98
+taxonomy_6_upper_length_5: AD983
+taxonomy_7: gy_9833
+taxonomy_7_capital: Gy 9833
+taxonomy_7_first_letter: g
+taxonomy_7_first_letter_upper: G
+taxonomy_7_length_1: g
+taxonomy_7_length_2: gy
+taxonomy_7_length_3: gy_
+taxonomy_7_length_4: gy_9
+taxonomy_7_length_5: gy_98
+taxonomy_7_upper: GY_9833
+taxonomy_7_upper_length_1: G
+taxonomy_7_upper_length_2: GY
+taxonomy_7_upper_length_3: GY_
+taxonomy_7_upper_length_4: GY_9
+taxonomy_7_upper_length_5: GY_98
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: GY-9833 AD9833 waveform generator
+url_chat: ''
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005006690938965.html

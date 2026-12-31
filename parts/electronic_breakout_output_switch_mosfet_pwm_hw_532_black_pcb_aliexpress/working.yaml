@@ -1,0 +1,943 @@
+bip_39_2_word_array:
+- orient
+- lock
+bip_39_2_word_no_space: orientlock
+bip_39_2_word_space: orient lock
+bip_39_2_word_underscore: orient_lock
+bip_39_3_word_array:
+- orient
+- lock
+- virus
+bip_39_3_word_no_space: orientlockvirus
+bip_39_3_word_space: orient lock virus
+bip_39_3_word_underscore: orient_lock_virus
+bip_39_4_word_array:
+- orient
+- lock
+- virus
+- capital
+bip_39_4_word_no_space: orientlockviruscapital
+bip_39_4_word_space: orient lock virus capital
+bip_39_4_word_underscore: orient_lock_virus_capital
+bip_39_full_array:
+- orient
+- lock
+- virus
+- capital
+- place
+- stick
+- limb
+- agree
+- moral
+- radar
+- filter
+- mule
+bip_39_full_no_space: orientlockviruscapitalplacesticklimbagreemoralradarfiltermule
+bip_39_full_space: orient lock virus capital place stick limb agree moral radar filter
+    mule
+bip_39_full_underscore: orient_lock_virus_capital_place_stick_limb_agree_moral_radar_filter_mule
+breakout_pcb_height: 16.15
+breakout_pcb_width: 32.5
+components:
+-   item: Terminal sites
+    marking: Two load and two input alternatives
+    quantity: 4
+    status: unmatched
+-   item: Switch
+    marking: FR120N illustrated. LR7843 selected.
+    quantity: 1
+    status: unmatched
+-   item: Optocoupler
+    marking: 817 type
+    quantity: 1
+    status: unmatched
+-   item: Diode
+    marking: Glass cylindrical
+    quantity: 1
+    status: unmatched
+-   item: LED
+    marking: White chip
+    quantity: 1
+    status: unmatched
+-   item: Resistors
+    marking: Chip group
+    quantity: 1
+    status: unmatched
+-   item: Loose terminals
+    marking: Two and three way
+    quantity: 2
+    status: unmatched
+-   item: Loose header
+    marking: 3 pins shown
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Black HW-532 switch PCB with two input patterns and two output patterns
+    for alternative terminals. LR7843 selected, FR120N shown. No device, isolation
+    or current rating confirmed.
+directory: parts/electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+electronics:
+    function: Black HW-532 switch PCB with two input patterns and two output patterns
+        for alternative terminals. LR7843 selected, FR120N shown. No device, isolation
+        or current rating confirmed.
+    matching_notes: Alternate terminal positions, not simultaneous. Verify copper,
+        circuit and part.
+    placement_assumption: HW-532 readable, switch left and control right.
+    unknowns: FR120N shown. Check delivered part and limits.
+geometry_evidence: HESTORE nominal 33 by 16. D2 spans 439 by 218 px at about 13.5
+    px/mm from 136/10.16 and 95/7 and 163/12. Use 32.5 by 16.15. Seller 23 by 16 would
+    give 7.1 across 5.08 pair intervals. Bores 29 px, about 2.15. Assume 1.6 thickness.
+hole_diameter_mm: 2.15
+id: electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+identity_evidence: YXD WISH Official Store Length LR7843 selected. Description identifies
+    transistor choices for one board. HW-532 front, corresponding rear and dual terminal
+    patterns agree with HESTORE three-model layout. Distinct from XY-MOS and IRF520.
+    Only the shared physical carrier is identified.
+intake_queue_id: N180
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Terminal sites
+        label_edge: left
+        location_basis: D2 dual centres and D4 common pad shapes
+        location_only: true
+        marker_mm: 1.02
+        pad1_mm:
+        - 2.01
+        - 2.94
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 5.08
+        ref: J1
+        signals:
+        - P
+        - L
+        - M
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Terminal sites
+        label_edge: left
+        location_basis: D2 dual centres and D4 common pad shapes
+        location_only: true
+        marker_mm: 1.02
+        pad1_mm:
+        - 3.71
+        - 4.53
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 3.5
+        ref: J2
+        signals:
+        - P2
+        - L2
+        - M2
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal sites
+        label_edge: right
+        location_basis: D2 dual centres and D4 common pad shapes
+        location_only: true
+        marker_mm: 1.02
+        pad1_mm:
+        - 29.5
+        - 6.31
+        pads:
+        - 1
+        - 2
+        pitch_mm: 3.5
+        ref: J3
+        signals:
+        - PWM
+        - GND
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Terminal sites
+        label_edge: right
+        location_basis: D2 dual centres and D4 common pad shapes
+        location_only: true
+        marker_mm: 1.02
+        pad1_mm:
+        - 31.23
+        - 6.85
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - PW2
+        - GN2
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 10
+    kind: mixed
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two holes flank PWM and GND. Confirm webs.
+    numbering: Local positions in physical order.
+    orientation: HW-532 readable, switch left and control right.
+    pin_descriptions:
+        GN2: Alternate return
+        GND: Control return
+        L: Load terminal
+        L2: Alternate load
+        M: Negative label
+        M2: Alternate negative
+        P: Positive label
+        P2: Alternate positive
+        PW2: Alternate control
+        PWM: Control input
+    pin_names:
+        GN2: GND
+        L: LOAD
+        L2: LOAD
+        M: '-'
+        M2: '-'
+        P: +
+        P2: +
+        PW2: PWM
+    pinout_note: FR120N shown. Check delivered part and limits.
+    placement: HW-532 readable, switch left and control right.
+    row_order: Down each column from left, including alternate holes.
+    single_table: true
+    survey:
+    -   - PCB
+        - HW-532
+    -   - Supply
+        - Unverified
+    -   - Control
+        - PWM
+    -   - Load
+        - Three nodes
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-31'
+    conflicts:
+    - FR120N example in gallery. No LR7843-specific photo in selector or matching
+        reviews. Verify on delivery. Seller 23 x 16 and 8 mm centres inconsistent
+        with pad spacings and shape.
+    item: '1005009178927930'
+    observations:
+    - D2 S0d8885f92352 HW-532, D4 S1b57922f48e4 rear with PWM GND and + LOAD - labels,
+        two holes by control end. Loose two and three way terminals and header strip.
+    selected_variant: LR7843
+    source: Exact AliExpress listing in one visible in-app tab, option check, gallery
+        inspection and expanded seller sections. Supplementary material separately
+        identified.
+    store: YXD WISH Official Store
+md5: 9c906fd2110a5dab6070288fb61559c8
+md5_10: 9c906fd211
+md5_10_upper: 9C906FD211
+md5_5: 9c906
+md5_5_upper: 9C906
+md5_6: 9c906f
+md5_6_alpha: 63x4fk
+md5_6_alpha_legacy: 63x4f
+md5_6_alpha_upper: 63X4FK
+md5_6_upper: 9C906F
+mounting_holes:
+-   - 14.46
+    - 6.0
+-   - 14.46
+    - -6.05
+name: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black Pcb Aliexpress
+name_proper: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black Pcb Aliexpress
+name_space: electronic breakout output switch mosfet pwm hw 532 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT SWITCH MOSFET PWM HW 532 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: orient lock virus capital
+            bip_39_4_word_underscore: orient_lock_virus_capital
+            breakout_pcb_height: 16.15
+            breakout_pcb_width: 32.5
+            components:
+            -   item: Terminal sites
+                marking: Two load and two input alternatives
+                quantity: 4
+                status: unmatched
+            -   item: Switch
+                marking: FR120N illustrated. LR7843 selected.
+                quantity: 1
+                status: unmatched
+            -   item: Optocoupler
+                marking: 817 type
+                quantity: 1
+                status: unmatched
+            -   item: Diode
+                marking: Glass cylindrical
+                quantity: 1
+                status: unmatched
+            -   item: LED
+                marking: White chip
+                quantity: 1
+                status: unmatched
+            -   item: Resistors
+                marking: Chip group
+                quantity: 1
+                status: unmatched
+            -   item: Loose terminals
+                marking: Two and three way
+                quantity: 2
+                status: unmatched
+            -   item: Loose header
+                marking: 3 pins shown
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Black HW-532 switch PCB with two input patterns and two output
+                patterns for alternative terminals. LR7843 selected, FR120N shown.
+                No device, isolation or current rating confirmed.
+            directory: parts\electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+            electronics:
+                function: Black HW-532 switch PCB with two input patterns and two
+                    output patterns for alternative terminals. LR7843 selected, FR120N
+                    shown. No device, isolation or current rating confirmed.
+                matching_notes: Alternate terminal positions, not simultaneous. Verify
+                    copper, circuit and part.
+                placement_assumption: HW-532 readable, switch left and control right.
+                unknowns: FR120N shown. Check delivered part and limits.
+            geometry_evidence: HESTORE nominal 33 by 16. D2 spans 439 by 218 px at
+                about 13.5 px/mm from 136/10.16 and 95/7 and 163/12. Use 32.5 by 16.15.
+                Seller 23 by 16 would give 7.1 across 5.08 pair intervals. Bores 29
+                px, about 2.15. Assume 1.6 thickness.
+            hole_diameter_mm: 2.15
+            identity_evidence: YXD WISH Official Store Length LR7843 selected. Description
+                identifies transistor choices for one board. HW-532 front, corresponding
+                rear and dual terminal patterns agree with HESTORE three-model layout.
+                Distinct from XY-MOS and IRF520. Only the shared physical carrier
+                is identified.
+            intake_queue_id: N180
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Terminal sites
+                    label_edge: left
+                    location_basis: D2 dual centres and D4 common pad shapes
+                    location_only: true
+                    marker_mm: 1.02
+                    pad1_mm:
+                    - 2.01
+                    - 2.94
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 5.08
+                    ref: J1
+                    signals:
+                    - P
+                    - L
+                    - M
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Terminal sites
+                    label_edge: left
+                    location_basis: D2 dual centres and D4 common pad shapes
+                    location_only: true
+                    marker_mm: 1.02
+                    pad1_mm:
+                    - 3.71
+                    - 4.53
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 3.5
+                    ref: J2
+                    signals:
+                    - P2
+                    - L2
+                    - M2
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal sites
+                    label_edge: right
+                    location_basis: D2 dual centres and D4 common pad shapes
+                    location_only: true
+                    marker_mm: 1.02
+                    pad1_mm:
+                    - 29.5
+                    - 6.31
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 3.5
+                    ref: J3
+                    signals:
+                    - PWM
+                    - GND
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Terminal sites
+                    label_edge: right
+                    location_basis: D2 dual centres and D4 common pad shapes
+                    location_only: true
+                    marker_mm: 1.02
+                    pad1_mm:
+                    - 31.23
+                    - 6.85
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - PW2
+                    - GN2
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 10
+                kind: mixed
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two holes flank PWM and GND. Confirm webs.
+                numbering: Local positions in physical order.
+                orientation: HW-532 readable, switch left and control right.
+                pin_descriptions:
+                    GN2: Alternate return
+                    GND: Control return
+                    L: Load terminal
+                    L2: Alternate load
+                    M: Negative label
+                    M2: Alternate negative
+                    P: Positive label
+                    P2: Alternate positive
+                    PW2: Alternate control
+                    PWM: Control input
+                pin_names:
+                    GN2: GND
+                    L: LOAD
+                    L2: LOAD
+                    M: '-'
+                    M2: '-'
+                    P: +
+                    P2: +
+                    PW2: PWM
+                pinout_note: FR120N shown. Check delivered part and limits.
+                placement: HW-532 readable, switch left and control right.
+                row_order: Down each column from left, including alternate holes.
+                single_table: true
+                survey:
+                -   - PCB
+                    - HW-532
+                -   - Supply
+                    - Unverified
+                -   - Control
+                    - PWM
+                -   - Load
+                    - Three nodes
+            listing_review:
+                checked: '2026-12-31'
+                conflicts:
+                - FR120N example in gallery. No LR7843-specific photo in selector
+                    or matching reviews. Verify on delivery. Seller 23 x 16 and 8
+                    mm centres inconsistent with pad spacings and shape.
+                item: '1005009178927930'
+                observations:
+                - D2 S0d8885f92352 HW-532, D4 S1b57922f48e4 rear with PWM GND and
+                    + LOAD - labels, two holes by control end. Loose two and three
+                    way terminals and header strip.
+                selected_variant: LR7843
+                source: Exact AliExpress listing in one visible in-app tab, option
+                    check, gallery inspection and expanded seller sections. Supplementary
+                    material separately identified.
+                store: YXD WISH Official Store
+            md5: 9c906fd2110a5dab6070288fb61559c8
+            md5_6_alpha: 63x4fk
+            md5_6_alpha_legacy: 63x4f
+            md5_6_alpha_upper: 63X4FK
+            mounting_holes:
+            -   - 14.46
+                - 6.0
+            -   - 14.46
+                - -6.05
+            name: electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Switch Mosfet Pwm Hw 532 Black
+                Pcb Aliexpress
+            name_space: electronic breakout output switch mosfet pwm hw 532 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT SWITCH MOSFET PWM HW 532 BLACK
+                PCB ALIEXPRESS
+            open_questions:
+            - Confirm power transistor and circuit, isolation, block pitch and bore
+                geometry. No load ratings accepted.
+            part_number_aliexpress: '1005009178927930'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 153
+                    - 322
+                    - 592
+                    - 540
+                    error_px: 3
+                    face: front
+                    image: D2 S0d8885f92352 800 square
+                    option: LR7843
+                    points_px:
+                        H1:
+                        - 568
+                        - 350
+                        H2:
+                        - 568
+                        - 513
+                        J1.1:
+                        - 181
+                        - 362
+                        J1.2:
+                        - 181
+                        - 430
+                        J1.3:
+                        - 181
+                        - 499
+                        J2.1:
+                        - 203
+                        - 383
+                        J2.2:
+                        - 204
+                        - 430
+                        J2.3:
+                        - 203
+                        - 478
+                        J3.1:
+                        - 552
+                        - 409
+                        J3.2:
+                        - 552
+                        - 455
+                        J4.1:
+                        - 575
+                        - 415
+                        J4.2:
+                        - 575
+                        - 450
+                    size_mm:
+                    - 32.5
+                    - 16.15
+                    source: HW-532 exposed holes. HESTORE pitch comparison.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005009178927930.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - FET
+                    - charcoal
+                    - 11.19
+                    - 6.15
+                    - 0
+                    - 6.25
+                    - 7.25
+                    - 2.45
+                -   - Opto
+                    - charcoal
+                    - 23.37
+                    - 8.09
+                    - 0
+                    - 4.7
+                    - 6.6
+                    - 3.5
+                -   - D
+                    - amber
+                    - 17.53
+                    - 13.05
+                    - 0
+                    - 3.8
+                    - 1.2
+                    - 1.4
+                -   - LED
+                    - ivory
+                    - 15.91
+                    - 5
+                    - 0
+                    - 1
+                    - 2.1
+                    - 1
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - YXD WISH Official Store, Length LR7843. Gallery FR120N is a family
+                    example only. D2 HW-532. D4 mirrored in X confirms two adjacent
+                    holes per position and shared metal. D2 left large holes 136 px
+                    across both intervals. Inner 95 px. Control near edge 35 px and
+                    inboard 46 px. Loose parts excluded.
+                option: LR7843
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Confirm sample dimensions and suffix.
+                option: LR7843
+                primary: https://www.aliexpress.com/item/1005009178927930.html
+                question: Can the options share one PCB and what is the pitch?
+                sources:
+                -   finding: 33 x 16 and 2.2 bores. 5.08 or 3.5 outputs, 2.54 or 3.5
+                        inputs. All four intervals fit D2.
+                    match: HESTORE LR7843-M D4184-M FR120N-M page 2 groups three,
+                        same opto, PWM GND and + LOAD - with alternate contacts.
+                    status: matched
+                    url: https://www.hestore.hu/prod_getfile.php?id=17126
+                    use: Use pitch and approximate scale, no transfer of device code
+                        or electrical ratings.
+            -   checked: '2026-12-31'
+                next_check: Read actual transistor.
+                option: LR7843
+                primary: https://www.aliexpress.com/item/1005009178927930.html
+                question: Check HW-532 name for selected option
+                sources:
+                -   finding: Supports family name only.
+                    match: Vistronica identifies an HW-532 PC817 LR7843.
+                    status: partial
+                    url: https://www.vistronica.com/modulos/modulo-mosfet-aislado-lr7843-pc817-hw-532-control-pwm-dc-detail.html
+                    use: No geometry or IC confirmation for this seller.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: switch
+            taxonomy_5: mosfet
+            taxonomy_6: pwm
+            taxonomy_7: hw_532
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HW-532 optocoupler and MOSFET carrier, LR7843 option
+            url_chat: ''
+            variant: LR7843
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009178927930.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress
+open_questions:
+- Confirm power transistor and circuit, isolation, block pitch and bore geometry.
+    No load ratings accepted.
+part_number_aliexpress: '1005009178927930'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 153
+        - 322
+        - 592
+        - 540
+        error_px: 3
+        face: front
+        image: D2 S0d8885f92352 800 square
+        option: LR7843
+        points_px:
+            H1:
+            - 568
+            - 350
+            H2:
+            - 568
+            - 513
+            J1.1:
+            - 181
+            - 362
+            J1.2:
+            - 181
+            - 430
+            J1.3:
+            - 181
+            - 499
+            J2.1:
+            - 203
+            - 383
+            J2.2:
+            - 204
+            - 430
+            J2.3:
+            - 203
+            - 478
+            J3.1:
+            - 552
+            - 409
+            J3.2:
+            - 552
+            - 455
+            J4.1:
+            - 575
+            - 415
+            J4.2:
+            - 575
+            - 450
+        size_mm:
+        - 32.5
+        - 16.15
+        source: HW-532 exposed holes. HESTORE pitch comparison.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005009178927930.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - FET
+        - charcoal
+        - 11.19
+        - 6.15
+        - 0
+        - 6.25
+        - 7.25
+        - 2.45
+    -   - Opto
+        - charcoal
+        - 23.37
+        - 8.09
+        - 0
+        - 4.7
+        - 6.6
+        - 3.5
+    -   - D
+        - amber
+        - 17.53
+        - 13.05
+        - 0
+        - 3.8
+        - 1.2
+        - 1.4
+    -   - LED
+        - ivory
+        - 15.91
+        - 5
+        - 0
+        - 1
+        - 2.1
+        - 1
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - YXD WISH Official Store, Length LR7843. Gallery FR120N is a family example only.
+        D2 HW-532. D4 mirrored in X confirms two adjacent holes per position and shared
+        metal. D2 left large holes 136 px across both intervals. Inner 95 px. Control
+        near edge 35 px and inboard 46 px. Loose parts excluded.
+    option: LR7843
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Confirm sample dimensions and suffix.
+    option: LR7843
+    primary: https://www.aliexpress.com/item/1005009178927930.html
+    question: Can the options share one PCB and what is the pitch?
+    sources:
+    -   finding: 33 x 16 and 2.2 bores. 5.08 or 3.5 outputs, 2.54 or 3.5 inputs. All
+            four intervals fit D2.
+        match: HESTORE LR7843-M D4184-M FR120N-M page 2 groups three, same opto, PWM
+            GND and + LOAD - with alternate contacts.
+        status: matched
+        url: https://www.hestore.hu/prod_getfile.php?id=17126
+        use: Use pitch and approximate scale, no transfer of device code or electrical
+            ratings.
+-   checked: '2026-12-31'
+    next_check: Read actual transistor.
+    option: LR7843
+    primary: https://www.aliexpress.com/item/1005009178927930.html
+    question: Check HW-532 name for selected option
+    sources:
+    -   finding: Supports family name only.
+        match: Vistronica identifies an HW-532 PC817 LR7843.
+        status: partial
+        url: https://www.vistronica.com/modulos/modulo-mosfet-aislado-lr7843-pc817-hw-532-control-pwm-dc-detail.html
+        use: No geometry or IC confirmation for this seller.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: switch
+taxonomy_4_capital: Switch
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sw
+taxonomy_4_length_3: swi
+taxonomy_4_length_4: swit
+taxonomy_4_length_5: switc
+taxonomy_4_upper: SWITCH
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SW
+taxonomy_4_upper_length_3: SWI
+taxonomy_4_upper_length_4: SWIT
+taxonomy_4_upper_length_5: SWITC
+taxonomy_5: mosfet
+taxonomy_5_capital: Mosfet
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mo
+taxonomy_5_length_3: mos
+taxonomy_5_length_4: mosf
+taxonomy_5_length_5: mosfe
+taxonomy_5_upper: MOSFET
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MO
+taxonomy_5_upper_length_3: MOS
+taxonomy_5_upper_length_4: MOSF
+taxonomy_5_upper_length_5: MOSFE
+taxonomy_6: pwm
+taxonomy_6_capital: Pwm
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pw
+taxonomy_6_length_3: pwm
+taxonomy_6_length_4: pwm
+taxonomy_6_length_5: pwm
+taxonomy_6_upper: PWM
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PW
+taxonomy_6_upper_length_3: PWM
+taxonomy_6_upper_length_4: PWM
+taxonomy_6_upper_length_5: PWM
+taxonomy_7: hw_532
+taxonomy_7_capital: Hw 532
+taxonomy_7_first_letter: h
+taxonomy_7_first_letter_upper: H
+taxonomy_7_length_1: h
+taxonomy_7_length_2: hw
+taxonomy_7_length_3: hw_
+taxonomy_7_length_4: hw_5
+taxonomy_7_length_5: hw_53
+taxonomy_7_upper: HW_532
+taxonomy_7_upper_length_1: H
+taxonomy_7_upper_length_2: HW
+taxonomy_7_upper_length_3: HW_
+taxonomy_7_upper_length_4: HW_5
+taxonomy_7_upper_length_5: HW_53
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HW-532 optocoupler and MOSFET carrier, LR7843 option
+url_chat: ''
+variant: LR7843
+webpage_aliexpress: https://www.aliexpress.com/item/1005009178927930.html

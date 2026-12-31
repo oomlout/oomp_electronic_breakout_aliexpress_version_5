@@ -1,0 +1,650 @@
+bip_39_2_word_array:
+- worry
+- huge
+bip_39_2_word_no_space: worryhuge
+bip_39_2_word_space: worry huge
+bip_39_2_word_underscore: worry_huge
+bip_39_3_word_array:
+- worry
+- huge
+- admit
+bip_39_3_word_no_space: worryhugeadmit
+bip_39_3_word_space: worry huge admit
+bip_39_3_word_underscore: worry_huge_admit
+bip_39_4_word_array:
+- worry
+- huge
+- admit
+- card
+bip_39_4_word_no_space: worryhugeadmitcard
+bip_39_4_word_space: worry huge admit card
+bip_39_4_word_underscore: worry_huge_admit_card
+bip_39_full_array:
+- worry
+- huge
+- admit
+- card
+- wise
+- unfair
+- school
+- glad
+- treat
+- gift
+- tonight
+- rude
+bip_39_full_no_space: worryhugeadmitcardwiseunfairschoolgladtreatgifttonightrude
+bip_39_full_space: worry huge admit card wise unfair school glad treat gift tonight
+    rude
+bip_39_full_underscore: worry_huge_admit_card_wise_unfair_school_glad_treat_gift_tonight_rude
+breakout_pcb_height: 11.3
+breakout_pcb_width: 23.6
+components:
+-   item: Solder lands
+    marking: "B+ B\u2212 C\u2212"
+    quantity: 3
+    status: unmatched
+-   item: Power MOSFET
+    marking: KND2803A
+    quantity: 2
+    status: unmatched
+-   item: Protection controller
+    marking: Unread six-lead package
+    quantity: 1
+    status: unmatched
+-   item: Chip resistors and passives
+    marking: 101 and 102 visible
+    status: unmatched
+coordinate_system: "Component face, control IC at top, B+ and B\u2212 left and C\u2212\
+    \ right; X right, Y down from upper left."
+corner_radius_mm: 0
+description: Single-series lithium battery protection module with solder pads and
+    two power MOSFETs.
+directory: parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+electronics:
+    function: Single-series lithium-ion protection module.
+    matching_notes: "Markings B+, B\u2212 and C\u2212 indicate battery positive, battery\
+        \ negative and charger negative respectively according to supplementary listing."
+    unknowns: Actual controller marking, protection thresholds, continuous current,
+        heat dissipation, load connection and chemistry limits require independent
+        verification.
+geometry_evidence:
+    basis: Supplementary same-marking listing gives 23.6 x 11.3 x 3.4 mm overall;
+        PCB outline taken as 23.6 x 11.3 mm provisionally. Pad centres estimated from
+        gallery relative to outline; simple markers do not represent copper geometry.
+        PCB thickness and component envelope illustrative.
+    source: https://www.bargainbasement.club/electronics-and-smart-devices/electronic-components/battery-charging-boards/1s-qs-b401anl-20a-high-current-ternary-polymer-lithium-battery-protection-board-10a-20a-generic-product-battery-charging-boards
+    uncertainty: Verify PCB edges, pad extents and position and overall height against
+        a physical sample.
+id: electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+id_no_class: electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+id_no_size: electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+id_no_type: electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+identity_evidence: "1S 1PCS selected. Gallery 6 and panel 3 match gallery 4. One B+\
+    \ pad, B\u2212 and C\u2212, no midpoint. Seller names QS-B401ANL-20A for 1S. Gallery\
+    \ 7 is separate two-cell layout."
+intake_queue_id: N123
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 2.4
+        - 2.7
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J1
+        signals:
+        - B_POS
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 2.4
+        - 8.6
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J2
+        signals:
+        - B_NEG
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 21.2
+        - 2.7
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J3
+        signals:
+        - C_NEG
+        size_mm:
+        - 1.5
+        - 1.5
+    kind: mixed
+    land_location_note: Photos establish approximate three land locations but not
+        exact copper shapes or dimensions. Schematic contacts and drawing markers
+        only.
+    mask: Red
+    model_note: Markers and MOSFET envelopes illustrative; no manufacturing copper.
+    mounting_note: No dedicated mounting holes observed.
+    numbering: Three individual lands; study numbering only.
+    orientation: "Component face, control IC top; B+ and B\u2212 left, C\u2212 right."
+    pin_descriptions:
+        B_NEG: Battery negative pad per marking.
+        B_POS: Battery positive pad per marking; load positive connection requires
+            verification.
+        C_NEG: Charger negative pad per marking; load negative connection requires
+            verification.
+    pin_names:
+        B_NEG: "B\u2212"
+        B_POS: B+
+        C_NEG: "C\u2212"
+    pinout_note: Verify polarity, load connection and operating limits on actual board.
+    placement: Approximate locations from selected gallery; markers are not copper
+        extents.
+    row_order: "B+ B\u2212 C\u2212."
+    survey:
+    -   - Function
+        - 1S lithium battery protection
+    -   - Contacts
+        - Three separate solder lands
+    -   - Geometry
+        - Same-marking seller dimensions; contact centres estimated
+    -   - Limits
+        - Current and protection thresholds unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Title mixes channel options and current claims. Model suffix does not establish
+        safe operating limits. Reverse in gallery 2 has two positive-side pads and
+        may belong to 2S.
+    item: '1005012683640316'
+    observations:
+    - Panel 1 specifies 3.6/3.7 V polymer cell family, title Li-ion 18650. Gallery
+        6 shows KIA MOS KND2803A marking, two opposing tabs, six-lead control IC and
+        101 and 102 resistors.
+    selected_variant: 1S 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105387042 Store
+md5: fdcdd40e914fc7da303314e7cc3b925e
+md5_10: fdcdd40e91
+md5_10_upper: FDCDD40E91
+md5_5: fdcdd
+md5_5_upper: FDCDD
+md5_6: fdcdd4
+md5_6_alpha: 9wic4c
+md5_6_alpha_legacy: 9wic4
+md5_6_alpha_upper: 9WIC4C
+md5_6_upper: FDCDD4
+mounting_holes: []
+name: Electronic Breakout Power Battery Protection Lithium Ion 1S Qs B401Anl Red Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Power Battery Protection Lithium Ion 1S Qs B401Anl
+    Red Pcb Aliexpress
+name_no_size: Electronic Breakout Power Battery Protection Lithium Ion 1S Qs B401Anl
+    Red Pcb Aliexpress
+name_no_type: Electronic Breakout Power Battery Protection Lithium Ion 1S Qs B401Anl
+    Red Pcb Aliexpress
+name_proper: Electronic Breakout Power Battery Protection Lithium Ion 1S Qs B401Anl
+    Red Pcb Aliexpress
+name_space: electronic breakout power battery protection lithium ion 1s qs b401anl
+    red pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER BATTERY PROTECTION LITHIUM ION 1S QS B401ANL
+    RED PCB ALIEXPRESS
+observed_interface:
+    labels: "B+ upper left, B\u2212 lower left, C\u2212 upper right. Do not infer\
+        \ other nets."
+    reference: Gallery 6 as shown, labels upside down, control IC at top
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: worry huge admit card
+            bip_39_4_word_underscore: worry_huge_admit_card
+            breakout_pcb_height: 11.3
+            breakout_pcb_width: 23.6
+            components:
+            -   item: Solder lands
+                marking: "B+ B\u2212 C\u2212"
+                quantity: 3
+                status: unmatched
+            -   item: Power MOSFET
+                marking: KND2803A
+                quantity: 2
+                status: unmatched
+            -   item: Protection controller
+                marking: Unread six-lead package
+                quantity: 1
+                status: unmatched
+            -   item: Chip resistors and passives
+                marking: 101 and 102 visible
+                status: unmatched
+            coordinate_system: "Component face, control IC at top, B+ and B\u2212\
+                \ left and C\u2212 right; X right, Y down from upper left."
+            corner_radius_mm: 0
+            description: Single-series lithium battery protection module with solder
+                pads and two power MOSFETs.
+            directory: parts\electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+            electronics:
+                function: Single-series lithium-ion protection module.
+                matching_notes: "Markings B+, B\u2212 and C\u2212 indicate battery\
+                    \ positive, battery negative and charger negative respectively\
+                    \ according to supplementary listing."
+                unknowns: Actual controller marking, protection thresholds, continuous
+                    current, heat dissipation, load connection and chemistry limits
+                    require independent verification.
+            geometry_evidence:
+                basis: Supplementary same-marking listing gives 23.6 x 11.3 x 3.4
+                    mm overall; PCB outline taken as 23.6 x 11.3 mm provisionally.
+                    Pad centres estimated from gallery relative to outline; simple
+                    markers do not represent copper geometry. PCB thickness and component
+                    envelope illustrative.
+                source: https://www.bargainbasement.club/electronics-and-smart-devices/electronic-components/battery-charging-boards/1s-qs-b401anl-20a-high-current-ternary-polymer-lithium-battery-protection-board-10a-20a-generic-product-battery-charging-boards
+                uncertainty: Verify PCB edges, pad extents and position and overall
+                    height against a physical sample.
+            identity_evidence: "1S 1PCS selected. Gallery 6 and panel 3 match gallery\
+                \ 4. One B+ pad, B\u2212 and C\u2212, no midpoint. Seller names QS-B401ANL-20A\
+                \ for 1S. Gallery 7 is separate two-cell layout."
+            intake_queue_id: N123
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 2.4
+                    - 2.7
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J1
+                    signals:
+                    - B_POS
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 2.4
+                    - 8.6
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J2
+                    signals:
+                    - B_NEG
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 21.2
+                    - 2.7
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J3
+                    signals:
+                    - C_NEG
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                kind: mixed
+                land_location_note: Photos establish approximate three land locations
+                    but not exact copper shapes or dimensions. Schematic contacts
+                    and drawing markers only.
+                mask: Red
+                model_note: Markers and MOSFET envelopes illustrative; no manufacturing
+                    copper.
+                mounting_note: No dedicated mounting holes observed.
+                numbering: Three individual lands; study numbering only.
+                orientation: "Component face, control IC top; B+ and B\u2212 left,\
+                    \ C\u2212 right."
+                pin_descriptions:
+                    B_NEG: Battery negative pad per marking.
+                    B_POS: Battery positive pad per marking; load positive connection
+                        requires verification.
+                    C_NEG: Charger negative pad per marking; load negative connection
+                        requires verification.
+                pin_names:
+                    B_NEG: "B\u2212"
+                    B_POS: B+
+                    C_NEG: "C\u2212"
+                pinout_note: Verify polarity, load connection and operating limits
+                    on actual board.
+                placement: Approximate locations from selected gallery; markers are
+                    not copper extents.
+                row_order: "B+ B\u2212 C\u2212."
+                survey:
+                -   - Function
+                    - 1S lithium battery protection
+                -   - Contacts
+                    - Three separate solder lands
+                -   - Geometry
+                    - Same-marking seller dimensions; contact centres estimated
+                -   - Limits
+                    - Current and protection thresholds unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Title mixes channel options and current claims. Model suffix does
+                    not establish safe operating limits. Reverse in gallery 2 has
+                    two positive-side pads and may belong to 2S.
+                item: '1005012683640316'
+                observations:
+                - Panel 1 specifies 3.6/3.7 V polymer cell family, title Li-ion 18650.
+                    Gallery 6 shows KIA MOS KND2803A marking, two opposing tabs, six-lead
+                    control IC and 101 and 102 resistors.
+                selected_variant: 1S 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105387042 Store
+            md5: fdcdd40e914fc7da303314e7cc3b925e
+            md5_6_alpha: 9wic4c
+            md5_6_alpha_legacy: 9wic4
+            md5_6_alpha_upper: 9WIC4C
+            mounting_holes: []
+            name: electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+            name_proper: Electronic Breakout Power Battery Protection Lithium Ion
+                1S Qs B401Anl Red Pcb Aliexpress
+            name_space: electronic breakout power battery protection lithium ion 1s
+                qs b401anl red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER BATTERY PROTECTION LITHIUM ION 1S
+                QS B401ANL RED PCB ALIEXPRESS
+            observed_interface:
+                labels: "B+ upper left, B\u2212 lower left, C\u2212 upper right. Do\
+                    \ not infer other nets."
+                reference: Gallery 6 as shown, labels upside down, control IC at top
+            open_questions:
+            - Obtain scaled same-option front and rear views, establish pad sizes
+                and net continuity, identify control IC and verify chemistry, limits
+                and thermal constraints independently.
+            part_number_aliexpress: '1005012683640316'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012683640316.html
+            study_geometry:
+                basis: Two MOSFET boxes estimated from photographs, height illustrative.
+                    Solder land relief is only a display marker.
+                boxes:
+                -   - MOSFET1
+                    - charcoal
+                    - 8
+                    - 5.8
+                    - 0
+                    - 5
+                    - 5
+                    - 1.8
+                -   - MOSFET2
+                    - charcoal
+                    - 15
+                    - 5.8
+                    - 0
+                    - 5
+                    - 5
+                    - 1.8
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-29'
+                evidence: Selected 1S 1PCS gallery shows red QS-B401ANL-20A board
+                    with three marked pads and two KND2803A MOSFETs. Supplementary
+                    product photographs show the same layout and board marking; its
+                    dimensions are 23.6 x 11.3 x 3.4 mm overall.
+                option: 1S 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: battery_protection
+            taxonomy_5: lithium_ion
+            taxonomy_6: 1s
+            taxonomy_7: qs_b401anl
+            taxonomy_8: red_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: QS-B401ANL 1S Li-ion protection board
+            url_chat: ''
+            variant: 1S 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012683640316.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress
+open_questions:
+- Obtain scaled same-option front and rear views, establish pad sizes and net continuity,
+    identify control IC and verify chemistry, limits and thermal constraints independently.
+part_number_aliexpress: '1005012683640316'
+sources:
+    listing: https://www.aliexpress.com/item/1005012683640316.html
+study_geometry:
+    basis: Two MOSFET boxes estimated from photographs, height illustrative. Solder
+        land relief is only a display marker.
+    boxes:
+    -   - MOSFET1
+        - charcoal
+        - 8
+        - 5.8
+        - 0
+        - 5
+        - 5
+        - 1.8
+    -   - MOSFET2
+        - charcoal
+        - 15
+        - 5.8
+        - 0
+        - 5
+        - 5
+        - 1.8
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-29'
+    evidence: Selected 1S 1PCS gallery shows red QS-B401ANL-20A board with three marked
+        pads and two KND2803A MOSFETs. Supplementary product photographs show the
+        same layout and board marking; its dimensions are 23.6 x 11.3 x 3.4 mm overall.
+    option: 1S 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: battery_protection
+taxonomy_4_capital: Battery Protection
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bat
+taxonomy_4_length_4: batt
+taxonomy_4_length_5: batte
+taxonomy_4_upper: BATTERY_PROTECTION
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAT
+taxonomy_4_upper_length_4: BATT
+taxonomy_4_upper_length_5: BATTE
+taxonomy_5: lithium_ion
+taxonomy_5_capital: Lithium Ion
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lit
+taxonomy_5_length_4: lith
+taxonomy_5_length_5: lithi
+taxonomy_5_upper: LITHIUM_ION
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIT
+taxonomy_5_upper_length_4: LITH
+taxonomy_5_upper_length_5: LITHI
+taxonomy_6: 1s
+taxonomy_6_capital: 1S
+taxonomy_6_first_letter: '1'
+taxonomy_6_first_letter_upper: '1'
+taxonomy_6_length_1: '1'
+taxonomy_6_length_2: 1s
+taxonomy_6_length_3: 1s
+taxonomy_6_length_4: 1s
+taxonomy_6_length_5: 1s
+taxonomy_6_upper: 1S
+taxonomy_6_upper_length_1: '1'
+taxonomy_6_upper_length_2: 1S
+taxonomy_6_upper_length_3: 1S
+taxonomy_6_upper_length_4: 1S
+taxonomy_6_upper_length_5: 1S
+taxonomy_7: qs_b401anl
+taxonomy_7_capital: Qs B401Anl
+taxonomy_7_first_letter: q
+taxonomy_7_first_letter_upper: Q
+taxonomy_7_length_1: q
+taxonomy_7_length_2: qs
+taxonomy_7_length_3: qs_
+taxonomy_7_length_4: qs_b
+taxonomy_7_length_5: qs_b4
+taxonomy_7_upper: QS_B401ANL
+taxonomy_7_upper_length_1: Q
+taxonomy_7_upper_length_2: QS
+taxonomy_7_upper_length_3: QS_
+taxonomy_7_upper_length_4: QS_B
+taxonomy_7_upper_length_5: QS_B4
+taxonomy_8: red_pcb
+taxonomy_8_capital: Red Pcb
+taxonomy_8_first_letter: r
+taxonomy_8_first_letter_upper: R
+taxonomy_8_length_1: r
+taxonomy_8_length_2: re
+taxonomy_8_length_3: red
+taxonomy_8_length_4: red_
+taxonomy_8_length_5: red_p
+taxonomy_8_upper: RED_PCB
+taxonomy_8_upper_length_1: R
+taxonomy_8_upper_length_2: RE
+taxonomy_8_upper_length_3: RED
+taxonomy_8_upper_length_4: RED_
+taxonomy_8_upper_length_5: RED_P
+taxonomy_9: ''
+thickness_mm: 1.6
+title: QS-B401ANL 1S Li-ion protection board
+url_chat: ''
+variant: 1S 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012683640316.html

@@ -1,0 +1,784 @@
+bip_39_2_word_array:
+- mix
+- expect
+bip_39_2_word_no_space: mixexpect
+bip_39_2_word_space: mix expect
+bip_39_2_word_underscore: mix_expect
+bip_39_3_word_array:
+- mix
+- expect
+- toe
+bip_39_3_word_no_space: mixexpecttoe
+bip_39_3_word_space: mix expect toe
+bip_39_3_word_underscore: mix_expect_toe
+bip_39_4_word_array:
+- mix
+- expect
+- toe
+- early
+bip_39_4_word_no_space: mixexpecttoeearly
+bip_39_4_word_space: mix expect toe early
+bip_39_4_word_underscore: mix_expect_toe_early
+bip_39_full_array:
+- mix
+- expect
+- toe
+- early
+- will
+- demise
+- valve
+- mention
+- earth
+- energy
+- spray
+- weasel
+bip_39_full_no_space: mixexpecttoeearlywilldemisevalvementionearthenergysprayweasel
+bip_39_full_space: mix expect toe early will demise valve mention earth energy spray
+    weasel
+bip_39_full_underscore: mix_expect_toe_early_will_demise_valve_mention_earth_energy_spray_weasel
+breakout_pcb_height: 13
+breakout_pcb_width: 25
+components:
+-   item: Header
+    marking: Three straight posts
+    quantity: 1
+    status: unmatched
+-   item: Timer
+    marking: U1 NE555, eight leads
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: R2, top screw, code uncertain
+    quantity: 1
+    status: unmatched
+-   item: Disc capacitor
+    marking: C1 candidate, orange
+    quantity: 1
+    status: unmatched
+-   item: Chip capacitor
+    marking: C2 tan
+    quantity: 1
+    status: unmatched
+-   item: Resistor
+    marking: R1 102
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Single-channel test pulse source with one frequency trimmer and a three-pin
+    output and power header.
+directory: parts/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+electronics:
+    function: Single-channel test pulse source with one frequency trimmer and a three-pin
+        output and power header.
+    matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin candidate.
+        Actual lands unknown.
+    placement_assumption: Trimmer left, J1 right, C2 above timer.
+    unknowns: Verify output levels, frequency limits and power indicator.
+geometry_evidence: OKY3199-0 arrows. Front bore diameters about 27 px over a 320 px
+    width. Rear 30 px over 357 corroborates. Rear 72 px over two pitches gives 2.57
+    mm per gap, supports nominal 2.54. G8 projects the same bore pair at about 30
+    percent of board length. Square edges and 1.6 mm thickness assumed.
+hole_diameter_mm: 2.1
+id: electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+identity_evidence: Blue selected. Gallery 8 reads NE555 on U1, shows one trimmer,
+    disc capacitor and three pins. Distinct from the red two-trimmer, range-jumper
+    model. No matching pulse board found.
+intake_queue_id: N166
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header
+        label_edge: right
+        location_basis: G8 silk and matched rear joints. Posts rise from front.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 20.85
+        - 3.78
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - OUT
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two openings, purpose unknown. Edge web roughly 0.4 mm at upper
+        hole. Do not assume screw clearance.
+    numbering: Local positions in physical order.
+    orientation: Trimmer left, J1 right, C2 above timer.
+    pin_descriptions:
+        GND: Supply and signal return
+        OUT: Adjustable square wave output
+        VCC: Positive supply input
+    pinout_note: Verify output levels, frequency limits and power indicator.
+    placement: Trimmer left, J1 right, C2 above timer.
+    row_order: J1 top to bottom. Rotate clockwise for registered GND to VCC view.
+    survey:
+    -   - Timer
+        - NE555
+    -   - Duty
+        - About 50 percent
+    -   - Supply
+        - Seller 5 to 12 V
+    -   - Control
+        - Frequency trim
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller describes 31 x 22 mm and four frequency ranges under Red only. Neither
+        the red dimensions nor its frequency and duty controls are confirmed on Blue.
+    item: '2043481368'
+    observations:
+    - Blue description specifies 5 to 12 V and approximately 50% duty cycle. R1 reads
+        102. Two round mounting holes sit either side of the disc capacitor.
+    selected_variant: Blue
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Sincere Company Store
+md5: 8e0a0b8e229fb274bc44584569434bfc
+md5_10: 8e0a0b8e22
+md5_10_upper: 8E0A0B8E22
+md5_5: 8e0a0
+md5_5_upper: 8E0A0
+md5_6: 8e0a0b
+md5_6_alpha: 5jimji
+md5_6_alpha_legacy: 5jimj
+md5_6_alpha_upper: 5JIMJI
+md5_6_upper: 8E0A0B
+mounting_holes:
+-   - -4.97
+    - 5.08
+-   - -4.97
+    - -4.84
+name: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable Frequency
+    Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable
+    Frequency Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable Frequency
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable Frequency
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable Frequency
+    Blue Pcb Aliexpress
+name_space: electronic breakout output signal pulse generator ne555 adjustable frequency
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT SIGNAL PULSE GENERATOR NE555 ADJUSTABLE FREQUENCY
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    left_to_right:
+    - GND
+    - OUT
+    - VCC
+    reference: Gallery 8, component side with header below trimmer
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: mix expect toe early
+            bip_39_4_word_underscore: mix_expect_toe_early
+            breakout_pcb_height: 13
+            breakout_pcb_width: 25
+            components:
+            -   item: Header
+                marking: Three straight posts
+                quantity: 1
+                status: unmatched
+            -   item: Timer
+                marking: U1 NE555, eight leads
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: R2, top screw, code uncertain
+                quantity: 1
+                status: unmatched
+            -   item: Disc capacitor
+                marking: C1 candidate, orange
+                quantity: 1
+                status: unmatched
+            -   item: Chip capacitor
+                marking: C2 tan
+                quantity: 1
+                status: unmatched
+            -   item: Resistor
+                marking: R1 102
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Single-channel test pulse source with one frequency trimmer
+                and a three-pin output and power header.
+            directory: parts\electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+            electronics:
+                function: Single-channel test pulse source with one frequency trimmer
+                    and a three-pin output and power header.
+                matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+                    candidate. Actual lands unknown.
+                placement_assumption: Trimmer left, J1 right, C2 above timer.
+                unknowns: Verify output levels, frequency limits and power indicator.
+            geometry_evidence: OKY3199-0 arrows. Front bore diameters about 27 px
+                over a 320 px width. Rear 30 px over 357 corroborates. Rear 72 px
+                over two pitches gives 2.57 mm per gap, supports nominal 2.54. G8
+                projects the same bore pair at about 30 percent of board length. Square
+                edges and 1.6 mm thickness assumed.
+            hole_diameter_mm: 2.1
+            identity_evidence: Blue selected. Gallery 8 reads NE555 on U1, shows one
+                trimmer, disc capacitor and three pins. Distinct from the red two-trimmer,
+                range-jumper model. No matching pulse board found.
+            intake_queue_id: N166
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: G8 silk and matched rear joints. Posts rise from
+                        front.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 20.85
+                    - 3.78
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - OUT
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two openings, purpose unknown. Edge web roughly 0.4
+                    mm at upper hole. Do not assume screw clearance.
+                numbering: Local positions in physical order.
+                orientation: Trimmer left, J1 right, C2 above timer.
+                pin_descriptions:
+                    GND: Supply and signal return
+                    OUT: Adjustable square wave output
+                    VCC: Positive supply input
+                pinout_note: Verify output levels, frequency limits and power indicator.
+                placement: Trimmer left, J1 right, C2 above timer.
+                row_order: J1 top to bottom. Rotate clockwise for registered GND to
+                    VCC view.
+                survey:
+                -   - Timer
+                    - NE555
+                -   - Duty
+                    - About 50 percent
+                -   - Supply
+                    - Seller 5 to 12 V
+                -   - Control
+                    - Frequency trim
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller describes 31 x 22 mm and four frequency ranges under Red
+                    only. Neither the red dimensions nor its frequency and duty controls
+                    are confirmed on Blue.
+                item: '2043481368'
+                observations:
+                - Blue description specifies 5 to 12 V and approximately 50% duty
+                    cycle. R1 reads 102. Two round mounting holes sit either side
+                    of the disc capacitor.
+                selected_variant: Blue
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Sincere Company Store
+            md5: 8e0a0b8e229fb274bc44584569434bfc
+            md5_6_alpha: 5jimji
+            md5_6_alpha_legacy: 5jimj
+            md5_6_alpha_upper: 5JIMJI
+            mounting_holes:
+            -   - -4.97
+                - 5.08
+            -   - -4.97
+                - -4.84
+            name: electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Signal Pulse Generator Ne555 Adjustable
+                Frequency Blue Pcb Aliexpress
+            name_space: electronic breakout output signal pulse generator ne555 adjustable
+                frequency blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT SIGNAL PULSE GENERATOR NE555 ADJUSTABLE
+                FREQUENCY BLUE PCB ALIEXPRESS
+            observed_interface:
+                left_to_right:
+                - GND
+                - OUT
+                - VCC
+                reference: Gallery 8, component side with header below trimmer
+            open_questions:
+            - Verify outline, board thickness, hole and header positions, trimmer
+                and capacitor values, indicator and frequency range.
+            part_number_aliexpress: '2043481368'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 171
+                    - 256
+                    - 491
+                    - 420
+                    error_px: 3
+                    face: front
+                    image: OKY3199-0 front 671 square
+                    option: Blue
+                    points_px:
+                        H1:
+                        - 267
+                        - 274
+                        H2:
+                        - 268
+                        - 399
+                    size_mm:
+                    - 25
+                    - 13
+                    source: p1 dimensioned photo, use bores only
+                    straight_on: true
+                -   bounds_px:
+                    - 186
+                    - 267
+                    - 543
+                    - 449
+                    error_px: 3
+                    face: rear
+                    image: OKY3199-0 rear 738 square
+                    option: Blue
+                    points_px:
+                        H1:
+                        - 435
+                        - 285
+                        H2:
+                        - 435
+                        - 427
+                        J1.1:
+                        - 245
+                        - 319
+                        J1.2:
+                        - 245
+                        - 356
+                        J1.3:
+                        - 245
+                        - 391
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                    size_mm:
+                    - 25
+                    - 13
+                    source: p1 reverse with MH upright
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/2043481368.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - U1
+                    - charcoal
+                    - 14.4
+                    - 6.2
+                    - 0
+                    - 3.9
+                    - 5
+                    - 1.5
+                -   - R2
+                    - charcoal
+                    - 2.85
+                    - 6.3
+                    - 0
+                    - 4.6
+                    - 9.6
+                    - 10
+                -   - C1
+                    - amber
+                    - 7.25
+                    - 6.1
+                    - 0
+                    - 1.4
+                    - 4.3
+                    - 5
+                -   - C2
+                    - amber
+                    - 14.45
+                    - 1.85
+                    - 0
+                    - 2.4
+                    - 1.05
+                    - 0.7
+                -   - R1
+                    - charcoal
+                    - 14.45
+                    - 10.1
+                    - 0
+                    - 2.4
+                    - 1.05
+                    - 0.6
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Sincere Company Store, Blue selected. G8 Hb317e18 and G7 He953e7e
+                    show one upright trimmer, disc between openings and the GND OUT
+                    VCC row. Only the red board has a rear gallery photo.
+                - Expanded Blue text gives 5 to 12 V, roughly 50 percent duty and
+                    frequency adjustment. Indicator claimed but not identified. Red
+                    dimensions and ranges excluded.
+                option: Blue
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Measure thin bore webs, pitch and check actual rear silk.
+                option: Blue
+                primary: https://www.aliexpress.com/item/2043481368.html
+                question: Blue PCB dimensions and header joints
+                sources:
+                -   finding: 25 x 13 mm arrows at bare edges, reverse MH NE555. Square
+                        joint aligns with VCC.
+                    match: OKY3199-0 p1. Blue NE555, disc flanked by two bores, R1
+                        below U1 and C2 above, identical three labels and trimmer
+                        location. Trimmer code may differ.
+                    status: matched
+                    url: https://5.imimg.com/data5/SELLER/Doc/2023/12/372555895/LU/QC/OO/562456/ne555-frequency-adjustable-pulse-generator-module.pdf
+                    use: Outline and approximate front and rear centres only. Do not
+                        transfer component values.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: signal
+            taxonomy_5: pulse_generator
+            taxonomy_6: ne555
+            taxonomy_7: adjustable_frequency
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: NE555 adjustable square-wave generator
+            url_chat: ''
+            variant: Blue
+            webpage_aliexpress: https://www.aliexpress.com/item/2043481368.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress
+open_questions:
+- Verify outline, board thickness, hole and header positions, trimmer and capacitor
+    values, indicator and frequency range.
+part_number_aliexpress: '2043481368'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 171
+        - 256
+        - 491
+        - 420
+        error_px: 3
+        face: front
+        image: OKY3199-0 front 671 square
+        option: Blue
+        points_px:
+            H1:
+            - 267
+            - 274
+            H2:
+            - 268
+            - 399
+        size_mm:
+        - 25
+        - 13
+        source: p1 dimensioned photo, use bores only
+        straight_on: true
+    -   bounds_px:
+        - 186
+        - 267
+        - 543
+        - 449
+        error_px: 3
+        face: rear
+        image: OKY3199-0 rear 738 square
+        option: Blue
+        points_px:
+            H1:
+            - 435
+            - 285
+            H2:
+            - 435
+            - 427
+            J1.1:
+            - 245
+            - 319
+            J1.2:
+            - 245
+            - 356
+            J1.3:
+            - 245
+            - 391
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+        size_mm:
+        - 25
+        - 13
+        source: p1 reverse with MH upright
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/2043481368.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - U1
+        - charcoal
+        - 14.4
+        - 6.2
+        - 0
+        - 3.9
+        - 5
+        - 1.5
+    -   - R2
+        - charcoal
+        - 2.85
+        - 6.3
+        - 0
+        - 4.6
+        - 9.6
+        - 10
+    -   - C1
+        - amber
+        - 7.25
+        - 6.1
+        - 0
+        - 1.4
+        - 4.3
+        - 5
+    -   - C2
+        - amber
+        - 14.45
+        - 1.85
+        - 0
+        - 2.4
+        - 1.05
+        - 0.7
+    -   - R1
+        - charcoal
+        - 14.45
+        - 10.1
+        - 0
+        - 2.4
+        - 1.05
+        - 0.6
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Sincere Company Store, Blue selected. G8 Hb317e18 and G7 He953e7e show one upright
+        trimmer, disc between openings and the GND OUT VCC row. Only the red board
+        has a rear gallery photo.
+    - Expanded Blue text gives 5 to 12 V, roughly 50 percent duty and frequency adjustment.
+        Indicator claimed but not identified. Red dimensions and ranges excluded.
+    option: Blue
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Measure thin bore webs, pitch and check actual rear silk.
+    option: Blue
+    primary: https://www.aliexpress.com/item/2043481368.html
+    question: Blue PCB dimensions and header joints
+    sources:
+    -   finding: 25 x 13 mm arrows at bare edges, reverse MH NE555. Square joint aligns
+            with VCC.
+        match: OKY3199-0 p1. Blue NE555, disc flanked by two bores, R1 below U1 and
+            C2 above, identical three labels and trimmer location. Trimmer code may
+            differ.
+        status: matched
+        url: https://5.imimg.com/data5/SELLER/Doc/2023/12/372555895/LU/QC/OO/562456/ne555-frequency-adjustable-pulse-generator-module.pdf
+        use: Outline and approximate front and rear centres only. Do not transfer
+            component values.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: signal
+taxonomy_4_capital: Signal
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: si
+taxonomy_4_length_3: sig
+taxonomy_4_length_4: sign
+taxonomy_4_length_5: signa
+taxonomy_4_upper: SIGNAL
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SI
+taxonomy_4_upper_length_3: SIG
+taxonomy_4_upper_length_4: SIGN
+taxonomy_4_upper_length_5: SIGNA
+taxonomy_5: pulse_generator
+taxonomy_5_capital: Pulse Generator
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: pu
+taxonomy_5_length_3: pul
+taxonomy_5_length_4: puls
+taxonomy_5_length_5: pulse
+taxonomy_5_upper: PULSE_GENERATOR
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PU
+taxonomy_5_upper_length_3: PUL
+taxonomy_5_upper_length_4: PULS
+taxonomy_5_upper_length_5: PULSE
+taxonomy_6: ne555
+taxonomy_6_capital: Ne555
+taxonomy_6_first_letter: n
+taxonomy_6_first_letter_upper: N
+taxonomy_6_length_1: n
+taxonomy_6_length_2: ne
+taxonomy_6_length_3: ne5
+taxonomy_6_length_4: ne55
+taxonomy_6_length_5: ne555
+taxonomy_6_upper: NE555
+taxonomy_6_upper_length_1: N
+taxonomy_6_upper_length_2: NE
+taxonomy_6_upper_length_3: NE5
+taxonomy_6_upper_length_4: NE55
+taxonomy_6_upper_length_5: NE555
+taxonomy_7: adjustable_frequency
+taxonomy_7_capital: Adjustable Frequency
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: ad
+taxonomy_7_length_3: adj
+taxonomy_7_length_4: adju
+taxonomy_7_length_5: adjus
+taxonomy_7_upper: ADJUSTABLE_FREQUENCY
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AD
+taxonomy_7_upper_length_3: ADJ
+taxonomy_7_upper_length_4: ADJU
+taxonomy_7_upper_length_5: ADJUS
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: NE555 adjustable square-wave generator
+url_chat: ''
+variant: Blue
+webpage_aliexpress: https://www.aliexpress.com/item/2043481368.html

@@ -1,0 +1,702 @@
+bip_39_2_word_array:
+- rally
+- auction
+bip_39_2_word_no_space: rallyauction
+bip_39_2_word_space: rally auction
+bip_39_2_word_underscore: rally_auction
+bip_39_3_word_array:
+- rally
+- auction
+- air
+bip_39_3_word_no_space: rallyauctionair
+bip_39_3_word_space: rally auction air
+bip_39_3_word_underscore: rally_auction_air
+bip_39_4_word_array:
+- rally
+- auction
+- air
+- person
+bip_39_4_word_no_space: rallyauctionairperson
+bip_39_4_word_space: rally auction air person
+bip_39_4_word_underscore: rally_auction_air_person
+bip_39_full_array:
+- rally
+- auction
+- air
+- person
+- wink
+- item
+- material
+- park
+- pull
+- session
+- course
+- dirt
+bip_39_full_no_space: rallyauctionairpersonwinkitemmaterialparkpullsessioncoursedirt
+bip_39_full_space: rally auction air person wink item material park pull session course
+    dirt
+bip_39_full_underscore: rally_auction_air_person_wink_item_material_park_pull_session_course_dirt
+breakout_pcb_height: 20
+breakout_pcb_width: 39.8
+components:
+-   item: Micro USB connector
+    marking: USB
+    quantity: 1
+    status: unmatched
+-   item: Two-pin sockets
+    marking: SOLAR, SYS OUT, BATT IN
+    quantity: 3
+    status: unmatched
+-   item: Solder contacts
+    marking: Two pad pairs
+    quantity: 4
+    status: unmatched
+-   item: Charger IC
+    marking: CN3065 per seller
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side up, Micro USB upper left; X right, Y down.
+corner_radius_mm: 0
+description: Blue single-cell solar charging board with Micro-USB, three two-pin sockets
+    and two pairs of solder pads.
+directory: parts/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+electronics:
+    function: Solar and USB single-cell lithium charger and system output.
+    matching_notes: Seller identifies CN3065 and 500 mA maximum; chip top marking
+        not independently confirmed.
+    unknowns: Charge regulation, current, protection and system output behaviour require
+        checking.
+geometry_evidence: "Gallery 2 back view gives 39.8 \xD7 20 mm. Long side horizontal.\
+    \ Tolerance unknown. Thickness and square corners are illustrative; connector\
+    \ positions and 2 mm pitch estimated from listing image and should be checked."
+id: electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+id_no_class: electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+id_no_size: electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+id_no_type: electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+identity_evidence: "Single module. Description photos 1\u20132 read Solar Charger\
+    \ v1.0 and TB:IOTMCU. SOLAR, SYS OUT and BATT IN connectors distinguish this from\
+    \ the TP4056 USB-C board."
+intake_queue_id: N053
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Two-pin sockets
+        label_edge: left
+        location_basis: Estimated from seller photograph; confirm centres, pitch,
+            pad roles and socket part.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 5
+        - 12
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J1
+        signals:
+        - SOLAR_P
+        - SOLAR_N
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Two-pin sockets
+        label_edge: right
+        location_basis: Estimated from seller photograph; confirm centres, pitch,
+            pad roles and socket part.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 35
+        - 5
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J2
+        signals:
+        - SYS_N
+        - SYS_P
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Two-pin sockets
+        label_edge: right
+        location_basis: Estimated from seller photograph; confirm centres, pitch,
+            pad roles and socket part.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 35
+        - 13
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2
+        ref: J3
+        signals:
+        - BAT_N
+        - BAT_P
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Solder contacts
+        label_edge: bottom
+        location_basis: Estimated from seller photograph; confirm centres, pitch,
+            pad roles and socket part.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 17
+        - 18
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2
+        ref: J4
+        signals:
+        - PAD1
+        - PAD2
+        - PAD3
+        - PAD4
+    kind: mixed
+    mask: Blue
+    model_note: Micro USB is listed in inventory but its contacts and outline are
+        not modelled. Contact positions are estimates, not footprints.
+    mounting_note: No dedicated mounting holes apparent in seller pictures.
+    numbering: Socket contacts top to bottom; auxiliary pads left to right.
+    orientation: USB upper left, battery lower right.
+    pin_descriptions:
+        BAT_N: Battery negative per silkscreen.
+        BAT_P: Single-cell lithium battery positive per silkscreen.
+        PAD1: Auxiliary pad, connection unverified.
+        PAD2: Auxiliary pad, connection unverified.
+        PAD3: Auxiliary pad, connection unverified.
+        PAD4: Auxiliary pad, connection unverified.
+        SOLAR_N: Solar input negative per silkscreen.
+        SOLAR_P: Solar input positive per silkscreen.
+        SYS_N: System output negative per silkscreen.
+        SYS_P: System output positive per silkscreen; verify load sharing.
+    pin_names:
+        BAT_N: BATT -
+        BAT_P: BATT +
+        PAD1: PAD1
+        PAD2: PAD2
+        PAD3: PAD3
+        PAD4: PAD4
+        SOLAR_N: SOLAR -
+        SOLAR_P: SOLAR +
+        SYS_N: SYS -
+        SYS_P: SYS +
+    pinout_note: Verify polarity on actual unit, auxiliary pad connections and output
+        behaviour before use.
+    placement: Approximate connector locations only.
+    row_order: Solar, system, battery, auxiliary pads.
+    survey:
+    -   - Input
+        - "Solar 4.4\u20136 V or Micro USB"
+    -   - Battery
+        - 1S lithium
+    -   - Sockets
+        - Three two-pin
+    -   - Pads
+        - Connections unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - U1 short top mark does not independently identify the IC. MPPT wording and short-circuit
+        protection remain seller claims.
+    item: '1005013139397007'
+    observations:
+    - "Seller claims CN3065, 4.4\u20136 V solar input, 500 mA maximum charging and\
+        \ PH2.0 connectors. OK and CH indicator legends and two SS14 markings visible.\
+        \ No dedicated mounting holes apparent."
+    selected_variant: Single CN3065 Solar LiPo Charger
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Estardyn Flagship Store
+md5: b141dc15d1afbceda23d02ad5888c51f
+md5_10: b141dc15d1
+md5_10_upper: B141DC15D1
+md5_5: b141d
+md5_5_upper: B141D
+md5_6: b141dc
+md5_6_alpha: 6wzj0p
+md5_6_alpha_legacy: 6wzj0
+md5_6_alpha_upper: 6WZJ0P
+md5_6_upper: B141DC
+mounting_holes: []
+name: Electronic Breakout Power Battery Charger Lithium Solar Cn3065 Micro Usb Blue
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Power Battery Charger Lithium Solar Cn3065 Micro
+    Usb Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Power Battery Charger Lithium Solar Cn3065 Micro
+    Usb Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Power Battery Charger Lithium Solar Cn3065 Micro
+    Usb Blue Pcb Aliexpress
+name_proper: Electronic Breakout Power Battery Charger Lithium Solar Cn3065 Micro
+    Usb Blue Pcb Aliexpress
+name_space: electronic breakout power battery charger lithium solar cn3065 micro usb
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM SOLAR CN3065 MICRO USB
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    bottom_pads: + - | - +
+    lower_left: SOLAR + -
+    lower_right: BATT IN - +
+    reference: Panel 1 components up, USB at upper left. Socket order top to bottom
+        as printed, pads left to right.
+    upper_right: SYS OUT - +
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: rally auction air person
+            bip_39_4_word_underscore: rally_auction_air_person
+            breakout_pcb_height: 20
+            breakout_pcb_width: 39.8
+            components:
+            -   item: Micro USB connector
+                marking: USB
+                quantity: 1
+                status: unmatched
+            -   item: Two-pin sockets
+                marking: SOLAR, SYS OUT, BATT IN
+                quantity: 3
+                status: unmatched
+            -   item: Solder contacts
+                marking: Two pad pairs
+                quantity: 4
+                status: unmatched
+            -   item: Charger IC
+                marking: CN3065 per seller
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side up, Micro USB upper left; X right, Y
+                down.
+            corner_radius_mm: 0
+            description: Blue single-cell solar charging board with Micro-USB, three
+                two-pin sockets and two pairs of solder pads.
+            directory: parts\electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+            electronics:
+                function: Solar and USB single-cell lithium charger and system output.
+                matching_notes: Seller identifies CN3065 and 500 mA maximum; chip
+                    top marking not independently confirmed.
+                unknowns: Charge regulation, current, protection and system output
+                    behaviour require checking.
+            geometry_evidence: "Gallery 2 back view gives 39.8 \xD7 20 mm. Long side\
+                \ horizontal. Tolerance unknown. Thickness and square corners are\
+                \ illustrative; connector positions and 2 mm pitch estimated from\
+                \ listing image and should be checked."
+            identity_evidence: "Single module. Description photos 1\u20132 read Solar\
+                \ Charger v1.0 and TB:IOTMCU. SOLAR, SYS OUT and BATT IN connectors\
+                \ distinguish this from the TP4056 USB-C board."
+            intake_queue_id: N053
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Two-pin sockets
+                    label_edge: left
+                    location_basis: Estimated from seller photograph; confirm centres,
+                        pitch, pad roles and socket part.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 5
+                    - 12
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J1
+                    signals:
+                    - SOLAR_P
+                    - SOLAR_N
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Two-pin sockets
+                    label_edge: right
+                    location_basis: Estimated from seller photograph; confirm centres,
+                        pitch, pad roles and socket part.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 35
+                    - 5
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J2
+                    signals:
+                    - SYS_N
+                    - SYS_P
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Two-pin sockets
+                    label_edge: right
+                    location_basis: Estimated from seller photograph; confirm centres,
+                        pitch, pad roles and socket part.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 35
+                    - 13
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2
+                    ref: J3
+                    signals:
+                    - BAT_N
+                    - BAT_P
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Solder contacts
+                    label_edge: bottom
+                    location_basis: Estimated from seller photograph; confirm centres,
+                        pitch, pad roles and socket part.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 17
+                    - 18
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2
+                    ref: J4
+                    signals:
+                    - PAD1
+                    - PAD2
+                    - PAD3
+                    - PAD4
+                kind: mixed
+                mask: Blue
+                model_note: Micro USB is listed in inventory but its contacts and
+                    outline are not modelled. Contact positions are estimates, not
+                    footprints.
+                mounting_note: No dedicated mounting holes apparent in seller pictures.
+                numbering: Socket contacts top to bottom; auxiliary pads left to right.
+                orientation: USB upper left, battery lower right.
+                pin_descriptions:
+                    BAT_N: Battery negative per silkscreen.
+                    BAT_P: Single-cell lithium battery positive per silkscreen.
+                    PAD1: Auxiliary pad, connection unverified.
+                    PAD2: Auxiliary pad, connection unverified.
+                    PAD3: Auxiliary pad, connection unverified.
+                    PAD4: Auxiliary pad, connection unverified.
+                    SOLAR_N: Solar input negative per silkscreen.
+                    SOLAR_P: Solar input positive per silkscreen.
+                    SYS_N: System output negative per silkscreen.
+                    SYS_P: System output positive per silkscreen; verify load sharing.
+                pin_names:
+                    BAT_N: BATT -
+                    BAT_P: BATT +
+                    PAD1: PAD1
+                    PAD2: PAD2
+                    PAD3: PAD3
+                    PAD4: PAD4
+                    SOLAR_N: SOLAR -
+                    SOLAR_P: SOLAR +
+                    SYS_N: SYS -
+                    SYS_P: SYS +
+                pinout_note: Verify polarity on actual unit, auxiliary pad connections
+                    and output behaviour before use.
+                placement: Approximate connector locations only.
+                row_order: Solar, system, battery, auxiliary pads.
+                survey:
+                -   - Input
+                    - "Solar 4.4\u20136 V or Micro USB"
+                -   - Battery
+                    - 1S lithium
+                -   - Sockets
+                    - Three two-pin
+                -   - Pads
+                    - Connections unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - U1 short top mark does not independently identify the IC. MPPT wording
+                    and short-circuit protection remain seller claims.
+                item: '1005013139397007'
+                observations:
+                - "Seller claims CN3065, 4.4\u20136 V solar input, 500 mA maximum\
+                    \ charging and PH2.0 connectors. OK and CH indicator legends and\
+                    \ two SS14 markings visible. No dedicated mounting holes apparent."
+                selected_variant: Single CN3065 Solar LiPo Charger
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Estardyn Flagship Store
+            md5: b141dc15d1afbceda23d02ad5888c51f
+            md5_6_alpha: 6wzj0p
+            md5_6_alpha_legacy: 6wzj0
+            md5_6_alpha_upper: 6WZJ0P
+            mounting_holes: []
+            name: electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Power Battery Charger Lithium Solar Cn3065
+                Micro Usb Blue Pcb Aliexpress
+            name_space: electronic breakout power battery charger lithium solar cn3065
+                micro usb blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER BATTERY CHARGER LITHIUM SOLAR CN3065
+                MICRO USB BLUE PCB ALIEXPRESS
+            observed_interface:
+                bottom_pads: + - | - +
+                lower_left: SOLAR + -
+                lower_right: BATT IN - +
+                reference: Panel 1 components up, USB at upper left. Socket order
+                    top to bottom as printed, pads left to right.
+                upper_right: SYS OUT - +
+            open_questions:
+            - Check IC marking and charge network, connector pitch, pin-one numbering,
+                pad functions, USB tabs and projection. Verify manual revision.
+            part_number_aliexpress: '1005013139397007'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sc1864e48ac744cf0a4e9657452563b06f.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005013139397007.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: "Live Estardyn listing shows blue Solar Charger v1.0, Micro\
+                    \ USB, SOLAR, SYS OUT, BATT IN and two pairs of pads. The photographed\
+                    \ panel states 4.4\u20136 V input and 1S 3.7 V battery."
+                option: Single CN3065 Solar LiPo Charger
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: battery_charger
+            taxonomy_5: lithium
+            taxonomy_6: solar
+            taxonomy_7: cn3065
+            taxonomy_8: micro_usb
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: CN3065 Solar Charger V1.0
+            url_chat: ''
+            variant: Single CN3065 Solar LiPo Charger
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013139397007.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_battery_charger_lithium_solar_cn3065_micro_usb_blue_pcb_aliexpress
+open_questions:
+- Check IC marking and charge network, connector pitch, pin-one numbering, pad functions,
+    USB tabs and projection. Verify manual revision.
+part_number_aliexpress: '1005013139397007'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sc1864e48ac744cf0a4e9657452563b06f.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005013139397007.html
+study_review:
+    checked: '2026-12-29'
+    evidence: "Live Estardyn listing shows blue Solar Charger v1.0, Micro USB, SOLAR,\
+        \ SYS OUT, BATT IN and two pairs of pads. The photographed panel states 4.4\u2013\
+        6 V input and 1S 3.7 V battery."
+    option: Single CN3065 Solar LiPo Charger
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: battery_charger
+taxonomy_4_capital: Battery Charger
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bat
+taxonomy_4_length_4: batt
+taxonomy_4_length_5: batte
+taxonomy_4_upper: BATTERY_CHARGER
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAT
+taxonomy_4_upper_length_4: BATT
+taxonomy_4_upper_length_5: BATTE
+taxonomy_5: lithium
+taxonomy_5_capital: Lithium
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lit
+taxonomy_5_length_4: lith
+taxonomy_5_length_5: lithi
+taxonomy_5_upper: LITHIUM
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIT
+taxonomy_5_upper_length_4: LITH
+taxonomy_5_upper_length_5: LITHI
+taxonomy_6: solar
+taxonomy_6_capital: Solar
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: so
+taxonomy_6_length_3: sol
+taxonomy_6_length_4: sola
+taxonomy_6_length_5: solar
+taxonomy_6_upper: SOLAR
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SO
+taxonomy_6_upper_length_3: SOL
+taxonomy_6_upper_length_4: SOLA
+taxonomy_6_upper_length_5: SOLAR
+taxonomy_7: cn3065
+taxonomy_7_capital: Cn3065
+taxonomy_7_first_letter: c
+taxonomy_7_first_letter_upper: C
+taxonomy_7_length_1: c
+taxonomy_7_length_2: cn
+taxonomy_7_length_3: cn3
+taxonomy_7_length_4: cn30
+taxonomy_7_length_5: cn306
+taxonomy_7_upper: CN3065
+taxonomy_7_upper_length_1: C
+taxonomy_7_upper_length_2: CN
+taxonomy_7_upper_length_3: CN3
+taxonomy_7_upper_length_4: CN30
+taxonomy_7_upper_length_5: CN306
+taxonomy_8: micro_usb
+taxonomy_8_capital: Micro Usb
+taxonomy_8_first_letter: m
+taxonomy_8_first_letter_upper: M
+taxonomy_8_length_1: m
+taxonomy_8_length_2: mi
+taxonomy_8_length_3: mic
+taxonomy_8_length_4: micr
+taxonomy_8_length_5: micro
+taxonomy_8_upper: MICRO_USB
+taxonomy_8_upper_length_1: M
+taxonomy_8_upper_length_2: MI
+taxonomy_8_upper_length_3: MIC
+taxonomy_8_upper_length_4: MICR
+taxonomy_8_upper_length_5: MICRO
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: CN3065 Solar Charger V1.0
+url_chat: ''
+variant: Single CN3065 Solar LiPo Charger
+webpage_aliexpress: https://www.aliexpress.com/item/1005013139397007.html
