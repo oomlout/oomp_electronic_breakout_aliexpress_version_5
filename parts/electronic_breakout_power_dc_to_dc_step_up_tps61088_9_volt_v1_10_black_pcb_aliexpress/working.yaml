@@ -1,0 +1,1400 @@
+bip_39_2_word_array:
+- wisdom
+- stone
+bip_39_2_word_no_space: wisdomstone
+bip_39_2_word_space: wisdom stone
+bip_39_2_word_underscore: wisdom_stone
+bip_39_3_word_array:
+- wisdom
+- stone
+- dismiss
+bip_39_3_word_no_space: wisdomstonedismiss
+bip_39_3_word_space: wisdom stone dismiss
+bip_39_3_word_underscore: wisdom_stone_dismiss
+bip_39_4_word_array:
+- wisdom
+- stone
+- dismiss
+- village
+bip_39_4_word_no_space: wisdomstonedismissvillage
+bip_39_4_word_space: wisdom stone dismiss village
+bip_39_4_word_underscore: wisdom_stone_dismiss_village
+bip_39_full_array:
+- wisdom
+- stone
+- dismiss
+- village
+- rookie
+- small
+- used
+- myth
+- rotate
+- fee
+- cause
+- pencil
+bip_39_full_no_space: wisdomstonedismissvillagerookiesmallusedmythrotatefeecausepencil
+bip_39_full_space: wisdom stone dismiss village rookie small used myth rotate fee
+    cause pencil
+bip_39_full_underscore: wisdom_stone_dismiss_village_rookie_small_used_myth_rotate_fee_cause_pencil
+breakout_pcb_height: 22
+breakout_pcb_width: 40
+components:
+-   item: Solder lands
+    marking: Four power, six preset, ADJ and PWM pairs
+    quantity: 14
+    status: unmatched
+-   item: Inductor
+    marking: 1R0
+    quantity: 1
+    status: unmatched
+-   item: Converter
+    marking: TPS61088 per seller
+    quantity: 1
+    status: unmatched
+-   item: Capacitors
+    marking: Two groups of four large chips
+    quantity: 8
+    status: unmatched
+-   item: Passives
+    marking: Feedback network
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Black boost converter with a 1R0 inductor, solder-selectable output and
+    four corner power pads.
+directory: parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+electronics:
+    function: Black boost converter with a 1R0 inductor, solder-selectable output
+        and four corner power pads.
+    matching_notes: 9V solder obscures gap. Infer paired centres from adjacent rows.
+        No threshold or rating asserted.
+    placement_assumption: 1R0 left, preset pairs at top.
+    unknowns: Verify bridge state, PWM, limits and pad sizes.
+geometry_evidence: D1 nominal arrows. G2 lower 9V geometry checked against VIN to
+    VOUT span projected from G7 at 600 square, corners 77 341 / 389 140 / 516 273
+    / 202 477. Centres 95 340 and 387 153. FR4 assumed 1.6 thick. No tolerance.
+id: electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+id_no_class: electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+id_no_size: electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+id_no_type: electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+identity_evidence: Make you surprise Store 9V selection. G7 shows a solder bridge
+    at 9V between the open 5V and 12V pairs. D5 reads V1.10 and DC-DC. Preset bank
+    and pad arrangement distinguish the trimmer-based MT3608, SX1308 and XL6019 boards.
+intake_queue_id: N249
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.44
+        - 1.17
+        pads:
+        - 1
+        pitch_mm: 2.3
+        ref: J1
+        signals:
+        - VIN
+        size_mm:
+        - 2.3
+        - 2.05
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.26
+        - 20.79
+        pads:
+        - 1
+        pitch_mm: 2.3
+        ref: J2
+        signals:
+        - GI
+        size_mm:
+        - 2.3
+        - 2.05
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 38.6
+        - 1.36
+        pads:
+        - 1
+        pitch_mm: 2.3
+        ref: J3
+        signals:
+        - VO
+        size_mm:
+        - 2.3
+        - 2.05
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 38.65
+        - 20.76
+        pads:
+        - 1
+        pitch_mm: 2.3
+        ref: J4
+        signals:
+        - GO
+        size_mm:
+        - 2.3
+        - 2.05
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 28.41
+        - 5.86
+        pads:
+        - 1
+        pitch_mm: 1.4
+        ref: J5
+        signals:
+        - A1
+        size_mm:
+        - 1.4
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 30.83
+        - 5.92
+        pads:
+        - 1
+        pitch_mm: 1.4
+        ref: J6
+        signals:
+        - A2
+        size_mm:
+        - 1.4
+        - 1.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 37.58
+        - 13.11
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J7
+        signals:
+        - W1
+        size_mm:
+        - 0.8
+        - 0.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 39.41
+        - 13.14
+        pads:
+        - 1
+        pitch_mm: 0.8
+        ref: J8
+        signals:
+        - W2
+        size_mm:
+        - 0.8
+        - 0.8
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 21.89
+        - 0.39
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J9
+        signals:
+        - V5A
+        size_mm:
+        - 1.44
+        - 0.58
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 21.89
+        - 1.38
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J10
+        signals:
+        - V5B
+        size_mm:
+        - 1.44
+        - 0.58
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 24.34
+        - 0.46
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J11
+        signals:
+        - V9A
+        size_mm:
+        - 1.44
+        - 0.58
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 24.34
+        - 1.45
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J12
+        signals:
+        - V9B
+        size_mm:
+        - 1.44
+        - 0.58
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 26.78
+        - 0.37
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J13
+        signals:
+        - V12A
+        size_mm:
+        - 1.44
+        - 0.58
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 26.78
+        - 1.36
+        pads:
+        - 1
+        pitch_mm: 1.44
+        ref: J14
+        signals:
+        - V12B
+        size_mm:
+        - 1.44
+        - 0.58
+    kind: mixed
+    land_location_note: G2 lower and G7 front copper centres. Approximate exposed
+        sizes. 9V sites estimated under solder.
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Corner holes are electrical. No clear mounts.
+    numbering: Local positions in physical order.
+    orientation: 1R0 left, preset pairs at top.
+    pin_descriptions:
+        A1: ADJ left site
+        A2: ADJ right site
+        GI: Input ground
+        GO: Output ground
+        V12A: 12V upper open
+        V12B: 12V lower open
+        V5A: 5V upper open
+        V5B: 5V lower open
+        V9A: 9V upper linked
+        V9B: 9V lower linked
+        VIN: Supply input
+        VO: Boost output
+        W1: PWM inner site
+        W2: PWM outer site
+    pin_names:
+        GI: GND
+        GO: GND
+        VO: VOUT
+    pinout_note: Verify bridge state, PWM, limits and pad sizes.
+    placement: 1R0 left, preset pairs at top.
+    row_order: Left and right down then ADJ PWM and presets.
+    survey:
+    -   - Board
+        - V1.10
+    -   - Bridge
+        - 9V shown
+    -   - Coil
+        - 1R0
+    -   - Mask
+        - Black
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - D1 and recovered D2 are shared images showing the 5V bridge. Preserve the selected
+        G7 9V link state.
+    item: '1005012956781508'
+    observations:
+    - G7 with 1R0 at left and presets along top. VIN and GND left, VOUT and GND right.
+        PWM pair near output, ADJ pair near presets. No separate mounting bores visible.
+    - Seller specifies FR-4. Rear VIN markings and performance claims remain unverified.
+        Main IC identified by listing, package code indistinct.
+    selected_variant: 9V
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing. Enlarged
+        gallery photographs saved individually via browser.
+    store: Make you surprise Store
+md5: fc5ac8fd7a0bbd98fbf494bc2a909251
+md5_10: fc5ac8fd7a
+md5_10_upper: FC5AC8FD7A
+md5_5: fc5ac
+md5_5_upper: FC5AC
+md5_6: fc5ac8
+md5_6_alpha: 9uh1kt
+md5_6_alpha_legacy: 9uh1k
+md5_6_alpha_upper: 9UH1KT
+md5_6_upper: FC5AC8
+mounting_holes: []
+name: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt V1 10 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt V1 10 Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt V1 10 Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt V1 10 Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt V1 10 Black
+    Pcb Aliexpress
+name_space: electronic breakout power dc to dc step up tps61088 9 volt v1 10 black
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER DC TO DC STEP UP TPS61088 9 VOLT V1 10 BLACK
+    PCB ALIEXPRESS
+observed_interface:
+    bridged: 9V
+    left:
+    - VIN
+    - GND
+    presets:
+    - 5V
+    - 9V
+    - 12V
+    reference: G7 top face with preset row at top
+    right:
+    - VOUT
+    - GND
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: wisdom stone dismiss village
+            bip_39_4_word_underscore: wisdom_stone_dismiss_village
+            breakout_pcb_height: 22
+            breakout_pcb_width: 40
+            components:
+            -   item: Solder lands
+                marking: Four power, six preset, ADJ and PWM pairs
+                quantity: 14
+                status: unmatched
+            -   item: Inductor
+                marking: 1R0
+                quantity: 1
+                status: unmatched
+            -   item: Converter
+                marking: TPS61088 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors
+                marking: Two groups of four large chips
+                quantity: 8
+                status: unmatched
+            -   item: Passives
+                marking: Feedback network
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Black boost converter with a 1R0 inductor, solder-selectable
+                output and four corner power pads.
+            directory: parts\electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+            electronics:
+                function: Black boost converter with a 1R0 inductor, solder-selectable
+                    output and four corner power pads.
+                matching_notes: 9V solder obscures gap. Infer paired centres from
+                    adjacent rows. No threshold or rating asserted.
+                placement_assumption: 1R0 left, preset pairs at top.
+                unknowns: Verify bridge state, PWM, limits and pad sizes.
+            geometry_evidence: D1 nominal arrows. G2 lower 9V geometry checked against
+                VIN to VOUT span projected from G7 at 600 square, corners 77 341 /
+                389 140 / 516 273 / 202 477. Centres 95 340 and 387 153. FR4 assumed
+                1.6 thick. No tolerance.
+            identity_evidence: Make you surprise Store 9V selection. G7 shows a solder
+                bridge at 9V between the open 5V and 12V pairs. D5 reads V1.10 and
+                DC-DC. Preset bank and pad arrangement distinguish the trimmer-based
+                MT3608, SX1308 and XL6019 boards.
+            intake_queue_id: N249
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.44
+                    - 1.17
+                    pads:
+                    - 1
+                    pitch_mm: 2.3
+                    ref: J1
+                    signals:
+                    - VIN
+                    size_mm:
+                    - 2.3
+                    - 2.05
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.26
+                    - 20.79
+                    pads:
+                    - 1
+                    pitch_mm: 2.3
+                    ref: J2
+                    signals:
+                    - GI
+                    size_mm:
+                    - 2.3
+                    - 2.05
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 38.6
+                    - 1.36
+                    pads:
+                    - 1
+                    pitch_mm: 2.3
+                    ref: J3
+                    signals:
+                    - VO
+                    size_mm:
+                    - 2.3
+                    - 2.05
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 38.65
+                    - 20.76
+                    pads:
+                    - 1
+                    pitch_mm: 2.3
+                    ref: J4
+                    signals:
+                    - GO
+                    size_mm:
+                    - 2.3
+                    - 2.05
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 28.41
+                    - 5.86
+                    pads:
+                    - 1
+                    pitch_mm: 1.4
+                    ref: J5
+                    signals:
+                    - A1
+                    size_mm:
+                    - 1.4
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 30.83
+                    - 5.92
+                    pads:
+                    - 1
+                    pitch_mm: 1.4
+                    ref: J6
+                    signals:
+                    - A2
+                    size_mm:
+                    - 1.4
+                    - 1.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 37.58
+                    - 13.11
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J7
+                    signals:
+                    - W1
+                    size_mm:
+                    - 0.8
+                    - 0.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 39.41
+                    - 13.14
+                    pads:
+                    - 1
+                    pitch_mm: 0.8
+                    ref: J8
+                    signals:
+                    - W2
+                    size_mm:
+                    - 0.8
+                    - 0.8
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 21.89
+                    - 0.39
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J9
+                    signals:
+                    - V5A
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 21.89
+                    - 1.38
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J10
+                    signals:
+                    - V5B
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 24.34
+                    - 0.46
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J11
+                    signals:
+                    - V9A
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 24.34
+                    - 1.45
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J12
+                    signals:
+                    - V9B
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 26.78
+                    - 0.37
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J13
+                    signals:
+                    - V12A
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 26.78
+                    - 1.36
+                    pads:
+                    - 1
+                    pitch_mm: 1.44
+                    ref: J14
+                    signals:
+                    - V12B
+                    size_mm:
+                    - 1.44
+                    - 0.58
+                kind: mixed
+                land_location_note: G2 lower and G7 front copper centres. Approximate
+                    exposed sizes. 9V sites estimated under solder.
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Corner holes are electrical. No clear mounts.
+                numbering: Local positions in physical order.
+                orientation: 1R0 left, preset pairs at top.
+                pin_descriptions:
+                    A1: ADJ left site
+                    A2: ADJ right site
+                    GI: Input ground
+                    GO: Output ground
+                    V12A: 12V upper open
+                    V12B: 12V lower open
+                    V5A: 5V upper open
+                    V5B: 5V lower open
+                    V9A: 9V upper linked
+                    V9B: 9V lower linked
+                    VIN: Supply input
+                    VO: Boost output
+                    W1: PWM inner site
+                    W2: PWM outer site
+                pin_names:
+                    GI: GND
+                    GO: GND
+                    VO: VOUT
+                pinout_note: Verify bridge state, PWM, limits and pad sizes.
+                placement: 1R0 left, preset pairs at top.
+                row_order: Left and right down then ADJ PWM and presets.
+                survey:
+                -   - Board
+                    - V1.10
+                -   - Bridge
+                    - 9V shown
+                -   - Coil
+                    - 1R0
+                -   - Mask
+                    - Black
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - D1 and recovered D2 are shared images showing the 5V bridge. Preserve
+                    the selected G7 9V link state.
+                item: '1005012956781508'
+                observations:
+                - G7 with 1R0 at left and presets along top. VIN and GND left, VOUT
+                    and GND right. PWM pair near output, ADJ pair near presets. No
+                    separate mounting bores visible.
+                - Seller specifies FR-4. Rear VIN markings and performance claims
+                    remain unverified. Main IC identified by listing, package code
+                    indistinct.
+                selected_variant: 9V
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing. Enlarged gallery photographs saved individually via
+                    browser.
+                store: Make you surprise Store
+            md5: fc5ac8fd7a0bbd98fbf494bc2a909251
+            md5_6_alpha: 9uh1kt
+            md5_6_alpha_legacy: 9uh1k
+            md5_6_alpha_upper: 9UH1KT
+            mounting_holes: []
+            name: electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+            name_proper: Electronic Breakout Power Dc To Dc Step Up Tps61088 9 Volt
+                V1 10 Black Pcb Aliexpress
+            name_space: electronic breakout power dc to dc step up tps61088 9 volt
+                v1 10 black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER DC TO DC STEP UP TPS61088 9 VOLT
+                V1 10 BLACK PCB ALIEXPRESS
+            observed_interface:
+                bridged: 9V
+                left:
+                - VIN
+                - GND
+                presets:
+                - 5V
+                - 9V
+                - 12V
+                reference: G7 top face with preset row at top
+                right:
+                - VOUT
+                - GND
+            open_questions:
+            - Check controller code and preset continuity, feedback and PWM functions,
+                pads, board thickness and inductor clearance.
+            part_number_aliexpress: '1005012956781508'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 247
+                        - 479
+                    -   - 589
+                        - 472
+                    -   - 591
+                        - 632
+                    -   - 243
+                        - 637
+                    error_px: 2
+                    face: front
+                    image: G2 native 800 lower
+                    option: 9V
+                    plane:
+                        check_span_mm: 37.34
+                        check_span_px:
+                        -   - 259
+                            - 487
+                        -   - 577
+                            - 482
+                        max_error_mm: 0.55
+                        mm:
+                        -   - 0
+                            - 0
+                        -   - 40
+                            - 0
+                        -   - 40
+                            - 22
+                        -   - 0
+                            - 22
+                        px: *id001
+                    points_px:
+                        J1.1:
+                        - 259
+                        - 487
+                        J10.1:
+                        - 433
+                        - 485
+                        J11.1:
+                        - 454
+                        - 478
+                        J12.1:
+                        - 454
+                        - 485
+                        J13.1:
+                        - 475
+                        - 477
+                        J14.1:
+                        - 475
+                        - 484
+                        J2.1:
+                        - 254
+                        - 628
+                        J3.1:
+                        - 577
+                        - 482
+                        J4.1:
+                        - 579
+                        - 623
+                        J5.1:
+                        - 489
+                        - 516
+                        J6.1:
+                        - 510
+                        - 516
+                        J7.1:
+                        - 569
+                        - 567
+                        J8.1:
+                        - 585
+                        - 567
+                        J9.1:
+                        - 433
+                        - 478
+                    source: D1 size. G7 cross-view power pad span check.
+            seller_manual:
+                status: Generic single page mentioning preset selection. No model,
+                    mechanical data or validated pinout.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sc19474eb1e5446289ec60276580eb375y.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012956781508.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - 1R0
+                    - charcoal
+                    - 12.46
+                    - 6
+                    - 0
+                    - 10.4
+                    - 10.3
+                    - 4.5
+                -   - Controller
+                    - charcoal
+                    - 23.91
+                    - 16.4
+                    - 0
+                    - 4
+                    - 4.5
+                    - 1
+                -   - C0
+                    - amber
+                    - 6.8
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C1
+                    - amber
+                    - 9.27
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C2
+                    - amber
+                    - 11.74
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C3
+                    - amber
+                    - 14.22
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C4
+                    - amber
+                    - 28.28
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C5
+                    - amber
+                    - 30.72
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C6
+                    - amber
+                    - 33.15
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                -   - C7
+                    - amber
+                    - 35.59
+                    - 18.6
+                    - 0
+                    - 1.9
+                    - 4.1
+                    - 1.9
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Make you surprise Store 9V selected G7 S148e3a3a4b3. Centre bridge
+                    also G2 Sd9138c3a8fd bottom board. D1 S887e71299ee same outline
+                    but 5V. D5 Sf628232f735 V1.10. FR-4 per seller. Generic PDF excluded.
+                option: 9V
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: dc_to_dc
+            taxonomy_5: step_up
+            taxonomy_6: tps61088
+            taxonomy_7: 9_volt
+            taxonomy_8: v1_10
+            taxonomy_9: black_pcb
+            thickness_mm: 1.6
+            title: TPS61088 step-up board, 9 V option
+            url_chat: ''
+            variant: 9V
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012956781508.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress
+open_questions:
+- Check controller code and preset continuity, feedback and PWM functions, pads, board
+    thickness and inductor clearance.
+part_number_aliexpress: '1005012956781508'
+photo_metrology:
+    views:
+    -   bounds_px: &id002
+        -   - 247
+            - 479
+        -   - 589
+            - 472
+        -   - 591
+            - 632
+        -   - 243
+            - 637
+        error_px: 2
+        face: front
+        image: G2 native 800 lower
+        option: 9V
+        plane:
+            check_span_mm: 37.34
+            check_span_px:
+            -   - 259
+                - 487
+            -   - 577
+                - 482
+            max_error_mm: 0.55
+            mm:
+            -   - 0
+                - 0
+            -   - 40
+                - 0
+            -   - 40
+                - 22
+            -   - 0
+                - 22
+            px: *id002
+        points_px:
+            J1.1:
+            - 259
+            - 487
+            J10.1:
+            - 433
+            - 485
+            J11.1:
+            - 454
+            - 478
+            J12.1:
+            - 454
+            - 485
+            J13.1:
+            - 475
+            - 477
+            J14.1:
+            - 475
+            - 484
+            J2.1:
+            - 254
+            - 628
+            J3.1:
+            - 577
+            - 482
+            J4.1:
+            - 579
+            - 623
+            J5.1:
+            - 489
+            - 516
+            J6.1:
+            - 510
+            - 516
+            J7.1:
+            - 569
+            - 567
+            J8.1:
+            - 585
+            - 567
+            J9.1:
+            - 433
+            - 478
+        source: D1 size. G7 cross-view power pad span check.
+seller_manual:
+    status: Generic single page mentioning preset selection. No model, mechanical
+        data or validated pinout.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sc19474eb1e5446289ec60276580eb375y.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012956781508.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - 1R0
+        - charcoal
+        - 12.46
+        - 6
+        - 0
+        - 10.4
+        - 10.3
+        - 4.5
+    -   - Controller
+        - charcoal
+        - 23.91
+        - 16.4
+        - 0
+        - 4
+        - 4.5
+        - 1
+    -   - C0
+        - amber
+        - 6.8
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C1
+        - amber
+        - 9.27
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C2
+        - amber
+        - 11.74
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C3
+        - amber
+        - 14.22
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C4
+        - amber
+        - 28.28
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C5
+        - amber
+        - 30.72
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C6
+        - amber
+        - 33.15
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    -   - C7
+        - amber
+        - 35.59
+        - 18.6
+        - 0
+        - 1.9
+        - 4.1
+        - 1.9
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Make you surprise Store 9V selected G7 S148e3a3a4b3. Centre bridge also G2 Sd9138c3a8fd
+        bottom board. D1 S887e71299ee same outline but 5V. D5 Sf628232f735 V1.10.
+        FR-4 per seller. Generic PDF excluded.
+    option: 9V
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: dc_to_dc
+taxonomy_4_capital: Dc To Dc
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: dc
+taxonomy_4_length_3: dc_
+taxonomy_4_length_4: dc_t
+taxonomy_4_length_5: dc_to
+taxonomy_4_upper: DC_TO_DC
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DC
+taxonomy_4_upper_length_3: DC_
+taxonomy_4_upper_length_4: DC_T
+taxonomy_4_upper_length_5: DC_TO
+taxonomy_5: step_up
+taxonomy_5_capital: Step Up
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: st
+taxonomy_5_length_3: ste
+taxonomy_5_length_4: step
+taxonomy_5_length_5: step_
+taxonomy_5_upper: STEP_UP
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: ST
+taxonomy_5_upper_length_3: STE
+taxonomy_5_upper_length_4: STEP
+taxonomy_5_upper_length_5: STEP_
+taxonomy_6: tps61088
+taxonomy_6_capital: Tps61088
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: tp
+taxonomy_6_length_3: tps
+taxonomy_6_length_4: tps6
+taxonomy_6_length_5: tps61
+taxonomy_6_upper: TPS61088
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TP
+taxonomy_6_upper_length_3: TPS
+taxonomy_6_upper_length_4: TPS6
+taxonomy_6_upper_length_5: TPS61
+taxonomy_7: 9_volt
+taxonomy_7_capital: 9 Volt
+taxonomy_7_first_letter: '9'
+taxonomy_7_first_letter_upper: '9'
+taxonomy_7_length_1: '9'
+taxonomy_7_length_2: '9_'
+taxonomy_7_length_3: 9_v
+taxonomy_7_length_4: 9_vo
+taxonomy_7_length_5: 9_vol
+taxonomy_7_upper: 9_VOLT
+taxonomy_7_upper_length_1: '9'
+taxonomy_7_upper_length_2: '9_'
+taxonomy_7_upper_length_3: 9_V
+taxonomy_7_upper_length_4: 9_VO
+taxonomy_7_upper_length_5: 9_VOL
+taxonomy_8: v1_10
+taxonomy_8_capital: V1.10
+taxonomy_8_first_letter: v
+taxonomy_8_first_letter_upper: V
+taxonomy_8_length_1: v
+taxonomy_8_length_2: v1
+taxonomy_8_length_3: v1_
+taxonomy_8_length_4: v1_1
+taxonomy_8_length_5: v1_10
+taxonomy_8_upper: V1_10
+taxonomy_8_upper_length_1: V
+taxonomy_8_upper_length_2: V1
+taxonomy_8_upper_length_3: V1_
+taxonomy_8_upper_length_4: V1_1
+taxonomy_8_upper_length_5: V1_10
+taxonomy_9: black_pcb
+taxonomy_9_capital: Black Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: bla
+taxonomy_9_length_4: blac
+taxonomy_9_length_5: black
+taxonomy_9_upper: BLACK_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLA
+taxonomy_9_upper_length_4: BLAC
+taxonomy_9_upper_length_5: BLACK
+thickness_mm: 1.6
+title: TPS61088 step-up board, 9 V option
+url_chat: ''
+variant: 9V
+webpage_aliexpress: https://www.aliexpress.com/item/1005012956781508.html

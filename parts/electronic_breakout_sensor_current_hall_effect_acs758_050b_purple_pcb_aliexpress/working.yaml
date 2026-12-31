@@ -1,0 +1,879 @@
+bip_39_2_word_array:
+- boat
+- waste
+bip_39_2_word_no_space: boatwaste
+bip_39_2_word_space: boat waste
+bip_39_2_word_underscore: boat_waste
+bip_39_3_word_array:
+- boat
+- waste
+- solve
+bip_39_3_word_no_space: boatwastesolve
+bip_39_3_word_space: boat waste solve
+bip_39_3_word_underscore: boat_waste_solve
+bip_39_4_word_array:
+- boat
+- waste
+- solve
+- usual
+bip_39_4_word_no_space: boatwastesolveusual
+bip_39_4_word_space: boat waste solve usual
+bip_39_4_word_underscore: boat_waste_solve_usual
+bip_39_full_array:
+- boat
+- waste
+- solve
+- usual
+- slogan
+- wish
+- panda
+- visual
+- three
+- town
+- pudding
+- tail
+bip_39_full_no_space: boatwastesolveusualsloganwishpandavisualthreetownpuddingtail
+bip_39_full_space: boat waste solve usual slogan wish panda visual three town pudding
+    tail
+bip_39_full_underscore: boat_waste_solve_usual_slogan_wish_panda_visual_three_town_pudding_tail
+breakout_pcb_height: 38.22
+breakout_pcb_width: 18.03
+components:
+-   item: Primary pair
+    marking: Large plated ring pair
+    quantity: 1
+    status: unmatched
+-   item: Header
+    marking: Loose straight four pin
+    quantity: 1
+    status: unmatched
+-   item: Hall sensor
+    marking: ACS758, probable 050B
+    quantity: 1
+    status: unmatched
+-   item: Rear IC
+    marking: 2272C, eight leads, conditioning candidate
+    quantity: 1
+    status: unmatched
+-   item: Rear passives
+    marking: Tan capacitors and chip resistors
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: Pale rear chip candidate
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Purple Hall sensor carrier with a pair of large current pads, two output
+    legends and a loose four-pin strip.
+directory: parts/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+electronics:
+    function: Purple Hall sensor carrier with a pair of large current pads, two output
+        legends and a loose four-pin strip.
+    matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin candidate.
+        Loose hardware, no verified drill or current land footprint.
+    placement_assumption: Current lands up, ACS758 front, four signal positions below.
+    unknowns: Check OU1 and OU2 roles, ratings, isolation and edge web.
+geometry_evidence: "Description item 15 states 38.22 \xD7 18.03 mm. Long axis vertical\
+    \ with IP pair at top. Nominal board dimensions, tolerances unknown. Project G1\
+    \ and G2 independently. G2 IP- predicts G1 at 6.49,4.37. G1 right bore predicts\
+    \ G2 at 2.14,32.35 before rear reflection. Allow 0.6 mm joint discrepancy for\
+    \ about 4 px per face on angled 13 px/mm images. Largest discrepancy about 0.45\
+    \ mm. Use G1. Four-way span 7.81 vs G2 7.68, choose nominal 7.62 with centred\
+    \ row. Projected upper rim span at left bore about 3.36, estimate 3.25. Left edge\
+    \ web about 0.31, comparable to reading error. Heavy connection rings approximately\
+    \ 4.3 mm OD and 2.2 mm opening. Assume 1.6 laminate, square corners."
+hole_diameter_mm: 3.25
+id: electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+identity_evidence: Changed 100A to 50A and verified readback. Gallery 1 shows ACS758
+    with a faint 050B suffix, two large metal conductor legs and an eight-lead device
+    on reverse in gallery 2. Distinct from the blue ACS712 screw-terminal module.
+intake_queue_id: N178
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Primary pair
+        label_edge: top
+        location_basis: Large front annuli, G2 reflected.
+        location_only: true
+        marker_mm: 4.1
+        pad1_mm:
+        - 6.5
+        - 4.08
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.11
+        ref: J1
+        signals:
+        - IP-
+        - IP+
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: Loose strip and four G1 solder sites.
+        location_only: true
+        marker_mm: 1.55
+        pad1_mm:
+        - 5.03
+        - 36.91
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VCC
+        - GND
+        - OU1
+        - OU2
+    kind: mixed
+    mask: Purple
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two lower bores near edges. Check web and isolation before using
+        hardware.
+    numbering: Local positions in physical order.
+    orientation: Current lands up, ACS758 front, four signal positions below.
+    pin_descriptions:
+        GND: Signal return
+        IP+: Primary positive terminal
+        IP-: Primary negative terminal
+        OU1: Output one, transfer unknown
+        OU2: Output two, transfer unknown
+        VCC: Signal supply input
+    pinout_note: Check OU1 and OU2 roles, ratings, isolation and edge web.
+    placement: Current lands up, ACS758 front, four signal positions below.
+    row_order: Current pair then signal row left to right.
+    survey:
+    -   - Sensor
+        - ACS758
+    -   - Option
+        - 50A seller label
+    -   - Outputs
+        - OU1 and OU2
+    -   - Isolation
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Specifications classify the part as a voltage regulator. Seller title, technical
+        text and case photo support a Hall current sensor. No separate option image
+        for 100A.
+    item: '1005010429092255'
+    observations:
+    - "Gallery 1 and description 2 with heavy pads at top show IP\u2212 and IP+, two\
+        \ large bores near signal end, VCC GND OU1 OU2. Reverse in G2 and description\
+        \ 3 confirms the reflected order and a device marked 2272C."
+    - Description item 15 gives board size. Item 16 and description 1 show a typical
+        application for the IC only. The two carrier outputs are not explained.
+    selected_variant: 50A
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Simple Robot Store
+md5: 18def73bf81cbff927dfa7e11ccab4ee
+md5_10: 18def73bf8
+md5_10_upper: 18DEF73BF8
+md5_5: 18def
+md5_5_upper: 18DEF
+md5_6: 18def7
+md5_6_alpha: yxo7gq
+md5_6_alpha_legacy: yxo7
+md5_6_alpha_upper: YXO7GQ
+md5_6_upper: 18DEF7
+mounting_holes:
+-   - -7.08
+    - -13.37
+-   - 6.88
+    - -13.24
+name: Electronic Breakout Sensor Current Hall Effect Acs758 050B Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Current Hall Effect Acs758 050B Purple Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Current Hall Effect Acs758 050B Purple Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Current Hall Effect Acs758 050B Purple Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Current Hall Effect Acs758 050B Purple Pcb
+    Aliexpress
+name_space: electronic breakout sensor current hall effect acs758 050b purple pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR CURRENT HALL EFFECT ACS758 050B PURPLE PCB
+    ALIEXPRESS
+observed_interface:
+    assembly: Four-pin strip loose. Two separate larger holes flank the signal area.
+    header:
+    - VCC
+    - GND
+    - OU1
+    - OU2
+    orientation: G1 component face, primary current pads up, read each row left to
+        right.
+    primary:
+    - IP-
+    - IP+
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: boat waste solve usual
+            bip_39_4_word_underscore: boat_waste_solve_usual
+            breakout_pcb_height: 38.22
+            breakout_pcb_width: 18.03
+            components:
+            -   item: Primary pair
+                marking: Large plated ring pair
+                quantity: 1
+                status: unmatched
+            -   item: Header
+                marking: Loose straight four pin
+                quantity: 1
+                status: unmatched
+            -   item: Hall sensor
+                marking: ACS758, probable 050B
+                quantity: 1
+                status: unmatched
+            -   item: Rear IC
+                marking: 2272C, eight leads, conditioning candidate
+                quantity: 1
+                status: unmatched
+            -   item: Rear passives
+                marking: Tan capacitors and chip resistors
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: Pale rear chip candidate
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Purple Hall sensor carrier with a pair of large current pads,
+                two output legends and a loose four-pin strip.
+            directory: parts\electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+            electronics:
+                function: Purple Hall sensor carrier with a pair of large current
+                    pads, two output legends and a loose four-pin strip.
+                matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    candidate. Loose hardware, no verified drill or current land footprint.
+                placement_assumption: Current lands up, ACS758 front, four signal
+                    positions below.
+                unknowns: Check OU1 and OU2 roles, ratings, isolation and edge web.
+            geometry_evidence: "Description item 15 states 38.22 \xD7 18.03 mm. Long\
+                \ axis vertical with IP pair at top. Nominal board dimensions, tolerances\
+                \ unknown. Project G1 and G2 independently. G2 IP- predicts G1 at\
+                \ 6.49,4.37. G1 right bore predicts G2 at 2.14,32.35 before rear reflection.\
+                \ Allow 0.6 mm joint discrepancy for about 4 px per face on angled\
+                \ 13 px/mm images. Largest discrepancy about 0.45 mm. Use G1. Four-way\
+                \ span 7.81 vs G2 7.68, choose nominal 7.62 with centred row. Projected\
+                \ upper rim span at left bore about 3.36, estimate 3.25. Left edge\
+                \ web about 0.31, comparable to reading error. Heavy connection rings\
+                \ approximately 4.3 mm OD and 2.2 mm opening. Assume 1.6 laminate,\
+                \ square corners."
+            hole_diameter_mm: 3.25
+            identity_evidence: Changed 100A to 50A and verified readback. Gallery
+                1 shows ACS758 with a faint 050B suffix, two large metal conductor
+                legs and an eight-lead device on reverse in gallery 2. Distinct from
+                the blue ACS712 screw-terminal module.
+            intake_queue_id: N178
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Primary pair
+                    label_edge: top
+                    location_basis: Large front annuli, G2 reflected.
+                    location_only: true
+                    marker_mm: 4.1
+                    pad1_mm:
+                    - 6.5
+                    - 4.08
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.11
+                    ref: J1
+                    signals:
+                    - IP-
+                    - IP+
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: Loose strip and four G1 solder sites.
+                    location_only: true
+                    marker_mm: 1.55
+                    pad1_mm:
+                    - 5.03
+                    - 36.91
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VCC
+                    - GND
+                    - OU1
+                    - OU2
+                kind: mixed
+                mask: Purple
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two lower bores near edges. Check web and isolation
+                    before using hardware.
+                numbering: Local positions in physical order.
+                orientation: Current lands up, ACS758 front, four signal positions
+                    below.
+                pin_descriptions:
+                    GND: Signal return
+                    IP+: Primary positive terminal
+                    IP-: Primary negative terminal
+                    OU1: Output one, transfer unknown
+                    OU2: Output two, transfer unknown
+                    VCC: Signal supply input
+                pinout_note: Check OU1 and OU2 roles, ratings, isolation and edge
+                    web.
+                placement: Current lands up, ACS758 front, four signal positions below.
+                row_order: Current pair then signal row left to right.
+                survey:
+                -   - Sensor
+                    - ACS758
+                -   - Option
+                    - 50A seller label
+                -   - Outputs
+                    - OU1 and OU2
+                -   - Isolation
+                    - Unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Specifications classify the part as a voltage regulator. Seller
+                    title, technical text and case photo support a Hall current sensor.
+                    No separate option image for 100A.
+                item: '1005010429092255'
+                observations:
+                - "Gallery 1 and description 2 with heavy pads at top show IP\u2212\
+                    \ and IP+, two large bores near signal end, VCC GND OU1 OU2. Reverse\
+                    \ in G2 and description 3 confirms the reflected order and a device\
+                    \ marked 2272C."
+                - Description item 15 gives board size. Item 16 and description 1
+                    show a typical application for the IC only. The two carrier outputs
+                    are not explained.
+                selected_variant: 50A
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Simple Robot Store
+            md5: 18def73bf81cbff927dfa7e11ccab4ee
+            md5_6_alpha: yxo7gq
+            md5_6_alpha_legacy: yxo7
+            md5_6_alpha_upper: YXO7GQ
+            mounting_holes:
+            -   - -7.08
+                - -13.37
+            -   - 6.88
+                - -13.24
+            name: electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Current Hall Effect Acs758 050B
+                Purple Pcb Aliexpress
+            name_space: electronic breakout sensor current hall effect acs758 050b
+                purple pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR CURRENT HALL EFFECT ACS758 050B
+                PURPLE PCB ALIEXPRESS
+            observed_interface:
+                assembly: Four-pin strip loose. Two separate larger holes flank the
+                    signal area.
+                header:
+                - VCC
+                - GND
+                - OU1
+                - OU2
+                orientation: G1 component face, primary current pads up, read each
+                    row left to right.
+                primary:
+                - IP-
+                - IP+
+            open_questions:
+            - Verify full device suffix and range, OU1 versus OU2 functions, eight-lead
+                component, pad and bore centres, pitch, thickness, electrical limits
+                and isolation.
+            part_number_aliexpress: '1005010429092255'
+            photo_metrology:
+                views:
+                -   bounds_px: &id001
+                    -   - 245
+                        - 342
+                    -   - 437
+                        - 186
+                    -   - 846
+                        - 529
+                    -   - 659
+                        - 705
+                    error_px: 4
+                    face: front
+                    image: G1 S902f7a2de3d 1000
+                    option: 50A
+                    plane:
+                        check_mm:
+                        - 6.487
+                        - 4.374
+                        check_px: &id002
+                        - 358
+                        - 321
+                        max_error_mm: 0.6
+                        mm: &id003
+                        -   - 0
+                            - 0
+                        -   - 18.03
+                            - 0
+                        -   - 18.03
+                            - 38.22
+                        -   - 0
+                            - 38.22
+                        px: *id001
+                    points_px:
+                        H1:
+                        - 615
+                        - 629
+                        H2:
+                        - 759
+                        - 494
+                        J1.1: *id002
+                        J1.2:
+                        - 412
+                        - 276
+                        J2.1:
+                        - 697
+                        - 643
+                        J2.2:
+                        - 724
+                        - 617
+                        J2.3:
+                        - 751
+                        - 591
+                        J2.4:
+                        - 778
+                        - 567
+                    source: Seller item 15. IP- held out from G2.
+                -   bounds_px: &id004
+                    -   - 831
+                        - 598
+                    -   - 612
+                        - 765
+                    -   - 205
+                        - 324
+                    -   - 428
+                        - 186
+                    error_px: 4
+                    face: rear
+                    image: G2 S2b353a13bc5 1000
+                    option: 50A
+                    plane:
+                        check_mm:
+                        - 2.137
+                        - 32.346
+                        check_px: &id005
+                        - 458
+                        - 257
+                        max_error_mm: 0.6
+                        mm: *id003
+                        px: *id004
+                    points_px:
+                        H1:
+                        - 289
+                        - 365
+                        H2: *id005
+                        J1.1:
+                        - 644
+                        - 651
+                        J1.2:
+                        - 705
+                        - 606
+                        J2.1:
+                        - 286
+                        - 295
+                        J2.2:
+                        - 316
+                        - 275
+                        J2.3:
+                        - 348
+                        - 255
+                        J2.4:
+                        - 380
+                        - 235
+                    source: Seller item 15. Hold out right bore from G1, reflect once.
+            sources:
+                listing: https://www.aliexpress.com/item/1005010429092255.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Hall body
+                    - charcoal
+                    - 9
+                    - 22.5
+                    - 0
+                    - 10.5
+                    - 13.5
+                    - 4
+                -   - Rear IC
+                    - charcoal
+                    - 9.15
+                    - 26.53
+                    - -3.2
+                    - 4.9
+                    - 3.9
+                    - 1.6
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Simple Robot Store. Changed 100A to 50A and confirmed readback.
+                    Both live gallery and all three description IDs match. G1 ACS758
+                    faint 050B, IP- left and IP+ right, loose four-way strip. G2 2272C
+                    package. D1 is a chip circuit, item 15 states bare board size.
+                - Six drawing positions only. Shared photography for ranges. Verify
+                    actual device marking, limits and isolation separately.
+                option: 50A
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: current
+            taxonomy_5: hall_effect
+            taxonomy_6: acs758
+            taxonomy_7: 050b
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ACS758 050B Hall current sensor carrier
+            url_chat: ''
+            variant: 50A
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010429092255.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress
+open_questions:
+- Verify full device suffix and range, OU1 versus OU2 functions, eight-lead component,
+    pad and bore centres, pitch, thickness, electrical limits and isolation.
+part_number_aliexpress: '1005010429092255'
+photo_metrology:
+    views:
+    -   bounds_px: &id006
+        -   - 245
+            - 342
+        -   - 437
+            - 186
+        -   - 846
+            - 529
+        -   - 659
+            - 705
+        error_px: 4
+        face: front
+        image: G1 S902f7a2de3d 1000
+        option: 50A
+        plane:
+            check_mm:
+            - 6.487
+            - 4.374
+            check_px: &id007
+            - 358
+            - 321
+            max_error_mm: 0.6
+            mm: &id008
+            -   - 0
+                - 0
+            -   - 18.03
+                - 0
+            -   - 18.03
+                - 38.22
+            -   - 0
+                - 38.22
+            px: *id006
+        points_px:
+            H1:
+            - 615
+            - 629
+            H2:
+            - 759
+            - 494
+            J1.1: *id007
+            J1.2:
+            - 412
+            - 276
+            J2.1:
+            - 697
+            - 643
+            J2.2:
+            - 724
+            - 617
+            J2.3:
+            - 751
+            - 591
+            J2.4:
+            - 778
+            - 567
+        source: Seller item 15. IP- held out from G2.
+    -   bounds_px: &id009
+        -   - 831
+            - 598
+        -   - 612
+            - 765
+        -   - 205
+            - 324
+        -   - 428
+            - 186
+        error_px: 4
+        face: rear
+        image: G2 S2b353a13bc5 1000
+        option: 50A
+        plane:
+            check_mm:
+            - 2.137
+            - 32.346
+            check_px: &id010
+            - 458
+            - 257
+            max_error_mm: 0.6
+            mm: *id008
+            px: *id009
+        points_px:
+            H1:
+            - 289
+            - 365
+            H2: *id010
+            J1.1:
+            - 644
+            - 651
+            J1.2:
+            - 705
+            - 606
+            J2.1:
+            - 286
+            - 295
+            J2.2:
+            - 316
+            - 275
+            J2.3:
+            - 348
+            - 255
+            J2.4:
+            - 380
+            - 235
+        source: Seller item 15. Hold out right bore from G1, reflect once.
+sources:
+    listing: https://www.aliexpress.com/item/1005010429092255.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Hall body
+        - charcoal
+        - 9
+        - 22.5
+        - 0
+        - 10.5
+        - 13.5
+        - 4
+    -   - Rear IC
+        - charcoal
+        - 9.15
+        - 26.53
+        - -3.2
+        - 4.9
+        - 3.9
+        - 1.6
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Simple Robot Store. Changed 100A to 50A and confirmed readback. Both live gallery
+        and all three description IDs match. G1 ACS758 faint 050B, IP- left and IP+
+        right, loose four-way strip. G2 2272C package. D1 is a chip circuit, item
+        15 states bare board size.
+    - Six drawing positions only. Shared photography for ranges. Verify actual device
+        marking, limits and isolation separately.
+    option: 50A
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: current
+taxonomy_4_capital: Current
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: cu
+taxonomy_4_length_3: cur
+taxonomy_4_length_4: curr
+taxonomy_4_length_5: curre
+taxonomy_4_upper: CURRENT
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CU
+taxonomy_4_upper_length_3: CUR
+taxonomy_4_upper_length_4: CURR
+taxonomy_4_upper_length_5: CURRE
+taxonomy_5: hall_effect
+taxonomy_5_capital: Hall Effect
+taxonomy_5_first_letter: h
+taxonomy_5_first_letter_upper: H
+taxonomy_5_length_1: h
+taxonomy_5_length_2: ha
+taxonomy_5_length_3: hal
+taxonomy_5_length_4: hall
+taxonomy_5_length_5: hall_
+taxonomy_5_upper: HALL_EFFECT
+taxonomy_5_upper_length_1: H
+taxonomy_5_upper_length_2: HA
+taxonomy_5_upper_length_3: HAL
+taxonomy_5_upper_length_4: HALL
+taxonomy_5_upper_length_5: HALL_
+taxonomy_6: acs758
+taxonomy_6_capital: Acs758
+taxonomy_6_first_letter: a
+taxonomy_6_first_letter_upper: A
+taxonomy_6_length_1: a
+taxonomy_6_length_2: ac
+taxonomy_6_length_3: acs
+taxonomy_6_length_4: acs7
+taxonomy_6_length_5: acs75
+taxonomy_6_upper: ACS758
+taxonomy_6_upper_length_1: A
+taxonomy_6_upper_length_2: AC
+taxonomy_6_upper_length_3: ACS
+taxonomy_6_upper_length_4: ACS7
+taxonomy_6_upper_length_5: ACS75
+taxonomy_7: 050b
+taxonomy_7_capital: 050B
+taxonomy_7_first_letter: '0'
+taxonomy_7_first_letter_upper: '0'
+taxonomy_7_length_1: '0'
+taxonomy_7_length_2: '05'
+taxonomy_7_length_3: '050'
+taxonomy_7_length_4: 050b
+taxonomy_7_length_5: 050b
+taxonomy_7_upper: 050B
+taxonomy_7_upper_length_1: '0'
+taxonomy_7_upper_length_2: '05'
+taxonomy_7_upper_length_3: '050'
+taxonomy_7_upper_length_4: 050B
+taxonomy_7_upper_length_5: 050B
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ACS758 050B Hall current sensor carrier
+url_chat: ''
+variant: 50A
+webpage_aliexpress: https://www.aliexpress.com/item/1005010429092255.html

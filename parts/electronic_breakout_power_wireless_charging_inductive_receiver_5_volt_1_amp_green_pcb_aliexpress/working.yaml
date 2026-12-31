@@ -1,0 +1,671 @@
+bip_39_2_word_array:
+- require
+- horror
+bip_39_2_word_no_space: requirehorror
+bip_39_2_word_space: require horror
+bip_39_2_word_underscore: require_horror
+bip_39_3_word_array:
+- require
+- horror
+- survey
+bip_39_3_word_no_space: requirehorrorsurvey
+bip_39_3_word_space: require horror survey
+bip_39_3_word_underscore: require_horror_survey
+bip_39_4_word_array:
+- require
+- horror
+- survey
+- figure
+bip_39_4_word_no_space: requirehorrorsurveyfigure
+bip_39_4_word_space: require horror survey figure
+bip_39_4_word_underscore: require_horror_survey_figure
+bip_39_full_array:
+- require
+- horror
+- survey
+- figure
+- pyramid
+- reflect
+- eager
+- pattern
+- label
+- oppose
+- exhibit
+- weekend
+bip_39_full_no_space: requirehorrorsurveyfigurepyramidreflecteagerpatternlabelopposeexhibitweekend
+bip_39_full_space: require horror survey figure pyramid reflect eager pattern label
+    oppose exhibit weekend
+bip_39_full_underscore: require_horror_survey_figure_pyramid_reflect_eager_pattern_label_oppose_exhibit_weekend
+breakout_pcb_height: 10
+breakout_pcb_width: 23.5
+components:
+-   item: Solder lands
+    marking: Two coil connections and red/black output leads
+    quantity: 4
+    status: unmatched
+-   item: Receiver coil
+    marking: 38 mm OD, 28 mm ID, 1.3 mm thick per seller
+    quantity: 1
+    status: unmatched
+-   item: Output leads
+    marking: Red and black; polarity unverified
+    quantity: 2
+    status: unmatched
+-   item: Controller
+    marking: Eight-lead, unread
+    quantity: 1
+    status: unmatched
+-   item: Inductor
+    marking: Unread
+    quantity: 1
+    status: unmatched
+coordinate_system: Receiver component face, coil left and output wires right; X right
+    Y down from upper left.
+corner_radius_mm: 0
+description: Green receiver PCB with attached inductive coil and two output leads
+    from a wireless power pair.
+directory: parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+electronics:
+    function: Inductive wireless power receiver with attached coil and two output
+        leads.
+    seller_claims: 5 V 1 A receiver, subject to operating conditions and independent
+        verification.
+    unknowns: Polarity, current rating, coil connection net, IC marking and thermal
+        limits unverified.
+geometry_evidence:
+    basis: Selected receiver image gives 23.5 x 10 mm; description rounds length to
+        24 mm, use image value. Listing describes 1 A coil 38 mm outside, 28 mm inside,
+        1.3 mm thickness. Four solder connection centres are visual estimates; PCB
+        thickness and chip height illustrative.
+    uncertainty: Coil offset and lead path are flexible; actual pad copper, board
+        thickness and output polarity require sample measurement.
+id: electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+id_no_class: electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+id_no_size: electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+id_no_type: electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+identity_evidence: 5V1A selected. Gallery 8 explicitly identifies the lower PCB as
+    the 5V1A receiver, distinct from the shorter transmitter above and the 2 A boards
+    in gallery 9. No matching inductive receiver in catalogue.
+intake_queue_id: N142
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.2
+        - 3
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J1
+        signals:
+        - COIL_A
+        size_mm:
+        - 1
+        - 1
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.2
+        - 7
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J2
+        signals:
+        - COIL_B
+        size_mm:
+        - 1
+        - 1
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 22.3
+        - 3
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J3
+        signals:
+        - RED
+        size_mm:
+        - 1
+        - 1
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 22.3
+        - 7
+        pads:
+        - 1
+        pitch_mm: 1
+        ref: J4
+        signals:
+        - BLACK
+        size_mm:
+        - 1
+        - 1
+    kind: mixed
+    land_location_note: Photos show attached leads, but copper and exact solder geometry
+        are unknown; four location-only markers.
+    mask: Green
+    model_note: IC envelope and markers illustrative. Coil remains separate flexible
+        component.
+    mounting_note: No dedicated mounting holes visible.
+    numbering: Each end top to bottom; study numbering only.
+    orientation: Receiver component face, coil left, output wires right.
+    pin_descriptions:
+        BLACK: Black output lead; polarity unverified.
+        COIL_A: One winding connection; exact net and position unverified.
+        COIL_B: Other winding connection; exact net and position unverified.
+        RED: Red output lead; polarity unverified.
+    pin_names:
+        BLACK: Black
+        COIL_A: Coil A
+        COIL_B: Coil B
+        RED: Red
+    pinout_note: Verify lead polarity and coil connections on actual unit.
+    placement: Connection centres estimated; flexible wires and coil not positioned
+        rigidly.
+    row_order: Coil A/B; red/black output leads.
+    survey:
+    -   - Function
+        - Inductive receiver
+    -   - PCB
+        - 23.5 x 10 mm seller image
+    -   - Coil
+        - 38 mm OD seller claim
+    -   - Output
+        - Red and black leads; polarity unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Receiver length 23.5 mm on selected photo vs 24 mm in description. Text gives
+        5.5 mm module height, not PCB thickness. Numbered connections in description
+        include transmitter, do not infer receiver mapping.
+    item: '1005013056953212'
+    observations:
+    - Component side with coil to left has coil leads on left and red over black output
+        leads on right. Eight-lead IC and an inductor visible.
+    - Description quotes 38 mm OD, 28 mm ID and 1.3 mm thickness for the 1 A coils.
+        Seller rates receiver for 1 A.
+    selected_variant: 5V1A
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: FLW Technology Store Store
+md5: b70db76aab0af168513d0a7c33713e7c
+md5_10: b70db76aab
+md5_10_upper: B70DB76AAB
+md5_5: b70db
+md5_5_upper: B70DB
+md5_6: b70db7
+md5_6_alpha: 754mvg
+md5_6_alpha_legacy: 754mv
+md5_6_alpha_upper: 754MVG
+md5_6_upper: B70DB7
+mounting_holes: []
+name: Electronic Breakout Power Wireless Charging Inductive Receiver 5 Volt 1 Amp
+    Green Pcb Aliexpress
+name_no_class: Electronic Breakout Power Wireless Charging Inductive Receiver 5 Volt
+    1 Amp Green Pcb Aliexpress
+name_no_size: Electronic Breakout Power Wireless Charging Inductive Receiver 5 Volt
+    1 Amp Green Pcb Aliexpress
+name_no_type: Electronic Breakout Power Wireless Charging Inductive Receiver 5 Volt
+    1 Amp Green Pcb Aliexpress
+name_proper: Electronic Breakout Power Wireless Charging Inductive Receiver 5 Volt
+    1 Amp Green Pcb Aliexpress
+name_space: electronic breakout power wireless charging inductive receiver 5 volt
+    1 amp green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER WIRELESS CHARGING INDUCTIVE RECEIVER 5 VOLT
+    1 AMP GREEN PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: require horror survey figure
+            bip_39_4_word_underscore: require_horror_survey_figure
+            breakout_pcb_height: 10
+            breakout_pcb_width: 23.5
+            components:
+            -   item: Solder lands
+                marking: Two coil connections and red/black output leads
+                quantity: 4
+                status: unmatched
+            -   item: Receiver coil
+                marking: 38 mm OD, 28 mm ID, 1.3 mm thick per seller
+                quantity: 1
+                status: unmatched
+            -   item: Output leads
+                marking: Red and black; polarity unverified
+                quantity: 2
+                status: unmatched
+            -   item: Controller
+                marking: Eight-lead, unread
+                quantity: 1
+                status: unmatched
+            -   item: Inductor
+                marking: Unread
+                quantity: 1
+                status: unmatched
+            coordinate_system: Receiver component face, coil left and output wires
+                right; X right Y down from upper left.
+            corner_radius_mm: 0
+            description: Green receiver PCB with attached inductive coil and two output
+                leads from a wireless power pair.
+            directory: parts\electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+            electronics:
+                function: Inductive wireless power receiver with attached coil and
+                    two output leads.
+                seller_claims: 5 V 1 A receiver, subject to operating conditions and
+                    independent verification.
+                unknowns: Polarity, current rating, coil connection net, IC marking
+                    and thermal limits unverified.
+            geometry_evidence:
+                basis: Selected receiver image gives 23.5 x 10 mm; description rounds
+                    length to 24 mm, use image value. Listing describes 1 A coil 38
+                    mm outside, 28 mm inside, 1.3 mm thickness. Four solder connection
+                    centres are visual estimates; PCB thickness and chip height illustrative.
+                uncertainty: Coil offset and lead path are flexible; actual pad copper,
+                    board thickness and output polarity require sample measurement.
+            identity_evidence: 5V1A selected. Gallery 8 explicitly identifies the
+                lower PCB as the 5V1A receiver, distinct from the shorter transmitter
+                above and the 2 A boards in gallery 9. No matching inductive receiver
+                in catalogue.
+            intake_queue_id: N142
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.2
+                    - 3
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J1
+                    signals:
+                    - COIL_A
+                    size_mm:
+                    - 1
+                    - 1
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.2
+                    - 7
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J2
+                    signals:
+                    - COIL_B
+                    size_mm:
+                    - 1
+                    - 1
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 22.3
+                    - 3
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J3
+                    signals:
+                    - RED
+                    size_mm:
+                    - 1
+                    - 1
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 22.3
+                    - 7
+                    pads:
+                    - 1
+                    pitch_mm: 1
+                    ref: J4
+                    signals:
+                    - BLACK
+                    size_mm:
+                    - 1
+                    - 1
+                kind: mixed
+                land_location_note: Photos show attached leads, but copper and exact
+                    solder geometry are unknown; four location-only markers.
+                mask: Green
+                model_note: IC envelope and markers illustrative. Coil remains separate
+                    flexible component.
+                mounting_note: No dedicated mounting holes visible.
+                numbering: Each end top to bottom; study numbering only.
+                orientation: Receiver component face, coil left, output wires right.
+                pin_descriptions:
+                    BLACK: Black output lead; polarity unverified.
+                    COIL_A: One winding connection; exact net and position unverified.
+                    COIL_B: Other winding connection; exact net and position unverified.
+                    RED: Red output lead; polarity unverified.
+                pin_names:
+                    BLACK: Black
+                    COIL_A: Coil A
+                    COIL_B: Coil B
+                    RED: Red
+                pinout_note: Verify lead polarity and coil connections on actual unit.
+                placement: Connection centres estimated; flexible wires and coil not
+                    positioned rigidly.
+                row_order: Coil A/B; red/black output leads.
+                survey:
+                -   - Function
+                    - Inductive receiver
+                -   - PCB
+                    - 23.5 x 10 mm seller image
+                -   - Coil
+                    - 38 mm OD seller claim
+                -   - Output
+                    - Red and black leads; polarity unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Receiver length 23.5 mm on selected photo vs 24 mm in description.
+                    Text gives 5.5 mm module height, not PCB thickness. Numbered connections
+                    in description include transmitter, do not infer receiver mapping.
+                item: '1005013056953212'
+                observations:
+                - Component side with coil to left has coil leads on left and red
+                    over black output leads on right. Eight-lead IC and an inductor
+                    visible.
+                - Description quotes 38 mm OD, 28 mm ID and 1.3 mm thickness for the
+                    1 A coils. Seller rates receiver for 1 A.
+                selected_variant: 5V1A
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: FLW Technology Store Store
+            md5: b70db76aab0af168513d0a7c33713e7c
+            md5_6_alpha: 754mvg
+            md5_6_alpha_legacy: 754mv
+            md5_6_alpha_upper: 754MVG
+            mounting_holes: []
+            name: electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+            name_proper: Electronic Breakout Power Wireless Charging Inductive Receiver
+                5 Volt 1 Amp Green Pcb Aliexpress
+            name_space: electronic breakout power wireless charging inductive receiver
+                5 volt 1 amp green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER WIRELESS CHARGING INDUCTIVE RECEIVER
+                5 VOLT 1 AMP GREEN PCB ALIEXPRESS
+            open_questions:
+            - Resolve receiver length and check PCB thickness, winding and lead clearances,
+                IC identity, polarity, pad centres and mounting provisions.
+            part_number_aliexpress: '1005013056953212'
+            sources:
+                listing: https://www.aliexpress.com/item/1005013056953212.html
+            study_geometry:
+                basis: IC box and contact relief illustrative; off-board flexible
+                    coil and wires not rigidly modelled.
+                boxes:
+                -   - Controller
+                    - charcoal
+                    - 12
+                    - 5
+                    - 0
+                    - 5
+                    - 4
+                    - 1.8
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-30'
+                evidence: 5V1A selected. Seller option photograph identifies lower
+                    PCB as receiver, 2.35 x 1 cm, with coil on left and red/black
+                    output leads on right; upper shorter PCB is transmitter.
+                option: 5V1A
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: wireless_charging
+            taxonomy_5: inductive_receiver
+            taxonomy_6: 5_volt
+            taxonomy_7: 1_amp
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: 5 V 1 A inductive receiver board
+            url_chat: ''
+            variant: 5V1A
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013056953212.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress
+open_questions:
+- Resolve receiver length and check PCB thickness, winding and lead clearances, IC
+    identity, polarity, pad centres and mounting provisions.
+part_number_aliexpress: '1005013056953212'
+sources:
+    listing: https://www.aliexpress.com/item/1005013056953212.html
+study_geometry:
+    basis: IC box and contact relief illustrative; off-board flexible coil and wires
+        not rigidly modelled.
+    boxes:
+    -   - Controller
+        - charcoal
+        - 12
+        - 5
+        - 0
+        - 5
+        - 4
+        - 1.8
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-30'
+    evidence: 5V1A selected. Seller option photograph identifies lower PCB as receiver,
+        2.35 x 1 cm, with coil on left and red/black output leads on right; upper
+        shorter PCB is transmitter.
+    option: 5V1A
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: wireless_charging
+taxonomy_4_capital: Wireless Charging
+taxonomy_4_first_letter: w
+taxonomy_4_first_letter_upper: W
+taxonomy_4_length_1: w
+taxonomy_4_length_2: wi
+taxonomy_4_length_3: wir
+taxonomy_4_length_4: wire
+taxonomy_4_length_5: wirel
+taxonomy_4_upper: WIRELESS_CHARGING
+taxonomy_4_upper_length_1: W
+taxonomy_4_upper_length_2: WI
+taxonomy_4_upper_length_3: WIR
+taxonomy_4_upper_length_4: WIRE
+taxonomy_4_upper_length_5: WIREL
+taxonomy_5: inductive_receiver
+taxonomy_5_capital: Inductive Receiver
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: in
+taxonomy_5_length_3: ind
+taxonomy_5_length_4: indu
+taxonomy_5_length_5: induc
+taxonomy_5_upper: INDUCTIVE_RECEIVER
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: IN
+taxonomy_5_upper_length_3: IND
+taxonomy_5_upper_length_4: INDU
+taxonomy_5_upper_length_5: INDUC
+taxonomy_6: 5_volt
+taxonomy_6_capital: 5 Volt
+taxonomy_6_first_letter: '5'
+taxonomy_6_first_letter_upper: '5'
+taxonomy_6_length_1: '5'
+taxonomy_6_length_2: '5_'
+taxonomy_6_length_3: 5_v
+taxonomy_6_length_4: 5_vo
+taxonomy_6_length_5: 5_vol
+taxonomy_6_upper: 5_VOLT
+taxonomy_6_upper_length_1: '5'
+taxonomy_6_upper_length_2: '5_'
+taxonomy_6_upper_length_3: 5_V
+taxonomy_6_upper_length_4: 5_VO
+taxonomy_6_upper_length_5: 5_VOL
+taxonomy_7: 1_amp
+taxonomy_7_capital: 1 Amp
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: '1_'
+taxonomy_7_length_3: 1_a
+taxonomy_7_length_4: 1_am
+taxonomy_7_length_5: 1_amp
+taxonomy_7_upper: 1_AMP
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: '1_'
+taxonomy_7_upper_length_3: 1_A
+taxonomy_7_upper_length_4: 1_AM
+taxonomy_7_upper_length_5: 1_AMP
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: 5 V 1 A inductive receiver board
+url_chat: ''
+variant: 5V1A
+webpage_aliexpress: https://www.aliexpress.com/item/1005013056953212.html

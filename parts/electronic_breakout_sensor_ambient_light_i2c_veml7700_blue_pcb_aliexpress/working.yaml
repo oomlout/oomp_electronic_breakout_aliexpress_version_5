@@ -1,0 +1,714 @@
+bip_39_2_word_array:
+- razor
+- kid
+bip_39_2_word_no_space: razorkid
+bip_39_2_word_space: razor kid
+bip_39_2_word_underscore: razor_kid
+bip_39_3_word_array:
+- razor
+- kid
+- general
+bip_39_3_word_no_space: razorkidgeneral
+bip_39_3_word_space: razor kid general
+bip_39_3_word_underscore: razor_kid_general
+bip_39_4_word_array:
+- razor
+- kid
+- general
+- fly
+bip_39_4_word_no_space: razorkidgeneralfly
+bip_39_4_word_space: razor kid general fly
+bip_39_4_word_underscore: razor_kid_general_fly
+bip_39_full_array:
+- razor
+- kid
+- general
+- fly
+- manage
+- resource
+- measure
+- avocado
+- fence
+- critic
+- word
+- vivid
+bip_39_full_no_space: razorkidgeneralflymanageresourcemeasureavocadofencecriticwordvivid
+bip_39_full_space: razor kid general fly manage resource measure avocado fence critic
+    word vivid
+bip_39_full_underscore: razor_kid_general_fly_manage_resource_measure_avocado_fence_critic_word_vivid
+breakout_pcb_height: 17
+breakout_pcb_width: 17
+components:
+-   item: Header
+    marking: Loose straight 5
+    quantity: 1
+    status: unmatched
+-   item: Sensor
+    marking: VEML7700 per silk
+    quantity: 1
+    status: unmatched
+-   item: Regulator
+    marking: Five leads AG33-like
+    quantity: 1
+    status: unmatched
+-   item: Array
+    marking: '103'
+    quantity: 1
+    status: unmatched
+-   item: Translator
+    marking: Six leads, likely level shift
+    quantity: 1
+    status: unmatched
+-   item: Capacitors
+    marking: Three unmarked chips
+    quantity: 3
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 2.2
+description: "Square blue I\xB2C lux sensor carrier with a central optical package,\
+    \ five header holes and a separate straight header."
+directory: parts/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+electronics:
+    function: "Square blue I\xB2C lux sensor carrier with a central optical package,\
+        \ five header holes and a separate straight header."
+    matching_notes: Header loose. Five lead package likely regulates 3Vo. Six lead
+        role inferred.
+    placement_assumption: Holes up, VIN left, optics face up.
+    unknowns: Verify pitch, 3Vo role and voltage limits.
+geometry_evidence: G3 arrows nominal. Bounds 413 by 415 at 600. Apertures about 72
+    px and corner radius 53 px. Row span 261 px implies 10.74 mm vs 10.16 nominal
+    for loose strip. Use 2.54 pitch about measured centre, check possible 16 mm actual
+    width. Thickness 1.6 assumed. No stated tolerance.
+hole_diameter_mm: 3
+id: electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+identity_evidence: Single pictured module. G3 VEML 7700 silk and five positions, unlike
+    the six-pin TSL2591 and distinct from GY-302. G7 reads I2C Lux Sensor.
+intake_queue_id: N221
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G3 row centre and nominal loose strip
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 3.56
+        - 14.64
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VIN
+        - 3Vo
+        - GND
+        - SCL
+        - SDA
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two large top bores. Keep optics clear.
+    numbering: Local positions in physical order.
+    orientation: Holes up, VIN left, optics face up.
+    pin_descriptions:
+        3Vo: Likely regulator out
+        GND: Supply return
+        SCL: I2C clock
+        SDA: I2C data
+        VIN: Input supply
+    pinout_note: Verify pitch, 3Vo role and voltage limits.
+    placement: Holes up, VIN left, optics face up.
+    row_order: Bottom edge left to right.
+    survey:
+    -   - Sensor
+        - VEML7700
+    -   - Bus
+        - I2C
+    -   - Header
+        - Loose
+    -   - Array
+        - '103'
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Generic fields describe Hall, vibration and temperature sensing. D5 gives 3.3\u2013\
+        5 V. Actual level handling unverified."
+    item: '1005009267990830'
+    observations:
+    - G3 shows two large upper openings, a 103 array and a five-hole row. G5 and G6
+        show loose header and both faces. D7 and D8 split the dimensioned image.
+    - G7 reads Vin/logic 3-5V. Seller panels identify a digital light sensor.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: Great BOBOT 2 Store
+md5: b2af49832cf86f6f22787f55067bf5fa
+md5_10: b2af49832c
+md5_10_upper: B2AF49832C
+md5_5: b2af4
+md5_5_upper: B2AF4
+md5_6: b2af49
+md5_6_alpha: 6yzplw
+md5_6_alpha_legacy: 6yzpl
+md5_6_alpha_upper: 6YZPLW
+md5_6_upper: B2AF49
+mounting_holes:
+-   - -6
+    - 6
+-   - 6.08
+    - 6
+name: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue Pcb Aliexpress
+name_space: electronic breakout sensor ambient light i2c veml7700 blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR AMBIENT LIGHT I2C VEML7700 BLUE PCB ALIEXPRESS
+observed_interface:
+    reference: G3 bottom row from left
+    row:
+    - VIN
+    - 3Vo
+    - GND
+    - SCL
+    - SDA
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: razor kid general fly
+            bip_39_4_word_underscore: razor_kid_general_fly
+            breakout_pcb_height: 17
+            breakout_pcb_width: 17
+            components:
+            -   item: Header
+                marking: Loose straight 5
+                quantity: 1
+                status: unmatched
+            -   item: Sensor
+                marking: VEML7700 per silk
+                quantity: 1
+                status: unmatched
+            -   item: Regulator
+                marking: Five leads AG33-like
+                quantity: 1
+                status: unmatched
+            -   item: Array
+                marking: '103'
+                quantity: 1
+                status: unmatched
+            -   item: Translator
+                marking: Six leads, likely level shift
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors
+                marking: Three unmarked chips
+                quantity: 3
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 2.2
+            description: "Square blue I\xB2C lux sensor carrier with a central optical\
+                \ package, five header holes and a separate straight header."
+            directory: parts\electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+            electronics:
+                function: "Square blue I\xB2C lux sensor carrier with a central optical\
+                    \ package, five header holes and a separate straight header."
+                matching_notes: Header loose. Five lead package likely regulates 3Vo.
+                    Six lead role inferred.
+                placement_assumption: Holes up, VIN left, optics face up.
+                unknowns: Verify pitch, 3Vo role and voltage limits.
+            geometry_evidence: G3 arrows nominal. Bounds 413 by 415 at 600. Apertures
+                about 72 px and corner radius 53 px. Row span 261 px implies 10.74
+                mm vs 10.16 nominal for loose strip. Use 2.54 pitch about measured
+                centre, check possible 16 mm actual width. Thickness 1.6 assumed.
+                No stated tolerance.
+            hole_diameter_mm: 3
+            identity_evidence: Single pictured module. G3 VEML 7700 silk and five
+                positions, unlike the six-pin TSL2591 and distinct from GY-302. G7
+                reads I2C Lux Sensor.
+            intake_queue_id: N221
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G3 row centre and nominal loose strip
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 3.56
+                    - 14.64
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VIN
+                    - 3Vo
+                    - GND
+                    - SCL
+                    - SDA
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two large top bores. Keep optics clear.
+                numbering: Local positions in physical order.
+                orientation: Holes up, VIN left, optics face up.
+                pin_descriptions:
+                    3Vo: Likely regulator out
+                    GND: Supply return
+                    SCL: I2C clock
+                    SDA: I2C data
+                    VIN: Input supply
+                pinout_note: Verify pitch, 3Vo role and voltage limits.
+                placement: Holes up, VIN left, optics face up.
+                row_order: Bottom edge left to right.
+                survey:
+                -   - Sensor
+                    - VEML7700
+                -   - Bus
+                    - I2C
+                -   - Header
+                    - Loose
+                -   - Array
+                    - '103'
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Generic fields describe Hall, vibration and temperature sensing.\
+                    \ D5 gives 3.3\u20135 V. Actual level handling unverified."
+                item: '1005009267990830'
+                observations:
+                - G3 shows two large upper openings, a 103 array and a five-hole row.
+                    G5 and G6 show loose header and both faces. D7 and D8 split the
+                    dimensioned image.
+                - G7 reads Vin/logic 3-5V. Seller panels identify a digital light
+                    sensor.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: Great BOBOT 2 Store
+            md5: b2af49832cf86f6f22787f55067bf5fa
+            md5_6_alpha: 6yzplw
+            md5_6_alpha_legacy: 6yzpl
+            md5_6_alpha_upper: 6YZPLW
+            mounting_holes:
+            -   - -6
+                - 6
+            -   - 6.08
+                - 6
+            name: electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Ambient Light I2C Veml7700 Blue
+                Pcb Aliexpress
+            name_space: electronic breakout sensor ambient light i2c veml7700 blue
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR AMBIENT LIGHT I2C VEML7700 BLUE
+                PCB ALIEXPRESS
+            observed_interface:
+                reference: G3 bottom row from left
+                row:
+                - VIN
+                - 3Vo
+                - GND
+                - SCL
+                - SDA
+            open_questions:
+            - Confirm optical part and support ICs, 3Vo role, voltage limits, pitch,
+                hole centres and corner radii.
+            part_number_aliexpress: '1005009267990830'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 120
+                    - 93
+                    - 533
+                    - 508
+                    error_px: 3
+                    face: front
+                    image: G3 scaled 600
+                    option: Single pictured module
+                    points_px:
+                        H1:
+                        - 181
+                        - 154
+                        H2:
+                        - 474
+                        - 154
+                        J1.3:
+                        - 330
+                        - 450
+                    size_mm:
+                    - 17
+                    - 17
+                    source: Arrows nominal, aperture centres and central ground. Other
+                        measured x 199 264 395 460. End offset about 0.3 mm vs ideal
+                        pitch.
+                    straight_on: true
+            seller_manual:
+                status: Generic module PDF without model, excluded.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S99288c937f5c4704a7b61ee5ab6179cdQ.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005009267990830.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Sensor
+                    - ivory
+                    - 8.55
+                    - 8.5
+                    - 0
+                    - 3.4
+                    - 6.9
+                    - 2
+                -   - Reg
+                    - charcoal
+                    - 3.15
+                    - 8.5
+                    - 0
+                    - 1.6
+                    - 3
+                    - 1
+                -   - Array
+                    - charcoal
+                    - 13.5
+                    - 6.8
+                    - 0
+                    - 3.3
+                    - 1.2
+                    - 0.7
+                -   - Shift
+                    - charcoal
+                    - 13.4
+                    - 10.3
+                    - 0
+                    - 1.25
+                    - 2.2
+                    - 1
+                -   - C1
+                    - amber
+                    - 3
+                    - 5.9
+                    - 0
+                    - 3.3
+                    - 1.5
+                    - 1
+                -   - C2
+                    - amber
+                    - 3
+                    - 11.2
+                    - 0
+                    - 3.3
+                    - 1.5
+                    - 1
+                -   - C3
+                    - amber
+                    - 6
+                    - 8.5
+                    - 0
+                    - 1
+                    - 3
+                    - 1
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Great BOBOT 2 Store single VEML7700. G3 S3ed1b124c7a arrows and
+                    VEML 7700. G7 S884c20135a3 I2C Lux Sensor, VIN logic 3-5V. D5
+                    S4427586f131 and title suggest 3.3 to 5. Ignore Hall and vibration
+                    fields. Generic PDF excluded.
+                option: Single pictured module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: ambient_light
+            taxonomy_5: i2c
+            taxonomy_6: veml7700
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: VEML7700 ambient light sensor
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009267990830.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress
+open_questions:
+- Confirm optical part and support ICs, 3Vo role, voltage limits, pitch, hole centres
+    and corner radii.
+part_number_aliexpress: '1005009267990830'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 120
+        - 93
+        - 533
+        - 508
+        error_px: 3
+        face: front
+        image: G3 scaled 600
+        option: Single pictured module
+        points_px:
+            H1:
+            - 181
+            - 154
+            H2:
+            - 474
+            - 154
+            J1.3:
+            - 330
+            - 450
+        size_mm:
+        - 17
+        - 17
+        source: Arrows nominal, aperture centres and central ground. Other measured
+            x 199 264 395 460. End offset about 0.3 mm vs ideal pitch.
+        straight_on: true
+seller_manual:
+    status: Generic module PDF without model, excluded.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S99288c937f5c4704a7b61ee5ab6179cdQ.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005009267990830.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Sensor
+        - ivory
+        - 8.55
+        - 8.5
+        - 0
+        - 3.4
+        - 6.9
+        - 2
+    -   - Reg
+        - charcoal
+        - 3.15
+        - 8.5
+        - 0
+        - 1.6
+        - 3
+        - 1
+    -   - Array
+        - charcoal
+        - 13.5
+        - 6.8
+        - 0
+        - 3.3
+        - 1.2
+        - 0.7
+    -   - Shift
+        - charcoal
+        - 13.4
+        - 10.3
+        - 0
+        - 1.25
+        - 2.2
+        - 1
+    -   - C1
+        - amber
+        - 3
+        - 5.9
+        - 0
+        - 3.3
+        - 1.5
+        - 1
+    -   - C2
+        - amber
+        - 3
+        - 11.2
+        - 0
+        - 3.3
+        - 1.5
+        - 1
+    -   - C3
+        - amber
+        - 6
+        - 8.5
+        - 0
+        - 1
+        - 3
+        - 1
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Great BOBOT 2 Store single VEML7700. G3 S3ed1b124c7a arrows and VEML 7700. G7
+        S884c20135a3 I2C Lux Sensor, VIN logic 3-5V. D5 S4427586f131 and title suggest
+        3.3 to 5. Ignore Hall and vibration fields. Generic PDF excluded.
+    option: Single pictured module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: ambient_light
+taxonomy_4_capital: Ambient Light
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: am
+taxonomy_4_length_3: amb
+taxonomy_4_length_4: ambi
+taxonomy_4_length_5: ambie
+taxonomy_4_upper: AMBIENT_LIGHT
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AM
+taxonomy_4_upper_length_3: AMB
+taxonomy_4_upper_length_4: AMBI
+taxonomy_4_upper_length_5: AMBIE
+taxonomy_5: i2c
+taxonomy_5_capital: I2C
+taxonomy_5_first_letter: i
+taxonomy_5_first_letter_upper: I
+taxonomy_5_length_1: i
+taxonomy_5_length_2: i2
+taxonomy_5_length_3: i2c
+taxonomy_5_length_4: i2c
+taxonomy_5_length_5: i2c
+taxonomy_5_upper: I2C
+taxonomy_5_upper_length_1: I
+taxonomy_5_upper_length_2: I2
+taxonomy_5_upper_length_3: I2C
+taxonomy_5_upper_length_4: I2C
+taxonomy_5_upper_length_5: I2C
+taxonomy_6: veml7700
+taxonomy_6_capital: Veml7700
+taxonomy_6_first_letter: v
+taxonomy_6_first_letter_upper: V
+taxonomy_6_length_1: v
+taxonomy_6_length_2: ve
+taxonomy_6_length_3: vem
+taxonomy_6_length_4: veml
+taxonomy_6_length_5: veml7
+taxonomy_6_upper: VEML7700
+taxonomy_6_upper_length_1: V
+taxonomy_6_upper_length_2: VE
+taxonomy_6_upper_length_3: VEM
+taxonomy_6_upper_length_4: VEML
+taxonomy_6_upper_length_5: VEML7
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: VEML7700 ambient light sensor
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005009267990830.html

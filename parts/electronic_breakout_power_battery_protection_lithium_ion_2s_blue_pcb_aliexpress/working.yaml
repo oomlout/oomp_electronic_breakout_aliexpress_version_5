@@ -1,0 +1,711 @@
+bip_39_2_word_array:
+- ten
+- valid
+bip_39_2_word_no_space: tenvalid
+bip_39_2_word_space: ten valid
+bip_39_2_word_underscore: ten_valid
+bip_39_3_word_array:
+- ten
+- valid
+- all
+bip_39_3_word_no_space: tenvalidall
+bip_39_3_word_space: ten valid all
+bip_39_3_word_underscore: ten_valid_all
+bip_39_4_word_array:
+- ten
+- valid
+- all
+- ill
+bip_39_4_word_no_space: tenvalidallill
+bip_39_4_word_space: ten valid all ill
+bip_39_4_word_underscore: ten_valid_all_ill
+bip_39_full_array:
+- ten
+- valid
+- all
+- ill
+- riot
+- idea
+- stove
+- grain
+- goat
+- undo
+- lawn
+- horse
+bip_39_full_no_space: tenvalidallillriotideastovegraingoatundolawnhorse
+bip_39_full_space: ten valid all ill riot idea stove grain goat undo lawn horse
+bip_39_full_underscore: ten_valid_all_ill_riot_idea_stove_grain_goat_undo_lawn_horse
+breakout_pcb_height: 15.7
+breakout_pcb_width: 40.5
+components:
+-   item: Solder lands
+    marking: "B+ B\u2212 BM P+ P\u2212"
+    quantity: 5
+    status: unmatched
+-   item: Power packages
+    marking: Q1 Q2; part unread
+    quantity: 2
+    status: unmatched
+-   item: Controller
+    marking: U1 six-lead, unread
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: "R1\u2013R3 and C1\u2013C3"
+    status: unmatched
+coordinate_system: "Component face, Q1 left, B+ above B\u2212 on left, BM above P+\
+    \ and P\u2212 on right; X right Y down from upper-left."
+corner_radius_mm: 0
+description: Two-series cell protection carrier with a separate midpoint contact.
+directory: parts/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+electronics:
+    conflict: Seller P terminal descriptions and polarity drawings disagree; preserve
+        silk labels only and verify wiring independently.
+    function: Two-cell lithium protection carrier with battery midpoint contact.
+    unknowns: Protection thresholds, current ratings, device markings, continuity
+        and thermal limits unverified.
+geometry_evidence:
+    basis: Seller dimensioned gallery shows 40.5 x 15.7 mm blue PCB. Five contact
+        centres estimated from photo; marker outlines do not represent the irregular
+        copper or P-pad drill geometry. Thickness and component heights illustrative.
+    uncertainty: Check contact positions, actual copper, drilled holes and fit on
+        physical board.
+id: electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+id_no_class: electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+id_no_size: electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+id_no_type: electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+identity_evidence: 3.7V Lithium and 1PCS selected. Gallery 1 and description 10 tie
+    blue PCB to 2S 7.4 V lithium, green to LiFePO4. BM pad and five contacts distinguish
+    this from the one-cell board.
+intake_queue_id: N138
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 2
+        - 2.5
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J1
+        signals:
+        - B_POS
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 2
+        - 13.2
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J2
+        signals:
+        - B_NEG
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 38.5
+        - 2.5
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J3
+        signals:
+        - BM
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 38.5
+        - 7.8
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J4
+        signals:
+        - P_POS
+        size_mm:
+        - 1.5
+        - 1.5
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        inventory_item: Solder lands
+        label_edge: right
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 38.5
+        - 13.2
+        pads:
+        - 1
+        pitch_mm: 1.5
+        ref: J5
+        signals:
+        - P_NEG
+        size_mm:
+        - 1.5
+        - 1.5
+    kind: mixed
+    land_location_note: Five individually marked contacts but irregular copper and
+        drilled construction remain unmeasured. Location-only markers.
+    mask: Blue
+    model_note: MOSFET and land markers illustrative only.
+    mounting_note: No dedicated mounting holes identified; P contact holes are not
+        counted as mechanical holes.
+    numbering: Two left contacts top to bottom, then three right contacts top to bottom.
+    orientation: Component face, Q1 left, battery contacts left, BM/P contacts right.
+    pin_descriptions:
+        BM: Battery midpoint marking according to seller; verify.
+        B_NEG: Battery negative marking; verify continuity.
+        B_POS: Battery positive marking; verify continuity.
+        P_NEG: "P\u2212 marking; seller wiring descriptions conflict, verify."
+        P_POS: P+ marking; seller wiring descriptions conflict, verify.
+    pin_names:
+        BM: BM
+        B_NEG: "B\u2212"
+        B_POS: B+
+        P_NEG: "P\u2212"
+        P_POS: P+
+    pinout_note: Seller terminal descriptions conflict; independently verify wiring
+        and continuity.
+    placement: Contact centres estimated; markers do not represent copper or holes.
+    row_order: "B+ B\u2212; BM P+ P\u2212."
+    survey:
+    -   - Function
+        - Two-cell battery protection
+    -   - Contacts
+        - Five separately marked solder lands
+    -   - Geometry
+        - Dimensioned outline; contact centres estimated
+    -   - Limits
+        - Electrical and thermal limits unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller diagrams contain contradictory polarity annotations and inconsistent
+        descriptions of the P terminals. Preserve physical legends only. No validated
+        wiring or current rating.
+    item: '1005005825869227'
+    observations:
+    - "Description 6 blue board has two power packages Q1 Q2, six-lead U1 and components\
+        \ R1\u2013R3 and C1\u2013C3. Panel 10 shows both faces. Only P pads appear\
+        \ drilled."
+    selected_variant: 3.7V Lithium, 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: DIYTZT Official Store
+md5: defe1819b87ba2e0f5ab2c641d9df836
+md5_10: defe1819b8
+md5_10_upper: DEFE1819B8
+md5_5: defe1
+md5_5_upper: DEFE1
+md5_6: defe18
+md5_6_alpha: 8p89kc
+md5_6_alpha_legacy: 8p89k
+md5_6_alpha_upper: 8P89KC
+md5_6_upper: DEFE18
+mounting_holes: []
+name: Electronic Breakout Power Battery Protection Lithium Ion 2S Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Power Battery Protection Lithium Ion 2S Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Power Battery Protection Lithium Ion 2S Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Power Battery Protection Lithium Ion 2S Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Power Battery Protection Lithium Ion 2S Blue Pcb
+    Aliexpress
+name_space: electronic breakout power battery protection lithium ion 2s blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT POWER BATTERY PROTECTION LITHIUM ION 2S BLUE PCB ALIEXPRESS
+observed_interface:
+    left: "B+ B\u2212"
+    midpoint: BM shown as centre tap in seller panel 5, verify independently.
+    reference: Description 10 blue board with Q1 left, lettering upright on components.
+        Each group from top.
+    right: "BM P+ P\u2212"
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: ten valid all ill
+            bip_39_4_word_underscore: ten_valid_all_ill
+            breakout_pcb_height: 15.7
+            breakout_pcb_width: 40.5
+            components:
+            -   item: Solder lands
+                marking: "B+ B\u2212 BM P+ P\u2212"
+                quantity: 5
+                status: unmatched
+            -   item: Power packages
+                marking: Q1 Q2; part unread
+                quantity: 2
+                status: unmatched
+            -   item: Controller
+                marking: U1 six-lead, unread
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: "R1\u2013R3 and C1\u2013C3"
+                status: unmatched
+            coordinate_system: "Component face, Q1 left, B+ above B\u2212 on left,\
+                \ BM above P+ and P\u2212 on right; X right Y down from upper-left."
+            corner_radius_mm: 0
+            description: Two-series cell protection carrier with a separate midpoint
+                contact.
+            directory: parts\electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+            electronics:
+                conflict: Seller P terminal descriptions and polarity drawings disagree;
+                    preserve silk labels only and verify wiring independently.
+                function: Two-cell lithium protection carrier with battery midpoint
+                    contact.
+                unknowns: Protection thresholds, current ratings, device markings,
+                    continuity and thermal limits unverified.
+            geometry_evidence:
+                basis: Seller dimensioned gallery shows 40.5 x 15.7 mm blue PCB. Five
+                    contact centres estimated from photo; marker outlines do not represent
+                    the irregular copper or P-pad drill geometry. Thickness and component
+                    heights illustrative.
+                uncertainty: Check contact positions, actual copper, drilled holes
+                    and fit on physical board.
+            identity_evidence: 3.7V Lithium and 1PCS selected. Gallery 1 and description
+                10 tie blue PCB to 2S 7.4 V lithium, green to LiFePO4. BM pad and
+                five contacts distinguish this from the one-cell board.
+            intake_queue_id: N138
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 2
+                    - 2.5
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J1
+                    signals:
+                    - B_POS
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 2
+                    - 13.2
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J2
+                    signals:
+                    - B_NEG
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 38.5
+                    - 2.5
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J3
+                    signals:
+                    - BM
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 38.5
+                    - 7.8
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J4
+                    signals:
+                    - P_POS
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    inventory_item: Solder lands
+                    label_edge: right
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 38.5
+                    - 13.2
+                    pads:
+                    - 1
+                    pitch_mm: 1.5
+                    ref: J5
+                    signals:
+                    - P_NEG
+                    size_mm:
+                    - 1.5
+                    - 1.5
+                kind: mixed
+                land_location_note: Five individually marked contacts but irregular
+                    copper and drilled construction remain unmeasured. Location-only
+                    markers.
+                mask: Blue
+                model_note: MOSFET and land markers illustrative only.
+                mounting_note: No dedicated mounting holes identified; P contact holes
+                    are not counted as mechanical holes.
+                numbering: Two left contacts top to bottom, then three right contacts
+                    top to bottom.
+                orientation: Component face, Q1 left, battery contacts left, BM/P
+                    contacts right.
+                pin_descriptions:
+                    BM: Battery midpoint marking according to seller; verify.
+                    B_NEG: Battery negative marking; verify continuity.
+                    B_POS: Battery positive marking; verify continuity.
+                    P_NEG: "P\u2212 marking; seller wiring descriptions conflict,\
+                        \ verify."
+                    P_POS: P+ marking; seller wiring descriptions conflict, verify.
+                pin_names:
+                    BM: BM
+                    B_NEG: "B\u2212"
+                    B_POS: B+
+                    P_NEG: "P\u2212"
+                    P_POS: P+
+                pinout_note: Seller terminal descriptions conflict; independently
+                    verify wiring and continuity.
+                placement: Contact centres estimated; markers do not represent copper
+                    or holes.
+                row_order: "B+ B\u2212; BM P+ P\u2212."
+                survey:
+                -   - Function
+                    - Two-cell battery protection
+                -   - Contacts
+                    - Five separately marked solder lands
+                -   - Geometry
+                    - Dimensioned outline; contact centres estimated
+                -   - Limits
+                    - Electrical and thermal limits unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller diagrams contain contradictory polarity annotations and inconsistent
+                    descriptions of the P terminals. Preserve physical legends only.
+                    No validated wiring or current rating.
+                item: '1005005825869227'
+                observations:
+                - "Description 6 blue board has two power packages Q1 Q2, six-lead\
+                    \ U1 and components R1\u2013R3 and C1\u2013C3. Panel 10 shows\
+                    \ both faces. Only P pads appear drilled."
+                selected_variant: 3.7V Lithium, 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: DIYTZT Official Store
+            md5: defe1819b87ba2e0f5ab2c641d9df836
+            md5_6_alpha: 8p89kc
+            md5_6_alpha_legacy: 8p89k
+            md5_6_alpha_upper: 8P89KC
+            mounting_holes: []
+            name: electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Power Battery Protection Lithium Ion
+                2S Blue Pcb Aliexpress
+            name_space: electronic breakout power battery protection lithium ion 2s
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT POWER BATTERY PROTECTION LITHIUM ION 2S
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                left: "B+ B\u2212"
+                midpoint: BM shown as centre tap in seller panel 5, verify independently.
+                reference: Description 10 blue board with Q1 left, lettering upright
+                    on components. Each group from top.
+                right: "BM P+ P\u2212"
+            open_questions:
+            - Verify actual net continuity, controller and MOSFET markings, cell limits,
+                pad geometry, drill sizes and thermal clearances.
+            part_number_aliexpress: '1005005825869227'
+            sources:
+                listing: https://www.aliexpress.com/item/1005005825869227.html
+            study_geometry:
+                basis: Two approximate component envelopes; contact relief is illustrative.
+                boxes:
+                -   - Q1
+                    - charcoal
+                    - 13.5
+                    - 10.5
+                    - 0
+                    - 6
+                    - 5
+                    - 2
+                -   - Q2
+                    - charcoal
+                    - 27
+                    - 10.5
+                    - 0
+                    - 6
+                    - 5
+                    - 2
+                contact_relief_mm: 0.05
+            study_review:
+                checked: '2026-12-30'
+                evidence: "Selected 3.7V Lithium, 1PCS. Blue board in dimensioned\
+                    \ gallery has 40.5 x 15.7 mm outline and B+, B\u2212, BM, P+,\
+                    \ P\u2212 contacts, distinct from green LiFePO4 variant."
+                option: 3.7V Lithium, 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: power
+            taxonomy_4: battery_protection
+            taxonomy_5: lithium_ion
+            taxonomy_6: 2s
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Two-cell lithium protection board
+            url_chat: ''
+            variant: 3.7V Lithium, 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005005825869227.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress
+open_questions:
+- Verify actual net continuity, controller and MOSFET markings, cell limits, pad geometry,
+    drill sizes and thermal clearances.
+part_number_aliexpress: '1005005825869227'
+sources:
+    listing: https://www.aliexpress.com/item/1005005825869227.html
+study_geometry:
+    basis: Two approximate component envelopes; contact relief is illustrative.
+    boxes:
+    -   - Q1
+        - charcoal
+        - 13.5
+        - 10.5
+        - 0
+        - 6
+        - 5
+        - 2
+    -   - Q2
+        - charcoal
+        - 27
+        - 10.5
+        - 0
+        - 6
+        - 5
+        - 2
+    contact_relief_mm: 0.05
+study_review:
+    checked: '2026-12-30'
+    evidence: "Selected 3.7V Lithium, 1PCS. Blue board in dimensioned gallery has\
+        \ 40.5 x 15.7 mm outline and B+, B\u2212, BM, P+, P\u2212 contacts, distinct\
+        \ from green LiFePO4 variant."
+    option: 3.7V Lithium, 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: power
+taxonomy_3_capital: Power
+taxonomy_3_first_letter: p
+taxonomy_3_first_letter_upper: P
+taxonomy_3_length_1: p
+taxonomy_3_length_2: po
+taxonomy_3_length_3: pow
+taxonomy_3_length_4: powe
+taxonomy_3_length_5: power
+taxonomy_3_upper: POWER
+taxonomy_3_upper_length_1: P
+taxonomy_3_upper_length_2: PO
+taxonomy_3_upper_length_3: POW
+taxonomy_3_upper_length_4: POWE
+taxonomy_3_upper_length_5: POWER
+taxonomy_4: battery_protection
+taxonomy_4_capital: Battery Protection
+taxonomy_4_first_letter: b
+taxonomy_4_first_letter_upper: B
+taxonomy_4_length_1: b
+taxonomy_4_length_2: ba
+taxonomy_4_length_3: bat
+taxonomy_4_length_4: batt
+taxonomy_4_length_5: batte
+taxonomy_4_upper: BATTERY_PROTECTION
+taxonomy_4_upper_length_1: B
+taxonomy_4_upper_length_2: BA
+taxonomy_4_upper_length_3: BAT
+taxonomy_4_upper_length_4: BATT
+taxonomy_4_upper_length_5: BATTE
+taxonomy_5: lithium_ion
+taxonomy_5_capital: Lithium Ion
+taxonomy_5_first_letter: l
+taxonomy_5_first_letter_upper: L
+taxonomy_5_length_1: l
+taxonomy_5_length_2: li
+taxonomy_5_length_3: lit
+taxonomy_5_length_4: lith
+taxonomy_5_length_5: lithi
+taxonomy_5_upper: LITHIUM_ION
+taxonomy_5_upper_length_1: L
+taxonomy_5_upper_length_2: LI
+taxonomy_5_upper_length_3: LIT
+taxonomy_5_upper_length_4: LITH
+taxonomy_5_upper_length_5: LITHI
+taxonomy_6: 2s
+taxonomy_6_capital: 2S
+taxonomy_6_first_letter: '2'
+taxonomy_6_first_letter_upper: '2'
+taxonomy_6_length_1: '2'
+taxonomy_6_length_2: 2s
+taxonomy_6_length_3: 2s
+taxonomy_6_length_4: 2s
+taxonomy_6_length_5: 2s
+taxonomy_6_upper: 2S
+taxonomy_6_upper_length_1: '2'
+taxonomy_6_upper_length_2: 2S
+taxonomy_6_upper_length_3: 2S
+taxonomy_6_upper_length_4: 2S
+taxonomy_6_upper_length_5: 2S
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Two-cell lithium protection board
+url_chat: ''
+variant: 3.7V Lithium, 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005005825869227.html

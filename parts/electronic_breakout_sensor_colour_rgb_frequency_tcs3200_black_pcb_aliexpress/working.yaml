@@ -1,0 +1,1034 @@
+bip_39_2_word_array:
+- cry
+- rough
+bip_39_2_word_no_space: cryrough
+bip_39_2_word_space: cry rough
+bip_39_2_word_underscore: cry_rough
+bip_39_3_word_array:
+- cry
+- rough
+- tower
+bip_39_3_word_no_space: cryroughtower
+bip_39_3_word_space: cry rough tower
+bip_39_3_word_underscore: cry_rough_tower
+bip_39_4_word_array:
+- cry
+- rough
+- tower
+- manual
+bip_39_4_word_no_space: cryroughtowermanual
+bip_39_4_word_space: cry rough tower manual
+bip_39_4_word_underscore: cry_rough_tower_manual
+bip_39_full_array:
+- cry
+- rough
+- tower
+- manual
+- lobster
+- wait
+- vital
+- uncover
+- diary
+- sheriff
+- garden
+- rotate
+bip_39_full_no_space: cryroughtowermanuallobsterwaitvitaluncoverdiarysheriffgardenrotate
+bip_39_full_space: cry rough tower manual lobster wait vital uncover diary sheriff
+    garden rotate
+bip_39_full_underscore: cry_rough_tower_manual_lobster_wait_vital_uncover_diary_sheriff_garden_rotate
+breakout_pcb_height: 31.1
+breakout_pcb_width: 23.56
+components:
+-   item: Header
+    marking: Fitted four-way strips
+    quantity: 2
+    status: unmatched
+-   item: Colour sensor
+    marking: Clear eight-lead U1, TCS3200 option
+    quantity: 1
+    status: unmatched
+-   item: Illumination
+    marking: Clear domed LED
+    quantity: 4
+    status: unmatched
+-   item: Resistors
+    marking: R1 to R5 and R7 to R9. Four 331 marks
+    quantity: 8
+    status: unmatched
+-   item: Capacitors
+    marking: C1 and C2
+    quantity: 2
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Colour sensor with a central optical package, four clear illumination
+    LEDs and opposed four-pin banks.
+directory: parts/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+electronics:
+    function: Colour sensor with a central optical package, four clear illumination
+        LEDs and opposed four-pin banks.
+    matching_notes: Two 4-way header candidates. Fitted rear strips visible but drill
+        and copper unknown.
+    placement_assumption: Optics facing viewer, GND at top left. Rear posts.
+    unknowns: Verify sensor type, OE logic and LED height.
+geometry_evidence: D11 185 px upper and 187 lower span. Left edge drifts by about
+    10 px, bounds midpoint used. G5 shows four holes with similar proportions. Inner
+    bores approximately 28 px. Straight sides assumed, slight upper left image step
+    not clear as machining. Assume square corners and 1.6 mm laminate. LED lenses
+    tilted in photo, centre estimates use bases.
+hole_diameter_mm: 1.16
+id: electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+identity_evidence: "TCS3200 selected. Gallery 7 is the unshrouded black eight-contact\
+    \ board also in description 11. The other selector explicitly reads GY-31 TCS230\
+    \ with a blue shrouded board and different header layout. Different from existing\
+    \ TCS34725 I\xB2C board."
+intake_queue_id: N179
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: top
+        location_basis: D11 upper row
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 7.83
+        - 1.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - OE
+        - S1
+        - S0
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: D11 lower row
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 7.67
+        - 29.14
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VCC
+        - OUT
+        - S2
+        - S3
+    kind: mixed
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four small corner bores. Confirm diameter and purpose.
+    numbering: Local positions in physical order.
+    orientation: Optics facing viewer, GND at top left. Rear posts.
+    pin_descriptions:
+        GND: Supply return
+        OE: Output enable
+        OUT: Light dependent frequency
+        S0: Frequency scale bit 0
+        S1: Frequency scale bit 1
+        S2: Filter select line 2
+        S3: Filter select line 3
+        VCC: Supply input
+    pinout_note: Verify sensor type, OE logic and LED height.
+    placement: Optics facing viewer, GND at top left. Rear posts.
+    row_order: Rows left to right. Read lower text after rotating.
+    survey:
+    -   - Optics
+        - Four illumination LEDs
+    -   - Scale
+        - S0 and S1
+    -   - Filter
+        - S2 and S3
+    -   - Output
+        - Frequency
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Gallery 1 groups both as GY-31 TCS3200 but prose says TCS230. TCS3200 is the
+        exact selector only. No readable IC code or GY-31 marking on the black PCB.
+    item: '1005013038259219'
+    observations:
+    - Gallery 5 black reverse reads Color Sensor. Four small corner bores and fitted
+        headers. Description 11 with GND upper left shows GND OE S1 S0 across top
+        and VCC OUT S2 S3 below.
+    - "U1 is transparent with eight leads. C1 and C2 visible along with R1\u2013R5\
+        \ and R7\u2013R9. Description panels 8\u201310 show the other board."
+    selected_variant: TCS3200
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: Shop1105406148 Store
+md5: 35378b98c3b833ecfd47653d58b17ede
+md5_10: 35378b98c3
+md5_10_upper: 35378B98C3
+md5_5: '35378'
+md5_5_upper: '35378'
+md5_6: 35378b
+md5_6_alpha: 22r2ju
+md5_6_alpha_legacy: 22r2j
+md5_6_alpha_upper: 22R2JU
+md5_6_upper: 35378B
+mounting_holes:
+-   - -9.8
+    - 13.49
+-   - 10.17
+    - 13.53
+-   - -10.13
+    - -13.65
+-   - 10.17
+    - -13.69
+name: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black Pcb Aliexpress
+name_space: electronic breakout sensor colour rgb frequency tcs3200 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR COLOUR RGB FREQUENCY TCS3200 BLACK PCB ALIEXPRESS
+observed_interface:
+    bottom:
+    - VCC
+    - OUT
+    - S2
+    - S3
+    orientation: Description 11, component side up with OE bank at top, both rows
+        left to right.
+    top:
+    - GND
+    - OE
+    - S1
+    - S0
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: cry rough tower manual
+            bip_39_4_word_underscore: cry_rough_tower_manual
+            breakout_pcb_height: 31.1
+            breakout_pcb_width: 23.56
+            components:
+            -   item: Header
+                marking: Fitted four-way strips
+                quantity: 2
+                status: unmatched
+            -   item: Colour sensor
+                marking: Clear eight-lead U1, TCS3200 option
+                quantity: 1
+                status: unmatched
+            -   item: Illumination
+                marking: Clear domed LED
+                quantity: 4
+                status: unmatched
+            -   item: Resistors
+                marking: R1 to R5 and R7 to R9. Four 331 marks
+                quantity: 8
+                status: unmatched
+            -   item: Capacitors
+                marking: C1 and C2
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Colour sensor with a central optical package, four clear
+                illumination LEDs and opposed four-pin banks.
+            directory: parts\electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+            electronics:
+                function: Colour sensor with a central optical package, four clear
+                    illumination LEDs and opposed four-pin banks.
+                matching_notes: Two 4-way header candidates. Fitted rear strips visible
+                    but drill and copper unknown.
+                placement_assumption: Optics facing viewer, GND at top left. Rear
+                    posts.
+                unknowns: Verify sensor type, OE logic and LED height.
+            geometry_evidence: D11 185 px upper and 187 lower span. Left edge drifts
+                by about 10 px, bounds midpoint used. G5 shows four holes with similar
+                proportions. Inner bores approximately 28 px. Straight sides assumed,
+                slight upper left image step not clear as machining. Assume square
+                corners and 1.6 mm laminate. LED lenses tilted in photo, centre estimates
+                use bases.
+            hole_diameter_mm: 1.16
+            identity_evidence: "TCS3200 selected. Gallery 7 is the unshrouded black\
+                \ eight-contact board also in description 11. The other selector explicitly\
+                \ reads GY-31 TCS230 with a blue shrouded board and different header\
+                \ layout. Different from existing TCS34725 I\xB2C board."
+            intake_queue_id: N179
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: top
+                    location_basis: D11 upper row
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 7.83
+                    - 1.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - OE
+                    - S1
+                    - S0
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: D11 lower row
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 7.67
+                    - 29.14
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VCC
+                    - OUT
+                    - S2
+                    - S3
+                kind: mixed
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four small corner bores. Confirm diameter and purpose.
+                numbering: Local positions in physical order.
+                orientation: Optics facing viewer, GND at top left. Rear posts.
+                pin_descriptions:
+                    GND: Supply return
+                    OE: Output enable
+                    OUT: Light dependent frequency
+                    S0: Frequency scale bit 0
+                    S1: Frequency scale bit 1
+                    S2: Filter select line 2
+                    S3: Filter select line 3
+                    VCC: Supply input
+                pinout_note: Verify sensor type, OE logic and LED height.
+                placement: Optics facing viewer, GND at top left. Rear posts.
+                row_order: Rows left to right. Read lower text after rotating.
+                survey:
+                -   - Optics
+                    - Four illumination LEDs
+                -   - Scale
+                    - S0 and S1
+                -   - Filter
+                    - S2 and S3
+                -   - Output
+                    - Frequency
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Gallery 1 groups both as GY-31 TCS3200 but prose says TCS230. TCS3200
+                    is the exact selector only. No readable IC code or GY-31 marking
+                    on the black PCB.
+                item: '1005013038259219'
+                observations:
+                - Gallery 5 black reverse reads Color Sensor. Four small corner bores
+                    and fitted headers. Description 11 with GND upper left shows GND
+                    OE S1 S0 across top and VCC OUT S2 S3 below.
+                - "U1 is transparent with eight leads. C1 and C2 visible along with\
+                    \ R1\u2013R5 and R7\u2013R9. Description panels 8\u201310 show\
+                    \ the other board."
+                selected_variant: TCS3200
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: Shop1105406148 Store
+            md5: 35378b98c3b833ecfd47653d58b17ede
+            md5_6_alpha: 22r2ju
+            md5_6_alpha_legacy: 22r2j
+            md5_6_alpha_upper: 22R2JU
+            mounting_holes:
+            -   - -9.8
+                - 13.49
+            -   - 10.17
+                - 13.53
+            -   - -10.13
+                - -13.65
+            -   - 10.17
+                - -13.69
+            name: electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Colour Rgb Frequency Tcs3200 Black
+                Pcb Aliexpress
+            name_space: electronic breakout sensor colour rgb frequency tcs3200 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR COLOUR RGB FREQUENCY TCS3200 BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                bottom:
+                - VCC
+                - OUT
+                - S2
+                - S3
+                orientation: Description 11, component side up with OE bank at top,
+                    both rows left to right.
+                top:
+                - GND
+                - OE
+                - S1
+                - S0
+            open_questions:
+            - Confirm optical part number and frequency response, pin pitch and order,
+                bores, illumination height and board dimensions.
+            part_number_aliexpress: '1005013038259219'
+            photo_metrology:
+                provisional:
+                    basis: Black G5 and D12 have fitted single-row posts. D11 gap
+                        about 62 px versus eight-lead package spacing near 31 px supports
+                        2.54 over 2.0. Package identity not established.
+                    limits: Drawing only. Check pitch, edge offsets and outline on
+                        a sample. Lengths scale with actual pitch divided by assumed
+                        pitch.
+                    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+                    pitch_mm: 2.54
+                views:
+                -   axis: x
+                    bounds_px:
+                    - 228
+                    - 116
+                    - 800
+                    - 871
+                    error_px: 6
+                    face: front
+                    image: D11 S00beace057b 1000 square
+                    option: TCS3200
+                    pitch_points:
+                    - J1.1
+                    - J1.2
+                    - J1.3
+                    - J1.4
+                    points_px:
+                        H1:
+                        - 276
+                        - 166
+                        H2:
+                        - 761
+                        - 165
+                        H3:
+                        - 268
+                        - 825
+                        H4:
+                        - 761
+                        - 826
+                        J1.1:
+                        - 418
+                        - 150
+                        J1.2:
+                        - 479
+                        - 149
+                        J1.3:
+                        - 539
+                        - 150
+                        J1.4:
+                        - 603
+                        - 150
+                        J2.1:
+                        - 413
+                        - 824
+                        J2.2:
+                        - 476
+                        - 823
+                        J2.3:
+                        - 540
+                        - 823
+                        J2.4:
+                        - 600
+                        - 824
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                    source: G5 black rear confirms two strips. D11 front solder joints.
+                        Exclude G5 blue board.
+                    straight_on: true
+            seller_manual:
+                status: Reviewed one page. Generic electronics notice with Model None.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S61398eb04f914d8fb9b7173f74dc937bQ.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005013038259219.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - U1
+                    - ivory
+                    - 11.8
+                    - 15.62
+                    - 0
+                    - 5.1
+                    - 4
+                    - 1.7
+                -   - C1
+                    - amber
+                    - 1.7
+                    - 15.65
+                    - 0
+                    - 1.6
+                    - 3.2
+                    - 1.6
+                -   - C2
+                    - amber
+                    - 5.05
+                    - 15.65
+                    - 0
+                    - 1
+                    - 1.9
+                    - 1
+                -   - R1
+                    - charcoal
+                    - 15.45
+                    - 7.6
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R2
+                    - charcoal
+                    - 7.02
+                    - 7.6
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R3
+                    - charcoal
+                    - 6.84
+                    - 23.7
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R4
+                    - charcoal
+                    - 16.74
+                    - 23.7
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R5
+                    - charcoal
+                    - 12.74
+                    - 7.6
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R7
+                    - charcoal
+                    - 9.7
+                    - 23.7
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R8
+                    - charcoal
+                    - 10
+                    - 7.6
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                -   - R9
+                    - charcoal
+                    - 20.35
+                    - 15.65
+                    - 0
+                    - 0.9
+                    - 2
+                    - 0.6
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - LED1
+                    - ivory
+                    - 2.87
+                    - 7.91
+                    - 0
+                    - 2.45
+                    - 7
+                -   - LED2
+                    - ivory
+                    - 20.42
+                    - 7.59
+                    - 0
+                    - 2.45
+                    - 7
+                -   - LED3
+                    - ivory
+                    - 2.86
+                    - 23.2
+                    - 0
+                    - 2.45
+                    - 7
+                -   - LED4
+                    - ivory
+                    - 20.27
+                    - 23.25
+                    - 0
+                    - 2.45
+                    - 7
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Shop1105406148 Store. Selected TCS3200, G7 S7cbb327533c. G5 black
+                    rear shows fitted posts. D11 S00beace057b gives two four-way legends.
+                    Expanded text names TCS230. Separate GY-31 TCS230 blue carrier
+                    excluded. Linked generic manual unchanged.
+                - Eight surveyed locations. G7, D11 and D12 agree on bare optical
+                    package and four clear LEDs. Verify actual IC code before using
+                    filter table.
+                option: TCS3200
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: colour
+            taxonomy_5: rgb
+            taxonomy_6: frequency
+            taxonomy_7: tcs3200
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: TCS3200 colour-to-frequency module
+            url_chat: ''
+            variant: TCS3200
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013038259219.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress
+open_questions:
+- Confirm optical part number and frequency response, pin pitch and order, bores,
+    illumination height and board dimensions.
+part_number_aliexpress: '1005013038259219'
+photo_metrology:
+    provisional:
+        basis: Black G5 and D12 have fitted single-row posts. D11 gap about 62 px
+            versus eight-lead package spacing near 31 px supports 2.54 over 2.0. Package
+            identity not established.
+        limits: Drawing only. Check pitch, edge offsets and outline on a sample. Lengths
+            scale with actual pitch divided by assumed pitch.
+        oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+        pitch_mm: 2.54
+    views:
+    -   axis: x
+        bounds_px:
+        - 228
+        - 116
+        - 800
+        - 871
+        error_px: 6
+        face: front
+        image: D11 S00beace057b 1000 square
+        option: TCS3200
+        pitch_points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        points_px:
+            H1:
+            - 276
+            - 166
+            H2:
+            - 761
+            - 165
+            H3:
+            - 268
+            - 825
+            H4:
+            - 761
+            - 826
+            J1.1:
+            - 418
+            - 150
+            J1.2:
+            - 479
+            - 149
+            J1.3:
+            - 539
+            - 150
+            J1.4:
+            - 603
+            - 150
+            J2.1:
+            - 413
+            - 824
+            J2.2:
+            - 476
+            - 823
+            J2.3:
+            - 540
+            - 823
+            J2.4:
+            - 600
+            - 824
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+        source: G5 black rear confirms two strips. D11 front solder joints. Exclude
+            G5 blue board.
+        straight_on: true
+seller_manual:
+    status: Reviewed one page. Generic electronics notice with Model None.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S61398eb04f914d8fb9b7173f74dc937bQ.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005013038259219.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - U1
+        - ivory
+        - 11.8
+        - 15.62
+        - 0
+        - 5.1
+        - 4
+        - 1.7
+    -   - C1
+        - amber
+        - 1.7
+        - 15.65
+        - 0
+        - 1.6
+        - 3.2
+        - 1.6
+    -   - C2
+        - amber
+        - 5.05
+        - 15.65
+        - 0
+        - 1
+        - 1.9
+        - 1
+    -   - R1
+        - charcoal
+        - 15.45
+        - 7.6
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R2
+        - charcoal
+        - 7.02
+        - 7.6
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R3
+        - charcoal
+        - 6.84
+        - 23.7
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R4
+        - charcoal
+        - 16.74
+        - 23.7
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R5
+        - charcoal
+        - 12.74
+        - 7.6
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R7
+        - charcoal
+        - 9.7
+        - 23.7
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R8
+        - charcoal
+        - 10
+        - 7.6
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    -   - R9
+        - charcoal
+        - 20.35
+        - 15.65
+        - 0
+        - 0.9
+        - 2
+        - 0.6
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - LED1
+        - ivory
+        - 2.87
+        - 7.91
+        - 0
+        - 2.45
+        - 7
+    -   - LED2
+        - ivory
+        - 20.42
+        - 7.59
+        - 0
+        - 2.45
+        - 7
+    -   - LED3
+        - ivory
+        - 2.86
+        - 23.2
+        - 0
+        - 2.45
+        - 7
+    -   - LED4
+        - ivory
+        - 20.27
+        - 23.25
+        - 0
+        - 2.45
+        - 7
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Shop1105406148 Store. Selected TCS3200, G7 S7cbb327533c. G5 black rear shows
+        fitted posts. D11 S00beace057b gives two four-way legends. Expanded text names
+        TCS230. Separate GY-31 TCS230 blue carrier excluded. Linked generic manual
+        unchanged.
+    - Eight surveyed locations. G7, D11 and D12 agree on bare optical package and
+        four clear LEDs. Verify actual IC code before using filter table.
+    option: TCS3200
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: colour
+taxonomy_4_capital: Colour
+taxonomy_4_first_letter: c
+taxonomy_4_first_letter_upper: C
+taxonomy_4_length_1: c
+taxonomy_4_length_2: co
+taxonomy_4_length_3: col
+taxonomy_4_length_4: colo
+taxonomy_4_length_5: colou
+taxonomy_4_upper: COLOUR
+taxonomy_4_upper_length_1: C
+taxonomy_4_upper_length_2: CO
+taxonomy_4_upper_length_3: COL
+taxonomy_4_upper_length_4: COLO
+taxonomy_4_upper_length_5: COLOU
+taxonomy_5: rgb
+taxonomy_5_capital: Rgb
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rg
+taxonomy_5_length_3: rgb
+taxonomy_5_length_4: rgb
+taxonomy_5_length_5: rgb
+taxonomy_5_upper: RGB
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RG
+taxonomy_5_upper_length_3: RGB
+taxonomy_5_upper_length_4: RGB
+taxonomy_5_upper_length_5: RGB
+taxonomy_6: frequency
+taxonomy_6_capital: Frequency
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fr
+taxonomy_6_length_3: fre
+taxonomy_6_length_4: freq
+taxonomy_6_length_5: frequ
+taxonomy_6_upper: FREQUENCY
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FR
+taxonomy_6_upper_length_3: FRE
+taxonomy_6_upper_length_4: FREQ
+taxonomy_6_upper_length_5: FREQU
+taxonomy_7: tcs3200
+taxonomy_7_capital: Tcs3200
+taxonomy_7_first_letter: t
+taxonomy_7_first_letter_upper: T
+taxonomy_7_length_1: t
+taxonomy_7_length_2: tc
+taxonomy_7_length_3: tcs
+taxonomy_7_length_4: tcs3
+taxonomy_7_length_5: tcs32
+taxonomy_7_upper: TCS3200
+taxonomy_7_upper_length_1: T
+taxonomy_7_upper_length_2: TC
+taxonomy_7_upper_length_3: TCS
+taxonomy_7_upper_length_4: TCS3
+taxonomy_7_upper_length_5: TCS32
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: TCS3200 colour-to-frequency module
+url_chat: ''
+variant: TCS3200
+webpage_aliexpress: https://www.aliexpress.com/item/1005013038259219.html
