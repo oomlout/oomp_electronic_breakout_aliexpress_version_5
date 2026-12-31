@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[CH32V003 minimum system board V1.0](../../../../../../../../../../../config/part_details/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+**[CH32V003 minimum system board V1.0](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/)**<br>
+17.35 × 28.28 mm · Provisional scale · 2.54 mm pitch assumed · Interface study
 
-Listing only
+<a href="../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/"><img width="330" alt="CH32V003 minimum system board V1.0" src="../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/working.yaml) · `electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/README_AI.md)

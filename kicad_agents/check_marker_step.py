@@ -7,7 +7,7 @@ import sys
 
 import yaml
 
-from breakout_mixed import connector_groups, pad_positions
+from breakout_mixed import connector_groups, display_geometry, pad_positions
 from kicad_agents.hobby_catalogue import EvidenceLoader
 from part_details import SOURCE, definition_id
 
@@ -210,7 +210,7 @@ def check(board, bare, assembly, *, library=None):
     x0,y0,z0,x1,y1,z1 = bounds
     if dist((x1-x0, y1-y0), (board["breakout_pcb_width"], board["breakout_pcb_height"])) > .002:
         raise ValueError("STEP bounds differ from the bare PCB")
-    geometry = board["study_geometry"]
+    geometry = display_geometry(board)
     strips = list(header_groups(board))
     if strips and library is None:
         raise ValueError("Check straight header solids against the exported OOMP library")

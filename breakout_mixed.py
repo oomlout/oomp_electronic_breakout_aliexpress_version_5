@@ -8,6 +8,13 @@ from uuid import uuid5, NAMESPACE_URL
 from breakout_interface import Pin, FAMILY
 
 
+def display_geometry(board):
+    """Give location-only markers a visible relief, independent of actual copper thickness."""
+    geometry = deepcopy(board.get("study_geometry") or {})
+    geometry.setdefault("contact_relief_mm", 0.04)
+    return geometry
+
+
 def pad_positions(group):
     """Return XY in physical order (left to right or top to bottom), in mm."""
     vectors = {
@@ -229,7 +236,7 @@ def build(board, target, catalog, share):
     check_land_inventory(board, groups)
     pin_rows = rows(spec)
     w,h = board['breakout_pcb_width'],board['breakout_pcb_height']
-    geometry = deepcopy(board.get("study_geometry") or {})
+    geometry = display_geometry(board)
     libs=target/'libraries'; pretty=libs/(FAMILY+'.pretty'); pretty.mkdir(parents=True,exist_ok=True)
     symbols=[]; prepared=[]; codes=set()
     def uid(s): return str(uuid5(NAMESPACE_URL,board['id']+'/'+s))

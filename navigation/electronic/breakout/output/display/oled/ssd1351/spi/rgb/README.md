@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [SSD1351 128 × 128 RGB OLED module](../../../../../../../../../config/part_details/electronic_breakout_output_display_oled_ssd1351_spi_rgb_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](blue_pcb/aliexpress/) | Listing only |
+|  | [SSD1351 128 × 128 RGB OLED module](../../../../../../../../../config/part_details/electronic_breakout_output_display_oled_ssd1351_spi_rgb_blue_pcb_aliexpress/working.yaml)<br>44.5 × 37 mm · [Record](blue_pcb/aliexpress/) | Listing only |

@@ -2,6 +2,7 @@
 from functools import lru_cache
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import JpegImagePlugin  # Register the RGB PDF encoder even after PNG/WebP-only input.
 from oomp_labels import board_labels, link_pdf
 from breakout_interface import connector_rows, header_rows
 

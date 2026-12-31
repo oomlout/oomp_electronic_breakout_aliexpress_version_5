@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
-**[Five-button analogue keypad](../../../../../../../../../config/part_details/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/working.yaml)**<br>
-22.9 × 45.9 mm · Listing only
+**[Five-button analogue keypad](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/)**<br>
+22.9 × 45.9 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/"><img width="330" alt="Five-button analogue keypad" src="../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../config/part_details/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/working.yaml) · `electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../parts/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/README_AI.md)

@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Mini ENC28J60 Ethernet module](../../../../../../../config/part_details/electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](mini/blue_pcb/aliexpress/) | Listing only |
+|  | [Mini ENC28J60 Ethernet module](../../../../../../../parts/electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress/)<br>48.8 × 18.5 mm · [Record](mini/blue_pcb/aliexpress/) | Listing only |

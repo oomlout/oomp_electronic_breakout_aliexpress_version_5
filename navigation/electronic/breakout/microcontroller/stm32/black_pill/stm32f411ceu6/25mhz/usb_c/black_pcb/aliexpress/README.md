@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[WeAct STM32F411CEU6 Black Pill V3.1](../../../../../../../../../../../config/part_details/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/working.yaml)**<br>
-52.81 × 20.78 mm · Listing only
+**[WeAct STM32F411CEU6 Black Pill V3.1](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/)**<br>
+52.81 × 20.78 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/"><img width="330" alt="WeAct STM32F411CEU6 Black Pill V3.1" src="../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/working.yaml) · `electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/README_AI.md)

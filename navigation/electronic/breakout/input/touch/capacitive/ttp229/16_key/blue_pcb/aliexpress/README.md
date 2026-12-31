@@ -4,9 +4,13 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
-**[TTP229 sixteen-key capacitive touch panel](../../../../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/working.yaml)**<br>
-49.3 × 64.5 mm · Listing only
+**[TTP229 sixteen-key capacitive touch panel](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/)**<br>
+49.3 × 64.5 mm · Interface study
 
-Listing only
+<a href="../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/"><img width="330" alt="TTP229 sixteen-key capacitive touch panel" src="../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/previews/pcb_isometric.webp"></a><br><a href="../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf"><img width="330" alt="Full dimension drawing" src="../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/previews/dimensions_a4.webp"></a>
+
+[Reference](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/board_reference.pdf) · [Dimensions](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/images/dimensions_a4.pdf) · [Pinout](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/images/pinout.pdf) · [BOM](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/presentation/bom.csv) · [KiCad](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/oomp/working.kicad_pro) · [STEP](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/oomp_normalized/oomp/interface.step)
 
 [Source definition](../../../../../../../../../../config/part_details/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/working.yaml) · `electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../parts/electronic_breakout_input_touch_capacitive_ttp229_16_key_blue_pcb_aliexpress/README_AI.md)

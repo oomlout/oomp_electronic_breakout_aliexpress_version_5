@@ -4,9 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
-**[SN65HVD230 CAN transceiver](../../../../../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml)**<br>
+**[SN65HVD230 CAN transceiver](../../../../../../../../../../parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/)**<br>
 23.24 × 8.7 mm · Listing only
 
 Listing only
 
 [Source definition](../../../../../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml) · `electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../parts/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/README_AI.md)

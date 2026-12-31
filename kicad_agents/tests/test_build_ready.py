@@ -2,7 +2,39 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
+import pytest
+
 from kicad_agents import build_ready
+
+
+def test_limit_applies_to_both_plan_and_build(monkeypatch):
+    items = list(range(5))
+    monkeypatch.setattr('sys.argv', ['build_ready', '--run', '--limit', '3'])
+    with patch.object(build_ready, 'selection', return_value=(items, {})), \
+            patch.object(build_ready, 'plan') as plan, patch.object(build_ready, 'run') as run:
+        build_ready.main()
+    plan.assert_called_once_with(build_ready.ROOT, items[:3], {})
+    run.assert_called_once_with(build_ready.ROOT, items[:3], False)
+
+
+def test_invalid_limit_never_builds(monkeypatch):
+    monkeypatch.setattr('sys.argv', ['build_ready', '--run', '--limit', '-1'])
+    with pytest.raises(SystemExit) as error:
+        build_ready.main()
+    assert error.value.code == 2
+
+
+def test_kicad_installation_precedence(tmp_path, monkeypatch):
+    monkeypatch.delenv('KICAD_ROOT', raising=False)
+    monkeypatch.setenv('ProgramFiles', str(tmp_path))
+    base = tmp_path / 'KiCad'
+    for version in ('11.0', '10.99'):
+        cli = base / version / 'bin/kicad-cli.exe'
+        cli.parent.mkdir(parents=True)
+        cli.touch()
+        assert build_ready.kicad_root() == base / version
+    monkeypatch.setenv('KICAD_ROOT', str(tmp_path))
+    assert build_ready.kicad_root() == tmp_path
 
 
 def test_batch_continues_and_remembers_failures(tmp_path):

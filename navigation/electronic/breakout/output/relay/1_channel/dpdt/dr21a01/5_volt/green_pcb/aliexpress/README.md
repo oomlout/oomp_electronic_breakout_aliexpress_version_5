@@ -4,9 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
-**[DR21A01 single DPDT relay module](../../../../../../../../../../../config/part_details/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+**[DR21A01 single DPDT relay module](../../../../../../../../../../../parts/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/)**<br>
+22.86 × 18 mm · Listing only
 
 Listing only
 
 [Source definition](../../../../../../../../../../../config/part_details/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/working.yaml) · `electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../parts/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/README_AI.md)

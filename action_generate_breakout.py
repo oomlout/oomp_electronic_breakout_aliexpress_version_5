@@ -24,9 +24,10 @@ import breakout_pinout
 from breakout_checks import has_errors, provisional_label
 from oomp_labels import link_pdf
 from kicad_agents.oomp_library import parts_path
+from kicad_agents.installation import kicad_root
 
 ROOT = Path(__file__).resolve().parent
-BASE = Path(os.getenv("KICAD_ROOT", "C:/Program Files/KiCad/10.99"))
+BASE = kicad_root()
 CLI = BASE / "bin/kicad-cli.exe"
 _tool_times = ContextVar("tool_times", default=None)
 

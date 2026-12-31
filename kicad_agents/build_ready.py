@@ -17,6 +17,7 @@ import yaml
 from kicad_agents import next_250 as queue, terra_250 as terra
 from kicad_agents.hobby_catalogue import populated
 from kicad_agents.oomp_library import connector_assets
+from kicad_agents.installation import kicad_root
 
 ROOT = Path(__file__).resolve().parents[1]
 RUN_DIR = Path('build/ready_studies')
@@ -33,7 +34,7 @@ def selection(root):
 
 
 def preflight(root):
-    cli = Path(os.environ.get('KICAD_ROOT', 'C:/Program Files/KiCad/10.99')) / 'bin/kicad-cli.exe'
+    cli = kicad_root() / 'bin/kicad-cli.exe'
     if not cli.is_file():
         raise ValueError(f'KiCad CLI not found: {cli}')
     if not shutil.which('inkscape'):
@@ -62,7 +63,6 @@ def plan(root, items, outcomes):
     print(f'{len(items)} ready drafts selected; none will be marked reviewed.')
     for row, entry in items:
         print(row['rank'], row['board'], entry['id'])
-    print('Plan only. Use --run to build these boards individually.')
 
 
 def run(root, items, retry_failures=False):
@@ -135,15 +135,20 @@ def run(root, items, retry_failures=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run', action='store_true', help='Build selected drafts one by one')
+    parser.add_argument('--limit', type=int, help='Select only the first N ready drafts in queue order')
     parser.add_argument('--retry-failures', action='store_true', help='Retry previously failed builds')
     args = parser.parse_args()
+    if args.limit is not None and args.limit < 1:
+        parser.error('--limit must be positive')
     if args.retry_failures and not args.run:
         parser.error('--retry-failures requires --run')
     os.chdir(ROOT)
     items, outcomes = selection(ROOT)
+    items = items[:args.limit]
     plan(ROOT, items, outcomes)
     if args.run:
         return run(ROOT, items, args.retry_failures)
+    print('Plan only. Use --run to build these boards individually.')
     return 0
 
 

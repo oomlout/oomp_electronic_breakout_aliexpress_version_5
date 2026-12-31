@@ -8,6 +8,7 @@ import tempfile
 
 from action_generate_navigation import ROOT
 from action_generate_readmes import generate
+from kicad_agents.installation import kicad_root
 from tools.catalogue_layout import LAYOUT
 
 
@@ -17,7 +18,7 @@ def run(*args):
 
 
 def render(preview=False):
-    kicad = Path(os.environ.get("KICAD_ROOT","C:/Program Files/KiCad/10.99"))/"bin/kicad-cli.exe"
+    kicad = kicad_root()/"bin/kicad-cli.exe"
     blender = os.environ.get("BLENDER_EXE") or shutil.which("blender") or "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe"
     cache = ROOT/"build/gallery"
     cache.mkdir(parents=True,exist_ok=True)

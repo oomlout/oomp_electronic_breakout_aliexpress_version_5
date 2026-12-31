@@ -4,9 +4,11 @@
 
 [Up one level](../) · [Project overview](../../../../../../../../../../../../../)
 
-**[Waveshare 2.9 inch monochrome e-Paper Module Rev2.1](../../../../../../../../../../../../../config/part_details/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress/working.yaml)**<br>
+**[Waveshare 2.9 inch monochrome e-Paper Module Rev2.1](../../../../../../../../../../../../../parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress/)**<br>
 89.5 × 38 mm · Listing only
 
 Listing only
 
 [Source definition](../../../../../../../../../../../../../config/part_details/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress/working.yaml) · `electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress`
+
+[AI notes](../../../../../../../../../../../../../parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress/README_AI.md)
