@@ -1,0 +1,517 @@
+bip_39_2_word_array:
+- summer
+- exhibit
+bip_39_2_word_no_space: summerexhibit
+bip_39_2_word_space: summer exhibit
+bip_39_2_word_underscore: summer_exhibit
+bip_39_3_word_array:
+- summer
+- exhibit
+- gasp
+bip_39_3_word_no_space: summerexhibitgasp
+bip_39_3_word_space: summer exhibit gasp
+bip_39_3_word_underscore: summer_exhibit_gasp
+bip_39_4_word_array:
+- summer
+- exhibit
+- gasp
+- dune
+bip_39_4_word_no_space: summerexhibitgaspdune
+bip_39_4_word_space: summer exhibit gasp dune
+bip_39_4_word_underscore: summer_exhibit_gasp_dune
+bip_39_full_array:
+- summer
+- exhibit
+- gasp
+- dune
+- antenna
+- notable
+- kitten
+- castle
+- february
+- truck
+- atom
+- virtual
+bip_39_full_no_space: summerexhibitgaspduneantennanotablekittencastlefebruarytruckatomvirtual
+bip_39_full_space: summer exhibit gasp dune antenna notable kitten castle february
+    truck atom virtual
+bip_39_full_underscore: summer_exhibit_gasp_dune_antenna_notable_kitten_castle_february_truck_atom_virtual
+breakout_pcb_height: 16.5
+breakout_pcb_width: 25
+components:
+-   item: Breakout contacts
+    marking: 5V D- D+ GND
+    quantity: 4
+    status: unmatched
+-   item: USB-A receptacle
+    marking: Orange insert
+    quantity: 1
+    status: unmatched
+-   item: USB-A plug
+    marking: USB-A
+    quantity: 1
+    status: unmatched
+-   item: Micro-USB socket
+    marking: Micro-USB
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side, USB-A plug up, Micro-USB below; X right and Y down.
+corner_radius_mm: 0
+description: Multiport breakout with an orange USB-A receptacle, USB-A plug, Micro-USB
+    socket and four exposed contacts.
+directory: parts/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+electronics:
+    function: Multiport USB-A and Micro-USB breakout board.
+    matching_notes: Selected orange socket ZK-USB3, not the Type-C version.
+    unknowns: Socket and shell net sharing, Micro-USB ID, power limits and SuperSpeed
+        capability unverified.
+geometry_evidence: Gallery 2 left-hand dimension arrows, USB-A plug pointing up, Micro-USB
+    below. Board only, no tolerance. Thickness and square corners illustrative; header
+    centre estimated. USB connector protrusions not included.
+id: electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+identity_evidence: First 1pcs control, identified by gallery 7 image stem S643356dbf28.
+    Gallery 6 shows ZK-USB3, four holes and orange socket. Other 1pcs photo shows
+    the wider ZK-USB4 with Type-C. Distinct from the green USB-01 board.
+intake_queue_id: N082
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Breakout contacts
+        label_edge: right
+        location_basis: 2.54 mm seller pitch, row position estimated from selected
+            photo.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 23.2
+        - 4.45
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - V5
+        - DM
+        - DP
+        - GND
+    kind: mixed
+    mask: Blue
+    model_note: USB connector housings, shell anchors and pins inventoried but not
+        modelled; row position estimated.
+    mounting_note: No dedicated mounting holes apparent in selected photos.
+    numbering: Breakout row top to bottom.
+    orientation: USB-A plug up, Micro-USB down, breakout row right.
+    pin_descriptions:
+        DM: USB data minus label; port continuity unverified.
+        DP: USB data plus label; port continuity unverified.
+        GND: USB ground label; shell connection unverified.
+        V5: USB power label; port sharing and voltage require checking.
+    pin_names:
+        DM: "D\u2212"
+        DP: D+
+        GND: GND
+        V5: 5V
+    pinout_note: Verify port-to-port continuity and Micro-USB ID before use.
+    placement: Location markers only.
+    row_order: Four-contact breakout row.
+    survey:
+    -   - Ports
+        - USB-A plug and socket, Micro-USB
+    -   - Header
+        - Four pins, 2.54 mm
+    -   - Marking
+        - ZK-USB3
+    -   - Sharing
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Duplicate selector text requires the option image for identity. Type-C in combined
+        description belongs to the other version. ZK-USB3 is a board mark, not confirmation
+        of SuperSpeed.
+    item: '1005013459574366'
+    observations:
+    - Gallery 3 right shows opposite face, shell anchors and routing. Seller specifies
+        2.54 mm pin pitch and fibreglass PCB. No dedicated fixing bores visible.
+    selected_variant: 1pcs (first option, orange USB-A receptacle)
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1104111898 Store
+md5: d929f180a2009d2d1ed11c545d24397a
+md5_10: d929f180a2
+md5_10_upper: D929F180A2
+md5_5: d929f
+md5_5_upper: D929F
+md5_6: d929f1
+md5_6_alpha: 8h1ipg
+md5_6_alpha_legacy: 8h1ip
+md5_6_alpha_upper: 8H1IPG
+md5_6_upper: D929F1
+mounting_holes: []
+name: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3 Micro Usb Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3 Micro Usb
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3 Micro Usb
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3 Micro Usb
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3 Micro Usb
+    Blue Pcb Aliexpress
+name_space: electronic breakout interface usb a socket breakout zk usb3 micro usb
+    blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE USB A SOCKET BREAKOUT ZK USB3 MICRO USB
+    BLUE PCB ALIEXPRESS
+observed_interface:
+    pitch_mm: 2.54
+    reference: Gallery 7 front with USB-A plug up. Gallery 6 confirms labels.
+    right_top_down: 5V D- D+ GND
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: summer exhibit gasp dune
+            bip_39_4_word_underscore: summer_exhibit_gasp_dune
+            breakout_pcb_height: 16.5
+            breakout_pcb_width: 25
+            components:
+            -   item: Breakout contacts
+                marking: 5V D- D+ GND
+                quantity: 4
+                status: unmatched
+            -   item: USB-A receptacle
+                marking: Orange insert
+                quantity: 1
+                status: unmatched
+            -   item: USB-A plug
+                marking: USB-A
+                quantity: 1
+                status: unmatched
+            -   item: Micro-USB socket
+                marking: Micro-USB
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side, USB-A plug up, Micro-USB below; X right
+                and Y down.
+            corner_radius_mm: 0
+            description: Multiport breakout with an orange USB-A receptacle, USB-A
+                plug, Micro-USB socket and four exposed contacts.
+            directory: parts\electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+            electronics:
+                function: Multiport USB-A and Micro-USB breakout board.
+                matching_notes: Selected orange socket ZK-USB3, not the Type-C version.
+                unknowns: Socket and shell net sharing, Micro-USB ID, power limits
+                    and SuperSpeed capability unverified.
+            geometry_evidence: Gallery 2 left-hand dimension arrows, USB-A plug pointing
+                up, Micro-USB below. Board only, no tolerance. Thickness and square
+                corners illustrative; header centre estimated. USB connector protrusions
+                not included.
+            identity_evidence: First 1pcs control, identified by gallery 7 image stem
+                S643356dbf28. Gallery 6 shows ZK-USB3, four holes and orange socket.
+                Other 1pcs photo shows the wider ZK-USB4 with Type-C. Distinct from
+                the green USB-01 board.
+            intake_queue_id: N082
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Breakout contacts
+                    label_edge: right
+                    location_basis: 2.54 mm seller pitch, row position estimated from
+                        selected photo.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 23.2
+                    - 4.45
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - V5
+                    - DM
+                    - DP
+                    - GND
+                kind: mixed
+                mask: Blue
+                model_note: USB connector housings, shell anchors and pins inventoried
+                    but not modelled; row position estimated.
+                mounting_note: No dedicated mounting holes apparent in selected photos.
+                numbering: Breakout row top to bottom.
+                orientation: USB-A plug up, Micro-USB down, breakout row right.
+                pin_descriptions:
+                    DM: USB data minus label; port continuity unverified.
+                    DP: USB data plus label; port continuity unverified.
+                    GND: USB ground label; shell connection unverified.
+                    V5: USB power label; port sharing and voltage require checking.
+                pin_names:
+                    DM: "D\u2212"
+                    DP: D+
+                    GND: GND
+                    V5: 5V
+                pinout_note: Verify port-to-port continuity and Micro-USB ID before
+                    use.
+                placement: Location markers only.
+                row_order: Four-contact breakout row.
+                survey:
+                -   - Ports
+                    - USB-A plug and socket, Micro-USB
+                -   - Header
+                    - Four pins, 2.54 mm
+                -   - Marking
+                    - ZK-USB3
+                -   - Sharing
+                    - Unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Duplicate selector text requires the option image for identity.
+                    Type-C in combined description belongs to the other version. ZK-USB3
+                    is a board mark, not confirmation of SuperSpeed.
+                item: '1005013459574366'
+                observations:
+                - Gallery 3 right shows opposite face, shell anchors and routing.
+                    Seller specifies 2.54 mm pin pitch and fibreglass PCB. No dedicated
+                    fixing bores visible.
+                selected_variant: 1pcs (first option, orange USB-A receptacle)
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1104111898 Store
+            md5: d929f180a2009d2d1ed11c545d24397a
+            md5_6_alpha: 8h1ipg
+            md5_6_alpha_legacy: 8h1ip
+            md5_6_alpha_upper: 8H1IPG
+            mounting_holes: []
+            name: electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Usb A Socket Breakout Zk Usb3
+                Micro Usb Blue Pcb Aliexpress
+            name_space: electronic breakout interface usb a socket breakout zk usb3
+                micro usb blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE USB A SOCKET BREAKOUT ZK USB3
+                MICRO USB BLUE PCB ALIEXPRESS
+            observed_interface:
+                pitch_mm: 2.54
+                reference: Gallery 7 front with USB-A plug up. Gallery 6 confirms
+                    labels.
+                right_top_down: 5V D- D+ GND
+            open_questions:
+            - Verify connector pad and shell net sharing, ID wiring, hole pitch, overhangs,
+                PCB material and thickness.
+            part_number_aliexpress: '1005013459574366'
+            sources:
+                listing: https://www.aliexpress.com/item/1005013459574366.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Shop1104111898 listing selected first 1pcs image. Orange
+                    USB-A receptacle, USB-A plug, Micro-USB and ZK-USB3 marking distinguish
+                    it from the other 1pcs Type-C option.
+                option: 1pcs (first option, orange USB-A receptacle)
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: usb_a
+            taxonomy_5: socket_breakout
+            taxonomy_6: zk_usb3
+            taxonomy_7: micro_usb
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: ZK-USB3 USB-A female breakout with Micro-USB
+            url_chat: ''
+            variant: 1pcs (first option, orange USB-A receptacle)
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013459574366.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress
+open_questions:
+- Verify connector pad and shell net sharing, ID wiring, hole pitch, overhangs, PCB
+    material and thickness.
+part_number_aliexpress: '1005013459574366'
+sources:
+    listing: https://www.aliexpress.com/item/1005013459574366.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Shop1104111898 listing selected first 1pcs image. Orange USB-A
+        receptacle, USB-A plug, Micro-USB and ZK-USB3 marking distinguish it from
+        the other 1pcs Type-C option.
+    option: 1pcs (first option, orange USB-A receptacle)
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: usb_a
+taxonomy_4_capital: Usb A
+taxonomy_4_first_letter: u
+taxonomy_4_first_letter_upper: U
+taxonomy_4_length_1: u
+taxonomy_4_length_2: us
+taxonomy_4_length_3: usb
+taxonomy_4_length_4: usb_
+taxonomy_4_length_5: usb_a
+taxonomy_4_upper: USB_A
+taxonomy_4_upper_length_1: U
+taxonomy_4_upper_length_2: US
+taxonomy_4_upper_length_3: USB
+taxonomy_4_upper_length_4: USB_
+taxonomy_4_upper_length_5: USB_A
+taxonomy_5: socket_breakout
+taxonomy_5_capital: Socket Breakout
+taxonomy_5_first_letter: s
+taxonomy_5_first_letter_upper: S
+taxonomy_5_length_1: s
+taxonomy_5_length_2: so
+taxonomy_5_length_3: soc
+taxonomy_5_length_4: sock
+taxonomy_5_length_5: socke
+taxonomy_5_upper: SOCKET_BREAKOUT
+taxonomy_5_upper_length_1: S
+taxonomy_5_upper_length_2: SO
+taxonomy_5_upper_length_3: SOC
+taxonomy_5_upper_length_4: SOCK
+taxonomy_5_upper_length_5: SOCKE
+taxonomy_6: zk_usb3
+taxonomy_6_capital: Zk Usb3
+taxonomy_6_first_letter: z
+taxonomy_6_first_letter_upper: Z
+taxonomy_6_length_1: z
+taxonomy_6_length_2: zk
+taxonomy_6_length_3: zk_
+taxonomy_6_length_4: zk_u
+taxonomy_6_length_5: zk_us
+taxonomy_6_upper: ZK_USB3
+taxonomy_6_upper_length_1: Z
+taxonomy_6_upper_length_2: ZK
+taxonomy_6_upper_length_3: ZK_
+taxonomy_6_upper_length_4: ZK_U
+taxonomy_6_upper_length_5: ZK_US
+taxonomy_7: micro_usb
+taxonomy_7_capital: Micro Usb
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mi
+taxonomy_7_length_3: mic
+taxonomy_7_length_4: micr
+taxonomy_7_length_5: micro
+taxonomy_7_upper: MICRO_USB
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MI
+taxonomy_7_upper_length_3: MIC
+taxonomy_7_upper_length_4: MICR
+taxonomy_7_upper_length_5: MICRO
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: ZK-USB3 USB-A female breakout with Micro-USB
+url_chat: ''
+variant: 1pcs (first option, orange USB-A receptacle)
+webpage_aliexpress: https://www.aliexpress.com/item/1005013459574366.html

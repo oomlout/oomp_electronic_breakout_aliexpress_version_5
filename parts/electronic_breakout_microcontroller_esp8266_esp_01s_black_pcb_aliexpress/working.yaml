@@ -1,0 +1,814 @@
+bip_39_2_word_array:
+- slush
+- check
+bip_39_2_word_no_space: slushcheck
+bip_39_2_word_space: slush check
+bip_39_2_word_underscore: slush_check
+bip_39_3_word_array:
+- slush
+- check
+- face
+bip_39_3_word_no_space: slushcheckface
+bip_39_3_word_space: slush check face
+bip_39_3_word_underscore: slush_check_face
+bip_39_4_word_array:
+- slush
+- check
+- face
+- learn
+bip_39_4_word_no_space: slushcheckfacelearn
+bip_39_4_word_space: slush check face learn
+bip_39_4_word_underscore: slush_check_face_learn
+bip_39_full_array:
+- slush
+- check
+- face
+- learn
+- unusual
+- vote
+- sugar
+- peanut
+- fork
+- athlete
+- beach
+- father
+bip_39_full_no_space: slushcheckfacelearnunusualvotesugarpeanutforkathletebeachfather
+bip_39_full_space: slush check face learn unusual vote sugar peanut fork athlete beach
+    father
+bip_39_full_underscore: slush_check_face_learn_unusual_vote_sugar_peanut_fork_athlete_beach_father
+breakout_pcb_height: 23.78
+breakout_pcb_width: 14.36
+components:
+-   item: Header
+    marking: Rear 2 x 4 fitted strip
+    quantity: 1
+    status: unmatched
+-   item: Wi-Fi MCU
+    marking: ESP8266 family
+    quantity: 1
+    status: unmatched
+-   item: Flash
+    marking: Eight leads, capacity unknown
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Metal can
+    quantity: 1
+    status: unmatched
+-   item: Indicator
+    marking: White package by antenna
+    quantity: 1
+    status: unmatched
+-   item: Antenna
+    marking: Printed meander
+    quantity: 1
+    status: unmatched
+-   item: Passives
+    marking: Small chips, unreadable
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Compact ESP8266 radio board with a printed antenna and fitted two-row
+    eight-pin header.
+directory: parts/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+electronics:
+    antenna_note: Reference upper 6.7 mm zone, clear of host copper and metal pending
+        RF review. Keepout not validated.
+    function: Compact ESP8266 radio board with a printed antenna and fitted two-row
+        eight-pin header.
+    matching_notes: No confirmed dual eight-pin OOMP match. Two surveyed banks share
+        one body. Drawing locations only.
+    placement_assumption: Meander above, flash right. Header projects rearward. Keep
+        antenna end clear.
+    unknowns: Check supply, flash, boot straps and antenna clearance.
+geometry_evidence: G3 at 208 px over 7.62 mm gives 14.36 by 23.78 mm. Lower edge inset
+    1.08 mm vs reference 1.5. Width and 70 px inter-row span agree. Preserve reported
+    24.7 mm length as alternate. Nominal 1 mm laminate, sharp corners and package
+    heights assumed.
+id: electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+id_no_class: electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+id_no_size: electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+id_no_type: electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+identity_evidence: ESP-01S 1pcs loads gallery 11. ESP-01S and S Series silk match
+    front gallery 3. Black board with no USB port, distinct from the ESP-01 socket
+    programmer, D1 Mini and NodeMCU.
+intake_queue_id: N176
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: top
+        location_basis: G3 upper joints
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 3.52
+        - 20.11
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - IO2
+        - IO0
+        - RXD
+    -   angle: 90
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header
+        label_edge: bottom
+        location_basis: G3 lower joints
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 3.52
+        - 22.65
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - TXD
+        - EN
+        - RST
+        - VCC
+    kind: mixed
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: No mounting holes visible. Support by header if suitable.
+    numbering: Local positions in physical order.
+    orientation: Meander above, flash right. Header projects rearward. Keep antenna
+        end clear.
+    pin_descriptions:
+        EN: Chip enable
+        GND: Ground return
+        IO0: GPIO0 and boot select
+        IO2: GPIO2 and boot strap
+        RST: Reset input
+        RXD: UART receive
+        TXD: UART transmit
+        VCC: Module supply input
+    pinout_note: Check supply, flash, boot straps and antenna clearance.
+    placement: Meander above, flash right. Header projects rearward. Keep antenna
+        end clear.
+    row_order: Upper row 1 to 4 then lower 5 to 8, left to right.
+    survey:
+    -   - Radio
+        - ESP8266
+    -   - Serial
+        - UART
+    -   - Antenna
+        - Printed meander
+    -   - Header
+        - Rear 2 x 4
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005008186664169'
+    observations:
+    - G3 antenna up. Two rows of four solder joints below the square ESP8266 package
+        and an eight-lead IC. Gold meander, metal can and a light package near antenna.
+        G7 shows projecting pins.
+    - G6 reads ESP-01 and is excluded. Expanded description and linked two-page PDF
+        describe ESP8266 serial AT functionality and chip features, with no usable
+        board pin map.
+    selected_variant: ESP-01S 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: SZHJW Technology Store
+md5: cc44e1463f6ee5ebf6350f5b61c44da9
+md5_10: cc44e1463f
+md5_10_upper: CC44E1463F
+md5_5: cc44e
+md5_5_upper: CC44E
+md5_6: cc44e1
+md5_6_alpha: 7yxghx
+md5_6_alpha_legacy: 7yxgh
+md5_6_alpha_upper: 7YXGHX
+md5_6_upper: CC44E1
+mounting_holes: []
+name: Electronic Breakout Microcontroller Esp8266 Esp 01S Black Pcb Aliexpress
+name_no_class: Electronic Breakout Microcontroller Esp8266 Esp 01S Black Pcb Aliexpress
+name_no_size: Electronic Breakout Microcontroller Esp8266 Esp 01S Black Pcb Aliexpress
+name_no_type: Electronic Breakout Microcontroller Esp8266 Esp 01S Black Pcb Aliexpress
+name_proper: Electronic Breakout Microcontroller Esp8266 Esp 01S Black Pcb Aliexpress
+name_space: electronic breakout microcontroller esp8266 esp 01s black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP8266 ESP 01S BLACK PCB ALIEXPRESS
+observed_interface:
+    labels: No individual legends visible on this face.
+    orientation: "Antenna up, ESP-01S at lower left, S Series right. 2\xD74 male header\
+        \ at bottom with pins to rear."
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: slush check face learn
+            bip_39_4_word_underscore: slush_check_face_learn
+            breakout_pcb_height: 23.78
+            breakout_pcb_width: 14.36
+            components:
+            -   item: Header
+                marking: Rear 2 x 4 fitted strip
+                quantity: 1
+                status: unmatched
+            -   item: Wi-Fi MCU
+                marking: ESP8266 family
+                quantity: 1
+                status: unmatched
+            -   item: Flash
+                marking: Eight leads, capacity unknown
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Metal can
+                quantity: 1
+                status: unmatched
+            -   item: Indicator
+                marking: White package by antenna
+                quantity: 1
+                status: unmatched
+            -   item: Antenna
+                marking: Printed meander
+                quantity: 1
+                status: unmatched
+            -   item: Passives
+                marking: Small chips, unreadable
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Compact ESP8266 radio board with a printed antenna and fitted
+                two-row eight-pin header.
+            directory: parts\electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+            electronics:
+                antenna_note: Reference upper 6.7 mm zone, clear of host copper and
+                    metal pending RF review. Keepout not validated.
+                function: Compact ESP8266 radio board with a printed antenna and fitted
+                    two-row eight-pin header.
+                matching_notes: No confirmed dual eight-pin OOMP match. Two surveyed
+                    banks share one body. Drawing locations only.
+                placement_assumption: Meander above, flash right. Header projects
+                    rearward. Keep antenna end clear.
+                unknowns: Check supply, flash, boot straps and antenna clearance.
+            geometry_evidence: G3 at 208 px over 7.62 mm gives 14.36 by 23.78 mm.
+                Lower edge inset 1.08 mm vs reference 1.5. Width and 70 px inter-row
+                span agree. Preserve reported 24.7 mm length as alternate. Nominal
+                1 mm laminate, sharp corners and package heights assumed.
+            identity_evidence: ESP-01S 1pcs loads gallery 11. ESP-01S and S Series
+                silk match front gallery 3. Black board with no USB port, distinct
+                from the ESP-01 socket programmer, D1 Mini and NodeMCU.
+            intake_queue_id: N176
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: top
+                    location_basis: G3 upper joints
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 3.52
+                    - 20.11
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - IO2
+                    - IO0
+                    - RXD
+                -   angle: 90
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header
+                    label_edge: bottom
+                    location_basis: G3 lower joints
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 3.52
+                    - 22.65
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - TXD
+                    - EN
+                    - RST
+                    - VCC
+                kind: mixed
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: No mounting holes visible. Support by header if suitable.
+                numbering: Local positions in physical order.
+                orientation: Meander above, flash right. Header projects rearward.
+                    Keep antenna end clear.
+                pin_descriptions:
+                    EN: Chip enable
+                    GND: Ground return
+                    IO0: GPIO0 and boot select
+                    IO2: GPIO2 and boot strap
+                    RST: Reset input
+                    RXD: UART receive
+                    TXD: UART transmit
+                    VCC: Module supply input
+                pinout_note: Check supply, flash, boot straps and antenna clearance.
+                placement: Meander above, flash right. Header projects rearward. Keep
+                    antenna end clear.
+                row_order: Upper row 1 to 4 then lower 5 to 8, left to right.
+                survey:
+                -   - Radio
+                    - ESP8266
+                -   - Serial
+                    - UART
+                -   - Antenna
+                    - Printed meander
+                -   - Header
+                    - Rear 2 x 4
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005008186664169'
+                observations:
+                - G3 antenna up. Two rows of four solder joints below the square ESP8266
+                    package and an eight-lead IC. Gold meander, metal can and a light
+                    package near antenna. G7 shows projecting pins.
+                - G6 reads ESP-01 and is excluded. Expanded description and linked
+                    two-page PDF describe ESP8266 serial AT functionality and chip
+                    features, with no usable board pin map.
+                selected_variant: ESP-01S 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: SZHJW Technology Store
+            md5: cc44e1463f6ee5ebf6350f5b61c44da9
+            md5_6_alpha: 7yxghx
+            md5_6_alpha_legacy: 7yxgh
+            md5_6_alpha_upper: 7YXGHX
+            mounting_holes: []
+            name: electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+            name_proper: Electronic Breakout Microcontroller Esp8266 Esp 01S Black
+                Pcb Aliexpress
+            name_space: electronic breakout microcontroller esp8266 esp 01s black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ESP8266 ESP 01S BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                labels: No individual legends visible on this face.
+                orientation: "Antenna up, ESP-01S at lower left, S Series right. 2\xD7\
+                    4 male header at bottom with pins to rear."
+            open_questions:
+            - Check reverse legends, header pitch, orientation and seating depth,
+                flash code and capacity, antenna keepout, outline and physical pin
+                mapping.
+            part_number_aliexpress: '1005008186664169'
+            photo_metrology:
+                views:
+                -   axis: x
+                    bounds_px:
+                    - 290
+                    - 263
+                    - 682
+                    - 912
+                    error_px: 4
+                    face: front
+                    image: G3 S14ff2256616 960 square
+                    option: ESP-01S 1pcs
+                    pitch_mm: 2.54
+                    points_px:
+                        J1.1: &id001
+                        - 386
+                        - 812
+                        J1.2: &id002
+                        - 457
+                        - 812
+                        J1.3: &id003
+                        - 523
+                        - 811
+                        J1.4: &id004
+                        - 594
+                        - 812
+                        J2.1:
+                        - 386
+                        - 883
+                        J2.2:
+                        - 455
+                        - 882
+                        J2.3:
+                        - 524
+                        - 883
+                        J2.4:
+                        - 592
+                        - 882
+                    reference_px:
+                    - *id001
+                    - *id002
+                    - *id003
+                    - *id004
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                        J2:
+                            axis: x
+                            points:
+                            - J2.1
+                            - J2.2
+                            - J2.3
+                            - J2.4
+                    source: Ai-Thinker ESP-01S p1 pitch, aligned G3 upper row solder
+                        centres. Lower span 206 px vs upper 208.
+                    straight_on: true
+            seller_manual:
+                status: Reviewed both pages. Generic ESP8266 and ESP-01 family information
+                    only.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sc3185c5647b94af7ac967932d92a7178u.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005008186664169.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - MCU
+                    - charcoal
+                    - 5.05
+                    - 13.55
+                    - 0
+                    - 5
+                    - 5
+                    - 1
+                -   - Flash
+                    - charcoal
+                    - 11.35
+                    - 13.45
+                    - 0
+                    - 5.05
+                    - 4.85
+                    - 1.45
+                -   - Crystal
+                    - charcoal
+                    - 7.08
+                    - 8.55
+                    - 0
+                    - 3.2
+                    - 2.45
+                    - 0.9
+                -   - Indicator
+                    - amber
+                    - 12.45
+                    - 5.7
+                    - 0
+                    - 2.25
+                    - 1
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - SZHJW Technology Store. Changed ESP-01 1pcs to ESP-01S 1pcs. Selected
+                    G11 S880b63b3a64 matches D2. G3 S14ff2256616 shows ESP-01S, S
+                    Series, single light package, meander and both rows. G6 different.
+                    Expanded text describes serial AT features and repeats the registered
+                    generic manual.
+                - Eight joint positions for drawing only. No pin legends visible on
+                    front. Use matched ESP-01S reference numbering conditionally.
+                option: ESP-01S 1pcs
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Measure finished outline, row offset, seating depth and
+                    verify pin 1.
+                option: ESP-01S 1pcs
+                primary: https://www.aliexpress.com/item/1005008186664169.html
+                question: Eight-pin order, pitch and antenna zone
+                sources:
+                -   finding: 14.4 by 24.7, pitch and rows 2.54, first X 3.5, lower
+                        setback 1.5, lands 1.5 with 0.8 bores. Antenna region 6.7.
+                    match: Ai-Thinker ESP-01S v1.2 p1. Same meander, single indicator
+                        near end, ESP-01S left and S Series right, flash on right
+                        and 2x4 through row.
+                    status: matched
+                    url: https://datasheet.lcsc.com/datasheet/pdf/d2966a73d1e95869493cb148af7002bc.pdf?productCode=C503582
+                    use: Use signal sequence and pitch. G3 shorter than reference
+                        and lower joints closer to edge, so do not adopt full reference
+                        outline, land sizes or tolerances.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: microcontroller
+            taxonomy_4: esp8266
+            taxonomy_5: esp_01s
+            taxonomy_6: black_pcb
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1
+            title: ESP-01S Wi-Fi module
+            url_chat: ''
+            variant: ESP-01S 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008186664169.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress
+open_questions:
+- Check reverse legends, header pitch, orientation and seating depth, flash code and
+    capacity, antenna keepout, outline and physical pin mapping.
+part_number_aliexpress: '1005008186664169'
+photo_metrology:
+    views:
+    -   axis: x
+        bounds_px:
+        - 290
+        - 263
+        - 682
+        - 912
+        error_px: 4
+        face: front
+        image: G3 S14ff2256616 960 square
+        option: ESP-01S 1pcs
+        pitch_mm: 2.54
+        points_px:
+            J1.1: &id005
+            - 386
+            - 812
+            J1.2: &id006
+            - 457
+            - 812
+            J1.3: &id007
+            - 523
+            - 811
+            J1.4: &id008
+            - 594
+            - 812
+            J2.1:
+            - 386
+            - 883
+            J2.2:
+            - 455
+            - 882
+            J2.3:
+            - 524
+            - 883
+            J2.4:
+            - 592
+            - 882
+        reference_px:
+        - *id005
+        - *id006
+        - *id007
+        - *id008
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+            J2:
+                axis: x
+                points:
+                - J2.1
+                - J2.2
+                - J2.3
+                - J2.4
+        source: Ai-Thinker ESP-01S p1 pitch, aligned G3 upper row solder centres.
+            Lower span 206 px vs upper 208.
+        straight_on: true
+seller_manual:
+    status: Reviewed both pages. Generic ESP8266 and ESP-01 family information only.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sc3185c5647b94af7ac967932d92a7178u.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005008186664169.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - MCU
+        - charcoal
+        - 5.05
+        - 13.55
+        - 0
+        - 5
+        - 5
+        - 1
+    -   - Flash
+        - charcoal
+        - 11.35
+        - 13.45
+        - 0
+        - 5.05
+        - 4.85
+        - 1.45
+    -   - Crystal
+        - charcoal
+        - 7.08
+        - 8.55
+        - 0
+        - 3.2
+        - 2.45
+        - 0.9
+    -   - Indicator
+        - amber
+        - 12.45
+        - 5.7
+        - 0
+        - 2.25
+        - 1
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - SZHJW Technology Store. Changed ESP-01 1pcs to ESP-01S 1pcs. Selected G11 S880b63b3a64
+        matches D2. G3 S14ff2256616 shows ESP-01S, S Series, single light package,
+        meander and both rows. G6 different. Expanded text describes serial AT features
+        and repeats the registered generic manual.
+    - Eight joint positions for drawing only. No pin legends visible on front. Use
+        matched ESP-01S reference numbering conditionally.
+    option: ESP-01S 1pcs
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Measure finished outline, row offset, seating depth and verify pin
+        1.
+    option: ESP-01S 1pcs
+    primary: https://www.aliexpress.com/item/1005008186664169.html
+    question: Eight-pin order, pitch and antenna zone
+    sources:
+    -   finding: 14.4 by 24.7, pitch and rows 2.54, first X 3.5, lower setback 1.5,
+            lands 1.5 with 0.8 bores. Antenna region 6.7.
+        match: Ai-Thinker ESP-01S v1.2 p1. Same meander, single indicator near end,
+            ESP-01S left and S Series right, flash on right and 2x4 through row.
+        status: matched
+        url: https://datasheet.lcsc.com/datasheet/pdf/d2966a73d1e95869493cb148af7002bc.pdf?productCode=C503582
+        use: Use signal sequence and pitch. G3 shorter than reference and lower joints
+            closer to edge, so do not adopt full reference outline, land sizes or
+            tolerances.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: esp8266
+taxonomy_4_capital: Esp8266
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: es
+taxonomy_4_length_3: esp
+taxonomy_4_length_4: esp8
+taxonomy_4_length_5: esp82
+taxonomy_4_upper: ESP8266
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: ES
+taxonomy_4_upper_length_3: ESP
+taxonomy_4_upper_length_4: ESP8
+taxonomy_4_upper_length_5: ESP82
+taxonomy_5: esp_01s
+taxonomy_5_capital: Esp 01S
+taxonomy_5_first_letter: e
+taxonomy_5_first_letter_upper: E
+taxonomy_5_length_1: e
+taxonomy_5_length_2: es
+taxonomy_5_length_3: esp
+taxonomy_5_length_4: esp_
+taxonomy_5_length_5: esp_0
+taxonomy_5_upper: ESP_01S
+taxonomy_5_upper_length_1: E
+taxonomy_5_upper_length_2: ES
+taxonomy_5_upper_length_3: ESP
+taxonomy_5_upper_length_4: ESP_
+taxonomy_5_upper_length_5: ESP_0
+taxonomy_6: black_pcb
+taxonomy_6_capital: Black Pcb
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: bl
+taxonomy_6_length_3: bla
+taxonomy_6_length_4: blac
+taxonomy_6_length_5: black
+taxonomy_6_upper: BLACK_PCB
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BL
+taxonomy_6_upper_length_3: BLA
+taxonomy_6_upper_length_4: BLAC
+taxonomy_6_upper_length_5: BLACK
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1
+title: ESP-01S Wi-Fi module
+url_chat: ''
+variant: ESP-01S 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005008186664169.html

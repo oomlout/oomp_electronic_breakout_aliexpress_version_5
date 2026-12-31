@@ -1,0 +1,843 @@
+bip_39_2_word_array:
+- riot
+- clump
+bip_39_2_word_no_space: riotclump
+bip_39_2_word_space: riot clump
+bip_39_2_word_underscore: riot_clump
+bip_39_3_word_array:
+- riot
+- clump
+- auto
+bip_39_3_word_no_space: riotclumpauto
+bip_39_3_word_space: riot clump auto
+bip_39_3_word_underscore: riot_clump_auto
+bip_39_4_word_array:
+- riot
+- clump
+- auto
+- uniform
+bip_39_4_word_no_space: riotclumpautouniform
+bip_39_4_word_space: riot clump auto uniform
+bip_39_4_word_underscore: riot_clump_auto_uniform
+bip_39_full_array:
+- riot
+- clump
+- auto
+- uniform
+- tuition
+- sort
+- first
+- blossom
+- usual
+- wave
+- return
+- advance
+bip_39_full_no_space: riotclumpautouniformtuitionsortfirstblossomusualwavereturnadvance
+bip_39_full_space: riot clump auto uniform tuition sort first blossom usual wave return
+    advance
+bip_39_full_underscore: riot_clump_auto_uniform_tuition_sort_first_blossom_usual_wave_return_advance
+breakout_outline:
+    cutouts:
+    -   center:
+        - 28.1
+        - 8.85
+        diameter: 1.7
+    -   center:
+        - 31.9
+        - 8.85
+        diameter: 2.9
+    -   center:
+        - 35.7
+        - 8.85
+        diameter: 1.3
+    outer:
+    -   - 0
+        - 0
+    -   - 43
+        - 0
+    -   - 43
+        - 17.4
+    -   - 0
+        - 17.4
+breakout_pcb_height: 17.4
+breakout_pcb_width: 43
+components:
+-   item: Header
+    marking: J1 loose six pins
+    quantity: 1
+    status: unmatched
+-   item: RTC
+    marking: U4 PCF8563
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Y1 metal cylinder
+    quantity: 1
+    status: unmatched
+-   item: Holder
+    marking: B1 empty
+    quantity: 1
+    status: unmatched
+-   item: Diodes
+    marking: D7 D8
+    quantity: 2
+    status: unmatched
+-   item: Capacitors
+    marking: C10 C16 C22 and axial placement C23
+    quantity: 4
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: "Blue I\xB2C clock module with an empty coin-cell holder, crystal, interrupt\
+    \ and clock output pads."
+directory: parts/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+electronics:
+    function: "Blue I\xB2C clock module with an empty coin-cell holder, crystal, interrupt\
+        \ and clock output pads."
+    matching_notes: VCC square at bottom. J1 drawn as holes. Check B1 fit and polarity
+        on sample.
+    placement_assumption: B1 to right on front. J1 loose.
+    unknowns: Check cell, supply limits and crystal frequency.
+geometry_evidence: G2 arrows. In 700 px square 559 by 228 board, two 33 px bores.
+    Row 167 px across five gaps near nominal 2.54. Estimate B1 apertures in G6 700
+    wide by reflecting X at y342, edges 39 to 660. Three widths about 25, 42, 19 px.
+    No tolerance, 1.6 thickness assumed.
+hole_diameter_mm: 2.55
+id: electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+identity_evidence: Selected RTC module and 1pcs, both confirmed. G7 shows HW-689 silk
+    and PCF8563 with an unsoldered yellow strip. Layout differs from the DS3231 and
+    AT24C32 carrier.
+intake_queue_id: N220
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: left
+        location_basis: G2 printed J1 and G7 loose strip
+        location_only: true
+        marker_mm: 1.25
+        pad1_mm:
+        - 1.35
+        - 2.57
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - INT
+        - COT
+        - SCL
+        - SDA
+        - GND
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two bores at right. Hidden apertures under B1 not mounts.
+    numbering: Local positions in physical order.
+    orientation: B1 to right on front. J1 loose.
+    pin_descriptions:
+        COT: Clock output
+        GND: Ground
+        INT: Interrupt output
+        SCL: I2C clock
+        SDA: I2C data
+        VCC: External supply
+    pinout_note: Check cell, supply limits and crystal frequency.
+    placement: B1 to right on front. J1 loose.
+    row_order: Down J1 from INT to square VCC.
+    survey:
+    -   - Clock
+        - PCF8563
+    -   - Backup
+        - Empty B1
+    -   - Header
+        - Loose
+    -   - Bus
+        - I2C
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "D1 cites 1.0\u20135.5 V in feature list and 3.3\u20135 V external supply in\
+        \ use notes. Verify actual module requirements."
+    item: '1005013725741002'
+    observations:
+    - G2 gives dimensions and six labels. G6 confirms rear six-hole row with square
+        end and two larger bores opposite. G7 shows D7, D8, C23, Y1 and empty B1 holder.
+    - D1 identifies COT as clock output and INT as interrupt output. Header supplied
+        loose.
+    selected_variant: RTC module / 1pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Omico Liludin Store
+md5: ba25883e76bea39f15d8c0f03efee081
+md5_10: ba25883e76
+md5_10_upper: BA25883E76
+md5_5: ba258
+md5_5_upper: BA258
+md5_6: ba2588
+md5_6_alpha: 79h1kx
+md5_6_alpha_legacy: 79h1k
+md5_6_alpha_upper: 79H1KX
+md5_6_upper: BA2588
+mounting_holes:
+-   - 19.4
+    - 6.4
+-   - 19.4
+    - -6.6
+name: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw 689 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw 689 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw 689 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw 689 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw 689 Blue Pcb
+    Aliexpress
+name_space: electronic breakout interface timekeeping rtc pcf8563 hw 689 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC PCF8563 HW 689 BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    reference: G2 J1 down left edge. VCC is square.
+    row:
+    - INT
+    - COT
+    - SCL
+    - SDA
+    - GND
+    - VCC
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: riot clump auto uniform
+            bip_39_4_word_underscore: riot_clump_auto_uniform
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 28.1
+                    - 8.85
+                    diameter: 1.7
+                -   center:
+                    - 31.9
+                    - 8.85
+                    diameter: 2.9
+                -   center:
+                    - 35.7
+                    - 8.85
+                    diameter: 1.3
+                outer:
+                -   - 0
+                    - 0
+                -   - 43
+                    - 0
+                -   - 43
+                    - 17.4
+                -   - 0
+                    - 17.4
+            breakout_pcb_height: 17.4
+            breakout_pcb_width: 43
+            components:
+            -   item: Header
+                marking: J1 loose six pins
+                quantity: 1
+                status: unmatched
+            -   item: RTC
+                marking: U4 PCF8563
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Y1 metal cylinder
+                quantity: 1
+                status: unmatched
+            -   item: Holder
+                marking: B1 empty
+                quantity: 1
+                status: unmatched
+            -   item: Diodes
+                marking: D7 D8
+                quantity: 2
+                status: unmatched
+            -   item: Capacitors
+                marking: C10 C16 C22 and axial placement C23
+                quantity: 4
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: "Blue I\xB2C clock module with an empty coin-cell holder,\
+                \ crystal, interrupt and clock output pads."
+            directory: parts\electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+            electronics:
+                function: "Blue I\xB2C clock module with an empty coin-cell holder,\
+                    \ crystal, interrupt and clock output pads."
+                matching_notes: VCC square at bottom. J1 drawn as holes. Check B1
+                    fit and polarity on sample.
+                placement_assumption: B1 to right on front. J1 loose.
+                unknowns: Check cell, supply limits and crystal frequency.
+            geometry_evidence: G2 arrows. In 700 px square 559 by 228 board, two 33
+                px bores. Row 167 px across five gaps near nominal 2.54. Estimate
+                B1 apertures in G6 700 wide by reflecting X at y342, edges 39 to 660.
+                Three widths about 25, 42, 19 px. No tolerance, 1.6 thickness assumed.
+            hole_diameter_mm: 2.55
+            identity_evidence: Selected RTC module and 1pcs, both confirmed. G7 shows
+                HW-689 silk and PCF8563 with an unsoldered yellow strip. Layout differs
+                from the DS3231 and AT24C32 carrier.
+            intake_queue_id: N220
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G2 printed J1 and G7 loose strip
+                    location_only: true
+                    marker_mm: 1.25
+                    pad1_mm:
+                    - 1.35
+                    - 2.57
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - INT
+                    - COT
+                    - SCL
+                    - SDA
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two bores at right. Hidden apertures under B1 not mounts.
+                numbering: Local positions in physical order.
+                orientation: B1 to right on front. J1 loose.
+                pin_descriptions:
+                    COT: Clock output
+                    GND: Ground
+                    INT: Interrupt output
+                    SCL: I2C clock
+                    SDA: I2C data
+                    VCC: External supply
+                pinout_note: Check cell, supply limits and crystal frequency.
+                placement: B1 to right on front. J1 loose.
+                row_order: Down J1 from INT to square VCC.
+                survey:
+                -   - Clock
+                    - PCF8563
+                -   - Backup
+                    - Empty B1
+                -   - Header
+                    - Loose
+                -   - Bus
+                    - I2C
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "D1 cites 1.0\u20135.5 V in feature list and 3.3\u20135 V external\
+                    \ supply in use notes. Verify actual module requirements."
+                item: '1005013725741002'
+                observations:
+                - G2 gives dimensions and six labels. G6 confirms rear six-hole row
+                    with square end and two larger bores opposite. G7 shows D7, D8,
+                    C23, Y1 and empty B1 holder.
+                - D1 identifies COT as clock output and INT as interrupt output. Header
+                    supplied loose.
+                selected_variant: RTC module / 1pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Omico Liludin Store
+            md5: ba25883e76bea39f15d8c0f03efee081
+            md5_6_alpha: 79h1kx
+            md5_6_alpha_legacy: 79h1k
+            md5_6_alpha_upper: 79H1KX
+            mounting_holes:
+            -   - 19.4
+                - 6.4
+            -   - 19.4
+                - -6.6
+            name: electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Timekeeping Rtc Pcf8563 Hw
+                689 Blue Pcb Aliexpress
+            name_space: electronic breakout interface timekeeping rtc pcf8563 hw 689
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC PCF8563 HW 689
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                reference: G2 J1 down left edge. VCC is square.
+                row:
+                - INT
+                - COT
+                - SCL
+                - SDA
+                - GND
+                - VCC
+            open_questions:
+            - Verify battery type and polarity, oscillator and supply limits, header
+                spacing and bore centres.
+            part_number_aliexpress: '1005013725741002'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 86
+                    - 243
+                    - 645
+                    - 471
+                    error_px: 4
+                    face: front
+                    image: G2 scaled 700
+                    option: RTC module / 1pcs
+                    points_px:
+                        H1:
+                        - 618
+                        - 273
+                        H2:
+                        - 618
+                        - 444
+                        J1.1:
+                        - 104
+                        - 277
+                        J1.2:
+                        - 104
+                        - 310
+                        J1.3:
+                        - 104
+                        - 344
+                        J1.4:
+                        - 104
+                        - 378
+                        J1.5:
+                        - 104
+                        - 412
+                        J1.6:
+                        - 104
+                        - 444
+                    size_mm:
+                    - 43
+                    - 17.4
+                    source: Seller G2 arrows. B1 in front.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005013725741002.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - U4
+                    - charcoal
+                    - 12.6
+                    - 5.7
+                    - 0
+                    - 5
+                    - 4
+                    - 1.5
+                -   - C23
+                    - charcoal
+                    - 10.5
+                    - 13.8
+                    - 0
+                    - 8.3
+                    - 4
+                    - 4
+                -   - Y1
+                    - silver
+                    - 18.1
+                    - 11
+                    - 0
+                    - 3
+                    - 8
+                    - 3
+                -   - D7
+                    - charcoal
+                    - 22.2
+                    - 2.7
+                    - 0
+                    - 1.4
+                    - 3.5
+                    - 1.4
+                -   - D8
+                    - charcoal
+                    - 22.2
+                    - 14.1
+                    - 0
+                    - 1.4
+                    - 3.5
+                    - 1.4
+                -   - C22
+                    - amber
+                    - 7.4
+                    - 2.65
+                    - 0
+                    - 2
+                    - 1.2
+                    - 0.9
+                -   - C16
+                    - amber
+                    - 7.4
+                    - 6.37
+                    - 0
+                    - 2
+                    - 1.2
+                    - 0.9
+                -   - C10
+                    - amber
+                    - 7.4
+                    - 10.2
+                    - 0
+                    - 2
+                    - 1.2
+                    - 0.9
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - B1
+                    - charcoal
+                    - 31.8
+                    - 9
+                    - 0
+                    - 7.7
+                    - 4
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Omico Liludin Store, RTC module / 1pcs selected. G7 S3193ebb57a0
+                    HW-689, loose yellow strip. G2 Se9bea1c3e57 dimensions and PCF8563.
+                    G6 S4b72772e6f7 mirrored rear and B1 openings. D1 S396b90e085c
+                    COT and INT. Specification 1 to 5.5 V conflicts with narrower
+                    use range. No supply guarantee.
+                option: RTC module / 1pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: timekeeping
+            taxonomy_5: rtc
+            taxonomy_6: pcf8563
+            taxonomy_7: hw_689
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HW-689 PCF8563 real-time clock
+            url_chat: ''
+            variant: RTC module / 1pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013725741002.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress
+open_questions:
+- Verify battery type and polarity, oscillator and supply limits, header spacing and
+    bore centres.
+part_number_aliexpress: '1005013725741002'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 86
+        - 243
+        - 645
+        - 471
+        error_px: 4
+        face: front
+        image: G2 scaled 700
+        option: RTC module / 1pcs
+        points_px:
+            H1:
+            - 618
+            - 273
+            H2:
+            - 618
+            - 444
+            J1.1:
+            - 104
+            - 277
+            J1.2:
+            - 104
+            - 310
+            J1.3:
+            - 104
+            - 344
+            J1.4:
+            - 104
+            - 378
+            J1.5:
+            - 104
+            - 412
+            J1.6:
+            - 104
+            - 444
+        size_mm:
+        - 43
+        - 17.4
+        source: Seller G2 arrows. B1 in front.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005013725741002.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - U4
+        - charcoal
+        - 12.6
+        - 5.7
+        - 0
+        - 5
+        - 4
+        - 1.5
+    -   - C23
+        - charcoal
+        - 10.5
+        - 13.8
+        - 0
+        - 8.3
+        - 4
+        - 4
+    -   - Y1
+        - silver
+        - 18.1
+        - 11
+        - 0
+        - 3
+        - 8
+        - 3
+    -   - D7
+        - charcoal
+        - 22.2
+        - 2.7
+        - 0
+        - 1.4
+        - 3.5
+        - 1.4
+    -   - D8
+        - charcoal
+        - 22.2
+        - 14.1
+        - 0
+        - 1.4
+        - 3.5
+        - 1.4
+    -   - C22
+        - amber
+        - 7.4
+        - 2.65
+        - 0
+        - 2
+        - 1.2
+        - 0.9
+    -   - C16
+        - amber
+        - 7.4
+        - 6.37
+        - 0
+        - 2
+        - 1.2
+        - 0.9
+    -   - C10
+        - amber
+        - 7.4
+        - 10.2
+        - 0
+        - 2
+        - 1.2
+        - 0.9
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - B1
+        - charcoal
+        - 31.8
+        - 9
+        - 0
+        - 7.7
+        - 4
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Omico Liludin Store, RTC module / 1pcs selected. G7 S3193ebb57a0 HW-689, loose
+        yellow strip. G2 Se9bea1c3e57 dimensions and PCF8563. G6 S4b72772e6f7 mirrored
+        rear and B1 openings. D1 S396b90e085c COT and INT. Specification 1 to 5.5
+        V conflicts with narrower use range. No supply guarantee.
+    option: RTC module / 1pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: timekeeping
+taxonomy_4_capital: Timekeeping
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: ti
+taxonomy_4_length_3: tim
+taxonomy_4_length_4: time
+taxonomy_4_length_5: timek
+taxonomy_4_upper: TIMEKEEPING
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TI
+taxonomy_4_upper_length_3: TIM
+taxonomy_4_upper_length_4: TIME
+taxonomy_4_upper_length_5: TIMEK
+taxonomy_5: rtc
+taxonomy_5_capital: Rtc
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rt
+taxonomy_5_length_3: rtc
+taxonomy_5_length_4: rtc
+taxonomy_5_length_5: rtc
+taxonomy_5_upper: RTC
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RT
+taxonomy_5_upper_length_3: RTC
+taxonomy_5_upper_length_4: RTC
+taxonomy_5_upper_length_5: RTC
+taxonomy_6: pcf8563
+taxonomy_6_capital: Pcf8563
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: pc
+taxonomy_6_length_3: pcf
+taxonomy_6_length_4: pcf8
+taxonomy_6_length_5: pcf85
+taxonomy_6_upper: PCF8563
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PC
+taxonomy_6_upper_length_3: PCF
+taxonomy_6_upper_length_4: PCF8
+taxonomy_6_upper_length_5: PCF85
+taxonomy_7: hw_689
+taxonomy_7_capital: Hw 689
+taxonomy_7_first_letter: h
+taxonomy_7_first_letter_upper: H
+taxonomy_7_length_1: h
+taxonomy_7_length_2: hw
+taxonomy_7_length_3: hw_
+taxonomy_7_length_4: hw_6
+taxonomy_7_length_5: hw_68
+taxonomy_7_upper: HW_689
+taxonomy_7_upper_length_1: H
+taxonomy_7_upper_length_2: HW
+taxonomy_7_upper_length_3: HW_
+taxonomy_7_upper_length_4: HW_6
+taxonomy_7_upper_length_5: HW_68
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HW-689 PCF8563 real-time clock
+url_chat: ''
+variant: RTC module / 1pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005013725741002.html

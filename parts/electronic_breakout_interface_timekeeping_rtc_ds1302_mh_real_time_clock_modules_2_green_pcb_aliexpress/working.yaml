@@ -1,0 +1,730 @@
+bip_39_2_word_array:
+- aunt
+- wasp
+bip_39_2_word_no_space: auntwasp
+bip_39_2_word_space: aunt wasp
+bip_39_2_word_underscore: aunt_wasp
+bip_39_3_word_array:
+- aunt
+- wasp
+- sister
+bip_39_3_word_no_space: auntwaspsister
+bip_39_3_word_space: aunt wasp sister
+bip_39_3_word_underscore: aunt_wasp_sister
+bip_39_4_word_array:
+- aunt
+- wasp
+- sister
+- bitter
+bip_39_4_word_no_space: auntwaspsisterbitter
+bip_39_4_word_space: aunt wasp sister bitter
+bip_39_4_word_underscore: aunt_wasp_sister_bitter
+bip_39_full_array:
+- aunt
+- wasp
+- sister
+- bitter
+- pulp
+- table
+- elephant
+- small
+- undo
+- involve
+- entry
+- camp
+bip_39_full_no_space: auntwaspsisterbitterpulptableelephantsmallundoinvolveentrycamp
+bip_39_full_space: aunt wasp sister bitter pulp table elephant small undo involve
+    entry camp
+bip_39_full_underscore: aunt_wasp_sister_bitter_pulp_table_elephant_small_undo_involve_entry_camp
+breakout_pcb_height: 23
+breakout_pcb_width: 43
+components:
+-   item: Header
+    marking: Straight five fitted
+    quantity: 1
+    status: unmatched
+-   item: Clock
+    marking: DS1302 per seller
+    quantity: 1
+    status: unmatched
+-   item: Socket
+    marking: DIP8
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: Horizontal can
+    quantity: 1
+    status: unmatched
+-   item: Holder
+    marking: Empty coin cell clip
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 2
+description: Green MH-Real-Time Clock Modules - 2 carrier with an eight-pin socket,
+    backup cell holder and single five-pin row.
+directory: parts/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+electronics:
+    function: Green MH-Real-Time Clock Modules - 2 carrier with an eight-pin socket,
+        backup cell holder and single five-pin row.
+    matching_notes: Three wire clock. Fitted J1 x from rear joints. 12 mm claimed
+        overall.
+    placement_assumption: Holder right. VCC upper left. Posts on front.
+    unknowns: Check holder, charge path and exact IC before use.
+geometry_evidence: G7 selected arrows preferred. 390 by 204 px. Prose 42 by 24, four
+    3.1 bores agree with 28 px. G2 lower green rear confirms offsets. 114 px over
+    four gaps at 491 wide suggests 2.50 pitch. Corners about 18 px. Assume 1.6 thickness.
+hole_diameter_mm: 3.1
+id: electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+id_no_class: electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+id_no_size: electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+id_no_type: electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+identity_evidence: 1pc DS1302 read back. G7 explicitly identifies the rectangular
+    green board. G2 and D2 show the rear. Exclude blue Tiny RTC DS1307 and multipacks.
+    Unlike DS3231 and HW-689 this has CLK DAT RST.
+intake_queue_id: N224
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header
+        label_edge: left
+        location_basis: G2 lower rear solder row, G7 front text
+        location_only: true
+        marker_mm: 1.25
+        pad1_mm:
+        - 1.04
+        - 6.42
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - CLK
+        - DAT
+        - RST
+    kind: mixed
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four corner mounts. Check holder and standoff clearance.
+    numbering: Local positions in physical order.
+    orientation: Holder right. VCC upper left. Posts on front.
+    pin_descriptions:
+        CLK: Serial clock input
+        DAT: Two way serial data
+        GND: Common return
+        RST: Clock chip enable
+        VCC: Supply input
+    pinout_note: Check holder, charge path and exact IC before use.
+    placement: Holder right. VCC upper left. Posts on front.
+    row_order: Left bank down from VCC.
+    survey:
+    -   - Clock
+        - DS1302
+    -   - Package
+        - Socketed DIP
+    -   - Bus
+        - Three wire
+    -   - Cell
+        - Not included
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - G7 and G9 arrows give approximately 43 by 23 mm. Prose gives 42 by 24 by 12
+        mm maximum and mentions CR2032. Prefer option arrows pending measurement.
+        DS1307 I2C text is for another design.
+    item: '1005006627321251'
+    observations:
+    - G7 shows empty holder at right, horizontal crystal, four bores and socketed
+        eight-lead device. Seller describes a three-wire interface.
+    - G6 in-hand image has same MH legend. Title says without battery.
+    selected_variant: 1pc DS1302
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: TENSTAR ROBOT Store
+md5: 0f5ef3260b6ad7b9d1f663eceec52e90
+md5_10: 0f5ef3260b
+md5_10_upper: 0F5EF3260B
+md5_5: 0f5ef
+md5_5_upper: 0F5EF
+md5_6: 0f5ef3
+md5_6_alpha: ll9viu
+md5_6_alpha_legacy: ll9v
+md5_6_alpha_upper: LL9VIU
+md5_6_upper: 0F5EF3
+mounting_holes:
+-   - -19.1
+    - 9
+-   - 19.0
+    - 9
+-   - -19.1
+    - -9
+-   - 19
+    - -9
+name: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real Time Clock Modules
+    2 Green Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real Time Clock
+    Modules 2 Green Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real Time Clock
+    Modules 2 Green Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real Time Clock
+    Modules 2 Green Pcb Aliexpress
+name_proper: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real Time Clock
+    Modules 2 Green Pcb Aliexpress
+name_space: electronic breakout interface timekeeping rtc ds1302 mh real time clock
+    modules 2 green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC DS1302 MH REAL TIME CLOCK
+    MODULES 2 GREEN PCB ALIEXPRESS
+observed_interface:
+    reference: G7 component side, left header from top
+    row:
+    - VCC
+    - GND
+    - CLK
+    - DAT
+    - RST
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: aunt wasp sister bitter
+            bip_39_4_word_underscore: aunt_wasp_sister_bitter
+            breakout_pcb_height: 23
+            breakout_pcb_width: 43
+            components:
+            -   item: Header
+                marking: Straight five fitted
+                quantity: 1
+                status: unmatched
+            -   item: Clock
+                marking: DS1302 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Socket
+                marking: DIP8
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: Horizontal can
+                quantity: 1
+                status: unmatched
+            -   item: Holder
+                marking: Empty coin cell clip
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 2
+            description: Green MH-Real-Time Clock Modules - 2 carrier with an eight-pin
+                socket, backup cell holder and single five-pin row.
+            directory: parts\electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+            electronics:
+                function: Green MH-Real-Time Clock Modules - 2 carrier with an eight-pin
+                    socket, backup cell holder and single five-pin row.
+                matching_notes: Three wire clock. Fitted J1 x from rear joints. 12
+                    mm claimed overall.
+                placement_assumption: Holder right. VCC upper left. Posts on front.
+                unknowns: Check holder, charge path and exact IC before use.
+            geometry_evidence: G7 selected arrows preferred. 390 by 204 px. Prose
+                42 by 24, four 3.1 bores agree with 28 px. G2 lower green rear confirms
+                offsets. 114 px over four gaps at 491 wide suggests 2.50 pitch. Corners
+                about 18 px. Assume 1.6 thickness.
+            hole_diameter_mm: 3.1
+            identity_evidence: 1pc DS1302 read back. G7 explicitly identifies the
+                rectangular green board. G2 and D2 show the rear. Exclude blue Tiny
+                RTC DS1307 and multipacks. Unlike DS3231 and HW-689 this has CLK DAT
+                RST.
+            intake_queue_id: N224
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header
+                    label_edge: left
+                    location_basis: G2 lower rear solder row, G7 front text
+                    location_only: true
+                    marker_mm: 1.25
+                    pad1_mm:
+                    - 1.04
+                    - 6.42
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - CLK
+                    - DAT
+                    - RST
+                kind: mixed
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four corner mounts. Check holder and standoff clearance.
+                numbering: Local positions in physical order.
+                orientation: Holder right. VCC upper left. Posts on front.
+                pin_descriptions:
+                    CLK: Serial clock input
+                    DAT: Two way serial data
+                    GND: Common return
+                    RST: Clock chip enable
+                    VCC: Supply input
+                pinout_note: Check holder, charge path and exact IC before use.
+                placement: Holder right. VCC upper left. Posts on front.
+                row_order: Left bank down from VCC.
+                survey:
+                -   - Clock
+                    - DS1302
+                -   - Package
+                    - Socketed DIP
+                -   - Bus
+                    - Three wire
+                -   - Cell
+                    - Not included
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - G7 and G9 arrows give approximately 43 by 23 mm. Prose gives 42
+                    by 24 by 12 mm maximum and mentions CR2032. Prefer option arrows
+                    pending measurement. DS1307 I2C text is for another design.
+                item: '1005006627321251'
+                observations:
+                - G7 shows empty holder at right, horizontal crystal, four bores and
+                    socketed eight-lead device. Seller describes a three-wire interface.
+                - G6 in-hand image has same MH legend. Title says without battery.
+                selected_variant: 1pc DS1302
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: TENSTAR ROBOT Store
+            md5: 0f5ef3260b6ad7b9d1f663eceec52e90
+            md5_6_alpha: ll9viu
+            md5_6_alpha_legacy: ll9v
+            md5_6_alpha_upper: LL9VIU
+            mounting_holes:
+            -   - -19.1
+                - 9
+            -   - 19.0
+                - 9
+            -   - -19.1
+                - -9
+            -   - 19
+                - -9
+            name: electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Timekeeping Rtc Ds1302 Mh Real
+                Time Clock Modules 2 Green Pcb Aliexpress
+            name_space: electronic breakout interface timekeeping rtc ds1302 mh real
+                time clock modules 2 green pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC DS1302 MH REAL
+                TIME CLOCK MODULES 2 GREEN PCB ALIEXPRESS
+            observed_interface:
+                reference: G7 component side, left header from top
+                row:
+                - VCC
+                - GND
+                - CLK
+                - DAT
+                - RST
+            open_questions:
+            - Check PCB size against bore and header spans, holder clearance, exact
+                chip and battery circuitry.
+            part_number_aliexpress: '1005006627321251'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 83
+                    - 365
+                    - 574
+                    - 621
+                    error_px: 4
+                    face: rear
+                    image: G2 scaled 650 wide
+                    option: 1pc DS1302
+                    points_px:
+                        H1:
+                        - 547
+                        - 391
+                        H2:
+                        - 112
+                        - 392
+                        H3:
+                        - 548
+                        - 594
+                        H4:
+                        - 112
+                        - 594
+                        J1.1:
+                        - 562
+                        - 433
+                        J1.2:
+                        - 562
+                        - 463
+                        J1.3:
+                        - 562
+                        - 491
+                        J1.4:
+                        - 562
+                        - 520
+                        J1.5:
+                        - 562
+                        - 549
+                    size_mm:
+                    - 43
+                    - 23
+                    source: Lower green PCB only. Reflect X. G7 arrows.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005006627321251.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Socket
+                    - charcoal
+                    - 11.9
+                    - 11.5
+                    - 0
+                    - 10
+                    - 10.5
+                    - 4.5
+                -   - Clock
+                    - charcoal
+                    - 11.9
+                    - 11.5
+                    - 4.5
+                    - 6.3
+                    - 10
+                    - 4
+                -   - Crystal
+                    - silver
+                    - 15.5
+                    - 2.3
+                    - 0
+                    - 7.7
+                    - 2.3
+                    - 2.3
+                -   - Clip
+                    - silver
+                    - 31
+                    - 11.5
+                    - 3
+                    - 19
+                    - 3
+                    - 1
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Holder
+                    - charcoal
+                    - 29
+                    - 11.5
+                    - 0
+                    - 11.1
+                    - 3
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - TENSTAR ROBOT Store 1pc DS1302 selected G7 Se554d63647c. MH-Real-Time
+                    Clock Modules - 2. G2 Hd59a01002ee lower rear only. D2 Hc4cd1ba8fb8.
+                    Description socket DIP8, CLK DAT RST and crystal. Ignore SMD regulator
+                    fields and separate Tiny RTC section.
+                option: 1pc DS1302
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: timekeeping
+            taxonomy_5: rtc
+            taxonomy_6: ds1302
+            taxonomy_7: mh_real_time_clock_modules_2
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: DS1302 three-wire clock module
+            url_chat: ''
+            variant: 1pc DS1302
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006627321251.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress
+open_questions:
+- Check PCB size against bore and header spans, holder clearance, exact chip and battery
+    circuitry.
+part_number_aliexpress: '1005006627321251'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 83
+        - 365
+        - 574
+        - 621
+        error_px: 4
+        face: rear
+        image: G2 scaled 650 wide
+        option: 1pc DS1302
+        points_px:
+            H1:
+            - 547
+            - 391
+            H2:
+            - 112
+            - 392
+            H3:
+            - 548
+            - 594
+            H4:
+            - 112
+            - 594
+            J1.1:
+            - 562
+            - 433
+            J1.2:
+            - 562
+            - 463
+            J1.3:
+            - 562
+            - 491
+            J1.4:
+            - 562
+            - 520
+            J1.5:
+            - 562
+            - 549
+        size_mm:
+        - 43
+        - 23
+        source: Lower green PCB only. Reflect X. G7 arrows.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005006627321251.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Socket
+        - charcoal
+        - 11.9
+        - 11.5
+        - 0
+        - 10
+        - 10.5
+        - 4.5
+    -   - Clock
+        - charcoal
+        - 11.9
+        - 11.5
+        - 4.5
+        - 6.3
+        - 10
+        - 4
+    -   - Crystal
+        - silver
+        - 15.5
+        - 2.3
+        - 0
+        - 7.7
+        - 2.3
+        - 2.3
+    -   - Clip
+        - silver
+        - 31
+        - 11.5
+        - 3
+        - 19
+        - 3
+        - 1
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Holder
+        - charcoal
+        - 29
+        - 11.5
+        - 0
+        - 11.1
+        - 3
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - TENSTAR ROBOT Store 1pc DS1302 selected G7 Se554d63647c. MH-Real-Time Clock
+        Modules - 2. G2 Hd59a01002ee lower rear only. D2 Hc4cd1ba8fb8. Description
+        socket DIP8, CLK DAT RST and crystal. Ignore SMD regulator fields and separate
+        Tiny RTC section.
+    option: 1pc DS1302
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: timekeeping
+taxonomy_4_capital: Timekeeping
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: ti
+taxonomy_4_length_3: tim
+taxonomy_4_length_4: time
+taxonomy_4_length_5: timek
+taxonomy_4_upper: TIMEKEEPING
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TI
+taxonomy_4_upper_length_3: TIM
+taxonomy_4_upper_length_4: TIME
+taxonomy_4_upper_length_5: TIMEK
+taxonomy_5: rtc
+taxonomy_5_capital: Rtc
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rt
+taxonomy_5_length_3: rtc
+taxonomy_5_length_4: rtc
+taxonomy_5_length_5: rtc
+taxonomy_5_upper: RTC
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RT
+taxonomy_5_upper_length_3: RTC
+taxonomy_5_upper_length_4: RTC
+taxonomy_5_upper_length_5: RTC
+taxonomy_6: ds1302
+taxonomy_6_capital: Ds1302
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: ds
+taxonomy_6_length_3: ds1
+taxonomy_6_length_4: ds13
+taxonomy_6_length_5: ds130
+taxonomy_6_upper: DS1302
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DS
+taxonomy_6_upper_length_3: DS1
+taxonomy_6_upper_length_4: DS13
+taxonomy_6_upper_length_5: DS130
+taxonomy_7: mh_real_time_clock_modules_2
+taxonomy_7_capital: Mh Real Time Clock Modules 2
+taxonomy_7_first_letter: m
+taxonomy_7_first_letter_upper: M
+taxonomy_7_length_1: m
+taxonomy_7_length_2: mh
+taxonomy_7_length_3: mh_
+taxonomy_7_length_4: mh_r
+taxonomy_7_length_5: mh_re
+taxonomy_7_upper: MH_REAL_TIME_CLOCK_MODULES_2
+taxonomy_7_upper_length_1: M
+taxonomy_7_upper_length_2: MH
+taxonomy_7_upper_length_3: MH_
+taxonomy_7_upper_length_4: MH_R
+taxonomy_7_upper_length_5: MH_RE
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: DS1302 three-wire clock module
+url_chat: ''
+variant: 1pc DS1302
+webpage_aliexpress: https://www.aliexpress.com/item/1005006627321251.html

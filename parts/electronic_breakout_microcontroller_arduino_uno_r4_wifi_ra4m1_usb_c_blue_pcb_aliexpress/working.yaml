@@ -1,0 +1,960 @@
+bip_39_2_word_array:
+- stem
+- team
+bip_39_2_word_no_space: stemteam
+bip_39_2_word_space: stem team
+bip_39_2_word_underscore: stem_team
+bip_39_3_word_array:
+- stem
+- team
+- trust
+bip_39_3_word_no_space: stemteamtrust
+bip_39_3_word_space: stem team trust
+bip_39_3_word_underscore: stem_team_trust
+bip_39_4_word_array:
+- stem
+- team
+- trust
+- valley
+bip_39_4_word_no_space: stemteamtrustvalley
+bip_39_4_word_space: stem team trust valley
+bip_39_4_word_underscore: stem_team_trust_valley
+bip_39_full_array:
+- stem
+- team
+- trust
+- valley
+- process
+- series
+- treat
+- image
+- desk
+- surface
+- common
+- leopard
+bip_39_full_no_space: stemteamtrustvalleyprocessseriestreatimagedesksurfacecommonleopard
+bip_39_full_space: stem team trust valley process series treat image desk surface
+    common leopard
+bip_39_full_underscore: stem_team_trust_valley_process_series_treat_image_desk_surface_common_leopard
+breakout_pcb_height: 53.34
+breakout_pcb_width: 68.85
+components:
+-   item: Shield sockets
+    marking: Uno-format headers
+    quantity: 4
+    status: unmatched
+-   item: Microcontroller
+    marking: RA4M1 seller identification
+    quantity: 1
+    status: unmatched
+-   item: Radio module
+    marking: ESP32-S3-MINI-1
+    quantity: 1
+    status: unmatched
+-   item: LED matrix
+    marking: 12 by 8
+    quantity: 1
+    status: unmatched
+-   item: USB-C
+    marking: USB-C
+    quantity: 1
+    status: unmatched
+coordinate_system: Component face, USB-C left and LED matrix right; +X right and +Y
+    down.
+corner_radius_mm: 0
+description: Uno-format development board with an RA4M1 host, Espressif radio module
+    and LED matrix.
+directory: parts/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+electronics:
+    function: Uno-format microcontroller board with Wi-Fi and LED matrix.
+    matching_notes: Arduino documentation identifies RA4M1 and ESP32-S3-MINI-1-N8.
+        Seller photographs show UNO R4 WiFi markings; authenticity not established.
+    placement_assumption: Main sockets on front; other debug and power connectors
+        omitted from contact map.
+    unknowns: Auxiliary connector locations and functions, power header first pin,
+        mounting holes and exact outline require verification.
+geometry_evidence:
+    estimate: 68.85 by 53.34 mm from Arduino ABX00087 documentation, candidate match
+        to listing photo. Main header positions are approximated from Uno form-factor
+        locations and selected image, pitch 2.54 mm. Outline simplified to rectangle,
+        omitting UNO steps. Assumed 1.6 mm thickness and square corners. Confirm all
+        dimensions on the actual item.
+id: electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+id_no_class: electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+id_no_size: electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+id_no_type: electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+identity_evidence: ABX00087 selected. Gallery 1 shows SKU ABX00087, UNO R4 WIFI and
+    V1.1. Gallery 2 shows an ESP32-S3-MINI-1 module, USB-C and matrix absent from
+    the registered Rev3.
+intake_queue_id: N048
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_10
+        inventory_item: Shield sockets
+        label_edge: top
+        location_basis: Approximate standard Uno positions compared with selected
+            listing, verify actual offsets.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 18.8
+        - 2.54
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SCL
+        - SDA
+        - AREF
+        - G1
+        - D13
+        - D12
+        - D11
+        - D10
+        - D9
+        - D8
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Shield sockets
+        label_edge: top
+        location_basis: Approximate standard Uno positions compared with selected
+            listing, verify actual offsets.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 45.72
+        - 2.54
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - D7
+        - D6
+        - D5
+        - D4
+        - D3
+        - D2
+        - TX1
+        - RX0
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Shield sockets
+        label_edge: bottom
+        location_basis: Approximate standard Uno positions compared with selected
+            listing, verify actual offsets.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 27.94
+        - 50.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - P1
+        - P2
+        - P3
+        - P4
+        - P5
+        - P6
+        - P7
+        - P8
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Shield sockets
+        label_edge: bottom
+        location_basis: Approximate standard Uno positions compared with selected
+            listing, verify actual offsets.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 50.8
+        - 50.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J4
+        signals:
+        - A0
+        - A1
+        - A2
+        - A3
+        - A4
+        - A5
+    kind: mixed
+    mask: Blue
+    model_note: Approximate rectangular outline and main header positions. Auxiliary
+        connectors, board steps and copper omitted.
+    mounting_note: Four mounting holes visible; positions and bore diameters omitted
+        pending confirmation.
+    numbering: Each main header left to right.
+    orientation: USB-C left, LED matrix right.
+    pin_descriptions:
+        A0: Printed A0 header label; confirm exact signal functions and electrical
+            limits.
+        A1: Printed A1 header label; confirm exact signal functions and electrical
+            limits.
+        A2: Printed A2 header label; confirm exact signal functions and electrical
+            limits.
+        A3: Printed A3 header label; confirm exact signal functions and electrical
+            limits.
+        A4: Printed A4 header label; confirm exact signal functions and electrical
+            limits.
+        A5: Printed A5 header label; confirm exact signal functions and electrical
+            limits.
+        AREF: Printed AREF header label; confirm exact signal functions and electrical
+            limits.
+        D10: Printed D10 header label; confirm exact signal functions and electrical
+            limits.
+        D11: Printed D11 header label; confirm exact signal functions and electrical
+            limits.
+        D12: Printed D12 header label; confirm exact signal functions and electrical
+            limits.
+        D13: Printed D13 header label; confirm exact signal functions and electrical
+            limits.
+        D2: Printed D2 header label; confirm exact signal functions and electrical
+            limits.
+        D3: Printed D3 header label; confirm exact signal functions and electrical
+            limits.
+        D4: Printed D4 header label; confirm exact signal functions and electrical
+            limits.
+        D5: Printed D5 header label; confirm exact signal functions and electrical
+            limits.
+        D6: Printed D6 header label; confirm exact signal functions and electrical
+            limits.
+        D7: Printed D7 header label; confirm exact signal functions and electrical
+            limits.
+        D8: Printed D8 header label; confirm exact signal functions and electrical
+            limits.
+        D9: Printed D9 header label; confirm exact signal functions and electrical
+            limits.
+        G1: Printed GND header label; confirm exact signal functions and electrical
+            limits.
+        P1: Power header position 1; function unverified.
+        P2: Power header position 2; function unverified.
+        P3: Power header position 3; function unverified.
+        P4: Power header position 4; function unverified.
+        P5: Power header position 5; function unverified.
+        P6: Power header position 6; function unverified.
+        P7: Power header position 7; function unverified.
+        P8: Power header position 8; function unverified.
+        RX0: Printed RX0 header label; confirm exact signal functions and electrical
+            limits.
+        SCL: Printed SCL header label; confirm exact signal functions and electrical
+            limits.
+        SDA: Printed SDA header label; confirm exact signal functions and electrical
+            limits.
+        TX1: Printed TX1 header label; confirm exact signal functions and electrical
+            limits.
+    pin_names:
+        A0: A0
+        A1: A1
+        A2: A2
+        A3: A3
+        A4: A4
+        A5: A5
+        AREF: AREF
+        D10: D10
+        D11: D11
+        D12: D12
+        D13: D13
+        D2: D2
+        D3: D3
+        D4: D4
+        D5: D5
+        D6: D6
+        D7: D7
+        D8: D8
+        D9: D9
+        G1: GND
+        P1: P1
+        P2: P2
+        P3: P3
+        P4: P4
+        P5: P5
+        P6: P6
+        P7: P7
+        P8: P8
+        RX0: RX0
+        SCL: SCL
+        SDA: SDA
+        TX1: TX1
+    pinout_note: Power row, additional connectors, electrical limits and authenticity
+        require verification.
+    placement: Main header contact markers only.
+    row_order: Digital top, power and analog bottom.
+    survey:
+    -   - Orientation
+        - USB-C left
+    -   - Display
+        - 12 by 8 LED matrix
+    -   - Headers
+        - Four main groups
+    -   - Scope
+        - Provisional markers
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Listing metadata claims RUIHONGXIN and US origin while reverse reads designed
+        and assembled in Italy. Photos establish the advertised layout, not authenticity.
+    item: '1005010441693428'
+    observations:
+    - Four mounting holes, reset at upper left, barrel socket at lower left, two 2
+        by 3 headers, four shield sockets and white side connector. Reverse has ESP_DOWNLOAD,
+        ESP_EN and RA4M1 USB labels.
+    selected_variant: ABX00087
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1103306089 Store
+md5: d55bd7a6f87ab98839f38a3bfb44b9c0
+md5_10: d55bd7a6f8
+md5_10_upper: D55BD7A6F8
+md5_5: d55bd
+md5_5_upper: D55BD
+md5_6: d55bd7
+md5_6_alpha: 8bp3rk
+md5_6_alpha_legacy: 8bp3r
+md5_6_alpha_upper: 8BP3RK
+md5_6_upper: D55BD7
+mounting_holes: []
+name: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1 Usb C Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1 Usb C
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1 Usb C
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1 Usb C
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1 Usb C Blue
+    Pcb Aliexpress
+name_space: electronic breakout microcontroller arduino uno r4 wifi ra4m1 usb c blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ARDUINO UNO R4 WIFI RA4M1 USB C BLUE
+    PCB ALIEXPRESS
+observed_interface:
+    analog_left_to_right: A0 A1 A2 A3 A4 A5
+    auxiliary: OFF GND VRTC
+    reference: Gallery 2 front with USB left. Legends only, confirm power row first
+        contact.
+    upper_left_to_right: SCL SDA AREF GND 13 12 11 10 9 8 | 7 6 5 4 3 2 TX1 RX0
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: stem team trust valley
+            bip_39_4_word_underscore: stem_team_trust_valley
+            breakout_pcb_height: 53.34
+            breakout_pcb_width: 68.85
+            components:
+            -   item: Shield sockets
+                marking: Uno-format headers
+                quantity: 4
+                status: unmatched
+            -   item: Microcontroller
+                marking: RA4M1 seller identification
+                quantity: 1
+                status: unmatched
+            -   item: Radio module
+                marking: ESP32-S3-MINI-1
+                quantity: 1
+                status: unmatched
+            -   item: LED matrix
+                marking: 12 by 8
+                quantity: 1
+                status: unmatched
+            -   item: USB-C
+                marking: USB-C
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component face, USB-C left and LED matrix right; +X
+                right and +Y down.
+            corner_radius_mm: 0
+            description: Uno-format development board with an RA4M1 host, Espressif
+                radio module and LED matrix.
+            directory: parts\electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+            electronics:
+                function: Uno-format microcontroller board with Wi-Fi and LED matrix.
+                matching_notes: Arduino documentation identifies RA4M1 and ESP32-S3-MINI-1-N8.
+                    Seller photographs show UNO R4 WiFi markings; authenticity not
+                    established.
+                placement_assumption: Main sockets on front; other debug and power
+                    connectors omitted from contact map.
+                unknowns: Auxiliary connector locations and functions, power header
+                    first pin, mounting holes and exact outline require verification.
+            geometry_evidence:
+                estimate: 68.85 by 53.34 mm from Arduino ABX00087 documentation, candidate
+                    match to listing photo. Main header positions are approximated
+                    from Uno form-factor locations and selected image, pitch 2.54
+                    mm. Outline simplified to rectangle, omitting UNO steps. Assumed
+                    1.6 mm thickness and square corners. Confirm all dimensions on
+                    the actual item.
+            identity_evidence: ABX00087 selected. Gallery 1 shows SKU ABX00087, UNO
+                R4 WIFI and V1.1. Gallery 2 shows an ESP32-S3-MINI-1 module, USB-C
+                and matrix absent from the registered Rev3.
+            intake_queue_id: N048
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_10
+                    inventory_item: Shield sockets
+                    label_edge: top
+                    location_basis: Approximate standard Uno positions compared with
+                        selected listing, verify actual offsets.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 18.8
+                    - 2.54
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SCL
+                    - SDA
+                    - AREF
+                    - G1
+                    - D13
+                    - D12
+                    - D11
+                    - D10
+                    - D9
+                    - D8
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Shield sockets
+                    label_edge: top
+                    location_basis: Approximate standard Uno positions compared with
+                        selected listing, verify actual offsets.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 45.72
+                    - 2.54
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - D7
+                    - D6
+                    - D5
+                    - D4
+                    - D3
+                    - D2
+                    - TX1
+                    - RX0
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Shield sockets
+                    label_edge: bottom
+                    location_basis: Approximate standard Uno positions compared with
+                        selected listing, verify actual offsets.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 27.94
+                    - 50.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - P1
+                    - P2
+                    - P3
+                    - P4
+                    - P5
+                    - P6
+                    - P7
+                    - P8
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Shield sockets
+                    label_edge: bottom
+                    location_basis: Approximate standard Uno positions compared with
+                        selected listing, verify actual offsets.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 50.8
+                    - 50.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J4
+                    signals:
+                    - A0
+                    - A1
+                    - A2
+                    - A3
+                    - A4
+                    - A5
+                kind: mixed
+                mask: Blue
+                model_note: Approximate rectangular outline and main header positions.
+                    Auxiliary connectors, board steps and copper omitted.
+                mounting_note: Four mounting holes visible; positions and bore diameters
+                    omitted pending confirmation.
+                numbering: Each main header left to right.
+                orientation: USB-C left, LED matrix right.
+                pin_descriptions:
+                    A0: Printed A0 header label; confirm exact signal functions and
+                        electrical limits.
+                    A1: Printed A1 header label; confirm exact signal functions and
+                        electrical limits.
+                    A2: Printed A2 header label; confirm exact signal functions and
+                        electrical limits.
+                    A3: Printed A3 header label; confirm exact signal functions and
+                        electrical limits.
+                    A4: Printed A4 header label; confirm exact signal functions and
+                        electrical limits.
+                    A5: Printed A5 header label; confirm exact signal functions and
+                        electrical limits.
+                    AREF: Printed AREF header label; confirm exact signal functions
+                        and electrical limits.
+                    D10: Printed D10 header label; confirm exact signal functions
+                        and electrical limits.
+                    D11: Printed D11 header label; confirm exact signal functions
+                        and electrical limits.
+                    D12: Printed D12 header label; confirm exact signal functions
+                        and electrical limits.
+                    D13: Printed D13 header label; confirm exact signal functions
+                        and electrical limits.
+                    D2: Printed D2 header label; confirm exact signal functions and
+                        electrical limits.
+                    D3: Printed D3 header label; confirm exact signal functions and
+                        electrical limits.
+                    D4: Printed D4 header label; confirm exact signal functions and
+                        electrical limits.
+                    D5: Printed D5 header label; confirm exact signal functions and
+                        electrical limits.
+                    D6: Printed D6 header label; confirm exact signal functions and
+                        electrical limits.
+                    D7: Printed D7 header label; confirm exact signal functions and
+                        electrical limits.
+                    D8: Printed D8 header label; confirm exact signal functions and
+                        electrical limits.
+                    D9: Printed D9 header label; confirm exact signal functions and
+                        electrical limits.
+                    G1: Printed GND header label; confirm exact signal functions and
+                        electrical limits.
+                    P1: Power header position 1; function unverified.
+                    P2: Power header position 2; function unverified.
+                    P3: Power header position 3; function unverified.
+                    P4: Power header position 4; function unverified.
+                    P5: Power header position 5; function unverified.
+                    P6: Power header position 6; function unverified.
+                    P7: Power header position 7; function unverified.
+                    P8: Power header position 8; function unverified.
+                    RX0: Printed RX0 header label; confirm exact signal functions
+                        and electrical limits.
+                    SCL: Printed SCL header label; confirm exact signal functions
+                        and electrical limits.
+                    SDA: Printed SDA header label; confirm exact signal functions
+                        and electrical limits.
+                    TX1: Printed TX1 header label; confirm exact signal functions
+                        and electrical limits.
+                pin_names:
+                    A0: A0
+                    A1: A1
+                    A2: A2
+                    A3: A3
+                    A4: A4
+                    A5: A5
+                    AREF: AREF
+                    D10: D10
+                    D11: D11
+                    D12: D12
+                    D13: D13
+                    D2: D2
+                    D3: D3
+                    D4: D4
+                    D5: D5
+                    D6: D6
+                    D7: D7
+                    D8: D8
+                    D9: D9
+                    G1: GND
+                    P1: P1
+                    P2: P2
+                    P3: P3
+                    P4: P4
+                    P5: P5
+                    P6: P6
+                    P7: P7
+                    P8: P8
+                    RX0: RX0
+                    SCL: SCL
+                    SDA: SDA
+                    TX1: TX1
+                pinout_note: Power row, additional connectors, electrical limits and
+                    authenticity require verification.
+                placement: Main header contact markers only.
+                row_order: Digital top, power and analog bottom.
+                survey:
+                -   - Orientation
+                    - USB-C left
+                -   - Display
+                    - 12 by 8 LED matrix
+                -   - Headers
+                    - Four main groups
+                -   - Scope
+                    - Provisional markers
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Listing metadata claims RUIHONGXIN and US origin while reverse reads
+                    designed and assembled in Italy. Photos establish the advertised
+                    layout, not authenticity.
+                item: '1005010441693428'
+                observations:
+                - Four mounting holes, reset at upper left, barrel socket at lower
+                    left, two 2 by 3 headers, four shield sockets and white side connector.
+                    Reverse has ESP_DOWNLOAD, ESP_EN and RA4M1 USB labels.
+                selected_variant: ABX00087
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1103306089 Store
+            md5: d55bd7a6f87ab98839f38a3bfb44b9c0
+            md5_6_alpha: 8bp3rk
+            md5_6_alpha_legacy: 8bp3r
+            md5_6_alpha_upper: 8BP3RK
+            mounting_holes: []
+            name: electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Microcontroller Arduino Uno R4 Wifi Ra4M1
+                Usb C Blue Pcb Aliexpress
+            name_space: electronic breakout microcontroller arduino uno r4 wifi ra4m1
+                usb c blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT MICROCONTROLLER ARDUINO UNO R4 WIFI RA4M1
+                USB C BLUE PCB ALIEXPRESS
+            observed_interface:
+                analog_left_to_right: A0 A1 A2 A3 A4 A5
+                auxiliary: OFF GND VRTC
+                reference: Gallery 2 front with USB left. Legends only, confirm power
+                    row first contact.
+                upper_left_to_right: SCL SDA AREF GND 13 12 11 10 9 8 | 7 6 5 4 3
+                    2 TX1 RX0
+            open_questions:
+            - Check RA4M1 package code, USB selection jumpers, matrix pattern, header
+                positions, mounting centres and nonrectangular edges against matching
+                V1.1 sources.
+            part_number_aliexpress: '1005010441693428'
+            sources:
+                listing: https://www.aliexpress.com/item/1005010441693428.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Shop1103306089 listing shows ABX00087 selected, with
+                    UNO R4 WIFI and Italy markings on the blue reverse. Listing photos
+                    identify the advertised layout but do not establish authenticity.
+                option: ABX00087
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Check physical positions and internal connections, especially
+                    the power row and auxiliary headers.
+                option: ABX00087
+                primary: https://www.aliexpress.com/item/1005010441693428.html
+                question: Check board size and main header labels.
+                sources:
+                -   finding: Arduino lists nominal 68.85 by 53.34 mm and identifies
+                        RA4M1, ESP32-S3, and 12 by 8 LED matrix. ESP and Qwiic interfaces
+                        are 3.3 V only.
+                    match: Official ABX00087 Uno R4 WiFi has matching LED matrix,
+                        USB-C, shield sockets and ESP32 module. Seller photos alone
+                        cannot establish authenticity.
+                    status: candidate
+                    url: https://docs.arduino.cc/hardware/uno-r4-wifi/
+                    use: Candidate reference for overall size and functional description.
+                        Verify selected sample revision and all pin functions.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: microcontroller
+            taxonomy_4: arduino
+            taxonomy_5: uno_r4_wifi
+            taxonomy_6: ra4m1
+            taxonomy_7: usb_c
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Uno R4 WiFi ABX00087 V1.1
+            url_chat: ''
+            variant: ABX00087
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010441693428.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress
+open_questions:
+- Check RA4M1 package code, USB selection jumpers, matrix pattern, header positions,
+    mounting centres and nonrectangular edges against matching V1.1 sources.
+part_number_aliexpress: '1005010441693428'
+sources:
+    listing: https://www.aliexpress.com/item/1005010441693428.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Shop1103306089 listing shows ABX00087 selected, with UNO R4 WIFI
+        and Italy markings on the blue reverse. Listing photos identify the advertised
+        layout but do not establish authenticity.
+    option: ABX00087
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Check physical positions and internal connections, especially the
+        power row and auxiliary headers.
+    option: ABX00087
+    primary: https://www.aliexpress.com/item/1005010441693428.html
+    question: Check board size and main header labels.
+    sources:
+    -   finding: Arduino lists nominal 68.85 by 53.34 mm and identifies RA4M1, ESP32-S3,
+            and 12 by 8 LED matrix. ESP and Qwiic interfaces are 3.3 V only.
+        match: Official ABX00087 Uno R4 WiFi has matching LED matrix, USB-C, shield
+            sockets and ESP32 module. Seller photos alone cannot establish authenticity.
+        status: candidate
+        url: https://docs.arduino.cc/hardware/uno-r4-wifi/
+        use: Candidate reference for overall size and functional description. Verify
+            selected sample revision and all pin functions.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: microcontroller
+taxonomy_3_capital: Microcontroller
+taxonomy_3_first_letter: m
+taxonomy_3_first_letter_upper: M
+taxonomy_3_length_1: m
+taxonomy_3_length_2: mi
+taxonomy_3_length_3: mic
+taxonomy_3_length_4: micr
+taxonomy_3_length_5: micro
+taxonomy_3_upper: MICROCONTROLLER
+taxonomy_3_upper_length_1: M
+taxonomy_3_upper_length_2: MI
+taxonomy_3_upper_length_3: MIC
+taxonomy_3_upper_length_4: MICR
+taxonomy_3_upper_length_5: MICRO
+taxonomy_4: arduino
+taxonomy_4_capital: Arduino
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: ar
+taxonomy_4_length_3: ard
+taxonomy_4_length_4: ardu
+taxonomy_4_length_5: ardui
+taxonomy_4_upper: ARDUINO
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AR
+taxonomy_4_upper_length_3: ARD
+taxonomy_4_upper_length_4: ARDU
+taxonomy_4_upper_length_5: ARDUI
+taxonomy_5: uno_r4_wifi
+taxonomy_5_capital: Uno R4 Wifi
+taxonomy_5_first_letter: u
+taxonomy_5_first_letter_upper: U
+taxonomy_5_length_1: u
+taxonomy_5_length_2: un
+taxonomy_5_length_3: uno
+taxonomy_5_length_4: uno_
+taxonomy_5_length_5: uno_r
+taxonomy_5_upper: UNO_R4_WIFI
+taxonomy_5_upper_length_1: U
+taxonomy_5_upper_length_2: UN
+taxonomy_5_upper_length_3: UNO
+taxonomy_5_upper_length_4: UNO_
+taxonomy_5_upper_length_5: UNO_R
+taxonomy_6: ra4m1
+taxonomy_6_capital: Ra4M1
+taxonomy_6_first_letter: r
+taxonomy_6_first_letter_upper: R
+taxonomy_6_length_1: r
+taxonomy_6_length_2: ra
+taxonomy_6_length_3: ra4
+taxonomy_6_length_4: ra4m
+taxonomy_6_length_5: ra4m1
+taxonomy_6_upper: RA4M1
+taxonomy_6_upper_length_1: R
+taxonomy_6_upper_length_2: RA
+taxonomy_6_upper_length_3: RA4
+taxonomy_6_upper_length_4: RA4M
+taxonomy_6_upper_length_5: RA4M1
+taxonomy_7: usb_c
+taxonomy_7_capital: Usb C
+taxonomy_7_first_letter: u
+taxonomy_7_first_letter_upper: U
+taxonomy_7_length_1: u
+taxonomy_7_length_2: us
+taxonomy_7_length_3: usb
+taxonomy_7_length_4: usb_
+taxonomy_7_length_5: usb_c
+taxonomy_7_upper: USB_C
+taxonomy_7_upper_length_1: U
+taxonomy_7_upper_length_2: US
+taxonomy_7_upper_length_3: USB
+taxonomy_7_upper_length_4: USB_
+taxonomy_7_upper_length_5: USB_C
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Uno R4 WiFi ABX00087 V1.1
+url_chat: ''
+variant: ABX00087
+webpage_aliexpress: https://www.aliexpress.com/item/1005010441693428.html

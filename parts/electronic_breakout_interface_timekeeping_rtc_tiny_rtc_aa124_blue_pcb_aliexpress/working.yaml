@@ -1,0 +1,1041 @@
+bip_39_2_word_array:
+- steak
+- question
+bip_39_2_word_no_space: steakquestion
+bip_39_2_word_space: steak question
+bip_39_2_word_underscore: steak_question
+bip_39_3_word_array:
+- steak
+- question
+- march
+bip_39_3_word_no_space: steakquestionmarch
+bip_39_3_word_space: steak question march
+bip_39_3_word_underscore: steak_question_march
+bip_39_4_word_array:
+- steak
+- question
+- march
+- bridge
+bip_39_4_word_no_space: steakquestionmarchbridge
+bip_39_4_word_space: steak question march bridge
+bip_39_4_word_underscore: steak_question_march_bridge
+bip_39_full_array:
+- steak
+- question
+- march
+- bridge
+- fault
+- gorilla
+- buyer
+- rebel
+- mimic
+- wink
+- this
+- bulk
+bip_39_full_no_space: steakquestionmarchbridgefaultgorillabuyerrebelmimicwinkthisbulk
+bip_39_full_space: steak question march bridge fault gorilla buyer rebel mimic wink
+    this bulk
+bip_39_full_underscore: steak_question_march_bridge_fault_gorilla_buyer_rebel_mimic_wink_this_bulk
+breakout_pcb_height: 28
+breakout_pcb_width: 27
+components:
+-   item: Header pads
+    marking: P1 seven and P2 five
+    quantity: 2
+    status: unmatched
+-   item: U1 pads
+    marking: Unfilled three-position temperature sensor
+    quantity: 1
+    status: unmatched
+-   item: Battery clip
+    marking: Rear through joints
+    quantity: 1
+    status: unmatched
+-   item: U2
+    marking: Apparent 24C32N, clock expected
+    quantity: 1
+    status: unmatched
+-   item: U3
+    marking: Apparent 24C32N
+    quantity: 1
+    status: unmatched
+-   item: Crystal
+    marking: X1 can
+    quantity: 1
+    status: unmatched
+-   item: Diode
+    marking: D1 glass
+    quantity: 1
+    status: unmatched
+-   item: Capacitors
+    marking: C1 C2
+    quantity: 2
+    status: unmatched
+-   item: Resistors
+    marking: Includes 332 and 201
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Blue Tiny RTC assembly with separate five- and seven-position rows, an
+    empty U1 footprint and rear coin cell holder. Clock population unverified.
+directory: parts/electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+electronics:
+    function: Blue Tiny RTC assembly with separate five- and seven-position rows,
+        an empty U1 footprint and rear coin cell holder. Clock population unverified.
+    matching_notes: Allow rear holder around 13.5,14 occupying about 17 by 27. Check
+        depth.
+    placement_assumption: Tiny RTC readable and mounting holes below.
+    unknowns: Verify U2, holder circuit and cell type before use.
+geometry_evidence: Seller 27 by 28. G1 bores about 72 px at 21.4 px/mm. About 55 px
+    pitch. Use nominal 2.54 centred over each span allowing minor image stretch. G3
+    checks row order. Assume thickness 1.6.
+hole_diameter_mm: 3.4
+id: electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+identity_evidence: Qianrui AA124, Tiny RTC I2C modules silk, P1 and P2 and X1 by U2.
+    Both header legends agree with TinyRTC V1.1 schematic. Distinct from DS3231, DS1302
+    and PCF8563 carriers.
+intake_queue_id: N120
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_7
+        inventory_item: Header pads
+        label_edge: right
+        location_basis: G1 P1 square at BAT
+        location_only: true
+        marker_mm: 1.22
+        pad1_mm:
+        - 25.81
+        - 5.06
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SQ
+        - DS
+        - SCL
+        - SDA
+        - VCC
+        - GND
+        - BAT
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_5
+        inventory_item: Header pads
+        label_edge: left
+        location_basis: G1 P2 square at GND
+        location_only: true
+        marker_mm: 1.22
+        pad1_mm:
+        - 0.95
+        - 9.08
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - DS2
+        - SCL2
+        - SDA2
+        - VCC2
+        - GND2
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: U1 pads
+        label_edge: top
+        location_basis: G1 and G3 rear outline. Outer polarity unknown.
+        location_only: true
+        marker_mm: 1.15
+        pad1_mm:
+        - 3.02
+        - 1.02
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J3
+        signals:
+        - U1A
+        - DQ
+        - U1C
+    -   angle: 0
+        direction: 1
+        face: rear
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Battery clip
+        label_edge: bottom
+        location_basis: Central G1 pads. G3 holder.
+        location_only: true
+        marker_mm: 1.45
+        pad1_mm:
+        - 13.44
+        - 2.7
+        pads:
+        - 1
+        - 2
+        pitch_mm: 20.4
+        ref: J4
+        signals:
+        - BT1
+        - BT2
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 8
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Two bores close to edges. Confirm washer and holder clearance.
+    numbering: Local positions in physical order.
+    orientation: Tiny RTC readable and mounting holes below.
+    pin_descriptions:
+        BAT: Backup node, verify
+        BT1: Upper holder joint
+        BT2: Lower holder joint
+        DQ: Likely one-wire data
+        DS: Sensor data
+        DS2: Sensor data P2
+        GND: Return
+        GND2: Return P2
+        SCL: Clock
+        SCL2: Clock P2
+        SDA: Data
+        SDA2: Data P2
+        SQ: Square wave candidate
+        U1A: Top rail, verify
+        U1C: Bottom rail, verify
+        VCC: Supply
+        VCC2: Supply P2
+    pin_names:
+        DS2: DS
+        GND2: GND
+        SCL2: SCL
+        SDA2: SDA
+        VCC2: VCC
+    pinout_note: Verify U2, holder circuit and cell type before use.
+    placement: Tiny RTC readable and mounting holes below.
+    row_order: P1 then P2, U1 and holder downwards.
+    single_table: true
+    survey:
+    -   - PCB
+        - Tiny RTC
+    -   - Option
+        - AA124
+    -   - U1
+        - Unpopulated
+    -   - Clock
+        - Check U2
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-31'
+    conflicts:
+    - Both chips appear marked 24C32N with identical codes. DS1307 fit uncertain.
+        Generic KS5019 and motor driver attributes unrelated. CR2032 in title conflicts
+        with possibility of a charging path.
+    item: '1005013816690556'
+    observations:
+    - G1 Sde613a2688d9 Tiny RTC front, two mounting holes and unpopulated U1. G3 Sc3d415aad4d
+        rear holder and loose cell. Seller nominal 27 x 28 x 8.4 mm.
+    selected_variant: AA124
+    source: Exact AliExpress listing in one visible in-app tab, option check, gallery
+        inspection and expanded seller sections. Supplementary material separately
+        identified.
+    store: Qianrui Industrial Machinery Specialized Store Store
+md5: d515f21f0de53ec947dd998cdf7b830f
+md5_10: d515f21f0d
+md5_10_upper: D515F21F0D
+md5_5: d515f
+md5_5_upper: D515F
+md5_6: d515f2
+md5_6_alpha: 8bbaql
+md5_6_alpha_legacy: 8bbaq
+md5_6_alpha_upper: 8BBAQL
+md5_6_upper: D515F2
+mounting_holes:
+-   - -11.2
+    - -11.64
+-   - 11.17
+    - -11.52
+name: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124 Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124 Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124 Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124 Blue Pcb
+    Aliexpress
+name_space: electronic breakout interface timekeeping rtc tiny rtc aa124 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC TINY RTC AA124 BLUE PCB
+    ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: steak question march bridge
+            bip_39_4_word_underscore: steak_question_march_bridge
+            breakout_pcb_height: 28
+            breakout_pcb_width: 27
+            components:
+            -   item: Header pads
+                marking: P1 seven and P2 five
+                quantity: 2
+                status: unmatched
+            -   item: U1 pads
+                marking: Unfilled three-position temperature sensor
+                quantity: 1
+                status: unmatched
+            -   item: Battery clip
+                marking: Rear through joints
+                quantity: 1
+                status: unmatched
+            -   item: U2
+                marking: Apparent 24C32N, clock expected
+                quantity: 1
+                status: unmatched
+            -   item: U3
+                marking: Apparent 24C32N
+                quantity: 1
+                status: unmatched
+            -   item: Crystal
+                marking: X1 can
+                quantity: 1
+                status: unmatched
+            -   item: Diode
+                marking: D1 glass
+                quantity: 1
+                status: unmatched
+            -   item: Capacitors
+                marking: C1 C2
+                quantity: 2
+                status: unmatched
+            -   item: Resistors
+                marking: Includes 332 and 201
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Blue Tiny RTC assembly with separate five- and seven-position
+                rows, an empty U1 footprint and rear coin cell holder. Clock population
+                unverified.
+            directory: parts\electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+            electronics:
+                function: Blue Tiny RTC assembly with separate five- and seven-position
+                    rows, an empty U1 footprint and rear coin cell holder. Clock population
+                    unverified.
+                matching_notes: Allow rear holder around 13.5,14 occupying about 17
+                    by 27. Check depth.
+                placement_assumption: Tiny RTC readable and mounting holes below.
+                unknowns: Verify U2, holder circuit and cell type before use.
+            geometry_evidence: Seller 27 by 28. G1 bores about 72 px at 21.4 px/mm.
+                About 55 px pitch. Use nominal 2.54 centred over each span allowing
+                minor image stretch. G3 checks row order. Assume thickness 1.6.
+            hole_diameter_mm: 3.4
+            identity_evidence: Qianrui AA124, Tiny RTC I2C modules silk, P1 and P2
+                and X1 by U2. Both header legends agree with TinyRTC V1.1 schematic.
+                Distinct from DS3231, DS1302 and PCF8563 carriers.
+            intake_queue_id: N120
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_7
+                    inventory_item: Header pads
+                    label_edge: right
+                    location_basis: G1 P1 square at BAT
+                    location_only: true
+                    marker_mm: 1.22
+                    pad1_mm:
+                    - 25.81
+                    - 5.06
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SQ
+                    - DS
+                    - SCL
+                    - SDA
+                    - VCC
+                    - GND
+                    - BAT
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_5
+                    inventory_item: Header pads
+                    label_edge: left
+                    location_basis: G1 P2 square at GND
+                    location_only: true
+                    marker_mm: 1.22
+                    pad1_mm:
+                    - 0.95
+                    - 9.08
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - DS2
+                    - SCL2
+                    - SDA2
+                    - VCC2
+                    - GND2
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: U1 pads
+                    label_edge: top
+                    location_basis: G1 and G3 rear outline. Outer polarity unknown.
+                    location_only: true
+                    marker_mm: 1.15
+                    pad1_mm:
+                    - 3.02
+                    - 1.02
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J3
+                    signals:
+                    - U1A
+                    - DQ
+                    - U1C
+                -   angle: 0
+                    direction: 1
+                    face: rear
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Battery clip
+                    label_edge: bottom
+                    location_basis: Central G1 pads. G3 holder.
+                    location_only: true
+                    marker_mm: 1.45
+                    pad1_mm:
+                    - 13.44
+                    - 2.7
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 20.4
+                    ref: J4
+                    signals:
+                    - BT1
+                    - BT2
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 8
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Two bores close to edges. Confirm washer and holder
+                    clearance.
+                numbering: Local positions in physical order.
+                orientation: Tiny RTC readable and mounting holes below.
+                pin_descriptions:
+                    BAT: Backup node, verify
+                    BT1: Upper holder joint
+                    BT2: Lower holder joint
+                    DQ: Likely one-wire data
+                    DS: Sensor data
+                    DS2: Sensor data P2
+                    GND: Return
+                    GND2: Return P2
+                    SCL: Clock
+                    SCL2: Clock P2
+                    SDA: Data
+                    SDA2: Data P2
+                    SQ: Square wave candidate
+                    U1A: Top rail, verify
+                    U1C: Bottom rail, verify
+                    VCC: Supply
+                    VCC2: Supply P2
+                pin_names:
+                    DS2: DS
+                    GND2: GND
+                    SCL2: SCL
+                    SDA2: SDA
+                    VCC2: VCC
+                pinout_note: Verify U2, holder circuit and cell type before use.
+                placement: Tiny RTC readable and mounting holes below.
+                row_order: P1 then P2, U1 and holder downwards.
+                single_table: true
+                survey:
+                -   - PCB
+                    - Tiny RTC
+                -   - Option
+                    - AA124
+                -   - U1
+                    - Unpopulated
+                -   - Clock
+                    - Check U2
+            listing_review:
+                checked: '2026-12-31'
+                conflicts:
+                - Both chips appear marked 24C32N with identical codes. DS1307 fit
+                    uncertain. Generic KS5019 and motor driver attributes unrelated.
+                    CR2032 in title conflicts with possibility of a charging path.
+                item: '1005013816690556'
+                observations:
+                - G1 Sde613a2688d9 Tiny RTC front, two mounting holes and unpopulated
+                    U1. G3 Sc3d415aad4d rear holder and loose cell. Seller nominal
+                    27 x 28 x 8.4 mm.
+                selected_variant: AA124
+                source: Exact AliExpress listing in one visible in-app tab, option
+                    check, gallery inspection and expanded seller sections. Supplementary
+                    material separately identified.
+                store: Qianrui Industrial Machinery Specialized Store Store
+            md5: d515f21f0de53ec947dd998cdf7b830f
+            md5_6_alpha: 8bbaql
+            md5_6_alpha_legacy: 8bbaq
+            md5_6_alpha_upper: 8BBAQL
+            mounting_holes:
+            -   - -11.2
+                - -11.64
+            -   - 11.17
+                - -11.52
+            name: electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Timekeeping Rtc Tiny Rtc Aa124
+                Blue Pcb Aliexpress
+            name_space: electronic breakout interface timekeeping rtc tiny rtc aa124
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE TIMEKEEPING RTC TINY RTC AA124
+                BLUE PCB ALIEXPRESS
+            open_questions:
+            - Identify U2 on actual board and verify D1, holder circuit and cell chemistry
+                before any power or battery use.
+            part_number_aliexpress: '1005013816690556'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 111
+                    - 101
+                    - 689
+                    - 700
+                    error_px: 5
+                    face: front
+                    image: G1 native 800
+                    option: AA124
+                    points_px:
+                        H1:
+                        - 160
+                        - 649
+                        H2:
+                        - 639
+                        - 647
+                        J1.1:
+                        - 663
+                        - 206
+                        J1.2:
+                        - 663
+                        - 261
+                        J1.3:
+                        - 663
+                        - 317
+                        J1.4:
+                        - 663
+                        - 372
+                        J1.5:
+                        - 663
+                        - 427
+                        J1.6:
+                        - 663
+                        - 483
+                        J1.7:
+                        - 663
+                        - 539
+                        J2.1:
+                        - 130
+                        - 295
+                        J2.2:
+                        - 130
+                        - 350
+                        J2.3:
+                        - 130
+                        - 406
+                        J2.4:
+                        - 130
+                        - 461
+                        J2.5:
+                        - 130
+                        - 517
+                        J3.1:
+                        - 176
+                        - 123
+                        J3.2:
+                        - 176
+                        - 178
+                        J3.3:
+                        - 176
+                        - 233
+                        J4.1:
+                        - 398
+                        - 159
+                        J4.2:
+                        - 400
+                        - 595
+                    size_mm:
+                    - 27
+                    - 28
+                    source: AA124 front, 27 by 28 nominal.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005013816690556.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - U2
+                    - charcoal
+                    - 7.72
+                    - 19.86
+                    - 0
+                    - 5.14
+                    - 4.2
+                    - 1.65
+                -   - U3
+                    - charcoal
+                    - 18.3
+                    - 19.86
+                    - 0
+                    - 5.14
+                    - 4.2
+                    - 1.65
+                -   - X1
+                    - silver
+                    - 9.28
+                    - 5.92
+                    - 0
+                    - 3
+                    - 8
+                    - 3
+                -   - D1
+                    - amber
+                    - 18.13
+                    - 5.95
+                    - 0
+                    - 3.9
+                    - 1.2
+                    - 1.25
+                -   - C1
+                    - amber
+                    - 11.79
+                    - 19.19
+                    - 0
+                    - 1.25
+                    - 2
+                    - 0.8
+                -   - C2
+                    - amber
+                    - 14.16
+                    - 19.19
+                    - 0
+                    - 1.25
+                    - 2
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Qianrui AA124. G1 Tiny RTC I2C modules and X1. P1 seven, P2 five,
+                    U1 three empty holes with D outline on G3. Central two joints
+                    match holder. U2 and U3 both read 24C32N. Verify U2 independently
+                    before assuming any clock function.
+                option: AA124
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Trace actual holder, U1 and D1. Confirm U2 identity and
+                    fitted cell separately.
+                option: AA124
+                primary: https://www.aliexpress.com/item/1005013816690556.html
+                question: Identify P1, P2 and optional U1 roles
+                sources:
+                -   finding: U2 expected DS1307Z and U3 AT24C32. U1 DS18B20. Reference
+                        has charging path.
+                    match: TinyRTC V1.1 diagram has the same P1 and P2 counts and
+                        names, U1, U2 at crystal and U3. Resistor numbers and jumper
+                        layout differ.
+                    status: partial
+                    url: https://www.sigmaelectronica.net/manuals/TinyRTC%20V1.1%20sch.pdf
+                    use: Interpret legends and expected roles only. Do not assign
+                        exact circuit or IC.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: timekeeping
+            taxonomy_5: rtc
+            taxonomy_6: tiny_rtc
+            taxonomy_7: aa124
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: AA124 Tiny RTC I2C carrier sold as DS1307
+            url_chat: ''
+            variant: AA124
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013816690556.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress
+open_questions:
+- Identify U2 on actual board and verify D1, holder circuit and cell chemistry before
+    any power or battery use.
+part_number_aliexpress: '1005013816690556'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 111
+        - 101
+        - 689
+        - 700
+        error_px: 5
+        face: front
+        image: G1 native 800
+        option: AA124
+        points_px:
+            H1:
+            - 160
+            - 649
+            H2:
+            - 639
+            - 647
+            J1.1:
+            - 663
+            - 206
+            J1.2:
+            - 663
+            - 261
+            J1.3:
+            - 663
+            - 317
+            J1.4:
+            - 663
+            - 372
+            J1.5:
+            - 663
+            - 427
+            J1.6:
+            - 663
+            - 483
+            J1.7:
+            - 663
+            - 539
+            J2.1:
+            - 130
+            - 295
+            J2.2:
+            - 130
+            - 350
+            J2.3:
+            - 130
+            - 406
+            J2.4:
+            - 130
+            - 461
+            J2.5:
+            - 130
+            - 517
+            J3.1:
+            - 176
+            - 123
+            J3.2:
+            - 176
+            - 178
+            J3.3:
+            - 176
+            - 233
+            J4.1:
+            - 398
+            - 159
+            J4.2:
+            - 400
+            - 595
+        size_mm:
+        - 27
+        - 28
+        source: AA124 front, 27 by 28 nominal.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005013816690556.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - U2
+        - charcoal
+        - 7.72
+        - 19.86
+        - 0
+        - 5.14
+        - 4.2
+        - 1.65
+    -   - U3
+        - charcoal
+        - 18.3
+        - 19.86
+        - 0
+        - 5.14
+        - 4.2
+        - 1.65
+    -   - X1
+        - silver
+        - 9.28
+        - 5.92
+        - 0
+        - 3
+        - 8
+        - 3
+    -   - D1
+        - amber
+        - 18.13
+        - 5.95
+        - 0
+        - 3.9
+        - 1.2
+        - 1.25
+    -   - C1
+        - amber
+        - 11.79
+        - 19.19
+        - 0
+        - 1.25
+        - 2
+        - 0.8
+    -   - C2
+        - amber
+        - 14.16
+        - 19.19
+        - 0
+        - 1.25
+        - 2
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Qianrui AA124. G1 Tiny RTC I2C modules and X1. P1 seven, P2 five, U1 three empty
+        holes with D outline on G3. Central two joints match holder. U2 and U3 both
+        read 24C32N. Verify U2 independently before assuming any clock function.
+    option: AA124
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Trace actual holder, U1 and D1. Confirm U2 identity and fitted cell
+        separately.
+    option: AA124
+    primary: https://www.aliexpress.com/item/1005013816690556.html
+    question: Identify P1, P2 and optional U1 roles
+    sources:
+    -   finding: U2 expected DS1307Z and U3 AT24C32. U1 DS18B20. Reference has charging
+            path.
+        match: TinyRTC V1.1 diagram has the same P1 and P2 counts and names, U1, U2
+            at crystal and U3. Resistor numbers and jumper layout differ.
+        status: partial
+        url: https://www.sigmaelectronica.net/manuals/TinyRTC%20V1.1%20sch.pdf
+        use: Interpret legends and expected roles only. Do not assign exact circuit
+            or IC.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: timekeeping
+taxonomy_4_capital: Timekeeping
+taxonomy_4_first_letter: t
+taxonomy_4_first_letter_upper: T
+taxonomy_4_length_1: t
+taxonomy_4_length_2: ti
+taxonomy_4_length_3: tim
+taxonomy_4_length_4: time
+taxonomy_4_length_5: timek
+taxonomy_4_upper: TIMEKEEPING
+taxonomy_4_upper_length_1: T
+taxonomy_4_upper_length_2: TI
+taxonomy_4_upper_length_3: TIM
+taxonomy_4_upper_length_4: TIME
+taxonomy_4_upper_length_5: TIMEK
+taxonomy_5: rtc
+taxonomy_5_capital: Rtc
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: rt
+taxonomy_5_length_3: rtc
+taxonomy_5_length_4: rtc
+taxonomy_5_length_5: rtc
+taxonomy_5_upper: RTC
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RT
+taxonomy_5_upper_length_3: RTC
+taxonomy_5_upper_length_4: RTC
+taxonomy_5_upper_length_5: RTC
+taxonomy_6: tiny_rtc
+taxonomy_6_capital: Tiny Rtc
+taxonomy_6_first_letter: t
+taxonomy_6_first_letter_upper: T
+taxonomy_6_length_1: t
+taxonomy_6_length_2: ti
+taxonomy_6_length_3: tin
+taxonomy_6_length_4: tiny
+taxonomy_6_length_5: tiny_
+taxonomy_6_upper: TINY_RTC
+taxonomy_6_upper_length_1: T
+taxonomy_6_upper_length_2: TI
+taxonomy_6_upper_length_3: TIN
+taxonomy_6_upper_length_4: TINY
+taxonomy_6_upper_length_5: TINY_
+taxonomy_7: aa124
+taxonomy_7_capital: Aa124
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: aa
+taxonomy_7_length_3: aa1
+taxonomy_7_length_4: aa12
+taxonomy_7_length_5: aa124
+taxonomy_7_upper: AA124
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AA
+taxonomy_7_upper_length_3: AA1
+taxonomy_7_upper_length_4: AA12
+taxonomy_7_upper_length_5: AA124
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: AA124 Tiny RTC I2C carrier sold as DS1307
+url_chat: ''
+variant: AA124
+webpage_aliexpress: https://www.aliexpress.com/item/1005013816690556.html

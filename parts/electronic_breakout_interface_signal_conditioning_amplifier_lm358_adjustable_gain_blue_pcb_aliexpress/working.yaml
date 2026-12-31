@@ -1,0 +1,515 @@
+bip_39_2_word_array:
+- client
+- finger
+bip_39_2_word_no_space: clientfinger
+bip_39_2_word_space: client finger
+bip_39_2_word_underscore: client_finger
+bip_39_3_word_array:
+- client
+- finger
+- symbol
+bip_39_3_word_no_space: clientfingersymbol
+bip_39_3_word_space: client finger symbol
+bip_39_3_word_underscore: client_finger_symbol
+bip_39_4_word_array:
+- client
+- finger
+- symbol
+- depend
+bip_39_4_word_no_space: clientfingersymboldepend
+bip_39_4_word_space: client finger symbol depend
+bip_39_4_word_underscore: client_finger_symbol_depend
+bip_39_full_array:
+- client
+- finger
+- symbol
+- depend
+- bomb
+- domain
+- desk
+- fashion
+- solid
+- uncover
+- bar
+- trap
+bip_39_full_no_space: clientfingersymboldependbombdomaindeskfashionsoliduncoverbartrap
+bip_39_full_space: client finger symbol depend bomb domain desk fashion solid uncover
+    bar trap
+bip_39_full_underscore: client_finger_symbol_depend_bomb_domain_desk_fashion_solid_uncover_bar_trap
+breakout_pcb_height: 13.3
+breakout_pcb_width: 32.7
+components:
+-   item: Header contacts
+    marking: GND OUT IN VCC
+    quantity: 4
+    status: unmatched
+-   item: Operational amplifier
+    marking: LM358 per listing
+    quantity: 1
+    status: unmatched
+-   item: Adjustable trimmer
+    marking: '103'
+    quantity: 1
+    status: unmatched
+-   item: Indicator LED
+    marking: Unverified
+    quantity: 1
+    status: unmatched
+-   item: Passive components
+    marking: Values partly visible; verify
+    status: unmatched
+coordinate_system: Component face, header left, trimmer right. X right and Y down
+    from upper-left in mm.
+corner_radius_mm: 0.2
+description: Conditions a weak analogue signal using an adjustable DC amplifier.
+directory: parts/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+electronics:
+    function: Adjustable-gain weak analogue signal amplifier.
+    matching_notes: LM358 per listing, trimmer 103; seller describes 100x design.
+    unknowns: "Seller cites both 3.3\u201312 V and 5\u201312 V; operating limits,\
+        \ gain range and actual component markings unverified."
+geometry_evidence: Seller description nominal 32.7 x 13.3 mm. Gallery top view suggests
+    first contact x about 0.8 mm and y about 3.0 mm, 2.54 mm pitch assumed. Thickness
+    and corner radius illustrative; socket height and actual dimensions require measurement.
+id: electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+id_no_class: electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+id_no_size: electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+id_no_type: electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+identity_evidence: Single LIZAO LM358 board. Gallery 1 shows eight-lead IC, four-pin
+    header beside LED and blue screw trimmer opposite. Different from LM386 audio
+    and microphone amplifier layouts.
+intake_queue_id: N097
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header contacts
+        label_edge: left
+        location_basis: Gallery top view; 2.54 mm pitch assumed.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 0.8
+        - 3.0
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - GND
+        - OUT
+        - IN
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Dimensions seller nominal and contact offsets photo-estimated.
+    mounting_note: No separate mounting holes visible.
+    numbering: Header top to bottom.
+    orientation: Component face, trimmer right, header left.
+    pin_descriptions:
+        GND: Ground return.
+        IN: Amplifier analogue input; input range unverified.
+        OUT: Amplifier analogue output; voltage limits unverified.
+        VCC: Supply input; conflicting seller ranges require verification.
+    pin_names:
+        GND: GND
+        IN: IN
+        OUT: OUT
+        VCC: VCC
+    pinout_note: Verify supply and signal limits before use.
+    placement: Contact locations only.
+    row_order: GND OUT IN VCC.
+    survey:
+    -   - Amplifier
+        - LM358 per listing
+    -   - Adjustment
+        - 103 trimmer
+    -   - Contact row
+        - Four pins
+    -   - Geometry
+        - Seller nominal and photo offsets
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Specifications give 3.3\u201312 V versus 5\u201312 V in the product description.\
+        \ Gain range and usable voltage limits untested."
+    item: '1005012276373029'
+    observations:
+    - "Gallery 3 and description 2 show a 103 trimmer, seller specifies 10 k\u03A9\
+        \ and 100\xD7 design. Gallery 6 reverse shows the two through-hole groups\
+        \ without mounting holes."
+    selected_variant: LM358 100x adjustable gain module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: WAVGAT authorization Store
+md5: 2acadf719d719281cefa9acebd9449f3
+md5_10: 2acadf719d
+md5_10_upper: 2ACADF719D
+md5_5: 2acad
+md5_5_upper: 2ACAD
+md5_6: 2acadf
+md5_6_alpha: 1o3xbb
+md5_6_alpha_legacy: 1o3xb
+md5_6_alpha_upper: 1O3XBB
+md5_6_upper: 2ACADF
+mounting_holes: []
+name: Electronic Breakout Interface Signal Conditioning Amplifier Lm358 Adjustable
+    Gain Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Interface Signal Conditioning Amplifier Lm358 Adjustable
+    Gain Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Interface Signal Conditioning Amplifier Lm358 Adjustable
+    Gain Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Interface Signal Conditioning Amplifier Lm358 Adjustable
+    Gain Blue Pcb Aliexpress
+name_proper: Electronic Breakout Interface Signal Conditioning Amplifier Lm358 Adjustable
+    Gain Blue Pcb Aliexpress
+name_space: electronic breakout interface signal conditioning amplifier lm358 adjustable
+    gain blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT INTERFACE SIGNAL CONDITIONING AMPLIFIER LM358 ADJUSTABLE
+    GAIN BLUE PCB ALIEXPRESS
+observed_interface:
+    reference: Gallery 1, component face with header at top left to right
+    row: VCC IN OUT GND
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: client finger symbol depend
+            bip_39_4_word_underscore: client_finger_symbol_depend
+            breakout_pcb_height: 13.3
+            breakout_pcb_width: 32.7
+            components:
+            -   item: Header contacts
+                marking: GND OUT IN VCC
+                quantity: 4
+                status: unmatched
+            -   item: Operational amplifier
+                marking: LM358 per listing
+                quantity: 1
+                status: unmatched
+            -   item: Adjustable trimmer
+                marking: '103'
+                quantity: 1
+                status: unmatched
+            -   item: Indicator LED
+                marking: Unverified
+                quantity: 1
+                status: unmatched
+            -   item: Passive components
+                marking: Values partly visible; verify
+                status: unmatched
+            coordinate_system: Component face, header left, trimmer right. X right
+                and Y down from upper-left in mm.
+            corner_radius_mm: 0.2
+            description: Conditions a weak analogue signal using an adjustable DC
+                amplifier.
+            directory: parts\electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+            electronics:
+                function: Adjustable-gain weak analogue signal amplifier.
+                matching_notes: LM358 per listing, trimmer 103; seller describes 100x
+                    design.
+                unknowns: "Seller cites both 3.3\u201312 V and 5\u201312 V; operating\
+                    \ limits, gain range and actual component markings unverified."
+            geometry_evidence: Seller description nominal 32.7 x 13.3 mm. Gallery
+                top view suggests first contact x about 0.8 mm and y about 3.0 mm,
+                2.54 mm pitch assumed. Thickness and corner radius illustrative; socket
+                height and actual dimensions require measurement.
+            identity_evidence: Single LIZAO LM358 board. Gallery 1 shows eight-lead
+                IC, four-pin header beside LED and blue screw trimmer opposite. Different
+                from LM386 audio and microphone amplifier layouts.
+            intake_queue_id: N097
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header contacts
+                    label_edge: left
+                    location_basis: Gallery top view; 2.54 mm pitch assumed.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 0.8
+                    - 3.0
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - GND
+                    - OUT
+                    - IN
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Dimensions seller nominal and contact offsets photo-estimated.
+                mounting_note: No separate mounting holes visible.
+                numbering: Header top to bottom.
+                orientation: Component face, trimmer right, header left.
+                pin_descriptions:
+                    GND: Ground return.
+                    IN: Amplifier analogue input; input range unverified.
+                    OUT: Amplifier analogue output; voltage limits unverified.
+                    VCC: Supply input; conflicting seller ranges require verification.
+                pin_names:
+                    GND: GND
+                    IN: IN
+                    OUT: OUT
+                    VCC: VCC
+                pinout_note: Verify supply and signal limits before use.
+                placement: Contact locations only.
+                row_order: GND OUT IN VCC.
+                survey:
+                -   - Amplifier
+                    - LM358 per listing
+                -   - Adjustment
+                    - 103 trimmer
+                -   - Contact row
+                    - Four pins
+                -   - Geometry
+                    - Seller nominal and photo offsets
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Specifications give 3.3\u201312 V versus 5\u201312 V in the product\
+                    \ description. Gain range and usable voltage limits untested."
+                item: '1005012276373029'
+                observations:
+                - "Gallery 3 and description 2 show a 103 trimmer, seller specifies\
+                    \ 10 k\u03A9 and 100\xD7 design. Gallery 6 reverse shows the two\
+                    \ through-hole groups without mounting holes."
+                selected_variant: LM358 100x adjustable gain module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: WAVGAT authorization Store
+            md5: 2acadf719d719281cefa9acebd9449f3
+            md5_6_alpha: 1o3xbb
+            md5_6_alpha_legacy: 1o3xb
+            md5_6_alpha_upper: 1O3XBB
+            mounting_holes: []
+            name: electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Interface Signal Conditioning Amplifier
+                Lm358 Adjustable Gain Blue Pcb Aliexpress
+            name_space: electronic breakout interface signal conditioning amplifier
+                lm358 adjustable gain blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT INTERFACE SIGNAL CONDITIONING AMPLIFIER
+                LM358 ADJUSTABLE GAIN BLUE PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 1, component face with header at top left to right
+                row: VCC IN OUT GND
+            open_questions:
+            - Confirm fitted IC suffix, gain network, operating range, pin pitch and
+                offsets, component heights and reverse clearance.
+            part_number_aliexpress: '1005012276373029'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012276373029.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: WAVGAT single LIZAO LM358 module. Front gallery with trimmer
+                    right shows four-contact row at left, GND OUT IN VCC from top
+                    to bottom; 103 trimmer and eight-pin IC. Reverse gallery shows
+                    no separate mounting holes.
+                option: LM358 100x adjustable gain module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: interface
+            taxonomy_4: signal_conditioning
+            taxonomy_5: amplifier
+            taxonomy_6: lm358
+            taxonomy_7: adjustable_gain
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: LM358 adjustable gain module
+            url_chat: ''
+            variant: LM358 100x adjustable gain module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012276373029.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_interface_signal_conditioning_amplifier_lm358_adjustable_gain_blue_pcb_aliexpress
+open_questions:
+- Confirm fitted IC suffix, gain network, operating range, pin pitch and offsets,
+    component heights and reverse clearance.
+part_number_aliexpress: '1005012276373029'
+sources:
+    listing: https://www.aliexpress.com/item/1005012276373029.html
+study_review:
+    checked: '2026-12-29'
+    evidence: WAVGAT single LIZAO LM358 module. Front gallery with trimmer right shows
+        four-contact row at left, GND OUT IN VCC from top to bottom; 103 trimmer and
+        eight-pin IC. Reverse gallery shows no separate mounting holes.
+    option: LM358 100x adjustable gain module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: interface
+taxonomy_3_capital: Interface
+taxonomy_3_first_letter: i
+taxonomy_3_first_letter_upper: I
+taxonomy_3_length_1: i
+taxonomy_3_length_2: in
+taxonomy_3_length_3: int
+taxonomy_3_length_4: inte
+taxonomy_3_length_5: inter
+taxonomy_3_upper: INTERFACE
+taxonomy_3_upper_length_1: I
+taxonomy_3_upper_length_2: IN
+taxonomy_3_upper_length_3: INT
+taxonomy_3_upper_length_4: INTE
+taxonomy_3_upper_length_5: INTER
+taxonomy_4: signal_conditioning
+taxonomy_4_capital: Signal Conditioning
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: si
+taxonomy_4_length_3: sig
+taxonomy_4_length_4: sign
+taxonomy_4_length_5: signa
+taxonomy_4_upper: SIGNAL_CONDITIONING
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SI
+taxonomy_4_upper_length_3: SIG
+taxonomy_4_upper_length_4: SIGN
+taxonomy_4_upper_length_5: SIGNA
+taxonomy_5: amplifier
+taxonomy_5_capital: Amplifier
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: am
+taxonomy_5_length_3: amp
+taxonomy_5_length_4: ampl
+taxonomy_5_length_5: ampli
+taxonomy_5_upper: AMPLIFIER
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AM
+taxonomy_5_upper_length_3: AMP
+taxonomy_5_upper_length_4: AMPL
+taxonomy_5_upper_length_5: AMPLI
+taxonomy_6: lm358
+taxonomy_6_capital: Lm358
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: lm
+taxonomy_6_length_3: lm3
+taxonomy_6_length_4: lm35
+taxonomy_6_length_5: lm358
+taxonomy_6_upper: LM358
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LM
+taxonomy_6_upper_length_3: LM3
+taxonomy_6_upper_length_4: LM35
+taxonomy_6_upper_length_5: LM358
+taxonomy_7: adjustable_gain
+taxonomy_7_capital: Adjustable Gain
+taxonomy_7_first_letter: a
+taxonomy_7_first_letter_upper: A
+taxonomy_7_length_1: a
+taxonomy_7_length_2: ad
+taxonomy_7_length_3: adj
+taxonomy_7_length_4: adju
+taxonomy_7_length_5: adjus
+taxonomy_7_upper: ADJUSTABLE_GAIN
+taxonomy_7_upper_length_1: A
+taxonomy_7_upper_length_2: AD
+taxonomy_7_upper_length_3: ADJ
+taxonomy_7_upper_length_4: ADJU
+taxonomy_7_upper_length_5: ADJUS
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: LM358 adjustable gain module
+url_chat: ''
+variant: LM358 100x adjustable gain module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012276373029.html
