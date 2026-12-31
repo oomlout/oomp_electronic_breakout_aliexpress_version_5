@@ -1,0 +1,495 @@
+bip_39_2_word_array:
+- patient
+- discover
+bip_39_2_word_no_space: patientdiscover
+bip_39_2_word_space: patient discover
+bip_39_2_word_underscore: patient_discover
+bip_39_3_word_array:
+- patient
+- discover
+- gate
+bip_39_3_word_no_space: patientdiscovergate
+bip_39_3_word_space: patient discover gate
+bip_39_3_word_underscore: patient_discover_gate
+bip_39_4_word_array:
+- patient
+- discover
+- gate
+- search
+bip_39_4_word_no_space: patientdiscovergatesearch
+bip_39_4_word_space: patient discover gate search
+bip_39_4_word_underscore: patient_discover_gate_search
+bip_39_full_array:
+- patient
+- discover
+- gate
+- search
+- outside
+- load
+- truly
+- juice
+- avocado
+- merit
+- screen
+- sport
+bip_39_full_no_space: patientdiscovergatesearchoutsideloadtrulyjuiceavocadomeritscreensport
+bip_39_full_space: patient discover gate search outside load truly juice avocado merit
+    screen sport
+bip_39_full_underscore: patient_discover_gate_search_outside_load_truly_juice_avocado_merit_screen_sport
+breakout_pcb_height: 70
+breakout_pcb_width: 20
+components:
+-   item: Header contacts
+    marking: S + -
+    quantity: 3
+    status: unmatched
+-   item: Electrodes
+    marking: Parallel exposed tracks
+    status: unmatched
+-   item: Indicator
+    marking: Power LED
+    quantity: 1
+    status: unmatched
+coordinate_system: Component face up, header at top, electrodes down; +X right and
+    +Y down.
+corner_radius_mm: 0
+description: Red liquid-level sensor with exposed tracks, a power indicator and a
+    bent three-pin connection.
+directory: parts/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+electronics:
+    function: Conductive water level sensing using exposed PCB tracks.
+    matching_notes: Gallery shows Power LED and three-lead device. Exact component
+        markings not established.
+    placement_assumption: Header at top, electrode tracks on front.
+    unknowns: Operating voltage, sensor circuit, electrode finish, corrosion behaviour
+        and mounting holes unverified.
+geometry_evidence:
+    estimate: Approximately 20 by 70 mm inferred from the selected listing angled
+        photo and a candidate 2.54 mm three-pin header. This rough scale and rectangular
+        bounding outline omit the neck and are illustrative. The 1.6 mm thickness
+        and square corners are assumptions. Verify dimensions, header pitch, mounting
+        openings and electrode area on a physical board.
+id: electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+identity_evidence: 3 pcs read back. One sensor per definition. Gallery 2 and 4 show
+    Water Sensor on both faces, a necked outline and two holes either side of the
+    header. Distinct from separate probe and comparator boards.
+intake_queue_id: N045
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Photo estimate from candidate 2.54 mm right-angle header.
+            Verify pitch and position.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 7.46
+        - 2
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - S
+        - PLUS
+        - MINUS
+    kind: mixed
+    mask: Red
+    model_note: Provisional rectangular bounding outline, no actual neck, copper,
+        electrode geometry or drills.
+    mounting_note: Two openings near header are visible; their size and positions
+        are unverified and omitted.
+    numbering: Header left to right.
+    orientation: Component face up, header at top.
+    pin_descriptions:
+        MINUS: Negative supply label. Verify polarity.
+        PLUS: Positive supply label. Voltage unverified.
+        S: Signal label. Output characteristics unverified.
+    pin_names:
+        MINUS: '-'
+        PLUS: +
+        S: S
+    pinout_note: Supply voltage and output circuit are unverified. Confirm polarity
+        before wiring.
+    placement: Right-angle header shown as contact markers.
+    row_order: S + -
+    survey:
+    -   - Orientation
+        - Header at top
+    -   - Electrodes
+        - Parallel exposed tracks
+    -   - Scale
+        - Estimated from header
+    -   - Scope
+        - Bounding outline only
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Cover shows five units irrespective of the selected lot. Only the selected pack
+        text establishes quantity. No seller dimensions supplied.
+    item: '1005009887964542'
+    observations:
+    - Gallery 2 shows alternating exposed conductors, a three-lead device, resistors
+        and Power LED. Gallery 4 shows the reverse via row.
+    selected_variant: 3 pcs
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: VancomNotion Store
+md5: a107dd816109d905fa5bc60ff1730669
+md5_10: a107dd8161
+md5_10_upper: A107DD8161
+md5_5: a107d
+md5_5_upper: A107D
+md5_6: a107dd
+md5_6_alpha: 6a6zhl
+md5_6_alpha_legacy: 6a6zh
+md5_6_alpha_upper: 6A6ZHL
+md5_6_upper: A107DD
+mounting_holes: []
+name: Electronic Breakout Sensor Liquid Water Level Conductive Trace Red Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Liquid Water Level Conductive Trace Red
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Liquid Water Level Conductive Trace Red Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Liquid Water Level Conductive Trace Red Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Liquid Water Level Conductive Trace Red Pcb
+    Aliexpress
+name_space: electronic breakout sensor liquid water level conductive trace red pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID WATER LEVEL CONDUCTIVE TRACE RED PCB
+    ALIEXPRESS
+observed_interface:
+    left_to_right: S + -
+    reference: Gallery 2, components facing viewer with pins up.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: patient discover gate search
+            bip_39_4_word_underscore: patient_discover_gate_search
+            breakout_pcb_height: 70
+            breakout_pcb_width: 20
+            components:
+            -   item: Header contacts
+                marking: S + -
+                quantity: 3
+                status: unmatched
+            -   item: Electrodes
+                marking: Parallel exposed tracks
+                status: unmatched
+            -   item: Indicator
+                marking: Power LED
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component face up, header at top, electrodes down;
+                +X right and +Y down.
+            corner_radius_mm: 0
+            description: Red liquid-level sensor with exposed tracks, a power indicator
+                and a bent three-pin connection.
+            directory: parts\electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+            electronics:
+                function: Conductive water level sensing using exposed PCB tracks.
+                matching_notes: Gallery shows Power LED and three-lead device. Exact
+                    component markings not established.
+                placement_assumption: Header at top, electrode tracks on front.
+                unknowns: Operating voltage, sensor circuit, electrode finish, corrosion
+                    behaviour and mounting holes unverified.
+            geometry_evidence:
+                estimate: Approximately 20 by 70 mm inferred from the selected listing
+                    angled photo and a candidate 2.54 mm three-pin header. This rough
+                    scale and rectangular bounding outline omit the neck and are illustrative.
+                    The 1.6 mm thickness and square corners are assumptions. Verify
+                    dimensions, header pitch, mounting openings and electrode area
+                    on a physical board.
+            identity_evidence: 3 pcs read back. One sensor per definition. Gallery
+                2 and 4 show Water Sensor on both faces, a necked outline and two
+                holes either side of the header. Distinct from separate probe and
+                comparator boards.
+            intake_queue_id: N045
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Photo estimate from candidate 2.54 mm right-angle
+                        header. Verify pitch and position.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 7.46
+                    - 2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - S
+                    - PLUS
+                    - MINUS
+                kind: mixed
+                mask: Red
+                model_note: Provisional rectangular bounding outline, no actual neck,
+                    copper, electrode geometry or drills.
+                mounting_note: Two openings near header are visible; their size and
+                    positions are unverified and omitted.
+                numbering: Header left to right.
+                orientation: Component face up, header at top.
+                pin_descriptions:
+                    MINUS: Negative supply label. Verify polarity.
+                    PLUS: Positive supply label. Voltage unverified.
+                    S: Signal label. Output characteristics unverified.
+                pin_names:
+                    MINUS: '-'
+                    PLUS: +
+                    S: S
+                pinout_note: Supply voltage and output circuit are unverified. Confirm
+                    polarity before wiring.
+                placement: Right-angle header shown as contact markers.
+                row_order: S + -
+                survey:
+                -   - Orientation
+                    - Header at top
+                -   - Electrodes
+                    - Parallel exposed tracks
+                -   - Scale
+                    - Estimated from header
+                -   - Scope
+                    - Bounding outline only
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Cover shows five units irrespective of the selected lot. Only the
+                    selected pack text establishes quantity. No seller dimensions
+                    supplied.
+                item: '1005009887964542'
+                observations:
+                - Gallery 2 shows alternating exposed conductors, a three-lead device,
+                    resistors and Power LED. Gallery 4 shows the reverse via row.
+                selected_variant: 3 pcs
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: VancomNotion Store
+            md5: a107dd816109d905fa5bc60ff1730669
+            md5_6_alpha: 6a6zhl
+            md5_6_alpha_legacy: 6a6zh
+            md5_6_alpha_upper: 6A6ZHL
+            mounting_holes: []
+            name: electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Liquid Water Level Conductive
+                Trace Red Pcb Aliexpress
+            name_space: electronic breakout sensor liquid water level conductive trace
+                red pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID WATER LEVEL CONDUCTIVE TRACE
+                RED PCB ALIEXPRESS
+            observed_interface:
+                left_to_right: S + -
+                reference: Gallery 2, components facing viewer with pins up.
+            open_questions:
+            - Check neck profile, drill positions, electrode area and finish, pin
+                pitch and bend, signal circuit and operating limits.
+            part_number_aliexpress: '1005009887964542'
+            sources:
+                listing: https://www.aliexpress.com/item/1005009887964542.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live VancomNotion listing has the 3 pcs option selected.
+                    The pictured red modules have long exposed conductive traces and
+                    a right-angle three-pin connection. The selected option specifies
+                    pack quantity, while the catalogue definition represents one board.
+                option: 3 pcs
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: liquid
+            taxonomy_5: water_level
+            taxonomy_6: conductive_trace
+            taxonomy_7: red_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: Water Sensor conductive level board
+            url_chat: ''
+            variant: 3 pcs
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009887964542.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress
+open_questions:
+- Check neck profile, drill positions, electrode area and finish, pin pitch and bend,
+    signal circuit and operating limits.
+part_number_aliexpress: '1005009887964542'
+sources:
+    listing: https://www.aliexpress.com/item/1005009887964542.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live VancomNotion listing has the 3 pcs option selected. The pictured
+        red modules have long exposed conductive traces and a right-angle three-pin
+        connection. The selected option specifies pack quantity, while the catalogue
+        definition represents one board.
+    option: 3 pcs
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: liquid
+taxonomy_4_capital: Liquid
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: li
+taxonomy_4_length_3: liq
+taxonomy_4_length_4: liqu
+taxonomy_4_length_5: liqui
+taxonomy_4_upper: LIQUID
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LI
+taxonomy_4_upper_length_3: LIQ
+taxonomy_4_upper_length_4: LIQU
+taxonomy_4_upper_length_5: LIQUI
+taxonomy_5: water_level
+taxonomy_5_capital: Water Level
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: wa
+taxonomy_5_length_3: wat
+taxonomy_5_length_4: wate
+taxonomy_5_length_5: water
+taxonomy_5_upper: WATER_LEVEL
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WA
+taxonomy_5_upper_length_3: WAT
+taxonomy_5_upper_length_4: WATE
+taxonomy_5_upper_length_5: WATER
+taxonomy_6: conductive_trace
+taxonomy_6_capital: Conductive Trace
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: co
+taxonomy_6_length_3: con
+taxonomy_6_length_4: cond
+taxonomy_6_length_5: condu
+taxonomy_6_upper: CONDUCTIVE_TRACE
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CO
+taxonomy_6_upper_length_3: CON
+taxonomy_6_upper_length_4: COND
+taxonomy_6_upper_length_5: CONDU
+taxonomy_7: red_pcb
+taxonomy_7_capital: Red Pcb
+taxonomy_7_first_letter: r
+taxonomy_7_first_letter_upper: R
+taxonomy_7_length_1: r
+taxonomy_7_length_2: re
+taxonomy_7_length_3: red
+taxonomy_7_length_4: red_
+taxonomy_7_length_5: red_p
+taxonomy_7_upper: RED_PCB
+taxonomy_7_upper_length_1: R
+taxonomy_7_upper_length_2: RE
+taxonomy_7_upper_length_3: RED
+taxonomy_7_upper_length_4: RED_
+taxonomy_7_upper_length_5: RED_P
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: Water Sensor conductive level board
+url_chat: ''
+variant: 3 pcs
+webpage_aliexpress: https://www.aliexpress.com/item/1005009887964542.html

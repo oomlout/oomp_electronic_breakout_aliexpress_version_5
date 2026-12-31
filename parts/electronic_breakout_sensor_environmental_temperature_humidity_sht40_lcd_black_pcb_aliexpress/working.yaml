@@ -1,0 +1,1300 @@
+bip_39_2_word_array:
+- ladder
+- suit
+bip_39_2_word_no_space: laddersuit
+bip_39_2_word_space: ladder suit
+bip_39_2_word_underscore: ladder_suit
+bip_39_3_word_array:
+- ladder
+- suit
+- toddler
+bip_39_3_word_no_space: laddersuittoddler
+bip_39_3_word_space: ladder suit toddler
+bip_39_3_word_underscore: ladder_suit_toddler
+bip_39_4_word_array:
+- ladder
+- suit
+- toddler
+- bitter
+bip_39_4_word_no_space: laddersuittoddlerbitter
+bip_39_4_word_space: ladder suit toddler bitter
+bip_39_4_word_underscore: ladder_suit_toddler_bitter
+bip_39_full_array:
+- ladder
+- suit
+- toddler
+- bitter
+- manual
+- beach
+- drift
+- despair
+- spirit
+- wild
+- parade
+- legend
+bip_39_full_no_space: laddersuittoddlerbittermanualbeachdriftdespairspiritwildparadelegend
+bip_39_full_space: ladder suit toddler bitter manual beach drift despair spirit wild
+    parade legend
+bip_39_full_underscore: ladder_suit_toddler_bitter_manual_beach_drift_despair_spirit_wild_parade_legend
+breakout_outline:
+    cutouts:
+    -   -   - 8.9
+            - 9.25
+        -   to:
+            - 11
+            - 9.25
+            via:
+            - 9.95
+            - 0.6
+        -   - 11
+            - 6.5
+        -   to:
+            - 8.9
+            - 6.5
+            via:
+            - 9.95
+            - 3.15
+    outer:
+    -   - 1.2
+        - 0
+    -   - 73.75
+        - 0
+    -   - 75
+        - 1.2
+    -   - 75
+        - 8.4
+    -   - 73.2
+        - 10.1
+    -   - 73.2
+        - 21.25
+    -   - 75
+        - 22.9
+    -   - 75
+        - 29.5
+    -   - 73.6
+        - 31
+    -   - 1.4
+        - 31
+    -   - 0
+        - 29.55
+    -   - 0
+        - 1.3
+breakout_pcb_height: 31
+breakout_pcb_width: 75
+components:
+-   item: Test sites
+    marking: Unidentified 4P and 2P
+    quantity: 2
+    status: unmatched
+-   item: LCD
+    marking: Segmented display, ten tabs per edge
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: Top and lower battery clip joints
+    quantity: 2
+    status: unmatched
+-   item: Battery clip
+    marking: CR2032
+    quantity: 1
+    status: unmatched
+-   item: Sensor
+    marking: SHT4x on isolated tongue
+    quantity: 1
+    status: unmatched
+-   item: Passive
+    marking: Small chip below tongue
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Standalone black temperature and humidity display board with a coin-cell
+    clip and an exposed sensor island.
+directory: parts/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+electronics:
+    function: Standalone black temperature and humidity display board with a coin-cell
+        clip and an exposed sensor island.
+    matching_notes: No bus identified. Unverified lead and pad style. Hidden return
+        under cell excluded.
+    placement_assumption: LCD readable. Sensor left, coin cell right. Keep upper left
+        cutout clear.
+    unknowns: Check rear, sensor grade, pad roles and clip polarity.
+geometry_evidence: "D4 LCD upright, battery to right. Arrows across the board. Seller\
+    \ warns of 1\u20132 cm manual error. Nominal only, check with a sample. G2 nominal\
+    \ calibration: cell spans about 175 px, 20.25 mm vs nominal 20. Component-side\
+    \ only. Estimate 27 px bores. Corner bevels and battery-side recess approximated.\
+    \ Around sensor at (9.95,5) outer air gap radius 4.4 and tongue end radius 1.85,\
+    \ neck 2.1. Thin top web roughly 0.6. Assumed 1.6 laminate."
+hole_diameter_mm: 3.2
+id: electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+identity_evidence: Changed Color from Acrylic accessories to SHT40 Module and read
+    back. G2 and G8 explicitly caption SHT40. G3 and G7 specify SHT45. The display,
+    coin-cell clip and 136 legend distinguish it from the smaller SHT31 carrier.
+intake_queue_id: N208
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Test sites
+        label_edge: bottom
+        location_basis: G2 lower left
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 6.8
+        - 29.2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - L1
+        - L2
+        - L3
+        - L4
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Test sites
+        label_edge: top
+        location_basis: G2 upper right
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 54.55
+        - 1.6
+        pads:
+        - 1
+        - 2
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - U1
+        - U2
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_10
+        inventory_item: LCD
+        label_edge: top
+        location_basis: G2 metal tabs across LCD. Positions only.
+        location_only: true
+        marker_mm: 1.3
+        pad1_mm:
+        - 24.55
+        - 1.82
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        pitch_mm: 2.57
+        ref: J3
+        signals:
+        - T1
+        - T2
+        - T3
+        - T4
+        - T5
+        - T6
+        - T7
+        - T8
+        - T9
+        - T10
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_10
+        inventory_item: LCD
+        label_edge: bottom
+        location_basis: G2 metal tabs across LCD. Positions only.
+        location_only: true
+        marker_mm: 1.3
+        pad1_mm:
+        - 24.55
+        - 28.08
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        - 10
+        pitch_mm: 2.57
+        ref: J4
+        signals:
+        - B1
+        - B2
+        - B3
+        - B4
+        - B5
+        - B6
+        - B7
+        - B8
+        - B9
+        - B10
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 65.16
+        - 3.87
+        pads:
+        - 1
+        pitch_mm: 5.7
+        ref: J5
+        signals:
+        - BT
+        size_mm:
+        - 5.7
+        - 1.45
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 64.83
+        - 27.16
+        pads:
+        - 1
+        pitch_mm: 5.7
+        ref: J6
+        signals:
+        - BB
+        size_mm:
+        - 5.7
+        - 2.1
+    guide_layout: indexed_rows
+    key_columns: 1
+    key_wrap: 12
+    kind: mixed
+    land_location_note: Visible clip solder areas only. Actual land and pivot shapes
+        uncertain.
+    mask: Black
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four corner holes, check webs and case spacing.
+    numbering: Local positions in physical order.
+    orientation: LCD readable. Sensor left, coin cell right. Keep upper left cutout
+        clear.
+    pin_descriptions:
+        B1: LCD bottom 1, unknown
+        B10: LCD bottom 10, unknown
+        B2: LCD bottom 2, unknown
+        B3: LCD bottom 3, unknown
+        B4: LCD bottom 4, unknown
+        B5: LCD bottom 5, unknown
+        B6: LCD bottom 6, unknown
+        B7: LCD bottom 7, unknown
+        B8: LCD bottom 8, unknown
+        B9: LCD bottom 9, unknown
+        BB: Clip bottom, verify
+        BT: Clip top, verify
+        L1: Lower first, unknown
+        L2: Lower second, unknown
+        L3: Lower third, unknown
+        L4: Lower square, unknown
+        T1: LCD top 1, unknown
+        T10: LCD top 10, unknown
+        T2: LCD top 2, unknown
+        T3: LCD top 3, unknown
+        T4: LCD top 4, unknown
+        T5: LCD top 5, unknown
+        T6: LCD top 6, unknown
+        T7: LCD top 7, unknown
+        T8: LCD top 8, unknown
+        T9: LCD top 9, unknown
+        U1: Upper round, unknown
+        U2: Upper square, unknown
+    pinout_note: Check rear, sensor grade, pad roles and clip polarity.
+    placement: LCD readable. Sensor left, coin cell right. Keep upper left cutout
+        clear.
+    row_order: Pads and LCD leads left to right, then both clip joints.
+    single_table: true
+    survey:
+    -   - Device
+        - SHT40 selected
+    -   - Battery
+        - CR2032
+    -   - Update
+        - 4 s per seller
+    -   - Bus
+        - Unknown
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Both sensor choices reuse the board photograph. Choice verified by SKU and caption
+        only. D5 calls the part SHT4X. No labelled host interface or verified I2C
+        access.
+    item: '1005012865543976'
+    observations:
+    - G2 front shows four corner holes, a four-pad group below sensor and two pads
+        above the LCD at right. Square pad at right of both groups.
+    - D4 specifies CR2032. D5 locates sensor, LCD and battery. G4 through G6 include
+        acrylic parts outside the chosen option.
+    selected_variant: SHT40 Module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: YUXINJIE Store
+md5: 7c7b238d8b687626d0b1e0d21f62803f
+md5_10: 7c7b238d8b
+md5_10_upper: 7C7B238D8B
+md5_5: 7c7b2
+md5_5_upper: 7C7B2
+md5_6: 7c7b23
+md5_6_alpha: 4uuqrz
+md5_6_alpha_legacy: 4uuqr
+md5_6_alpha_upper: 4UUQRZ
+md5_6_upper: 7C7B23
+mounting_holes:
+-   - -34.55
+    - 12.8
+-   - 34.55
+    - 12.8
+-   - -34.55
+    - -12.7
+-   - 34.1
+    - -12.8
+name: Electronic Breakout Sensor Environmental Temperature Humidity Sht40 Lcd Black
+    Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Temperature Humidity Sht40
+    Lcd Black Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Temperature Humidity Sht40
+    Lcd Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Temperature Humidity Sht40
+    Lcd Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Temperature Humidity Sht40 Lcd
+    Black Pcb Aliexpress
+name_space: electronic breakout sensor environmental temperature humidity sht40 lcd
+    black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY SHT40 LCD
+    BLACK PCB ALIEXPRESS
+observed_interface:
+    lower_left: Four unlabelled pads
+    reference: G2 LCD readable
+    upper_right: Two unlabelled pads
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: ladder suit toddler bitter
+            bip_39_4_word_underscore: ladder_suit_toddler_bitter
+            breakout_outline:
+                cutouts:
+                -   -   - 8.9
+                        - 9.25
+                    -   to:
+                        - 11
+                        - 9.25
+                        via:
+                        - 9.95
+                        - 0.6
+                    -   - 11
+                        - 6.5
+                    -   to:
+                        - 8.9
+                        - 6.5
+                        via:
+                        - 9.95
+                        - 3.15
+                outer:
+                -   - 1.2
+                    - 0
+                -   - 73.75
+                    - 0
+                -   - 75
+                    - 1.2
+                -   - 75
+                    - 8.4
+                -   - 73.2
+                    - 10.1
+                -   - 73.2
+                    - 21.25
+                -   - 75
+                    - 22.9
+                -   - 75
+                    - 29.5
+                -   - 73.6
+                    - 31
+                -   - 1.4
+                    - 31
+                -   - 0
+                    - 29.55
+                -   - 0
+                    - 1.3
+            breakout_pcb_height: 31
+            breakout_pcb_width: 75
+            components:
+            -   item: Test sites
+                marking: Unidentified 4P and 2P
+                quantity: 2
+                status: unmatched
+            -   item: LCD
+                marking: Segmented display, ten tabs per edge
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: Top and lower battery clip joints
+                quantity: 2
+                status: unmatched
+            -   item: Battery clip
+                marking: CR2032
+                quantity: 1
+                status: unmatched
+            -   item: Sensor
+                marking: SHT4x on isolated tongue
+                quantity: 1
+                status: unmatched
+            -   item: Passive
+                marking: Small chip below tongue
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Standalone black temperature and humidity display board with
+                a coin-cell clip and an exposed sensor island.
+            directory: parts\electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+            electronics:
+                function: Standalone black temperature and humidity display board
+                    with a coin-cell clip and an exposed sensor island.
+                matching_notes: No bus identified. Unverified lead and pad style.
+                    Hidden return under cell excluded.
+                placement_assumption: LCD readable. Sensor left, coin cell right.
+                    Keep upper left cutout clear.
+                unknowns: Check rear, sensor grade, pad roles and clip polarity.
+            geometry_evidence: "D4 LCD upright, battery to right. Arrows across the\
+                \ board. Seller warns of 1\u20132 cm manual error. Nominal only, check\
+                \ with a sample. G2 nominal calibration: cell spans about 175 px,\
+                \ 20.25 mm vs nominal 20. Component-side only. Estimate 27 px bores.\
+                \ Corner bevels and battery-side recess approximated. Around sensor\
+                \ at (9.95,5) outer air gap radius 4.4 and tongue end radius 1.85,\
+                \ neck 2.1. Thin top web roughly 0.6. Assumed 1.6 laminate."
+            hole_diameter_mm: 3.2
+            identity_evidence: Changed Color from Acrylic accessories to SHT40 Module
+                and read back. G2 and G8 explicitly caption SHT40. G3 and G7 specify
+                SHT45. The display, coin-cell clip and 136 legend distinguish it from
+                the smaller SHT31 carrier.
+            intake_queue_id: N208
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Test sites
+                    label_edge: bottom
+                    location_basis: G2 lower left
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 6.8
+                    - 29.2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - L1
+                    - L2
+                    - L3
+                    - L4
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Test sites
+                    label_edge: top
+                    location_basis: G2 upper right
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 54.55
+                    - 1.6
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - U1
+                    - U2
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_10
+                    inventory_item: LCD
+                    label_edge: top
+                    location_basis: G2 metal tabs across LCD. Positions only.
+                    location_only: true
+                    marker_mm: 1.3
+                    pad1_mm:
+                    - 24.55
+                    - 1.82
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    pitch_mm: 2.57
+                    ref: J3
+                    signals:
+                    - T1
+                    - T2
+                    - T3
+                    - T4
+                    - T5
+                    - T6
+                    - T7
+                    - T8
+                    - T9
+                    - T10
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_10
+                    inventory_item: LCD
+                    label_edge: bottom
+                    location_basis: G2 metal tabs across LCD. Positions only.
+                    location_only: true
+                    marker_mm: 1.3
+                    pad1_mm:
+                    - 24.55
+                    - 28.08
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    - 10
+                    pitch_mm: 2.57
+                    ref: J4
+                    signals:
+                    - B1
+                    - B2
+                    - B3
+                    - B4
+                    - B5
+                    - B6
+                    - B7
+                    - B8
+                    - B9
+                    - B10
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 65.16
+                    - 3.87
+                    pads:
+                    - 1
+                    pitch_mm: 5.7
+                    ref: J5
+                    signals:
+                    - BT
+                    size_mm:
+                    - 5.7
+                    - 1.45
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 64.83
+                    - 27.16
+                    pads:
+                    - 1
+                    pitch_mm: 5.7
+                    ref: J6
+                    signals:
+                    - BB
+                    size_mm:
+                    - 5.7
+                    - 2.1
+                guide_layout: indexed_rows
+                key_columns: 1
+                key_wrap: 12
+                kind: mixed
+                land_location_note: Visible clip solder areas only. Actual land and
+                    pivot shapes uncertain.
+                mask: Black
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four corner holes, check webs and case spacing.
+                numbering: Local positions in physical order.
+                orientation: LCD readable. Sensor left, coin cell right. Keep upper
+                    left cutout clear.
+                pin_descriptions:
+                    B1: LCD bottom 1, unknown
+                    B10: LCD bottom 10, unknown
+                    B2: LCD bottom 2, unknown
+                    B3: LCD bottom 3, unknown
+                    B4: LCD bottom 4, unknown
+                    B5: LCD bottom 5, unknown
+                    B6: LCD bottom 6, unknown
+                    B7: LCD bottom 7, unknown
+                    B8: LCD bottom 8, unknown
+                    B9: LCD bottom 9, unknown
+                    BB: Clip bottom, verify
+                    BT: Clip top, verify
+                    L1: Lower first, unknown
+                    L2: Lower second, unknown
+                    L3: Lower third, unknown
+                    L4: Lower square, unknown
+                    T1: LCD top 1, unknown
+                    T10: LCD top 10, unknown
+                    T2: LCD top 2, unknown
+                    T3: LCD top 3, unknown
+                    T4: LCD top 4, unknown
+                    T5: LCD top 5, unknown
+                    T6: LCD top 6, unknown
+                    T7: LCD top 7, unknown
+                    T8: LCD top 8, unknown
+                    T9: LCD top 9, unknown
+                    U1: Upper round, unknown
+                    U2: Upper square, unknown
+                pinout_note: Check rear, sensor grade, pad roles and clip polarity.
+                placement: LCD readable. Sensor left, coin cell right. Keep upper
+                    left cutout clear.
+                row_order: Pads and LCD leads left to right, then both clip joints.
+                single_table: true
+                survey:
+                -   - Device
+                    - SHT40 selected
+                -   - Battery
+                    - CR2032
+                -   - Update
+                    - 4 s per seller
+                -   - Bus
+                    - Unknown
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Both sensor choices reuse the board photograph. Choice verified
+                    by SKU and caption only. D5 calls the part SHT4X. No labelled
+                    host interface or verified I2C access.
+                item: '1005012865543976'
+                observations:
+                - G2 front shows four corner holes, a four-pad group below sensor
+                    and two pads above the LCD at right. Square pad at right of both
+                    groups.
+                - D4 specifies CR2032. D5 locates sensor, LCD and battery. G4 through
+                    G6 include acrylic parts outside the chosen option.
+                selected_variant: SHT40 Module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: YUXINJIE Store
+            md5: 7c7b238d8b687626d0b1e0d21f62803f
+            md5_6_alpha: 4uuqrz
+            md5_6_alpha_legacy: 4uuqr
+            md5_6_alpha_upper: 4UUQRZ
+            mounting_holes:
+            -   - -34.55
+                - 12.8
+            -   - 34.55
+                - 12.8
+            -   - -34.55
+                - -12.7
+            -   - 34.1
+                - -12.8
+            name: electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Temperature Humidity
+                Sht40 Lcd Black Pcb Aliexpress
+            name_space: electronic breakout sensor environmental temperature humidity
+                sht40 lcd black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL TEMPERATURE HUMIDITY
+                SHT40 LCD BLACK PCB ALIEXPRESS
+            observed_interface:
+                lower_left: Four unlabelled pads
+                reference: G2 LCD readable
+                upper_right: Two unlabelled pads
+            open_questions:
+            - Confirm actual sensor grade, purpose of the pad groups, rear geometry,
+                battery clearance and mounting pattern.
+            part_number_aliexpress: '1005012865543976'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 77
+                    - 256
+                    - 725
+                    - 521
+                    error_px: 3
+                    face: front
+                    image: G2 native 800
+                    option: SHT40 Module
+                    points_px:
+                        H1:
+                        - 103
+                        - 279
+                        H2:
+                        - 700
+                        - 279
+                        H3:
+                        - 103
+                        - 497
+                        H4:
+                        - 697
+                        - 499
+                        J1.1:
+                        - 136
+                        - 506
+                        J1.2:
+                        - 158
+                        - 506
+                        J1.3:
+                        - 179
+                        - 506
+                        J1.4:
+                        - 201
+                        - 506
+                        J2.1:
+                        - 549
+                        - 270
+                        J2.2:
+                        - 571
+                        - 270
+                        J3.1:
+                        - 289
+                        - 271
+                        J3.10:
+                        - 489
+                        - 271
+                        J3.2:
+                        - 311
+                        - 271
+                        J3.3:
+                        - 333
+                        - 271
+                        J3.4:
+                        - 355
+                        - 271
+                        J3.5:
+                        - 378
+                        - 271
+                        J3.6:
+                        - 400
+                        - 271
+                        J3.7:
+                        - 422
+                        - 271
+                        J3.8:
+                        - 445
+                        - 271
+                        J3.9:
+                        - 467
+                        - 271
+                        J4.1:
+                        - 289
+                        - 496
+                        J4.10:
+                        - 489
+                        - 496
+                        J4.2:
+                        - 311
+                        - 496
+                        J4.3:
+                        - 333
+                        - 496
+                        J4.4:
+                        - 355
+                        - 496
+                        J4.5:
+                        - 378
+                        - 496
+                        J4.6:
+                        - 400
+                        - 496
+                        J4.7:
+                        - 422
+                        - 496
+                        J4.8:
+                        - 445
+                        - 496
+                        J4.9:
+                        - 467
+                        - 496
+                        J5.1:
+                        - 640
+                        - 289
+                        J6.1:
+                        - 638
+                        - 489
+                    size_mm:
+                    - 75
+                    - 31
+                    source: D4 dimension photo same carrier. LCD folded tabs, centres
+                        estimated at front.
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005012865543976.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - Sensor
+                    - charcoal
+                    - 9.95
+                    - 5
+                    - 0
+                    - 1.5
+                    - 1.5
+                    - 0.6
+                -   - Passive
+                    - amber
+                    - 9.95
+                    - 11.1
+                    - 0
+                    - 2
+                    - 1
+                    - 0.65
+                -   - LCD
+                    - silver
+                    - 36.2
+                    - 15
+                    - 0
+                    - 30.8
+                    - 23
+                    - 5.5
+                -   - Clip
+                    - silver
+                    - 64.2
+                    - 15.5
+                    - 3.2
+                    - 15.8
+                    - 20.8
+                    - 0.45
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Cell
+                    - silver
+                    - 63.18
+                    - 15.5
+                    - 0
+                    - 10
+                    - 3.2
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - YUXINJIE Store. Changed Acrylic accessories to SHT40 Module, selected
+                    S84495f20d98. G2 and G8 same. All five description images match.
+                    D4 S56ed4dcee46 75 by 31, CR2032, four second refresh. D5 S9458fd69599
+                    sensor at left, LCD centre, no switch.
+                - G2 enlarged. Four lower and two upper unlabelled positions, rightmost
+                    square in each bank. LCD has ten folded leads at each edge. Bottom
+                    leads have small adjacent dots, relationship unverified. Separate
+                    clip joints and hidden battery contact. SHT40 per selection only.
+                    No rear photo.
+                option: SHT40 Module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: temperature_humidity
+            taxonomy_6: sht40
+            taxonomy_7: lcd
+            taxonomy_8: black_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: SHT40 LCD temperature and humidity module
+            url_chat: ''
+            variant: SHT40 Module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012865543976.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress
+open_questions:
+- Confirm actual sensor grade, purpose of the pad groups, rear geometry, battery clearance
+    and mounting pattern.
+part_number_aliexpress: '1005012865543976'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 77
+        - 256
+        - 725
+        - 521
+        error_px: 3
+        face: front
+        image: G2 native 800
+        option: SHT40 Module
+        points_px:
+            H1:
+            - 103
+            - 279
+            H2:
+            - 700
+            - 279
+            H3:
+            - 103
+            - 497
+            H4:
+            - 697
+            - 499
+            J1.1:
+            - 136
+            - 506
+            J1.2:
+            - 158
+            - 506
+            J1.3:
+            - 179
+            - 506
+            J1.4:
+            - 201
+            - 506
+            J2.1:
+            - 549
+            - 270
+            J2.2:
+            - 571
+            - 270
+            J3.1:
+            - 289
+            - 271
+            J3.10:
+            - 489
+            - 271
+            J3.2:
+            - 311
+            - 271
+            J3.3:
+            - 333
+            - 271
+            J3.4:
+            - 355
+            - 271
+            J3.5:
+            - 378
+            - 271
+            J3.6:
+            - 400
+            - 271
+            J3.7:
+            - 422
+            - 271
+            J3.8:
+            - 445
+            - 271
+            J3.9:
+            - 467
+            - 271
+            J4.1:
+            - 289
+            - 496
+            J4.10:
+            - 489
+            - 496
+            J4.2:
+            - 311
+            - 496
+            J4.3:
+            - 333
+            - 496
+            J4.4:
+            - 355
+            - 496
+            J4.5:
+            - 378
+            - 496
+            J4.6:
+            - 400
+            - 496
+            J4.7:
+            - 422
+            - 496
+            J4.8:
+            - 445
+            - 496
+            J4.9:
+            - 467
+            - 496
+            J5.1:
+            - 640
+            - 289
+            J6.1:
+            - 638
+            - 489
+        size_mm:
+        - 75
+        - 31
+        source: D4 dimension photo same carrier. LCD folded tabs, centres estimated
+            at front.
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005012865543976.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - Sensor
+        - charcoal
+        - 9.95
+        - 5
+        - 0
+        - 1.5
+        - 1.5
+        - 0.6
+    -   - Passive
+        - amber
+        - 9.95
+        - 11.1
+        - 0
+        - 2
+        - 1
+        - 0.65
+    -   - LCD
+        - silver
+        - 36.2
+        - 15
+        - 0
+        - 30.8
+        - 23
+        - 5.5
+    -   - Clip
+        - silver
+        - 64.2
+        - 15.5
+        - 3.2
+        - 15.8
+        - 20.8
+        - 0.45
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Cell
+        - silver
+        - 63.18
+        - 15.5
+        - 0
+        - 10
+        - 3.2
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - YUXINJIE Store. Changed Acrylic accessories to SHT40 Module, selected S84495f20d98.
+        G2 and G8 same. All five description images match. D4 S56ed4dcee46 75 by 31,
+        CR2032, four second refresh. D5 S9458fd69599 sensor at left, LCD centre, no
+        switch.
+    - G2 enlarged. Four lower and two upper unlabelled positions, rightmost square
+        in each bank. LCD has ten folded leads at each edge. Bottom leads have small
+        adjacent dots, relationship unverified. Separate clip joints and hidden battery
+        contact. SHT40 per selection only. No rear photo.
+    option: SHT40 Module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: temperature_humidity
+taxonomy_5_capital: Temperature Humidity
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: te
+taxonomy_5_length_3: tem
+taxonomy_5_length_4: temp
+taxonomy_5_length_5: tempe
+taxonomy_5_upper: TEMPERATURE_HUMIDITY
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TE
+taxonomy_5_upper_length_3: TEM
+taxonomy_5_upper_length_4: TEMP
+taxonomy_5_upper_length_5: TEMPE
+taxonomy_6: sht40
+taxonomy_6_capital: Sht40
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sh
+taxonomy_6_length_3: sht
+taxonomy_6_length_4: sht4
+taxonomy_6_length_5: sht40
+taxonomy_6_upper: SHT40
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SH
+taxonomy_6_upper_length_3: SHT
+taxonomy_6_upper_length_4: SHT4
+taxonomy_6_upper_length_5: SHT40
+taxonomy_7: lcd
+taxonomy_7_capital: Lcd
+taxonomy_7_first_letter: l
+taxonomy_7_first_letter_upper: L
+taxonomy_7_length_1: l
+taxonomy_7_length_2: lc
+taxonomy_7_length_3: lcd
+taxonomy_7_length_4: lcd
+taxonomy_7_length_5: lcd
+taxonomy_7_upper: LCD
+taxonomy_7_upper_length_1: L
+taxonomy_7_upper_length_2: LC
+taxonomy_7_upper_length_3: LCD
+taxonomy_7_upper_length_4: LCD
+taxonomy_7_upper_length_5: LCD
+taxonomy_8: black_pcb
+taxonomy_8_capital: Black Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: bla
+taxonomy_8_length_4: blac
+taxonomy_8_length_5: black
+taxonomy_8_upper: BLACK_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLA
+taxonomy_8_upper_length_4: BLAC
+taxonomy_8_upper_length_5: BLACK
+taxonomy_9: ''
+thickness_mm: 1.6
+title: SHT40 LCD temperature and humidity module
+url_chat: ''
+variant: SHT40 Module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012865543976.html

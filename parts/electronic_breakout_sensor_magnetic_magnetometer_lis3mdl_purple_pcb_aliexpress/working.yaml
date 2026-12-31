@@ -1,0 +1,676 @@
+bip_39_2_word_array:
+- heavy
+- vague
+bip_39_2_word_no_space: heavyvague
+bip_39_2_word_space: heavy vague
+bip_39_2_word_underscore: heavy_vague
+bip_39_3_word_array:
+- heavy
+- vague
+- appear
+bip_39_3_word_no_space: heavyvagueappear
+bip_39_3_word_space: heavy vague appear
+bip_39_3_word_underscore: heavy_vague_appear
+bip_39_4_word_array:
+- heavy
+- vague
+- appear
+- horse
+bip_39_4_word_no_space: heavyvagueappearhorse
+bip_39_4_word_space: heavy vague appear horse
+bip_39_4_word_underscore: heavy_vague_appear_horse
+bip_39_full_array:
+- heavy
+- vague
+- appear
+- horse
+- lawsuit
+- wet
+- spread
+- drill
+- domain
+- gap
+- sadness
+- glue
+bip_39_full_no_space: heavyvagueappearhorselawsuitwetspreaddrilldomaingapsadnessglue
+bip_39_full_space: heavy vague appear horse lawsuit wet spread drill domain gap sadness
+    glue
+bip_39_full_underscore: heavy_vague_appear_horse_lawsuit_wet_spread_drill_domain_gap_sadness_glue
+breakout_pcb_height: 17.8
+breakout_pcb_width: 25.4
+components:
+-   item: Header contacts
+    marking: DRDY INT CS SDO SDA SCL GND VCC
+    quantity: 8
+    status: unmatched
+-   item: I2C socket contacts
+    marking: SCL SDA VCC GND per seller
+    quantity: 4
+    status: unmatched
+-   item: Side socket
+    marking: SH1.0-4P per seller
+    quantity: 1
+    status: unmatched
+-   item: Magnetometer
+    marking: LIS3MDL per listing
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: Upper corners
+    quantity: 2
+    status: unmatched
+-   item: Passives and regulator
+    marking: Unverified
+    status: unmatched
+coordinate_system: Centre of PCB in mm, +X right +Y up. Front view with header below.
+corner_radius_mm: 2.5
+description: "Digital compass board with fitted eight-pin header and four-way I\xB2\
+    C socket."
+directory: parts/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+electronics:
+    axes: Seller indicates X up and Y left with contacts below.
+    function: Three-axis LIS3MDL magnetic sensor with I2C/SPI interface and I2C socket.
+    unknowns: Verify sensor marking, I2C strap setting, supply limits, axes and connector
+        mating orientation.
+geometry_evidence:
+    estimated_placement: Header first contact x 3.81 y 16 mm, 2.54 mm pitch. Side
+        socket solder contacts x 22.8 y 6.3 through 9.3 mm at 1 mm pitch, estimated
+        from photo; socket shell and header envelope illustrative. Thickness and corner
+        radius estimated. Confirm against sample.
+    height_tolerance_mm: 0.1
+    height_without_header_mm: 4.1
+    source: Seller description 4 YRTEK-LIS3MDL V1.3 dimension view. Hole centres inset
+        2.54 mm on adjacent edges, symmetric. Header omitted from height.
+hole_diameter_mm: 2.5
+id: electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+identity_evidence: Welded option gallery 8 shows LIS3MDL label, two holes, protruding
+    pins and side connector. Distinct from LIS3DH accelerometer and integrated orientation
+    units.
+intake_queue_id: N130
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Header contacts
+        label_edge: bottom
+        location_basis: Photo-estimated centres; pitch per seller.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 3.81
+        - 16
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - DRDY
+        - INT
+        - CS
+        - SDO
+        - SDA
+        - SCL
+        - GND
+        - VCC
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: I2C socket contacts
+        label_edge: right
+        location_basis: Photo-estimated centres; pitch per seller.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 22.8
+        - 6.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1
+        ref: J2
+        signals:
+        - SCL2
+        - SDA2
+        - VCC2
+        - GND2
+    kind: mixed
+    mask: Purple
+    model_note: Socket body approximate; verify socket orientation and shell clearances.
+    mounting_note: Two 2.5 mm holes at seller-dimensioned centres.
+    numbering: Header left to right; socket top to bottom as viewed from component
+        face.
+    orientation: Component face, mounting holes above, header below, socket right.
+    pin_descriptions:
+        CS: SPI chip select or interface selection; verify straps.
+        DRDY: Data-ready output; configuration unverified.
+        GND: Ground reference.
+        GND2: Side socket ground per seller; verify continuity.
+        INT: Interrupt output; configuration unverified.
+        SCL: I2C clock or SPI clock.
+        SCL2: Side socket clock per seller; verify continuity.
+        SDA: I2C data or SPI data input.
+        SDA2: Side socket data per seller; verify continuity.
+        SDO: SPI data output or I2C address select; verify straps.
+        VCC: Module supply; verify allowed range.
+        VCC2: Side socket supply per seller; verify continuity.
+    pin_names:
+        CS: CS
+        DRDY: DRDY
+        GND: GND
+        GND2: GND
+        INT: INT
+        SCL: SCL
+        SCL2: SCL
+        SDA: SDA
+        SDA2: SDA
+        SDO: SDO
+        VCC: VCC
+        VCC2: VCC
+    pinout_note: Seller drawing is reverse view; check contact order and continuity
+        on hardware.
+    placement: Contact centres estimated; marker rows only, socket mating footprint
+        not modelled.
+    row_order: DRDY INT CS SDO SDA SCL GND VCC; socket SCL SDA VCC GND.
+    survey:
+    -   - Sensor
+        - LIS3MDL per seller
+    -   - Host
+        - I2C or SPI header
+    -   - Socket
+        - Four-contact side connector
+    -   - Geometry
+        - Seller drawing and estimated contact positions
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Unwelded option also appears soldered. Panel 1 pin map viewed from reverse.
+        Claimed Adafruit 4479 equivalence does not establish identical geometry.
+    item: '1005010279889278'
+    observations:
+    - Panel 3 shows 0x1C default and 0x1E alternate. From front with header below,
+        X points up and Y left. Panel 4 specifies sensor centred on PCB.
+    selected_variant: welded
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: KAIH Chip Store
+md5: 6a7e142a36e7e3f334c21740ebeaf7b1
+md5_10: 6a7e142a36
+md5_10_upper: 6A7E142A36
+md5_5: 6a7e1
+md5_5_upper: 6A7E1
+md5_6: 6a7e14
+md5_6_alpha: 45l3of
+md5_6_alpha_legacy: 45l3o
+md5_6_alpha_upper: 45L3OF
+md5_6_upper: 6A7E14
+mounting_holes:
+-   - -10.16
+    - 6.36
+-   - 10.16
+    - 6.36
+name: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl Purple Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl Purple Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl Purple Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl Purple Pcb Aliexpress
+name_space: electronic breakout sensor magnetic magnetometer lis3mdl purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR MAGNETIC MAGNETOMETER LIS3MDL PURPLE PCB ALIEXPRESS
+observed_interface:
+    pitch_mm: 2.54
+    reference: Description 4 component side, from left and from top. Panel 1 opposite
+        view.
+    right: SCL SDA VCC GND
+    row: DRDY INT CS SDO SDA SCL GND VCC
+    socket: SH1.0-4P
+    socket_pitch_mm: 1
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: heavy vague appear horse
+            bip_39_4_word_underscore: heavy_vague_appear_horse
+            breakout_pcb_height: 17.8
+            breakout_pcb_width: 25.4
+            components:
+            -   item: Header contacts
+                marking: DRDY INT CS SDO SDA SCL GND VCC
+                quantity: 8
+                status: unmatched
+            -   item: I2C socket contacts
+                marking: SCL SDA VCC GND per seller
+                quantity: 4
+                status: unmatched
+            -   item: Side socket
+                marking: SH1.0-4P per seller
+                quantity: 1
+                status: unmatched
+            -   item: Magnetometer
+                marking: LIS3MDL per listing
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: Upper corners
+                quantity: 2
+                status: unmatched
+            -   item: Passives and regulator
+                marking: Unverified
+                status: unmatched
+            coordinate_system: Centre of PCB in mm, +X right +Y up. Front view with
+                header below.
+            corner_radius_mm: 2.5
+            description: "Digital compass board with fitted eight-pin header and four-way\
+                \ I\xB2C socket."
+            directory: parts\electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+            electronics:
+                axes: Seller indicates X up and Y left with contacts below.
+                function: Three-axis LIS3MDL magnetic sensor with I2C/SPI interface
+                    and I2C socket.
+                unknowns: Verify sensor marking, I2C strap setting, supply limits,
+                    axes and connector mating orientation.
+            geometry_evidence:
+                estimated_placement: Header first contact x 3.81 y 16 mm, 2.54 mm
+                    pitch. Side socket solder contacts x 22.8 y 6.3 through 9.3 mm
+                    at 1 mm pitch, estimated from photo; socket shell and header envelope
+                    illustrative. Thickness and corner radius estimated. Confirm against
+                    sample.
+                height_tolerance_mm: 0.1
+                height_without_header_mm: 4.1
+                source: Seller description 4 YRTEK-LIS3MDL V1.3 dimension view. Hole
+                    centres inset 2.54 mm on adjacent edges, symmetric. Header omitted
+                    from height.
+            hole_diameter_mm: 2.5
+            identity_evidence: Welded option gallery 8 shows LIS3MDL label, two holes,
+                protruding pins and side connector. Distinct from LIS3DH accelerometer
+                and integrated orientation units.
+            intake_queue_id: N130
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Header contacts
+                    label_edge: bottom
+                    location_basis: Photo-estimated centres; pitch per seller.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 3.81
+                    - 16
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - DRDY
+                    - INT
+                    - CS
+                    - SDO
+                    - SDA
+                    - SCL
+                    - GND
+                    - VCC
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: I2C socket contacts
+                    label_edge: right
+                    location_basis: Photo-estimated centres; pitch per seller.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 22.8
+                    - 6.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1
+                    ref: J2
+                    signals:
+                    - SCL2
+                    - SDA2
+                    - VCC2
+                    - GND2
+                kind: mixed
+                mask: Purple
+                model_note: Socket body approximate; verify socket orientation and
+                    shell clearances.
+                mounting_note: Two 2.5 mm holes at seller-dimensioned centres.
+                numbering: Header left to right; socket top to bottom as viewed from
+                    component face.
+                orientation: Component face, mounting holes above, header below, socket
+                    right.
+                pin_descriptions:
+                    CS: SPI chip select or interface selection; verify straps.
+                    DRDY: Data-ready output; configuration unverified.
+                    GND: Ground reference.
+                    GND2: Side socket ground per seller; verify continuity.
+                    INT: Interrupt output; configuration unverified.
+                    SCL: I2C clock or SPI clock.
+                    SCL2: Side socket clock per seller; verify continuity.
+                    SDA: I2C data or SPI data input.
+                    SDA2: Side socket data per seller; verify continuity.
+                    SDO: SPI data output or I2C address select; verify straps.
+                    VCC: Module supply; verify allowed range.
+                    VCC2: Side socket supply per seller; verify continuity.
+                pin_names:
+                    CS: CS
+                    DRDY: DRDY
+                    GND: GND
+                    GND2: GND
+                    INT: INT
+                    SCL: SCL
+                    SCL2: SCL
+                    SDA: SDA
+                    SDA2: SDA
+                    SDO: SDO
+                    VCC: VCC
+                    VCC2: VCC
+                pinout_note: Seller drawing is reverse view; check contact order and
+                    continuity on hardware.
+                placement: Contact centres estimated; marker rows only, socket mating
+                    footprint not modelled.
+                row_order: DRDY INT CS SDO SDA SCL GND VCC; socket SCL SDA VCC GND.
+                survey:
+                -   - Sensor
+                    - LIS3MDL per seller
+                -   - Host
+                    - I2C or SPI header
+                -   - Socket
+                    - Four-contact side connector
+                -   - Geometry
+                    - Seller drawing and estimated contact positions
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Unwelded option also appears soldered. Panel 1 pin map viewed from
+                    reverse. Claimed Adafruit 4479 equivalence does not establish
+                    identical geometry.
+                item: '1005010279889278'
+                observations:
+                - Panel 3 shows 0x1C default and 0x1E alternate. From front with header
+                    below, X points up and Y left. Panel 4 specifies sensor centred
+                    on PCB.
+                selected_variant: welded
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: KAIH Chip Store
+            md5: 6a7e142a36e7e3f334c21740ebeaf7b1
+            md5_6_alpha: 45l3of
+            md5_6_alpha_legacy: 45l3o
+            md5_6_alpha_upper: 45L3OF
+            mounting_holes:
+            -   - -10.16
+                - 6.36
+            -   - 10.16
+                - 6.36
+            name: electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Magnetic Magnetometer Lis3Mdl
+                Purple Pcb Aliexpress
+            name_space: electronic breakout sensor magnetic magnetometer lis3mdl purple
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR MAGNETIC MAGNETOMETER LIS3MDL PURPLE
+                PCB ALIEXPRESS
+            observed_interface:
+                pitch_mm: 2.54
+                reference: Description 4 component side, from left and from top. Panel
+                    1 opposite view.
+                right: SCL SDA VCC GND
+                row: DRDY INT CS SDO SDA SCL GND VCC
+                socket: SH1.0-4P
+                socket_pitch_mm: 1
+            open_questions:
+            - Verify connector placement, PCB thickness, corner arcs, solder protrusions,
+                strap state, sensor marking and device axes.
+            part_number_aliexpress: '1005010279889278'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S1281b0c75e3842c7a58f696d359d5885s.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005010279889278.html
+            study_geometry:
+                basis: Side socket envelope estimated from gallery; actual height
+                    and mating opening unverified.
+                boxes:
+                -   - Socket
+                    - white
+                    - 24.2
+                    - 7.8
+                    - 0
+                    - 3.4
+                    - 5
+                    - 3
+            study_review:
+                checked: '2026-12-29'
+                evidence: Welded option selected; seller YRTEK-LIS3MDL V1.3 drawing
+                    supplies PCB and hole dimensions and connector pinout. Front photo
+                    shows eight fitted pins at lower edge and four-way socket on right;
+                    reverse diagram is mirrored.
+                option: welded
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: magnetic
+            taxonomy_5: magnetometer
+            taxonomy_6: lis3mdl
+            taxonomy_7: purple_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: LIS3MDL three-axis magnetometer
+            url_chat: ''
+            variant: welded
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010279889278.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress
+open_questions:
+- Verify connector placement, PCB thickness, corner arcs, solder protrusions, strap
+    state, sensor marking and device axes.
+part_number_aliexpress: '1005010279889278'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S1281b0c75e3842c7a58f696d359d5885s.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005010279889278.html
+study_geometry:
+    basis: Side socket envelope estimated from gallery; actual height and mating opening
+        unverified.
+    boxes:
+    -   - Socket
+        - white
+        - 24.2
+        - 7.8
+        - 0
+        - 3.4
+        - 5
+        - 3
+study_review:
+    checked: '2026-12-29'
+    evidence: Welded option selected; seller YRTEK-LIS3MDL V1.3 drawing supplies PCB
+        and hole dimensions and connector pinout. Front photo shows eight fitted pins
+        at lower edge and four-way socket on right; reverse diagram is mirrored.
+    option: welded
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: magnetic
+taxonomy_4_capital: Magnetic
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: ma
+taxonomy_4_length_3: mag
+taxonomy_4_length_4: magn
+taxonomy_4_length_5: magne
+taxonomy_4_upper: MAGNETIC
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MA
+taxonomy_4_upper_length_3: MAG
+taxonomy_4_upper_length_4: MAGN
+taxonomy_4_upper_length_5: MAGNE
+taxonomy_5: magnetometer
+taxonomy_5_capital: Magnetometer
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: ma
+taxonomy_5_length_3: mag
+taxonomy_5_length_4: magn
+taxonomy_5_length_5: magne
+taxonomy_5_upper: MAGNETOMETER
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MA
+taxonomy_5_upper_length_3: MAG
+taxonomy_5_upper_length_4: MAGN
+taxonomy_5_upper_length_5: MAGNE
+taxonomy_6: lis3mdl
+taxonomy_6_capital: Lis3Mdl
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: li
+taxonomy_6_length_3: lis
+taxonomy_6_length_4: lis3
+taxonomy_6_length_5: lis3m
+taxonomy_6_upper: LIS3MDL
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LI
+taxonomy_6_upper_length_3: LIS
+taxonomy_6_upper_length_4: LIS3
+taxonomy_6_upper_length_5: LIS3M
+taxonomy_7: purple_pcb
+taxonomy_7_capital: Purple Pcb
+taxonomy_7_first_letter: p
+taxonomy_7_first_letter_upper: P
+taxonomy_7_length_1: p
+taxonomy_7_length_2: pu
+taxonomy_7_length_3: pur
+taxonomy_7_length_4: purp
+taxonomy_7_length_5: purpl
+taxonomy_7_upper: PURPLE_PCB
+taxonomy_7_upper_length_1: P
+taxonomy_7_upper_length_2: PU
+taxonomy_7_upper_length_3: PUR
+taxonomy_7_upper_length_4: PURP
+taxonomy_7_upper_length_5: PURPL
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: LIS3MDL three-axis magnetometer
+url_chat: ''
+variant: welded
+webpage_aliexpress: https://www.aliexpress.com/item/1005010279889278.html

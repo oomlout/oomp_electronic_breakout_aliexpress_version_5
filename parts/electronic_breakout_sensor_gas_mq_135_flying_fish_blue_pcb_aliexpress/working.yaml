@@ -1,0 +1,504 @@
+bip_39_2_word_array:
+- topple
+- trophy
+bip_39_2_word_no_space: toppletrophy
+bip_39_2_word_space: topple trophy
+bip_39_2_word_underscore: topple_trophy
+bip_39_3_word_array:
+- topple
+- trophy
+- victory
+bip_39_3_word_no_space: toppletrophyvictory
+bip_39_3_word_space: topple trophy victory
+bip_39_3_word_underscore: topple_trophy_victory
+bip_39_4_word_array:
+- topple
+- trophy
+- victory
+- dad
+bip_39_4_word_no_space: toppletrophyvictorydad
+bip_39_4_word_space: topple trophy victory dad
+bip_39_4_word_underscore: topple_trophy_victory_dad
+bip_39_full_array:
+- topple
+- trophy
+- victory
+- dad
+- jump
+- rhythm
+- leaf
+- member
+- hello
+- wrist
+- plunge
+- lecture
+bip_39_full_no_space: toppletrophyvictorydadjumprhythmleafmemberhellowristplungelecture
+bip_39_full_space: topple trophy victory dad jump rhythm leaf member hello wrist plunge
+    lecture
+bip_39_full_underscore: topple_trophy_victory_dad_jump_rhythm_leaf_member_hello_wrist_plunge_lecture
+breakout_pcb_height: 32
+breakout_pcb_width: 20
+components:
+-   item: Host contacts
+    marking: AO DO GND VCC on reverse
+    quantity: 4
+    status: unmatched
+-   item: Gas sensor
+    marking: MQ-135
+    quantity: 1
+    status: unmatched
+-   item: Comparator
+    marking: LM393 per reverse
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: Unverified
+    quantity: 1
+    status: unmatched
+-   item: Status LEDs
+    marking: Power and DO
+    quantity: 2
+    status: unmatched
+coordinate_system: Sensor component side, header bottom; X right and Y down.
+corner_radius_mm: 0
+description: Blue gas sensor carrier with an MQ-135 can, four contacts, adjustable
+    threshold and LM393 comparator.
+directory: parts/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+electronics:
+    function: MQ-135 gas-sensitive element with analog output and adjustable comparator
+        threshold.
+    matching_notes: Seller selected MQ-135 and reverse shows LM393.
+    unknowns: Supply and heater limits, calibration, sensitivity and threshold unverified.
+geometry_evidence: Selected photo, gallery 4 and panel 1. Header on short bottom edge,
+    pins excluded. No tolerance. Thickness, square corners, row position and 2.54
+    mm pitch are provisional estimates. Four mounting holes visible but centres and
+    bores are unmeasured.
+id: electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+identity_evidence: 1PCS. Gallery 4 zoom reads MQ-135 and Flying-Fish. Although similar
+    to the MQ-2 carrier, the populated sensor is different. Gallery 3 reverse shows
+    FC-22 SBX and LM393.
+intake_queue_id: N064
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Host contacts
+        label_edge: bottom
+        location_basis: Estimated from seller image, assumed 2.54 mm pitch.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 6.19
+        - 30
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - DO
+        - AO
+    kind: mixed
+    mask: Blue
+    model_note: Sensor can and holes not modelled. Header geometry estimated.
+    mounting_note: Four corner holes visible, diameters and centres unverified and
+        omitted.
+    numbering: Header left to right as mirrored from reverse view; verify on physical
+        unit.
+    orientation: Sensor side up, header bottom.
+    pin_descriptions:
+        AO: Analog sensor output; range unverified.
+        DO: Comparator digital output; level and polarity unverified.
+        GND: Common ground.
+        VCC: Supply input; check rated voltage.
+    pin_names:
+        AO: AO
+        DO: DO
+        GND: GND
+        VCC: VCC
+    pinout_note: Order inferred by mirroring rear-view labels, confirm actual silk
+        and supply voltage before connection.
+    placement: Estimated location markers.
+    row_order: Four-pin header.
+    survey:
+    -   - Sensor
+        - MQ-135
+    -   - Comparator
+        - LM393
+    -   - Output
+        - Analog and digital
+    -   - Calibration
+        - Unverified
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Do not apply generic can drawings to the carrier or assume calibration, selectivity
+        or alarm performance from seller text.
+    item: '1005012968399645'
+    observations:
+    - Gallery 4 labels 8 g. Gallery 3 shows four corner holes, trimmer, power and
+        DO indicators. Gallery 5 depicts alternative sensor packages and a generic
+        sensing circuit.
+    selected_variant: 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105788090 Store
+md5: e53d1fce9b778f719fac566adfce9bbf
+md5_10: e53d1fce9b
+md5_10_upper: E53D1FCE9B
+md5_5: e53d1
+md5_5_upper: E53D1
+md5_6: e53d1f
+md5_6_alpha: 8y04fr
+md5_6_alpha_legacy: 8y04f
+md5_6_alpha_upper: 8Y04FR
+md5_6_upper: E53D1F
+mounting_holes: []
+name: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb Aliexpress
+name_space: electronic breakout sensor gas mq 135 flying fish blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR GAS MQ 135 FLYING FISH BLUE PCB ALIEXPRESS
+observed_interface:
+    left_to_right: AO DO GND VCC
+    reference: Gallery 3 reverse facing viewer with pins pointing down. Check obscured
+        characters against sample.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: topple trophy victory dad
+            bip_39_4_word_underscore: topple_trophy_victory_dad
+            breakout_pcb_height: 32
+            breakout_pcb_width: 20
+            components:
+            -   item: Host contacts
+                marking: AO DO GND VCC on reverse
+                quantity: 4
+                status: unmatched
+            -   item: Gas sensor
+                marking: MQ-135
+                quantity: 1
+                status: unmatched
+            -   item: Comparator
+                marking: LM393 per reverse
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: Unverified
+                quantity: 1
+                status: unmatched
+            -   item: Status LEDs
+                marking: Power and DO
+                quantity: 2
+                status: unmatched
+            coordinate_system: Sensor component side, header bottom; X right and Y
+                down.
+            corner_radius_mm: 0
+            description: Blue gas sensor carrier with an MQ-135 can, four contacts,
+                adjustable threshold and LM393 comparator.
+            directory: parts\electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+            electronics:
+                function: MQ-135 gas-sensitive element with analog output and adjustable
+                    comparator threshold.
+                matching_notes: Seller selected MQ-135 and reverse shows LM393.
+                unknowns: Supply and heater limits, calibration, sensitivity and threshold
+                    unverified.
+            geometry_evidence: Selected photo, gallery 4 and panel 1. Header on short
+                bottom edge, pins excluded. No tolerance. Thickness, square corners,
+                row position and 2.54 mm pitch are provisional estimates. Four mounting
+                holes visible but centres and bores are unmeasured.
+            identity_evidence: 1PCS. Gallery 4 zoom reads MQ-135 and Flying-Fish.
+                Although similar to the MQ-2 carrier, the populated sensor is different.
+                Gallery 3 reverse shows FC-22 SBX and LM393.
+            intake_queue_id: N064
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Host contacts
+                    label_edge: bottom
+                    location_basis: Estimated from seller image, assumed 2.54 mm pitch.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 6.19
+                    - 30
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - DO
+                    - AO
+                kind: mixed
+                mask: Blue
+                model_note: Sensor can and holes not modelled. Header geometry estimated.
+                mounting_note: Four corner holes visible, diameters and centres unverified
+                    and omitted.
+                numbering: Header left to right as mirrored from reverse view; verify
+                    on physical unit.
+                orientation: Sensor side up, header bottom.
+                pin_descriptions:
+                    AO: Analog sensor output; range unverified.
+                    DO: Comparator digital output; level and polarity unverified.
+                    GND: Common ground.
+                    VCC: Supply input; check rated voltage.
+                pin_names:
+                    AO: AO
+                    DO: DO
+                    GND: GND
+                    VCC: VCC
+                pinout_note: Order inferred by mirroring rear-view labels, confirm
+                    actual silk and supply voltage before connection.
+                placement: Estimated location markers.
+                row_order: Four-pin header.
+                survey:
+                -   - Sensor
+                    - MQ-135
+                -   - Comparator
+                    - LM393
+                -   - Output
+                    - Analog and digital
+                -   - Calibration
+                    - Unverified
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Do not apply generic can drawings to the carrier or assume calibration,
+                    selectivity or alarm performance from seller text.
+                item: '1005012968399645'
+                observations:
+                - Gallery 4 labels 8 g. Gallery 3 shows four corner holes, trimmer,
+                    power and DO indicators. Gallery 5 depicts alternative sensor
+                    packages and a generic sensing circuit.
+                selected_variant: 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105788090 Store
+            md5: e53d1fce9b778f719fac566adfce9bbf
+            md5_6_alpha: 8y04fr
+            md5_6_alpha_legacy: 8y04f
+            md5_6_alpha_upper: 8Y04FR
+            mounting_holes: []
+            name: electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Gas Mq 135 Flying Fish Blue Pcb
+                Aliexpress
+            name_space: electronic breakout sensor gas mq 135 flying fish blue pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR GAS MQ 135 FLYING FISH BLUE PCB
+                ALIEXPRESS
+            observed_interface:
+                left_to_right: AO DO GND VCC
+                reference: Gallery 3 reverse facing viewer with pins pointing down.
+                    Check obscured characters against sample.
+            open_questions:
+            - Verify the reverse matches the selected revision, can envelope, contact
+                pitch and net order, bore sizes and centres, heater circuit and thresholds.
+            part_number_aliexpress: '1005012968399645'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012968399645.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Shop1105788090 1PCS listing shows blue Flying-Fish
+                    carrier with MQ-135 can, four corner holes and four header pins.
+                    Gallery 3 shows FC-22 SBX reverse.
+                option: 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: gas
+            taxonomy_5: mq_135
+            taxonomy_6: flying_fish
+            taxonomy_7: blue_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: MQ-135 Flying-Fish sensor module
+            url_chat: ''
+            variant: 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012968399645.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_gas_mq_135_flying_fish_blue_pcb_aliexpress
+open_questions:
+- Verify the reverse matches the selected revision, can envelope, contact pitch and
+    net order, bore sizes and centres, heater circuit and thresholds.
+part_number_aliexpress: '1005012968399645'
+sources:
+    listing: https://www.aliexpress.com/item/1005012968399645.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Shop1105788090 1PCS listing shows blue Flying-Fish carrier with
+        MQ-135 can, four corner holes and four header pins. Gallery 3 shows FC-22
+        SBX reverse.
+    option: 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: gas
+taxonomy_4_capital: Gas
+taxonomy_4_first_letter: g
+taxonomy_4_first_letter_upper: G
+taxonomy_4_length_1: g
+taxonomy_4_length_2: ga
+taxonomy_4_length_3: gas
+taxonomy_4_length_4: gas
+taxonomy_4_length_5: gas
+taxonomy_4_upper: GAS
+taxonomy_4_upper_length_1: G
+taxonomy_4_upper_length_2: GA
+taxonomy_4_upper_length_3: GAS
+taxonomy_4_upper_length_4: GAS
+taxonomy_4_upper_length_5: GAS
+taxonomy_5: mq_135
+taxonomy_5_capital: Mq 135
+taxonomy_5_first_letter: m
+taxonomy_5_first_letter_upper: M
+taxonomy_5_length_1: m
+taxonomy_5_length_2: mq
+taxonomy_5_length_3: mq_
+taxonomy_5_length_4: mq_1
+taxonomy_5_length_5: mq_13
+taxonomy_5_upper: MQ_135
+taxonomy_5_upper_length_1: M
+taxonomy_5_upper_length_2: MQ
+taxonomy_5_upper_length_3: MQ_
+taxonomy_5_upper_length_4: MQ_1
+taxonomy_5_upper_length_5: MQ_13
+taxonomy_6: flying_fish
+taxonomy_6_capital: Flying Fish
+taxonomy_6_first_letter: f
+taxonomy_6_first_letter_upper: F
+taxonomy_6_length_1: f
+taxonomy_6_length_2: fl
+taxonomy_6_length_3: fly
+taxonomy_6_length_4: flyi
+taxonomy_6_length_5: flyin
+taxonomy_6_upper: FLYING_FISH
+taxonomy_6_upper_length_1: F
+taxonomy_6_upper_length_2: FL
+taxonomy_6_upper_length_3: FLY
+taxonomy_6_upper_length_4: FLYI
+taxonomy_6_upper_length_5: FLYIN
+taxonomy_7: blue_pcb
+taxonomy_7_capital: Blue Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: blu
+taxonomy_7_length_4: blue
+taxonomy_7_length_5: blue_
+taxonomy_7_upper: BLUE_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLU
+taxonomy_7_upper_length_4: BLUE
+taxonomy_7_upper_length_5: BLUE_
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: MQ-135 Flying-Fish sensor module
+url_chat: ''
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005012968399645.html

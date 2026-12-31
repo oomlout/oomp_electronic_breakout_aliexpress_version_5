@@ -1,0 +1,969 @@
+bip_39_2_word_array:
+- family
+- fluid
+bip_39_2_word_no_space: familyfluid
+bip_39_2_word_space: family fluid
+bip_39_2_word_underscore: family_fluid
+bip_39_3_word_array:
+- family
+- fluid
+- dream
+bip_39_3_word_no_space: familyfluiddream
+bip_39_3_word_space: family fluid dream
+bip_39_3_word_underscore: family_fluid_dream
+bip_39_4_word_array:
+- family
+- fluid
+- dream
+- idle
+bip_39_4_word_no_space: familyfluiddreamidle
+bip_39_4_word_space: family fluid dream idle
+bip_39_4_word_underscore: family_fluid_dream_idle
+bip_39_full_array:
+- family
+- fluid
+- dream
+- idle
+- rain
+- error
+- invite
+- where
+- couch
+- bulb
+- ring
+- mountain
+bip_39_full_no_space: familyfluiddreamidlerainerrorinvitewherecouchbulbringmountain
+bip_39_full_space: family fluid dream idle rain error invite where couch bulb ring
+    mountain
+bip_39_full_underscore: family_fluid_dream_idle_rain_error_invite_where_couch_bulb_ring_mountain
+breakout_pcb_height: 12
+breakout_pcb_width: 12
+components:
+-   item: Gas sensor
+    marking: SGP30 silk, vented six-lead package
+    quantity: 1
+    status: unmatched
+-   item: Regulator candidate
+    marking: 65ML, three leads
+    quantity: 1
+    status: unmatched
+-   item: Six-lead IC
+    marking: Code unreadable, possible level translator
+    quantity: 1
+    status: unmatched
+-   item: Resistor array
+    marking: '103'
+    quantity: 1
+    status: unmatched
+-   item: Chip capacitor
+    marking: Tan, no readable value
+    quantity: 1
+    status: unmatched
+-   item: Angled header
+    marking: Four rear posts, solder joints on front
+    quantity: 1
+    status: unmatched
+coordinate_system: SGP30 upright and header at top. Components and contacts from upper
+    left in mm, +Y down. Bore offsets from centre, +Y up.
+corner_radius_mm: 0
+description: I2C air quality sensor reporting total volatile organic compounds and
+    an equivalent CO2 estimate.
+directory: parts/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+electronics:
+    function: I2C air quality sensor for total VOC and estimated equivalent CO2.
+    matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+        has four 2.54 mm positions. Its rectangular first pad, 1 mm drills and pin
+        lengths cannot be confirmed from the joints. The sensor package and regulator
+        remain unmatched.
+    placement_assumption: Component side up with an unobstructed sensor inlet. Right-angle
+        header fitted behind the top edge.
+    unknowns: Check supply, logic translation, pull-ups, regulator and sensor calibration.
+        No electrical ratings verified.
+geometry_evidence:
+    bores: D7 front clear openings roughly 70 px horizontally, about 2.1 mm. Rear
+        view suggests slightly larger openings. Left web only about 0.24 mm and subject
+        to image and drill uncertainty. Confirm mounting suitability before use.
+    calibration: D7 front scale 12/401 by 12/394 mm per pixel. Rear 12/399 by 12/392.
+        Allow 3 px for edge blur, watermark and joint centres. Rear mirrored once
+        after rotation, bore centres agree within 0.06 mm.
+    outline: D4 nominal 12 x 12 x 1.6 mm. Treat thickness as a seller estimate and
+        corners as square per D7. D4 17 mm arrow includes projecting pins. The 11
+        mm width would shift the rightmost joint about 0.82 mm left and implies 2.37
+        mm mean pitch. Prefer the nominal square and check on a sample.
+    pitch: D7 front solder joints give a 259 px span across three intervals, 7.75
+        mm with nominal width. Conditional OOMP 2.54 mm pitch gives 11.80 x 11.59
+        mm with about 0.46 mm reading uncertainty. A 2 mm row predicts only 9.29 mm
+        width. Use the 2.54 mm candidate for placement only. Fit first centre to all
+        four observed joints. Verify on a sample.
+hole_diameter_mm: 2.1
+id: electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+identity_evidence: 1PC selected. Gallery 5 to 7 and panel 7 show SGP30 on front, SENSIRION
+    and eCO2 & TVOC on rear. Single sensor with four pins and two holes differs from
+    dual ENS160/AHT21.
+intake_queue_id: N155
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Angled header
+        label_edge: top
+        location_basis: D7 front solder centres. D5 and D6 show bent pins on rear.
+            Exact footprint unverified.
+        location_only: true
+        marker_mm: 1.35
+        pad1_mm:
+        - 2.16
+        - 1.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SCL
+        - SDA
+        - GND
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Four solder centre markers. Rear strip is an estimated envelope only.
+        No copper or drills for contacts.
+    mounting_note: Two estimated bores near lower corners. Verify narrow edge webs.
+    numbering: Local 1 to 4 from left.
+    orientation: SGP30 upright, pins above.
+    pin_descriptions:
+        GND: Ground return
+        SCL: I2C serial clock
+        SDA: I2C serial data
+        VCC: Supply input, verify rail
+    pin_names:
+        GND: gnd
+        SCL: scl
+        SDA: sda
+        VCC: vcc
+    pinout_note: Verify supply and I2C levels before use.
+    placement: Rear right-angle header projects upward.
+    row_order: scl to vcc, front view.
+    survey:
+    -   - Air
+        - Keep inlet clear
+    -   - Output
+        - eCO2 and TVOC
+    -   - Header
+        - Rear, four bent pins
+    -   - Scope
+        - Locations only
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Panel 4 text 12 x 12 x 1.6 mm conflicts with arrows of 11 x 17 mm including
+        pins. Board appears approximately square.
+    - Supply given as 3.3 or 5 V in panel 3 versus 1.8 to 5 V in panel 4. Direct CO2
+        and formaldehyde claims unsupported.
+    item: '1005008709547410'
+    observations:
+    - Component side has a 103 network and a device marked 65ML. Seller claims a 1.8
+        V regulator and level conversion.
+    selected_variant: 1PC
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: CLT IT Store
+md5: 528b350a385b10999d87d230e3bee848
+md5_10: 528b350a38
+md5_10_upper: 528B350A38
+md5_5: 528b3
+md5_5_upper: 528B3
+md5_6: 528b35
+md5_6_alpha: 37y2dg
+md5_6_alpha_legacy: 37y2d
+md5_6_alpha_upper: 37Y2DG
+md5_6_upper: 528B35
+mounting_holes:
+-   - -4.71
+    - -4.29
+-   - 4.59
+    - -4.23
+name: Electronic Breakout Sensor Environmental Air Quality I2C Sgp30 Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Environmental Air Quality I2C Sgp30 Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Environmental Air Quality I2C Sgp30 Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Environmental Air Quality I2C Sgp30 Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Environmental Air Quality I2C Sgp30 Blue Pcb
+    Aliexpress
+name_space: electronic breakout sensor environmental air quality i2c sgp30 blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL AIR QUALITY I2C SGP30 BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    component_side_left_to_right:
+    - scl
+    - sda
+    - gnd
+    - vcc
+    reference: Description 7 rotated 180 degrees, SGP30 upright with pins above
+    reverse_left_to_right:
+    - vcc
+    - gnd
+    - sda
+    - scl
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: family fluid dream idle
+            bip_39_4_word_underscore: family_fluid_dream_idle
+            breakout_pcb_height: 12
+            breakout_pcb_width: 12
+            components:
+            -   item: Gas sensor
+                marking: SGP30 silk, vented six-lead package
+                quantity: 1
+                status: unmatched
+            -   item: Regulator candidate
+                marking: 65ML, three leads
+                quantity: 1
+                status: unmatched
+            -   item: Six-lead IC
+                marking: Code unreadable, possible level translator
+                quantity: 1
+                status: unmatched
+            -   item: Resistor array
+                marking: '103'
+                quantity: 1
+                status: unmatched
+            -   item: Chip capacitor
+                marking: Tan, no readable value
+                quantity: 1
+                status: unmatched
+            -   item: Angled header
+                marking: Four rear posts, solder joints on front
+                quantity: 1
+                status: unmatched
+            coordinate_system: SGP30 upright and header at top. Components and contacts
+                from upper left in mm, +Y down. Bore offsets from centre, +Y up.
+            corner_radius_mm: 0
+            description: I2C air quality sensor reporting total volatile organic compounds
+                and an equivalent CO2 estimate.
+            directory: parts\electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+            electronics:
+                function: I2C air quality sensor for total VOC and estimated equivalent
+                    CO2.
+                matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+                    has four 2.54 mm positions. Its rectangular first pad, 1 mm drills
+                    and pin lengths cannot be confirmed from the joints. The sensor
+                    package and regulator remain unmatched.
+                placement_assumption: Component side up with an unobstructed sensor
+                    inlet. Right-angle header fitted behind the top edge.
+                unknowns: Check supply, logic translation, pull-ups, regulator and
+                    sensor calibration. No electrical ratings verified.
+            geometry_evidence:
+                bores: D7 front clear openings roughly 70 px horizontally, about 2.1
+                    mm. Rear view suggests slightly larger openings. Left web only
+                    about 0.24 mm and subject to image and drill uncertainty. Confirm
+                    mounting suitability before use.
+                calibration: D7 front scale 12/401 by 12/394 mm per pixel. Rear 12/399
+                    by 12/392. Allow 3 px for edge blur, watermark and joint centres.
+                    Rear mirrored once after rotation, bore centres agree within 0.06
+                    mm.
+                outline: D4 nominal 12 x 12 x 1.6 mm. Treat thickness as a seller
+                    estimate and corners as square per D7. D4 17 mm arrow includes
+                    projecting pins. The 11 mm width would shift the rightmost joint
+                    about 0.82 mm left and implies 2.37 mm mean pitch. Prefer the
+                    nominal square and check on a sample.
+                pitch: D7 front solder joints give a 259 px span across three intervals,
+                    7.75 mm with nominal width. Conditional OOMP 2.54 mm pitch gives
+                    11.80 x 11.59 mm with about 0.46 mm reading uncertainty. A 2 mm
+                    row predicts only 9.29 mm width. Use the 2.54 mm candidate for
+                    placement only. Fit first centre to all four observed joints.
+                    Verify on a sample.
+            hole_diameter_mm: 2.1
+            identity_evidence: 1PC selected. Gallery 5 to 7 and panel 7 show SGP30
+                on front, SENSIRION and eCO2 & TVOC on rear. Single sensor with four
+                pins and two holes differs from dual ENS160/AHT21.
+            intake_queue_id: N155
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Angled header
+                    label_edge: top
+                    location_basis: D7 front solder centres. D5 and D6 show bent pins
+                        on rear. Exact footprint unverified.
+                    location_only: true
+                    marker_mm: 1.35
+                    pad1_mm:
+                    - 2.16
+                    - 1.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SCL
+                    - SDA
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Four solder centre markers. Rear strip is an estimated
+                    envelope only. No copper or drills for contacts.
+                mounting_note: Two estimated bores near lower corners. Verify narrow
+                    edge webs.
+                numbering: Local 1 to 4 from left.
+                orientation: SGP30 upright, pins above.
+                pin_descriptions:
+                    GND: Ground return
+                    SCL: I2C serial clock
+                    SDA: I2C serial data
+                    VCC: Supply input, verify rail
+                pin_names:
+                    GND: gnd
+                    SCL: scl
+                    SDA: sda
+                    VCC: vcc
+                pinout_note: Verify supply and I2C levels before use.
+                placement: Rear right-angle header projects upward.
+                row_order: scl to vcc, front view.
+                survey:
+                -   - Air
+                    - Keep inlet clear
+                -   - Output
+                    - eCO2 and TVOC
+                -   - Header
+                    - Rear, four bent pins
+                -   - Scope
+                    - Locations only
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Panel 4 text 12 x 12 x 1.6 mm conflicts with arrows of 11 x 17 mm
+                    including pins. Board appears approximately square.
+                - Supply given as 3.3 or 5 V in panel 3 versus 1.8 to 5 V in panel
+                    4. Direct CO2 and formaldehyde claims unsupported.
+                item: '1005008709547410'
+                observations:
+                - Component side has a 103 network and a device marked 65ML. Seller
+                    claims a 1.8 V regulator and level conversion.
+                selected_variant: 1PC
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: CLT IT Store
+            md5: 528b350a385b10999d87d230e3bee848
+            md5_6_alpha: 37y2dg
+            md5_6_alpha_legacy: 37y2d
+            md5_6_alpha_upper: 37Y2DG
+            mounting_holes:
+            -   - -4.71
+                - -4.29
+            -   - 4.59
+                - -4.23
+            name: electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Environmental Air Quality I2C
+                Sgp30 Blue Pcb Aliexpress
+            name_space: electronic breakout sensor environmental air quality i2c sgp30
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR ENVIRONMENTAL AIR QUALITY I2C SGP30
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                component_side_left_to_right:
+                - scl
+                - sda
+                - gnd
+                - vcc
+                reference: Description 7 rotated 180 degrees, SGP30 upright with pins
+                    above
+                reverse_left_to_right:
+                - vcc
+                - gnd
+                - sda
+                - scl
+            open_questions:
+            - Confirm bare PCB measurements, header orientation and projection, hole
+                locations and size, actual regulator, logic and supply compatibility.
+            part_number_aliexpress: '1005008709547410'
+            photo_metrology:
+                corroboration:
+                -   error_mm: 0.01
+                    independent: false
+                    mm: 7.62
+                    option: 1PC
+                    source: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+                        machine-solder footprint, pitch comparison only
+                    span:
+                    - J1.1
+                    - J1.4
+                views:
+                -   bounds_px:
+                    - 103
+                    - 292
+                    - 504
+                    - 686
+                    error_px: 3
+                    face: front
+                    image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) left,
+                        rotated 180 degrees
+                    option: 1PC
+                    points_px:
+                        H1:
+                        - 461
+                        - 348
+                        H2:
+                        - 150
+                        - 350
+                        J1.1:
+                        - 435
+                        - 640
+                        J1.2:
+                        - 346
+                        - 640
+                        J1.3:
+                        - 261
+                        - 640
+                        J1.4:
+                        - 176
+                        - 640
+                    rotate_cw: 180
+                    rows:
+                        J1:
+                            axis: x
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                    size_mm:
+                    - 12
+                    - 12
+                    source: D4 text specifies 12 x 12 x 1.6 mm, confirmed approximately
+                        by the four solder centres.
+                    straight_on: true
+                -   bounds_px:
+                    - 525
+                    - 294
+                    - 924
+                    - 686
+                    error_px: 3
+                    face: rear
+                    image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) right,
+                        rotated 180 degrees then mirrored
+                    option: 1PC
+                    points_px:
+                        H1:
+                        - 569
+                        - 351
+                        H2:
+                        - 879
+                        - 351
+                    rotate_cw: 180
+                    size_mm:
+                    - 12
+                    - 12
+                    source: D4 nominal square. Header joint centres concealed on this
+                        side.
+                    straight_on: true
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S8aae17f3d3d64316acd97168463bbbc04.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005008709547410.html
+            study_geometry:
+                basis: D7 component positions. D5-7 rear strip and pins project about
+                    6 mm beyond the board in D7 vs about 5 mm inferred from D4. Use
+                    6 mm for study. Body heights, pin sections and marker relief are
+                    illustrative. Confirm clearance.
+                boxes:
+                -   - Sensor
+                    - graphite
+                    - 5.87
+                    - 8.65
+                    - 0
+                    - 2.6
+                    - 2.7
+                    - 1
+                -   - Regulator
+                    - charcoal
+                    - 10.02
+                    - 7.7
+                    - 0
+                    - 1.65
+                    - 3
+                    - 1.15
+                -   - Logic
+                    - charcoal
+                    - 1.52
+                    - 6.65
+                    - 0
+                    - 2.05
+                    - 1.4
+                    - 1
+                -   - Array
+                    - charcoal
+                    - 4.86
+                    - 4.8
+                    - 0
+                    - 3.3
+                    - 1.45
+                    - 0.65
+                -   - Capacitor
+                    - ivory
+                    - 9.46
+                    - 5.17
+                    - 0
+                    - 2.45
+                    - 1.1
+                    - 1
+                -   - RearStrip
+                    - charcoal
+                    - 5.97
+                    - 1.02
+                    - -4.1
+                    - 10.16
+                    - 2.5
+                    - 2.5
+                -   - Post1
+                    - silver
+                    - 2.16
+                    - -3.115
+                    - -3.2
+                    - 0.64
+                    - 5.77
+                    - 0.64
+                -   - Post2
+                    - silver
+                    - 4.7
+                    - -3.115
+                    - -3.2
+                    - 0.64
+                    - 5.77
+                    - 0.64
+                -   - Post3
+                    - silver
+                    - 7.24
+                    - -3.115
+                    - -3.2
+                    - 0.64
+                    - 5.77
+                    - 0.64
+                -   - Post4
+                    - silver
+                    - 9.78
+                    - -3.115
+                    - -3.2
+                    - 0.64
+                    - 5.77
+                    - 0.64
+                contact_relief_mm: 0.04
+                cylinders:
+                -   - Inlet
+                    - silver
+                    - 5.87
+                    - 8.65
+                    - 1
+                    - 0.52
+                    - 0.03
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - CLT IT Store, Model Number 1PC reselected. G5 zoom shows the 103
+                    array and a four-position header. Seven description panels. G5-7
+                    and D3-7 agree with the saved board views.
+                - D7 after half turn reads scl sda gnd vcc on the SGP30 face and vcc
+                    gnd sda scl on the SENSIRION eCO2 & TVOC face. D5-6 show the rear
+                    right-angle header projecting beyond the pin edge.
+                - Specifications give 3.3V-5V and D3 suggests 3.3 or 5 V. D4 gives
+                    1.8-5 V. Do not infer the acceptable rail, logic levels or direct
+                    gas measurements from these claims.
+                option: 1PC
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: environmental
+            taxonomy_5: air_quality
+            taxonomy_6: i2c
+            taxonomy_7: sgp30
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: SGP30 eCO2 and TVOC module
+            url_chat: ''
+            variant: 1PC
+            webpage_aliexpress: https://www.aliexpress.com/item/1005008709547410.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress
+open_questions:
+- Confirm bare PCB measurements, header orientation and projection, hole locations
+    and size, actual regulator, logic and supply compatibility.
+part_number_aliexpress: '1005008709547410'
+photo_metrology:
+    corroboration:
+    -   error_mm: 0.01
+        independent: false
+        mm: 7.62
+        option: 1PC
+        source: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+            machine-solder footprint, pitch comparison only
+        span:
+        - J1.1
+        - J1.4
+    views:
+    -   bounds_px:
+        - 103
+        - 292
+        - 504
+        - 686
+        error_px: 3
+        face: front
+        image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) left, rotated 180
+            degrees
+        option: 1PC
+        points_px:
+            H1:
+            - 461
+            - 348
+            H2:
+            - 150
+            - 350
+            J1.1:
+            - 435
+            - 640
+            J1.2:
+            - 346
+            - 640
+            J1.3:
+            - 261
+            - 640
+            J1.4:
+            - 176
+            - 640
+        rotate_cw: 180
+        rows:
+            J1:
+                axis: x
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+        size_mm:
+        - 12
+        - 12
+        source: D4 text specifies 12 x 12 x 1.6 mm, confirmed approximately by the
+            four solder centres.
+        straight_on: true
+    -   bounds_px:
+        - 525
+        - 294
+        - 924
+        - 686
+        error_px: 3
+        face: rear
+        image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) right, rotated
+            180 degrees then mirrored
+        option: 1PC
+        points_px:
+            H1:
+            - 569
+            - 351
+            H2:
+            - 879
+            - 351
+        rotate_cw: 180
+        size_mm:
+        - 12
+        - 12
+        source: D4 nominal square. Header joint centres concealed on this side.
+        straight_on: true
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S8aae17f3d3d64316acd97168463bbbc04.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005008709547410.html
+study_geometry:
+    basis: D7 component positions. D5-7 rear strip and pins project about 6 mm beyond
+        the board in D7 vs about 5 mm inferred from D4. Use 6 mm for study. Body heights,
+        pin sections and marker relief are illustrative. Confirm clearance.
+    boxes:
+    -   - Sensor
+        - graphite
+        - 5.87
+        - 8.65
+        - 0
+        - 2.6
+        - 2.7
+        - 1
+    -   - Regulator
+        - charcoal
+        - 10.02
+        - 7.7
+        - 0
+        - 1.65
+        - 3
+        - 1.15
+    -   - Logic
+        - charcoal
+        - 1.52
+        - 6.65
+        - 0
+        - 2.05
+        - 1.4
+        - 1
+    -   - Array
+        - charcoal
+        - 4.86
+        - 4.8
+        - 0
+        - 3.3
+        - 1.45
+        - 0.65
+    -   - Capacitor
+        - ivory
+        - 9.46
+        - 5.17
+        - 0
+        - 2.45
+        - 1.1
+        - 1
+    -   - RearStrip
+        - charcoal
+        - 5.97
+        - 1.02
+        - -4.1
+        - 10.16
+        - 2.5
+        - 2.5
+    -   - Post1
+        - silver
+        - 2.16
+        - -3.115
+        - -3.2
+        - 0.64
+        - 5.77
+        - 0.64
+    -   - Post2
+        - silver
+        - 4.7
+        - -3.115
+        - -3.2
+        - 0.64
+        - 5.77
+        - 0.64
+    -   - Post3
+        - silver
+        - 7.24
+        - -3.115
+        - -3.2
+        - 0.64
+        - 5.77
+        - 0.64
+    -   - Post4
+        - silver
+        - 9.78
+        - -3.115
+        - -3.2
+        - 0.64
+        - 5.77
+        - 0.64
+    contact_relief_mm: 0.04
+    cylinders:
+    -   - Inlet
+        - silver
+        - 5.87
+        - 8.65
+        - 1
+        - 0.52
+        - 0.03
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - CLT IT Store, Model Number 1PC reselected. G5 zoom shows the 103 array and a
+        four-position header. Seven description panels. G5-7 and D3-7 agree with the
+        saved board views.
+    - D7 after half turn reads scl sda gnd vcc on the SGP30 face and vcc gnd sda scl
+        on the SENSIRION eCO2 & TVOC face. D5-6 show the rear right-angle header projecting
+        beyond the pin edge.
+    - Specifications give 3.3V-5V and D3 suggests 3.3 or 5 V. D4 gives 1.8-5 V. Do
+        not infer the acceptable rail, logic levels or direct gas measurements from
+        these claims.
+    option: 1PC
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: environmental
+taxonomy_4_capital: Environmental
+taxonomy_4_first_letter: e
+taxonomy_4_first_letter_upper: E
+taxonomy_4_length_1: e
+taxonomy_4_length_2: en
+taxonomy_4_length_3: env
+taxonomy_4_length_4: envi
+taxonomy_4_length_5: envir
+taxonomy_4_upper: ENVIRONMENTAL
+taxonomy_4_upper_length_1: E
+taxonomy_4_upper_length_2: EN
+taxonomy_4_upper_length_3: ENV
+taxonomy_4_upper_length_4: ENVI
+taxonomy_4_upper_length_5: ENVIR
+taxonomy_5: air_quality
+taxonomy_5_capital: Air Quality
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: ai
+taxonomy_5_length_3: air
+taxonomy_5_length_4: air_
+taxonomy_5_length_5: air_q
+taxonomy_5_upper: AIR_QUALITY
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AI
+taxonomy_5_upper_length_3: AIR
+taxonomy_5_upper_length_4: AIR_
+taxonomy_5_upper_length_5: AIR_Q
+taxonomy_6: i2c
+taxonomy_6_capital: I2C
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2c
+taxonomy_6_length_4: i2c
+taxonomy_6_length_5: i2c
+taxonomy_6_upper: I2C
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2C
+taxonomy_6_upper_length_4: I2C
+taxonomy_6_upper_length_5: I2C
+taxonomy_7: sgp30
+taxonomy_7_capital: Sgp30
+taxonomy_7_first_letter: s
+taxonomy_7_first_letter_upper: S
+taxonomy_7_length_1: s
+taxonomy_7_length_2: sg
+taxonomy_7_length_3: sgp
+taxonomy_7_length_4: sgp3
+taxonomy_7_length_5: sgp30
+taxonomy_7_upper: SGP30
+taxonomy_7_upper_length_1: S
+taxonomy_7_upper_length_2: SG
+taxonomy_7_upper_length_3: SGP
+taxonomy_7_upper_length_4: SGP3
+taxonomy_7_upper_length_5: SGP30
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: SGP30 eCO2 and TVOC module
+url_chat: ''
+variant: 1PC
+webpage_aliexpress: https://www.aliexpress.com/item/1005008709547410.html

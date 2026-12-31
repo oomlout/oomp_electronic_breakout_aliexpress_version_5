@@ -1,0 +1,837 @@
+bip_39_2_word_array:
+- tiny
+- limit
+bip_39_2_word_no_space: tinylimit
+bip_39_2_word_space: tiny limit
+bip_39_2_word_underscore: tiny_limit
+bip_39_3_word_array:
+- tiny
+- limit
+- farm
+bip_39_3_word_no_space: tinylimitfarm
+bip_39_3_word_space: tiny limit farm
+bip_39_3_word_underscore: tiny_limit_farm
+bip_39_4_word_array:
+- tiny
+- limit
+- farm
+- second
+bip_39_4_word_no_space: tinylimitfarmsecond
+bip_39_4_word_space: tiny limit farm second
+bip_39_4_word_underscore: tiny_limit_farm_second
+bip_39_full_array:
+- tiny
+- limit
+- farm
+- second
+- prison
+- dance
+- portion
+- merry
+- alter
+- gorilla
+- globe
+- real
+bip_39_full_no_space: tinylimitfarmsecondprisondanceportionmerryaltergorillaglobereal
+bip_39_full_space: tiny limit farm second prison dance portion merry alter gorilla
+    globe real
+bip_39_full_underscore: tiny_limit_farm_second_prison_dance_portion_merry_alter_gorilla_globe_real
+breakout_pcb_height: 22.8
+breakout_pcb_width: 25.5
+components:
+-   item: Bridge contacts
+    marking: "A+ A\u2212 E\u2212 E+"
+    quantity: 4
+    status: unmatched
+-   item: Host contacts
+    marking: VIN AV GND SCL SDA DRDY
+    quantity: 6
+    status: unmatched
+-   item: Left socket contacts
+    marking: I2C socket; order unverified
+    quantity: 4
+    status: unmatched
+-   item: Right socket contacts
+    marking: I2C socket; order unverified
+    quantity: 4
+    status: unmatched
+-   item: I2C sockets
+    marking: Qwiic compatible per seller
+    quantity: 2
+    status: unmatched
+-   item: ADC IC
+    marking: NAU7802
+    quantity: 1
+    status: unmatched
+-   item: Mounting holes
+    marking: At corners
+    quantity: 4
+    status: unmatched
+-   item: Loose connectors
+    marking: Two 2-way terminal blocks and 6-pin strip
+    status: unmatched
+coordinate_system: Component face bridge terminals at top, header bottom. Contacts
+    use top-left origin X right Y down; mounting holes use centre origin X right Y
+    up.
+corner_radius_mm: 1.5
+description: "24-bit bridge sensor converter with programmable gain and two side I\xB2\
+    C sockets."
+directory: parts/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+electronics:
+    function: NAU7802 24-bit bridge ADC with I2C host interface.
+    unknowns: "AV function, signal polarity, side-socket contact order and supply\
+        \ limits need confirmation; seller claims 2.7\u20135.5 V but rear says 3\u2013\
+        5 V logic."
+geometry_evidence:
+    basis: Gallery 5 gives 25.5 x 22.8 mm. Hole centres approximately x 2.45,23.05
+        y 2.5,20.3 and bores about 3 mm; bridge row x 7 y 3.8 with approximately 3.5
+        mm spacing; header x 6.4 y 20.4 with 2.54 mm assumed pitch. Side socket solder
+        contacts estimated x 4 and 21.5, first y 9.3, 1 mm pitch.
+    uncertainty: All positions, hole diameter, pitch and socket dimensions are photo
+        estimates; measure hardware. Thickness and corner radii illustrative.
+hole_diameter_mm: 3.0
+id: electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+identity_evidence: Sole option. Gallery 4 shows Nuvoton NAU7802 marking, two loose
+    two-pole terminals and six-pin strip. Gallery 3 confirms NAU7802 and 0x2A. Different
+    from HX711.
+intake_queue_id: N133
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Bridge contacts
+        label_edge: top
+        location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 7
+        - 3.8
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 3.5
+        ref: J1
+        signals:
+        - A_POS
+        - A_NEG
+        - E_NEG
+        - E_POS
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Host contacts
+        label_edge: bottom
+        location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 6.4
+        - 20.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - VIN
+        - AV
+        - GND
+        - SCL
+        - SDA
+        - DRDY
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Left socket contacts
+        label_edge: left
+        location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 4
+        - 9.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1
+        ref: J3
+        signals:
+        - L1
+        - L2
+        - L3
+        - L4
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Right socket contacts
+        label_edge: right
+        location_basis: Gallery dimension and photo-estimated centres; pitch approximate.
+        location_only: true
+        marker_mm: 0.5
+        pad1_mm:
+        - 21.5
+        - 9.3
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 1
+        ref: J4
+        signals:
+        - R1
+        - R2
+        - R3
+        - R4
+    kind: mixed
+    mask: Black
+    model_note: Socket envelopes approximate; contact markers do not establish mating
+        pinout.
+    mounting_note: Four photo-estimated mounting bores.
+    numbering: Both rows left to right; side contacts top to bottom.
+    orientation: Component face, bridge row top, host row bottom.
+    pin_descriptions:
+        AV: Analogue-voltage label; function and direction unverified.
+        A_NEG: Bridge negative signal per marking.
+        A_POS: Bridge positive signal per marking.
+        DRDY: Data-ready signal; mode unverified.
+        E_NEG: Bridge excitation negative per marking.
+        E_POS: Bridge excitation positive per marking.
+        GND: Ground reference.
+        L1: Socket contact location only; verify physical pin and signal order.
+        L2: Socket contact location only; verify physical pin and signal order.
+        L3: Socket contact location only; verify physical pin and signal order.
+        L4: Socket contact location only; verify physical pin and signal order.
+        R1: Socket contact location only; verify physical pin and signal order.
+        R2: Socket contact location only; verify physical pin and signal order.
+        R3: Socket contact location only; verify physical pin and signal order.
+        R4: Socket contact location only; verify physical pin and signal order.
+        SCL: I2C clock.
+        SDA: I2C data.
+        VIN: Module supply; limits unverified.
+    pin_names:
+        AV: AV
+        A_NEG: "A\u2212"
+        A_POS: A+
+        DRDY: DRDY
+        E_NEG: "E\u2212"
+        E_POS: E+
+        GND: GND
+        L1: L1
+        L2: L2
+        L3: L3
+        L4: L4
+        R1: R1
+        R2: R2
+        R3: R3
+        R4: R4
+        SCL: SCL
+        SDA: SDA
+        VIN: VIN
+    pinout_note: Verify bridge polarity, AV and both socket contact orders before
+        use.
+    placement: Approximate contact markers only; loose terminal blocks and header
+        omitted.
+    row_order: "Bridge A+ A\u2212 E\u2212 E+; host VIN AV GND SCL SDA DRDY; side socket\
+        \ assignments unverified."
+    survey:
+    -   - ADC
+        - NAU7802
+    -   - Bridge
+        - Four contacts
+    -   - Host
+        - I2C and DRDY
+    -   - Sockets
+        - Two; individual signals unverified
+    -   - Geometry
+        - Seller outline; positions estimated
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Two ADC channels claimed, only one bridge terminal group visible. Rear says\
+        \ 3\u20135 V logic while text gives 2.7\u20135.5 V. Five mm listed height\
+        \ excludes or may exclude loose hardware."
+    item: '1005011531954896'
+    observations:
+    - Four corner holes and two side receptacles. Rear labels Red Black White Green
+        across bridge row in reverse view. Seller drawing states approximately 4.3
+        g.
+    selected_variant: NAU7802 ADC with loose terminals
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Shenzhen Module Studio Co., Ltd Store
+md5: e2703d4ce13ab06eaa145d076c958d59
+md5_10: e2703d4ce1
+md5_10_upper: E2703D4CE1
+md5_5: e2703
+md5_5_upper: E2703
+md5_6: e2703d
+md5_6_alpha: 8u2ilh
+md5_6_alpha_legacy: 8u2il
+md5_6_alpha_upper: 8U2ILH
+md5_6_upper: E2703D
+mounting_holes:
+-   - -10.3
+    - 8.9
+-   - 10.3
+    - 8.9
+-   - -10.3
+    - -8.9
+-   - 10.3
+    - -8.9
+name: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black Pcb Aliexpress
+name_space: electronic breakout sensor load cell amplifier nau7802 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR LOAD CELL AMPLIFIER NAU7802 BLACK PCB ALIEXPRESS
+observed_interface:
+    bottom: VIN AV GND SCL SDA DRDY
+    reference: Galleries 4 and 7 component face from left
+    top: "A+ A\u2212 E\u2212 E+"
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: tiny limit farm second
+            bip_39_4_word_underscore: tiny_limit_farm_second
+            breakout_pcb_height: 22.8
+            breakout_pcb_width: 25.5
+            components:
+            -   item: Bridge contacts
+                marking: "A+ A\u2212 E\u2212 E+"
+                quantity: 4
+                status: unmatched
+            -   item: Host contacts
+                marking: VIN AV GND SCL SDA DRDY
+                quantity: 6
+                status: unmatched
+            -   item: Left socket contacts
+                marking: I2C socket; order unverified
+                quantity: 4
+                status: unmatched
+            -   item: Right socket contacts
+                marking: I2C socket; order unverified
+                quantity: 4
+                status: unmatched
+            -   item: I2C sockets
+                marking: Qwiic compatible per seller
+                quantity: 2
+                status: unmatched
+            -   item: ADC IC
+                marking: NAU7802
+                quantity: 1
+                status: unmatched
+            -   item: Mounting holes
+                marking: At corners
+                quantity: 4
+                status: unmatched
+            -   item: Loose connectors
+                marking: Two 2-way terminal blocks and 6-pin strip
+                status: unmatched
+            coordinate_system: Component face bridge terminals at top, header bottom.
+                Contacts use top-left origin X right Y down; mounting holes use centre
+                origin X right Y up.
+            corner_radius_mm: 1.5
+            description: "24-bit bridge sensor converter with programmable gain and\
+                \ two side I\xB2C sockets."
+            directory: parts\electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+            electronics:
+                function: NAU7802 24-bit bridge ADC with I2C host interface.
+                unknowns: "AV function, signal polarity, side-socket contact order\
+                    \ and supply limits need confirmation; seller claims 2.7\u2013\
+                    5.5 V but rear says 3\u20135 V logic."
+            geometry_evidence:
+                basis: Gallery 5 gives 25.5 x 22.8 mm. Hole centres approximately
+                    x 2.45,23.05 y 2.5,20.3 and bores about 3 mm; bridge row x 7 y
+                    3.8 with approximately 3.5 mm spacing; header x 6.4 y 20.4 with
+                    2.54 mm assumed pitch. Side socket solder contacts estimated x
+                    4 and 21.5, first y 9.3, 1 mm pitch.
+                uncertainty: All positions, hole diameter, pitch and socket dimensions
+                    are photo estimates; measure hardware. Thickness and corner radii
+                    illustrative.
+            hole_diameter_mm: 3.0
+            identity_evidence: Sole option. Gallery 4 shows Nuvoton NAU7802 marking,
+                two loose two-pole terminals and six-pin strip. Gallery 3 confirms
+                NAU7802 and 0x2A. Different from HX711.
+            intake_queue_id: N133
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Bridge contacts
+                    label_edge: top
+                    location_basis: Gallery dimension and photo-estimated centres;
+                        pitch approximate.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 7
+                    - 3.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 3.5
+                    ref: J1
+                    signals:
+                    - A_POS
+                    - A_NEG
+                    - E_NEG
+                    - E_POS
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Host contacts
+                    label_edge: bottom
+                    location_basis: Gallery dimension and photo-estimated centres;
+                        pitch approximate.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 6.4
+                    - 20.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - VIN
+                    - AV
+                    - GND
+                    - SCL
+                    - SDA
+                    - DRDY
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Left socket contacts
+                    label_edge: left
+                    location_basis: Gallery dimension and photo-estimated centres;
+                        pitch approximate.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 4
+                    - 9.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1
+                    ref: J3
+                    signals:
+                    - L1
+                    - L2
+                    - L3
+                    - L4
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Right socket contacts
+                    label_edge: right
+                    location_basis: Gallery dimension and photo-estimated centres;
+                        pitch approximate.
+                    location_only: true
+                    marker_mm: 0.5
+                    pad1_mm:
+                    - 21.5
+                    - 9.3
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 1
+                    ref: J4
+                    signals:
+                    - R1
+                    - R2
+                    - R3
+                    - R4
+                kind: mixed
+                mask: Black
+                model_note: Socket envelopes approximate; contact markers do not establish
+                    mating pinout.
+                mounting_note: Four photo-estimated mounting bores.
+                numbering: Both rows left to right; side contacts top to bottom.
+                orientation: Component face, bridge row top, host row bottom.
+                pin_descriptions:
+                    AV: Analogue-voltage label; function and direction unverified.
+                    A_NEG: Bridge negative signal per marking.
+                    A_POS: Bridge positive signal per marking.
+                    DRDY: Data-ready signal; mode unverified.
+                    E_NEG: Bridge excitation negative per marking.
+                    E_POS: Bridge excitation positive per marking.
+                    GND: Ground reference.
+                    L1: Socket contact location only; verify physical pin and signal
+                        order.
+                    L2: Socket contact location only; verify physical pin and signal
+                        order.
+                    L3: Socket contact location only; verify physical pin and signal
+                        order.
+                    L4: Socket contact location only; verify physical pin and signal
+                        order.
+                    R1: Socket contact location only; verify physical pin and signal
+                        order.
+                    R2: Socket contact location only; verify physical pin and signal
+                        order.
+                    R3: Socket contact location only; verify physical pin and signal
+                        order.
+                    R4: Socket contact location only; verify physical pin and signal
+                        order.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    VIN: Module supply; limits unverified.
+                pin_names:
+                    AV: AV
+                    A_NEG: "A\u2212"
+                    A_POS: A+
+                    DRDY: DRDY
+                    E_NEG: "E\u2212"
+                    E_POS: E+
+                    GND: GND
+                    L1: L1
+                    L2: L2
+                    L3: L3
+                    L4: L4
+                    R1: R1
+                    R2: R2
+                    R3: R3
+                    R4: R4
+                    SCL: SCL
+                    SDA: SDA
+                    VIN: VIN
+                pinout_note: Verify bridge polarity, AV and both socket contact orders
+                    before use.
+                placement: Approximate contact markers only; loose terminal blocks
+                    and header omitted.
+                row_order: "Bridge A+ A\u2212 E\u2212 E+; host VIN AV GND SCL SDA\
+                    \ DRDY; side socket assignments unverified."
+                survey:
+                -   - ADC
+                    - NAU7802
+                -   - Bridge
+                    - Four contacts
+                -   - Host
+                    - I2C and DRDY
+                -   - Sockets
+                    - Two; individual signals unverified
+                -   - Geometry
+                    - Seller outline; positions estimated
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Two ADC channels claimed, only one bridge terminal group visible.\
+                    \ Rear says 3\u20135 V logic while text gives 2.7\u20135.5 V.\
+                    \ Five mm listed height excludes or may exclude loose hardware."
+                item: '1005011531954896'
+                observations:
+                - Four corner holes and two side receptacles. Rear labels Red Black
+                    White Green across bridge row in reverse view. Seller drawing
+                    states approximately 4.3 g.
+                selected_variant: NAU7802 ADC with loose terminals
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Shenzhen Module Studio Co., Ltd Store
+            md5: e2703d4ce13ab06eaa145d076c958d59
+            md5_6_alpha: 8u2ilh
+            md5_6_alpha_legacy: 8u2il
+            md5_6_alpha_upper: 8U2ILH
+            mounting_holes:
+            -   - -10.3
+                - 8.9
+            -   - 10.3
+                - 8.9
+            -   - -10.3
+                - -8.9
+            -   - 10.3
+                - -8.9
+            name: electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Load Cell Amplifier Nau7802 Black
+                Pcb Aliexpress
+            name_space: electronic breakout sensor load cell amplifier nau7802 black
+                pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR LOAD CELL AMPLIFIER NAU7802 BLACK
+                PCB ALIEXPRESS
+            observed_interface:
+                bottom: VIN AV GND SCL SDA DRDY
+                reference: Galleries 4 and 7 component face from left
+                top: "A+ A\u2212 E\u2212 E+"
+            open_questions:
+            - Check terminal and header pitch, AV function, polarity, second channel
+                access, corner hole offsets, connector heights and cable clearance.
+            part_number_aliexpress: '1005011531954896'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S73c460f000ba42c89ff350dd19c016deG.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005011531954896.html
+            study_geometry:
+                basis: Two approximate side socket envelopes from gallery; openings
+                    and true pin placement unverified.
+                boxes:
+                -   - SocketLeft
+                    - white
+                    - 2.2
+                    - 10.8
+                    - 0
+                    - 4.4
+                    - 6
+                    - 3
+                -   - SocketRight
+                    - white
+                    - 23.3
+                    - 10.8
+                    - 0
+                    - 4.4
+                    - 6
+                    - 3
+            study_review:
+                checked: '2026-12-29'
+                evidence: Single NAU7802 option with loose two-pole terminal blocks
+                    and six-pin strip. Dimensioned gallery 5 shows 25.5 x 22.8 mm
+                    PCB, four corner holes, bridge and header rows, and two side I2C
+                    sockets.
+                option: NAU7802 ADC with loose terminals
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: load_cell
+            taxonomy_5: amplifier
+            taxonomy_6: nau7802
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "NAU7802 I\xB2C bridge ADC"
+            url_chat: ''
+            variant: NAU7802 ADC with loose terminals
+            webpage_aliexpress: https://www.aliexpress.com/item/1005011531954896.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress
+open_questions:
+- Check terminal and header pitch, AV function, polarity, second channel access, corner
+    hole offsets, connector heights and cable clearance.
+part_number_aliexpress: '1005011531954896'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S73c460f000ba42c89ff350dd19c016deG.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005011531954896.html
+study_geometry:
+    basis: Two approximate side socket envelopes from gallery; openings and true pin
+        placement unverified.
+    boxes:
+    -   - SocketLeft
+        - white
+        - 2.2
+        - 10.8
+        - 0
+        - 4.4
+        - 6
+        - 3
+    -   - SocketRight
+        - white
+        - 23.3
+        - 10.8
+        - 0
+        - 4.4
+        - 6
+        - 3
+study_review:
+    checked: '2026-12-29'
+    evidence: Single NAU7802 option with loose two-pole terminal blocks and six-pin
+        strip. Dimensioned gallery 5 shows 25.5 x 22.8 mm PCB, four corner holes,
+        bridge and header rows, and two side I2C sockets.
+    option: NAU7802 ADC with loose terminals
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: load_cell
+taxonomy_4_capital: Load Cell
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: lo
+taxonomy_4_length_3: loa
+taxonomy_4_length_4: load
+taxonomy_4_length_5: load_
+taxonomy_4_upper: LOAD_CELL
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LO
+taxonomy_4_upper_length_3: LOA
+taxonomy_4_upper_length_4: LOAD
+taxonomy_4_upper_length_5: LOAD_
+taxonomy_5: amplifier
+taxonomy_5_capital: Amplifier
+taxonomy_5_first_letter: a
+taxonomy_5_first_letter_upper: A
+taxonomy_5_length_1: a
+taxonomy_5_length_2: am
+taxonomy_5_length_3: amp
+taxonomy_5_length_4: ampl
+taxonomy_5_length_5: ampli
+taxonomy_5_upper: AMPLIFIER
+taxonomy_5_upper_length_1: A
+taxonomy_5_upper_length_2: AM
+taxonomy_5_upper_length_3: AMP
+taxonomy_5_upper_length_4: AMPL
+taxonomy_5_upper_length_5: AMPLI
+taxonomy_6: nau7802
+taxonomy_6_capital: Nau7802
+taxonomy_6_first_letter: n
+taxonomy_6_first_letter_upper: N
+taxonomy_6_length_1: n
+taxonomy_6_length_2: na
+taxonomy_6_length_3: nau
+taxonomy_6_length_4: nau7
+taxonomy_6_length_5: nau78
+taxonomy_6_upper: NAU7802
+taxonomy_6_upper_length_1: N
+taxonomy_6_upper_length_2: NA
+taxonomy_6_upper_length_3: NAU
+taxonomy_6_upper_length_4: NAU7
+taxonomy_6_upper_length_5: NAU78
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "NAU7802 I\xB2C bridge ADC"
+url_chat: ''
+variant: NAU7802 ADC with loose terminals
+webpage_aliexpress: https://www.aliexpress.com/item/1005011531954896.html

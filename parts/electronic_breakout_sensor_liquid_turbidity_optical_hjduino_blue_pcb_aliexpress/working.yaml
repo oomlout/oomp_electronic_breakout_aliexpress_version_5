@@ -1,0 +1,949 @@
+bip_39_2_word_array:
+- enroll
+- rally
+bip_39_2_word_no_space: enrollrally
+bip_39_2_word_space: enroll rally
+bip_39_2_word_underscore: enroll_rally
+bip_39_3_word_array:
+- enroll
+- rally
+- tower
+bip_39_3_word_no_space: enrollrallytower
+bip_39_3_word_space: enroll rally tower
+bip_39_3_word_underscore: enroll_rally_tower
+bip_39_4_word_array:
+- enroll
+- rally
+- tower
+- manual
+bip_39_4_word_no_space: enrollrallytowermanual
+bip_39_4_word_space: enroll rally tower manual
+bip_39_4_word_underscore: enroll_rally_tower_manual
+bip_39_full_array:
+- enroll
+- rally
+- tower
+- manual
+- head
+- laptop
+- start
+- season
+- series
+- parent
+- duty
+- nephew
+bip_39_full_no_space: enrollrallytowermanualheadlaptopstartseasonseriesparentdutynephew
+bip_39_full_space: enroll rally tower manual head laptop start season series parent
+    duty nephew
+bip_39_full_underscore: enroll_rally_tower_manual_head_laptop_start_season_series_parent_duty_nephew
+breakout_outline:
+    cutouts:
+    -   center:
+        - 10.75
+        - 20.04
+        diameter: 5.3
+    -   center:
+        - 10.75
+        - 11.92
+        diameter: 5.3
+    -   center:
+        - 10.75
+        - 3.79
+        diameter: 5.3
+    outer:
+    -   - 39.8
+        - 24
+    -   - 1
+        - 24
+    -   - 0
+        - 23
+    -   - 0
+        - 0.8
+    -   - 0.8
+        - 0
+    -   - 39.85
+        - 0
+    -   - 41
+        - 1
+    -   - 41
+        - 22.8
+breakout_pcb_height: 24
+breakout_pcb_width: 41
+components:
+-   item: Probe strip
+    marking: P2 right angle 3P
+    quantity: 1
+    status: unmatched
+-   item: Signal connector
+    marking: P1 white shrouded 4P
+    quantity: 1
+    status: unmatched
+-   item: Amplifier
+    marking: MCP6002 likely, suffix unclear
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: '3362'
+    quantity: 1
+    status: unmatched
+-   item: Indicators
+    marking: L1 L2
+    quantity: 2
+    status: unmatched
+-   item: Resistors
+    marking: 472 391 103 103 101 180 and three 102
+    quantity: 9
+    status: unmatched
+-   item: Capacitors
+    marking: 104 per silk
+    quantity: 3
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Optical turbidity probe interface with analogue and digital outputs,
+    an adjustable threshold and two indicators.
+directory: parts/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+electronics:
+    function: Optical turbidity probe interface with analogue and digital outputs,
+        an adjustable threshold and two indicators.
+    matching_notes: G3 spans 64 and 97 px consistent with nominal 2.54. P1 2.5 possible.
+        No exact housing match.
+    placement_assumption: G6 rotated 180 degrees. P2 right and P1 left. Read rows
+        downward.
+    unknowns: Check probe roles, keyed cable, trip threshold and output range.
+geometry_evidence: "Selected G6 arrows and D1 give 41 \xD7 24 mm PCB, 48 mm across\
+    \ projecting connectors. Four smaller corner holes and three larger openings.\
+    \ Seller nominal without tolerance. G3 rear reflected. Small openings 40 px or\
+    \ 3.2 mm. Larger circles about 67 px clear. Separate cutouts, purpose unknown.\
+    \ Bevels 0.8 to 1.2 mm estimated from G6. Assumed 1.6 mm laminate. P2 tips about\
+    \ 4.7 mm out, P1 body about 3 mm. Study rotated 180 degrees relative to registration\
+    \ for label clearance. G6 overhangs follow the connector. Original P1 right becomes\
+    \ left."
+hole_diameter_mm: 3.2
+id: electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+identity_evidence: Selected module alone, G6. Blue HJduino PCB with four small corner
+    bores, three larger openings in a vertical line and a 3362 trimmer. Distinct from
+    the existing TDS, pH and conductive water level carriers. Exclude separate probe
+    and cable packages.
+intake_queue_id: N199
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Probe strip
+        label_edge: right
+        location_basis: G3 bent probe strip, V square
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 37.7
+        - 9.51
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - V
+        - T
+        - G
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Signal connector
+        label_edge: left
+        location_basis: G3 shroud projected from rear
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 4.58
+        - 8.06
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - GND
+        - V5
+        - D
+        - A
+    kind: mixed
+    mask: Blue
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four corner holes plus three vertically aligned cutouts.
+    numbering: Local positions in physical order.
+    orientation: G6 rotated 180 degrees. P2 right and P1 left. Read rows downward.
+    pin_descriptions:
+        A: Analogue output
+        D: Threshold, active low
+        G: Probe ground candidate
+        GND: Supply return
+        T: Probe signal, verify
+        V: Probe supply, verify
+        V5: Supply marked +5
+    pin_names:
+        GND: G
+        V5: V
+    pinout_note: Check probe roles, keyed cable, trip threshold and output range.
+    placement: G6 rotated 180 degrees. P2 right and P1 left. Read rows downward.
+    row_order: J1 is P2 and J2 is P1. V T G and G V D A from top.
+    survey:
+    -   - Interface
+        - HJduino
+    -   - Threshold
+        - 3362 adjust
+    -   - L1
+        - Threshold indicator
+    -   - Signal
+        - Analogue and digital
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts: []
+    item: '1005009317379325'
+    observations:
+    - G6 and D1 show an MCP6002-like code on an eight-lead device, L1 and L2, left
+        bent P2 pins and right white P1 socket. G3 rear confirms AOUT DOUT +5 GND
+        with square AOUT pad.
+    - Seller describes potentiometer adjustment and an active-low threshold event
+        on DOUT. No calibrated turbidity transfer function established.
+    selected_variant: module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Linked PDF saved separately through the listing.
+    store: SUNMINDS Electronic Store
+md5: 4b362b98c3b6a0fa352e11c41405124a
+md5_10: 4b362b98c3
+md5_10_upper: 4B362B98C3
+md5_5: 4b362
+md5_5_upper: 4B362
+md5_6: 4b362b
+md5_6_alpha: 2xnajs
+md5_6_alpha_legacy: 2xnaj
+md5_6_alpha_upper: 2XNAJS
+md5_6_upper: 4B362B
+mounting_holes:
+-   - 17.5
+    - -9.32
+-   - -18.05
+    - -9.32
+-   - 17.5
+    - 9.3
+-   - -18.05
+    - 9.3
+name: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino Blue Pcb
+    Aliexpress
+name_no_size: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino Blue Pcb
+    Aliexpress
+name_no_type: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino Blue Pcb
+    Aliexpress
+name_proper: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino Blue Pcb
+    Aliexpress
+name_space: electronic breakout sensor liquid turbidity optical hjduino blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID TURBIDITY OPTICAL HJDUINO BLUE PCB ALIEXPRESS
+observed_interface:
+    P1:
+    - A
+    - D
+    - V
+    - G
+    P1_reverse_legends:
+    - AOUT
+    - DOUT
+    - '+5'
+    - GND
+    P2:
+    - G
+    - T
+    - V
+    orientation: Component side with P2 left. Both groups top to bottom. Mirror G3
+        rear horizontally.
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: enroll rally tower manual
+            bip_39_4_word_underscore: enroll_rally_tower_manual
+            breakout_outline:
+                cutouts:
+                -   center:
+                    - 10.75
+                    - 20.04
+                    diameter: 5.3
+                -   center:
+                    - 10.75
+                    - 11.92
+                    diameter: 5.3
+                -   center:
+                    - 10.75
+                    - 3.79
+                    diameter: 5.3
+                outer:
+                -   - 39.8
+                    - 24
+                -   - 1
+                    - 24
+                -   - 0
+                    - 23
+                -   - 0
+                    - 0.8
+                -   - 0.8
+                    - 0
+                -   - 39.85
+                    - 0
+                -   - 41
+                    - 1
+                -   - 41
+                    - 22.8
+            breakout_pcb_height: 24
+            breakout_pcb_width: 41
+            components:
+            -   item: Probe strip
+                marking: P2 right angle 3P
+                quantity: 1
+                status: unmatched
+            -   item: Signal connector
+                marking: P1 white shrouded 4P
+                quantity: 1
+                status: unmatched
+            -   item: Amplifier
+                marking: MCP6002 likely, suffix unclear
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: '3362'
+                quantity: 1
+                status: unmatched
+            -   item: Indicators
+                marking: L1 L2
+                quantity: 2
+                status: unmatched
+            -   item: Resistors
+                marking: 472 391 103 103 101 180 and three 102
+                quantity: 9
+                status: unmatched
+            -   item: Capacitors
+                marking: 104 per silk
+                quantity: 3
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Optical turbidity probe interface with analogue and digital
+                outputs, an adjustable threshold and two indicators.
+            directory: parts\electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+            electronics:
+                function: Optical turbidity probe interface with analogue and digital
+                    outputs, an adjustable threshold and two indicators.
+                matching_notes: G3 spans 64 and 97 px consistent with nominal 2.54.
+                    P1 2.5 possible. No exact housing match.
+                placement_assumption: G6 rotated 180 degrees. P2 right and P1 left.
+                    Read rows downward.
+                unknowns: Check probe roles, keyed cable, trip threshold and output
+                    range.
+            geometry_evidence: "Selected G6 arrows and D1 give 41 \xD7 24 mm PCB,\
+                \ 48 mm across projecting connectors. Four smaller corner holes and\
+                \ three larger openings. Seller nominal without tolerance. G3 rear\
+                \ reflected. Small openings 40 px or 3.2 mm. Larger circles about\
+                \ 67 px clear. Separate cutouts, purpose unknown. Bevels 0.8 to 1.2\
+                \ mm estimated from G6. Assumed 1.6 mm laminate. P2 tips about 4.7\
+                \ mm out, P1 body about 3 mm. Study rotated 180 degrees relative to\
+                \ registration for label clearance. G6 overhangs follow the connector.\
+                \ Original P1 right becomes left."
+            hole_diameter_mm: 3.2
+            identity_evidence: Selected module alone, G6. Blue HJduino PCB with four
+                small corner bores, three larger openings in a vertical line and a
+                3362 trimmer. Distinct from the existing TDS, pH and conductive water
+                level carriers. Exclude separate probe and cable packages.
+            intake_queue_id: N199
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Probe strip
+                    label_edge: right
+                    location_basis: G3 bent probe strip, V square
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 37.7
+                    - 9.51
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - V
+                    - T
+                    - G
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Signal connector
+                    label_edge: left
+                    location_basis: G3 shroud projected from rear
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 4.58
+                    - 8.06
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - GND
+                    - V5
+                    - D
+                    - A
+                kind: mixed
+                mask: Blue
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four corner holes plus three vertically aligned cutouts.
+                numbering: Local positions in physical order.
+                orientation: G6 rotated 180 degrees. P2 right and P1 left. Read rows
+                    downward.
+                pin_descriptions:
+                    A: Analogue output
+                    D: Threshold, active low
+                    G: Probe ground candidate
+                    GND: Supply return
+                    T: Probe signal, verify
+                    V: Probe supply, verify
+                    V5: Supply marked +5
+                pin_names:
+                    GND: G
+                    V5: V
+                pinout_note: Check probe roles, keyed cable, trip threshold and output
+                    range.
+                placement: G6 rotated 180 degrees. P2 right and P1 left. Read rows
+                    downward.
+                row_order: J1 is P2 and J2 is P1. V T G and G V D A from top.
+                survey:
+                -   - Interface
+                    - HJduino
+                -   - Threshold
+                    - 3362 adjust
+                -   - L1
+                    - Threshold indicator
+                -   - Signal
+                    - Analogue and digital
+            listing_review:
+                checked: '2026-12-29'
+                conflicts: []
+                item: '1005009317379325'
+                observations:
+                - G6 and D1 show an MCP6002-like code on an eight-lead device, L1
+                    and L2, left bent P2 pins and right white P1 socket. G3 rear confirms
+                    AOUT DOUT +5 GND with square AOUT pad.
+                - Seller describes potentiometer adjustment and an active-low threshold
+                    event on DOUT. No calibrated turbidity transfer function established.
+                selected_variant: module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Linked PDF saved separately through
+                    the listing.
+                store: SUNMINDS Electronic Store
+            md5: 4b362b98c3b6a0fa352e11c41405124a
+            md5_6_alpha: 2xnajs
+            md5_6_alpha_legacy: 2xnaj
+            md5_6_alpha_upper: 2XNAJS
+            mounting_holes:
+            -   - 17.5
+                - -9.32
+            -   - -18.05
+                - -9.32
+            -   - 17.5
+                - 9.3
+            -   - -18.05
+                - 9.3
+            name: electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Liquid Turbidity Optical Hjduino
+                Blue Pcb Aliexpress
+            name_space: electronic breakout sensor liquid turbidity optical hjduino
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID TURBIDITY OPTICAL HJDUINO
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                P1:
+                - A
+                - D
+                - V
+                - G
+                P1_reverse_legends:
+                - AOUT
+                - DOUT
+                - '+5'
+                - GND
+                P2:
+                - G
+                - T
+                - V
+                orientation: Component side with P2 left. Both groups top to bottom.
+                    Mirror G3 rear horizontally.
+            open_questions:
+            - Check probe roles and keyed orientation, IC suffix, signal ranges, calibration,
+                opening diameters and centres, edge bevels and connector overhang.
+            part_number_aliexpress: '1005009317379325'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 166
+                    - 248
+                    - 691
+                    - 552
+                    error_px: 2
+                    face: rear
+                    image: G3 rear native 800 rotated 180 degrees before measuring
+                    option: module
+                    points_px:
+                        C1:
+                        - 553
+                        - 502
+                        C2:
+                        - 553
+                        - 399
+                        C3:
+                        - 553
+                        - 296
+                        H1:
+                        - 205
+                        - 519
+                        H2:
+                        - 660
+                        - 519
+                        H3:
+                        - 205
+                        - 282
+                        H4:
+                        - 659
+                        - 282
+                        J1.1:
+                        - 208
+                        - 369
+                        J1.2:
+                        - 208
+                        - 400
+                        J1.3:
+                        - 208
+                        - 433
+                        J2.1:
+                        - 632
+                        - 349
+                        J2.2:
+                        - 632
+                        - 382
+                        J2.3:
+                        - 632
+                        - 414
+                        J2.4:
+                        - 632
+                        - 446
+                    size_mm:
+                    - 41
+                    - 24
+                    source: G6 bare dimensions. Reflect horizontally with P1 left
+                        in raw view.
+                    straight_on: true
+            seller_manual:
+                status: Generic electronics manual, no carrier-specific data used.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S22cb231b7444441a845efa7a2a3b98e8w.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005009317379325.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - P1
+                    - ivory
+                    - 0.8
+                    - 11.7
+                    - 0
+                    - 7.2
+                    - 12.8
+                    - 6
+                -   - P2
+                    - charcoal
+                    - 38
+                    - 12
+                    - 0
+                    - 2.54
+                    - 7.62
+                    - 2.55
+                -   - Trim
+                    - charcoal
+                    - 30.7
+                    - 12.06
+                    - 0
+                    - 7.2
+                    - 7.2
+                    - 5
+                -   - IC
+                    - charcoal
+                    - 23.2
+                    - 13.2
+                    - 0
+                    - 5
+                    - 3.9
+                    - 1.6
+                -   - L1
+                    - ivory
+                    - 24.5
+                    - 4.1
+                    - 0
+                    - 3
+                    - 1.5
+                    - 0.8
+                -   - L2
+                    - ivory
+                    - 24.5
+                    - 1.1
+                    - 0
+                    - 3
+                    - 1.5
+                    - 0.8
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - SUNMINDS Electronic Store module selected. G6 Sea4a5fb9891 repeated
+                    D1 S1a5760a3d60. G3 Sf9deea23482 rear. Five panels and generic
+                    manual match. Seller L1 indicates threshold and DOUT goes low.
+                    No calibration supplied.
+                - G6 HJduino, MCP6002-like eight-lead IC, 3362, L1 L2. Left P2 G T
+                    V and right P1 A D V G. G3 mirrored rear gives square AOUT top,
+                    square probe V bottom. Do not substitute kit.
+                option: module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: liquid
+            taxonomy_5: turbidity
+            taxonomy_6: optical
+            taxonomy_7: hjduino
+            taxonomy_8: blue_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: HJduino turbidity sensor interface
+            url_chat: ''
+            variant: module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005009317379325.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress
+open_questions:
+- Check probe roles and keyed orientation, IC suffix, signal ranges, calibration,
+    opening diameters and centres, edge bevels and connector overhang.
+part_number_aliexpress: '1005009317379325'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 166
+        - 248
+        - 691
+        - 552
+        error_px: 2
+        face: rear
+        image: G3 rear native 800 rotated 180 degrees before measuring
+        option: module
+        points_px:
+            C1:
+            - 553
+            - 502
+            C2:
+            - 553
+            - 399
+            C3:
+            - 553
+            - 296
+            H1:
+            - 205
+            - 519
+            H2:
+            - 660
+            - 519
+            H3:
+            - 205
+            - 282
+            H4:
+            - 659
+            - 282
+            J1.1:
+            - 208
+            - 369
+            J1.2:
+            - 208
+            - 400
+            J1.3:
+            - 208
+            - 433
+            J2.1:
+            - 632
+            - 349
+            J2.2:
+            - 632
+            - 382
+            J2.3:
+            - 632
+            - 414
+            J2.4:
+            - 632
+            - 446
+        size_mm:
+        - 41
+        - 24
+        source: G6 bare dimensions. Reflect horizontally with P1 left in raw view.
+        straight_on: true
+seller_manual:
+    status: Generic electronics manual, no carrier-specific data used.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S22cb231b7444441a845efa7a2a3b98e8w.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005009317379325.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - P1
+        - ivory
+        - 0.8
+        - 11.7
+        - 0
+        - 7.2
+        - 12.8
+        - 6
+    -   - P2
+        - charcoal
+        - 38
+        - 12
+        - 0
+        - 2.54
+        - 7.62
+        - 2.55
+    -   - Trim
+        - charcoal
+        - 30.7
+        - 12.06
+        - 0
+        - 7.2
+        - 7.2
+        - 5
+    -   - IC
+        - charcoal
+        - 23.2
+        - 13.2
+        - 0
+        - 5
+        - 3.9
+        - 1.6
+    -   - L1
+        - ivory
+        - 24.5
+        - 4.1
+        - 0
+        - 3
+        - 1.5
+        - 0.8
+    -   - L2
+        - ivory
+        - 24.5
+        - 1.1
+        - 0
+        - 3
+        - 1.5
+        - 0.8
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - SUNMINDS Electronic Store module selected. G6 Sea4a5fb9891 repeated D1 S1a5760a3d60.
+        G3 Sf9deea23482 rear. Five panels and generic manual match. Seller L1 indicates
+        threshold and DOUT goes low. No calibration supplied.
+    - G6 HJduino, MCP6002-like eight-lead IC, 3362, L1 L2. Left P2 G T V and right
+        P1 A D V G. G3 mirrored rear gives square AOUT top, square probe V bottom.
+        Do not substitute kit.
+    option: module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: liquid
+taxonomy_4_capital: Liquid
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: li
+taxonomy_4_length_3: liq
+taxonomy_4_length_4: liqu
+taxonomy_4_length_5: liqui
+taxonomy_4_upper: LIQUID
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LI
+taxonomy_4_upper_length_3: LIQ
+taxonomy_4_upper_length_4: LIQU
+taxonomy_4_upper_length_5: LIQUI
+taxonomy_5: turbidity
+taxonomy_5_capital: Turbidity
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: tu
+taxonomy_5_length_3: tur
+taxonomy_5_length_4: turb
+taxonomy_5_length_5: turbi
+taxonomy_5_upper: TURBIDITY
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TU
+taxonomy_5_upper_length_3: TUR
+taxonomy_5_upper_length_4: TURB
+taxonomy_5_upper_length_5: TURBI
+taxonomy_6: optical
+taxonomy_6_capital: Optical
+taxonomy_6_first_letter: o
+taxonomy_6_first_letter_upper: O
+taxonomy_6_length_1: o
+taxonomy_6_length_2: op
+taxonomy_6_length_3: opt
+taxonomy_6_length_4: opti
+taxonomy_6_length_5: optic
+taxonomy_6_upper: OPTICAL
+taxonomy_6_upper_length_1: O
+taxonomy_6_upper_length_2: OP
+taxonomy_6_upper_length_3: OPT
+taxonomy_6_upper_length_4: OPTI
+taxonomy_6_upper_length_5: OPTIC
+taxonomy_7: hjduino
+taxonomy_7_capital: Hjduino
+taxonomy_7_first_letter: h
+taxonomy_7_first_letter_upper: H
+taxonomy_7_length_1: h
+taxonomy_7_length_2: hj
+taxonomy_7_length_3: hjd
+taxonomy_7_length_4: hjdu
+taxonomy_7_length_5: hjdui
+taxonomy_7_upper: HJDUINO
+taxonomy_7_upper_length_1: H
+taxonomy_7_upper_length_2: HJ
+taxonomy_7_upper_length_3: HJD
+taxonomy_7_upper_length_4: HJDU
+taxonomy_7_upper_length_5: HJDUI
+taxonomy_8: blue_pcb
+taxonomy_8_capital: Blue Pcb
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_PCB
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: ''
+thickness_mm: 1.6
+title: HJduino turbidity sensor interface
+url_chat: ''
+variant: module
+webpage_aliexpress: https://www.aliexpress.com/item/1005009317379325.html

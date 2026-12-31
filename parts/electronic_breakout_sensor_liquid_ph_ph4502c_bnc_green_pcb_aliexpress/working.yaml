@@ -1,0 +1,1118 @@
+bip_39_2_word_array:
+- able
+- excuse
+bip_39_2_word_no_space: ableexcuse
+bip_39_2_word_space: able excuse
+bip_39_2_word_underscore: able_excuse
+bip_39_3_word_array:
+- able
+- excuse
+- cupboard
+bip_39_3_word_no_space: ableexcusecupboard
+bip_39_3_word_space: able excuse cupboard
+bip_39_3_word_underscore: able_excuse_cupboard
+bip_39_4_word_array:
+- able
+- excuse
+- cupboard
+- work
+bip_39_4_word_no_space: ableexcusecupboardwork
+bip_39_4_word_space: able excuse cupboard work
+bip_39_4_word_underscore: able_excuse_cupboard_work
+bip_39_full_array:
+- able
+- excuse
+- cupboard
+- work
+- soon
+- asthma
+- field
+- oil
+- jungle
+- stuff
+- work
+- outer
+bip_39_full_no_space: ableexcusecupboardworksoonasthmafieldoiljunglestuffworkouter
+bip_39_full_space: able excuse cupboard work soon asthma field oil jungle stuff work
+    outer
+bip_39_full_underscore: able_excuse_cupboard_work_soon_asthma_field_oil_jungle_stuff_work_outer
+breakout_pcb_height: 32
+breakout_pcb_width: 42
+components:
+-   item: Header
+    marking: Six male right-angle pins
+    quantity: 1
+    status: unmatched
+-   item: BNC jack
+    marking: Threaded body and five solder joints
+    quantity: 1
+    status: unmatched
+-   item: Trimmer
+    marking: W103
+    quantity: 2
+    status: unmatched
+-   item: Eight lead IC
+    marking: Codes unclear, analog conditioning likely
+    quantity: 3
+    status: unmatched
+-   item: Three lead package
+    marking: Between controls
+    quantity: 1
+    status: unmatched
+-   item: Disc
+    marking: Black, temperature element candidate
+    quantity: 1
+    status: unmatched
+-   item: LED candidate
+    marking: White chip packages
+    quantity: 2
+    status: unmatched
+-   item: Chip passives
+    marking: Assorted, values unresolved
+    quantity: 1
+    status: unmatched
+-   item: Solder lands
+    marking: BNC square rear joints, extents estimated
+    quantity: 5
+    status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+    relative to centre, Y up.
+corner_radius_mm: 0
+description: Green electrode interface with panel-mount BNC socket and two adjustment
+    trimmers. The detachable pH probe is outside the board study.
+directory: parts/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+electronics:
+    function: Green electrode interface with panel-mount BNC socket and two adjustment
+        trimmers. The detachable pH probe is outside the board study.
+    matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_6_pin
+        and long version unresolved. No local BNC candidate. Two square joint pairs
+        surround one central joint.
+    placement_assumption: BNC left, trimmers at top. Header projects right.
+    unknowns: Confirm V+, temperature function, ground roles and jack continuity.
+geometry_evidence: Matched ThinkRobotics nominal PCB extent. 153 px over five gaps
+    implies 2.52 mm, use nominal 2.54. G5 lower bores about 26 px on 650 px preview
+    vs 300 px centre separation, giving 3.1 mm. G5 lower mounting span about 85 percent
+    of PCB width as in comparison. Screw centres used for hidden bores. Right angle
+    pins project about 6 mm, BNC about 20 mm. Assume sharp corners and 1.6 mm board.
+hole_diameter_mm: 3.1
+id: electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+id_no_class: electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+id_no_size: electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+id_no_type: electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+identity_evidence: Single pictured kit. Title and seller description identify PH4502C.
+    Gallery 5 shows BNC on left, two W103 trimmers above and six-pin right-angle header
+    on right. No comparable BNC pH board in the catalogue.
+intake_queue_id: N167
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Header
+        label_edge: right
+        location_basis: Right-angle header, rear joints, projected to front.
+        location_only: true
+        marker_mm: 1
+        pad1_mm:
+        - 40.47
+        - 9.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - V+
+        - G1
+        - G2
+        - Po
+        - Do
+        - To
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.65
+        - 10.07
+        pads:
+        - 1
+        pitch_mm: 2.4
+        ref: J2
+        signals:
+        - SH1
+        size_mm:
+        - 2.4
+        - 2.4
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: top
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 9.9
+        - 10.07
+        pads:
+        - 1
+        pitch_mm: 2.4
+        ref: J3
+        signals:
+        - SH2
+        size_mm:
+        - 2.4
+        - 2.4
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: left
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 5.69
+        - 14.15
+        pads:
+        - 1
+        pitch_mm: 2.4
+        ref: J4
+        signals:
+        - PROBE
+        size_mm:
+        - 2.4
+        - 2.4
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 1.65
+        - 18.35
+        pads:
+        - 1
+        pitch_mm: 2.4
+        ref: J5
+        signals:
+        - SH3
+        size_mm:
+        - 2.4
+        - 2.4
+    -   angle: 0
+        direction: 1
+        family: solder_land
+        id: study_solder_land
+        label_edge: bottom
+        location_only: true
+        outline: rect
+        pad1_mm:
+        - 9.9
+        - 18.35
+        pads:
+        - 1
+        pitch_mm: 2.4
+        ref: J6
+        signals:
+        - SH4
+        size_mm:
+        - 2.4
+        - 2.4
+    kind: mixed
+    land_location_note: J2 to J6 approximate square joint extents on reverse, projected
+        once. No claim of electrical continuity.
+    mask: Green
+    model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+    mounting_note: Four corner fixings. Check diameter, insulation and hardware clearance.
+    numbering: Local positions in physical order.
+    orientation: BNC left, trimmers at top. Header projects right.
+    pin_descriptions:
+        Do: Limit comparator output
+        G1: Upper ground, verify return
+        G2: Lower ground, verify return
+        PROBE: Probe centre input candidate
+        Po: Analog pH output
+        SH1: Upper outer shell lug candidate
+        SH2: Upper inner shell lug candidate
+        SH3: Lower outer shell lug candidate
+        SH4: Lower inner shell lug candidate
+        To: Temperature output candidate
+        V+: Supply input, verify voltage
+    pin_names:
+        G1: G
+        G2: G
+    pinout_note: Confirm V+, temperature function, ground roles and jack continuity.
+    placement: BNC left, trimmers at top. Header projects right.
+    row_order: J1 top down. J2 to J6 are rear lands of one BNC viewed through front.
+    survey:
+    -   - Header
+        - Right angle, six pins
+    -   - Input
+        - BNC probe
+    -   - Controls
+        - Offset and threshold likely
+    -   - Scale
+        - Comparison estimate
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Seller warns that batch markings may differ. No clear rear view or readable
+        IC codes.
+    item: '1005012842330749'
+    observations:
+    - Gallery 3 confirms the board and probe set. Gallery 4 shows the probe alone.
+        Gallery 5 shows four corner mounting holes, three eight-lead packages and
+        a black disc near header.
+    selected_variant: Single pictured module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Benni makeu online Store
+md5: 0049e0d77eccf41c157cce791af3f64e
+md5_10: 0049e0d77e
+md5_10_upper: 0049E0D77E
+md5_5: 0049e
+md5_5_upper: 0049E
+md5_6: 0049e0
+md5_6_alpha: elcyzr
+md5_6_alpha_legacy: elc
+md5_6_alpha_upper: ELCYZR
+md5_6_upper: 0049E0
+mounting_holes:
+-   - -17.75
+    - 12.9
+-   - 17.85
+    - 12.9
+-   - -17.75
+    - -12.65
+-   - 17.85
+    - -12.65
+name: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb Aliexpress
+name_no_class: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb Aliexpress
+name_no_size: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb Aliexpress
+name_no_type: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb Aliexpress
+name_proper: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb Aliexpress
+name_space: electronic breakout sensor liquid ph ph4502c bnc green pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID PH PH4502C BNC GREEN PCB ALIEXPRESS
+observed_interface:
+    left: BNC jack for probe
+    reference: Gallery 5 component side with trimmers above
+    right: Six right-angle male pins, sequence unresolved
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: able excuse cupboard work
+            bip_39_4_word_underscore: able_excuse_cupboard_work
+            breakout_pcb_height: 32
+            breakout_pcb_width: 42
+            components:
+            -   item: Header
+                marking: Six male right-angle pins
+                quantity: 1
+                status: unmatched
+            -   item: BNC jack
+                marking: Threaded body and five solder joints
+                quantity: 1
+                status: unmatched
+            -   item: Trimmer
+                marking: W103
+                quantity: 2
+                status: unmatched
+            -   item: Eight lead IC
+                marking: Codes unclear, analog conditioning likely
+                quantity: 3
+                status: unmatched
+            -   item: Three lead package
+                marking: Between controls
+                quantity: 1
+                status: unmatched
+            -   item: Disc
+                marking: Black, temperature element candidate
+                quantity: 1
+                status: unmatched
+            -   item: LED candidate
+                marking: White chip packages
+                quantity: 2
+                status: unmatched
+            -   item: Chip passives
+                marking: Assorted, values unresolved
+                quantity: 1
+                status: unmatched
+            -   item: Solder lands
+                marking: BNC square rear joints, extents estimated
+                quantity: 5
+                status: unmatched
+            coordinate_system: Component side in mm from upper left, Y down. Mounting
+                centres relative to centre, Y up.
+            corner_radius_mm: 0
+            description: Green electrode interface with panel-mount BNC socket and
+                two adjustment trimmers. The detachable pH probe is outside the board
+                study.
+            directory: parts\electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+            electronics:
+                function: Green electrode interface with panel-mount BNC socket and
+                    two adjustment trimmers. The detachable pH probe is outside the
+                    board study.
+                matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_6_pin
+                    and long version unresolved. No local BNC candidate. Two square
+                    joint pairs surround one central joint.
+                placement_assumption: BNC left, trimmers at top. Header projects right.
+                unknowns: Confirm V+, temperature function, ground roles and jack
+                    continuity.
+            geometry_evidence: Matched ThinkRobotics nominal PCB extent. 153 px over
+                five gaps implies 2.52 mm, use nominal 2.54. G5 lower bores about
+                26 px on 650 px preview vs 300 px centre separation, giving 3.1 mm.
+                G5 lower mounting span about 85 percent of PCB width as in comparison.
+                Screw centres used for hidden bores. Right angle pins project about
+                6 mm, BNC about 20 mm. Assume sharp corners and 1.6 mm board.
+            hole_diameter_mm: 3.1
+            identity_evidence: Single pictured kit. Title and seller description identify
+                PH4502C. Gallery 5 shows BNC on left, two W103 trimmers above and
+                six-pin right-angle header on right. No comparable BNC pH board in
+                the catalogue.
+            intake_queue_id: N167
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Header
+                    label_edge: right
+                    location_basis: Right-angle header, rear joints, projected to
+                        front.
+                    location_only: true
+                    marker_mm: 1
+                    pad1_mm:
+                    - 40.47
+                    - 9.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - V+
+                    - G1
+                    - G2
+                    - Po
+                    - Do
+                    - To
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.65
+                    - 10.07
+                    pads:
+                    - 1
+                    pitch_mm: 2.4
+                    ref: J2
+                    signals:
+                    - SH1
+                    size_mm:
+                    - 2.4
+                    - 2.4
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: top
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 9.9
+                    - 10.07
+                    pads:
+                    - 1
+                    pitch_mm: 2.4
+                    ref: J3
+                    signals:
+                    - SH2
+                    size_mm:
+                    - 2.4
+                    - 2.4
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: left
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 5.69
+                    - 14.15
+                    pads:
+                    - 1
+                    pitch_mm: 2.4
+                    ref: J4
+                    signals:
+                    - PROBE
+                    size_mm:
+                    - 2.4
+                    - 2.4
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 1.65
+                    - 18.35
+                    pads:
+                    - 1
+                    pitch_mm: 2.4
+                    ref: J5
+                    signals:
+                    - SH3
+                    size_mm:
+                    - 2.4
+                    - 2.4
+                -   angle: 0
+                    direction: 1
+                    family: solder_land
+                    id: study_solder_land
+                    label_edge: bottom
+                    location_only: true
+                    outline: rect
+                    pad1_mm:
+                    - 9.9
+                    - 18.35
+                    pads:
+                    - 1
+                    pitch_mm: 2.4
+                    ref: J6
+                    signals:
+                    - SH4
+                    size_mm:
+                    - 2.4
+                    - 2.4
+                kind: mixed
+                land_location_note: J2 to J6 approximate square joint extents on reverse,
+                    projected once. No claim of electrical continuity.
+                mask: Green
+                model_note: Drawing only. Verify footprint, drills and clearance on
+                    a sample.
+                mounting_note: Four corner fixings. Check diameter, insulation and
+                    hardware clearance.
+                numbering: Local positions in physical order.
+                orientation: BNC left, trimmers at top. Header projects right.
+                pin_descriptions:
+                    Do: Limit comparator output
+                    G1: Upper ground, verify return
+                    G2: Lower ground, verify return
+                    PROBE: Probe centre input candidate
+                    Po: Analog pH output
+                    SH1: Upper outer shell lug candidate
+                    SH2: Upper inner shell lug candidate
+                    SH3: Lower outer shell lug candidate
+                    SH4: Lower inner shell lug candidate
+                    To: Temperature output candidate
+                    V+: Supply input, verify voltage
+                pin_names:
+                    G1: G
+                    G2: G
+                pinout_note: Confirm V+, temperature function, ground roles and jack
+                    continuity.
+                placement: BNC left, trimmers at top. Header projects right.
+                row_order: J1 top down. J2 to J6 are rear lands of one BNC viewed
+                    through front.
+                survey:
+                -   - Header
+                    - Right angle, six pins
+                -   - Input
+                    - BNC probe
+                -   - Controls
+                    - Offset and threshold likely
+                -   - Scale
+                    - Comparison estimate
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Seller warns that batch markings may differ. No clear rear view
+                    or readable IC codes.
+                item: '1005012842330749'
+                observations:
+                - Gallery 3 confirms the board and probe set. Gallery 4 shows the
+                    probe alone. Gallery 5 shows four corner mounting holes, three
+                    eight-lead packages and a black disc near header.
+                selected_variant: Single pictured module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Benni makeu online Store
+            md5: 0049e0d77eccf41c157cce791af3f64e
+            md5_6_alpha: elcyzr
+            md5_6_alpha_legacy: elc
+            md5_6_alpha_upper: ELCYZR
+            mounting_holes:
+            -   - -17.75
+                - 12.9
+            -   - 17.85
+                - 12.9
+            -   - -17.75
+                - -12.65
+            -   - 17.85
+                - -12.65
+            name: electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+            name_proper: Electronic Breakout Sensor Liquid Ph Ph4502C Bnc Green Pcb
+                Aliexpress
+            name_space: electronic breakout sensor liquid ph ph4502c bnc green pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT SENSOR LIQUID PH PH4502C BNC GREEN PCB
+                ALIEXPRESS
+            observed_interface:
+                left: BNC jack for probe
+                reference: Gallery 5 component side with trimmers above
+                right: Six right-angle male pins, sequence unresolved
+            open_questions:
+            - Obtain header legend and signal assignments, component codes, side and
+                rear views, board outline and thickness, fixing hole geometry, BNC
+                overhang and trimmer height.
+            part_number_aliexpress: '1005012842330749'
+            photo_metrology:
+                views:
+                -   bounds_px:
+                    - 165
+                    - 538
+                    - 675
+                    - 927
+                    error_px: 5
+                    face: rear
+                    image: ThinkRobotics ff63777869e6 1000 square lower panel
+                    option: Single pictured module
+                    points_px:
+                        H1:
+                        - 635
+                        - 576
+                        H2:
+                        - 204
+                        - 576
+                        H3:
+                        - 635
+                        - 887
+                        H4:
+                        - 204
+                        - 883
+                        J1.1:
+                        - 184
+                        - 653
+                        J1.2:
+                        - 184
+                        - 683
+                        J1.3:
+                        - 184
+                        - 713
+                        J1.4:
+                        - 184
+                        - 744
+                        J1.5:
+                        - 184
+                        - 775
+                        J1.6:
+                        - 184
+                        - 806
+                        J2.1:
+                        - 655
+                        - 660
+                        J3.1:
+                        - 555
+                        - 660
+                        J4.1:
+                        - 606
+                        - 710
+                        J5.1:
+                        - 655
+                        - 761
+                        J6.1:
+                        - 555
+                        - 761
+                    rows:
+                        J1:
+                            axis: y
+                            points:
+                            - J1.1
+                            - J1.2
+                            - J1.3
+                            - J1.4
+                            - J1.5
+                            - J1.6
+                    size_mm:
+                    - 42
+                    - 32
+                    source: PH-4502C rear with trimmers above, fastener centres estimated
+                    straight_on: true
+            sources:
+                listing: https://www.aliexpress.com/item/1005012842330749.html
+            study_geometry:
+                basis: Approximate component centres and envelopes from the cited
+                    views. Heights and contact markers illustrative only.
+                boxes:
+                -   - BNC base
+                    - charcoal
+                    - 5.5
+                    - 14
+                    - 0
+                    - 10.8
+                    - 11.5
+                    - 11
+                -   - Trim L
+                    - charcoal
+                    - 13.6
+                    - 2.55
+                    - 0
+                    - 9.7
+                    - 4.5
+                    - 10
+                -   - Trim R
+                    - charcoal
+                    - 28.8
+                    - 2.55
+                    - 0
+                    - 9.7
+                    - 4.5
+                    - 10
+                -   - TO92
+                    - charcoal
+                    - 20.8
+                    - 2.65
+                    - 0
+                    - 4.2
+                    - 3.4
+                    - 6
+                -   - IC1
+                    - charcoal
+                    - 16.25
+                    - 17.55
+                    - 0
+                    - 5
+                    - 4
+                    - 1.6
+                -   - IC2
+                    - charcoal
+                    - 32.1
+                    - 17.15
+                    - 0
+                    - 5
+                    - 4
+                    - 1.6
+                -   - IC3
+                    - charcoal
+                    - 15.6
+                    - 27.8
+                    - 0
+                    - 4
+                    - 5
+                    - 1.6
+                -   - Disc
+                    - charcoal
+                    - 35
+                    - 26.7
+                    - 0
+                    - 4.5
+                    - 2.1
+                    - 6
+                contact_relief_mm: 0.04
+            study_review:
+                checked: '2026-12-31'
+                evidence:
+                - Benni makeu online Store. Single PH4502C green probe kit. All six
+                    gallery IDs match. G2 has four fasteners. G5 S6afd75fa268 shows
+                    two W103 controls, three ICs, BNC and right angle header. Expanded
+                    text warns of batch variations.
+                - Eleven drawing-only positions. Pin mapping from matching comparison,
+                    no continuity, copper or drill claim.
+                option: Single pictured module
+            supplementary_reviews:
+            -   checked: '2026-12-31'
+                next_check: Check rear, grounds, thermal element and BNC shield on
+                    sample.
+                option: Single pictured module
+                primary: https://www.aliexpress.com/item/1005012842330749.html
+                question: Header order, BNC tails and PCB size
+                sources:
+                -   finding: 42 x 32 x 20 mm listing. 510 x 389 px PCB agrees with
+                        first two dimensions. Right header V+ G G Po Do To. Five square
+                        BNC joints.
+                    match: ThinkRobotics ff63777869e6b96bdc4f90f83670f474e0f901d1_original.jpg
+                        front rotated half turn, rear reflected once. Four holes,
+                        paired W103 with outside screws, three ICs, black disc and
+                        six posts match G5. Diymore rear branding not confirmed on
+                        primary.
+                    status: matched
+                    url: https://thinkrobotics.com/products/ph4502c-ph-meter
+                    use: Use 42 x 32 nominal for estimates. No transfer of branding
+                        or exact ratings.
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: sensor
+            taxonomy_4: liquid
+            taxonomy_5: ph
+            taxonomy_6: ph4502c
+            taxonomy_7: bnc
+            taxonomy_8: green_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: PH4502C pH electrode interface
+            url_chat: ''
+            variant: Single pictured module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012842330749.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress
+open_questions:
+- Obtain header legend and signal assignments, component codes, side and rear views,
+    board outline and thickness, fixing hole geometry, BNC overhang and trimmer height.
+part_number_aliexpress: '1005012842330749'
+photo_metrology:
+    views:
+    -   bounds_px:
+        - 165
+        - 538
+        - 675
+        - 927
+        error_px: 5
+        face: rear
+        image: ThinkRobotics ff63777869e6 1000 square lower panel
+        option: Single pictured module
+        points_px:
+            H1:
+            - 635
+            - 576
+            H2:
+            - 204
+            - 576
+            H3:
+            - 635
+            - 887
+            H4:
+            - 204
+            - 883
+            J1.1:
+            - 184
+            - 653
+            J1.2:
+            - 184
+            - 683
+            J1.3:
+            - 184
+            - 713
+            J1.4:
+            - 184
+            - 744
+            J1.5:
+            - 184
+            - 775
+            J1.6:
+            - 184
+            - 806
+            J2.1:
+            - 655
+            - 660
+            J3.1:
+            - 555
+            - 660
+            J4.1:
+            - 606
+            - 710
+            J5.1:
+            - 655
+            - 761
+            J6.1:
+            - 555
+            - 761
+        rows:
+            J1:
+                axis: y
+                points:
+                - J1.1
+                - J1.2
+                - J1.3
+                - J1.4
+                - J1.5
+                - J1.6
+        size_mm:
+        - 42
+        - 32
+        source: PH-4502C rear with trimmers above, fastener centres estimated
+        straight_on: true
+sources:
+    listing: https://www.aliexpress.com/item/1005012842330749.html
+study_geometry:
+    basis: Approximate component centres and envelopes from the cited views. Heights
+        and contact markers illustrative only.
+    boxes:
+    -   - BNC base
+        - charcoal
+        - 5.5
+        - 14
+        - 0
+        - 10.8
+        - 11.5
+        - 11
+    -   - Trim L
+        - charcoal
+        - 13.6
+        - 2.55
+        - 0
+        - 9.7
+        - 4.5
+        - 10
+    -   - Trim R
+        - charcoal
+        - 28.8
+        - 2.55
+        - 0
+        - 9.7
+        - 4.5
+        - 10
+    -   - TO92
+        - charcoal
+        - 20.8
+        - 2.65
+        - 0
+        - 4.2
+        - 3.4
+        - 6
+    -   - IC1
+        - charcoal
+        - 16.25
+        - 17.55
+        - 0
+        - 5
+        - 4
+        - 1.6
+    -   - IC2
+        - charcoal
+        - 32.1
+        - 17.15
+        - 0
+        - 5
+        - 4
+        - 1.6
+    -   - IC3
+        - charcoal
+        - 15.6
+        - 27.8
+        - 0
+        - 4
+        - 5
+        - 1.6
+    -   - Disc
+        - charcoal
+        - 35
+        - 26.7
+        - 0
+        - 4.5
+        - 2.1
+        - 6
+    contact_relief_mm: 0.04
+study_review:
+    checked: '2026-12-31'
+    evidence:
+    - Benni makeu online Store. Single PH4502C green probe kit. All six gallery IDs
+        match. G2 has four fasteners. G5 S6afd75fa268 shows two W103 controls, three
+        ICs, BNC and right angle header. Expanded text warns of batch variations.
+    - Eleven drawing-only positions. Pin mapping from matching comparison, no continuity,
+        copper or drill claim.
+    option: Single pictured module
+supplementary_reviews:
+-   checked: '2026-12-31'
+    next_check: Check rear, grounds, thermal element and BNC shield on sample.
+    option: Single pictured module
+    primary: https://www.aliexpress.com/item/1005012842330749.html
+    question: Header order, BNC tails and PCB size
+    sources:
+    -   finding: 42 x 32 x 20 mm listing. 510 x 389 px PCB agrees with first two dimensions.
+            Right header V+ G G Po Do To. Five square BNC joints.
+        match: ThinkRobotics ff63777869e6b96bdc4f90f83670f474e0f901d1_original.jpg
+            front rotated half turn, rear reflected once. Four holes, paired W103
+            with outside screws, three ICs, black disc and six posts match G5. Diymore
+            rear branding not confirmed on primary.
+        status: matched
+        url: https://thinkrobotics.com/products/ph4502c-ph-meter
+        use: Use 42 x 32 nominal for estimates. No transfer of branding or exact ratings.
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: sensor
+taxonomy_3_capital: Sensor
+taxonomy_3_first_letter: s
+taxonomy_3_first_letter_upper: S
+taxonomy_3_length_1: s
+taxonomy_3_length_2: se
+taxonomy_3_length_3: sen
+taxonomy_3_length_4: sens
+taxonomy_3_length_5: senso
+taxonomy_3_upper: SENSOR
+taxonomy_3_upper_length_1: S
+taxonomy_3_upper_length_2: SE
+taxonomy_3_upper_length_3: SEN
+taxonomy_3_upper_length_4: SENS
+taxonomy_3_upper_length_5: SENSO
+taxonomy_4: liquid
+taxonomy_4_capital: Liquid
+taxonomy_4_first_letter: l
+taxonomy_4_first_letter_upper: L
+taxonomy_4_length_1: l
+taxonomy_4_length_2: li
+taxonomy_4_length_3: liq
+taxonomy_4_length_4: liqu
+taxonomy_4_length_5: liqui
+taxonomy_4_upper: LIQUID
+taxonomy_4_upper_length_1: L
+taxonomy_4_upper_length_2: LI
+taxonomy_4_upper_length_3: LIQ
+taxonomy_4_upper_length_4: LIQU
+taxonomy_4_upper_length_5: LIQUI
+taxonomy_5: ph
+taxonomy_5_capital: Ph
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: ph
+taxonomy_5_length_3: ph
+taxonomy_5_length_4: ph
+taxonomy_5_length_5: ph
+taxonomy_5_upper: PH
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PH
+taxonomy_5_upper_length_3: PH
+taxonomy_5_upper_length_4: PH
+taxonomy_5_upper_length_5: PH
+taxonomy_6: ph4502c
+taxonomy_6_capital: Ph4502C
+taxonomy_6_first_letter: p
+taxonomy_6_first_letter_upper: P
+taxonomy_6_length_1: p
+taxonomy_6_length_2: ph
+taxonomy_6_length_3: ph4
+taxonomy_6_length_4: ph45
+taxonomy_6_length_5: ph450
+taxonomy_6_upper: PH4502C
+taxonomy_6_upper_length_1: P
+taxonomy_6_upper_length_2: PH
+taxonomy_6_upper_length_3: PH4
+taxonomy_6_upper_length_4: PH45
+taxonomy_6_upper_length_5: PH450
+taxonomy_7: bnc
+taxonomy_7_capital: Bnc
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bn
+taxonomy_7_length_3: bnc
+taxonomy_7_length_4: bnc
+taxonomy_7_length_5: bnc
+taxonomy_7_upper: BNC
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BN
+taxonomy_7_upper_length_3: BNC
+taxonomy_7_upper_length_4: BNC
+taxonomy_7_upper_length_5: BNC
+taxonomy_8: green_pcb
+taxonomy_8_capital: Green Pcb
+taxonomy_8_first_letter: g
+taxonomy_8_first_letter_upper: G
+taxonomy_8_length_1: g
+taxonomy_8_length_2: gr
+taxonomy_8_length_3: gre
+taxonomy_8_length_4: gree
+taxonomy_8_length_5: green
+taxonomy_8_upper: GREEN_PCB
+taxonomy_8_upper_length_1: G
+taxonomy_8_upper_length_2: GR
+taxonomy_8_upper_length_3: GRE
+taxonomy_8_upper_length_4: GREE
+taxonomy_8_upper_length_5: GREEN
+taxonomy_9: ''
+thickness_mm: 1.6
+title: PH4502C pH electrode interface
+url_chat: ''
+variant: Single pictured module
+webpage_aliexpress: https://www.aliexpress.com/item/1005012842330749.html
