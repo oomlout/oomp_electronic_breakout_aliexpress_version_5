@@ -1,0 +1,665 @@
+bip_39_2_word_array:
+- hip
+- punch
+bip_39_2_word_no_space: hippunch
+bip_39_2_word_space: hip punch
+bip_39_2_word_underscore: hip_punch
+bip_39_3_word_array:
+- hip
+- punch
+- almost
+bip_39_3_word_no_space: hippunchalmost
+bip_39_3_word_space: hip punch almost
+bip_39_3_word_underscore: hip_punch_almost
+bip_39_4_word_array:
+- hip
+- punch
+- almost
+- avoid
+bip_39_4_word_no_space: hippunchalmostavoid
+bip_39_4_word_space: hip punch almost avoid
+bip_39_4_word_underscore: hip_punch_almost_avoid
+bip_39_full_array:
+- hip
+- punch
+- almost
+- avoid
+- they
+- tiny
+- clay
+- shell
+- render
+- clump
+- ability
+- report
+bip_39_full_no_space: hippunchalmostavoidtheytinyclayshellrenderclumpabilityreport
+bip_39_full_space: hip punch almost avoid they tiny clay shell render clump ability
+    report
+bip_39_full_underscore: hip_punch_almost_avoid_they_tiny_clay_shell_render_clump_ability_report
+breakout_pcb_height: 38
+breakout_pcb_width: 89.5
+components:
+-   item: Cable contacts
+    marking: BUSY RST DC CS CLK DIN GND VCC
+    quantity: 8
+    status: unmatched
+-   item: Display
+    marking: Waveshare 2.9 inch 296x128
+    quantity: 1
+    status: unmatched
+-   item: Driver board
+    marking: Rev2.1 in seller photograph
+    quantity: 1
+    status: unmatched
+coordinate_system: Display face up, flex recess left; +X right, +Y down. Rear image
+    mirrored to this view.
+corner_radius_mm: 0
+description: "Blue 296\xD7128 display module with a cable connection and selectable\
+    \ three-wire or four-wire SPI."
+directory: parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+electronics:
+    function: Monochrome 296 by 128 e-paper display with SPI driver board.
+    matching_notes: Seller rear photograph shows Rev2.1; manufacturer documents multiple
+        panel generations.
+    placement_assumption: Display on front and cable connector on rear.
+    unknowns: Actual panel generation, cable pin polarity, mounting bores and exact
+        connector position require verification.
+geometry_evidence:
+    reference: Waveshare manual corroborates nominal 89.5 by 38 mm driver board. Rear
+        connector row position estimated from seller gallery 2 and mirrored to the
+        front view; pitch 2 mm from manufacturer connector description. Rectangular
+        outline omits the flex recess. 1.6 mm thickness and square corners are illustrative.
+        Verify holes, recess, actual connector positions and thickness.
+    registration: Seller text and dimensioned panel 1, display face with flex recess
+        at left. Millimetres, tolerances unspecified.
+id: electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+identity_evidence: "Single black and white module. Zoomed gallery 2 reads Waveshare,\
+    \ Rev2.1, 296\xD7128 Pixel. Eight-position cable connector and no GPIO socket,\
+    \ unlike the registered 250\xD7122 HAT."
+intake_queue_id: N046
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: back
+        family: contact_row
+        id: study_contact_row_8
+        inventory_item: Cable contacts
+        label_edge: right
+        location_basis: Rear gallery photo and nominal 2 mm connector pitch. Projected
+            into display-face coordinates, actual joint centres require verification.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 87.5
+        - 11.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        pitch_mm: 2
+        ref: J1
+        signals:
+        - BUSY
+        - RST
+        - DC
+        - CS
+        - CLK
+        - DIN
+        - GND
+        - VCC
+    kind: mixed
+    mask: Blue
+    model_note: Nominal rectangular outline and approximate connector positions. Flex
+        recess and mounting details omitted.
+    mounting_note: Four corner fasteners are visible. Bore sizes and all centre offsets
+        remain unverified, so holes are omitted.
+    numbering: Rear connector top to bottom, projected to front.
+    orientation: Display face up, flex recess left; connector is on rear near right
+        edge.
+    pin_descriptions:
+        BUSY: Busy status output. Confirm polarity for the screen revision.
+        CLK: SPI clock input.
+        CS: SPI chip select, active low.
+        DC: Data or command select.
+        DIN: SPI data input, MOSI.
+        GND: Ground return.
+        RST: External reset input, active low according to seller.
+        VCC: Module supply; verify board revision and supply compatibility.
+    pinout_note: Check connector orientation and panel generation before wiring.
+    placement: Contact markers only, no cable or socket body.
+    row_order: BUSY RST DC CS CLK DIN GND VCC
+    survey:
+    -   - Orientation
+        - Flex at left
+    -   - Screen
+        - 296 x 128
+    -   - Rear cable
+        - Eight positions
+    -   - Scope
+        - Approximate connector
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Brand field cbhioarpd conflicts with board logo. Claimed 0.138 mm pitch does\
+        \ not reproduce stated 66.89 \xD7 29.05 mm display area at 296 \xD7 128."
+    item: '1005007907871888'
+    observations:
+    - BS table maps 1 to 3-line SPI and 0 to 4-line SPI. Seller supplies a PH2.0 8-pin
+        20 cm cable and lists 3.3 or 5 V with translator.
+    - Seller wiki reference www.waveshare.com/wiki/2.9inch_e-Paper_Module. Check version
+        before use.
+    selected_variant: 2.9inch e-Paper Module, black and white
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Raspberry Pi Store
+md5: 6bf5b81b080e09c4ca8e2bb6058800db
+md5_10: 6bf5b81b08
+md5_10_upper: 6BF5B81B08
+md5_5: 6bf5b
+md5_5_upper: 6BF5B
+md5_6: 6bf5b8
+md5_6_alpha: 47nawl
+md5_6_alpha_legacy: 47naw
+md5_6_alpha_upper: 47NAWL
+md5_6_upper: 6BF5B8
+mounting_holes: []
+name: Electronic Breakout Output Display E Paper Spi Waveshare Module 296X128 Monochrome
+    Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display E Paper Spi Waveshare Module 296X128
+    Monochrome Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display E Paper Spi Waveshare Module 296X128
+    Monochrome Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display E Paper Spi Waveshare Module 296X128
+    Monochrome Blue Pcb Aliexpress
+name_proper: Electronic Breakout Output Display E Paper Spi Waveshare Module 296X128
+    Monochrome Blue Pcb Aliexpress
+name_space: electronic breakout output display e paper spi waveshare module 296x128
+    monochrome blue pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY E PAPER SPI WAVESHARE MODULE 296X128
+    MONOCHROME BLUE PCB ALIEXPRESS
+observed_interface:
+    reference: Gallery 2 reverse, white plug left. Functions from seller table.
+    signals:
+        BUSY: Active-high busy output
+        CLK: SPI clock
+        CS: Active-low select
+        DC: High for data, low for command
+        DIN: SPI MOSI
+        GND: Ground
+        RST: Active-low external reset
+        VCC: Module supply
+    top_down: BUSY RST DC CS CLK DIN GND VCC
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: hip punch almost avoid
+            bip_39_4_word_underscore: hip_punch_almost_avoid
+            breakout_pcb_height: 38
+            breakout_pcb_width: 89.5
+            components:
+            -   item: Cable contacts
+                marking: BUSY RST DC CS CLK DIN GND VCC
+                quantity: 8
+                status: unmatched
+            -   item: Display
+                marking: Waveshare 2.9 inch 296x128
+                quantity: 1
+                status: unmatched
+            -   item: Driver board
+                marking: Rev2.1 in seller photograph
+                quantity: 1
+                status: unmatched
+            coordinate_system: Display face up, flex recess left; +X right, +Y down.
+                Rear image mirrored to this view.
+            corner_radius_mm: 0
+            description: "Blue 296\xD7128 display module with a cable connection and\
+                \ selectable three-wire or four-wire SPI."
+            directory: parts\electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+            electronics:
+                function: Monochrome 296 by 128 e-paper display with SPI driver board.
+                matching_notes: Seller rear photograph shows Rev2.1; manufacturer
+                    documents multiple panel generations.
+                placement_assumption: Display on front and cable connector on rear.
+                unknowns: Actual panel generation, cable pin polarity, mounting bores
+                    and exact connector position require verification.
+            geometry_evidence:
+                reference: Waveshare manual corroborates nominal 89.5 by 38 mm driver
+                    board. Rear connector row position estimated from seller gallery
+                    2 and mirrored to the front view; pitch 2 mm from manufacturer
+                    connector description. Rectangular outline omits the flex recess.
+                    1.6 mm thickness and square corners are illustrative. Verify holes,
+                    recess, actual connector positions and thickness.
+                registration: Seller text and dimensioned panel 1, display face with
+                    flex recess at left. Millimetres, tolerances unspecified.
+            identity_evidence: "Single black and white module. Zoomed gallery 2 reads\
+                \ Waveshare, Rev2.1, 296\xD7128 Pixel. Eight-position cable connector\
+                \ and no GPIO socket, unlike the registered 250\xD7122 HAT."
+            intake_queue_id: N046
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: back
+                    family: contact_row
+                    id: study_contact_row_8
+                    inventory_item: Cable contacts
+                    label_edge: right
+                    location_basis: Rear gallery photo and nominal 2 mm connector
+                        pitch. Projected into display-face coordinates, actual joint
+                        centres require verification.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 87.5
+                    - 11.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    pitch_mm: 2
+                    ref: J1
+                    signals:
+                    - BUSY
+                    - RST
+                    - DC
+                    - CS
+                    - CLK
+                    - DIN
+                    - GND
+                    - VCC
+                kind: mixed
+                mask: Blue
+                model_note: Nominal rectangular outline and approximate connector
+                    positions. Flex recess and mounting details omitted.
+                mounting_note: Four corner fasteners are visible. Bore sizes and all
+                    centre offsets remain unverified, so holes are omitted.
+                numbering: Rear connector top to bottom, projected to front.
+                orientation: Display face up, flex recess left; connector is on rear
+                    near right edge.
+                pin_descriptions:
+                    BUSY: Busy status output. Confirm polarity for the screen revision.
+                    CLK: SPI clock input.
+                    CS: SPI chip select, active low.
+                    DC: Data or command select.
+                    DIN: SPI data input, MOSI.
+                    GND: Ground return.
+                    RST: External reset input, active low according to seller.
+                    VCC: Module supply; verify board revision and supply compatibility.
+                pinout_note: Check connector orientation and panel generation before
+                    wiring.
+                placement: Contact markers only, no cable or socket body.
+                row_order: BUSY RST DC CS CLK DIN GND VCC
+                survey:
+                -   - Orientation
+                    - Flex at left
+                -   - Screen
+                    - 296 x 128
+                -   - Rear cable
+                    - Eight positions
+                -   - Scope
+                    - Approximate connector
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Brand field cbhioarpd conflicts with board logo. Claimed 0.138\
+                    \ mm pitch does not reproduce stated 66.89 \xD7 29.05 mm display\
+                    \ area at 296 \xD7 128."
+                item: '1005007907871888'
+                observations:
+                - BS table maps 1 to 3-line SPI and 0 to 4-line SPI. Seller supplies
+                    a PH2.0 8-pin 20 cm cable and lists 3.3 or 5 V with translator.
+                - Seller wiki reference www.waveshare.com/wiki/2.9inch_e-Paper_Module.
+                    Check version before use.
+                selected_variant: 2.9inch e-Paper Module, black and white
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Raspberry Pi Store
+            md5: 6bf5b81b080e09c4ca8e2bb6058800db
+            md5_6_alpha: 47nawl
+            md5_6_alpha_legacy: 47naw
+            md5_6_alpha_upper: 47NAWL
+            mounting_holes: []
+            name: electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display E Paper Spi Waveshare
+                Module 296X128 Monochrome Blue Pcb Aliexpress
+            name_space: electronic breakout output display e paper spi waveshare module
+                296x128 monochrome blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY E PAPER SPI WAVESHARE MODULE
+                296X128 MONOCHROME BLUE PCB ALIEXPRESS
+            observed_interface:
+                reference: Gallery 2 reverse, white plug left. Functions from seller
+                    table.
+                signals:
+                    BUSY: Active-high busy output
+                    CLK: SPI clock
+                    CS: Active-low select
+                    DC: High for data, low for command
+                    DIN: SPI MOSI
+                    GND: Ground
+                    RST: Active-low external reset
+                    VCC: Module supply
+                top_down: BUSY RST DC CS CLK DIN GND VCC
+            open_questions:
+            - Verify drill diameter and all offsets, bottom radii, recess depth and
+                fillets, thickness, flex and cable envelopes, panel generation and
+                manual.
+            outline_observations:
+                hole_count: 4
+                left_recess_length_mm: 16.5
+                left_recess_start_mm: 10.5
+                reference: Panel 1 using top left origin, +x right, +y down.
+                top_right_hole_centre_mm:
+                - 87
+                - 2.5
+                top_right_radius_mm: 1
+            part_number_aliexpress: '1005007907871888'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S333e9ffd73b649e0b007ed91f687e476Q.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005007907871888.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Raspberry Pi Store listing shows the blue Waveshare
+                    296 by 128 black-and-white module, with display flex at left and
+                    four visible corner fasteners. The single product has no variant
+                    selector.
+                option: 2.9inch e-Paper Module, black and white
+            supplementary_reviews:
+            -   checked: '2026-12-29'
+                next_check: Check selected board revision and physical connector joints
+                    and mounting holes against a sample.
+                option: 2.9inch e-Paper Module, black and white
+                primary: https://www.aliexpress.com/item/1005007907871888.html
+                question: Check outline, connector and pixel pitch against the manufacturer.
+                sources:
+                -   finding: Manufacturer gives 89.5 by 38 mm board, 66.89 by 29.05
+                        mm active area, pixel pitch 0.227 by 0.226 mm and a 2 mm pitch
+                        eight-pin cable socket. Screen and driver board revisions
+                        are separate.
+                    match: 2.9 inch 296 by 128 monochrome module, 89.5 by 38 mm driver
+                        board and eight-pin cable. The selected listing shows Rev2.1.
+                    status: matched
+                    url: https://www.waveshare.com/wiki/2.9inch_e-Paper_Module_Manual
+                    use: Outline, cable connector pitch and display geometry corroboration.
+                        Retain seller conflict about 0.138 mm pixel pitch.
+            taxonomy_1: electronic
+            taxonomy_10: monochrome
+            taxonomy_11: blue_pcb
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: e_paper
+            taxonomy_6: spi
+            taxonomy_7: waveshare
+            taxonomy_8: module
+            taxonomy_9: 296x128
+            thickness_mm: 1.6
+            title: Waveshare 2.9 inch monochrome e-Paper Module Rev2.1
+            url_chat: ''
+            variant: 2.9inch e-Paper Module, black and white
+            webpage_aliexpress: https://www.aliexpress.com/item/1005007907871888.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_e_paper_spi_waveshare_module_296x128_monochrome_blue_pcb_aliexpress
+open_questions:
+- Verify drill diameter and all offsets, bottom radii, recess depth and fillets, thickness,
+    flex and cable envelopes, panel generation and manual.
+outline_observations:
+    hole_count: 4
+    left_recess_length_mm: 16.5
+    left_recess_start_mm: 10.5
+    reference: Panel 1 using top left origin, +x right, +y down.
+    top_right_hole_centre_mm:
+    - 87
+    - 2.5
+    top_right_radius_mm: 1
+part_number_aliexpress: '1005007907871888'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S333e9ffd73b649e0b007ed91f687e476Q.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005007907871888.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Raspberry Pi Store listing shows the blue Waveshare 296 by 128
+        black-and-white module, with display flex at left and four visible corner
+        fasteners. The single product has no variant selector.
+    option: 2.9inch e-Paper Module, black and white
+supplementary_reviews:
+-   checked: '2026-12-29'
+    next_check: Check selected board revision and physical connector joints and mounting
+        holes against a sample.
+    option: 2.9inch e-Paper Module, black and white
+    primary: https://www.aliexpress.com/item/1005007907871888.html
+    question: Check outline, connector and pixel pitch against the manufacturer.
+    sources:
+    -   finding: Manufacturer gives 89.5 by 38 mm board, 66.89 by 29.05 mm active
+            area, pixel pitch 0.227 by 0.226 mm and a 2 mm pitch eight-pin cable socket.
+            Screen and driver board revisions are separate.
+        match: 2.9 inch 296 by 128 monochrome module, 89.5 by 38 mm driver board and
+            eight-pin cable. The selected listing shows Rev2.1.
+        status: matched
+        url: https://www.waveshare.com/wiki/2.9inch_e-Paper_Module_Manual
+        use: Outline, cable connector pitch and display geometry corroboration. Retain
+            seller conflict about 0.138 mm pixel pitch.
+taxonomy_1: electronic
+taxonomy_10: monochrome
+taxonomy_10_capital: Monochrome
+taxonomy_10_first_letter: m
+taxonomy_10_first_letter_upper: M
+taxonomy_10_length_1: m
+taxonomy_10_length_2: mo
+taxonomy_10_length_3: mon
+taxonomy_10_length_4: mono
+taxonomy_10_length_5: monoc
+taxonomy_10_upper: MONOCHROME
+taxonomy_10_upper_length_1: M
+taxonomy_10_upper_length_2: MO
+taxonomy_10_upper_length_3: MON
+taxonomy_10_upper_length_4: MONO
+taxonomy_10_upper_length_5: MONOC
+taxonomy_11: blue_pcb
+taxonomy_11_capital: Blue Pcb
+taxonomy_11_first_letter: b
+taxonomy_11_first_letter_upper: B
+taxonomy_11_length_1: b
+taxonomy_11_length_2: bl
+taxonomy_11_length_3: blu
+taxonomy_11_length_4: blue
+taxonomy_11_length_5: blue_
+taxonomy_11_upper: BLUE_PCB
+taxonomy_11_upper_length_1: B
+taxonomy_11_upper_length_2: BL
+taxonomy_11_upper_length_3: BLU
+taxonomy_11_upper_length_4: BLUE
+taxonomy_11_upper_length_5: BLUE_
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: e_paper
+taxonomy_5_capital: E Paper
+taxonomy_5_first_letter: e
+taxonomy_5_first_letter_upper: E
+taxonomy_5_length_1: e
+taxonomy_5_length_2: e_
+taxonomy_5_length_3: e_p
+taxonomy_5_length_4: e_pa
+taxonomy_5_length_5: e_pap
+taxonomy_5_upper: E_PAPER
+taxonomy_5_upper_length_1: E
+taxonomy_5_upper_length_2: E_
+taxonomy_5_upper_length_3: E_P
+taxonomy_5_upper_length_4: E_PA
+taxonomy_5_upper_length_5: E_PAP
+taxonomy_6: spi
+taxonomy_6_capital: Spi
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sp
+taxonomy_6_length_3: spi
+taxonomy_6_length_4: spi
+taxonomy_6_length_5: spi
+taxonomy_6_upper: SPI
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SP
+taxonomy_6_upper_length_3: SPI
+taxonomy_6_upper_length_4: SPI
+taxonomy_6_upper_length_5: SPI
+taxonomy_7: waveshare
+taxonomy_7_capital: Waveshare
+taxonomy_7_first_letter: w
+taxonomy_7_first_letter_upper: W
+taxonomy_7_length_1: w
+taxonomy_7_length_2: wa
+taxonomy_7_length_3: wav
+taxonomy_7_length_4: wave
+taxonomy_7_length_5: waves
+taxonomy_7_upper: WAVESHARE
+taxonomy_7_upper_length_1: W
+taxonomy_7_upper_length_2: WA
+taxonomy_7_upper_length_3: WAV
+taxonomy_7_upper_length_4: WAVE
+taxonomy_7_upper_length_5: WAVES
+taxonomy_8: module
+taxonomy_8_capital: Module
+taxonomy_8_first_letter: m
+taxonomy_8_first_letter_upper: M
+taxonomy_8_length_1: m
+taxonomy_8_length_2: mo
+taxonomy_8_length_3: mod
+taxonomy_8_length_4: modu
+taxonomy_8_length_5: modul
+taxonomy_8_upper: MODULE
+taxonomy_8_upper_length_1: M
+taxonomy_8_upper_length_2: MO
+taxonomy_8_upper_length_3: MOD
+taxonomy_8_upper_length_4: MODU
+taxonomy_8_upper_length_5: MODUL
+taxonomy_9: 296x128
+taxonomy_9_capital: 296X128
+taxonomy_9_first_letter: '2'
+taxonomy_9_first_letter_upper: '2'
+taxonomy_9_length_1: '2'
+taxonomy_9_length_2: '29'
+taxonomy_9_length_3: '296'
+taxonomy_9_length_4: 296x
+taxonomy_9_length_5: 296x1
+taxonomy_9_upper: 296X128
+taxonomy_9_upper_length_1: '2'
+taxonomy_9_upper_length_2: '29'
+taxonomy_9_upper_length_3: '296'
+taxonomy_9_upper_length_4: 296X
+taxonomy_9_upper_length_5: 296X1
+thickness_mm: 1.6
+title: Waveshare 2.9 inch monochrome e-Paper Module Rev2.1
+url_chat: ''
+variant: 2.9inch e-Paper Module, black and white
+webpage_aliexpress: https://www.aliexpress.com/item/1005007907871888.html

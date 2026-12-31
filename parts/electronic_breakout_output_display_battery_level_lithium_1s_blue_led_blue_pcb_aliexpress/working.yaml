@@ -1,0 +1,515 @@
+bip_39_2_word_array:
+- satisfy
+- clip
+bip_39_2_word_no_space: satisfyclip
+bip_39_2_word_space: satisfy clip
+bip_39_2_word_underscore: satisfy_clip
+bip_39_3_word_array:
+- satisfy
+- clip
+- unfold
+bip_39_3_word_no_space: satisfyclipunfold
+bip_39_3_word_space: satisfy clip unfold
+bip_39_3_word_underscore: satisfy_clip_unfold
+bip_39_4_word_array:
+- satisfy
+- clip
+- unfold
+- today
+bip_39_4_word_no_space: satisfyclipunfoldtoday
+bip_39_4_word_space: satisfy clip unfold today
+bip_39_4_word_underscore: satisfy_clip_unfold_today
+bip_39_full_array:
+- satisfy
+- clip
+- unfold
+- today
+- siege
+- common
+- post
+- ask
+- enhance
+- ripple
+- famous
+- chimney
+bip_39_full_no_space: satisfyclipunfoldtodaysiegecommonpostaskenhanceripplefamouschimney
+bip_39_full_space: satisfy clip unfold today siege common post ask enhance ripple
+    famous chimney
+bip_39_full_underscore: satisfy_clip_unfold_today_siege_common_post_ask_enhance_ripple_famous_chimney
+breakout_pcb_height: 17
+breakout_pcb_width: 43.5
+components:
+-   item: Battery input pads
+    marking: Plus and minus, order unverified
+    quantity: 2
+    status: unmatched
+-   item: Four-bar display
+    marking: Blue display
+    quantity: 1
+    status: unmatched
+-   item: Indicator controller
+    marking: Unverified
+    quantity: 1
+    status: unmatched
+coordinate_system: Display facing up, solder pads to the left; X right and Y down.
+corner_radius_mm: 0
+description: Fixed single-cell battery level display with a red battery outline and
+    four blue bars.
+directory: parts/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+electronics:
+    function: Four-bar 1S lithium battery voltage indicator.
+    matching_notes: Seller describes 3.7 V nominal and 4.2 V charged.
+    unknowns: Controller identity, pad polarity order and exact thresholds unverified.
+geometry_evidence: "Gallery 5 and panels 5\u20136. Interpret longer dimension as overall\
+    \ including tabs, 41.5 mm as shoulder length, short edge 17 mm. Provisional, no\
+    \ tolerances. Display overhangs PCB. Thickness 1.6 mm and square rectangular outline\
+    \ are illustrative; actual tabs and display overhang require checking."
+id: electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+identity_evidence: 1S 3.7V blue in gallery 8 explicitly labelled 3.7 V and 4.2 V.
+    Blue PCB with two end tabs and a black rectangular display differs from the adjustable
+    green PCB option.
+intake_queue_id: N052
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_2
+        inventory_item: Battery input pads
+        label_edge: left
+        location_basis: Estimated from selected listing photograph; dimensions, pitch
+            and orientation require confirmation.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 2.5
+        - 6.0
+        pads:
+        - 1
+        - 2
+        pitch_mm: 5.0
+        ref: J1
+        signals:
+        - P1
+        - P2
+    kind: mixed
+    mask: Blue
+    model_note: Rectangular envelope and contact positions are provisional. The display
+        overhangs the PCB; end tabs and drill geometry need verification.
+    mounting_note: Two end mounting tabs with 36 mm between M2 fixing centres reported
+        by seller. Hole diameter and absolute centres are unverified and omitted.
+    numbering: Input pads top to bottom; polarity order unverified.
+    orientation: Display facing up, battery pads to the left.
+    pin_descriptions:
+        P1: Battery input pad; positive or negative assignment unverified.
+        P2: Other battery input pad; positive or negative assignment unverified.
+    pin_names:
+        P1: P1
+        P2: P2
+    pinout_note: One input pad is positive and one is negative; verify their order
+        on the physical board before wiring.
+    placement: Location markers only.
+    row_order: Input pad pair.
+    survey:
+    -   - Battery
+        - 1S lithium, 3.7 V nominal
+    -   - Display
+        - Four blue bars
+    -   - Mounting
+        - 36 mm reported centres
+    -   - Polarity
+        - Verify before wiring
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Both 41.5 and 43.5 mm labels appear on the stepped PCB dimension line. Confirm
+        the tab extent before CAD.
+    item: '1005012418318503'
+    observations:
+    - "Gallery 5 and description 5\u20136 show 36 mm between M2 fixing centres, two\
+        \ holes and 31.3 \xD7 20 \xD7 8 mm display. Plus and minus pads are marked\
+        \ at one end."
+    - Seller lists one through four bars above 3.3, 3.5, 3.7 and 3.9 V respectively
+        for one cell. Voltage indication is not a measured capacity.
+    selected_variant: 1S 3.7V blue
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Shop1105387042 Store
+md5: bf456bb4f1ac805cea286a4a97494a94
+md5_10: bf456bb4f1
+md5_10_upper: BF456BB4F1
+md5_5: bf456
+md5_5_upper: BF456
+md5_6: bf456b
+md5_6_alpha: 7go6jg
+md5_6_alpha_legacy: 7go6j
+md5_6_alpha_upper: 7GO6JG
+md5_6_upper: BF456B
+mounting_holes: []
+name: Electronic Breakout Output Display Battery Level Lithium 1S Blue Led Blue Pcb
+    Aliexpress
+name_no_class: Electronic Breakout Output Display Battery Level Lithium 1S Blue Led
+    Blue Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Battery Level Lithium 1S Blue Led
+    Blue Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Battery Level Lithium 1S Blue Led
+    Blue Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Battery Level Lithium 1S Blue Led
+    Blue Pcb Aliexpress
+name_space: electronic breakout output display battery level lithium 1s blue led blue
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY BATTERY LEVEL LITHIUM 1S BLUE LED BLUE
+    PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: satisfy clip unfold today
+            bip_39_4_word_underscore: satisfy_clip_unfold_today
+            breakout_pcb_height: 17
+            breakout_pcb_width: 43.5
+            components:
+            -   item: Battery input pads
+                marking: Plus and minus, order unverified
+                quantity: 2
+                status: unmatched
+            -   item: Four-bar display
+                marking: Blue display
+                quantity: 1
+                status: unmatched
+            -   item: Indicator controller
+                marking: Unverified
+                quantity: 1
+                status: unmatched
+            coordinate_system: Display facing up, solder pads to the left; X right
+                and Y down.
+            corner_radius_mm: 0
+            description: Fixed single-cell battery level display with a red battery
+                outline and four blue bars.
+            directory: parts\electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+            electronics:
+                function: Four-bar 1S lithium battery voltage indicator.
+                matching_notes: Seller describes 3.7 V nominal and 4.2 V charged.
+                unknowns: Controller identity, pad polarity order and exact thresholds
+                    unverified.
+            geometry_evidence: "Gallery 5 and panels 5\u20136. Interpret longer dimension\
+                \ as overall including tabs, 41.5 mm as shoulder length, short edge\
+                \ 17 mm. Provisional, no tolerances. Display overhangs PCB. Thickness\
+                \ 1.6 mm and square rectangular outline are illustrative; actual tabs\
+                \ and display overhang require checking."
+            identity_evidence: 1S 3.7V blue in gallery 8 explicitly labelled 3.7 V
+                and 4.2 V. Blue PCB with two end tabs and a black rectangular display
+                differs from the adjustable green PCB option.
+            intake_queue_id: N052
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_2
+                    inventory_item: Battery input pads
+                    label_edge: left
+                    location_basis: Estimated from selected listing photograph; dimensions,
+                        pitch and orientation require confirmation.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 2.5
+                    - 6.0
+                    pads:
+                    - 1
+                    - 2
+                    pitch_mm: 5.0
+                    ref: J1
+                    signals:
+                    - P1
+                    - P2
+                kind: mixed
+                mask: Blue
+                model_note: Rectangular envelope and contact positions are provisional.
+                    The display overhangs the PCB; end tabs and drill geometry need
+                    verification.
+                mounting_note: Two end mounting tabs with 36 mm between M2 fixing
+                    centres reported by seller. Hole diameter and absolute centres
+                    are unverified and omitted.
+                numbering: Input pads top to bottom; polarity order unverified.
+                orientation: Display facing up, battery pads to the left.
+                pin_descriptions:
+                    P1: Battery input pad; positive or negative assignment unverified.
+                    P2: Other battery input pad; positive or negative assignment unverified.
+                pin_names:
+                    P1: P1
+                    P2: P2
+                pinout_note: One input pad is positive and one is negative; verify
+                    their order on the physical board before wiring.
+                placement: Location markers only.
+                row_order: Input pad pair.
+                survey:
+                -   - Battery
+                    - 1S lithium, 3.7 V nominal
+                -   - Display
+                    - Four blue bars
+                -   - Mounting
+                    - 36 mm reported centres
+                -   - Polarity
+                    - Verify before wiring
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Both 41.5 and 43.5 mm labels appear on the stepped PCB dimension
+                    line. Confirm the tab extent before CAD.
+                item: '1005012418318503'
+                observations:
+                - "Gallery 5 and description 5\u20136 show 36 mm between M2 fixing\
+                    \ centres, two holes and 31.3 \xD7 20 \xD7 8 mm display. Plus\
+                    \ and minus pads are marked at one end."
+                - Seller lists one through four bars above 3.3, 3.5, 3.7 and 3.9 V
+                    respectively for one cell. Voltage indication is not a measured
+                    capacity.
+                selected_variant: 1S 3.7V blue
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Shop1105387042 Store
+            md5: bf456bb4f1ac805cea286a4a97494a94
+            md5_6_alpha: 7go6jg
+            md5_6_alpha_legacy: 7go6j
+            md5_6_alpha_upper: 7GO6JG
+            mounting_holes: []
+            name: electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Battery Level Lithium
+                1S Blue Led Blue Pcb Aliexpress
+            name_space: electronic breakout output display battery level lithium 1s
+                blue led blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY BATTERY LEVEL LITHIUM 1S
+                BLUE LED BLUE PCB ALIEXPRESS
+            open_questions:
+            - Check end tabs, drill diameter, absolute fixing offsets, pad roles and
+                unmarked IC. Verify thresholds for the blue 1S revision.
+            outline_observations:
+                fastener_label: M2
+                mounting_spacing_mm: 36
+                reference: Gallery 5 along long axis.
+            part_number_aliexpress: '1005012418318503'
+            sources:
+                listing: https://www.aliexpress.com/item/1005012418318503.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Shop1105387042 listing has 1S 3.7V blue selected. Its
+                    selected image shows the blue two-tab board and four-bar battery
+                    display, distinct from the green adjustable version.
+                option: 1S 3.7V blue
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: battery_level
+            taxonomy_6: lithium
+            taxonomy_7: 1s
+            taxonomy_8: blue_led
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: 1S four-bar lithium battery indicator
+            url_chat: ''
+            variant: 1S 3.7V blue
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012418318503.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_battery_level_lithium_1s_blue_led_blue_pcb_aliexpress
+open_questions:
+- Check end tabs, drill diameter, absolute fixing offsets, pad roles and unmarked
+    IC. Verify thresholds for the blue 1S revision.
+outline_observations:
+    fastener_label: M2
+    mounting_spacing_mm: 36
+    reference: Gallery 5 along long axis.
+part_number_aliexpress: '1005012418318503'
+sources:
+    listing: https://www.aliexpress.com/item/1005012418318503.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Shop1105387042 listing has 1S 3.7V blue selected. Its selected
+        image shows the blue two-tab board and four-bar battery display, distinct
+        from the green adjustable version.
+    option: 1S 3.7V blue
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: battery_level
+taxonomy_5_capital: Battery Level
+taxonomy_5_first_letter: b
+taxonomy_5_first_letter_upper: B
+taxonomy_5_length_1: b
+taxonomy_5_length_2: ba
+taxonomy_5_length_3: bat
+taxonomy_5_length_4: batt
+taxonomy_5_length_5: batte
+taxonomy_5_upper: BATTERY_LEVEL
+taxonomy_5_upper_length_1: B
+taxonomy_5_upper_length_2: BA
+taxonomy_5_upper_length_3: BAT
+taxonomy_5_upper_length_4: BATT
+taxonomy_5_upper_length_5: BATTE
+taxonomy_6: lithium
+taxonomy_6_capital: Lithium
+taxonomy_6_first_letter: l
+taxonomy_6_first_letter_upper: L
+taxonomy_6_length_1: l
+taxonomy_6_length_2: li
+taxonomy_6_length_3: lit
+taxonomy_6_length_4: lith
+taxonomy_6_length_5: lithi
+taxonomy_6_upper: LITHIUM
+taxonomy_6_upper_length_1: L
+taxonomy_6_upper_length_2: LI
+taxonomy_6_upper_length_3: LIT
+taxonomy_6_upper_length_4: LITH
+taxonomy_6_upper_length_5: LITHI
+taxonomy_7: 1s
+taxonomy_7_capital: 1S
+taxonomy_7_first_letter: '1'
+taxonomy_7_first_letter_upper: '1'
+taxonomy_7_length_1: '1'
+taxonomy_7_length_2: 1s
+taxonomy_7_length_3: 1s
+taxonomy_7_length_4: 1s
+taxonomy_7_length_5: 1s
+taxonomy_7_upper: 1S
+taxonomy_7_upper_length_1: '1'
+taxonomy_7_upper_length_2: 1S
+taxonomy_7_upper_length_3: 1S
+taxonomy_7_upper_length_4: 1S
+taxonomy_7_upper_length_5: 1S
+taxonomy_8: blue_led
+taxonomy_8_capital: Blue Led
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_LED
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: 1S four-bar lithium battery indicator
+url_chat: ''
+variant: 1S 3.7V blue
+webpage_aliexpress: https://www.aliexpress.com/item/1005012418318503.html

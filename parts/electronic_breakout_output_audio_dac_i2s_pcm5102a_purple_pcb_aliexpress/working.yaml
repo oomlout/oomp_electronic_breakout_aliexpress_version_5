@@ -1,0 +1,688 @@
+bip_39_2_word_array:
+- second
+- fancy
+bip_39_2_word_no_space: secondfancy
+bip_39_2_word_space: second fancy
+bip_39_2_word_underscore: second_fancy
+bip_39_3_word_array:
+- second
+- fancy
+- language
+bip_39_3_word_no_space: secondfancylanguage
+bip_39_3_word_space: second fancy language
+bip_39_3_word_underscore: second_fancy_language
+bip_39_4_word_array:
+- second
+- fancy
+- language
+- upon
+bip_39_4_word_no_space: secondfancylanguageupon
+bip_39_4_word_space: second fancy language upon
+bip_39_4_word_underscore: second_fancy_language_upon
+bip_39_full_array:
+- second
+- fancy
+- language
+- upon
+- miss
+- limit
+- wait
+- artwork
+- fun
+- there
+- outside
+- fat
+bip_39_full_no_space: secondfancylanguageuponmisslimitwaitartworkfunthereoutsidefat
+bip_39_full_space: second fancy language upon miss limit wait artwork fun there outside
+    fat
+bip_39_full_underscore: second_fancy_language_upon_miss_limit_wait_artwork_fun_there_outside_fat
+breakout_pcb_height: 16.9
+breakout_pcb_width: 31.9
+components:
+-   item: Digital input contacts
+    marking: SCK BCK DIN LCK GND VIN
+    quantity: 6
+    status: unmatched
+-   item: Control and audio contacts
+    marking: FLT DEMP XSMT FMT A3V3 AGND ROUT AGND LROUT
+    quantity: 9
+    status: unmatched
+-   item: Stereo audio jack
+    marking: LINE OUT
+    quantity: 1
+    status: unmatched
+-   item: DAC IC
+    marking: PCM5102A
+    quantity: 1
+    status: unmatched
+-   item: Configuration solder links
+    marking: High/low defaults unverified
+    quantity: 4
+    status: unmatched
+-   item: Loose pin strip
+    marking: Seller says 15 pins
+    quantity: 1
+    status: unmatched
+coordinate_system: Component face, six contacts left, jack right. X right Y down from
+    upper-left.
+corner_radius_mm: 1.2
+description: Converts digital audio to stereo line output on a jack and separate pads.
+directory: parts/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+electronics:
+    function: PCM5102A I2S stereo digital-to-analogue converter with line jack and
+        separate outputs.
+    matching_notes: PCM5102A marking visible; shared reverse legend includes PCM5100/5101/5102.
+    unknowns: Clock configuration, link defaults, jack contact topology, supply and
+        output limits and actual connector dimensions.
+geometry_evidence: Seller drawing gives 31.9 x 16.9 mm excluding jack projection,
+    versus 32 x 17 mm text rounding. Header pitch 2.54 mm per seller. Gallery 5 photo
+    estimates left row first centre x 1.4 y 2 mm, top row first x 7.8 y 1.4 mm; jack
+    body about 7 x 12 mm and extends beyond edge. Thickness, corner radius and height
+    illustrative; confirm fit.
+id: electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+id_no_class: electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+id_no_size: electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+id_no_type: electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+identity_evidence: Only option. Gallery 5 IC marked PCM5102A. Purple board has line
+    jack, six input holes and nine auxiliary holes. Distinct from MAX98357A speaker
+    amplifier.
+intake_queue_id: N115
+interface:
+    connectors:
+    -   angle: 0
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_6
+        inventory_item: Digital input contacts
+        label_edge: left
+        location_basis: Seller 2.54 mm pitch, photo-estimated first centre.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 1.4
+        - 2.0
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - SCK
+        - BCK
+        - DIN
+        - LCK
+        - GND
+        - VIN
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_9
+        inventory_item: Control and audio contacts
+        label_edge: top
+        location_basis: Seller 2.54 mm pitch, photo-estimated first centre.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 7.8
+        - 1.4
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        - 5
+        - 6
+        - 7
+        - 8
+        - 9
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - FLT
+        - DEMP
+        - XSMT
+        - FMT
+        - A3V3
+        - AGND1
+        - ROUT
+        - AGND2
+        - LROUT
+    kind: mixed
+    mask: Purple
+    model_note: Jack envelope illustrative; jack terminal geometry and overhang need
+        measurement.
+    mounting_note: No dedicated mounting holes apparent; jack support holes are not
+        assumed.
+    numbering: Left row top to bottom; top row left to right.
+    orientation: Component face, digital row left, stereo jack right.
+    pin_descriptions:
+        A3V3: Analogue 3.3 V label; rail direction and limit unverified.
+        AGND1: Analogue ground contact; verify continuity.
+        AGND2: Analogue ground contact; verify continuity.
+        BCK: I2S bit clock input.
+        DEMP: De-emphasis control; link setting unverified.
+        DIN: I2S data input.
+        FLT: Filter selection control; link setting unverified.
+        FMT: Audio format control; link setting unverified.
+        GND: Digital ground label.
+        LCK: I2S word or channel clock input.
+        LROUT: Left line-level analogue output.
+        ROUT: Right line-level analogue output.
+        SCK: System clock input; configuration unverified.
+        VIN: Supply input; seller says 5 V, limits unverified.
+        XSMT: Mute control; link setting unverified.
+    pin_names:
+        A3V3: A3V3
+        AGND1: AGND
+        AGND2: AGND
+        BCK: BCK
+        DEMP: DEMP
+        DIN: DIN
+        FLT: FLT
+        FMT: FMT
+        GND: GND
+        LCK: LCK
+        LROUT: LROUT
+        ROUT: ROUT
+        SCK: SCK
+        VIN: VIN
+        XSMT: XSMT
+    pinout_note: Check solder-link defaults and analogue ground before use.
+    placement: Contact markers only; loose strips omitted.
+    row_order: Digital six, control/audio nine.
+    survey:
+    -   - DAC
+        - PCM5102A
+    -   - Input
+        - I2S
+    -   - Output
+        - Stereo line jack and pads
+    -   - Geometry
+        - Seller dimensions and estimated positions
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - "Seller PHAT wording does not establish mechanical Pi compatibility. Description\
+        \ 10 and 11 round size to 32 \xD7 17 mm."
+    item: '1005013419686940'
+    observations:
+    - Gallery 3 reverse has four high/low solder links and shared PCM5100/5101/5102
+        markings. Seller lists 5 V, 2.54 mm 15-pin strip and six leads.
+    - Gallery 5 drawing excludes jack projection. No dedicated mounting holes apparent.
+    selected_variant: GY-PCM5102 stereo DAC module
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Study-Stationery Store
+md5: c26a5df3f778dd03fd98695e1c0e7629
+md5_10: c26a5df3f7
+md5_10_upper: C26A5DF3F7
+md5_5: c26a5
+md5_5_upper: C26A5
+md5_6: c26a5d
+md5_6_alpha: 7l36ll
+md5_6_alpha_legacy: 7l36l
+md5_6_alpha_upper: 7L36LL
+md5_6_upper: C26A5D
+mounting_holes: []
+name: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple Pcb Aliexpress
+name_no_class: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple Pcb Aliexpress
+name_no_size: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple Pcb Aliexpress
+name_no_type: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple Pcb Aliexpress
+name_proper: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple Pcb Aliexpress
+name_space: electronic breakout output audio dac i2s pcm5102a purple pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO DAC I2S PCM5102A PURPLE PCB ALIEXPRESS
+observed_interface:
+    left_down: SCK BCK DIN LCK GND VIN
+    reference: Gallery 5 component face jack right, using gallery 3 reverse for long-row
+        functions.
+    top_rightward: FLT DEMP XSMT FMT A3V3 AGND ROUT AGND LROUT
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: second fancy language upon
+            bip_39_4_word_underscore: second_fancy_language_upon
+            breakout_pcb_height: 16.9
+            breakout_pcb_width: 31.9
+            components:
+            -   item: Digital input contacts
+                marking: SCK BCK DIN LCK GND VIN
+                quantity: 6
+                status: unmatched
+            -   item: Control and audio contacts
+                marking: FLT DEMP XSMT FMT A3V3 AGND ROUT AGND LROUT
+                quantity: 9
+                status: unmatched
+            -   item: Stereo audio jack
+                marking: LINE OUT
+                quantity: 1
+                status: unmatched
+            -   item: DAC IC
+                marking: PCM5102A
+                quantity: 1
+                status: unmatched
+            -   item: Configuration solder links
+                marking: High/low defaults unverified
+                quantity: 4
+                status: unmatched
+            -   item: Loose pin strip
+                marking: Seller says 15 pins
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component face, six contacts left, jack right. X right
+                Y down from upper-left.
+            corner_radius_mm: 1.2
+            description: Converts digital audio to stereo line output on a jack and
+                separate pads.
+            directory: parts\electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+            electronics:
+                function: PCM5102A I2S stereo digital-to-analogue converter with line
+                    jack and separate outputs.
+                matching_notes: PCM5102A marking visible; shared reverse legend includes
+                    PCM5100/5101/5102.
+                unknowns: Clock configuration, link defaults, jack contact topology,
+                    supply and output limits and actual connector dimensions.
+            geometry_evidence: Seller drawing gives 31.9 x 16.9 mm excluding jack
+                projection, versus 32 x 17 mm text rounding. Header pitch 2.54 mm
+                per seller. Gallery 5 photo estimates left row first centre x 1.4
+                y 2 mm, top row first x 7.8 y 1.4 mm; jack body about 7 x 12 mm and
+                extends beyond edge. Thickness, corner radius and height illustrative;
+                confirm fit.
+            identity_evidence: Only option. Gallery 5 IC marked PCM5102A. Purple board
+                has line jack, six input holes and nine auxiliary holes. Distinct
+                from MAX98357A speaker amplifier.
+            intake_queue_id: N115
+            interface:
+                connectors:
+                -   angle: 0
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_6
+                    inventory_item: Digital input contacts
+                    label_edge: left
+                    location_basis: Seller 2.54 mm pitch, photo-estimated first centre.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 1.4
+                    - 2.0
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - SCK
+                    - BCK
+                    - DIN
+                    - LCK
+                    - GND
+                    - VIN
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_9
+                    inventory_item: Control and audio contacts
+                    label_edge: top
+                    location_basis: Seller 2.54 mm pitch, photo-estimated first centre.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 7.8
+                    - 1.4
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    - 5
+                    - 6
+                    - 7
+                    - 8
+                    - 9
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - FLT
+                    - DEMP
+                    - XSMT
+                    - FMT
+                    - A3V3
+                    - AGND1
+                    - ROUT
+                    - AGND2
+                    - LROUT
+                kind: mixed
+                mask: Purple
+                model_note: Jack envelope illustrative; jack terminal geometry and
+                    overhang need measurement.
+                mounting_note: No dedicated mounting holes apparent; jack support
+                    holes are not assumed.
+                numbering: Left row top to bottom; top row left to right.
+                orientation: Component face, digital row left, stereo jack right.
+                pin_descriptions:
+                    A3V3: Analogue 3.3 V label; rail direction and limit unverified.
+                    AGND1: Analogue ground contact; verify continuity.
+                    AGND2: Analogue ground contact; verify continuity.
+                    BCK: I2S bit clock input.
+                    DEMP: De-emphasis control; link setting unverified.
+                    DIN: I2S data input.
+                    FLT: Filter selection control; link setting unverified.
+                    FMT: Audio format control; link setting unverified.
+                    GND: Digital ground label.
+                    LCK: I2S word or channel clock input.
+                    LROUT: Left line-level analogue output.
+                    ROUT: Right line-level analogue output.
+                    SCK: System clock input; configuration unverified.
+                    VIN: Supply input; seller says 5 V, limits unverified.
+                    XSMT: Mute control; link setting unverified.
+                pin_names:
+                    A3V3: A3V3
+                    AGND1: AGND
+                    AGND2: AGND
+                    BCK: BCK
+                    DEMP: DEMP
+                    DIN: DIN
+                    FLT: FLT
+                    FMT: FMT
+                    GND: GND
+                    LCK: LCK
+                    LROUT: LROUT
+                    ROUT: ROUT
+                    SCK: SCK
+                    VIN: VIN
+                    XSMT: XSMT
+                pinout_note: Check solder-link defaults and analogue ground before
+                    use.
+                placement: Contact markers only; loose strips omitted.
+                row_order: Digital six, control/audio nine.
+                survey:
+                -   - DAC
+                    - PCM5102A
+                -   - Input
+                    - I2S
+                -   - Output
+                    - Stereo line jack and pads
+                -   - Geometry
+                    - Seller dimensions and estimated positions
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - "Seller PHAT wording does not establish mechanical Pi compatibility.\
+                    \ Description 10 and 11 round size to 32 \xD7 17 mm."
+                item: '1005013419686940'
+                observations:
+                - Gallery 3 reverse has four high/low solder links and shared PCM5100/5101/5102
+                    markings. Seller lists 5 V, 2.54 mm 15-pin strip and six leads.
+                - Gallery 5 drawing excludes jack projection. No dedicated mounting
+                    holes apparent.
+                selected_variant: GY-PCM5102 stereo DAC module
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Study-Stationery Store
+            md5: c26a5df3f778dd03fd98695e1c0e7629
+            md5_6_alpha: 7l36ll
+            md5_6_alpha_legacy: 7l36l
+            md5_6_alpha_upper: 7L36LL
+            mounting_holes: []
+            name: electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+            name_proper: Electronic Breakout Output Audio Dac I2S Pcm5102A Purple
+                Pcb Aliexpress
+            name_space: electronic breakout output audio dac i2s pcm5102a purple pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT AUDIO DAC I2S PCM5102A PURPLE PCB
+                ALIEXPRESS
+            observed_interface:
+                left_down: SCK BCK DIN LCK GND VIN
+                reference: Gallery 5 component face jack right, using gallery 3 reverse
+                    for long-row functions.
+                top_rightward: FLT DEMP XSMT FMT A3V3 AGND ROUT AGND LROUT
+            open_questions:
+            - "Verify pad offsets and pitch, jack seating and support holes, link\
+                \ defaults, I\xB2S clock roles and analogue return."
+            part_number_aliexpress: '1005013419686940'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/Sc82712775bcf4887ad5d20b1bcc9cd3dO.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005013419686940.html
+            study_geometry:
+                basis: Audio jack rectangular envelope estimated from gallery 5, including
+                    approximate projection; dimensions and height illustrative, verify
+                    actual hardware.
+                boxes:
+                -   - AudioJack
+                    - charcoal
+                    - 26.6
+                    - 10.8
+                    - 0
+                    - 6.5
+                    - 12
+                    - 5.0
+            study_review:
+                checked: '2026-12-29'
+                evidence: Study-Stationery single GY-PCM5102 module; front gallery
+                    5 shows purple board, six-pin left row, nine-pin top row, stereo
+                    jack and 31.9 x 16.9 mm PCB. Reverse shows jumper labels.
+                option: GY-PCM5102 stereo DAC module
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: audio
+            taxonomy_5: dac
+            taxonomy_6: i2s
+            taxonomy_7: pcm5102a
+            taxonomy_8: purple_pcb
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: "PCM5102A I\xB2S stereo DAC"
+            url_chat: ''
+            variant: GY-PCM5102 stereo DAC module
+            webpage_aliexpress: https://www.aliexpress.com/item/1005013419686940.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress
+open_questions:
+- "Verify pad offsets and pitch, jack seating and support holes, link defaults, I\xB2\
+    S clock roles and analogue return."
+part_number_aliexpress: '1005013419686940'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/Sc82712775bcf4887ad5d20b1bcc9cd3dO.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005013419686940.html
+study_geometry:
+    basis: Audio jack rectangular envelope estimated from gallery 5, including approximate
+        projection; dimensions and height illustrative, verify actual hardware.
+    boxes:
+    -   - AudioJack
+        - charcoal
+        - 26.6
+        - 10.8
+        - 0
+        - 6.5
+        - 12
+        - 5.0
+study_review:
+    checked: '2026-12-29'
+    evidence: Study-Stationery single GY-PCM5102 module; front gallery 5 shows purple
+        board, six-pin left row, nine-pin top row, stereo jack and 31.9 x 16.9 mm
+        PCB. Reverse shows jumper labels.
+    option: GY-PCM5102 stereo DAC module
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: audio
+taxonomy_4_capital: Audio
+taxonomy_4_first_letter: a
+taxonomy_4_first_letter_upper: A
+taxonomy_4_length_1: a
+taxonomy_4_length_2: au
+taxonomy_4_length_3: aud
+taxonomy_4_length_4: audi
+taxonomy_4_length_5: audio
+taxonomy_4_upper: AUDIO
+taxonomy_4_upper_length_1: A
+taxonomy_4_upper_length_2: AU
+taxonomy_4_upper_length_3: AUD
+taxonomy_4_upper_length_4: AUDI
+taxonomy_4_upper_length_5: AUDIO
+taxonomy_5: dac
+taxonomy_5_capital: Dac
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: da
+taxonomy_5_length_3: dac
+taxonomy_5_length_4: dac
+taxonomy_5_length_5: dac
+taxonomy_5_upper: DAC
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DA
+taxonomy_5_upper_length_3: DAC
+taxonomy_5_upper_length_4: DAC
+taxonomy_5_upper_length_5: DAC
+taxonomy_6: i2s
+taxonomy_6_capital: I2S
+taxonomy_6_first_letter: i
+taxonomy_6_first_letter_upper: I
+taxonomy_6_length_1: i
+taxonomy_6_length_2: i2
+taxonomy_6_length_3: i2s
+taxonomy_6_length_4: i2s
+taxonomy_6_length_5: i2s
+taxonomy_6_upper: I2S
+taxonomy_6_upper_length_1: I
+taxonomy_6_upper_length_2: I2
+taxonomy_6_upper_length_3: I2S
+taxonomy_6_upper_length_4: I2S
+taxonomy_6_upper_length_5: I2S
+taxonomy_7: pcm5102a
+taxonomy_7_capital: Pcm5102A
+taxonomy_7_first_letter: p
+taxonomy_7_first_letter_upper: P
+taxonomy_7_length_1: p
+taxonomy_7_length_2: pc
+taxonomy_7_length_3: pcm
+taxonomy_7_length_4: pcm5
+taxonomy_7_length_5: pcm51
+taxonomy_7_upper: PCM5102A
+taxonomy_7_upper_length_1: P
+taxonomy_7_upper_length_2: PC
+taxonomy_7_upper_length_3: PCM
+taxonomy_7_upper_length_4: PCM5
+taxonomy_7_upper_length_5: PCM51
+taxonomy_8: purple_pcb
+taxonomy_8_capital: Purple Pcb
+taxonomy_8_first_letter: p
+taxonomy_8_first_letter_upper: P
+taxonomy_8_length_1: p
+taxonomy_8_length_2: pu
+taxonomy_8_length_3: pur
+taxonomy_8_length_4: purp
+taxonomy_8_length_5: purpl
+taxonomy_8_upper: PURPLE_PCB
+taxonomy_8_upper_length_1: P
+taxonomy_8_upper_length_2: PU
+taxonomy_8_upper_length_3: PUR
+taxonomy_8_upper_length_4: PURP
+taxonomy_8_upper_length_5: PURPL
+taxonomy_9: ''
+thickness_mm: 1.6
+title: "PCM5102A I\xB2S stereo DAC"
+url_chat: ''
+variant: GY-PCM5102 stereo DAC module
+webpage_aliexpress: https://www.aliexpress.com/item/1005013419686940.html

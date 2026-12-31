@@ -1,0 +1,641 @@
+bip_39_2_word_array:
+- cream
+- evoke
+bip_39_2_word_no_space: creamevoke
+bip_39_2_word_space: cream evoke
+bip_39_2_word_underscore: cream_evoke
+bip_39_3_word_array:
+- cream
+- evoke
+- match
+bip_39_3_word_no_space: creamevokematch
+bip_39_3_word_space: cream evoke match
+bip_39_3_word_underscore: cream_evoke_match
+bip_39_4_word_array:
+- cream
+- evoke
+- match
+- voice
+bip_39_4_word_no_space: creamevokematchvoice
+bip_39_4_word_space: cream evoke match voice
+bip_39_4_word_underscore: cream_evoke_match_voice
+bip_39_full_array:
+- cream
+- evoke
+- match
+- voice
+- sunny
+- rug
+- defy
+- ensure
+- below
+- rule
+- youth
+- tape
+bip_39_full_no_space: creamevokematchvoicesunnyrugdefyensurebelowruleyouthtape
+bip_39_full_space: cream evoke match voice sunny rug defy ensure below rule youth
+    tape
+bip_39_full_underscore: cream_evoke_match_voice_sunny_rug_defy_ensure_below_rule_youth_tape
+breakout_pcb_height: 25.2
+breakout_pcb_width: 21.7
+components:
+-   item: Motor and power terminal contacts
+    marking: OUT2 OUT1 VM GND
+    quantity: 4
+    status: unmatched
+-   item: Control header contacts
+    marking: IN2 IN1 VM GND
+    quantity: 4
+    status: unmatched
+-   item: Motor driver IC
+    marking: '8871'
+    quantity: 1
+    status: unmatched
+-   item: Capacitor
+    marking: 47 50V
+    quantity: 1
+    status: unmatched
+-   item: Terminal blocks
+    marking: Two-pole green, supplied loose
+    quantity: 2
+    status: unmatched
+coordinate_system: Component face, motor and power terminals above, four control contacts
+    below; X right and Y down.
+corner_radius_mm: 0
+description: Black brushed motor controller supplied with two loose two-pole screw
+    blocks and a four-pin header.
+directory: parts/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+electronics:
+    function: Single brushed DC motor H-bridge driver.
+    matching_notes: DRV8871 silk and TI 8871 marking; seller current and voltage claims
+        not independently established.
+    unknowns: Current limit, thermal performance, repeated VM/GND continuity and rated
+        operating conditions.
+geometry_evidence: Panel 6, motor and power terminals at top. Tolerance not stated.
+    PCB thickness and square corners are illustrative. Terminal 5.08 mm pitch and
+    row positions estimated; control pitch 2.54 mm per seller.
+id: electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+identity_evidence: 1PCS in galleries 3 and 9. DRV8871 silk, TI 8871 marking, MOTOR
+    and POWER terminal groups, two holes and four control pads. Distinct from existing
+    high-current drivers and stepper carriers.
+intake_queue_id: N077
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Motor and power terminal contacts
+        label_edge: top
+        location_basis: Position estimated from selected photograph; terminal pitch
+            provisional, header 2.54 mm per seller.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 3.2
+        - 2.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 5.08
+        ref: J1
+        signals:
+        - OUT2
+        - OUT1
+        - VM_T
+        - GND_T
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Control header contacts
+        label_edge: bottom
+        location_basis: Position estimated from selected photograph; terminal pitch
+            provisional, header 2.54 mm per seller.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 7.04
+        - 23.5
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J2
+        signals:
+        - IN2
+        - IN1
+        - VM_H
+        - GND_H
+    kind: mixed
+    mask: Black
+    model_note: Terminal contacts shown as locations only; two separate loose blocks
+        in supplied kit.
+    mounting_note: Two bottom holes visible; diameters and centres unmeasured and
+        omitted.
+    numbering: Both rows left to right.
+    orientation: Power and motor terminals top, control header bottom.
+    pin_descriptions:
+        GND_H: GND-labelled header contact; customer reports common with terminal
+            GND, verify.
+        GND_T: Motor supply ground terminal.
+        IN1: Control input 1.
+        IN2: Control input 2.
+        OUT1: Motor output 1.
+        OUT2: Motor output 2.
+        VM_H: VM-labelled header contact; customer reports common with terminal VM,
+            verify.
+        VM_T: Motor supply terminal; verify polarity and rating.
+    pin_names:
+        GND_H: GND
+        GND_T: GND
+        IN1: IN1
+        IN2: IN2
+        OUT1: OUT1
+        OUT2: OUT2
+        VM_H: VM
+        VM_T: VM
+    pinout_note: One customer reports VM and GND are shared between terminal and header.
+        Verify continuity and wiring before powering.
+    placement: Approximate location markers.
+    row_order: Terminal contacts, control header.
+    survey:
+    -   - Driver
+        - DRV8871 single bridge
+    -   - Power
+        - VM and GND
+    -   - Control
+        - IN1 and IN2
+    -   - Assembly
+        - Terminals supplied loose
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Generic TQFP field conflicts with the eight visible leads. Seller advertises
+        no external resistor but gallery 4 references a current-setting resistor and
+        2 A default. Ratings not verified.
+    item: '1005010191916956'
+    observations:
+    - Seller panel 3 shows reverse net names. Panel 6 indicates 10 mm product height.
+        Component markings include 303 and 47 50V. Seller specifies 2.54 mm interface
+        pitch.
+    selected_variant: 1PCS
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: Electronic Components Global Store
+md5: 32e9c2237abd977a0e6a5a14d7a7fdee
+md5_10: 32e9c2237a
+md5_10_upper: 32E9C2237A
+md5_5: 32e9c
+md5_5_upper: 32E9C
+md5_6: 32e9c2
+md5_6_alpha: 1zikig
+md5_6_alpha_legacy: 1ziki
+md5_6_alpha_upper: 1ZIKIG
+md5_6_upper: 32E9C2
+mounting_holes: []
+name: Electronic Breakout Output Motor Dc Driver Drv8871 Single Bridge Black Pcb Aliexpress
+name_no_class: Electronic Breakout Output Motor Dc Driver Drv8871 Single Bridge Black
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Motor Dc Driver Drv8871 Single Bridge Black
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Motor Dc Driver Drv8871 Single Bridge Black
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Motor Dc Driver Drv8871 Single Bridge Black
+    Pcb Aliexpress
+name_space: electronic breakout output motor dc driver drv8871 single bridge black
+    pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER DRV8871 SINGLE BRIDGE BLACK
+    PCB ALIEXPRESS
+observed_interface:
+    bottom: IN2 IN1 VM GND
+    reference: Gallery 3 and 4 plus panel 3 reverse reflected into component view,
+        left to right.
+    signals:
+        GND: Supply return
+        IN1: Control input 1
+        IN2: Control input 2
+        OUT1: Motor output 1
+        OUT2: Motor output 2
+        VM: Motor supply
+    top: OUT2 OUT1 VM GND
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: cream evoke match voice
+            bip_39_4_word_underscore: cream_evoke_match_voice
+            breakout_pcb_height: 25.2
+            breakout_pcb_width: 21.7
+            components:
+            -   item: Motor and power terminal contacts
+                marking: OUT2 OUT1 VM GND
+                quantity: 4
+                status: unmatched
+            -   item: Control header contacts
+                marking: IN2 IN1 VM GND
+                quantity: 4
+                status: unmatched
+            -   item: Motor driver IC
+                marking: '8871'
+                quantity: 1
+                status: unmatched
+            -   item: Capacitor
+                marking: 47 50V
+                quantity: 1
+                status: unmatched
+            -   item: Terminal blocks
+                marking: Two-pole green, supplied loose
+                quantity: 2
+                status: unmatched
+            coordinate_system: Component face, motor and power terminals above, four
+                control contacts below; X right and Y down.
+            corner_radius_mm: 0
+            description: Black brushed motor controller supplied with two loose two-pole
+                screw blocks and a four-pin header.
+            directory: parts\electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+            electronics:
+                function: Single brushed DC motor H-bridge driver.
+                matching_notes: DRV8871 silk and TI 8871 marking; seller current and
+                    voltage claims not independently established.
+                unknowns: Current limit, thermal performance, repeated VM/GND continuity
+                    and rated operating conditions.
+            geometry_evidence: Panel 6, motor and power terminals at top. Tolerance
+                not stated. PCB thickness and square corners are illustrative. Terminal
+                5.08 mm pitch and row positions estimated; control pitch 2.54 mm per
+                seller.
+            identity_evidence: 1PCS in galleries 3 and 9. DRV8871 silk, TI 8871 marking,
+                MOTOR and POWER terminal groups, two holes and four control pads.
+                Distinct from existing high-current drivers and stepper carriers.
+            intake_queue_id: N077
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Motor and power terminal contacts
+                    label_edge: top
+                    location_basis: Position estimated from selected photograph; terminal
+                        pitch provisional, header 2.54 mm per seller.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 3.2
+                    - 2.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 5.08
+                    ref: J1
+                    signals:
+                    - OUT2
+                    - OUT1
+                    - VM_T
+                    - GND_T
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Control header contacts
+                    label_edge: bottom
+                    location_basis: Position estimated from selected photograph; terminal
+                        pitch provisional, header 2.54 mm per seller.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 7.04
+                    - 23.5
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J2
+                    signals:
+                    - IN2
+                    - IN1
+                    - VM_H
+                    - GND_H
+                kind: mixed
+                mask: Black
+                model_note: Terminal contacts shown as locations only; two separate
+                    loose blocks in supplied kit.
+                mounting_note: Two bottom holes visible; diameters and centres unmeasured
+                    and omitted.
+                numbering: Both rows left to right.
+                orientation: Power and motor terminals top, control header bottom.
+                pin_descriptions:
+                    GND_H: GND-labelled header contact; customer reports common with
+                        terminal GND, verify.
+                    GND_T: Motor supply ground terminal.
+                    IN1: Control input 1.
+                    IN2: Control input 2.
+                    OUT1: Motor output 1.
+                    OUT2: Motor output 2.
+                    VM_H: VM-labelled header contact; customer reports common with
+                        terminal VM, verify.
+                    VM_T: Motor supply terminal; verify polarity and rating.
+                pin_names:
+                    GND_H: GND
+                    GND_T: GND
+                    IN1: IN1
+                    IN2: IN2
+                    OUT1: OUT1
+                    OUT2: OUT2
+                    VM_H: VM
+                    VM_T: VM
+                pinout_note: One customer reports VM and GND are shared between terminal
+                    and header. Verify continuity and wiring before powering.
+                placement: Approximate location markers.
+                row_order: Terminal contacts, control header.
+                survey:
+                -   - Driver
+                    - DRV8871 single bridge
+                -   - Power
+                    - VM and GND
+                -   - Control
+                    - IN1 and IN2
+                -   - Assembly
+                    - Terminals supplied loose
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Generic TQFP field conflicts with the eight visible leads. Seller
+                    advertises no external resistor but gallery 4 references a current-setting
+                    resistor and 2 A default. Ratings not verified.
+                item: '1005010191916956'
+                observations:
+                - Seller panel 3 shows reverse net names. Panel 6 indicates 10 mm
+                    product height. Component markings include 303 and 47 50V. Seller
+                    specifies 2.54 mm interface pitch.
+                selected_variant: 1PCS
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: Electronic Components Global Store
+            md5: 32e9c2237abd977a0e6a5a14d7a7fdee
+            md5_6_alpha: 1zikig
+            md5_6_alpha_legacy: 1ziki
+            md5_6_alpha_upper: 1ZIKIG
+            mounting_holes: []
+            name: electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Motor Dc Driver Drv8871 Single
+                Bridge Black Pcb Aliexpress
+            name_space: electronic breakout output motor dc driver drv8871 single
+                bridge black pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT MOTOR DC DRIVER DRV8871 SINGLE
+                BRIDGE BLACK PCB ALIEXPRESS
+            observed_interface:
+                bottom: IN2 IN1 VM GND
+                reference: Gallery 3 and 4 plus panel 3 reverse reflected into component
+                    view, left to right.
+                signals:
+                    GND: Supply return
+                    IN1: Control input 1
+                    IN2: Control input 2
+                    OUT1: Motor output 1
+                    OUT2: Motor output 2
+                    VM: Motor supply
+                top: OUT2 OUT1 VM GND
+            open_questions:
+            - Confirm current-limit network, repeated VM and ground continuity, terminal
+                pitch, mounting and control drill dimensions, assembled height and
+                manual.
+            part_number_aliexpress: '1005010191916956'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S9900c59800834355b7057d6e8d0900eer.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005010191916956.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Electronic Components Global 1PCS option shows black
+                    DRV8871 carrier with two loose green terminal blocks and four-pin
+                    header. One customer reports VM and GND terminal-to-header continuity;
+                    not independently checked.
+                option: 1PCS
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: motor
+            taxonomy_5: dc
+            taxonomy_6: driver
+            taxonomy_7: drv8871
+            taxonomy_8: single_bridge
+            taxonomy_9: black_pcb
+            thickness_mm: 1.6
+            title: DRV8871 single H-bridge motor driver
+            url_chat: ''
+            variant: 1PCS
+            webpage_aliexpress: https://www.aliexpress.com/item/1005010191916956.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress
+open_questions:
+- Confirm current-limit network, repeated VM and ground continuity, terminal pitch,
+    mounting and control drill dimensions, assembled height and manual.
+part_number_aliexpress: '1005010191916956'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S9900c59800834355b7057d6e8d0900eer.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005010191916956.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Electronic Components Global 1PCS option shows black DRV8871 carrier
+        with two loose green terminal blocks and four-pin header. One customer reports
+        VM and GND terminal-to-header continuity; not independently checked.
+    option: 1PCS
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: motor
+taxonomy_4_capital: Motor
+taxonomy_4_first_letter: m
+taxonomy_4_first_letter_upper: M
+taxonomy_4_length_1: m
+taxonomy_4_length_2: mo
+taxonomy_4_length_3: mot
+taxonomy_4_length_4: moto
+taxonomy_4_length_5: motor
+taxonomy_4_upper: MOTOR
+taxonomy_4_upper_length_1: M
+taxonomy_4_upper_length_2: MO
+taxonomy_4_upper_length_3: MOT
+taxonomy_4_upper_length_4: MOTO
+taxonomy_4_upper_length_5: MOTOR
+taxonomy_5: dc
+taxonomy_5_capital: Dc
+taxonomy_5_first_letter: d
+taxonomy_5_first_letter_upper: D
+taxonomy_5_length_1: d
+taxonomy_5_length_2: dc
+taxonomy_5_length_3: dc
+taxonomy_5_length_4: dc
+taxonomy_5_length_5: dc
+taxonomy_5_upper: DC
+taxonomy_5_upper_length_1: D
+taxonomy_5_upper_length_2: DC
+taxonomy_5_upper_length_3: DC
+taxonomy_5_upper_length_4: DC
+taxonomy_5_upper_length_5: DC
+taxonomy_6: driver
+taxonomy_6_capital: Driver
+taxonomy_6_first_letter: d
+taxonomy_6_first_letter_upper: D
+taxonomy_6_length_1: d
+taxonomy_6_length_2: dr
+taxonomy_6_length_3: dri
+taxonomy_6_length_4: driv
+taxonomy_6_length_5: drive
+taxonomy_6_upper: DRIVER
+taxonomy_6_upper_length_1: D
+taxonomy_6_upper_length_2: DR
+taxonomy_6_upper_length_3: DRI
+taxonomy_6_upper_length_4: DRIV
+taxonomy_6_upper_length_5: DRIVE
+taxonomy_7: drv8871
+taxonomy_7_capital: Drv8871
+taxonomy_7_first_letter: d
+taxonomy_7_first_letter_upper: D
+taxonomy_7_length_1: d
+taxonomy_7_length_2: dr
+taxonomy_7_length_3: drv
+taxonomy_7_length_4: drv8
+taxonomy_7_length_5: drv88
+taxonomy_7_upper: DRV8871
+taxonomy_7_upper_length_1: D
+taxonomy_7_upper_length_2: DR
+taxonomy_7_upper_length_3: DRV
+taxonomy_7_upper_length_4: DRV8
+taxonomy_7_upper_length_5: DRV88
+taxonomy_8: single_bridge
+taxonomy_8_capital: Single Bridge
+taxonomy_8_first_letter: s
+taxonomy_8_first_letter_upper: S
+taxonomy_8_length_1: s
+taxonomy_8_length_2: si
+taxonomy_8_length_3: sin
+taxonomy_8_length_4: sing
+taxonomy_8_length_5: singl
+taxonomy_8_upper: SINGLE_BRIDGE
+taxonomy_8_upper_length_1: S
+taxonomy_8_upper_length_2: SI
+taxonomy_8_upper_length_3: SIN
+taxonomy_8_upper_length_4: SING
+taxonomy_8_upper_length_5: SINGL
+taxonomy_9: black_pcb
+taxonomy_9_capital: Black Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: bla
+taxonomy_9_length_4: blac
+taxonomy_9_length_5: black
+taxonomy_9_upper: BLACK_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLA
+taxonomy_9_upper_length_4: BLAC
+taxonomy_9_upper_length_5: BLACK
+thickness_mm: 1.6
+title: DRV8871 single H-bridge motor driver
+url_chat: ''
+variant: 1PCS
+webpage_aliexpress: https://www.aliexpress.com/item/1005010191916956.html

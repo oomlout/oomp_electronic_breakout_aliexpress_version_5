@@ -1,0 +1,604 @@
+bip_39_2_word_array:
+- spare
+- stand
+bip_39_2_word_no_space: sparestand
+bip_39_2_word_space: spare stand
+bip_39_2_word_underscore: spare_stand
+bip_39_3_word_array:
+- spare
+- stand
+- sausage
+bip_39_3_word_no_space: sparestandsausage
+bip_39_3_word_space: spare stand sausage
+bip_39_3_word_underscore: spare_stand_sausage
+bip_39_4_word_array:
+- spare
+- stand
+- sausage
+- syrup
+bip_39_4_word_no_space: sparestandsausagesyrup
+bip_39_4_word_space: spare stand sausage syrup
+bip_39_4_word_underscore: spare_stand_sausage_syrup
+bip_39_full_array:
+- spare
+- stand
+- sausage
+- syrup
+- almost
+- perfect
+- act
+- build
+- valve
+- sand
+- where
+- enhance
+bip_39_full_no_space: sparestandsausagesyrupalmostperfectactbuildvalvesandwhereenhance
+bip_39_full_space: spare stand sausage syrup almost perfect act build valve sand where
+    enhance
+bip_39_full_underscore: spare_stand_sausage_syrup_almost_perfect_act_build_valve_sand_where_enhance
+breakout_pcb_height: 33.5
+breakout_pcb_width: 35.4
+components:
+-   item: Header contacts
+    marking: VCC GND SCL SDA
+    quantity: 4
+    status: unmatched
+-   item: OLED panel
+    marking: 1.3 inch blue
+    quantity: 1
+    status: unmatched
+-   item: OLED controller
+    marking: SH1106 per seller
+    quantity: 1
+    status: unmatched
+-   item: Address selector
+    marking: 0x78 and 0x7A
+    quantity: 1
+    status: unmatched
+coordinate_system: Display side, header at top; contact coordinates top-left origin,
+    holes centre-origin X right Y up.
+corner_radius_mm: 0
+description: "Monochrome 128\xD764 I\xB2C display with four mounting holes, rear address\
+    \ selector and recessed flex connection."
+directory: parts/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+electronics:
+    function: "128 \xD7 64 monochrome OLED display with I2C interface."
+    matching_notes: Selected blue variant; seller identifies SH1106.
+    unknowns: Voltage range, 7-bit address and rear selector mapping unverified.
+geometry_evidence: Panel 8 dimension drawing, consistent with panel 2 size after orientation.
+    Display face up, pins along top. Provisional pending revision match. No carrier
+    tolerances. Four holes and 3 mm diameter from related drawing, provisionally applied;
+    compare selected carrier before fabrication. Thickness and square corners illustrative;
+    lower flex recess remains an open geometry check.
+hole_diameter_mm: 3.0
+id: electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+id_no_class: electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+id_no_size: electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+id_no_type: electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+identity_evidence: 1.3 inch Blue OLED, gallery 8. SH1106 named in specifications and
+    panel 2. VCC first on the front photo and larger carrier distinguish this from
+    the existing 0.96 inch SSD1306.
+intake_queue_id: N074
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_4
+        inventory_item: Header contacts
+        label_edge: top
+        location_basis: Drawing states 2.54 mm pitch and 2 mm top inset; row centred
+            provisionally.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 13.89
+        - 2
+        pads:
+        - 1
+        - 2
+        - 3
+        - 4
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - VCC
+        - GND
+        - SCL
+        - SDA
+    kind: mixed
+    mask: Blue
+    model_note: Bottom recess and OLED stack are not modelled in this draft; verify
+        before fit.
+    mounting_note: Four 3 mm holes positioned from seller drawing, revision match
+        provisional.
+    numbering: Header left to right per selected photo.
+    orientation: Display face up, header top.
+    pin_descriptions:
+        GND: Ground return; selected photo order differs from a related drawing.
+        SCL: I2C clock.
+        SDA: I2C data.
+        VCC: Supply input; polarity and voltage range require checking.
+    pin_names:
+        GND: GND
+        SCL: SCL
+        SDA: SDA
+        VCC: VCC
+    pinout_note: Selected photo VCC first; related dimension drawing swaps power pins.
+        Verify actual module.
+    placement: Location markers only.
+    row_order: Four-contact header.
+    survey:
+    -   - Display
+        - "1.3 inch blue 128 \xD7 64"
+    -   - Controller
+        - SH1106 per seller
+    -   - Address
+        - Rear selector; notation unverified
+    -   - Outline
+        - Bottom recess not yet modelled
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Panel 8 drawing swaps VCC and GND compared with selected photo and interface
+        table. Use the photo order. Mechanical drawing may represent a related revision.
+    item: '1005006099414855'
+    observations:
+    - "Rear reads 1.3 OLED IIC V1.0, with 0x78 and 0x7A selection labels. Confirm\
+        \ address notation. Panel 2 lists MC130VW/MC130VB and 29.42 \xD7 14.7 mm active\
+        \ area."
+    selected_variant: 1.3 inch Blue OLED
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description.
+    store: Funkeydo Store
+md5: d07a92feee506d460098eef117e7e925
+md5_10: d07a92feee
+md5_10_upper: D07A92FEEE
+md5_5: d07a9
+md5_5_upper: D07A9
+md5_6: d07a92
+md5_6_alpha: 84uc2b
+md5_6_alpha_legacy: 84uc2
+md5_6_alpha_upper: 84UC2B
+md5_6_upper: D07A92
+mounting_holes:
+-   - -15.2
+    - 14.25
+-   - 15.2
+    - 14.25
+-   - -15.2
+    - -14.25
+-   - 15.2
+    - -14.25
+name: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen Blue Pcb Aliexpress
+name_no_class: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen Blue
+    Pcb Aliexpress
+name_no_size: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen Blue
+    Pcb Aliexpress
+name_no_type: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen Blue
+    Pcb Aliexpress
+name_proper: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen Blue Pcb
+    Aliexpress
+name_space: electronic breakout output display oled sh1106 i2c blue screen blue pcb
+    aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY OLED SH1106 I2C BLUE SCREEN BLUE PCB
+    ALIEXPRESS
+observed_interface:
+    pins: VCC GND SCL SDA
+    reference: Gallery 8 and panels 3 and 7 front, left to right.
+    signals:
+        GND: Ground
+        SCL: "I\xB2C clock"
+        SDA: "I\xB2C data"
+        VCC: Supply
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: spare stand sausage syrup
+            bip_39_4_word_underscore: spare_stand_sausage_syrup
+            breakout_pcb_height: 33.5
+            breakout_pcb_width: 35.4
+            components:
+            -   item: Header contacts
+                marking: VCC GND SCL SDA
+                quantity: 4
+                status: unmatched
+            -   item: OLED panel
+                marking: 1.3 inch blue
+                quantity: 1
+                status: unmatched
+            -   item: OLED controller
+                marking: SH1106 per seller
+                quantity: 1
+                status: unmatched
+            -   item: Address selector
+                marking: 0x78 and 0x7A
+                quantity: 1
+                status: unmatched
+            coordinate_system: Display side, header at top; contact coordinates top-left
+                origin, holes centre-origin X right Y up.
+            corner_radius_mm: 0
+            description: "Monochrome 128\xD764 I\xB2C display with four mounting holes,\
+                \ rear address selector and recessed flex connection."
+            directory: parts\electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+            electronics:
+                function: "128 \xD7 64 monochrome OLED display with I2C interface."
+                matching_notes: Selected blue variant; seller identifies SH1106.
+                unknowns: Voltage range, 7-bit address and rear selector mapping unverified.
+            geometry_evidence: Panel 8 dimension drawing, consistent with panel 2
+                size after orientation. Display face up, pins along top. Provisional
+                pending revision match. No carrier tolerances. Four holes and 3 mm
+                diameter from related drawing, provisionally applied; compare selected
+                carrier before fabrication. Thickness and square corners illustrative;
+                lower flex recess remains an open geometry check.
+            hole_diameter_mm: 3.0
+            identity_evidence: 1.3 inch Blue OLED, gallery 8. SH1106 named in specifications
+                and panel 2. VCC first on the front photo and larger carrier distinguish
+                this from the existing 0.96 inch SSD1306.
+            intake_queue_id: N074
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_4
+                    inventory_item: Header contacts
+                    label_edge: top
+                    location_basis: Drawing states 2.54 mm pitch and 2 mm top inset;
+                        row centred provisionally.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 13.89
+                    - 2
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    - 4
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - VCC
+                    - GND
+                    - SCL
+                    - SDA
+                kind: mixed
+                mask: Blue
+                model_note: Bottom recess and OLED stack are not modelled in this
+                    draft; verify before fit.
+                mounting_note: Four 3 mm holes positioned from seller drawing, revision
+                    match provisional.
+                numbering: Header left to right per selected photo.
+                orientation: Display face up, header top.
+                pin_descriptions:
+                    GND: Ground return; selected photo order differs from a related
+                        drawing.
+                    SCL: I2C clock.
+                    SDA: I2C data.
+                    VCC: Supply input; polarity and voltage range require checking.
+                pin_names:
+                    GND: GND
+                    SCL: SCL
+                    SDA: SDA
+                    VCC: VCC
+                pinout_note: Selected photo VCC first; related dimension drawing swaps
+                    power pins. Verify actual module.
+                placement: Location markers only.
+                row_order: Four-contact header.
+                survey:
+                -   - Display
+                    - "1.3 inch blue 128 \xD7 64"
+                -   - Controller
+                    - SH1106 per seller
+                -   - Address
+                    - Rear selector; notation unverified
+                -   - Outline
+                    - Bottom recess not yet modelled
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Panel 8 drawing swaps VCC and GND compared with selected photo and
+                    interface table. Use the photo order. Mechanical drawing may represent
+                    a related revision.
+                item: '1005006099414855'
+                observations:
+                - "Rear reads 1.3 OLED IIC V1.0, with 0x78 and 0x7A selection labels.\
+                    \ Confirm address notation. Panel 2 lists MC130VW/MC130VB and\
+                    \ 29.42 \xD7 14.7 mm active area."
+                selected_variant: 1.3 inch Blue OLED
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description.
+                store: Funkeydo Store
+            md5: d07a92feee506d460098eef117e7e925
+            md5_6_alpha: 84uc2b
+            md5_6_alpha_legacy: 84uc2
+            md5_6_alpha_upper: 84UC2B
+            mounting_holes:
+            -   - -15.2
+                - 14.25
+            -   - 15.2
+                - 14.25
+            -   - -15.2
+                - -14.25
+            -   - 15.2
+                - -14.25
+            name: electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+            name_proper: Electronic Breakout Output Display Oled Sh1106 I2C Blue Screen
+                Blue Pcb Aliexpress
+            name_space: electronic breakout output display oled sh1106 i2c blue screen
+                blue pcb aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT DISPLAY OLED SH1106 I2C BLUE SCREEN
+                BLUE PCB ALIEXPRESS
+            observed_interface:
+                pins: VCC GND SCL SDA
+                reference: Gallery 8 and panels 3 and 7 front, left to right.
+                signals:
+                    GND: Ground
+                    SCL: "I\xB2C clock"
+                    SDA: "I\xB2C data"
+                    VCC: Supply
+            open_questions:
+            - Confirm mechanical drawing matches selected board, actual address, power
+                polarity, thickness, pin projection, OLED stack and flex clearances.
+            outline_observations:
+                header_inset_mm: 2
+                header_pitch_mm: 2.54
+                hole_diameter_mm: 3
+                holes_xy_mm:
+                -   - 2.5
+                    - 2.5
+                -   - 32.9
+                    - 2.5
+                -   - 2.5
+                    - 31
+                -   - 32.9
+                    - 31
+                lower_recess_depth_mm: 3
+                lower_recess_width_mm: 14
+                panel_mm:
+                - 34.5
+                - 23
+                panel_side_inset_mm: 0.45
+                reference: Panel 8 in mm, top-left origin, +x right +y down. Mechanical
+                    reference only.
+                ring_diameter_mm: 4.5
+            part_number_aliexpress: '1005006099414855'
+            sources:
+                listing: https://www.aliexpress.com/item/1005006099414855.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live Funkeydo listing has 1.3 inch Blue OLED selected. Front
+                    image shows VCC GND SCL SDA, four corner holes and bottom flex
+                    recess.
+                option: 1.3 inch Blue OLED
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: display
+            taxonomy_5: oled
+            taxonomy_6: sh1106
+            taxonomy_7: i2c
+            taxonomy_8: blue_screen
+            taxonomy_9: blue_pcb
+            thickness_mm: 1.6
+            title: SH1106 1.3 inch blue OLED display
+            url_chat: ''
+            variant: 1.3 inch Blue OLED
+            webpage_aliexpress: https://www.aliexpress.com/item/1005006099414855.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_display_oled_sh1106_i2c_blue_screen_blue_pcb_aliexpress
+open_questions:
+- Confirm mechanical drawing matches selected board, actual address, power polarity,
+    thickness, pin projection, OLED stack and flex clearances.
+outline_observations:
+    header_inset_mm: 2
+    header_pitch_mm: 2.54
+    hole_diameter_mm: 3
+    holes_xy_mm:
+    -   - 2.5
+        - 2.5
+    -   - 32.9
+        - 2.5
+    -   - 2.5
+        - 31
+    -   - 32.9
+        - 31
+    lower_recess_depth_mm: 3
+    lower_recess_width_mm: 14
+    panel_mm:
+    - 34.5
+    - 23
+    panel_side_inset_mm: 0.45
+    reference: Panel 8 in mm, top-left origin, +x right +y down. Mechanical reference
+        only.
+    ring_diameter_mm: 4.5
+part_number_aliexpress: '1005006099414855'
+sources:
+    listing: https://www.aliexpress.com/item/1005006099414855.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live Funkeydo listing has 1.3 inch Blue OLED selected. Front image shows
+        VCC GND SCL SDA, four corner holes and bottom flex recess.
+    option: 1.3 inch Blue OLED
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: display
+taxonomy_4_capital: Display
+taxonomy_4_first_letter: d
+taxonomy_4_first_letter_upper: D
+taxonomy_4_length_1: d
+taxonomy_4_length_2: di
+taxonomy_4_length_3: dis
+taxonomy_4_length_4: disp
+taxonomy_4_length_5: displ
+taxonomy_4_upper: DISPLAY
+taxonomy_4_upper_length_1: D
+taxonomy_4_upper_length_2: DI
+taxonomy_4_upper_length_3: DIS
+taxonomy_4_upper_length_4: DISP
+taxonomy_4_upper_length_5: DISPL
+taxonomy_5: oled
+taxonomy_5_capital: Oled
+taxonomy_5_first_letter: o
+taxonomy_5_first_letter_upper: O
+taxonomy_5_length_1: o
+taxonomy_5_length_2: ol
+taxonomy_5_length_3: ole
+taxonomy_5_length_4: oled
+taxonomy_5_length_5: oled
+taxonomy_5_upper: OLED
+taxonomy_5_upper_length_1: O
+taxonomy_5_upper_length_2: OL
+taxonomy_5_upper_length_3: OLE
+taxonomy_5_upper_length_4: OLED
+taxonomy_5_upper_length_5: OLED
+taxonomy_6: sh1106
+taxonomy_6_capital: Sh1106
+taxonomy_6_first_letter: s
+taxonomy_6_first_letter_upper: S
+taxonomy_6_length_1: s
+taxonomy_6_length_2: sh
+taxonomy_6_length_3: sh1
+taxonomy_6_length_4: sh11
+taxonomy_6_length_5: sh110
+taxonomy_6_upper: SH1106
+taxonomy_6_upper_length_1: S
+taxonomy_6_upper_length_2: SH
+taxonomy_6_upper_length_3: SH1
+taxonomy_6_upper_length_4: SH11
+taxonomy_6_upper_length_5: SH110
+taxonomy_7: i2c
+taxonomy_7_capital: I2C
+taxonomy_7_first_letter: i
+taxonomy_7_first_letter_upper: I
+taxonomy_7_length_1: i
+taxonomy_7_length_2: i2
+taxonomy_7_length_3: i2c
+taxonomy_7_length_4: i2c
+taxonomy_7_length_5: i2c
+taxonomy_7_upper: I2C
+taxonomy_7_upper_length_1: I
+taxonomy_7_upper_length_2: I2
+taxonomy_7_upper_length_3: I2C
+taxonomy_7_upper_length_4: I2C
+taxonomy_7_upper_length_5: I2C
+taxonomy_8: blue_screen
+taxonomy_8_capital: Blue Screen
+taxonomy_8_first_letter: b
+taxonomy_8_first_letter_upper: B
+taxonomy_8_length_1: b
+taxonomy_8_length_2: bl
+taxonomy_8_length_3: blu
+taxonomy_8_length_4: blue
+taxonomy_8_length_5: blue_
+taxonomy_8_upper: BLUE_SCREEN
+taxonomy_8_upper_length_1: B
+taxonomy_8_upper_length_2: BL
+taxonomy_8_upper_length_3: BLU
+taxonomy_8_upper_length_4: BLUE
+taxonomy_8_upper_length_5: BLUE_
+taxonomy_9: blue_pcb
+taxonomy_9_capital: Blue Pcb
+taxonomy_9_first_letter: b
+taxonomy_9_first_letter_upper: B
+taxonomy_9_length_1: b
+taxonomy_9_length_2: bl
+taxonomy_9_length_3: blu
+taxonomy_9_length_4: blue
+taxonomy_9_length_5: blue_
+taxonomy_9_upper: BLUE_PCB
+taxonomy_9_upper_length_1: B
+taxonomy_9_upper_length_2: BL
+taxonomy_9_upper_length_3: BLU
+taxonomy_9_upper_length_4: BLUE
+taxonomy_9_upper_length_5: BLUE_
+thickness_mm: 1.6
+title: SH1106 1.3 inch blue OLED display
+url_chat: ''
+variant: 1.3 inch Blue OLED
+webpage_aliexpress: https://www.aliexpress.com/item/1005006099414855.html

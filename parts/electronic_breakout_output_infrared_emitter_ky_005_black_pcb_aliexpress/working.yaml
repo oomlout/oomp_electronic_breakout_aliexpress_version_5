@@ -1,0 +1,480 @@
+bip_39_2_word_array:
+- bachelor
+- negative
+bip_39_2_word_no_space: bachelornegative
+bip_39_2_word_space: bachelor negative
+bip_39_2_word_underscore: bachelor_negative
+bip_39_3_word_array:
+- bachelor
+- negative
+- curve
+bip_39_3_word_no_space: bachelornegativecurve
+bip_39_3_word_space: bachelor negative curve
+bip_39_3_word_underscore: bachelor_negative_curve
+bip_39_4_word_array:
+- bachelor
+- negative
+- curve
+- bid
+bip_39_4_word_no_space: bachelornegativecurvebid
+bip_39_4_word_space: bachelor negative curve bid
+bip_39_4_word_underscore: bachelor_negative_curve_bid
+bip_39_full_array:
+- bachelor
+- negative
+- curve
+- bid
+- daring
+- sea
+- vote
+- steel
+- burden
+- medal
+- profit
+- volcano
+bip_39_full_no_space: bachelornegativecurvebiddaringseavotesteelburdenmedalprofitvolcano
+bip_39_full_space: bachelor negative curve bid daring sea vote steel burden medal
+    profit volcano
+bip_39_full_underscore: bachelor_negative_curve_bid_daring_sea_vote_steel_burden_medal_profit_volcano
+breakout_pcb_height: 18.2
+breakout_pcb_width: 14.6
+components:
+-   item: Host contacts
+    marking: Minus, unlabelled, S
+    quantity: 3
+    status: unmatched
+-   item: Infrared emitter LED
+    marking: Clear body
+    quantity: 1
+    status: unmatched
+-   item: R1 position
+    marking: R1, population unverified
+    quantity: 1
+    status: unmatched
+coordinate_system: Component side, LED up, header down; X right and Y down.
+corner_radius_mm: 0
+description: Three-pin infrared transmitter with a clear forward-facing LED on extended
+    leads.
+directory: parts/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+electronics:
+    function: Infrared LED emitter module.
+    matching_notes: KY-005 seller identity; visible clear LED, S and minus legends.
+    unknowns: Centre pin, resistor population, current limiting and diode characteristics
+        are unverified.
+geometry_evidence: Gallery 4 and description 1 dimension arrows, LED above PCB and
+    pins below. Excludes projections. No tolerance given. Thickness, square corners
+    and 2.54 mm contact pitch are illustrative estimates; header centre and hole positions
+    unmeasured.
+id: electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+id_no_class: electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+id_no_size: electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+id_no_type: electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+identity_evidence: Single 1pcs KY-005 3pin item. Gallery 1 and 2 show a clear emitter,
+    R1 position and three bent pins. This is distinct from the black KY-022 receiver
+    package.
+intake_queue_id: N055
+interface:
+    connectors:
+    -   angle: 90
+        direction: 1
+        face: front
+        family: contact_row
+        id: study_contact_row_3
+        inventory_item: Host contacts
+        label_edge: bottom
+        location_basis: Estimated from seller photo, provisional 2.54 mm spacing.
+        location_only: true
+        marker_mm: 0.8
+        pad1_mm:
+        - 4.76
+        - 16.8
+        pads:
+        - 1
+        - 2
+        - 3
+        pitch_mm: 2.54
+        ref: J1
+        signals:
+        - MINUS
+        - MID
+        - S
+    kind: mixed
+    mask: Black
+    model_note: LED projection and PCB apertures omitted. Header position and pitch
+        estimated.
+    mounting_note: Two open holes visible; locations and diameters not established
+        and omitted.
+    numbering: Header left to right.
+    orientation: LED up, header down.
+    pin_descriptions:
+        MID: Centre contact, no visible label and connection unverified.
+        MINUS: Minus-labelled contact; verify circuit return.
+        S: Signal-labelled contact; verify LED current limiting.
+    pin_names:
+        MID: MID
+        MINUS: "\u2212"
+        S: S
+    pinout_note: Centre connection and current limiting unverified; check before driving
+        emitter.
+    placement: Approximate contact locations.
+    row_order: Single host row.
+    survey:
+    -   - Device
+        - IR emitter
+    -   - Header
+        - Minus, unknown, S
+    -   - Resistor
+        - Population unverified
+    -   - Geometry
+        - Provisional
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+listing_review:
+    checked: '2026-12-29'
+    conflicts:
+    - Description covers many emitter diameters, angles and currents without assigning
+        one to this board.
+    item: '1005012641724829'
+    observations:
+    - Component face with LED up has minus on the left and S on the right. Centre
+        pin has no visible function label. R1 pads appear bare. Two open holes and
+        additional round pads are visible.
+    selected_variant: 1pcs KY-005 3pin
+    source: Visible AliExpress item, option and gallery review, expanded specifications
+        and description. Partial browser export. Recheck missing images and linked
+        documents before using for CAD.
+    store: JIE XIN Co.,LTD
+md5: 11327cd90b037983fd7ea91e914aaf7a
+md5_10: 11327cd90b
+md5_10_upper: 11327CD90B
+md5_5: '11327'
+md5_5_upper: '11327'
+md5_6: 11327c
+md5_6_alpha: o5mkqv
+md5_6_alpha_legacy: o5mk
+md5_6_alpha_upper: O5MKQV
+md5_6_upper: 11327C
+mounting_holes: []
+name: Electronic Breakout Output Infrared Emitter Ky 005 Black Pcb Aliexpress
+name_no_class: Electronic Breakout Output Infrared Emitter Ky 005 Black Pcb Aliexpress
+name_no_size: Electronic Breakout Output Infrared Emitter Ky 005 Black Pcb Aliexpress
+name_no_type: Electronic Breakout Output Infrared Emitter Ky 005 Black Pcb Aliexpress
+name_proper: Electronic Breakout Output Infrared Emitter Ky 005 Black Pcb Aliexpress
+name_space: electronic breakout output infrared emitter ky 005 black pcb aliexpress
+name_upper: ELECTRONIC BREAKOUT OUTPUT INFRARED EMITTER KY 005 BLACK PCB ALIEXPRESS
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: bachelor negative curve bid
+            bip_39_4_word_underscore: bachelor_negative_curve_bid
+            breakout_pcb_height: 18.2
+            breakout_pcb_width: 14.6
+            components:
+            -   item: Host contacts
+                marking: Minus, unlabelled, S
+                quantity: 3
+                status: unmatched
+            -   item: Infrared emitter LED
+                marking: Clear body
+                quantity: 1
+                status: unmatched
+            -   item: R1 position
+                marking: R1, population unverified
+                quantity: 1
+                status: unmatched
+            coordinate_system: Component side, LED up, header down; X right and Y
+                down.
+            corner_radius_mm: 0
+            description: Three-pin infrared transmitter with a clear forward-facing
+                LED on extended leads.
+            directory: parts\electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+            electronics:
+                function: Infrared LED emitter module.
+                matching_notes: KY-005 seller identity; visible clear LED, S and minus
+                    legends.
+                unknowns: Centre pin, resistor population, current limiting and diode
+                    characteristics are unverified.
+            geometry_evidence: Gallery 4 and description 1 dimension arrows, LED above
+                PCB and pins below. Excludes projections. No tolerance given. Thickness,
+                square corners and 2.54 mm contact pitch are illustrative estimates;
+                header centre and hole positions unmeasured.
+            identity_evidence: Single 1pcs KY-005 3pin item. Gallery 1 and 2 show
+                a clear emitter, R1 position and three bent pins. This is distinct
+                from the black KY-022 receiver package.
+            intake_queue_id: N055
+            interface:
+                connectors:
+                -   angle: 90
+                    direction: 1
+                    face: front
+                    family: contact_row
+                    id: study_contact_row_3
+                    inventory_item: Host contacts
+                    label_edge: bottom
+                    location_basis: Estimated from seller photo, provisional 2.54
+                        mm spacing.
+                    location_only: true
+                    marker_mm: 0.8
+                    pad1_mm:
+                    - 4.76
+                    - 16.8
+                    pads:
+                    - 1
+                    - 2
+                    - 3
+                    pitch_mm: 2.54
+                    ref: J1
+                    signals:
+                    - MINUS
+                    - MID
+                    - S
+                kind: mixed
+                mask: Black
+                model_note: LED projection and PCB apertures omitted. Header position
+                    and pitch estimated.
+                mounting_note: Two open holes visible; locations and diameters not
+                    established and omitted.
+                numbering: Header left to right.
+                orientation: LED up, header down.
+                pin_descriptions:
+                    MID: Centre contact, no visible label and connection unverified.
+                    MINUS: Minus-labelled contact; verify circuit return.
+                    S: Signal-labelled contact; verify LED current limiting.
+                pin_names:
+                    MID: MID
+                    MINUS: "\u2212"
+                    S: S
+                pinout_note: Centre connection and current limiting unverified; check
+                    before driving emitter.
+                placement: Approximate contact locations.
+                row_order: Single host row.
+                survey:
+                -   - Device
+                    - IR emitter
+                -   - Header
+                    - Minus, unknown, S
+                -   - Resistor
+                    - Population unverified
+                -   - Geometry
+                    - Provisional
+            listing_review:
+                checked: '2026-12-29'
+                conflicts:
+                - Description covers many emitter diameters, angles and currents without
+                    assigning one to this board.
+                item: '1005012641724829'
+                observations:
+                - Component face with LED up has minus on the left and S on the right.
+                    Centre pin has no visible function label. R1 pads appear bare.
+                    Two open holes and additional round pads are visible.
+                selected_variant: 1pcs KY-005 3pin
+                source: Visible AliExpress item, option and gallery review, expanded
+                    specifications and description. Partial browser export. Recheck
+                    missing images and linked documents before using for CAD.
+                store: JIE XIN Co.,LTD
+            md5: 11327cd90b037983fd7ea91e914aaf7a
+            md5_6_alpha: o5mkqv
+            md5_6_alpha_legacy: o5mk
+            md5_6_alpha_upper: O5MKQV
+            mounting_holes: []
+            name: electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+            name_proper: Electronic Breakout Output Infrared Emitter Ky 005 Black
+                Pcb Aliexpress
+            name_space: electronic breakout output infrared emitter ky 005 black pcb
+                aliexpress
+            name_upper: ELECTRONIC BREAKOUT OUTPUT INFRARED EMITTER KY 005 BLACK PCB
+                ALIEXPRESS
+            open_questions:
+            - Verify centre pin and resistor population on both faces, header pitch,
+                LED polarity and overhang, aperture sizes, hole offsets and matched
+                optical data.
+            part_number_aliexpress: '1005012641724829'
+            seller_manual:
+                status: Unverified listing link.
+                url: https://ae-pic-a1.aliexpress-media.com/kf/S63894aec4e5247b281ac69d59951a0ebK.pdf
+            sources:
+                listing: https://www.aliexpress.com/item/1005012641724829.html
+            study_review:
+                checked: '2026-12-29'
+                evidence: Live JIE XIN listing shows a black three-pin KY-005 board
+                    and clear emitter on extended leads, with S and minus legends.
+                option: 1pcs KY-005 3pin
+            taxonomy_1: electronic
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: aliexpress
+            taxonomy_15: ''
+            taxonomy_2: breakout
+            taxonomy_3: output
+            taxonomy_4: infrared
+            taxonomy_5: emitter
+            taxonomy_6: ky_005
+            taxonomy_7: black_pcb
+            taxonomy_8: ''
+            taxonomy_9: ''
+            thickness_mm: 1.6
+            title: KY-005 infrared emitter
+            url_chat: ''
+            variant: 1pcs KY-005 3pin
+            webpage_aliexpress: https://www.aliexpress.com/item/1005012641724829.html
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomp_electronic_breakout_aliexpress_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_electronic_breakout_output_infrared_emitter_ky_005_black_pcb_aliexpress
+open_questions:
+- Verify centre pin and resistor population on both faces, header pitch, LED polarity
+    and overhang, aperture sizes, hole offsets and matched optical data.
+part_number_aliexpress: '1005012641724829'
+seller_manual:
+    status: Unverified listing link.
+    url: https://ae-pic-a1.aliexpress-media.com/kf/S63894aec4e5247b281ac69d59951a0ebK.pdf
+sources:
+    listing: https://www.aliexpress.com/item/1005012641724829.html
+study_review:
+    checked: '2026-12-29'
+    evidence: Live JIE XIN listing shows a black three-pin KY-005 board and clear
+        emitter on extended leads, with S and minus legends.
+    option: 1pcs KY-005 3pin
+taxonomy_1: electronic
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: aliexpress
+taxonomy_14_capital: Aliexpress
+taxonomy_14_first_letter: a
+taxonomy_14_first_letter_upper: A
+taxonomy_14_length_1: a
+taxonomy_14_length_2: al
+taxonomy_14_length_3: ali
+taxonomy_14_length_4: alie
+taxonomy_14_length_5: aliex
+taxonomy_14_upper: ALIEXPRESS
+taxonomy_14_upper_length_1: A
+taxonomy_14_upper_length_2: AL
+taxonomy_14_upper_length_3: ALI
+taxonomy_14_upper_length_4: ALIE
+taxonomy_14_upper_length_5: ALIEX
+taxonomy_15: ''
+taxonomy_1_capital: Electronic
+taxonomy_1_first_letter: e
+taxonomy_1_first_letter_upper: E
+taxonomy_1_length_1: e
+taxonomy_1_length_2: el
+taxonomy_1_length_3: ele
+taxonomy_1_length_4: elec
+taxonomy_1_length_5: elect
+taxonomy_1_upper: ELECTRONIC
+taxonomy_1_upper_length_1: E
+taxonomy_1_upper_length_2: EL
+taxonomy_1_upper_length_3: ELE
+taxonomy_1_upper_length_4: ELEC
+taxonomy_1_upper_length_5: ELECT
+taxonomy_2: breakout
+taxonomy_2_capital: Breakout
+taxonomy_2_first_letter: b
+taxonomy_2_first_letter_upper: B
+taxonomy_2_length_1: b
+taxonomy_2_length_2: br
+taxonomy_2_length_3: bre
+taxonomy_2_length_4: brea
+taxonomy_2_length_5: break
+taxonomy_2_upper: BREAKOUT
+taxonomy_2_upper_length_1: B
+taxonomy_2_upper_length_2: BR
+taxonomy_2_upper_length_3: BRE
+taxonomy_2_upper_length_4: BREA
+taxonomy_2_upper_length_5: BREAK
+taxonomy_3: output
+taxonomy_3_capital: Output
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: ou
+taxonomy_3_length_3: out
+taxonomy_3_length_4: outp
+taxonomy_3_length_5: outpu
+taxonomy_3_upper: OUTPUT
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OU
+taxonomy_3_upper_length_3: OUT
+taxonomy_3_upper_length_4: OUTP
+taxonomy_3_upper_length_5: OUTPU
+taxonomy_4: infrared
+taxonomy_4_capital: Infrared
+taxonomy_4_first_letter: i
+taxonomy_4_first_letter_upper: I
+taxonomy_4_length_1: i
+taxonomy_4_length_2: in
+taxonomy_4_length_3: inf
+taxonomy_4_length_4: infr
+taxonomy_4_length_5: infra
+taxonomy_4_upper: INFRARED
+taxonomy_4_upper_length_1: I
+taxonomy_4_upper_length_2: IN
+taxonomy_4_upper_length_3: INF
+taxonomy_4_upper_length_4: INFR
+taxonomy_4_upper_length_5: INFRA
+taxonomy_5: emitter
+taxonomy_5_capital: Emitter
+taxonomy_5_first_letter: e
+taxonomy_5_first_letter_upper: E
+taxonomy_5_length_1: e
+taxonomy_5_length_2: em
+taxonomy_5_length_3: emi
+taxonomy_5_length_4: emit
+taxonomy_5_length_5: emitt
+taxonomy_5_upper: EMITTER
+taxonomy_5_upper_length_1: E
+taxonomy_5_upper_length_2: EM
+taxonomy_5_upper_length_3: EMI
+taxonomy_5_upper_length_4: EMIT
+taxonomy_5_upper_length_5: EMITT
+taxonomy_6: ky_005
+taxonomy_6_capital: Ky 005
+taxonomy_6_first_letter: k
+taxonomy_6_first_letter_upper: K
+taxonomy_6_length_1: k
+taxonomy_6_length_2: ky
+taxonomy_6_length_3: ky_
+taxonomy_6_length_4: ky_0
+taxonomy_6_length_5: ky_00
+taxonomy_6_upper: KY_005
+taxonomy_6_upper_length_1: K
+taxonomy_6_upper_length_2: KY
+taxonomy_6_upper_length_3: KY_
+taxonomy_6_upper_length_4: KY_0
+taxonomy_6_upper_length_5: KY_00
+taxonomy_7: black_pcb
+taxonomy_7_capital: Black Pcb
+taxonomy_7_first_letter: b
+taxonomy_7_first_letter_upper: B
+taxonomy_7_length_1: b
+taxonomy_7_length_2: bl
+taxonomy_7_length_3: bla
+taxonomy_7_length_4: blac
+taxonomy_7_length_5: black
+taxonomy_7_upper: BLACK_PCB
+taxonomy_7_upper_length_1: B
+taxonomy_7_upper_length_2: BL
+taxonomy_7_upper_length_3: BLA
+taxonomy_7_upper_length_4: BLAC
+taxonomy_7_upper_length_5: BLACK
+taxonomy_8: ''
+taxonomy_9: ''
+thickness_mm: 1.6
+title: KY-005 infrared emitter
+url_chat: ''
+variant: 1pcs KY-005 3pin
+webpage_aliexpress: https://www.aliexpress.com/item/1005012641724829.html
