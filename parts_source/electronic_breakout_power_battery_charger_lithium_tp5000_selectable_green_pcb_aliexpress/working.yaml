@@ -1,13 +1,189 @@
 breakout_pcb_height: 19
 breakout_pcb_width: 26
+components:
+- item: Input lands
+  marking: IN + and -
+  quantity: 1
+  status: unmatched
+- item: Cell lands
+  marking: BAT + and -
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: Three loose leads, LED1
+  quantity: 1
+  status: unmatched
+- item: Selector
+  marking: Pair of open square pads
+  quantity: 1
+  status: unmatched
+- item: Charger
+  marking: TP5000 1914
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: 4R7
+  quantity: 1
+  status: unmatched
+- item: Diode
+  marking: SS34
+  quantity: 1
+  status: unmatched
+- item: Sense resistor
+  marking: R3 R050
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: R1 122, R2 0
+  quantity: 2
+  status: unmatched
+- item: Capacitors
+  marking: C1 to C4
+  quantity: 4
+  status: unmatched
+- item: Heatsink
+  marking: D11 only, inclusion unclear
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Single-cell charger with a solder selector, a separate three-lead indicator
   and four corner power connections.
+electronics:
+  function: Single-cell charger with a solder selector, a separate three-lead indicator
+    and four corner power connections.
+  matching_notes: Loose indicator, selector and wire lands. No local connector pattern
+    established. Markers omit drills and square outlines.
+  placement_assumption: LED1 up, input left. Leave rear free for possible sink.
+  unknowns: Check chemistry, polarity, LED order and thermal limits before use.
 geometry_evidence: Expanded description size 26 x 19 x 6 mm with stated manual error
-  0 to 2 mm. Plan view oriented as gallery 1. Height describes the product.
+  0 to 2 mm. Plan view oriented as gallery 1. Height describes the product. Estimate
+  rectangle from G6. D11 reverse projected separately, reflected X. Square LED joint
+  held out, agrees within 0.1 mm. LED outer span 5.16 vs 5.28 mm. Foreshortening differs.
+  Raw G7 aspect about 1.45 vs nominal 1.37. Retain seller error and verify. Rough
+  outer power rings 2.3 mm and openings 1.5 mm. Assume square corners and 1.6 mm laminate.
 identity_evidence: Onesize selected. Gallery 7 U1 reads TP5000 1914. Gallery 1 identifies
   selector beside LED1, matching the unbridged pair on gallery 7. Differs from N071
   TP5100 with 220 and two R100 parts.
 intake_queue_id: N168
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Input lands
+    label_edge: left
+    location_basis: G6 input holes
+    location_only: true
+    marker_mm: 2.15
+    pad1_mm:
+    - 1.71
+    - 2.56
+    pads:
+    - 1
+    - 2
+    pitch_mm: 14.09
+    ref: J1
+    signals:
+    - IN+
+    - IN-
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Cell lands
+    label_edge: right
+    location_basis: G6 cell holes
+    location_only: true
+    marker_mm: 2.15
+    pad1_mm:
+    - 24.31
+    - 2.7
+    pads:
+    - 1
+    - 2
+    pitch_mm: 13.8
+    ref: J2
+    signals:
+    - BAT+
+    - BAT-
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Indicator
+    label_edge: top
+    location_basis: LED1, right pad square
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 10.69
+    - 2.56
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.58
+    ref: J3
+    signals:
+    - LED_L
+    - LED_M
+    - LED_R
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Selector
+    label_edge: top
+    location_basis: Open link above R2, two square lands
+    location_only: true
+    marker_mm: 1.55
+    pad1_mm:
+    - 19.09
+    - 2.56
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.56
+    ref: J4
+    signals:
+    - SEL_L
+    - SEL_R
+  kind: mixed
+  mask: Green
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: All four large corner holes are electrical contacts. No dedicated
+    fixings visible.
+  numbering: Local positions in physical order.
+  orientation: LED1 up, input left. Leave rear free for possible sink.
+  pin_descriptions:
+    BAT+: Cell positive land
+    BAT-: Cell negative land
+    IN+: Positive input land
+    IN-: Input return land
+    LED_L: Left indicator lead, polarity unknown
+    LED_M: Centre indicator lead, role unknown
+    LED_R: Square indicator land, role unknown
+    SEL_L: Left chemistry selector land
+    SEL_R: Right chemistry selector land
+  pinout_note: Check chemistry, polarity, LED order and thermal limits before use.
+  placement: LED1 up, input left. Leave rear free for possible sink.
+  row_order: Power pairs downward, indicator and selector from left.
+  survey:
+  - - Controller
+    - TP5000
+  - - Selector
+    - Photographed open
+  - - LED
+    - Loose, order unknown
+  - - Thermal
+    - Check underside sink
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -26,6 +202,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before CAD.
   store: Quickness And Furious Store
+mounting_holes: []
 observed_interface:
   left:
   - IN+
@@ -41,11 +218,178 @@ open_questions:
   Check hole diameters and coordinates, indicator polarity, substrate thickness, component
   heights and heatsink.
 part_number_aliexpress: '1005012584313116'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 139
+      - 329
+    - - 667
+      - 332
+    - - 671
+      - 661
+    - - 135
+      - 658
+    error_px: 4
+    face: front
+    image: G6 Sec477489a8d 800 square
+    option: Onesize
+    plane:
+      check_mm:
+      - 15.804
+      - 2.664
+      check_px:
+      - 461
+      - 375
+      max_error_mm: 0.45
+      mm:
+      - - 0
+        - 0
+      - - 26
+        - 0
+      - - 26
+        - 19
+      - - 0
+        - 19
+      px: *id001
+    points_px:
+      J1.1:
+      - 173
+      - 373
+      J1.2:
+      - 171
+      - 617
+      J2.1:
+      - 632
+      - 378
+      J2.2:
+      - 637
+      - 617
+      J3.1:
+      - 356
+      - 374
+      J3.2:
+      - 409
+      - 374
+      J3.3:
+      - 461
+      - 375
+      J4.1:
+      - 527
+      - 375
+      J4.2:
+      - 579
+      - 375
+    rows:
+      J3:
+        axis: x
+        points:
+        - J3.1
+        - J3.2
+        - J3.3
+    source: Seller nominal edges, independent D11 rear square LED joint projected
+      from corners [[463, 716], [23, 319], [343, 104], [773, 477]] at raw (333,524),
+      X reflected. Reading 4 px.
 seller_manual:
-  status: Unverified listing link.
+  status: 2026-12-31 same PDF linked, in-app browser blocked opening. No data transferred.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Aadf941192d6949f8b993a1337cde138er.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012584313116.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - U1
+    - charcoal
+    - 14.6
+    - 7.45
+    - 0
+    - 4.1
+    - 4
+    - 1
+  - - L1
+    - charcoal
+    - 6.3
+    - 10.8
+    - 0
+    - 7
+    - 7
+    - 4
+  - - D1
+    - charcoal
+    - 11.2
+    - 12.45
+    - 0
+    - 2.5
+    - 4.5
+    - 2
+  - - R3
+    - charcoal
+    - 19.7
+    - 12.2
+    - 0
+    - 3.3
+    - 1.65
+    - 0.7
+  - - R1
+    - charcoal
+    - 8.1
+    - 3.4
+    - 0
+    - 1.2
+    - 2.4
+    - 0.6
+  - - R2
+    - charcoal
+    - 20.4
+    - 5.2
+    - 0
+    - 2.1
+    - 1.2
+    - 0.6
+  - - C1
+    - amber
+    - 20.4
+    - 7.65
+    - 0
+    - 2.2
+    - 1.25
+    - 1
+  - - C2
+    - amber
+    - 4.7
+    - 3.1
+    - 0
+    - 2
+    - 3.2
+    - 1.5
+  - - C3
+    - amber
+    - 19.7
+    - 16.1
+    - 0
+    - 3.4
+    - 2
+    - 1.5
+  - - C4
+    - amber
+    - 14.5
+    - 14.3
+    - 0
+    - 2
+    - 3.25
+    - 1.5
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Quickness And Furious Store. Sole Onesize thumbnail S7a21edf66e0 matches registered
+    G7. Current shipping restriction leaves Color blank and selection disabled. No
+    alternative shown. Seven gallery and thirteen description IDs match. Expanded
+    text retains 26 x 19 x 6 mm.
+  - G1 arrows and G7 establish IN, BAT, LED1 and open link. D11 shows matching holes
+    plus underside sink. Nine drawing-only contacts. Charge and indicator behaviour
+    unverified.
+  option: Onesize
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -61,6 +405,7 @@ taxonomy_6: tp5000
 taxonomy_7: selectable
 taxonomy_8: green_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: TP5000 selectable chemistry charger
 variant: Onesize
 webpage_aliexpress: https://www.aliexpress.com/item/1005012584313116.html

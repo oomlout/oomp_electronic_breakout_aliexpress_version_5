@@ -28,6 +28,12 @@ The first command runs the [local checklist](http://127.0.0.1:5703/breakouts/). 
 
 The [build](action_generate_breakout.py) populates `parts_source` and `parts` before publishing a staged `oomp_normalized` directory. It checks for edited outputs against `generated.json`. Save authored changes under config. Run `py -3.12 action_generate_readmes.py` to refresh documentation alone. Handwritten notes belong outside the generated markers.
 
+## Build the prepared N-series drafts
+
+The general `action_make_all.py` populates the catalogue and runs the OOBB/SCAD/SolidCraft pipeline. It does **not** replace the individual KiCad breakout builds. To see the current selection without writing files, run `make_ready_studies.bat`. After reviewing that list, double-click `run_ready_studies.bat` or run `make_ready_studies.bat --run`. Either builds each unchanged Terra-ready board with `make.bat` and refreshes the catalogue, drawing gallery and READMEs. It leaves pending, Astra and earlier blocked records out of the build and does not mark any board visually reviewed.
+
+The batch checks the shared connector library, KiCad, Inkscape and free disk space, verifies the source before each board, logs each result under `build/ready_studies/` and continues after an individual failure. It skips previously failed boards on later runs; inspect their logs before using `--run --retry-failures`. A successful generated package still needs visual review and physical verification. The [Terra report](report/terra_250.md) lists the full queue and outstanding questions.
+
 ## Interpret the package
 
 Each board gets a landscape A4 PDF at `presentation/board_reference.pdf`. Early records get a measuring worksheet with space for notes and a supplied top photograph when available. A complete header study replaces the worksheet with the rendered board, dimensions and counterclockwise pin diagram. The separate two-page survey includes the underside, schematic and components.
@@ -58,11 +64,11 @@ Edit a board in `config/part_details/<id>/working.yaml`. Run `.\make <id> --chec
 | Command from the checkout | Result |
 | --- | --- |
 | `action_generate_navigation.bat` | Rebuild the taxonomy tree, leaf IDs and [machine index](navigation/catalogue.json). |
-| `action_documentation_regenerate.bat` | Refresh the bookmarked dimension book, navigation, drawing gallery and paired READMEs. |
+| `action_documentation_regenerate.bat` | Refresh navigation, drawing gallery and paired READMEs. |
 | `action_documentation_regenerate_all.bat` | Also export the example KiCad boards and render the packed Blender scene. |
 | `py -3.12 action_documentation.py --preview` | Render a draft in `build/gallery/` without replacing published graphics. |
 
-The [scene layout](tools/catalogue_layout.py) selects four folders. The [Blender script](tools/render_catalogue.py) places true-scale KiCad meshes on reduced images of their complete A4 drawings. The printed scale applies to the PDF at 100%, never the scene. Set `BLENDER_EXE` for a different Blender 5 executable and `KICAD_ROOT` for the KiCad installation. Only the full command updates the scene. Refresh the book after changes to drawings.
+The [scene layout](tools/catalogue_layout.py) selects four folders. The [Blender script](tools/render_catalogue.py) places true-scale KiCad meshes on reduced images of their complete A4 drawings. The printed scale applies to the PDF at 100%, never the scene. Set `BLENDER_EXE` for a different Blender 5 executable and `KICAD_ROOT` for the KiCad installation. Only the full command updates the scene. Refresh the gallery after changes to drawings.
 
 The human and AI pages use generated markers. Keep manual notes outside them. The navigation tree belongs to the generator. The [OOBB README guidelines](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/README_GUIDELINES.md) govern the public pages.
 

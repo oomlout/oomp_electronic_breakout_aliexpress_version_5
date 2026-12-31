@@ -2,7 +2,7 @@
 
 85 reviewed · 2 blocked · 0 pending
 
-[Dimension book](../presentation/dimensions.pdf) · [Gallery](../presentation/README.md)
+[Gallery](../presentation/README.md)
 
 Studies using provisional connector pitch among the reviewed boards — **16**.
 Verify the scale on a sample before using these dimensions for fit.

@@ -1,5 +1,32 @@
+components:
+- item: Quad DAC
+  marking: GY-MCP4728 silk, ten leads
+  quantity: 1
+  status: unmatched
+- item: Resistor array
+  marking: '103'
+  quantity: 1
+  status: unmatched
+- item: Chip capacitor
+  marking: Tan, no visible code
+  quantity: 2
+  status: unmatched
+- item: Header
+  marking: Loose 10-way
+  quantity: 1
+  status: unmatched
+- item: Rear link area
+  marking: RDY and LDAC, state unknown
+  quantity: 1
+  status: unmatched
 description: Four-channel I2C voltage-output DAC with a separate ten-pin header and
   two mounting holes.
+electronics:
+  function: Four-channel I2C DAC
+  matching_notes: 10-way OOMP candidate for pitch comparison only.
+  placement_assumption: G8 front row across top, DAC below A and RDY, 103 network
+    near LDAC, bores below ends.
+  unknowns: Top code, rear link, supply, reference and control polarity.
 identity_evidence: 1pcs selected, gallery 8 shows black GY-MCP4728 and ten-lead IC
   with 103 network. Gallery 5 has the black rear legend. Four outputs distinguish
   from red MCP4725.
@@ -19,6 +46,17 @@ listing_review:
     before using for CAD.
   store: StackJoy Store
 observed_interface:
+  descriptions:
+    A: Analogue output A
+    B: Analogue output B
+    C: Analogue output C
+    D: Analogue output D
+    G: Ground
+    LDAC: DAC update control
+    RDY: Ready or busy indicator
+    SCL: I2C clock
+    SDA: I2C data
+    V: Supply
   left_to_right:
   - D
   - C
@@ -36,11 +74,95 @@ open_questions:
 - Verify IC top code, RDY and LDAC polarity, rear link, header pitch, drill sizes
   and centres, board outline and thickness.
 part_number_aliexpress: '1005009420344428'
+photo_alignment:
+  front:
+    holes_px:
+    - - 355
+      - 779
+    - - 850
+      - 555
+    image: G8 Sfff4d7625 960 square
+    row_px:
+    - - 260
+      - 691
+    - - 323
+      - 662
+    - - 385
+      - 635
+    - - 447
+      - 607
+    - - 509
+      - 580
+    - - 571
+      - 552
+    - - 633
+      - 525
+    - - 694
+      - 498
+    - - 756
+      - 471
+    - - 816
+      - 444
+  limits: Oblique views. No identifiable common off-axis via for ring_aspect. No measured
+    scale. Loose 10-way header consistent with OOMP electronic_connector_header_2_54_mm_pitch_through_hole_10_pin.
+    At 2.54 pitch the first to last span would be 22.86 mm. No transfer to build dimensions.
+  option: 1pcs
+  rear:
+    holes_px:
+    - - 148
+      - 538
+    - - 758
+      - 314
+    image: G5 S0a6ab5da1 960 square
+    row_px:
+    - - 168
+      - 688
+    - - 244
+      - 662
+    - - 321
+      - 632
+    - - 397
+      - 604
+    - - 475
+      - 576
+    - - 552
+      - 548
+    - - 628
+      - 520
+    - - 705
+      - 491
+    - - 778
+      - 464
+    - - 853
+      - 435
 seller_manual:
   status: Unverified listing link.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S0498ba1952994ba48fa22600f90734cc4.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009420344428.html
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - StackJoy Store 1pcs reselected, black option Sfff4d7625. G8 front and G5 black
+    reverse repeated in D2 and D3. D4 example and seller description support I2C and
+    10-lead MSOP. Reject purple variant geometry.
+  - D to V from left to right on front with row at top. G5 rear flipped vertically,
+    row at bottom, RDY and LDAC bracket two small features. State and electrical function
+    of links unconfirmed.
+  option: 1pcs
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Obtain a perpendicular black board photo and a scale.
+  option: 1pcs
+  primary: https://www.aliexpress.com/item/1005009420344428.html
+  question: Bare dimensions
+  sources:
+  - finding: 40 x 20 x 5 mm product dimensions lack bare PCB endpoints and are inconsistent
+      with expected 10-way span.
+    match: GY-MCP4728 name only
+    status: candidate
+    url: https://eckstein-shop.de/GY-MCP472812BitDigitaltoAnalogConverterDACEvaluationBoardEN
+    use: No transfer
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

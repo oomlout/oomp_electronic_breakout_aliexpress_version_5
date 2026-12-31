@@ -1,9 +1,119 @@
+breakout_pcb_height: 36.84
+breakout_pcb_width: 15.58
+components:
+- item: Header
+  marking: Right angle 4P centre, two unused outer positions
+  quantity: 1
+  status: unmatched
+- item: Radio
+  marking: Green castellated HC-06
+  quantity: 1
+  status: unmatched
+- item: Controller
+  marking: Large square IC
+  quantity: 1
+  status: unmatched
+- item: Memory
+  marking: Likely flash
+  quantity: 1
+  status: unmatched
+- item: Crystal
+  marking: Metal can
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: Pale chip
+  quantity: 1
+  status: unmatched
+- item: Power ICs
+  marking: Small black packages, likely regulation and switching
+  quantity: 2
+  status: unmatched
+- item: Switch site
+  marking: Unstuffed pair of internal component pads
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Blue serial adapter carrying a green radio module with a printed antenna
   and four fitted right-angle pins.
+electronics:
+  function: Blue serial adapter carrying a green radio module with a printed antenna
+    and four fitted right-angle pins.
+  matching_notes: Right-angle header candidate for pitch only. Outer two unfilled.
+    No validated part number or firmware.
+  placement_assumption: Antenna above. Four male pins exit downward. Empty button
+    site at right.
+  switch_site: Unfitted internal component at right, not a fitted user control. G2
+    and Currey front show two lands. Front comparison at (723,375) and (723,429) on
+    bounds (558,33)..(744,473), about (13.8,28.6) and (13.8,33.2) mm. No routing assumed.
+    Keep meander clear at upper end.
+  unknowns: Check serial order, logic levels and supply before connection.
+geometry_evidence: Provisional Currey rightmost HC-06 carrier, 186 by 440 px on assumed
+  91 px per 7.62 mm. G2 bare rectangle with same antenna end, visually compatible
+  header and switch placement. Exclude pin extension. Square corners and 1.6 thickness
+  assumed.
 identity_evidence: HC-06 selected with G2 and G7 explicitly labelled HC-06. Similar
   base layout to the existing HC-05 and G1, but only four centre pins fitted, two
   open end holes, no push button and a different radio assembly.
 intake_queue_id: N189
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: G2 and Currey HC-06 rear shared layout.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 1.68
+    - 35.04
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - E1
+    - RXD
+    - TXD
+    - GND
+    - VCC
+    - E6
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: No separate mounts. End holes are part of header row.
+  numbering: Local positions in physical order.
+  orientation: Antenna above. Four male pins exit downward. Empty button site at right.
+  pin_descriptions:
+    E1: Open site, STATE on ref
+    E6: Open site, EN on ref
+    GND: Likely ground
+    RXD: Likely UART receive
+    TXD: Likely UART transmit
+    VCC: Likely module supply
+  pinout_note: Check serial order, logic levels and supply before connection.
+  placement: Antenna above. Four male pins exit downward. Empty button site at right.
+  row_order: Six sites left to right. Centre four fitted.
+  survey:
+  - - Radio
+    - HC-06
+  - - Interface
+    - Serial
+  - - Pin order
+    - Conditional
+  - - Switch
+    - Unfitted
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -21,6 +131,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Development Board Module Store
+mounting_holes: []
 observed_interface:
   header: Six visible sites in one row, centre four fitted, outer two empty. Do not
     copy HC-05 assignments.
@@ -29,8 +140,142 @@ open_questions:
 - Inspect exact HC-06 rear legends, shared PCB revision, optional end pads, radio
   codes, logic levels and supply, outline and antenna clearances.
 part_number_aliexpress: '1005006483572858'
+photo_metrology:
+  provisional:
+    basis: G2 fitted bent four-way, same gaps to end holes. Reference 91 px for three
+      spaces and 151 px for five supports common row. 2 mm would reduce width to 12.26
+      mm, less than comparison radio width of 13 mm.
+    limits: Drawing only. Check revision, pitch, bent post length and both dimensions
+      on sample.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_long_pin_4_pin
+    pitch_mm: 2.54
+  views:
+  - axis: x
+    bounds_px:
+    - 795
+    - 32
+    - 981
+    - 472
+    error_px: 3
+    face: rear
+    image: Martyn Currey HC-05-HC-06-ZS-040-1600-1024x609.jpg rightmost HC-06 rear
+    option: HC-06
+    pitch_points:
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    points_px:
+      J1.1:
+      - 961
+      - 451
+      J1.2:
+      - 931
+      - 451
+      J1.3:
+      - 900
+      - 450
+      J1.4:
+      - 870
+      - 450
+      J1.5:
+      - 840
+      - 450
+      J1.6:
+      - 810
+      - 450
+    source: Same header arrangement as G2. Reflect X. Lower joints between empty rings.
+      Exclude projecting pins and sleeve.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005006483572858.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Radio
+    - charcoal
+    - 7.78
+    - 13.4
+    - 0
+    - 13.4
+    - 26.7
+    - 1
+  - - Controller
+    - charcoal
+    - 9.2
+    - 14.2
+    - 1
+    - 8.2
+    - 8.2
+    - 1.3
+  - - Memory
+    - charcoal
+    - 9.3
+    - 22.6
+    - 1
+    - 8
+    - 6.3
+    - 1.3
+  - - Crystal
+    - silver
+    - 3.75
+    - 11.9
+    - 1
+    - 2.5
+    - 3.1
+    - 0.9
+  - - LED
+    - ivory
+    - 1.1
+    - 29.2
+    - 0
+    - 1
+    - 2
+    - 0.75
+  - - U1
+    - charcoal
+    - 5.98
+    - 32.5
+    - 0
+    - 3
+    - 1.6
+    - 1
+  - - U2
+    - charcoal
+    - 11.35
+    - 32.5
+    - 0
+    - 2.2
+    - 1.4
+    - 1
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Development Board Module Store. HC-06 selected G7 repeats G2 S755e4af82f6. Six
+    description IDs match. Voltage regulator category and unrelated motion sensor
+    panels give no board ratings. G2 right angle 4P flanked by two empty plated sites,
+    empty button footprint, indicator, two large radio packages and meander.
+  - Antenna up, header below, empty switch on right. Two small black packages near
+    header. No usable rear in seller images.
+  option: HC-06
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Check rear legends, pitch and through continuity on actual unit.
+  option: HC-06
+  primary: https://www.aliexpress.com/item/1005006483572858.html
+  question: Provisional carrier dimensions and serial order
+  sources:
+  - finding: Rear reads EN VCC GND TXD RXD STATE. Reference warns both outer positions
+      can lack functionality. Radio passives and shrink wrap differ.
+    match: Right HC-06 pair in first comparison photo. Blue 6-site base with centre
+      four fitted, same empty switch beside end pad, LED opposite, two black power
+      packages, asymmetric radio flash and crystal.
+    status: matched
+    url: https://www.martyncurrey.com/hc-05-and-hc-06-zs-040-bluetooth-modules-first-look/
+    use: Use layout and conditional pin order only. No transfer of firmware, pin functions
+      at ends or supply limits.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -46,6 +291,7 @@ taxonomy_6: hc_06
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HC-06 four-pin Bluetooth serial carrier
 variant: HC-06
 webpage_aliexpress: https://www.aliexpress.com/item/1005006483572858.html

@@ -1,15 +1,156 @@
-breakout_pcb_height: 18
+breakout_outline:
+  cutouts:
+  - center:
+    - 18.25
+    - 12.35
+    diameter: 1.2
+  - center:
+    - 12
+    - 6.1
+    diameter: 1.2
+  outer:
+  - - 19
+    - 16.09
+  - - 10.94
+    - 16.09
+  - to:
+    - 4.96
+    - 16.09
+    via:
+    - 7.95
+    - 18.37
+  - - 0
+    - 16.09
+  - - 0
+    - 2.28
+  - - 4.96
+    - 2.28
+  - to:
+    - 10.94
+    - 2.28
+    via:
+    - 7.95
+    - 0.0
+  - - 19
+    - 2.28
+breakout_pcb_height: 18.37
 breakout_pcb_width: 19
+components:
+- item: Pressure transducer
+  marking: Six visible leads, upright port, code unknown
+  quantity: 1
+  status: unmatched
+- item: ADC
+  marking: AVIA HX710B, eight leads
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: R1 and R2, apparent 01A, verify
+  quantity: 2
+  status: unmatched
+- item: Capacitors
+  marking: C1 and C2, values unknown
+  quantity: 2
+  status: unmatched
+- item: Header row
+  marking: Four bare holes, loose straight and angled strips
+  quantity: 1
+  status: unmatched
+coordinate_system: Port right. Top-left mm, +Y down. Mounting offsets in mm from centre,
+  +Y up.
+corner_radius_mm: 0
 description: Hose-port pressure sensor and eight-lead ADC with four header pads on
   a red PCB with mounting ears.
+electronics:
+  function: Read a pneumatic bridge through the HX710B pressure ADC.
+  matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin has
+    2.54 mm pitch, a rectangular first pad and 1 mm drills. Actual all-round row on
+    G6 has uncertain pitch and drilling. No exact sensor match.
+  placement_assumption: Port on the right, bare four-way row on the left. Both alternate
+    header strips omitted.
+  unknowns: Check input range, calibration, hose fit, supply and digital levels. No
+    internal routing model.
 geometry_evidence:
+  drawing_orientation: Rotate the seller front and rear views by half a turn to clear
+    the fixing label lanes. Raw G6 and D1 readings above refer to the original orientation.
+    The photo coordinates below use rotated full frames, x = width - 1 - original
+    x and y = height - 1 - original y. Mirror the rear as usual. The narrow web is
+    now on the right.
+  extra_openings: G6 two inner rims about 30 to 31 px across, approximately 1.2 mm.
+    G1 also shows these openings. Keep as internal cuts C1 and C2, unrelated to the
+    capacitor references. Function unknown. Estimated 0.15 mm left web is within image
+    uncertainty. Verify before fit.
   fixing_hole_diameter_mm: 2
   fixing_holes: 2
+  pitch: G6 202 px over three gaps gives 2.65 mm pitch, D1 about 2.64 mm. Model the
+    observed row. A nominal 2.54 mm strip would differ by about 0.33 mm across the
+    row. Check physical pitch and housing before selecting a footprint.
+  scale: D1 width arrow 19 mm. D1 overall height 295 x 19 / 305 = 18.38 mm. G6 mirrored
+    rear gives 467 x 19 / 483 = 18.37 mm. Use the higher-resolution rear estimate.
+    The 18 mm annotation appears rounded across the ears despite its arrows ending
+    at the straight shoulders, which measure only about 13.8 mm. Allow 2 px at each
+    edge plus unknown seller tolerances.
   source: Description 1 Product Size with port left. Provisional nominal envelope,
     18 mm span ambiguous. Manual measurements without tolerance.
+  tabs: G6 body y 308 to 659 in a 250 to 717 extent. Tab crowns x 456, roots near
+    x 380 and 532. Approximate each tab by one arc through its crown and omit small
+    root fillets. Square outer corners and 1.6 mm thickness assumed. Bore diameter
+    2 mm per D1, G6 appears closer to 2.2 mm. Check webs on a sample.
+hole_diameter_mm: 2
 identity_evidence: Single item. Gallery 1 shows AVIA HX710B, gallery 4 confirms pressure
   port and six sensor legs. Different from HX711 load cell module.
 intake_queue_id: N159
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header row
+    label_edge: left
+    location_basis: G6 mirrored round holes and D1 front. Pitch estimated from width,
+      copper unknown.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 1.3
+    - 5.23
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.65
+    ref: J1
+    signals:
+    - VCC
+    - OUT
+    - SCK
+    - GND
+  kind: mixed
+  mask: Red
+  model_note: Four locations only. Drill, copper and hose fit unverified.
+  mounting_note: Two 2 mm ear bores. Two smaller openings under sensor, purpose unknown.
+  numbering: Local top to bottom.
+  orientation: Hose port right, VCC at upper left.
+  pin_descriptions:
+    GND: Ground return
+    OUT: ADC data output
+    SCK: Serial clock input
+    VCC: Supply input, verify rail
+  pinout_note: Verify supply and logic levels. Calibrate raw readings.
+  placement: Bare holes on left. Strips separate.
+  row_order: Left edge from VCC to GND.
+  survey:
+  - - Sensor
+    - Pneumatic bridge
+  - - Port
+    - Hose above right
+  - - Header
+    - Four locations only
+  - - Fixing
+    - Check ear bores
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -26,6 +167,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: EstarDyn Factory Store
+mounting_holes:
+- - -1.55
+  - 7.49
+- - -1.55
+  - -7.57
 observed_interface:
   pins:
   - GND
@@ -37,11 +183,205 @@ open_questions:
 - Resolve tab radii, straight body height and overall height, fixing centres, header
   pitch, thickness, sensor code, hose clearance and two small openings.
 part_number_aliexpress: '1005012408575051'
+photo_metrology:
+  corroboration:
+  - error_mm: 0.01
+    independent: false
+    mm: 7.62
+    option: Single HX710B pressure sensor module
+    source: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin footprint
+      as comparison only
+    span:
+    - J1.1
+    - J1.4
+  views:
+  - axis: x
+    bounds_px:
+    - 262
+    - 282
+    - 745
+    - 749
+    error_px: 2
+    face: rear
+    image: G6 also D4, 1000 square, Sb0176a5b2bea40c58f112c3b880730faR (180 degree
+      rotated frame)
+    option: Single HX710B pressure sensor module
+    points_px:
+      C1:
+      - 281
+      - 596
+      C2:
+      - 440
+      - 437
+      H1:
+      - 543
+      - 325
+      H2:
+      - 543
+      - 708
+      J1.1:
+      - 712
+      - 415
+      J1.2:
+      - 712
+      - 482
+      J1.3:
+      - 712
+      - 549
+      J1.4:
+      - 712
+      - 617
+    reference_px:
+    - - 262
+      - 679
+    - - 745
+      - 679
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+    source: D1 19 mm arrow across outer PCB edges. Tab height estimated from same
+      scale.
+    span_mm: 19
+    straight_on: true
+  - axis: x
+    bounds_px:
+    - 258
+    - 129
+    - 563
+    - 424
+    error_px: 2
+    face: front
+    image: D1 750 x 1827, lower dimensioned view S83dfdcd0e5024c35bcb5ebbbe0d6d084R
+      (180 degree rotated frame)
+    option: Single HX710B pressure sensor module
+    points_px:
+      H1:
+      - 383
+      - 157
+      H2:
+      - 385
+      - 398
+      J1.1:
+      - 276
+      - 214
+      J1.2:
+      - 276
+      - 256
+      J1.3:
+      - 276
+      - 299
+      J1.4:
+      - 276
+      - 341
+    reference_px:
+    - - 258
+      - 354
+    - - 563
+      - 354
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+    source: D1 19 mm arrow across outer PCB edges. Tab height estimated from same
+      scale.
+    span_mm: 19
+    straight_on: true
 seller_manual:
   status: Unverified listing link.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sde53b385c9f24bd5baef024a60d38d11t.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012408575051.html
+study_geometry:
+  basis: D1 dimensioned photo for body centres. G1 and G5 show upright port. Approximate
+    envelopes and illustrative heights. No bore through the nozzle or hose fit claim.
+    Contact relief for display only.
+  boxes:
+  - - Sensor
+    - charcoal
+    - 15.2
+    - 9.18
+    - 0
+    - 7.45
+    - 7.35
+    - 4.2
+  - - ADC
+    - graphite
+    - 7.7
+    - 9.15
+    - 0
+    - 5.1
+    - 3.95
+    - 1.75
+  - - R1
+    - charcoal
+    - 9.7
+    - 4.27
+    - 0
+    - 2.45
+    - 1.25
+    - 0.65
+  - - R2
+    - charcoal
+    - 9.7
+    - 14.17
+    - 0
+    - 2.45
+    - 1.25
+    - 0.65
+  - - C1
+    - ivory
+    - 5.85
+    - 14.17
+    - 0
+    - 2.5
+    - 1.25
+    - 0.95
+  - - C2
+    - ivory
+    - 5.85
+    - 4.27
+    - 0
+    - 2.5
+    - 1.25
+    - 0.95
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Port
+    - charcoal
+    - 15.2
+    - 9.18
+    - 4.2
+    - 1.42
+    - 5.1
+  - - Opening
+    - graphite
+    - 15.2
+    - 9.18
+    - 9.3
+    - 0.53
+    - 0.03
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - EstarDyn Factory Store, single HX710B listing. Specifications identify Estardyn
+    and Sensor. Seven gallery and four expanded description image IDs matched the
+    saved media. G1 and G4 show HX710B, R2 and C1. G2 and G5 show separate straight
+    and bent four-pin strips.
+  - D1 dimensioned component face and G6 reverse agree on GND SCK OUT VCC top to bottom,
+    with the two fixing ears above and below. G1 and G6 show two further small openings
+    beneath the sensor, purpose unconfirmed.
+  - D1 states a 5 kohm bridge, 0 to 40 kPa, 2.5 mm hose and 3.3 to 5 V. Verify before
+    use. Raw counts require calibration.
+  option: Single HX710B pressure sensor module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -57,6 +397,7 @@ taxonomy_6: hx710b
 taxonomy_7: red_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HX710B pneumatic pressure sensor
 variant: Single HX710B pressure sensor module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012408575051.html

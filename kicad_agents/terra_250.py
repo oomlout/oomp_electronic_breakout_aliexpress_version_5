@@ -65,6 +65,7 @@ def first(result):
 
 def check_inputs(part, identity):
     from action_generate_breakout import study_gaps
+    from breakout_envelopes import check_colours
     from breakout_pinout import inventory
     from kicad_agents.photo_measure import check_board
 
@@ -81,6 +82,7 @@ def check_inputs(part, identity):
     require(review["option"] == part["variant"], "Keep the registered variant in study_review.option")
     require(part.get("geometry_evidence"), "Record the basis for the outline and contact positions")
     require(isinstance(part["components"], list) and part["components"], "Supply component inventory")
+    check_colours(part.get("study_geometry") or {})
     board = dict(part, id=identity)
     check_board(board)
     pins = inventory(board)
@@ -145,6 +147,12 @@ def report(root, rows, log, state):
              "[Full intake and earlier evidence](next_250_progress.md)", "",
              f"Next draft **{key}**" if key else "No pending drafts.", "",
              "YAML readiness covers planning and population only. Builds and visual reviews follow separately."]
+    if (root / "report/recovery_250.md").exists():
+        lines.extend(["", "[Earlier blocks by recovery group](recovery_250.md)"])
+    if result:
+        lines.extend(["", "| Status | Boards | Share |", "|---|---:|---:|"])
+        for label, count in sorted(counts.items()):
+            lines.append(f"| {label.capitalize()} | {count} | {count/len(result):.1%} |")
     for title, status, phase in (("Questions for Astra", "astra", None),
                                  ("Ready for individual builds", "ready", None),
                                  ("Changed studies to review again", "repeat review", None),

@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
 **[Five-button analogue keypad](../../../../../../../../../config/part_details/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+22.9 × 45.9 mm · Listing only
 
 Listing only
 

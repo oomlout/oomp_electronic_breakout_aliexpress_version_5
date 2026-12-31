@@ -1,6 +1,6 @@
 # Four breakout interface studies
 
-22 December 2026 · [Terra instructions and two-board trial](../kicad_agents/TERRA_FULL_INGEST.md#two-board-terra-trial) · [Catalogue gallery](../presentation/README.md) · [A4 dimension book](../presentation/dimensions.pdf)
+22 December 2026 · [Terra instructions and two-board trial](../kicad_agents/TERRA_FULL_INGEST.md#two-board-terra-trial) · [Catalogue gallery](../presentation/README.md)
 
 These studies document external connections and clearance estimates from each configured AliExpress item. They include candidate footprints, connector schematics, STEP models, component inventories and printable guides. Internal circuits, fit, continuity and operating limits still need physical verification.
 

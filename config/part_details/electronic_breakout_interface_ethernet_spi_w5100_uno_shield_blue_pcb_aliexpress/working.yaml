@@ -13,34 +13,74 @@ part_number_aliexpress: '1005012118911457'
 sources:
   listing: https://www.aliexpress.com/item/1005012118911457.html
 title: W5100 Ethernet and microSD shield
-description: Stackable Ethernet interface with RJ45 jack and removable storage socket
-  for Uno or Mega boards.
+description: Stackable Ethernet interface with RJ45 jack and removable storage socket for Uno or Mega
+  boards.
 variant: W5100 Ethernet shield for Uno and Mega
-identity_evidence: Single W5100 option. Gallery 3 HW-476 and MEGA Compatible silk,
-  four shield headers, central square IC, RJ45 and card slot. Unlike standalone W5500
-  and LAN8720.
+identity_evidence: Single W5100 option. Gallery 3 HW-476 and MEGA Compatible silk, four shield headers,
+  central square IC, RJ45 and card slot. Unlike standalone W5500 and LAN8720.
 listing_review:
   checked: '2026-12-29'
   item: '1005012118911457'
   store: HuiShengDongye Store
   selected_variant: W5100 Ethernet shield for Uno and Mega
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - "Gallery 4 underside shows four mounting holes, 2\xD73 socket and two stacked\
-    \ header banks. Apparent 8+8 and 6+6 pins. Gallery 2 shows reset button and indicators."
+  - Gallery 4 underside shows four mounting holes, 2×3 socket and two stacked header banks. Apparent 8+8
+    and 6+6 pins. Gallery 2 shows reset button and indicators.
   - Description 2 shows 25.000 crystal and ICSP marking.
   conflicts:
-  - Text calls card mini SD and TF. Physical socket appears microSD. Title and seller
-    identify W5100 but top code faint. Check actual revision before applying Uno R3
-    header mapping.
+  - Text calls card mini SD and TF. Physical socket appears microSD. Title and seller identify W5100 but
+    top code faint. Check actual revision before applying Uno R3 header mapping.
 breakout_pcb_width: 68.8
 breakout_pcb_height: 53.4
-geometry_evidence: Gallery 2 nominal mm with RJ45 left, SD right. No tolerance.
+geometry_evidence:
+  basis: Seller gallery 2 states 68.8 x 53.4 mm, with RJ45 on one short end. Underside photographs show
+    four mounting holes and multiple stacking header groups.
+  uncertainty: Dimensioned photo is angled; verify stepped outline, hole centres, true header counts and
+    offsets, socket contacts and connector overhangs on same revision.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S9230c359eb7e461aadd5802a448fa1b3h.pdf
   status: Unverified listing link.
 open_questions:
-- Confirm W5100 marking, jack magnetics and pin labels. Locate four bores, outline
-  steps, header spacing, connector projection and SD insertion clearance.
+- Confirm W5100 marking, jack magnetics and pin labels. Locate four bores, outline steps, header spacing,
+  connector projection and SD insertion clearance.
+study_review:
+  checked: '2026-12-30'
+  option: W5100 Ethernet shield for Uno and Mega
+  evidence: Single W5100 Uno/Mega shield. Seller gallery dimensioned 68.8 x 53.4 mm; underside shows stacking
+    pins, 2x3 connector and four mounting holes. Front has RJ45, microSD-style socket and reset.
+electronics:
+  function: Seller identifies W5100 SPI Ethernet shield with removable card socket for Uno/Mega.
+  unknowns: Controller top marking, header pin assignment, card socket type and RJ45 magnetics require
+    confirmation.
+components:
+- item: Stacking headers
+  marking: Four banks, apparent 8+8 and 6+6; confirm counts
+  status: unmatched
+- item: ICSP connector
+  marking: Two by three, visible underside
+  status: unmatched
+- item: Ethernet socket
+  quantity: 1
+  marking: RJ45; magnetics unknown
+  status: unmatched
+- item: Card socket
+  quantity: 1
+  marking: Looks microSD; seller uses conflicting names
+  status: unmatched
+- item: Ethernet controller
+  quantity: 1
+  marking: W5100 per seller, marking faint
+  status: unmatched
+- item: Reset button
+  quantity: 1
+  marking: Visible
+  status: unmatched
+- item: Mounting holes
+  quantity: 4
+  marking: Visible underside
+  status: unmatched
+supplementary_research:
+  query: HW-476 W5100 shield schematic pinout dimensions
+  result: Similar HW-476 seller references found, but a physical map of this shield revision was not established.

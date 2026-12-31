@@ -1,15 +1,214 @@
 breakout_pcb_height: 28
 breakout_pcb_width: 50
+components:
+- item: Terminals
+  marking: Blue two-position outward entry
+  quantity: 2
+  status: unmatched
+- item: Solder lands
+  marking: Square edge sites
+  quantity: 4
+  status: unmatched
+- item: Converter
+  marking: XL6019E1
+  quantity: 1
+  status: unmatched
+- item: Diodes
+  marking: M7 and SS34
+  quantity: 2
+  status: unmatched
+- item: Electrolytic input
+  marking: 220 35V VT
+  quantity: 1
+  status: unmatched
+- item: Electrolytic output
+  marking: 100 50V VT
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: '330'
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: M 103
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: Pale chip between 102 and SS34
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 2.5
 description: Adjustable step-up converter with two blue screw terminals, a single
   330-marked inductor and a multi-turn trimmer.
+electronics:
+  function: Adjustable step-up converter with two blue screw terminals, a single 330-marked
+    inductor and a multi-turn trimmer.
+  matching_notes: No confirmed terminal footprint. No 5.08 mm 2P candidate returned.
+    Edge pads show circular centres, drills unknown.
+  placement_assumption: Trimmer upper edge. OUT left, IN right. Wire access outward.
+  unknowns: Check pad continuity, terminal pitch, polarity and thermal limits.
 geometry_evidence: D5 upper diagram alone applies. 50 × 28 mm with four 3 mm bores
   on 43 × 21 mm centres. Edges appear roughly symmetric, offsets require confirmation.
-  No tolerances stated.
+  No tolerances stated. D7 supports approximately symmetric 3.5 mm insets. Bores appear
+  close to 3 mm. Housing corner estimate R2.5 on PCB. Terminal spans 41 px or about
+  5 mm, 5.08 possible. Assume 1.6 mm laminate.
 hole_diameter_mm: 3
 identity_evidence: Model B and 3-40V readback, selected G7. XL6019E1 case, orange
   board, four bores and one inductor match D3–5 and rear D7 DC-DC STEP-UP. Distinct
   from the smaller MT3608 and two-inductor buck-boost board.
 intake_queue_id: N193
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Terminals
+    label_edge: left
+    location_basis: D7 rear right, reflected. Left entry.
+    location_only: true
+    marker_mm: 1.6
+    pad1_mm:
+    - 4.15
+    - 11.65
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5
+    ref: J1
+    signals:
+    - OUT+
+    - OUT-
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Terminals
+    label_edge: right
+    location_basis: D7 rear left. Right entry.
+    location_only: true
+    marker_mm: 1.6
+    pad1_mm:
+    - 45.9
+    - 11.35
+    pads:
+    - 1
+    - 2
+    pitch_mm: 5
+    ref: J2
+    signals:
+    - IN+
+    - IN-
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.2
+    - 7.6
+    pads:
+    - 1
+    pitch_mm: 1.7
+    ref: J3
+    signals:
+    - P3
+    size_mm:
+    - 1.7
+    - 1.7
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 1.2
+    - 20.5
+    pads:
+    - 1
+    pitch_mm: 1.7
+    ref: J4
+    signals:
+    - P4
+    size_mm:
+    - 1.7
+    - 1.7
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 48.92
+    - 7.2
+    pads:
+    - 1
+    pitch_mm: 1.7
+    ref: J5
+    signals:
+    - P5
+    size_mm:
+    - 1.7
+    - 1.7
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 48.92
+    - 20.1
+    pads:
+    - 1
+    pitch_mm: 1.7
+    ref: J6
+    signals:
+    - P6
+    size_mm:
+    - 1.7
+    - 1.7
+  guide_layout: indexed_rows
+  kind: mixed
+  land_location_note: D7 rear squares around 17 px across including reflection. Conservative
+    1.7 mm marker. No copper or drill inferred.
+  mask: Orange
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four 3 mm holes at nominal 43 by 21 mm centres.
+  numbering: Local positions in physical order.
+  orientation: Trimmer upper edge. OUT left, IN right. Wire access outward.
+  pin_descriptions:
+    IN+: Supply positive
+    IN-: Supply return
+    OUT+: Boost output positive
+    OUT-: Boost output return
+    P3: OUT+ edge, check continuity
+    P4: OUT- edge, check continuity
+    P5: IN+ edge, check continuity
+    P6: IN- edge, check continuity
+  pinout_note: Check pad continuity, terminal pitch, polarity and thermal limits.
+  placement: Trimmer upper edge. OUT left, IN right. Wire access outward.
+  row_order: J1 output, J2 input down. J3 to J6 projected rear lands.
+  survey:
+  - - Device
+    - XL6019E1
+  - - Mode
+    - Boost, non-isolated
+  - - Option
+    - Model B
+  - - Adjust
+    - M 103
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -26,6 +225,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: Motor Star Store
+mounting_holes:
+- - -21.5
+  - 10.5
+- - 21.5
+  - 10.5
+- - -21.5
+  - -10.5
+- - 21.5
+  - -10.5
 observed_interface:
   left:
   - OUT+
@@ -42,11 +250,159 @@ open_questions:
 - Verify mounting offsets and thickness, exposed edge lands, actual terminal pitch
   and polarity, operating and thermal limits.
 part_number_aliexpress: '1005009476437304'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 175
+    - 140
+    - 583
+    - 368
+    error_px: 4
+    face: rear
+    image: D7 top 800 square
+    option: Model B, 3-40V
+    points_px:
+      H1:
+      - 554
+      - 171
+      H2:
+      - 202
+      - 165
+      H3:
+      - 555
+      - 339
+      H4:
+      - 201
+      - 335
+      J1.1:
+      - 549
+      - 236
+      J1.2:
+      - 549
+      - 277
+      J2.1:
+      - 210
+      - 232
+      J2.2:
+      - 210
+      - 273
+      J3.1:
+      - 573
+      - 203
+      J4.1:
+      - 573
+      - 308
+      J5.1:
+      - 184
+      - 199
+      J6.1:
+      - 184
+      - 304
+    size_mm:
+    - 50
+    - 28
+    source: D5 upper nominal. D7 rear X reflected by calculator. Allow slight skew.
+    straight_on: true
 seller_manual:
   status: Generic power supply sheet, no Model B detail.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sf8bc50b52bd2486d8f58bdc3aa850b21N.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009476437304.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - OUT
+    - charcoal
+    - 4
+    - 14
+    - 0
+    - 8
+    - 11.5
+    - 10
+  - - IN
+    - charcoal
+    - 46
+    - 14
+    - 0
+    - 8
+    - 11.5
+    - 10
+  - - XL6019
+    - charcoal
+    - 14.8
+    - 22
+    - 0
+    - 11
+    - 10.5
+    - 4.6
+  - - L
+    - charcoal
+    - 35.6
+    - 21.2
+    - 0
+    - 12.4
+    - 12.3
+    - 6
+  - - M 103
+    - charcoal
+    - 22.4
+    - 6.1
+    - 0
+    - 5
+    - 10.4
+    - 10
+  - - M7
+    - charcoal
+    - 28.9
+    - 6.25
+    - 0
+    - 2.7
+    - 4.7
+    - 2.3
+  - - SS34
+    - charcoal
+    - 20.4
+    - 13
+    - 0
+    - 4.4
+    - 2.8
+    - 2.2
+  - - LED
+    - ivory
+    - 14.3
+    - 13
+    - 0
+    - 1.6
+    - 3
+    - 1
+  contact_relief_mm: 0.04
+  cylinders:
+  - - 100 50V
+    - silver
+    - 13.1
+    - 5.6
+    - 0
+    - 4.65
+    - 10
+  - - 220 35V
+    - silver
+    - 37.75
+    - 5.55
+    - 0
+    - 4.65
+    - 10
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Motor Star Store. Model B and 3-40V confirmed. Sfe78e548191 selected and D3. Model
+    B text calls non-isolated asynchronous boost, multi-turn control. D4 Sbd54d9963ec,
+    D5 Sff84bfcacd3 and D7 Sde27629b54f match. Ignore reversed G3 captions and two-inductor
+    option.
+  - D7 top DC-DC STEP-UP rear, IN on left. Reflect horizontally to D5 top, corroborated
+    by rotating D4. Four square edge pads separate from four terminal joints. Three
+    upper internal joints align to trimmer. Thermal via grids excluded.
+  option: Model B, 3-40V
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -62,6 +418,7 @@ taxonomy_6: xl6019
 taxonomy_7: adjustable
 taxonomy_8: model_b
 taxonomy_9: orange_pcb
+thickness_mm: 1.6
 title: XL6019 adjustable boost converter · Model B
 variant: Model B, 3-40V
 webpage_aliexpress: https://www.aliexpress.com/item/1005009476437304.html

@@ -4,10 +4,20 @@ from pathlib import Path
 import sys
 
 PALETTE = {
+    "white": (1, 1, 1),
     "silver": (0.74, 0.75, 0.78), "ivory": (1, .94, .76), "amber": (.76, .25, .09),
     "turquoise": (.06, .73, .61), "charcoal": (.16, .15, .16), "graphite": (.25, .24, .25),
     "green": (.05, .29, .25), "blue": (.08, .25, .8), "red": (.8, .06, .05), "yellow": (.95, .75, .05),
 }
+
+
+def check_colours(spec):
+    """Validate the shared STEP palette without importing the CAD kernel."""
+    for group in ("boxes", "rotated_boxes", "shafts", "cylinders", "segment_windows", "matrix_windows"):
+        for index, item in enumerate(spec.get(group, []), 1):
+            colour = item.get("colour") if group.endswith("_windows") else item[1]
+            if not isinstance(colour, str) or colour not in PALETTE:
+                raise ValueError(f"Unsupported study_geometry colour {colour!r} in {group} item {index}")
 
 
 def matrix_windows(spec):

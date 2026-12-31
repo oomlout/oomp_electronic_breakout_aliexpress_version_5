@@ -1,9 +1,137 @@
+breakout_pcb_height: 13.5
+breakout_pcb_width: 19.0
+components:
+- item: Host contacts
+  marking: EN VCC RXD TXD GND
+  quantity: 5
+  status: unmatched
+- item: Bus contacts
+  marking: GND A B
+  quantity: 3
+  status: unmatched
+- item: RS485 transceiver
+  marking: MAX3485 ESA appears on chip
+  quantity: 1
+  status: unmatched
+- item: Resistors and LED
+  marking: 472, 121, 103 and LED visible
+  status: unmatched
+- item: Pin headers
+  marking: Fitted on seller photos; exact lengths unmeasured
+  status: unmatched
+coordinate_system: Component face, five-contact host row right and three-contact bus
+  row left; X right Y down from upper left. Rear image mirrored to front.
+corner_radius_mm: 0.5
 description: Compact serial transceiver with a separate enable signal and three-pin
   bus header.
+electronics:
+  conflict: Seller calls it 5 V; chip supply and board VCC continuity unverified.
+  function: MAX3485-labelled UART-to-RS485 transceiver.
+  unknowns: Enable polarity, termination, supply limits and fitted chip marking need
+    confirmation.
+geometry_evidence:
+  basis: Gallery 5 near-straight photo shows five-contact row over about 68 image
+    pixels against approximately 90-pixel board span in same direction. Assuming 2.54
+    mm pitch, four intervals give 10.16 mm; estimated height 13.5 mm and other span
+    about 19 mm by image proportion. Row centres and offsets estimated from photographs;
+    rear labels mirrored to front.
+  uncertainty: Pitch, perspective, outline, thickness and exact row positions are
+    provisional; verify on physical sample.
 identity_evidence: 1pcs selected. Gallery 2 and 4 chip appears MAX3485 ESA, gallery
   6 reverse RS485 V2.05. Five and three pin rows, unlike long MAX485 screw board and
   red automatic direction board.
 intake_queue_id: N139
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Host contacts
+    label_edge: right
+    location_basis: Near-straight photo scaled with assumed 2.54 mm pitch; reverse
+      projected to front.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 17.5
+    - 1.67
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - EN
+    - VCC
+    - RXD
+    - TXD
+    - GND1
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Bus contacts
+    label_edge: left
+    location_basis: Near-straight photo scaled with assumed 2.54 mm pitch; reverse
+      projected to front.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 1.5
+    - 2.94
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - GND2
+    - A
+    - B
+  kind: mixed
+  mask: Blue
+  model_note: IC envelope approximate and contact positions provisional.
+  mounting_note: No dedicated mechanical holes observed.
+  numbering: Both rows top to bottom after mirroring rear image.
+  orientation: Component side, bus row left and host row right.
+  pin_descriptions:
+    A: Differential bus A label.
+    B: Differential bus B label.
+    EN: Direction enable label; polarity and logic unverified.
+    GND1: Host-side ground label.
+    GND2: Bus-side ground label; continuity to host ground unverified.
+    RXD: Serial receive-data label; direction relative to host should be checked.
+    TXD: Serial transmit-data label; direction relative to host should be checked.
+    VCC: Module supply; seller 5 V claim needs verification against actual IC.
+  pin_names:
+    A: A
+    B: B
+    EN: EN
+    GND1: GND
+    GND2: GND
+    RXD: RXD
+    TXD: TXD
+    VCC: VCC
+  pinout_note: Confirm mirrored row orientation, voltage and enable logic on actual
+    unit.
+  placement: Approximate marker rows; actual header bodies omitted.
+  row_order: Host EN VCC RXD TXD GND; bus GND A B.
+  survey:
+  - - Function
+    - UART to RS485
+  - - IC
+    - MAX3485 appears on package
+  - - Geometry
+    - Photo-scaled provisional
+  - - Supply
+    - Seller claim unverified
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -18,6 +146,7 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Shenzhen Xinyuan Digital Co., Ltd Store
+mounting_holes: []
 observed_interface:
   left: EN VCC RXD TXD GND
   reference: Gallery 6 underside, RS485 V2.05 upright, each from top.
@@ -31,6 +160,23 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S1271eea699d64bfebe6de060e7b8a5a0V.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013023575574.html
+study_geometry:
+  basis: Transceiver body approximated from photograph; package dimensions not confirmed.
+  boxes:
+  - - Transceiver
+    - charcoal
+    - 9.5
+    - 6.75
+    - 0
+    - 5
+    - 5
+    - 1.8
+study_review:
+  checked: '2026-12-30'
+  evidence: 1pcs selected. Gallery 5 near-straight front shows five-contact and three-contact
+    rows; gallery 6 rear has RS485 V2.05 marking and individual labels. IC appears
+    MAX3485 ESA.
+  option: 1pcs
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -46,6 +192,7 @@ taxonomy_6: max3485
 taxonomy_7: v2_05
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: MAX3485 RS485 V2.05 transceiver
 variant: 1pcs
 webpage_aliexpress: https://www.aliexpress.com/item/1005013023575574.html

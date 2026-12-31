@@ -1,9 +1,95 @@
+breakout_pcb_height: 15.5
+breakout_pcb_width: 18.9
+components:
+- item: Header contacts
+  marking: S unmarked − projected to component face
+  quantity: 3
+  status: unmatched
+- item: Optical fork
+  marking: Black, marking unread
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Opposite header edge
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: 331 and 103
+  quantity: 2
+  status: unmatched
+coordinate_system: Component face, pins right and fork left. Contacts X right Y down
+  from upper-left; holes X right Y up from centre.
+corner_radius_mm: 0
 description: A fork sensor on a black PCB detects a flag or wheel passing through
   the slot.
+electronics:
+  function: Optical interrupter detects a flag in its slot.
+  unknowns: Centre contact is unmarked; supply, output polarity and sensor package
+    require independent verification.
+geometry_evidence:
+  basis: Gallery 6 nearly square-on rear image has roughly 30 pixels per assumed 2.54
+    mm pin pitch and PCB spans about 223 x 183 pixels, giving approximately 18.9 x
+    15.5 mm. Holes about x 2.2, y 2.6 and 12.9 mm; bore about 2.5 mm. Front and rear
+    have pins right, so rear top/bottom labels are reversed when projected to front.
+  uncertainty: Pitch, photo scaling, hole size and offset, slot geometry, component
+    height and board thickness provisional; measure sample.
+hole_diameter_mm: 2.5
 identity_evidence: 1PCS. KY-010 in heading and specifications, galleries 5 and 6 show
   the same three-pin fork layout and two end holes. Distinct from reflective sensors
   and KY-040.
 intake_queue_id: N143
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Header contacts
+    label_edge: right
+    location_basis: Square-on photo scale with assumed 2.54 mm pitch; rear labels
+      projected to front.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 16.4
+    - 5.2
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - S
+    - MID
+    - NEG
+  kind: mixed
+  mask: Black
+  model_note: Optical fork envelope and slot approximate, verify gap and clearance.
+  mounting_note: Two bores estimated from rear image.
+  numbering: Header top to bottom, rear labels projected to front.
+  orientation: Component face with header right, two holes left.
+  pin_descriptions:
+    MID: Unmarked centre contact; verify function before use.
+    NEG: Negative or ground marking; verify continuity.
+    S: Signal output per marking; active level unverified.
+  pin_names:
+    MID: '?'
+    NEG: −
+    S: S
+  pinout_note: Centre contact and signal logic unverified.
+  placement: Approximate contact centres; right-angle pins omitted.
+  row_order: S, unmarked, −.
+  survey:
+  - - Sensor
+    - Slotted optical interrupter
+  - - Contacts
+    - Three, centre unmarked
+  - - Mounting
+    - Two holes
+  - - Geometry
+    - Rear photo-scaled estimate
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -17,6 +103,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: WAVGAT authorization Store
+mounting_holes:
+- - -7.25
+  - 5.15
+- - -7.25
+  - -5.15
 observed_interface:
   reference: Gallery 6, underside with pins pointing right
   style: Three right-angle male pins
@@ -30,6 +121,39 @@ open_questions:
 part_number_aliexpress: '1005012350597018'
 sources:
   listing: https://www.aliexpress.com/item/1005012350597018.html
+study_geometry:
+  basis: Fork legs and base estimated from photograph; slot width and height illustrative.
+  boxes:
+  - - ForkBase
+    - charcoal
+    - 7.4
+    - 7.75
+    - 0
+    - 6
+    - 7
+    - 2
+  - - ForkLeg1
+    - charcoal
+    - 5.4
+    - 7.75
+    - 2
+    - 2
+    - 7
+    - 5
+  - - ForkLeg2
+    - charcoal
+    - 9.4
+    - 7.75
+    - 2
+    - 2
+    - 7
+    - 5
+study_review:
+  checked: '2026-12-30'
+  evidence: 1PCS selected. Gallery 5 front and 6 rear show three-pin right-angle header,
+    optical fork and two mounting holes on opposite edge. Rear marks − and S on opposite
+    contacts, centre unmarked.
+  option: 1PCS
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -45,6 +169,7 @@ taxonomy_6: ky_010
 taxonomy_7: black_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: KY-010 slotted optical interrupter
 variant: 1PCS
 webpage_aliexpress: https://www.aliexpress.com/item/1005012350597018.html

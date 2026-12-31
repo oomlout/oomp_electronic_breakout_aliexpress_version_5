@@ -13,31 +13,29 @@ part_number_aliexpress: '1005013270116543'
 sources:
   listing: https://www.aliexpress.com/item/1005013270116543.html
 title: JQ6500 USB MP3 voice player, 16 Mbit
-description: Blue audio player with a micro USB socket, two eight-pin headers and
-  five labelled key inputs.
+description: Blue audio player with a micro USB socket, two eight-pin headers and five labelled key inputs.
 variant: 16Mbit
-identity_evidence: Conying2602 Store 16Mbit selection. G1 shows a JQ6500-family package
-  and G2/G6 show a V2.1 board legend next to USB. The paired eight-pin rows, USB placement
-  and key map distinguish it from the DFPlayer Mini and DY-SV5W.
+identity_evidence: Conying2602 Store 16Mbit selection. G1 shows a JQ6500-family package and G2/G6 show a V2.1
+  board legend next to USB. The paired eight-pin rows, USB placement and key map distinguish it from the DFPlayer
+  Mini and DY-SV5W.
 listing_review:
   checked: '2026-12-29'
   item: '1005013270116543'
   store: Conying2602 Store
   selected_variant: 16Mbit
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - G2 with USB above the IC gives K1, K2, K3, K4, K5, SGND, ADKEY, BUSY down the
-    left. SPK+ and RX are readable on the right. G4 shows two additional packages
-    and two fitted pin strips on the underside. No separate mounting holes are visible.
+  - G2 with USB above the IC gives K1, K2, K3, K4, K5, SGND, ADKEY, BUSY down the left. SPK+ and RX are readable
+    on the right. G4 shows two additional packages and two fitted pin strips on the underside. No separate
+    mounting holes are visible.
   conflicts:
-  - "Expanded text describes an unrelated MT561-B LCD controller. Reject its 62 \xD7\
-    \ 55 mm dimensions, supply and cable details."
-  - G2/G6 right labels are distorted. Selection establishes seller capacity but the
-    flash marking and exact PCB suffix need confirmation.
+  - Expanded text describes an unrelated MT561-B LCD controller. Reject its 62 × 55 mm dimensions, supply and
+    cable details.
+  - G2/G6 right labels are distorted. Selection establishes seller capacity but the flash marking and exact
+    PCB suffix need confirmation.
 open_questions:
-- Check memory capacity and revision, right-hand contacts including supply and grounds,
-  header pitch and span, PCB outline and USB overhang.
+- Check memory capacity and revision, right-hand contacts including supply and grounds, header pitch and span,
+  PCB outline and USB overhang.
 observed_interface:
   reference: G2 USB at top, viewed from IC face, top down
   left:
@@ -58,3 +56,8 @@ observed_interface:
   - null
   - null
   - RX
+primary_recheck:
+  checked: '2026-12-31'
+  requested_option: 16Mbit
+  result: Exact AliExpress item returned page not found and unrelated recommendations. No variant or gallery
+    available to check. Retain historical registration and reject MT561 dimensions.

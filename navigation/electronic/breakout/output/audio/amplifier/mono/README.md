@@ -10,6 +10,6 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [LM386 mono amplifier module](../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_lm386_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](lm386/blue_pcb/aliexpress/) | Listing only |
+|  | [LM386 mono amplifier module](../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_lm386_blue_pcb_aliexpress/working.yaml)<br>41.0 × 13.7 mm · [Record](lm386/blue_pcb/aliexpress/) | Listing only |
 |  | [PAM8302A mono Class D amplifier](../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress/working.yaml)<br>15.1 × 23.8 mm · [Record](pam8302a/purple_pcb/aliexpress/) | Listing only |
 |  | [TPA3118 mono amplifier · HW-327A V0.0.2](../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress/working.yaml)<br>46.6 × 35.3 mm · [Record](tpa3118/hw_327a_v0_0_2/blue_pcb/aliexpress/) | Listing only |

@@ -119,6 +119,32 @@ def test_finish_excludes_blocks_but_requires_every_pending_id(tmp_path, monkeypa
     assert "1 blocked and unverified" in capsys.readouterr().out
 
 
+def test_finish_checks_individual_sheet_without_compiled_book(tmp_path, monkeypatch):
+    from PyPDF2 import PdfWriter
+    rows = setup_queue(tmp_path)
+    row = rows[0]
+    identity = row['id']
+    (tmp_path / 'navigation').mkdir()
+    (tmp_path / 'navigation/catalogue.json').write_text(json.dumps([{'id': identity, 'status': 'Interface study'}]))
+    (tmp_path / 'presentation').mkdir()
+    (tmp_path / 'presentation/README.md').write_text(f'../parts/{identity}/')
+    sheet = tmp_path / 'parts' / identity / 'oomp_normalized/presentation/images/dimensions_a4.pdf'
+    sheet.parent.mkdir(parents=True)
+    writer = PdfWriter()
+    writer.add_blank_page(width=842, height=595)
+    with sheet.open('wb') as stream:
+        writer.write(stream)
+    monkeypatch.setattr(queue, 'verify_one', lambda root, row: None)
+    queue.finish(tmp_path, [row])
+    assert not (tmp_path / 'presentation/dimensions.pdf').exists()
+    writer = PdfWriter()
+    writer.add_blank_page(width=595, height=842)
+    with sheet.open('wb') as stream:
+        writer.write(stream)
+    with pytest.raises(ValueError, match='landscape A4'):
+        queue.finish(tmp_path, [row])
+
+
 def test_targeted_retry_is_atomic_and_cannot_loop(tmp_path):
     rows = setup_queue(tmp_path)
     first, last = [r["id"] for r in rows]

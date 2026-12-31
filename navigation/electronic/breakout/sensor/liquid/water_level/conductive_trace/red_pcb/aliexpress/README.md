@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
 **[Water Sensor conductive level board](../../../../../../../../../config/part_details/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+20 × 70 mm · Listing only
 
 Listing only
 

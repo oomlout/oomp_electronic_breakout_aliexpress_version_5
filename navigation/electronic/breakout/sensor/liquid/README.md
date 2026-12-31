@@ -12,4 +12,4 @@
 | --- | --- | --- |
 |  | [PH4502C pH electrode interface](../../../../../config/part_details/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](ph/ph4502c/bnc/green_pcb/aliexpress/) | Listing only |
 |  | [HJduino turbidity sensor interface](../../../../../config/part_details/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress/working.yaml)<br>41 × 24 mm · [Record](turbidity/optical/hjduino/blue_pcb/aliexpress/) | Listing only |
-|  | [Water Sensor conductive level board](../../../../../config/part_details/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](water_level/conductive_trace/red_pcb/aliexpress/) | Listing only |
+|  | [Water Sensor conductive level board](../../../../../config/part_details/electronic_breakout_sensor_liquid_water_level_conductive_trace_red_pcb_aliexpress/working.yaml)<br>20 × 70 mm · [Record](water_level/conductive_trace/red_pcb/aliexpress/) | Listing only |

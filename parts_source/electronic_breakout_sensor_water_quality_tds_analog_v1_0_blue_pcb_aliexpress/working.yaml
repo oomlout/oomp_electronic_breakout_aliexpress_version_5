@@ -1,13 +1,165 @@
 breakout_pcb_height: 31.2
 breakout_pcb_width: 42
+components:
+- item: TDS probe contacts
+  marking: 2 1
+  quantity: 2
+  status: unmatched
+- item: Temperature contacts
+  marking: − T +
+  quantity: 3
+  status: unmatched
+- item: Host contacts
+  marking: AO T1 − +
+  quantity: 4
+  status: unmatched
+- item: Probe sockets
+  marking: XH-2.54 per seller
+  quantity: 2
+  status: unmatched
+- item: ICs
+  marking: U1 U2 fourteen-lead; U4 U5 smaller, markings unread
+  status: unmatched
+- item: Mounting holes
+  marking: Corners
+  quantity: 4
+  status: unmatched
+- item: TDS probe
+  marking: Separate two-electrode probe shown
+  quantity: 1
+  status: unmatched
+coordinate_system: Component face, probe sockets left. Contact coordinates X right
+  Y down from upper-left; holes X right Y up from centre.
+corner_radius_mm: 0
 description: Conductivity probe interface with analogue output and a separate temperature
   sensor connection.
-geometry_evidence: Nominal seller module dimensions in mm, sockets left, board proportions
-  consistent. Confirm connectors excluded. No tolerance.
+electronics:
+  function: TDS probe interface with analogue output and separate temperature-sensor
+    connection.
+  matching_notes: Seller claims AC probe excitation and external temperature sensor;
+    DS18B20 sensor not shown as supplied.
+  unknowns: IC markings, calibration, compensation method and operating limits unverified.
+geometry_evidence:
+  basis: Nominal seller dimensions 42 x 31.2 mm. Gallery 5 front gives estimated holes
+    2.5 mm inset, roughly 3 mm bore; socket contact row centres x 2.7 y 8.8 and 18.0
+    mm, host row x 39.2 y 12.1 mm. 2.54 mm pitch taken from seller socket type and
+    assumed for host. Socket and IC envelopes, thickness and bore are approximate.
+  uncertainty: Measure connector placement, holes, PCB thickness and cable clearance
+    on actual board.
+hole_diameter_mm: 3.0
 identity_evidence: 1pcs selected. Gallery 7 shows blue interface and two-electrode
   probe. Gallery 5 marked TDS BOARD V1.0, two probe sockets and four host pads. Distinct
   from DS18B20-only adapter.
 intake_queue_id: N140
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: TDS probe contacts
+    label_edge: left
+    location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2.7
+    - 8.8
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - PROBE2
+    - PROBE1
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Temperature contacts
+    label_edge: left
+    location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 2.7
+    - 18
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - TEMP_NEG
+    - TEMP_T
+    - TEMP_POS
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Host contacts
+    label_edge: right
+    location_basis: Seller board dimensions and photo-estimated centre; 2.54 mm pitch.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 39.2
+    - 12.1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - AO
+    - T1
+    - GND
+    - VCC
+  kind: mixed
+  mask: Blue
+  model_note: Socket envelopes approximate; mating clearance unverified.
+  mounting_note: Four holes estimated from image; drill size unverified.
+  numbering: Each group top to bottom.
+  orientation: Component face, sockets left and host lands right.
+  pin_descriptions:
+    AO: Analogue TDS output; scaling unverified.
+    GND: Host ground marking.
+    PROBE1: TDS probe contact 1; excitation unverified.
+    PROBE2: TDS probe contact 2; excitation unverified.
+    T1: Temperature signal label; routing unverified.
+    TEMP_NEG: Temperature sensor negative marking; verify wiring.
+    TEMP_POS: Temperature sensor positive marking; verify supply.
+    TEMP_T: Temperature sensor signal marking; verify compatibility.
+    VCC: Host positive supply marking; limits unverified.
+  pin_names:
+    AO: AO
+    GND: −
+    PROBE1: '1'
+    PROBE2: '2'
+    T1: T1
+    TEMP_NEG: −
+    TEMP_POS: +
+    TEMP_T: T
+    VCC: +
+  pinout_note: Verify probe connections, sensor supply and calibration.
+  placement: Contact locations estimated; socket contact footprints omitted.
+  row_order: Probe 2 1; temperature − T +; host AO T1 − +.
+  survey:
+  - - Function
+    - TDS analogue interface
+  - - Probe
+    - Two-contact conductivity probe
+  - - Temperature
+    - Three-contact external sensor
+  - - Geometry
+    - Seller outline and photo estimates
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -21,6 +173,15 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Hornaxy Electronic Store
+mounting_holes:
+- - -18.5
+  - 13.1
+- - 18.5
+  - 13.1
+- - -18.5
+  - -13.1
+- - 18.5
+  - -13.1
 observed_interface:
   left_lower: − T + (temperature)
   left_upper: 2 1 (TDS probe)
@@ -37,6 +198,32 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S61e8af37a73b409c82b25c8554460a41S.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005007511446508.html
+study_geometry:
+  basis: Two socket bodies estimated from gallery; cable opening and component heights
+    illustrative.
+  boxes:
+  - - ProbeSocket
+    - white
+    - 1
+    - 10
+    - 0
+    - 5
+    - 6
+    - 5
+  - - TempSocket
+    - white
+    - 1
+    - 20.5
+    - 0
+    - 5
+    - 8
+    - 5
+study_review:
+  checked: '2026-12-30'
+  evidence: 1pcs selected. Gallery 5 component face shows blue TDS BOARD V1.0, four
+    corner holes, 2- and 3-way probe sockets on left and four host lands on right.
+    Seller states nominal 42 x 31.2 mm.
+  option: 1pcs
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -52,6 +239,7 @@ taxonomy_6: analog
 taxonomy_7: v1_0
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: TDS Board V1.0 analogue interface
 variant: 1pcs
 webpage_aliexpress: https://www.aliexpress.com/item/1005007511446508.html

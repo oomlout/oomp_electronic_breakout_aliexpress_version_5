@@ -89,6 +89,86 @@ An edited ready source reopens automatically. End when no pending drafts remain.
 Report ready drafts, Astra questions and earlier blocks separately. Leave the
 full intake log unchanged. No rendering, Make All, commit or push.
 
+## Recovering earlier blocks
+
+Use this separate procedure only when asked to revisit earlier N-series blocks.
+Finish pending drafts first. Keep one visible AliExpress tab, one writer and
+one rank at a time. Read [recovery groups](../report/recovery_250.md). Run
+`py -3.12 -X utf8 -m kicad_agents.recovery_250 next` to refresh the report.
+Use `--group carrier` or another group shown there to focus the next check.
+The commands below take the same Python module prefix. Keep the original CSV,
+listing and option. No automatic substitution or bulk status reset.
+
+1. Read the full checkpoint and any partial definition. If the saved evidence
+   already establishes a missing physical requirement and there is no new
+   avenue, use `assess Nxxx --evidence "what prevents a group fix"`. This
+   records a desk review only. To investigate a board live, open the exact URL
+   first. Verify the seller, selected option, gallery, markings and expanded
+   description. Keep unavailable pages distinct from shared login or
+   verification failures. Pause on a shared failure, without saving a hold.
+2. For an unchanged individual block use `hold Nxxx --evidence "new observation"`.
+   This saves the new evidence separately and skips that checkpoint on resume.
+   A hold is for a real recheck. A later live check can supersede a desk
+   review. Both are bound to the original URL and block timestamp. Revisit
+   a held rank only with new evidence. Never mark a whole group as checked.
+3. For a **registration** block, separate the identity of a visible carrier
+   from performance claims. A single consistent board, explicit option and
+   matching layout can support an outline even if firmware, package suffix,
+   memory, sensor capabilities or continuity are untested. Prefer the visible
+   carrier code in the taxonomy. Give the seller's claim and contrary evidence
+   separately. Do not resolve distinct board designs, a demonstrably different
+   chip, a loose sensor or a hidden PCB by renaming one. Check physical duplicates.
+   Use `define Nxxx --input build/next_250/Nxxx.yaml` with the reviewed intake
+   format or resume the saved source. Follow the capture instructions.
+   Run `register Nxxx` to plan, populate and preserve the old block in history,
+   or `duplicate Nxxx --id ... --evidence "..."` for a verified physical duplicate
+   without a saved source. Resume with `.\terra_250.bat next` immediately.
+4. For a **study** block retain the registration, fix the source and run
+   `restore Nxxx` only with a new primary review and complete inputs. It checks
+   the definition and population before restoring registration. Run
+   `.\terra_250.bat ready Nxxx` as the next draft. Relay rules still apply.
+   After interruption run the Terra queue first, then recovery. Only the
+   separate full workflow can sign off a study.
+
+When measuring, compare disputed dimensions at the actual PCB edges. Small
+seller rounding differences can stay in the notes. Use separate positions
+for unknown signals. For oblique views, two parallel pitch spans constrain
+only one axis. Look for a second direction, a matched drawing or a supported
+paired view. Preserve unconfirmed estimates without treating a case, raised
+connector or pin tip as the board plane. For print clearance try a supported
+single table, row wrapping or an enlarged inset before deferring. Keep all
+observed contacts and the existing checks.
+
+### Checks that recovered boards
+
+- **Shared carriers**. A seller option and a common drawing can support
+  the carrier if they agree on the actual layout. For N180 the drawing
+  groups three devices and the photo supports all four alternative pitches.
+  Record the transistor the seller showed and the one selected separately.
+  Never assign a load rating from either. With two different layouts and
+  no selection mapping, look for option-specific buyer photos, then stop.
+- **Crossed dimension lines**. Enlarge the native pad row, count the
+  individual centres and check the number of intervals against the span.
+  In N134 two extension lines run through pads. Both faces have seven
+  contacts. Mirror the marked rear pin once to determine the front order.
+- **USB connectors**. Prefer board-plane joints. Raised header ends can
+  exaggerate the span. Save failed comparisons and inspect both exposed
+  shell flanks. Keep mechanical retention measurements separate from the
+  electrical tails when no electrical role is established. N177 has 32
+  header contacts, 24 visible tails, two enlarged views and eight anchors.
+- **Oblique relay boards**. For N211 the selected module has upright
+  pins and an inset case. Both front angles support using the seller's
+  footprint as the nominal board estimate. Fit exposed straight sections
+  on all four rear edges, reserve the solder span for checking and retain
+  the uncertainty. A candidate header alone cannot set both dimensions.
+  If the outer limits are hidden or parts project beyond them, seek a
+  separate PCB reference. For N083 order projected joints by local pad
+  number before checking the mirrored view against the physical screw order.
+
+Run `py -3.12 -X utf8 -m kicad_agents.recovery_250 next` again after
+the last ready or handoff command to refresh the recovery status. The
+report links the original target and the actual recovered YAML separately.
+
 ## Astra follow-up and later builds
 
 When asked, work through **Questions for Astra** in the report. Read the YAML

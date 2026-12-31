@@ -1,13 +1,158 @@
+breakout_outline:
+  outer:
+  - - 1.05
+    - 0
+  - - 19.05
+    - 0
+  - to:
+    - 20.1
+    - 1.05
+    via:
+    - 19.44
+    - 0.66
+  - - 20.1
+    - 19.05
+  - to:
+    - 19.05
+    - 20.1
+    via:
+    - 19.44
+    - 19.44
+  - - 1.05
+    - 20.1
+  - to:
+    - 0
+    - 19.05
+    via:
+    - 0.66
+    - 19.44
+  - - 0
+    - 1.05
+  - to:
+    - 1.05
+    - 0
+    via:
+    - 0.66
+    - 0.66
 breakout_pcb_height: 20.1
 breakout_pcb_width: 20.1
+components:
+- item: Header
+  marking: Black loose 5P
+  quantity: 1
+  status: unmatched
+- item: Terminal
+  marking: Green loose 2P
+  quantity: 1
+  status: unmatched
+- item: Converter
+  marking: SO8 MAX31855 per selection, code unclear
+  quantity: 1
+  status: unmatched
+- item: Passive
+  marking: Likely ceramic bypass
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Square blue thermocouple board with a five-pad digital interface and
   a separate two-pole terminal block.
+electronics:
+  function: Square blue thermocouple board with a five-pad digital interface and a
+    separate two-pole terminal block.
+  matching_notes: Loose parts and drills unverified. Nominal 2.54 and 3.5. Seller
+    accessories shown separately.
+  placement_assumption: Ground upper left. Red minus upper right. Block assumed to
+    open right.
+  unknowns: Verify chip ID, logic voltage, probe and conversion range.
 geometry_evidence: G7 upper square and D1, arrows between opposite outer edges with
   header on left. Millimetres, tolerance unstated. Lower drawing belongs to rectangle.
+  G7 upper 407 px spans. Four openings about 52 px. Asymmetric mounting pattern. Corner
+  reliefs about 1.05 mm along each side, concave arc estimates supported by G8 lower
+  edge. Pitches from 210 px across four spaces and 72 px across one. Assume 1.6 mm
+  laminate.
+hole_diameter_mm: 2.55
 identity_evidence: Selected and read back Square MAX31855. G8 matches G5 and upper
   G7. Four holes, unlike the single central bore and fitted connectors of the catalogue
   MAX6675. Excluded the rectangle and both probe bundles.
 intake_queue_id: N203
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Header
+    label_edge: left
+    location_basis: G7 silk and five slots
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 2
+    - 4.77
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND
+    - VCC
+    - DO
+    - CS
+    - CLK
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Terminal
+    label_edge: right
+    location_basis: G7 Red above Yellow
+    location_only: true
+    marker_mm: 1.4
+    pad1_mm:
+    - 16.3
+    - 8.05
+    pads:
+    - 1
+    - 2
+    pitch_mm: 3.5
+    ref: J2
+    signals:
+    - T-
+    - T+
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four bores about 11.8 by 15.6 mm apart. Check head clearance.
+  numbering: Local positions in physical order.
+  orientation: Ground upper left. Red minus upper right. Block assumed to open right.
+  pin_descriptions:
+    CLK: Serial clock
+    CS: Chip select
+    DO: Serial data out
+    GND: Ground return
+    T+: Yellow positive per silk
+    T-: Red negative per silk
+    VCC: Supply, verify level
+  pinout_note: Verify chip ID, logic voltage, probe and conversion range.
+  placement: Ground upper left. Red minus upper right. Block assumed to open right.
+  row_order: Both sides down from top.
+  survey:
+  - - Option
+    - Square MAX31855
+  - - Bus
+    - SPI
+  - - Input
+    - K type per seller
+  - - Parts
+    - Loose connectors
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +169,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: DIY-Victor Store
+mounting_holes:
+- - -4.2
+  - 7.99
+- - 7.58
+  - 7.99
+- - -4.2
+  - -7.6
+- - 7.58
+  - -7.6
 observed_interface:
   left:
   - GND
@@ -39,8 +193,89 @@ open_questions:
 - Verify fitted chip suffix, logic levels, polarity and range, corner profile, bores,
   terminal pitch and connector fit.
 part_number_aliexpress: '1005006209059594'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 278
+    - 83
+    - 685
+    - 490
+    error_px: 3
+    face: front
+    image: G7 upper 960 square
+    option: Square MAX31855
+    points_px:
+      H1:
+      - 397
+      - 125
+      H2:
+      - 635
+      - 125
+      H3:
+      - 399
+      - 442
+      H4:
+      - 637
+      - 440
+      J1.1:
+      - 319
+      - 177
+      J1.2:
+      - 319
+      - 229
+      J1.3:
+      - 319
+      - 282
+      J1.4:
+      - 319
+      - 335
+      J1.5:
+      - 319
+      - 387
+      J2.1:
+      - 608
+      - 245
+      J2.2:
+      - 608
+      - 317
+    size_mm:
+    - 20.1
+    - 20.1
+    source: Square PCB arrows. Read openings excluding solder rings.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005006209059594.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Converter
+    - charcoal
+    - 9.55
+    - 10
+    - 0
+    - 5
+    - 3.9
+    - 1.6
+  - - Cap
+    - amber
+    - 10
+    - 4.2
+    - 0
+    - 2.05
+    - 1.25
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - DIY-Victor Store, Square MAX31855 selected G8 S597b2f97507. G7 Sc58f1a6ce38 upper
+    only. Expanded text claims regulation and level shifting. Original D1 image S524982d8937
+    now appears at end of description.
+  - Four bores and corner scallops. Dual MAX6675 and MAX31855 silk, IC code inconclusive.
+    One visible passive. No evidence to rely on 5 V logic compatibility. Header and
+    green terminal loose.
+  option: Square MAX31855
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -56,6 +291,7 @@ taxonomy_6: spi
 taxonomy_7: max31855
 taxonomy_8: square
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: Square MAX31855 K-type thermocouple carrier
 variant: Square MAX31855
 webpage_aliexpress: https://www.aliexpress.com/item/1005006209059594.html

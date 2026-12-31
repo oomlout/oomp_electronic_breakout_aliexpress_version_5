@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
 **[SN65HVD230 CAN transceiver](../../../../../../../../../../config/part_details/electronic_breakout_interface_can_bus_transceiver_sn65hvd230_vp230_blue_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+23.24 × 8.7 mm · Listing only
 
 Listing only
 

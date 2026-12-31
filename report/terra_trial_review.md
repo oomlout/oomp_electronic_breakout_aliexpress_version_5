@@ -1,6 +1,6 @@
 # Terra two-board review
 
-[Full ingestion guide](../kicad_agents/TERRA_FULL_INGEST.md#remaining-catalogue-run) · [Remaining IDs](../kicad_agents/remaining_studies.csv) · [Catalogue](../presentation/README.md) · [A4 book](../presentation/dimensions.pdf)
+[Full ingestion guide](../kicad_agents/TERRA_FULL_INGEST.md#remaining-catalogue-run) · [Remaining IDs](../kicad_agents/remaining_studies.csv) · [Catalogue](../presentation/README.md)
 
 Both builds passed the single-ID check and the extended study audit. The review used Terra’s saved evidence and generated files. The seller listings were not independently revisited. The results establish file consistency and orientation relative to the recorded observations. Physical fit, the fitted components and electrical operation remain unverified.
 
@@ -9,7 +9,7 @@ Both builds passed the single-ID check and the extended study audit. The review 
 | 007 | [1005006144976719](https://www.aliexpress.com/item/1005006144976719.html) · RC522 | 8 | 0 | 0 | 8 |
 | 009 | [1005007702473893](https://www.aliexpress.com/item/1005007702473893.html) · Module | 4 | 0 | 0 | 4 |
 
-Each isolated label belongs to one external contact in the connector schematic. Both studies passed checks for 66 generated files each. Each mounting sheet occurs once in the 13-page A4 book. Both loose headers are represented by candidate land patterns with no installed header body.
+Each isolated label belongs to one external contact in the connector schematic. Both studies passed checks for 66 generated files each. Each mounting sheet remains with its board. Both loose headers are represented by candidate land patterns with no installed header body.
 
 ## 007 · RC522
 

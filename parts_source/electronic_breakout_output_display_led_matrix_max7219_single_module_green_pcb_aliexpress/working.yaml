@@ -1,13 +1,133 @@
+breakout_pcb_height: 50
+breakout_pcb_width: 32
+components:
+- item: Angle strips
+  marking: Two fitted five-way banks
+  quantity: 2
+  status: unmatched
+- item: Driver
+  marking: MAX7219CNG 24 leads
+  quantity: 1
+  status: unmatched
+- item: Socket
+  marking: DIP24
+  quantity: 1
+  status: unmatched
+- item: Display
+  marking: 8 by 8 common cathode per listing, unlit
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Single common-cathode dot matrix carrier with an exposed socketed display
   driver and two five-pin right-angle headers.
+electronics:
+  function: Single common-cathode dot matrix carrier with an exposed socketed display
+    driver and two five-pin right-angle headers.
+  matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_5_pin
+    candidate. Tail length and shielded end pinout unresolved.
+  placement_assumption: Matrix above driver. J1 exits down, cascade header up.
+  unknowns: Check cascade pinout and actual LED colour and height.
 geometry_evidence: Seller states 5 × 3.2 × 1.5 cm module and four 3 mm bores. G1 shows
   the display extending past the PCB, so the overall module dimensions are not yet
-  a bare-board reference.
+  a bare-board reference. G6 bare corner projection supports using these as provisional
+  PCB dimensions. Bore spans 3.21 at H2 and 3.17 at H3 between (261,628) and (298,628).
+  Allow 0.55 mm diameter discrepancy from 3 px per rim at about 11 px/mm. Retain stated
+  3. Driver joints (171,365) to (242,325) give 7.63 mm across socket, long span 28.32
+  over 11 intervals. Header spans 10.27 and 10.34, use nominal 10.16 centred. H3 web
+  0.61 mm, check. G1 display about 32 mm square, offset left, G6 matrix joints span
+  about 24.2 by 17.8 mm. Assume 1.6 mm board, square edges. Verify tile and pin overhangs.
 hole_diameter_mm: 3
 identity_evidence: Only product shown. G1 and G4 read MAX7219CNG and show one 8×8
   matrix on green PCB with loose cable in G1. Separate design from the long blue four-tile
   MAX7219 and seven-segment carrier.
 intake_queue_id: N181
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Angle strips
+    label_edge: bottom
+    location_basis: G1 silk and G6 joints by socket
+    location_only: true
+    marker_mm: 1.45
+    pad1_mm:
+    - 10.86
+    - 48.18
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - DIN
+    - CS
+    - CLK
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Angle strips
+    label_edge: top
+    location_basis: G6 opposite row. Square land at front left.
+    location_only: true
+    marker_mm: 1.45
+    pad1_mm:
+    - 10.86
+    - 1.26
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - O1
+    - O2
+    - O3
+    - O4
+    - O5
+  kind: mixed
+  mask: Green
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four fixing holes. Verify tile access and underside nut clearance.
+  numbering: Local positions in physical order.
+  orientation: Matrix above driver. J1 exits down, cascade header up.
+  pin_descriptions:
+    CLK: Serial clock
+    CS: Chip select or load
+    DIN: Serial data input
+    GND: Supply return
+    O1: Cascade left square, verify
+    O2: Cascade second, verify
+    O3: Cascade centre, likely data
+    O4: Cascade fourth, verify
+    O5: Cascade right, verify
+    VCC: Supply input, seller 5 V
+  pinout_note: Check cascade pinout and actual LED colour and height.
+  placement: Matrix above driver. J1 exits down, cascade header up.
+  row_order: J1 bottom then J2 top, both left to right.
+  survey:
+  - - Display
+    - 8 by 8 dots
+  - - Driver
+    - MAX7219CNG
+  - - Input
+    - J1 by driver
+  - - Output
+    - Pin roles unverified
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -22,6 +142,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: RIXITE Mentality Store
+mounting_holes:
+- - -13.57
+  - 22.6
+- - 13.75
+  - 22.57
+- - -13.89
+  - -22.28
+- - 13.46
+  - -22.25
 observed_interface:
   J1:
   - VCC
@@ -35,11 +164,138 @@ open_questions:
 - Verify bare board dimensions independently of the projecting tile and pins. Check
   output order, bore centres, header pitch and display part code.
 part_number_aliexpress: '1005005960448709'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 528
+      - 140
+    - - 730
+      - 373
+    - - 266
+      - 664
+    - - 82
+      - 393
+    error_px: 3
+    face: rear
+    image: G6 S7fa1f3ecd22 800 square
+    option: Single pictured module
+    plane:
+      check_span_mm: 3
+      check_span_px:
+      - - 505
+        - 167
+      - - 538
+        - 167
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 32
+        - 0
+      - - 32
+        - 50
+      - - 0
+        - 50
+      px: *id001
+    points_px:
+      H1:
+      - 693
+      - 367
+      H2:
+      - 521
+      - 167
+      H3:
+      - 280
+      - 628
+      H4:
+      - 122
+      - 398
+      J1.1:
+      - 219
+      - 557
+      J1.2:
+      - 203
+      - 535
+      J1.3:
+      - 189
+      - 514
+      J1.4:
+      - 174
+      - 491
+      J1.5:
+      - 159
+      - 471
+      J2.1:
+      - 649
+      - 297
+      J2.2:
+      - 631
+      - 278
+      J2.3:
+      - 615
+      - 259
+      J2.4:
+      - 598
+      - 241
+      J2.5:
+      - 583
+      - 222
+    source: Seller module dimensions checked against 3 mm H2 near rim, driver socket
+      and two banks. Rear X reflected once.
 seller_manual:
   status: One page reviewed, generic product notice without board details.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sb61de51af9844e7988f3330366673b49B.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005005960448709.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Tile
+    - charcoal
+    - 14.8
+    - 15.7
+    - 4.5
+    - 31.9
+    - 31.9
+    - 8
+  - - Socket
+    - charcoal
+    - 15.75
+    - 38
+    - 0
+    - 30.5
+    - 9.7
+    - 3.2
+  - - Driver
+    - charcoal
+    - 15.75
+    - 38
+    - 3.2
+    - 30.8
+    - 7.4
+    - 4
+  contact_relief_mm: 0.04
+  matrix_windows:
+  - bodies:
+    - Tile
+    colour: ivory
+    columns: 8
+    diameter_mm: 3
+    pitch_mm: 3.98
+    relief_mm: 0.08
+    rows: 8
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - RIXITE Mentality Store. One common-cathode 8x8 kit. Six gallery IDs and D1 to
+    D6 match, same generic manual. G1 MAX7219CNG, J1 VCC GND DIN CS CLK. G3 tile overhang,
+    G6 driver joints identify input end. Expanded text confirms cascade output, 5
+    V claim and 3 mm bores.
+  - Ten drawing positions. Square pads at same end of both rows. Output sequence obscured,
+    mark by position only. Socket joints retained as component observations, not external
+    contacts.
+  option: Single pictured module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -55,6 +311,7 @@ taxonomy_6: max7219
 taxonomy_7: single_module
 taxonomy_8: green_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: MAX7219 single 8×8 LED matrix
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005005960448709.html

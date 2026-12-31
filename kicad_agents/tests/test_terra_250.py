@@ -7,6 +7,16 @@ from kicad_agents import next_250 as queue, terra_250 as drafts
 from kicad_agents.tests.test_hobby_catalogue import sample
 
 
+def test_envelope_colours_without_cad():
+    from breakout_envelopes import check_colours
+
+    check_colours(dict(boxes=[["J1", "white", 5, 5, 0, 2, 3, 4]], matrix_windows=[dict(colour="red")]))
+    with pytest.raises(ValueError, match="boxes item 1"):
+        check_colours(dict(boxes=[["J1", "unknown", 5, 5, 0, 2, 3, 4]]))
+    with pytest.raises(ValueError, match="segment_windows item 1"):
+        check_colours(dict(segment_windows=[dict(colour="unknown")]))
+
+
 @pytest.fixture
 def work(tmp_path, monkeypatch):
     (tmp_path / "report").mkdir()

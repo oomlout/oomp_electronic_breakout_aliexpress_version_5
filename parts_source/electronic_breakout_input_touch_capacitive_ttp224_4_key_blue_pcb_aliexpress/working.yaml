@@ -1,5 +1,41 @@
+components:
+- item: Controller
+  marking: 14 leads, TTP224 per listing
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: D1 to D4
+  quantity: 4
+  status: unmatched
+- item: Resistor network
+  marking: RP
+  quantity: 1
+  status: unmatched
+- item: Capacitors
+  marking: C1 to C6
+  quantity: 6
+  status: unmatched
+- item: Header
+  marking: J1 fitted 6 way
+  quantity: 1
+  status: unmatched
+- item: Option banks
+  marking: Two bare 2x3 groups
+  quantity: 2
+  status: unmatched
+- item: Touch areas
+  marking: 1 through 4
+  quantity: 4
+  status: unmatched
 description: Four numbered touch areas with individual outputs and a fitted six-pin
   header.
+electronics:
+  function: Four capacitive touch keys with digital outputs
+  matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    is a plausible comparison only. No exposed board-plane pin row.
+  placement_assumption: Keys down left, header right. Controller centre right. Link
+    groups below.
+  unknowns: Output mode, contact pitch, controller suffix and power limits.
 identity_evidence: Single five-piece listing. Gallery 2 and repeated description photos
   show four electrodes in line, D1 to D4 and four output legends. Distinct from TTP223
   single and TTP229 matrix.
@@ -18,6 +54,13 @@ listing_review:
     and description.
   store: Sensor Store
 observed_interface:
+  pin_descriptions:
+    GND: Ground
+    OUT1: Key 1 output, polarity depends on links
+    OUT2: Key 2 output, polarity depends on links
+    OUT3: Key 3 output, polarity depends on links
+    OUT4: Key 4 output, polarity depends on links
+    VCC: Supply
   reference: Gallery 2, keys left, J1 top to bottom
   row:
   - OUT1
@@ -30,8 +73,142 @@ open_questions:
 - Check IC marking, rear copper and configuration legends, output polarity, supply,
   electrode centres, header geometry, outline and mounting.
 part_number_aliexpress: '1005011913171008'
+photo_alignment:
+  conditional_xy_mm:
+    header_body:
+    - - 27.59
+      - 11.68
+    - - 27.26
+      - 25.26
+    holes:
+    - - 26.98
+      - 2.39
+    - - 26.97
+      - 33.35
+    ic:
+    - - 17.43
+      - 18.95
+    keys:
+    - - 3.19
+      - 3.94
+    - - 3.12
+      - 13.12
+    - - 3.44
+      - 22.21
+    - - 3.2
+      - 31.0
+    links:
+    - - 13.93
+      - 27.09
+    - - 16.63
+      - 27.11
+    - - 14.01
+      - 29.76
+    - - 16.62
+      - 29.81
+    - - 14.09
+      - 32.6
+    - - 16.65
+      - 32.56
+    - - 19.81
+      - 27.3
+    - - 22.59
+      - 27.36
+    - - 19.83
+      - 30.06
+    - - 22.47
+      - 30.07
+    - - 19.8
+      - 32.72
+    - - 22.48
+      - 32.8
+  corners_px:
+  - - 360
+    - 118
+  - - 634
+    - 239
+  - - 463
+    - 576
+  - - 182
+    - 434
+  image: Description 1, 800 x 800
+  limits: Exploratory only assuming 29 x 35 mm. Header body is raised. Link spacing
+    near 2.7 mm vs plausible 2.54. No independent dimension on this revision to verify
+    projection. Mounting holes not dimensioned. No CAD transfer.
+  observations_px:
+    header_body:
+    - - 565
+      - 341
+    - - 495
+      - 470
+    holes:
+    - - 603
+      - 252
+    - - 451
+      - 549
+    ic:
+    - - 430
+      - 363
+    keys:
+    - - 370
+      - 165
+    - - 324
+      - 246
+    - - 281
+      - 330
+    - - 233
+      - 411
+    links:
+    - - 355
+      - 424
+    - - 381
+      - 437
+    - - 342
+      - 450
+    - - 367
+      - 463
+    - - 328
+      - 478
+    - - 353
+      - 490
+    - - 411
+      - 454
+    - - 438
+      - 468
+    - - 397
+      - 481
+    - - 423
+      - 494
+    - - 383
+      - 507
+    - - 409
+      - 521
 sources:
   listing: https://www.aliexpress.com/item/1005011913171008.html
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Sensor Store, five-piece listing with no selector. Sensor field TTP224. Main gallery
+    and six identical description images match four keys 1-4 down left, J1 at right.
+    Ignore unrelated gallery components and automotive metadata.
+  - D1 800 square. D1-D4 indicator legends, RP, C1-C6, two 2x3 unpopulated link groups
+    with H-L, TOG, SM, OD visible in part. J1 housing hides solder centres and no
+    reverse shown.
+  option: 5PCS TTP224, one four-way module studied
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Verify J1 from rear, with scale.
+  option: 5PCS TTP224, one four-way module studied
+  primary: https://www.aliexpress.com/item/1005011913171008.html
+  question: Panel footprint and pin assignment
+  sources:
+  - finding: 35 by 29 mm nominal. Pin list numbers VCC as 1 while schematic starts
+      at OUT1. Physical label order agrees.
+    match: Pages 1-2 rotated clockwise show same J1, four keys, C1-C6, D1-D4 and two
+      2x3 groups. Bore rings differ.
+    status: candidate
+    url: https://aitendo3.sakura.ne.jp/aitendo_data/product_img/sensor/touch/TTP224/TTP224_4_CHANNEL_CAPACITIVE_TOUCH.pdf
+    use: Pin functions and conditional size estimate only.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

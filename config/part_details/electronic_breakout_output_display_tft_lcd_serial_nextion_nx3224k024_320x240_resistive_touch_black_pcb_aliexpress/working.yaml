@@ -16,36 +16,33 @@ part_number_aliexpress: '1005004740369257'
 sources:
   listing: https://www.aliexpress.com/item/1005004740369257.html
 title: Nextion Enhanced NX3224K024 resistive HMI
-description: Serial TFT touch display with an onboard controller, RTC battery holder,
-  card slot and eight GPIO lines.
+description: Serial TFT touch display with an onboard controller, RTC battery holder, card slot and eight GPIO
+  lines.
 variant: NX3224K024
-identity_evidence: NX3224K024 selected, G7 Enhanced front and D3 and D17 rear NX3224K024_011
-  silk. Black PCB with four mounting ears and separate serial and GPIO connectors.
-  Distinct from the red ILI9341 SPI carrier and ESP32 display.
+identity_evidence: NX3224K024 selected, G7 Enhanced front and D3 and D17 rear NX3224K024_011 silk. Black PCB
+  with four mounting ears and separate serial and GPIO connectors. Distinct from the red ILI9341 SPI carrier
+  and ESP32 display.
 listing_review:
   checked: '2026-12-29'
   item: '1005004740369257'
   store: NEXTION Official Store
   selected_variant: NX3224K024
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - "Specifications and D3 describe 320 \xD7 240 resistive touch, 48 MHz processor,\
-    \ 16 MB flash, RTC, 1024 byte EEPROM and a four-contact XH2.54 serial port. D1\
-    \ compares T and F versions, excluded."
-  - D17 rear with text upright shows J1 on right, P2 left, five J3 lands above it
-    and a J4 area by the battery holder. Four corner holes. D13 shows a cable and
-    separate test board.
+  - Specifications and D3 describe 320 × 240 resistive touch, 48 MHz processor, 16 MB flash, RTC, 1024 byte
+    EEPROM and a four-contact XH2.54 serial port. D1 compares T and F versions, excluded.
+  - D17 rear with text upright shows J1 on right, P2 left, five J3 lands above it and a J4 area by the battery
+    holder. Four corner holes. D13 shows a cable and separate test board.
   conflicts:
-  - D3 and D17 both read NX3224K024_011 but the processor position and rear layout
-    differ. D3 explicitly shows V2.0. Avoid mixing placements.
+  - D3 and D17 both read NX3224K024_011 but the processor position and rear layout differ. D3 explicitly shows
+    V2.0. Avoid mixing placements.
 open_questions:
-- Verify revision and matched front/rear orientation, mounting dimensions and radii,
-  J3 and J4 functions, connector pitch and mating clearance, card access and RTC cell
-  provision.
+- Verify revision and matched front/rear orientation, mounting dimensions and radii, J3 and J4 functions, connector
+  pitch and mating clearance, card access and RTC cell provision.
+- Resolve indexed print clearance for P2. Possible flex hold-downs near x90 y204 and y485 in 3x crop need photo
+  confirmation. Check J4 and card retention before fit.
 observed_interface:
-  orientation: D17 viewed directly from rear with model legible. Connector labels
-    top to bottom before reflection.
+  orientation: D17 viewed directly from rear with model legible. Connector labels top to bottom before reflection.
   J1:
   - GND
   - RXD
@@ -64,3 +61,618 @@ observed_interface:
   - +5V
   J3: Five unassigned pads, square end right.
   J4: Exposed lands beside cell holder. Verify layout separately for each revision.
+study_review:
+  checked: '2026-12-31'
+  option: NX3224K024
+  evidence:
+  - NEXTION Official Store, NX3224K024 selected. G7 See80fca8fc9 and all 18 expanded image IDs match. Specs
+    320 x 240 RTP, 48 MHz, 16 MB, RTC CR1220, XH2.54. Select D3 S5760a76d7e1 V2.0 for placement. D17 shows
+    a different processor position.
+  - Use controller side as study front with model upright. Display is on opposite face. D3 shows J1 and P2
+    order, five gold lands above P2, J4 pair plus two narrow sites and nine card tails. No inference of card
+    pin numbers or J4 wiring.
+supplementary_reviews:
+- checked: '2026-12-31'
+  primary: https://www.aliexpress.com/item/1005004740369257.html
+  option: NX3224K024
+  question: V2 outline and mechanical registration
+  sources:
+  - url: https://cdn.nextion.tech/wp-content/uploads/2022/03/NX3224K024_dimension.pdf
+    status: matched
+    match: NEXTION NX3224K024 revision 2.0. J1 right, lower card slot, four rounded ears and D3 V2.0 silk.
+    finding: 74.40 by 42.72 mm, bore spacing 68 by 36.32, diameter 3.20. PCB 1.60 +/-0.1 mm. Overall width
+      +/-0.1, general +/-0.2 mm. Active 48.96 by 36.72 mm.
+    use: Mechanical dimensions for V2 only. Match UART order to D3.
+  next_check: Confirm shipped revision, P2 flex and card contact clearance.
+components:
+- item: USART
+  marking: J1 XH2.54 4P
+  quantity: 1
+  status: unmatched
+- item: GPIO flex
+  marking: P2 ten tails
+  quantity: 1
+  status: unmatched
+- item: Gold row
+  marking: J3 five lands
+  quantity: 1
+  status: unmatched
+- item: J4
+  marking: Two outer and two small inner lands
+  quantity: 1
+  status: unmatched
+- item: Card socket
+  marking: Nine visible tails and four tab sites
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Four estimated card tabs
+  quantity: 4
+  status: unmatched
+- item: LCD
+  marking: 2.4 inch resistive
+  quantity: 1
+  status: unmatched
+- item: RTC holder
+  marking: CR1220 provision
+  quantity: 1
+  status: unmatched
+- item: MCU
+  marking: U2 ARM package
+  quantity: 1
+  status: unmatched
+- item: Memory
+  marking: 16 MB per seller
+  quantity: 1
+  status: unmatched
+- item: Other ICs
+  marking: U1 U3 U4 U5 U7 and adjacent package, codes unclear
+  quantity: 1
+  status: unmatched
+breakout_pcb_width: 74.4
+breakout_pcb_height: 42.72
+corner_radius_mm: 3
+thickness_mm: 1.6
+mounting_holes:
+- - -34
+  - 18.16
+- - 34
+  - 18.16
+- - -34
+  - -18.16
+- - 34
+  - -18.16
+geometry_evidence: V2 drawing. D3 crop original x38..510 y600..885 rotated 180, inspected at 3x. Bounds (20,33)
+  to (1400,820). Bore centres (78,94) to (1345,764), close to drawing. Pitch checks J1 139 px over three and
+  P2 168 px over nine, about 2.52 and 1.01. J3 outer span 190 px. Estimate radius 3 mm at rounded ears. Side
+  view LCD 3.95 and TF 2 mm. Top left and lower right dots may be fiducials. No contacts assigned to dots.
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres relative to centre, Y up.
+hole_diameter_mm: 3.2
+electronics:
+  function: Serial TFT touch display with an onboard controller, RTC battery holder, card slot and eight GPIO
+    lines.
+  placement_assumption: Controller side up, J1 right, card slot below. LCD on reverse.
+  matching_notes: No confirmed local XH match. P2 and card retention approximate. Card contacts numbered physically,
+    not by protocol.
+  unknowns: Verify V2.0, card tabs and J3 and J4 functions.
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Controller side up, J1 right, card slot below. LCD on reverse.
+  numbering: Local positions in physical order.
+  row_order: Read J1 and P2 downward, J3 from left. Card pins from left.
+  placement: Controller side up, J1 right, card slot below. LCD on reverse.
+  mounting_note: Four 3.2 mm mounting holes on 68 x 36.32 pattern.
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  pinout_note: Verify V2.0, card tabs and J3 and J4 functions.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: USART
+    location_only: true
+    location_basis: D3 J1, seller XH pitch.
+    face: front
+    pad1_mm:
+    - 65.22
+    - 17.86
+    pitch_mm: 2.54
+    marker_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    signals:
+    - GND
+    - RXD
+    - TXD
+    - 5V
+    label_edge: right
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_10
+    inventory_item: GPIO flex
+    location_only: true
+    location_basis: Ten P2 tails on left. Flex insertion from left.
+    face: front
+    pad1_mm:
+    - 6.52
+    - 12.93
+    pitch_mm: 1
+    marker_mm: 0.5
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    signals:
+    - P_G
+    - IO0
+    - IO1
+    - IO2
+    - IO3
+    - IO4
+    - IO5
+    - IO6
+    - IO7
+    - P_V
+    label_edge: left
+  - ref: J3
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Gold row
+    location_only: true
+    location_basis: J3 left to right after rotation.
+    face: front
+    pad1_mm:
+    - 9.19
+    - 4.85
+    pitch_mm: 2.54
+    marker_mm: 1.9
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    signals:
+    - A1
+    - A2
+    - A3
+    - A4
+    - A5
+    label_edge: top
+  - ref: J4
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: J4
+    location_only: true
+    location_basis: Two outer J4 lands, no role assigned.
+    face: front
+    pad1_mm:
+    - 2.57
+    - 29.44
+    pitch_mm: 6.38
+    marker_mm: 2
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - JT
+    - JB
+    label_edge: left
+  - ref: J5
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: J4
+    location_only: true
+    location_basis: Two small sites beside J4 outline.
+    face: front
+    pad1_mm:
+    - 5.37
+    - 32
+    pitch_mm: 1.27
+    marker_mm: 0.52
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - JX
+    - JY
+    label_edge: left
+  - ref: J6
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1
+    size_mm:
+    - 1
+    - 1.45
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 50
+    - 29.2
+    pads:
+    - 1
+    signals:
+    - T1
+    label_edge: bottom
+  - ref: J7
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1
+    size_mm:
+    - 1
+    - 1.45
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 64.8
+    - 29.2
+    pads:
+    - 1
+    signals:
+    - T2
+    label_edge: bottom
+  - ref: J8
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1
+    size_mm:
+    - 1
+    - 1.45
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 49.8
+    - 38.5
+    pads:
+    - 1
+    signals:
+    - T3
+    label_edge: bottom
+  - ref: J9
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1
+    size_mm:
+    - 1
+    - 1.45
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 65.45
+    - 38.5
+    pads:
+    - 1
+    signals:
+    - T4
+    label_edge: bottom
+  - ref: J10
+    family: contact_row
+    id: study_contact_row_9
+    inventory_item: Card socket
+    location_only: true
+    location_basis: V2.0 card tails above socket, left to right.
+    face: front
+    pad1_mm:
+    - 51.12
+    - 27.83
+    pitch_mm: 1.1
+    marker_mm: 0.5
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    signals:
+    - SD1
+    - SD2
+    - SD3
+    - SD4
+    - SD5
+    - SD6
+    - SD7
+    - SD8
+    - SD9
+    label_edge: bottom
+  pin_descriptions:
+    GND: Serial ground
+    RXD: Display serial receive
+    TXD: Display serial transmit
+    P_G: GPIO ground
+    P_V: GPIO 5 V rail
+    JT: J4 top, unknown
+    JB: J4 bottom, unknown
+    JX: J4 inner upper, verify
+    JY: J4 inner lower, verify
+    5V: Display supply input
+    IO0: GPIO line 0
+    IO1: GPIO line 1
+    IO2: GPIO line 2
+    IO3: GPIO line 3
+    IO4: GPIO line 4
+    IO5: GPIO line 5
+    IO6: GPIO line 6
+    IO7: GPIO line 7
+    A1: J3 land 1, unknown
+    A2: J3 land 2, unknown
+    A3: J3 land 3, unknown
+    A4: J3 land 4, unknown
+    A5: J3 land 5, unknown
+    T1: Upper left card tab
+    T2: Upper right card tab
+    T3: Lower left card tab
+    T4: Lower right card tab
+    SD1: Card tail 1, verify
+    SD2: Card tail 2, verify
+    SD3: Card tail 3, verify
+    SD4: Card tail 4, verify
+    SD5: Card tail 5, verify
+    SD6: Card tail 6, verify
+    SD7: Card tail 7, verify
+    SD8: Card tail 8, verify
+    SD9: Card tail 9, verify
+  survey:
+  - - Panel
+    - 320 x 240 RTP
+  - - Serial
+    - Four pins
+  - - GPIO
+    - Eight lines
+  - - Layout
+    - D3 V2.0
+  land_location_note: Tab extents illustrative at visible socket shoulders. Check hidden attachment lands.
+  guide_layout: indexed_rows
+  single_table: true
+  key_columns: 1
+  key_wrap: 12
+  pin_names:
+    P_G: GND
+    P_V: +5V
+study_geometry:
+  contact_relief_mm: 0.04
+  basis: Approximate component centres and envelopes from the cited views. Heights and contact markers illustrative
+    only.
+  boxes:
+  - - LCD
+    - charcoal
+    - 37.2
+    - 21.36
+    - -5.55
+    - 60.26
+    - 42.5
+    - 3.95
+  - - MCU
+    - charcoal
+    - 34
+    - 11.1
+    - 0
+    - 10
+    - 10
+    - 1.4
+  - - UART
+    - ivory
+    - 70.48
+    - 21.27
+    - 0
+    - 7.8
+    - 15.12
+    - 6
+  - - GPIO
+    - ivory
+    - 2.9
+    - 17.25
+    - 0
+    - 5.55
+    - 16.8
+    - 2
+  - - Card
+    - silver
+    - 57.5
+    - 35.22
+    - 0
+    - 14.85
+    - 15
+    - 2
+  - - U5
+    - charcoal
+    - 36.5
+    - 26.25
+    - 0
+    - 4
+    - 5
+    - 1
+  - - U4
+    - charcoal
+    - 51
+    - 9.25
+    - 0
+    - 5
+    - 5
+    - 1.5
+  - - U3
+    - charcoal
+    - 44
+    - 38.2
+    - 0
+    - 4.6
+    - 4
+    - 1.4
+  cylinders:
+  - - RTC holder
+    - silver
+    - 14.8
+    - 33.6
+    - 0
+    - 7.7
+    - 3.2
+photo_metrology:
+  views:
+  - image: D3 crop x38 y600 width472 height285 rotated 180, native pixels
+    source: V2.0 mechanical drawing, rounded bound extremes. Controller side treated as front.
+    option: NX3224K024
+    face: front
+    straight_on: true
+    bounds_px:
+    - 6.67
+    - 11
+    - 466.67
+    - 273.33
+    error_px: 4
+    points_px:
+      H1:
+      - 26.0
+      - 31.33
+      H2:
+      - 447.33
+      - 30.33
+      H3:
+      - 30.33
+      - 256.0
+      H4:
+      - 448.33
+      - 254.67
+      J1.1:
+      - 409.33
+      - 121.0
+      J1.2:
+      - 409.33
+      - 136.67
+      J1.3:
+      - 409.33
+      - 152.0
+      J1.4:
+      - 409.33
+      - 167.33
+      J2.1:
+      - 47.0
+      - 90.0
+      J2.2:
+      - 47.0
+      - 96.33
+      J2.3:
+      - 47.0
+      - 102.33
+      J2.4:
+      - 47.0
+      - 108.33
+      J2.5:
+      - 47.0
+      - 115.0
+      J2.6:
+      - 47.0
+      - 121.0
+      J2.7:
+      - 47.0
+      - 127.0
+      J2.8:
+      - 47.0
+      - 133.33
+      J2.9:
+      - 47.0
+      - 139.33
+      J2.10:
+      - 47.0
+      - 145.67
+      J3.1:
+      - 64.33
+      - 41.0
+      J3.2:
+      - 80.0
+      - 41.0
+      J3.3:
+      - 95.67
+      - 41.0
+      J3.4:
+      - 111.67
+      - 41.0
+      J3.5:
+      - 127.67
+      - 41.0
+      J4.1:
+      - 22.67
+      - 191.33
+      J4.2:
+      - 23.33
+      - 230.67
+      J5.1:
+      - 39.67
+      - 206.67
+      J5.2:
+      - 39.67
+      - 214.67
+      J6.1:
+      - 315.0
+      - 190.33
+      J7.1:
+      - 405.33
+      - 190.33
+      J8.1:
+      - 314.0
+      - 247.33
+      J9.1:
+      - 411.67
+      - 247.33
+      J10.1:
+      - 323.0
+      - 181.67
+      J10.2:
+      - 329.67
+      - 181.67
+      J10.3:
+      - 336.33
+      - 181.67
+      J10.4:
+      - 343.33
+      - 181.67
+      J10.5:
+      - 350.0
+      - 181.67
+      J10.6:
+      - 356.67
+      - 181.67
+      J10.7:
+      - 363.67
+      - 181.67
+      J10.8:
+      - 370.33
+      - 181.67
+      J10.9:
+      - 377.0
+      - 181.67
+    size_mm:
+    - 74.4
+    - 42.72

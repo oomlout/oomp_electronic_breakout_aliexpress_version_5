@@ -1,9 +1,122 @@
+breakout_pcb_height: 12
+breakout_pcb_width: 12
+components:
+- item: Gas sensor
+  marking: SGP30 silk, vented six-lead package
+  quantity: 1
+  status: unmatched
+- item: Regulator candidate
+  marking: 65ML, three leads
+  quantity: 1
+  status: unmatched
+- item: Six-lead IC
+  marking: Code unreadable, possible level translator
+  quantity: 1
+  status: unmatched
+- item: Resistor array
+  marking: '103'
+  quantity: 1
+  status: unmatched
+- item: Chip capacitor
+  marking: Tan, no readable value
+  quantity: 1
+  status: unmatched
+- item: Angled header
+  marking: Four rear posts, solder joints on front
+  quantity: 1
+  status: unmatched
+coordinate_system: SGP30 upright and header at top. Components and contacts from upper
+  left in mm, +Y down. Bore offsets from centre, +Y up.
+corner_radius_mm: 0
 description: I2C air quality sensor reporting total volatile organic compounds and
   an equivalent CO2 estimate.
+electronics:
+  function: I2C air quality sensor for total VOC and estimated equivalent CO2.
+  matching_notes: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+    has four 2.54 mm positions. Its rectangular first pad, 1 mm drills and pin lengths
+    cannot be confirmed from the joints. The sensor package and regulator remain unmatched.
+  placement_assumption: Component side up with an unobstructed sensor inlet. Right-angle
+    header fitted behind the top edge.
+  unknowns: Check supply, logic translation, pull-ups, regulator and sensor calibration.
+    No electrical ratings verified.
+geometry_evidence:
+  bores: D7 front clear openings roughly 70 px horizontally, about 2.1 mm. Rear view
+    suggests slightly larger openings. Left web only about 0.24 mm and subject to
+    image and drill uncertainty. Confirm mounting suitability before use.
+  calibration: D7 front scale 12/401 by 12/394 mm per pixel. Rear 12/399 by 12/392.
+    Allow 3 px for edge blur, watermark and joint centres. Rear mirrored once after
+    rotation, bore centres agree within 0.06 mm.
+  outline: D4 nominal 12 x 12 x 1.6 mm. Treat thickness as a seller estimate and corners
+    as square per D7. D4 17 mm arrow includes projecting pins. The 11 mm width would
+    shift the rightmost joint about 0.82 mm left and implies 2.37 mm mean pitch. Prefer
+    the nominal square and check on a sample.
+  pitch: D7 front solder joints give a 259 px span across three intervals, 7.75 mm
+    with nominal width. Conditional OOMP 2.54 mm pitch gives 11.80 x 11.59 mm with
+    about 0.46 mm reading uncertainty. A 2 mm row predicts only 9.29 mm width. Use
+    the 2.54 mm candidate for placement only. Fit first centre to all four observed
+    joints. Verify on a sample.
+hole_diameter_mm: 2.1
 identity_evidence: 1PC selected. Gallery 5 to 7 and panel 7 show SGP30 on front, SENSIRION
   and eCO2 & TVOC on rear. Single sensor with four pins and two holes differs from
   dual ENS160/AHT21.
 intake_queue_id: N155
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Angled header
+    label_edge: top
+    location_basis: D7 front solder centres. D5 and D6 show bent pins on rear. Exact
+      footprint unverified.
+    location_only: true
+    marker_mm: 1.35
+    pad1_mm:
+    - 2.16
+    - 1.4
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - SCL
+    - SDA
+    - GND
+    - VCC
+  kind: mixed
+  mask: Blue
+  model_note: Four solder centre markers. Rear strip is an estimated envelope only.
+    No copper or drills for contacts.
+  mounting_note: Two estimated bores near lower corners. Verify narrow edge webs.
+  numbering: Local 1 to 4 from left.
+  orientation: SGP30 upright, pins above.
+  pin_descriptions:
+    GND: Ground return
+    SCL: I2C serial clock
+    SDA: I2C serial data
+    VCC: Supply input, verify rail
+  pin_names:
+    GND: gnd
+    SCL: scl
+    SDA: sda
+    VCC: vcc
+  pinout_note: Verify supply and I2C levels before use.
+  placement: Rear right-angle header projects upward.
+  row_order: scl to vcc, front view.
+  survey:
+  - - Air
+    - Keep inlet clear
+  - - Output
+    - eCO2 and TVOC
+  - - Header
+    - Rear, four bent pins
+  - - Scope
+    - Locations only
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -20,6 +133,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: CLT IT Store
+mounting_holes:
+- - -4.71
+  - -4.29
+- - 4.59
+  - -4.23
 observed_interface:
   component_side_left_to_right:
   - scl
@@ -36,11 +154,195 @@ open_questions:
 - Confirm bare PCB measurements, header orientation and projection, hole locations
   and size, actual regulator, logic and supply compatibility.
 part_number_aliexpress: '1005008709547410'
+photo_metrology:
+  corroboration:
+  - error_mm: 0.01
+    independent: false
+    mm: 7.62
+    option: 1PC
+    source: electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+      machine-solder footprint, pitch comparison only
+    span:
+    - J1.1
+    - J1.4
+  views:
+  - bounds_px:
+    - 103
+    - 292
+    - 504
+    - 686
+    error_px: 3
+    face: front
+    image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) left, rotated 180 degrees
+    option: 1PC
+    points_px:
+      H1:
+      - 461
+      - 348
+      H2:
+      - 150
+      - 350
+      J1.1:
+      - 435
+      - 640
+      J1.2:
+      - 346
+      - 640
+      J1.3:
+      - 261
+      - 640
+      J1.4:
+      - 176
+      - 640
+    rotate_cw: 180
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+    size_mm:
+    - 12
+    - 12
+    source: D4 text specifies 12 x 12 x 1.6 mm, confirmed approximately by the four
+      solder centres.
+    straight_on: true
+  - bounds_px:
+    - 525
+    - 294
+    - 924
+    - 686
+    error_px: 3
+    face: rear
+    image: D7 1000 x 1073 (S7cc0df368ae44c68ab0a577adade88a9m) right, rotated 180
+      degrees then mirrored
+    option: 1PC
+    points_px:
+      H1:
+      - 569
+      - 351
+      H2:
+      - 879
+      - 351
+    rotate_cw: 180
+    size_mm:
+    - 12
+    - 12
+    source: D4 nominal square. Header joint centres concealed on this side.
+    straight_on: true
 seller_manual:
   status: Unverified listing link.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S8aae17f3d3d64316acd97168463bbbc04.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005008709547410.html
+study_geometry:
+  basis: D7 component positions. D5-7 rear strip and pins project about 6 mm beyond
+    the board in D7 vs about 5 mm inferred from D4. Use 6 mm for study. Body heights,
+    pin sections and marker relief are illustrative. Confirm clearance.
+  boxes:
+  - - Sensor
+    - graphite
+    - 5.87
+    - 8.65
+    - 0
+    - 2.6
+    - 2.7
+    - 1
+  - - Regulator
+    - charcoal
+    - 10.02
+    - 7.7
+    - 0
+    - 1.65
+    - 3
+    - 1.15
+  - - Logic
+    - charcoal
+    - 1.52
+    - 6.65
+    - 0
+    - 2.05
+    - 1.4
+    - 1
+  - - Array
+    - charcoal
+    - 4.86
+    - 4.8
+    - 0
+    - 3.3
+    - 1.45
+    - 0.65
+  - - Capacitor
+    - ivory
+    - 9.46
+    - 5.17
+    - 0
+    - 2.45
+    - 1.1
+    - 1
+  - - RearStrip
+    - charcoal
+    - 5.97
+    - 1.02
+    - -4.1
+    - 10.16
+    - 2.5
+    - 2.5
+  - - Post1
+    - silver
+    - 2.16
+    - -3.115
+    - -3.2
+    - 0.64
+    - 5.77
+    - 0.64
+  - - Post2
+    - silver
+    - 4.7
+    - -3.115
+    - -3.2
+    - 0.64
+    - 5.77
+    - 0.64
+  - - Post3
+    - silver
+    - 7.24
+    - -3.115
+    - -3.2
+    - 0.64
+    - 5.77
+    - 0.64
+  - - Post4
+    - silver
+    - 9.78
+    - -3.115
+    - -3.2
+    - 0.64
+    - 5.77
+    - 0.64
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Inlet
+    - silver
+    - 5.87
+    - 8.65
+    - 1
+    - 0.52
+    - 0.03
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - CLT IT Store, Model Number 1PC reselected. G5 zoom shows the 103 array and a four-position
+    header. Seven description panels. G5-7 and D3-7 agree with the saved board views.
+  - D7 after half turn reads scl sda gnd vcc on the SGP30 face and vcc gnd sda scl
+    on the SENSIRION eCO2 & TVOC face. D5-6 show the rear right-angle header projecting
+    beyond the pin edge.
+  - Specifications give 3.3V-5V and D3 suggests 3.3 or 5 V. D4 gives 1.8-5 V. Do not
+    infer the acceptable rail, logic levels or direct gas measurements from these
+    claims.
+  option: 1PC
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -56,6 +358,7 @@ taxonomy_6: i2c
 taxonomy_7: sgp30
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: SGP30 eCO2 and TVOC module
 variant: 1PC
 webpage_aliexpress: https://www.aliexpress.com/item/1005008709547410.html

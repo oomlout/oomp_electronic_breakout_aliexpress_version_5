@@ -1,13 +1,132 @@
 breakout_pcb_height: 23.8
 breakout_pcb_width: 15.1
+components:
+- item: Header
+  marking: Straight 5P loose
+  quantity: 1
+  status: unmatched
+- item: Speaker pads
+  marking: Unstuffed 2P
+  quantity: 1
+  status: unmatched
+- item: Amplifier
+  marking: PAM8302A per silk, eight leads
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: Vol
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: 101 x2 and 103
+  quantity: 3
+  status: unmatched
+- item: Ferrites
+  marking: Likely series beads
+  quantity: 2
+  status: unmatched
+- item: Capacitors
+  marking: Ceramics
+  quantity: 5
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 1.2
 description: Mono analogue-input amplifier with volume trimmer, shutdown input and
   paired speaker output pads.
+electronics:
+  function: Mono analogue-input amplifier with volume trimmer, shutdown input and
+    paired speaker output pads.
+  matching_notes: Loose strip and empty speaker pads surveyed only. Do not assume
+    exact Adafruit revision.
+  placement_assumption: Speaker edge above, Vol left, square Gnd lower right.
+  unknowns: Check supply and SD logic. Both speaker terminals driven.
 geometry_evidence: G4 and D1 seller arrows 15.1 mm across output edge and 23.8 mm
-  along board. Nominal, no tolerances.
+  along board. Nominal, no tolerances. G1 tangent intersections, about 54 to 58 px
+  bore at approximately 20 px/mm. Estimate 2.8, G3 supports larger openings than 2.2
+  reference. Rounded corners about 1.2 mm. Thickness assumed 1.6. Dots at 394,269
+  and 222,537 consistent with reference fiducials.
+hole_diameter_mm: 2.8
 identity_evidence: Only board offered. Purple PCB marked PAM8302A and 2.5W ClassD
   Amp, with five loose header pins, two mounting bores flanking speaker pads and a
   trim control. Distinct from the stereo PAM8403, LM386 and I²S MAX98357A carriers.
 intake_queue_id: N190
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Speaker pads
+    label_edge: top
+    location_basis: G1 speaker signs and X1 pitch
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 5.82
+    - 3.35
+    pads:
+    - 1
+    - 2
+    pitch_mm: 3.5
+    ref: J1
+    signals:
+    - SP+
+    - SP-
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: G1 and JP1 reference pitch
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 2.47
+    - 20.92
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - A+
+    - A-
+    - SD
+    - Vin
+    - Gnd
+  kind: mixed
+  mask: Purple
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Two bores flank output. Check washer clearance and drill.
+  numbering: Local positions in physical order.
+  orientation: Speaker edge above, Vol left, square Gnd lower right.
+  pin_descriptions:
+    A+: Audio input positive
+    A-: Audio input negative
+    Gnd: Supply return
+    SD: Shutdown, likely low
+    SP+: Bridge output positive
+    SP-: Bridge output negative
+    Vin: DC supply input
+  pinout_note: Check supply and SD logic. Both speaker terminals driven.
+  placement: Speaker edge above, Vol left, square Gnd lower right.
+  row_order: Speaker + then - above. Five inputs and supply below.
+  survey:
+  - - Output
+    - Mono bridge
+  - - Gain
+    - 24 dB nominal
+  - - Volume
+    - Trim control
+  - - Speaker
+    - 4 to 8 ohm claimed
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +143,11 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: JIE XIN Co.,LTD
+mounting_holes:
+- - -5.37
+  - 9.75
+- - 5.06
+  - 9.75
 observed_interface:
   input:
   - A+
@@ -41,11 +165,200 @@ open_questions:
 - Verify chip marking, terminal pitch, mounting centres and bore sizes, SD polarity,
   input and output limits, board thickness and corner radii.
 part_number_aliexpress: '1005012652875661'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 325
+      - 105
+    - - 575
+      - 276
+    - - 306
+      - 610
+    - - 51
+      - 441
+    error_px: 4
+    face: front
+    image: G1 native 800 square
+    option: Single pictured module
+    plane:
+      check_span_mm: 10.16
+      check_span_px:
+      - - 127
+        - 426
+      - - 297
+        - 544
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 15.1
+        - 0
+      - - 15.1
+        - 23.8
+      - - 0
+        - 23.8
+      px: *id001
+    points_px:
+      H1:
+      - 337
+      - 160
+      H2:
+      - 510
+      - 278
+      J1.1:
+      - 384
+      - 218
+      J1.2:
+      - 442
+      - 258
+      J2.1:
+      - 127
+      - 426
+      J2.2:
+      - 169
+      - 455
+      J2.3:
+      - 212
+      - 485
+      J2.4:
+      - 255
+      - 515
+      J2.5:
+      - 297
+      - 544
+    source: G4 dimensions and G1 virtual corners. Independent JP1 pitch comparison.
 seller_manual:
   status: Generic EU electronic component manual. No model-specific support used.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sa37378981a9f4b2bac74aff414cb7ce5T.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012652875661.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Vol
+    - silver
+    - 2.5
+    - 16.25
+    - 0
+    - 3.8
+    - 3.8
+    - 2.2
+  - - U1
+    - charcoal
+    - 9.85
+    - 13.15
+    - 0
+    - 3
+    - 3
+    - 1.1
+  - - C1
+    - amber
+    - 2.4
+    - 12.1
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - C2
+    - amber
+    - 5.5
+    - 17
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - C3
+    - amber
+    - 11.1
+    - 15.9
+    - 0
+    - 2
+    - 1.2
+    - 0.8
+  - - C4
+    - amber
+    - 12.7
+    - 9.3
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - C5
+    - amber
+    - 6.6
+    - 9.3
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - FB1
+    - charcoal
+    - 8.7
+    - 9.3
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - FB2
+    - charcoal
+    - 10.75
+    - 9.3
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - R1
+    - charcoal
+    - 5.3
+    - 12.9
+    - 0
+    - 2
+    - 1.2
+    - 0.8
+  - - R2
+    - charcoal
+    - 7.45
+    - 16.25
+    - 0
+    - 1.2
+    - 2
+    - 0.8
+  - - R3
+    - charcoal
+    - 10.42
+    - 17.5
+    - 0
+    - 2
+    - 1.2
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - JIE XIN Co.,LTD single pictured PAM8302A. G1 S37e43328883 and G2 S3710e75fa72,
+    G4 S11523dadecf, all seven description IDs and manual match. G2 square ground,
+    SD shutdown. Description 1 uF differential input, bridged output 4 to 8 ohm, 24
+    dB nominal. Rear 2-5 V vs seller 2.0-5.5 V, limits unverified.
+  - G3 both faces corroborate paired holes and two unfilled speaker positions. Vol
+    trimmer, IC suffix unclear, two 101, one 103 and two series chips.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Measure bore, edge fillets and check shutdown logic.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005012652875661.html
+  question: Pitch, two small dots and layout
+  sources:
+  - finding: EAGLE JP1 pitch 2.54 mm, X1 3.5, both drills 1. FID1 and FID2 1 mm. SD
+      has R3 10k to VCC. Reference 15.24 x 24.13, R2.54 and 2.2 plated holes differ
+      from seller.
+    match: Same A+ to square Gnd row, trimmer, bead pair, output polarity, two fiducials
+      and mounting arrangement.
+    status: matched
+    url: https://github.com/adafruit/Adafruit-PAM8302-Mono-Amplifier-PCB/blob/master/Adafruit%20PAM8302.brd
+    use: Use pitch, component families and fiducial interpretation. Use G4 size and
+      G1 estimated holes instead of transferring machining details.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -61,6 +374,7 @@ taxonomy_6: mono
 taxonomy_7: pam8302a
 taxonomy_8: purple_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: PAM8302A mono Class D amplifier
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012652875661.html

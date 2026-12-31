@@ -1,5 +1,38 @@
+components:
+- item: Header
+  marking: Five right angle pins
+  quantity: 1
+  status: unmatched
+- item: Terminal
+  marking: Three way orange
+  quantity: 1
+  status: unmatched
+- item: Shunt
+  marking: R002
+  quantity: 1
+  status: unmatched
+- item: Monitor
+  marking: INA228 selected
+  quantity: 1
+  status: unmatched
+- item: Current pads
+  marking: Large plated conductor pair
+  quantity: 2
+  status: unmatched
+- item: Links
+  marking: A0 and A1 by four choices
+  quantity: 8
+  status: unmatched
+- item: Passives
+  marking: Bypass chips and resistors
+  quantity: 1
+  status: unmatched
 description: Red I²C monitor board with a three-way orange terminal, five-pin host
   header and two additional current connections.
+geometry_evidence: G4 scaled 660 wide. Oblique rear estimated corners 145 230 / 365
+  139 / 488 394 / 259 499. Trial 21 x 25 mm plane yields header span 10.01 and screw
+  span 10.16, consistent with 5 by 2.54 and 3 by 5.08 candidates. Height not constrained
+  by either. G4 taper and skew exclude face-on fit.
 identity_evidence: Raylinkic Electronics Store selection R002 / INA228. G1 and G3
   show both shunts on a common carrier. G4 reads INA2** and MJKDZ. Single three-way
   terminal and separate VIN contact holes distinguish the CJMCU-226, INA219 and INA260
@@ -23,13 +56,20 @@ listing_review:
     and description.
   store: Raylinkic Electronics Store
 observed_interface:
+  functions: VIN+ and VIN- shunt ends, VBUS bus sense, GND return, ALE likely alert,
+    SCL clock, SDA data and VCC supply.
   host:
   - GND
   - ALE
   - SCL
   - SDA
   - VCC
+  placement: G1 right chip 664,483 shunt 627,433 terminal at top. Additional bridged
+    site 724,422 and open site 615,476. Confirm routing.
   reference: Components facing viewer, orange terminal at top, left to right
+  straps: G1 right at native 960. Two rows A0 and A1 centres near 580,540 and 594,560
+    to 635,512 and 646,528. Left pair bridged, G V S D likely ground supply clock
+    data, verify.
   terminal:
   - VIN+
   - VBUS
@@ -38,8 +78,57 @@ open_questions:
 - Verify fitted IC and shunt, outline, hole spacing, terminal and header pitches and
   orientation, address straps and ALE function.
 part_number_aliexpress: '1005013710404951'
+rear_observations:
+  current_px:
+  - - 389
+    - 266
+  - - 229
+    - 335
+  frame: G4 as above, reflect X. Each group in component order.
+  header_px:
+  - - 425
+    - 403
+  - - 398
+    - 415
+  - - 370
+    - 428
+  - - 343
+    - 440
+  - - 316
+    - 452
+  mounting_px:
+  - - 458
+    - 382
+  - - 274
+    - 465
+  terminal_px:
+  - - 326
+    - 194
+  - - 275
+    - 218
+  - - 220
+    - 241
 sources:
   listing: https://www.aliexpress.com/item/1005013710404951.html
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Raylinkic Electronics Store changed INA226 default to INA228 with R002 retained.
+    G1 Sc3d124e28af right R002. G3 S63ff5c27dfb upper right. G4 Sd00562cd723945d common
+    INA2** MJKDZ rear. D1 to D4 generic. No size in specifications.
+  option: R002 / INA228
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Confirm perpendicular outline and shunt option.
+  option: R002 / INA228
+  primary: https://www.aliexpress.com/item/1005013710404951.html
+  question: Header pitch
+  sources:
+  - finding: Goldpin 2.54 pitch.
+    match: INA228 R002 screw and 5 pin with address pads. Exact artwork not established.
+    status: candidate
+    url: https://www.gotronik.pl/modul-pomiarowy-pradu-i-napiecia-ina228-i2c-z-bocznikiem-r002-p-14837.html
+    use: Plausible scale candidate only.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

@@ -703,7 +703,7 @@ the difference between the drawing index and the pad number in the guide.
 Check that the square land appears on the correct end in both views.
 
 After drawing changes run `.\action_documentation_regenerate.bat` or the
-`_all` variant for a featured board. Check the dimension book, gallery and
+`_all` variant for a featured board. Check the individual dimension sheets, gallery and
 navigation. Give a short board-by-board report, show each survey and link
 its source, README, pin guide and PDF. Separate physical checks still
 needed from checks actually run. Stop at the final requested ID.

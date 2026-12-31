@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../)
 
 **[TEMT6000 analogue ambient light sensor](../../../../../../../../../config/part_details/electronic_breakout_sensor_ambient_light_analog_temt6000_purple_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+7.6 × 13.9 mm · Listing only
 
 Listing only
 

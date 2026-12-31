@@ -1,8 +1,45 @@
 breakout_pcb_height: 53.4
 breakout_pcb_width: 68.8
+components:
+- item: Stacking headers
+  marking: Four banks, apparent 8+8 and 6+6; confirm counts
+  status: unmatched
+- item: ICSP connector
+  marking: Two by three, visible underside
+  status: unmatched
+- item: Ethernet socket
+  marking: RJ45; magnetics unknown
+  quantity: 1
+  status: unmatched
+- item: Card socket
+  marking: Looks microSD; seller uses conflicting names
+  quantity: 1
+  status: unmatched
+- item: Ethernet controller
+  marking: W5100 per seller, marking faint
+  quantity: 1
+  status: unmatched
+- item: Reset button
+  marking: Visible
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Visible underside
+  quantity: 4
+  status: unmatched
 description: Stackable Ethernet interface with RJ45 jack and removable storage socket
   for Uno or Mega boards.
-geometry_evidence: Gallery 2 nominal mm with RJ45 left, SD right. No tolerance.
+electronics:
+  function: Seller identifies W5100 SPI Ethernet shield with removable card socket
+    for Uno/Mega.
+  unknowns: Controller top marking, header pin assignment, card socket type and RJ45
+    magnetics require confirmation.
+geometry_evidence:
+  basis: Seller gallery 2 states 68.8 x 53.4 mm, with RJ45 on one short end. Underside
+    photographs show four mounting holes and multiple stacking header groups.
+  uncertainty: Dimensioned photo is angled; verify stepped outline, hole centres,
+    true header counts and offsets, socket contacts and connector overhangs on same
+    revision.
 identity_evidence: Single W5100 option. Gallery 3 HW-476 and MEGA Compatible silk,
   four shield headers, central square IC, RJ45 and card slot. Unlike standalone W5500
   and LAN8720.
@@ -32,6 +69,16 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S9230c359eb7e461aadd5802a448fa1b3h.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012118911457.html
+study_review:
+  checked: '2026-12-30'
+  evidence: Single W5100 Uno/Mega shield. Seller gallery dimensioned 68.8 x 53.4 mm;
+    underside shows stacking pins, 2x3 connector and four mounting holes. Front has
+    RJ45, microSD-style socket and reset.
+  option: W5100 Ethernet shield for Uno and Mega
+supplementary_research:
+  query: HW-476 W5100 shield schematic pinout dimensions
+  result: Similar HW-476 seller references found, but a physical map of this shield
+    revision was not established.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

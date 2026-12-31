@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Five-button analogue keypad](../../../../../../config/part_details/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](five_key/black_pcb/aliexpress/) | Listing only |
+|  | [Five-button analogue keypad](../../../../../../config/part_details/electronic_breakout_input_keypad_analog_five_key_black_pcb_aliexpress/working.yaml)<br>22.9 × 45.9 mm · [Record](five_key/black_pcb/aliexpress/) | Listing only |

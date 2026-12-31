@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [QS-B401ANL 1S Li-ion protection board](../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](qs_b401anl/red_pcb/aliexpress/) | Listing only |
+|  | [QS-B401ANL 1S Li-ion protection board](../../../../../../../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/working.yaml)<br>23.6 × 11.3 mm · [Record](qs_b401anl/red_pcb/aliexpress/) | Listing only |

@@ -10,5 +10,5 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [BNO055 nine-axis orientation sensor](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bno055/blue_pcb/aliexpress/) | Listing only |
+|  | [BNO055 nine-axis orientation sensor](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress/working.yaml)<br>26.5 × 20.4 mm · [Record](bno055/blue_pcb/aliexpress/) | Listing only |
 |  | [GY-BNO08X BNO085 orientation module](../../../../../../config/part_details/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](bno085/gy_bno08x/purple_pcb/aliexpress/) | Listing only |

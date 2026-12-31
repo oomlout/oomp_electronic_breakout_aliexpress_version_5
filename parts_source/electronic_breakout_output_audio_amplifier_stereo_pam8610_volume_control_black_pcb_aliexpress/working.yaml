@@ -1,13 +1,345 @@
+breakout_outline:
+  outer:
+  - - 0
+    - 0
+  - - 35.4
+    - 0
+  - - 35.4
+    - 3
+  - - 40.5
+    - 3
+  - - 40.5
+    - 0
+  - - 44.15
+    - 0
+  - - 44.15
+    - 48
+  - - 0
+    - 48
+  - - 0
+    - 0
 breakout_pcb_height: 48
 breakout_pcb_width: 44.15
+components:
+- item: Speaker terminal
+  marking: Green four-way, -OUTR+ +OUTL-
+  quantity: 1
+  status: unmatched
+- item: Mute socket
+  marking: Short Mute
+  quantity: 1
+  status: unmatched
+- item: DC jack
+  marking: Barrel connector, polarity unknown
+  quantity: 1
+  status: unmatched
+- item: Audio socket
+  marking: IN, 3.5 mm seller claim
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Three DC tails and five exposed audio tabs
+  quantity: 8
+  status: unmatched
+- item: Volume control
+  marking: Green body, metal shaft
+  quantity: 1
+  status: unmatched
+- item: Amplifier
+  marking: PAM logo, exact top code unclear
+  quantity: 1
+  status: unmatched
+- item: Electrolytic capacitor
+  marking: C3
+  quantity: 1
+  status: unmatched
+- item: Diode
+  marking: D1
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: D2
+  quantity: 1
+  status: unmatched
+- item: Loose hardware set
+  marking: Knob, nut and washer
+  quantity: 1
+  status: unmatched
+- item: Chip passives
+  marking: C and R references around amplifier, values unknown
+  status: unmatched
+coordinate_system: Component side facing viewer, speaker block upper left, shaft down.
+  Mounting centres in mm from centre with Y up. Contacts from upper left with Y down.
+corner_radius_mm: 0
 description: Black stereo board with potentiometer, four-way speaker terminal, barrel
   jack, audio jack and mute connector.
-geometry_evidence: Gallery 6 manual dimensions in mm, speaker terminals along upper
-  edge, shaft below excluded. Unspecified measurement error.
+electronics:
+  function: Stereo audio amplifier with volume shaft and mute input.
+  matching_notes: OOMP electronic_connector_terminal_block_5_mm_pitch_through_hole_4_pin_screw_terminal_1x04_p5_mm
+    is close to the estimated 5.14 mm row, but 5 vs 5.08 mm, housing and drills unresolved.
+    White mute shroud near 2.67 mm estimated contact spacing, exact series unknown.
+    Use surveyed locations only.
+  placement_assumption: HW-634 photographed example, no knob or loose fasteners fitted.
+  unknowns: Confirm delivered revision, audio and DC pin functions, output order,
+    amplifier code, isolation, ratings and clearance.
+geometry_evidence:
+  other_features: Two small white discs, near IN and V5, unclassified. D1 shows dark
+    spots behind the audio port, not counted as external signals. Stereo pot joints
+    and capacitor leads are internal. No continuity inferred from their positions.
+  outline: Gallery 6 manual dimensions in mm, speaker terminals along upper edge,
+    shaft below excluded. Unspecified measurement error. Use as a provisional envelope
+    for the D1 / D4 HW-634 pictured on this single listing. D4 front spans about 329
+    by 361 px. Interpret D1 rear rectangular interruption at the audio inlet as a
+    clearance notch, about 5 x 3 mm. Depth and edge finish need sample confirmation.
+    Square corners and 1.6 mm thickness assumed.
+  placement: D4 front face-on rotated in plane. D1 reverse projected from corners
+    with X mirrored. H4 at [490,318] in the raw D1 rear crop next to the shaft is
+    a held-out check against D4 in rear coordinates. Allow 0.95 mm from about 3 px
+    at 0.13 mm/px plus 2.5 px at 0.18 mm/px and corner uncertainty. D4 holes approximately
+    26 px inner diameters or 3.5 mm. Prefer D1 solder joints to raised screw and mute
+    contacts. Audio tab locations estimated on D4. Confirm drill sizes and all edge
+    distances.
+hole_diameter_mm: 3.5
 identity_evidence: Single PAM8610 item. Gallery 6 shows PAM branding, rotary shaft
   opposite four green terminals. Distinct from blue XY-502 six-terminal and green
   PAM8403 layouts.
 intake_queue_id: N154
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Speaker terminal
+    label_edge: top
+    location_basis: D1 HW-634 underside joints, unknown drills.
+    location_only: true
+    marker_mm: 1.4
+    pad1_mm:
+    - 2.82
+    - 3.69
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 5.14
+    ref: J1
+    signals: &id002
+    - OUTR-
+    - OUTR+
+    - OUTL+
+    - OUTL-
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Mute socket
+    label_edge: bottom
+    location_basis: D1 HW-634 underside joints, unknown drills.
+    location_only: true
+    marker_mm: 1.4
+    pad1_mm:
+    - 21.38
+    - 43.49
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.67
+    ref: J2
+    signals:
+    - MUTE1
+    - MUTE2
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 21.62
+    - 11.07
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J3
+    signals:
+    - DC1
+    size_mm:
+    - 1.8
+    - 3.4
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 26.31
+    - 8.24
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J4
+    signals:
+    - DC2
+    size_mm:
+    - 3.4
+    - 1.8
+  - angle: 0
+    direction: 1
+    face: rear
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 26.36
+    - 14.55
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J5
+    signals:
+    - DC3
+    size_mm:
+    - 3.4
+    - 1.8
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 33.68
+    - 4.59
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J6
+    signals:
+    - IN1
+    size_mm: &id001
+    - 2.4
+    - 1.6
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 33.67
+    - 11.24
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J7
+    signals:
+    - IN2
+    size_mm: *id001
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 42.52
+    - 4.02
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J8
+    signals:
+    - IN3
+    size_mm: *id001
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 42.35
+    - 7.56
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J9
+    signals:
+    - IN4
+    size_mm: *id001
+  - angle: 0
+    direction: 1
+    face: front
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 42.4
+    - 13.25
+    pads:
+    - 1
+    pitch_mm: 1.5
+    ref: J10
+    signals:
+    - IN5
+    size_mm: *id001
+  guide_layout: indexed_rows
+  kind: mixed
+  land_location_note: Rear solder spans and exposed front tabs approximated. Copper,
+    slot geometry and plug assignment unknown.
+  mask: Black
+  model_note: Locations only. Fitted connector envelopes, no land patterns or copper.
+  mounting_note: Four bores estimated from HW-634 front.
+  numbering: Local positions, not plug numbers.
+  orientation: Component side, shaft down.
+  pin_descriptions:
+    DC1: DC left tab
+    DC2: DC centre near inlet
+    DC3: DC centre inner tail
+    IN1: IN left upper tab
+    IN2: IN left lower tab
+    IN3: IN right upper tab
+    IN4: IN right middle tab
+    IN5: IN right lower tab
+    MUTE1: Mute pair left
+    MUTE2: Mute pair right
+    OUTL+: Left plus legend
+    OUTL-: Left minus legend
+    OUTR+: Right plus legend
+    OUTR-: Right minus legend
+  pinout_note: Verify HW-634 revision and jack polarity. Joint locations only.
+  placement: Rear joints mirrored to front. Speaker block at upper left.
+  row_order: Speaker and mute left to right. DC and IN by joint.
+  survey:
+  - - Speaker
+    - Right then left
+  - - Mute
+    - Two unverified posts
+  - - Jacks
+    - Tails and tabs only
+  - - Revision
+    - Pictured HW-634
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,23 +355,307 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Flora's Automotive Supplies Store
+mounting_holes:
+- - -19.61
+  - 12.87
+- - 19.1
+  - 4.5
+- - 19.11
+  - -20.49
+- - -19.13
+  - -20.8
 observed_interface:
-  left_to_right:
-  - OUTR-
-  - OUTR+
-  - OUTL+
-  - OUTL-
+  left_to_right: *id002
   reference: Description 1 HW-634 component face, pot down, green terminals at top,
     barrel jack to their right. Provisional for other photos.
 open_questions:
 - Resolve PCB revision and exact IC, hole and terminal centres, board thickness, jack
   polarity, audio contacts, shaft and connector projections. Verify output limits.
 part_number_aliexpress: '1005013550211445'
+photo_metrology:
+  views:
+  - corners_px:
+    - - 389
+      - 689
+    - - 191
+      - 426
+    - - 477
+      - 209
+    - - 677
+      - 469
+    error_px: 3
+    face: front
+    image: D4 HW-634 front 800 x 800
+    option: Single listed PAM8610 two-channel amplifier
+    points_px:
+      H1:
+      - 444
+      - 623
+      H2:
+      - 321
+      - 355
+      H3:
+      - 471
+      - 242
+      H4:
+      - 644
+      - 468
+      INdisc:
+      - 208
+      - 429
+      J1.1:
+      - 399
+      - 654
+      J1.2:
+      - 377
+      - 624
+      J1.3:
+      - 354
+      - 593
+      J1.4:
+      - 330
+      - 561
+      J10.1:
+      - 278
+      - 376
+      J2.1:
+      - 554
+      - 358
+      J2.2:
+      - 543
+      - 343
+      J6.1:
+      - 265
+      - 467
+      J7.1:
+      - 305
+      - 437
+      J8.1:
+      - 222
+      - 417
+      J9.1:
+      - 244
+      - 402
+      V5disc:
+      - 615
+      - 485
+    size_mm:
+    - 44.15
+    - 48
+    source: G6 bare board arrows, D4 rotated to pot down.
+    straight_on: true
+  - bounds_px:
+    - - 494
+      - 667
+    - - 306
+      - 502
+    - - 491
+      - 294
+    - - 683
+      - 450
+    error_px: 2.5
+    face: rear
+    image: D1 HW-634 reverse 800 x 800
+    option: Single listed PAM8610 two-channel amplifier
+    plane:
+      check_mm:
+      - 41.21
+      - 44.8
+      check_px:
+      - 490
+      - 318
+      max_error_mm: 0.95
+      mm:
+      - - 0
+        - 0
+      - - 44.15
+        - 0
+      - - 44.15
+        - 48
+      - - 0
+        - 48
+      px:
+      - - 494
+        - 667
+      - - 306
+        - 502
+      - - 491
+        - 294
+      - - 683
+        - 450
+    points_px:
+      H1:
+      - 360
+      - 465
+      H2:
+      - 558
+      - 566
+      H3:
+      - 656
+      - 453
+      H4:
+      - 490
+      - 318
+      INdisc:
+      - 493
+      - 653
+      J1.1:
+      - 332
+      - 496
+      J1.2:
+      - 354
+      - 515
+      J1.3:
+      - 375
+      - 534
+      J1.4:
+      - 396
+      - 553
+      J2.1:
+      - 565
+      - 388
+      J2.2:
+      - 577
+      - 397
+      J3.1:
+      - 440
+      - 532
+      J4.1:
+      - 449
+      - 562
+      J5.1:
+      - 474
+      - 534
+      V5disc:
+      - 475
+      - 337
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+      J2:
+        axis: x
+        points:
+        - J2.1
+        - J2.2
+    source: G6 nominal size. D4 H4 held out for rear projection.
 seller_manual:
   status: Unverified listing link.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S572ec0eefd05472ab81d54acffcaf99cI.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013550211445.html
+study_geometry:
+  basis: D4 component plane scaled about 0.134 mm per pixel. Approximate envelopes,
+    shaft projection about 17 mm. Heights, bush profile and marker relief illustrative.
+    Omit unattached knob, threads and pin details.
+  boxes:
+  - - Speaker
+    - green
+    - 10.55
+    - 4.2
+    - 0
+    - 20.8
+    - 8.4
+    - 10
+  - - Power
+    - charcoal
+    - 26.5
+    - 7.9
+    - 0
+    - 9.3
+    - 14.5
+    - 11
+  - - Audio
+    - graphite
+    - 37.9
+    - 7.2
+    - 0
+    - 6
+    - 15
+    - 5
+  - - Mute
+    - ivory
+    - 23.15
+    - 43.5
+    - 0
+    - 7.6
+    - 6
+    - 6
+  - - Pot
+    - green
+    - 13.6
+    - 43.6
+    - 0
+    - 9.8
+    - 9
+    - 10
+  - - PowerIC
+    - charcoal
+    - 10.1
+    - 25.1
+    - 0
+    - 6.1
+    - 6.1
+    - 1.1
+  - - Diode
+    - graphite
+    - 26.4
+    - 21
+    - 0
+    - 2.8
+    - 6
+    - 2.3
+  - - Indicator
+    - ivory
+    - 22.4
+    - 29
+    - 0
+    - 1.7
+    - 3.3
+    - 1
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Reservoir
+    - charcoal
+    - 33.75
+    - 33.1
+    - 0
+    - 8.2
+    - 20
+  shafts:
+  - - Bushing
+    - silver
+    - 13.6
+    - 54.5
+    - 5
+    - 3.5
+    - 6.4
+  - - Shaft
+    - silver
+    - 13.6
+    - 65
+    - 5
+    - 3
+    - 10.5
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Flora's Automotive Supplies Store. Single PAM8610 listing. Six live gallery and
+    fourteen description image identifiers match the saved capture. Specifications
+    give no outline. Seller says FR-4, 3.5 mm input, stereo amplifier with loose knob,
+    washer and nut.
+  - D1 and D4 HW-634 front show -OUTR+ +OUTL-, IN, V5, Short Mute and four holes.
+    Use D1 HW-634 rear with this front. G6 and D12 give matching overall outline and
+    port arrangement. G5 V0.0.3 and D5 different notch or via pattern retained as
+    comparisons only. Check the shipped revision.
+  - Capacitor C3 and PAM-marked IC visible. The 2200 uF 25 V print is on G5 and cannot
+    establish the fitted rating on HW-634. Power, polarity, jack switching and speaker
+    wiring unverified.
+  option: Single listed PAM8610 two-channel amplifier
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -55,6 +671,7 @@ taxonomy_6: stereo
 taxonomy_7: pam8610
 taxonomy_8: volume_control
 taxonomy_9: black_pcb
+thickness_mm: 1.6
 title: PAM8610 stereo amplifier with volume control
 variant: Single listed PAM8610 two-channel amplifier
 webpage_aliexpress: https://www.aliexpress.com/item/1005013550211445.html

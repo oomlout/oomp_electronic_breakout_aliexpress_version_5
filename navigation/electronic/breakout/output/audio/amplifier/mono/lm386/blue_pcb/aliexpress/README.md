@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
 **[LM386 mono amplifier module](../../../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_mono_lm386_blue_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+41.0 × 13.7 mm · Listing only
 
 Listing only
 

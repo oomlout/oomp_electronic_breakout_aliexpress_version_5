@@ -25,8 +25,6 @@ Dimensions are in millimetres. The outlines show the PCB. Knobs, terminals and o
 
 **Assumed connector pitch in 24 of 125 studies.** Look for “Provisional scale” on their drawings. Measure the actual board before cutting or drilling.
 
-[Print the A4 dimension book](presentation/dimensions.pdf) · [Regenerate the catalogue](README_AI.md#catalogue-maintenance)
-
 ## Parts
 
 Open a board folder for its pin guide, bill of materials and editable files. The inventory distinguishes confirmed catalogue matches from candidates and unidentified parts.

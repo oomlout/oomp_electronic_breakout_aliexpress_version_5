@@ -13,33 +13,31 @@ webpage_aliexpress: https://www.aliexpress.com/item/1005013819198874.html
 part_number_aliexpress: '1005013819198874'
 sources:
   listing: https://www.aliexpress.com/item/1005013819198874.html
-title: "SSD1351 128 \xD7 128 RGB OLED module"
-description: Blue 1.5-inch display carrier with two seven-contact SPI interfaces,
-  a panel ribbon and four corner standoffs.
+title: SSD1351 128 × 128 RGB OLED module
+description: Blue 1.5-inch display carrier with two seven-contact SPI interfaces, a panel ribbon and four corner
+  standoffs.
 variant: As Shown
-identity_evidence: "AS62 CE Store As Shown. G2 shows 1.5inch RGB OLED Module and a\
-  \ flex marked SSD1351U3. G6 and seller PDF identify SSD1351. Paired seven-way connections\
-  \ and square RGB panel distinguish the I\xB2C SH1106 and SSD1306 boards."
+identity_evidence: AS62 CE Store As Shown. G2 shows 1.5inch RGB OLED Module and a flex marked SSD1351U3. G6
+  and seller PDF identify SSD1351. Paired seven-way connections and square RGB panel distinguish the I²C SH1106
+  and SSD1306 boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005013819198874'
   store: AS62 CE Store
   selected_variant: As Shown
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Linked PDF saved separately through the listing.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description. Linked
+    PDF saved separately through the listing.
   observations:
-  - G2 rear view with title at top. Both left socket and right holes read VCC, GND,
-    DIN, CLK, CS, DC, RST downwards. Mode table pairs BS 1 with three-wire SPI and
-    DC to GND, BS 0 with four-wire SPI and DC signal.
-  - Panel tail passes through an inset along the lower edge between two projecting
-    corners. G5/G6 show four screws and spacers. Seller lists only one module in package
-    contents.
+  - G2 rear view with title at top. Both left socket and right holes read VCC, GND, DIN, CLK, CS, DC, RST downwards.
+    Mode table pairs BS 1 with three-wire SPI and DC to GND, BS 0 with four-wire SPI and DC signal.
+  - Panel tail passes through an inset along the lower edge between two projecting corners. G5/G6 show four
+    screws and spacers. Seller lists only one module in package contents.
   conflicts:
-  - Generic category says Individual LEDS. Module photos and PDF agree on a 128 by
-    128 RGB OLED. Seller warns that batches vary.
+  - Generic category says Individual LEDS. Module photos and PDF agree on a 128 by 128 RGB OLED. Seller warns
+    that batches vary.
 open_questions:
-- Measure outline including ribbon relief, panel and fasteners, connector pitches
-  and heights. Confirm BS link, shared signals, cable inclusion and supply levels.
+- Measure outline including ribbon relief, panel and fasteners, connector pitches and heights. Confirm BS link,
+  shared signals, cable inclusion and supply levels.
 observed_interface:
   reference: G2 rear, title upright, both rows top down
   left_socket:
@@ -60,5 +58,613 @@ observed_interface:
   - RST
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sa115d6313dac4b90bce62188941b73cfg.pdf
-  status: "Two pages. Page 1 confirms SSD1351 and 128 \xD7 128 RGB, describes SPI\
-    \ as typical. No mechanical drawing."
+  status: Two pages. Page 1 confirms SSD1351 and 128 × 128 RGB, describes SPI as typical. No mechanical drawing.
+study_review:
+  checked: '2026-12-31'
+  option: As Shown
+  evidence:
+  - AS62 CE Store As Shown. G2 S493b7393668 circuitry side, G5 S0caa07b5778 display, G6 Sa7503e1df5f. Seller
+    PDF same link. 128 square SSD1351 and SPI. Generic LED category rejected. D4 repeats G2. Cable shown but
+    not promised.
+supplementary_reviews:
+- checked: '2026-12-31'
+  primary: https://www.aliexpress.com/item/1005013819198874.html
+  option: As Shown
+  question: Panel and host contacts
+  sources:
+  - url: https://files.waveshare.com/upload/a/a3/1.5inch_RGB_OLED_Module_Schematic.pdf
+    status: matched
+    match: Waveshare 1.5inch RGB OLED Module schematic, same BS mode, two 7P headers, boost, panel count and
+      interface.
+    finding: U3 has 30 connections, J1 PH2.0, P1 reverse numbering, U2 SX1308, U1 RT9193-33.
+    use: Contact count and possible component types. Flex orientation not verified.
+  next_check: Verify panel contacts and regulator codes.
+- checked: '2026-12-31'
+  primary: https://www.aliexpress.com/item/1005013819198874.html
+  option: As Shown
+  question: PCB extent
+  sources:
+  - url: https://www.waveshare.com/product/displays/oled/1.5inch-rgb-oled-module.htm
+    status: matched
+    match: Waveshare RGB module specification indexed for 128 square 3/4-wire SPI. Direct catalog page unavailable.
+    finding: Indexed 44.5 x 37.0. G2 486 x 409 pixels gives 44.5 x 37.45 by aspect, seven PH2.0 tails and 2.54
+      row corroborate.
+    use: Nominal dimensions checked on registered PCB.
+  next_check: Check screw pattern and actual relief.
+components:
+- item: Socket
+  marking: PH type 7P
+  quantity: 1
+  status: unmatched
+- item: Header
+  marking: Seven bare holes
+  quantity: 1
+  status: unmatched
+- item: Panel socket
+  marking: Thirty flex tails
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Two tabs each socket and BS trio
+  quantity: 7
+  status: unmatched
+- item: Panel
+  marking: SSD1351U3
+  quantity: 1
+  status: unmatched
+- item: Boost
+  marking: Six leads and inductor
+  quantity: 1
+  status: unmatched
+- item: Regulator
+  marking: Five leads
+  quantity: 1
+  status: unmatched
+- item: Spacers
+  marking: Brass hex
+  quantity: 4
+  status: unmatched
+breakout_pcb_width: 44.5
+breakout_pcb_height: 37
+corner_radius_mm: 0
+thickness_mm: 1.6
+mounting_holes:
+- - -20.15
+  - 16.28
+- - 20.15
+  - 16.28
+- - -20.06
+  - -16.16
+- - 20.15
+  - -16.33
+geometry_evidence: G2 native bounds and nominal Waveshare equivalent. Fastener centres only. Assume M2 clearance
+  from hex width, hidden bore unmeasured. Relief from side shoulders, centre hidden by flex. Assume thickness
+  1.6.
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres relative to centre, Y up.
+hole_diameter_mm: 2.2
+electronics:
+  function: Blue 1.5-inch display carrier with two seven-contact SPI interfaces, a panel ribbon and four corner
+    standoffs.
+  placement_assumption: Component face is G2 rear of screen. Title upright, cable left.
+  matching_notes: BS appears linked to 0, 4-SPI DC signal. At 1 use 3-SPI per silk. Panel numbers local.
+  unknowns: Verify BS, screw bores and flex orientation.
+interface:
+  kind: mixed
+  mask: Blue
+  orientation: Component face is G2 rear of screen. Title upright, cable left.
+  numbering: Local positions in physical order.
+  row_order: Socket then holes down. Tabs, mode, then flex across.
+  placement: Component face is G2 rear of screen. Title upright, cable left.
+  mounting_note: Four occupied standoffs, drills estimates only.
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  pinout_note: Verify BS, screw bores and flex orientation.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_7
+    inventory_item: Socket
+    location_only: true
+    location_basis: G2 exposed centres
+    face: front
+    pad1_mm:
+    - 7.46
+    - 12.38
+    pitch_mm: 2
+    marker_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    signals:
+    - VCC1
+    - GND1
+    - DIN1
+    - CLK1
+    - CS1
+    - DC1
+    - RST1
+    label_edge: left
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_7
+    inventory_item: Header
+    location_only: true
+    location_basis: G2 exposed centres
+    face: front
+    pad1_mm:
+    - 42.58
+    - 10.88
+    pitch_mm: 2.54
+    marker_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    signals:
+    - VCC2
+    - GND2
+    - DIN2
+    - CLK2
+    - CS2
+    - DC2
+    - RST2
+    label_edge: right
+  - ref: J3
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1.8
+    size_mm:
+    - 1.8
+    - 1.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 2.14
+    - 9.25
+    pads:
+    - 1
+    signals:
+    - SA
+    label_edge: bottom
+  - ref: J4
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1.8
+    size_mm:
+    - 1.8
+    - 1.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 2.14
+    - 27.5
+    pads:
+    - 1
+    signals:
+    - SB
+    label_edge: bottom
+  - ref: J5
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1.8
+    size_mm:
+    - 1.8
+    - 1.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 11.9
+    - 25.1
+    pads:
+    - 1
+    signals:
+    - FA
+    label_edge: bottom
+  - ref: J6
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 1.8
+    size_mm:
+    - 1.8
+    - 1.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 32.6
+    - 25.1
+    pads:
+    - 1
+    signals:
+    - FB
+    label_edge: bottom
+  - ref: J7
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 0.8
+    size_mm:
+    - 0.8
+    - 0.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 24.42
+    - 7.6
+    pads:
+    - 1
+    signals:
+    - B0
+    label_edge: top
+  - ref: J8
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 0.8
+    size_mm:
+    - 0.8
+    - 0.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 25.62
+    - 7.6
+    pads:
+    - 1
+    signals:
+    - BS
+    label_edge: top
+  - ref: J9
+    family: solder_land
+    location_only: true
+    outline: rect
+    id: study_solder_land
+    pitch_mm: 0.8
+    size_mm:
+    - 0.8
+    - 0.8
+    angle: 0
+    direction: 1
+    pad1_mm:
+    - 26.82
+    - 7.6
+    pads:
+    - 1
+    signals:
+    - B1
+    label_edge: top
+  - ref: J10
+    family: contact_row
+    id: study_contact_row_30
+    inventory_item: Panel socket
+    location_only: true
+    location_basis: G2 x307 to 467. Flex fingers and rear solder tails.
+    face: front
+    pad1_mm:
+    - 15
+    - 21.68
+    pitch_mm: 0.5
+    marker_mm: 0.31
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+    - 26
+    - 27
+    - 28
+    - 29
+    - 30
+    signals:
+    - F1
+    - F2
+    - F3
+    - F4
+    - F5
+    - F6
+    - F7
+    - F8
+    - F9
+    - F10
+    - F11
+    - F12
+    - F13
+    - F14
+    - F15
+    - F16
+    - F17
+    - F18
+    - F19
+    - F20
+    - F21
+    - F22
+    - F23
+    - F24
+    - F25
+    - F26
+    - F27
+    - F28
+    - F29
+    - F30
+    label_edge: bottom
+  pin_descriptions:
+    VCC1: Supply
+    GND1: Ground
+    DIN1: Serial data in
+    CLK1: SPI clock
+    CS1: Chip select
+    DC1: Data command
+    RST1: Reset
+    VCC2: Supply
+    GND2: Ground
+    DIN2: Serial data in
+    CLK2: SPI clock
+    CS2: Chip select
+    DC2: Data command
+    RST2: Reset
+    SA: Cable tab top
+    SB: Cable tab bottom
+    FA: Panel tab left
+    FB: Panel tab right
+    B0: BS four wire side
+    BS: SPI mode select
+    B1: BS three wire side
+    F1: Panel 1 unverified
+    F2: Panel 2 unverified
+    F3: Panel 3 unverified
+    F4: Panel 4 unverified
+    F5: Panel 5 unverified
+    F6: Panel 6 unverified
+    F7: Panel 7 unverified
+    F8: Panel 8 unverified
+    F9: Panel 9 unverified
+    F10: Panel 10 unverified
+    F11: Panel 11 unverified
+    F12: Panel 12 unverified
+    F13: Panel 13 unverified
+    F14: Panel 14 unverified
+    F15: Panel 15 unverified
+    F16: Panel 16 unverified
+    F17: Panel 17 unverified
+    F18: Panel 18 unverified
+    F19: Panel 19 unverified
+    F20: Panel 20 unverified
+    F21: Panel 21 unverified
+    F22: Panel 22 unverified
+    F23: Panel 23 unverified
+    F24: Panel 24 unverified
+    F25: Panel 25 unverified
+    F26: Panel 26 unverified
+    F27: Panel 27 unverified
+    F28: Panel 28 unverified
+    F29: Panel 29 unverified
+    F30: Panel 30 unverified
+  survey:
+  - - OLED
+    - 128 square
+  - - Link
+    - BS
+  - - Interface
+    - SPI
+  - - Panel
+    - 30 tails
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  detail_refs:
+  - J10
+  detail_title: Panel tail row
+  pin_names:
+    VCC1: VCC
+    GND1: GND
+    DIN1: DIN
+    CLK1: CLK
+    CS1: CS
+    DC1: DC
+    RST1: RST
+    VCC2: VCC
+    GND2: GND
+    DIN2: DIN
+    CLK2: CLK
+    CS2: CS
+    DC2: DC
+    RST2: RST
+  land_location_note: G2 x167 cable tabs, x274 500 flex tabs, x411 424 437 BS. Approximate pad extents.
+study_geometry:
+  contact_relief_mm: 0.04
+  basis: Approximate component centres and envelopes from the cited views. Heights and contact markers illustrative
+    only.
+  boxes:
+  - - Socket
+    - ivory
+    - 3.1
+    - 18.45
+    - 0
+    - 6.2
+    - 18.6
+    - 6
+  - - FPC
+    - ivory
+    - 22.25
+    - 24.6
+    - 0
+    - 18.6
+    - 6
+    - 2
+  - - Boost
+    - charcoal
+    - 19
+    - 13
+    - 0
+    - 1.7
+    - 3
+    - 1
+  - - L
+    - charcoal
+    - 23.7
+    - 13.2
+    - 0
+    - 3.4
+    - 3.4
+    - 2
+  - - Reg
+    - charcoal
+    - 34.9
+    - 7.7
+    - 0
+    - 1.6
+    - 3
+    - 1
+  - - Panel
+    - charcoal
+    - 22.25
+    - 17.9
+    - -4
+    - 33.9
+    - 34.5
+    - 2.4
+breakout_outline:
+  outer:
+  - - 0
+    - 1
+  - - 1
+    - 0
+  - - 43.5
+    - 0
+  - - 44.5
+    - 1
+  - - 44.5
+    - 36
+  - - 43.5
+    - 37
+  - - 39
+    - 37
+  - - 37.9
+    - 36.4
+  - - 37.2
+    - 34.9
+  - - 7.2
+    - 34.9
+  - - 6.6
+    - 36.4
+  - - 5.5
+    - 37
+  - - 1
+    - 37
+  - - 0
+    - 36
+photo_metrology:
+  views:
+  - image: G2 800
+    source: Nominal module size verified against both row lengths. Screen rear treated as component front.
+    option: As Shown
+    face: front
+    straight_on: true
+    bounds_px:
+    - 144
+    - 204
+    - 630
+    - 613
+    error_px: 4
+    points_px:
+      H1:
+      - 166
+      - 229
+      H2:
+      - 609
+      - 229
+      H3:
+      - 167
+      - 587
+      H4:
+      - 609
+      - 589
+      J1.1:
+      - 225
+      - 341
+      J1.2:
+      - 225
+      - 363
+      J1.3:
+      - 225
+      - 385
+      J1.4:
+      - 225
+      - 408
+      J1.5:
+      - 225
+      - 430
+      J1.6:
+      - 225
+      - 452
+      J1.7:
+      - 225
+      - 475
+      J2.1:
+      - 609
+      - 324
+      J2.2:
+      - 609
+      - 352
+      J2.3:
+      - 609
+      - 381
+      J2.4:
+      - 609
+      - 409
+      J2.5:
+      - 609
+      - 437
+      J2.6:
+      - 609
+      - 465
+      J2.7:
+      - 609
+      - 494
+    size_mm:
+    - 44.5
+    - 37

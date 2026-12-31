@@ -1,13 +1,403 @@
+breakout_outline:
+  outer:
+  - - 0.0
+    - 0.0
+  - - 64.67
+    - 0.0
+  - - 66.47
+    - 1.8
+  - - 66.47
+    - 13.24
+  - - 68.8
+    - 15.58
+  - - 68.8
+    - 48.74
+  - - 66.37
+    - 51.28
+  - - 66.37
+    - 53.4
+  - - 0.0
+    - 53.4
 breakout_pcb_height: 53.4
 breakout_pcb_width: 68.8
+components:
+- item: Header
+  marking: Rear 8 8 6 6
+  quantity: 4
+  status: unmatched
+- item: Sockets
+  marking: Front 8 8 6 6 and two five position strips
+  quantity: 6
+  status: unmatched
+- item: ICSP
+  marking: 2 by 3 unpopulated
+  quantity: 1
+  status: unmatched
+- item: Buttons
+  marking: RESET and S1
+  quantity: 2
+  status: unmatched
+- item: Indicators
+  marking: LED1 LED2
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: R1 R2 axial
+  quantity: 2
+  status: unmatched
+- item: SOIC
+  marking: 14 lands
+  quantity: 1
+  status: unmatched
+- item: Breadboard
+  marking: SYB-170 loose
+  quantity: 1
+  status: unmatched
+- item: Matrix
+  marking: Plated holes with linked rails
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Blue Uno-format prototyping shield with a plated grid, SOIC pads, reset
   and user buttons, and a separate SYB-170 breadboard.
-geometry_evidence: G5 arrows across bare extremities, Digital I/O at top. Two larger
-  holes by LED1 and right projection. No tolerance stated. Exclude breadboard.
+electronics:
+  function: Blue Uno-format prototyping shield with a plated grid, SOIC pads, reset
+    and user buttons, and a separate SYB-170 breadboard.
+  matching_notes: Rear pins and front sockets are separate. Verify power order and
+    continuity.
+  placement_assumption: Digital above. RESET lower left.
+  unknowns: Grid routing and pass-through alignment need review.
+geometry_evidence: G5 bounds 100 160 750 664 at 800 square. Nominal arrows, no tolerance.
+  Hole centres 248 185 and 733 331, diameters about 30 px. Grid 24.2 px suggests 2.54
+  mm. Thickness 1.6 assumed.
+hole_diameter_mm: 3.2
 identity_evidence: Single pictured kit. G5 shows Prototype Shield silk and asymmetric
   right edge. G7 confirms rear grid. Unlike the data logger, sensor and screw shields
   this has a large prototyping field with linked rows.
 intake_queue_id: N217
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Header
+    label_edge: top
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 23.71
+    - 2.54
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - P11
+    - P12
+    - P13
+    - P14
+    - P15
+    - P16
+    - P17
+    - P18
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Sockets
+    label_edge: top
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 23.71
+    - 5.83
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - S11
+    - S12
+    - S13
+    - S14
+    - S15
+    - S16
+    - S17
+    - S18
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Header
+    label_edge: top
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 45.83
+    - 2.54
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - P21
+    - P22
+    - P23
+    - P24
+    - P25
+    - P26
+    - P27
+    - P28
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Sockets
+    label_edge: top
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 45.83
+    - 5.83
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - S21
+    - S22
+    - S23
+    - S24
+    - S25
+    - S26
+    - S27
+    - S28
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 32.92
+    - 51.07
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J5
+    signals:
+    - P31
+    - P32
+    - P33
+    - P34
+    - P35
+    - P36
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Sockets
+    label_edge: bottom
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 32.92
+    - 47.78
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J6
+    signals:
+    - S31
+    - S32
+    - S33
+    - S34
+    - S35
+    - S36
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 50.81
+    - 51.07
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J7
+    signals:
+    - P41
+    - P42
+    - P43
+    - P44
+    - P45
+    - P46
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Sockets
+    label_edge: bottom
+    location_basis: G5 rear tails. G3 offset solder row. Classic Uno order provisional.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 50.81
+    - 47.78
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J8
+    signals:
+    - S41
+    - S42
+    - S43
+    - S44
+    - S45
+    - S46
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Two bores. Verify edge clearance.
+  numbering: Local positions in physical order.
+  orientation: Digital above. RESET lower left.
+  pin_descriptions:
+    P11: Pin analog reference
+    P12: Pin ground
+    P13: Pin digital 13
+    P14: Pin digital 12
+    P15: Pin digital 11
+    P16: Pin digital 10
+    P17: Pin digital 9
+    P18: Pin digital 8
+    P21: Pin digital 7
+    P22: Pin digital 6
+    P23: Pin digital 5
+    P24: Pin digital 4
+    P25: Pin digital 3
+    P26: Pin digital 2
+    P27: Pin digital 1
+    P28: Pin digital 0
+    P31: Pin reset
+    P32: Pin 3V3 rail
+    P33: Pin 5V rail
+    P34: Pin ground
+    P35: Pin ground
+    P36: Pin VIN rail
+    P41: Pin analog 0
+    P42: Pin analog 1
+    P43: Pin analog 2
+    P44: Pin analog 3
+    P45: Pin analog 4
+    P46: Pin analog 5
+    S11: Socket analog reference
+    S12: Socket ground
+    S13: Socket digital 13
+    S14: Socket digital 12
+    S15: Socket digital 11
+    S16: Socket digital 10
+    S17: Socket digital 9
+    S18: Socket digital 8
+    S21: Socket digital 7
+    S22: Socket digital 6
+    S23: Socket digital 5
+    S24: Socket digital 4
+    S25: Socket digital 3
+    S26: Socket digital 2
+    S27: Socket digital 1
+    S28: Socket digital 0
+    S31: Socket reset
+    S32: Socket 3V3 rail
+    S33: Socket 5V rail
+    S34: Socket ground
+    S35: Socket ground
+    S36: Socket VIN rail
+    S41: Socket analog 0
+    S42: Socket analog 1
+    S43: Socket analog 2
+    S44: Socket analog 3
+    S45: Socket analog 4
+    S46: Socket analog 5
+  pinout_note: Grid routing and pass-through alignment need review.
+  placement: Digital above. RESET lower left.
+  row_order: Pairs of pins and sockets left to right.
+  survey:
+  - - Shield
+    - Uno
+  - - Grid
+    - Approx 2.54
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -26,15 +416,101 @@ listing_review:
     and description. Linked PDF saved separately through the listing. Enlarged gallery
     photographs saved individually via browser.
   store: CLT IT Store
+mounting_holes:
+- - -18.73
+  - 24.05
+- - 32.6
+  - 8.59
 open_questions:
 - Check both faces for separate header and socket positions, copper links across the
   field, outline steps, bore locations and stacking clearances.
+- Provide separate grid artwork and connector legend. Verify continuity, additional
+  sites and SOIC numbering before use.
 part_number_aliexpress: '1005010572780782'
+prototype_field:
+  columns: 23
+  first_column_by_row:
+  - 6
+  - 5
+  - 5
+  - 5
+  - 2
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  links:
+  - Columns 11 to 20 each join rows 4-6 and separately 9-11
+  - Row 1 columns 12-23. Row 14 columns 12-23. Check end pads.
+  - GND row 7 and 5V row 8 columns 11-22
+  origin_px:
+  - 127
+  - 258
+  other_sites:
+  - ICSP starts square 127,209. Two rows of three.
+  - SOIC seven each at x129 to 202, y276 and 343. Check pin 1 dot.
+  - 5V socket and GND socket x688 y281 and 453 down, five each. Raised openings.
+  - Right five linked holes x733 y464 down, three holes x704 y379 down. Capacitor
+    pairs upper and lower right.
+  - LED and S1 auxiliary holes near 288,225 and 241,601.
+  rows: 14
+  source: G5 800 square, pixel starts and pitch 24.2 px. G3 rear confirms exposed
+    links. Rows counted down, columns from left. Verify hidden traces.
 seller_manual:
   status: Generic integrated circuit module document, excluded.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S0ccaab6aa767402882a733114b56edcb6.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005010572780782.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - RESET
+    - charcoal
+    - 4.8
+    - 49.8
+    - 0
+    - 6
+    - 6
+    - 4
+  - - S1
+    - charcoal
+    - 22.9
+    - 49.8
+    - 0
+    - 6
+    - 6
+    - 4
+  - - LED1
+    - ivory
+    - 19.9
+    - 2.9
+    - 0
+    - 4
+    - 4
+    - 5
+  - - LED2
+    - ivory
+    - 14.8
+    - 50.5
+    - 0
+    - 4
+    - 4
+    - 5
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - CLT IT Store single ProtoShield and SYB-170. Live D7 to D9 S30209b2e064, S8604194b6ad,
+    S29e58deb88e. G5 S8d7f9d8f1e1 top dimensions. G3 S41ed5ba4541 and G4 Sfbfa1988d32
+    distinguish underside pins and offset raised sockets. G7 S32b77f716bb both faces,
+    separate breadboard. Generic EGBO regulator fields and generic PDF excluded.
+  option: Single pictured module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -50,6 +526,7 @@ taxonomy_6: uno_shield
 taxonomy_7: mini_breadboard
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: Uno ProtoShield with mini breadboard
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005010572780782.html

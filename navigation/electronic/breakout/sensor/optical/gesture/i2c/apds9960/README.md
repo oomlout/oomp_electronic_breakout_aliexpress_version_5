@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [GY-9960 APDS-9960 gesture sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](gy_9960/purple_pcb/aliexpress/) | Listing only |
+|  | [GY-9960 APDS-9960 gesture sensor](../../../../../../../../config/part_details/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress/working.yaml)<br>15.24 × 19.5 mm · [Record](gy_9960/purple_pcb/aliexpress/) | Listing only |

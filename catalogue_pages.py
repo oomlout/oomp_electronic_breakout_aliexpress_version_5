@@ -14,7 +14,6 @@ def landing(root, boards):
     status=Counter(row.status for row in boards)
     complete=status["Interface study"]
     provisional = sum(r.status == "Interface study" and bool(provisional_label(r.data)) for r in boards)
-    drawings=sum("Dimensions" in r.files and r.status!="Rebuild needed" for r in boards)
     text=["# AliExpress breakout boards",NOTICE,"## Summary",
           "Compare PCB outlines, find a connector pin and check whether a board will fit an enclosure. "
           "Each study pairs printable drawings with a KiCad interface model and STEP geometry.",
@@ -46,8 +45,6 @@ def landing(root, boards):
         text.insert(text.index("## Parts"),
                     f"**Assumed connector pitch in {provisional} of {complete} studies.** "
                     "Look for “Provisional scale” on their drawings. Measure the actual board before cutting or drilling.")
-    if drawings and (root/"presentation/dimensions.pdf").is_file():
-        text.insert(text.index("## Parts"),"[Print the A4 dimension book](presentation/dimensions.pdf) · [Regenerate the catalogue](README_AI.md#catalogue-maintenance)")
     return "\n\n".join(text)
 
 
@@ -55,8 +52,8 @@ def gallery_page(root,boards):
     base=root/"presentation"
     lines=["# Board drawings",NOTICE,
            "[Catalogue](../navigation/) · [Project overview](../) · [Generation instructions](../README_AI.md#catalogue-maintenance)"]
-    resources=[f"[{name}]({file})" for name,file in (("Print all dimensions","dimensions.pdf"),
-               ("Blender scene","catalogue.blend"),("Full render","catalogue.png")) if (base/file).is_file()]
+    resources=[f"[{name}]({file})" for name,file in (("Blender scene","catalogue.blend"),
+               ("Full render","catalogue.png")) if (base/file).is_file()]
     if resources:
         lines.append(" · ".join(resources))
     lines.append("Select a model to open its board folder. Select the full drawing below it for the A4 PDF. "
@@ -81,12 +78,12 @@ def maintenance(boards):
         "A current source hash alone does not verify the CAD or physical part.",
         "| Command from the checkout | Result |\n| --- | --- |\n"
         "| `action_generate_navigation.bat` | Rebuild the taxonomy tree, leaf IDs and [machine index](navigation/catalogue.json). |\n"
-        "| `action_documentation_regenerate.bat` | Refresh the bookmarked dimension book, navigation, drawing gallery and paired READMEs. |\n"
+        "| `action_documentation_regenerate.bat` | Refresh navigation, drawing gallery and paired READMEs. |\n"
         "| `action_documentation_regenerate_all.bat` | Also export the example KiCad boards and render the packed Blender scene. |\n"
         "| `py -3.12 action_documentation.py --preview` | Render a draft in `build/gallery/` without replacing published graphics. |",
         "The [scene layout](tools/catalogue_layout.py) selects four folders. The [Blender script](tools/render_catalogue.py) places true-scale KiCad meshes on reduced images of their complete A4 drawings. "
         "The printed scale applies to the PDF at 100%, never the scene. Set `BLENDER_EXE` for a different Blender 5 executable and `KICAD_ROOT` for the KiCad installation. "
-        "Only the full command updates the scene. Refresh the book after changes to drawings.",
+        "Only the full command updates the scene. Refresh the gallery after changes to drawings.",
         "The human and AI pages use generated markers. Keep manual notes outside them. The navigation tree belongs to the generator. "
         "The [OOBB README guidelines](https://github.com/oomlout/oomlout_oobb_version_5/blob/main/README_GUIDELINES.md) govern the public pages.",
         "For unresolved studies see the [queue report](report/terra_studies.md) and "

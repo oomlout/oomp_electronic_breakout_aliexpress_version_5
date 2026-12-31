@@ -1,9 +1,155 @@
+breakout_pcb_height: 49.0
+breakout_pcb_width: 61.5
+components:
+- item: Audio input contacts
+  marking: IN-R GND IN-L
+  quantity: 3
+  status: unmatched
+- item: Power and speaker contacts
+  marking: R+ R− VCC GND L+ L−
+  quantity: 6
+  status: unmatched
+- item: Audio jack
+  marking: 3.5 mm claimed; internal contacts unverified
+  quantity: 1
+  status: unmatched
+- item: Volume potentiometer
+  marking: Switched shaft
+  quantity: 1
+  status: unmatched
+- item: Amplifier IC
+  marking: TPA3116D2 per seller; package obscured
+  quantity: 1
+  status: unmatched
+- item: Inductors
+  marking: '100'
+  quantity: 4
+  status: unmatched
+- item: Mounting holes
+  marking: Corners
+  quantity: 4
+  status: unmatched
+coordinate_system: Component face, jack and shaft left, six-contact terminal right.
+  Contacts X right Y down from upper-left; holes X right Y up from centre.
+corner_radius_mm: 0
 description: Blue stereo amplifier module with switched volume control, audio jack
   and separate input and power/speaker terminal blocks.
+electronics:
+  conflict: Some gallery views show heatsink and others exposed chip; fitted thermal
+    assembly uncertain.
+  function: Stereo audio amplifier advertised as TPA3116D2 with volume and switch.
+  unknowns: IC marking, supply and speaker limits, exact audio-jack contact assignment
+    require verification.
+geometry_evidence:
+  basis: Gallery 4 near-straight photo shows five intervals on six-contact terminal
+    approximately 105 pixels across a 254 x 202 pixel PCB. Assuming 5.08 mm pitch
+    yields approximately 61.5 x 49 mm PCB; seller claims 63 x 51 mm overall but datum
+    unclear. Holes estimated 3 mm inset; contact centres from image. Terminal, heatsink,
+    jack and shaft envelopes illustrative.
+  uncertainty: Verify terminal pitch, PCB and hole dimensions, jack and shaft projections,
+    and fitted heatsink on sample.
+hole_diameter_mm: 3.0
 identity_evidence: Single listing. Gallery 3 reads XY-502 and shows three and six
   terminal solder rows, gallery 4 confirms this layout with four inductors marked
   100. Distinct from the PAM8403 volume board.
 intake_queue_id: N145
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Audio input contacts
+    label_edge: left
+    location_basis: Near-straight photo with assumed 5.08 mm terminal pitch; rear
+      labels mirrored.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 2.5
+    - 18.4
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 5.08
+    ref: J1
+    signals:
+    - IN_R
+    - IN_GND
+    - IN_L
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Power and speaker contacts
+    label_edge: right
+    location_basis: Near-straight photo with assumed 5.08 mm terminal pitch; rear
+      labels mirrored.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 59
+    - 11.1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 5.08
+    ref: J2
+    signals:
+    - R_POS
+    - R_NEG
+    - VCC
+    - GND
+    - L_POS
+    - L_NEG
+  kind: mixed
+  mask: Blue
+  model_note: Heatsink, terminal, jack and shaft envelopes illustrative; jack internals
+    omitted.
+  mounting_note: Four photo-estimated holes.
+  numbering: Terminal groups top to bottom, rear labels mirrored to front.
+  orientation: Component face, input jack and shaft left, output terminal right.
+  pin_descriptions:
+    GND: DC power return marking.
+    IN_GND: Audio input ground marking; continuity unverified.
+    IN_L: Left audio input marking.
+    IN_R: Right audio input marking.
+    L_NEG: Left speaker negative marking; output topology unverified.
+    L_POS: Left speaker positive marking; output topology unverified.
+    R_NEG: Right speaker negative marking; output topology unverified.
+    R_POS: Right speaker positive marking; output topology unverified.
+    VCC: DC power input positive marking; operating limits unverified.
+  pin_names:
+    GND: GND
+    IN_GND: GND
+    IN_L: IN-L
+    IN_R: IN-R
+    L_NEG: L−
+    L_POS: L+
+    R_NEG: R−
+    R_POS: R+
+    VCC: VCC
+  pinout_note: Verify terminal polarity, class-D outputs and supply limits.
+  placement: Location markers approximate; terminal mounting geometry unverified.
+  row_order: IN-R GND IN-L; R+ R− VCC GND L+ L−.
+  survey:
+  - - Function
+    - Stereo audio amplifier
+  - - IC
+    - TPA3116D2 seller claim
+  - - Inputs
+    - Audio jack and three terminals
+  - - Outputs
+    - Speaker and power terminals
+  - - Geometry
+    - Photo-scaled provisional
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -21,6 +167,15 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Super Electric modules Market
+mounting_holes:
+- - -27.8
+  - 21.5
+- - 27.8
+  - 21.5
+- - -27.8
+  - -21.5
+- - 27.8
+  - -21.5
 observed_interface:
   left:
   - R+
@@ -43,6 +198,64 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd7dcbe5f887641698158edd7328d7956y.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005013559316663.html
+study_geometry:
+  basis: Component envelopes estimated from photo; shaft extension and heatsink height
+    illustrative.
+  boxes:
+  - - InputTerminal
+    - blue
+    - 3.5
+    - 23.5
+    - 0
+    - 7
+    - 15.2
+    - 9
+  - - OutputTerminal
+    - blue
+    - 58
+    - 23.8
+    - 0
+    - 7
+    - 30.5
+    - 9
+  - - Heatsink
+    - silver
+    - 22
+    - 24
+    - 0
+    - 14
+    - 20
+    - 7
+  - - AudioJack
+    - charcoal
+    - 3
+    - 8
+    - 0
+    - 7
+    - 8
+    - 5
+  - - PotBody
+    - green
+    - 8
+    - 38
+    - 0
+    - 12
+    - 10
+    - 8
+  cylinders:
+  - - Shaft
+    - silver
+    - 2
+    - 38
+    - 2
+    - 3
+    - 10
+study_review:
+  checked: '2026-12-30'
+  evidence: Single XY-502 amplifier listing; gallery 4 near-straight front shows four
+    mounting holes, three-contact input block left, six-contact speaker/power block
+    right and volume shaft; gallery 3 reverse provides terminal legends.
+  option: Single listed TPA3116D2 2x50W board with switch
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -58,6 +271,7 @@ taxonomy_6: stereo
 taxonomy_7: tpa3116d2
 taxonomy_8: xy_502
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: XY-502 TPA3116D2 stereo amplifier
 variant: Single listed TPA3116D2 2x50W board with switch
 webpage_aliexpress: https://www.aliexpress.com/item/1005013559316663.html

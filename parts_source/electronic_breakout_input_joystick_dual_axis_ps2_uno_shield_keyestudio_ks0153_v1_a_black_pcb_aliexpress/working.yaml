@@ -1,10 +1,734 @@
+breakout_outline:
+  outer:
+  - - 2.57
+    - 0.0
+  - - 84.43
+    - 0.0
+  - - 84.7
+    - 12.27
+  - - 87.0
+    - 14.73
+  - - 87.0
+    - 48.82
+  - - 85.1
+    - 50.86
+  - - 85.1
+    - 54.0
+  - - 3.39
+    - 54.0
+  - - 3.39
+    - 39.68
+  - - 0.0
+    - 35.73
+  - - 0.0
+    - 2.59
+breakout_pcb_height: 54
+breakout_pcb_width: 87
+components:
+- item: Host strips
+  marking: Underside 8+8 and 6+6
+  quantity: 4
+  status: unmatched
+- item: Sockets
+  marking: Front 8+8 and 6+6
+  quantity: 4
+  status: unmatched
+- item: Radio
+  marking: nRF24L01 2x4 socket
+  quantity: 1
+  status: unmatched
+- item: Control bank
+  marking: 2x6 yellow header
+  quantity: 1
+  status: unmatched
+- item: Bluetooth
+  marking: R T - + socket
+  quantity: 1
+  status: unmatched
+- item: I2C
+  marking: Ext I2C header
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Round KEY site
+  quantity: 1
+  status: unmatched
+- item: Joystick
+  marking: Two axis and button
+  quantity: 1
+  status: unmatched
+- item: Capped keys
+  marking: A through D
+  quantity: 4
+  status: unmatched
+- item: Small keys
+  marking: F and E
+  quantity: 2
+  status: unmatched
+- item: Rail switch
+  marking: 3V3 or 5V slide
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: UNO-format shield with a push joystick, six separate buttons, switchable
   V rail and multiple expansion headers.
+electronics:
+  function: UNO-format shield with a push joystick, six separate buttons, switchable
+    V rail and multiple expansion headers.
+  matching_notes: Location only. No confirmed stack height. Radio and LCD share host
+    lines.
+  placement_assumption: Stick left. A above C. Yellow pass-through sockets on front
+    and shield pins exit rear.
+  unknowns: Verify UNO alignment, KEY pad and selectable V.
+geometry_evidence: KS0153-1 nominal 87 x 54, no tolerance. Front D3 about 7.4 px/mm,
+  rear G5 517 x 318. 19 px pitch and 24 px openings support nominal 2.54 and estimated
+  3.3 bores. Header offsets use photographed starts. FR4 thickness 1.6 assumed. Stepped
+  outline approximated by straight segments.
+hole_diameter_mm: 3.3
 identity_evidence: Only pictured module. G4 and D3 read keyestudio JoyStick Shield
   V1.A. Seller identifies KS0153. Black stepped board, yellow connectors, blue and
   yellow caps and six buttons distinguish it from the KY-023 joystick and LCD keypad
   shields.
 intake_queue_id: N197
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Host strips
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 13.01
+    - 2.32
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - J1P1
+    - J1P2
+    - J1P3
+    - J1P4
+    - J1P5
+    - J1P6
+    - J1P7
+    - J1P8
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Host strips
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 34.56
+    - 2.32
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - J2P1
+    - J2P2
+    - J2P3
+    - J2P4
+    - J2P5
+    - J2P6
+    - J2P7
+    - J2P8
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Host strips
+    label_edge: bottom
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 22.09
+    - 51.14
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - J3P1
+    - J3P2
+    - J3P3
+    - J3P4
+    - J3P5
+    - J3P6
+  - angle: 90
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Host strips
+    label_edge: bottom
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 40.11
+    - 51.14
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J4
+    signals:
+    - J4P1
+    - J4P2
+    - J4P3
+    - J4P4
+    - J4P5
+    - J4P6
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Sockets
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 10.3
+    - 4.91
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J5
+    signals:
+    - J5P1
+    - J5P2
+    - J5P3
+    - J5P4
+    - J5P5
+    - J5P6
+    - J5P7
+    - J5P8
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Sockets
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 34.56
+    - 4.91
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J6
+    signals:
+    - J6P1
+    - J6P2
+    - J6P3
+    - J6P4
+    - J6P5
+    - J6P6
+    - J6P7
+    - J6P8
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Sockets
+    label_edge: bottom
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 21.28
+    - 48.41
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J7
+    signals:
+    - J7P1
+    - J7P2
+    - J7P3
+    - J7P4
+    - J7P5
+    - J7P6
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Sockets
+    label_edge: bottom
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 40.25
+    - 48.41
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J8
+    signals:
+    - J8P1
+    - J8P2
+    - J8P3
+    - J8P4
+    - J8P5
+    - J8P6
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Radio
+    label_edge: left
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 0.95
+    - 9.41
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J9
+    signals:
+    - J9P1
+    - J9P2
+    - J9P3
+    - J9P4
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Radio
+    label_edge: left
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 3.52
+    - 9.41
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J10
+    signals:
+    - J10P1
+    - J10P2
+    - J10P3
+    - J10P4
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Control bank
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 58.27
+    - 1.09
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J11
+    signals:
+    - J11P1
+    - J11P2
+    - J11P3
+    - J11P4
+    - J11P5
+    - J11P6
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Control bank
+    label_edge: top
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 58.27
+    - 3.95
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J12
+    signals:
+    - J12P1
+    - J12P2
+    - J12P3
+    - J12P4
+    - J12P5
+    - J12P6
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Bluetooth
+    label_edge: right
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 75.35
+    - 4.09
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J13
+    signals:
+    - J13P1
+    - J13P2
+    - J13P3
+    - J13P4
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: I2C
+    label_edge: bottom
+    location_basis: D3 row centres. G5 underside confirms count. UNO convention for
+      host pins, verify.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 73.31
+    - 50.86
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J14
+    signals:
+    - J14P1
+    - J14P2
+    - J14P3
+    - J14P4
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 31.85
+    - 5.32
+    pads:
+    - 1
+    pitch_mm: 1.2
+    ref: J15
+    signals:
+    - KEY
+    size_mm:
+    - 1.2
+    - 1.2
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  kind: mixed
+  land_location_note: D3 round KEY site, diameter illustrative. Confirm electrical
+    role.
+  mask: Black
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Three bores, check standoffs and UNO spacing.
+  numbering: Local positions in physical order.
+  orientation: Stick left. A above C. Yellow pass-through sockets on front and shield
+    pins exit rear.
+  pin_descriptions:
+    J10P1: SPI MISO
+    J10P2: SPI clock
+    J10P3: Digital 9
+    J10P4: Ground
+    J11P1: Switched V rail
+    J11P2: Button A
+    J11P3: Button C
+    J11P4: Button E
+    J11P5: Stick press
+    J11P6: Analog X
+    J12P1: Ground
+    J12P2: Button B
+    J12P3: Button D
+    J12P4: Button F
+    J12P5: 3.3 V rail
+    J12P6: Analog Y
+    J13P1: Serial R, check direction
+    J13P2: Serial T, check direction
+    J13P3: Ground
+    J13P4: 3.3 V rail
+    J14P1: I2C clock
+    J14P2: I2C data
+    J14P3: Ground
+    J14P4: 5 V rail
+    J1P1: Analog reference, verify
+    J1P2: Ground, verify
+    J1P3: SPI clock, verify
+    J1P4: SPI MISO, verify
+    J1P5: SPI MOSI, verify
+    J1P6: SPI select, verify
+    J1P7: Digital 9, verify
+    J1P8: Stick press, verify
+    J2P1: Button F, verify
+    J2P2: Button E, verify
+    J2P3: Button D, verify
+    J2P4: Button C, verify
+    J2P5: Button B, verify
+    J2P6: Button A, verify
+    J2P7: UART transmit, verify
+    J2P8: UART receive, verify
+    J3P1: Reset, verify
+    J3P2: 3.3 V rail, verify
+    J3P3: 5 V rail, verify
+    J3P4: Ground, verify
+    J3P5: Ground, verify
+    J3P6: Input rail, verify
+    J4P1: Analog X, verify
+    J4P2: Analog Y, verify
+    J4P3: Analog 2, verify
+    J4P4: Analog 3, verify
+    J4P5: Analog 4, verify
+    J4P6: Analog 5, verify
+    J5P1: 3.3 V rail
+    J5P2: Ground
+    J5P3: SPI clock
+    J5P4: SPI MISO
+    J5P5: SPI MOSI
+    J5P6: SPI select
+    J5P7: Digital 9
+    J5P8: 3.3 V rail
+    J6P1: Button F
+    J6P2: Button E
+    J6P3: Button D
+    J6P4: Button C
+    J6P5: Button B
+    J6P6: Button A
+    J6P7: UART transmit
+    J6P8: UART receive
+    J7P1: Reset
+    J7P2: 3.3 V rail
+    J7P3: 5 V rail
+    J7P4: Ground
+    J7P5: Ground
+    J7P6: Input rail
+    J8P1: Analog X
+    J8P2: Analog Y
+    J8P3: Analog 2
+    J8P4: Analog 3
+    J8P5: Analog 4
+    J8P6: Analog 5
+    J9P1: Unused radio pin
+    J9P2: SPI MOSI
+    J9P3: SPI select
+    J9P4: 3.3 V rail
+    KEY: Likely stick press D8
+  pin_names:
+    J10P1: D12
+    J10P2: D13
+    J10P3: D9
+    J10P4: GND
+    J11P1: V
+    J11P2: D2
+    J11P3: D4
+    J11P4: D6
+    J11P5: D8
+    J11P6: A0
+    J12P1: GND
+    J12P2: D3
+    J12P3: D5
+    J12P4: D7
+    J12P5: 3V3
+    J12P6: A1
+    J13P1: R
+    J13P2: T
+    J13P3: GND
+    J13P4: 3V3
+    J14P1: SCL
+    J14P2: SDA
+    J14P3: GND
+    J14P4: 5V
+    J1P1: AREF
+    J1P2: GND
+    J1P3: D13
+    J1P4: D12
+    J1P5: D11
+    J1P6: D10
+    J1P7: D9
+    J1P8: D8
+    J2P1: D7
+    J2P2: D6
+    J2P3: D5
+    J2P4: D4
+    J2P5: D3
+    J2P6: D2
+    J2P7: D1
+    J2P8: D0
+    J3P1: RST
+    J3P2: 3V3
+    J3P3: 5V
+    J3P4: GND
+    J3P5: GND
+    J3P6: VIN
+    J4P1: A0
+    J4P2: A1
+    J4P3: A2
+    J4P4: A3
+    J4P5: A4
+    J4P6: A5
+    J5P1: 3V3
+    J5P2: GND
+    J5P3: D13
+    J5P4: D12
+    J5P5: D11
+    J5P6: D10
+    J5P7: D9
+    J5P8: 3V3
+    J6P1: D7
+    J6P2: D6
+    J6P3: D5
+    J6P4: D4
+    J6P5: D3
+    J6P6: D2
+    J6P7: D1
+    J6P8: D0
+    J7P1: RST
+    J7P2: 3V3
+    J7P3: 5V
+    J7P4: GND
+    J7P5: GND
+    J7P6: VIN
+    J8P1: A0
+    J8P2: A1
+    J8P3: A2
+    J8P4: A3
+    J8P5: A4
+    J8P6: A5
+    J9P1: NC
+    J9P2: D11
+    J9P3: D10
+    J9P4: 3V3
+  pinout_note: Verify UNO alignment, KEY pad and selectable V.
+  placement: Stick left. A above C. Yellow pass-through sockets on front and shield
+    pins exit rear.
+  row_order: J1-4 rear, J5-8 front across. Radio down then banks across.
+  survey:
+  - - Model
+    - KS0153 V1.A
+  - - Stick
+    - A0 A1 D8
+  - - Buttons
+    - D2 through D7
+  - - Rail
+    - 3V3 or 5V
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +747,13 @@ listing_review:
   store: Qianrui Industrial Machinery Specialized Store Store
 material_evidence: Seller description identifies FR4 for KS0153. Thickness and tolerance
   unspecified.
+mounting_holes:
+- - -39.03
+  - 24.41
+- - 40.38
+  - 9.68
+- - 40.52
+  - -18.68
 observed_interface:
   bluetooth:
   - R
@@ -49,9 +780,408 @@ observed_interface:
 open_questions:
 - Check full header order and pass-through rows, extra breakout sites, switch routing,
   irregular outline, bore centres, button and joystick travel.
+- Split the 85-position guide. Verify socket setbacks, control header order, KEY site
+  and the shield pin convention.
 part_number_aliexpress: '1005013820135629'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 184
+    - 303
+    - 826
+    - 699
+    error_px: 4
+    face: front
+    image: D3 1000 square
+    option: Single pictured module
+    points_px:
+      H1:
+      - 217
+      - 322
+      H2:
+      - 803
+      - 430
+      H3:
+      - 804
+      - 638
+      J1.1:
+      - 280
+      - 320
+      J1.2:
+      - 299
+      - 320
+      J1.3:
+      - 318
+      - 320
+      J1.4:
+      - 337
+      - 320
+      J1.5:
+      - 356
+      - 320
+      J1.6:
+      - 375
+      - 320
+      J1.7:
+      - 394
+      - 320
+      J1.8:
+      - 412
+      - 320
+      J10.1:
+      - 210
+      - 372
+      J10.2:
+      - 210
+      - 391
+      J10.3:
+      - 210
+      - 411
+      J10.4:
+      - 210
+      - 430
+      J11.1:
+      - 614
+      - 311
+      J11.2:
+      - 633
+      - 311
+      J11.3:
+      - 653
+      - 311
+      J11.4:
+      - 672
+      - 311
+      J11.5:
+      - 691
+      - 311
+      J11.6:
+      - 710
+      - 311
+      J12.1:
+      - 614
+      - 332
+      J12.2:
+      - 633
+      - 332
+      J12.3:
+      - 653
+      - 332
+      J12.4:
+      - 672
+      - 332
+      J12.5:
+      - 691
+      - 332
+      J12.6:
+      - 710
+      - 332
+      J13.1:
+      - 740
+      - 333
+      J13.2:
+      - 760
+      - 333
+      J13.3:
+      - 780
+      - 333
+      J13.4:
+      - 799
+      - 333
+      J14.1:
+      - 725
+      - 676
+      J14.2:
+      - 745
+      - 676
+      J14.3:
+      - 765
+      - 676
+      J14.4:
+      - 784
+      - 676
+      J15.1:
+      - 419
+      - 342
+      J2.1:
+      - 439
+      - 320
+      J2.2:
+      - 458
+      - 320
+      J2.3:
+      - 477
+      - 320
+      J2.4:
+      - 496
+      - 320
+      J2.5:
+      - 515
+      - 320
+      J2.6:
+      - 534
+      - 320
+      J2.7:
+      - 553
+      - 320
+      J2.8:
+      - 572
+      - 320
+      J3.1:
+      - 347
+      - 678
+      J3.2:
+      - 366
+      - 678
+      J3.3:
+      - 385
+      - 678
+      J3.4:
+      - 404
+      - 678
+      J3.5:
+      - 423
+      - 678
+      J3.6:
+      - 442
+      - 678
+      J4.1:
+      - 480
+      - 678
+      J4.2:
+      - 499
+      - 678
+      J4.3:
+      - 518
+      - 678
+      J4.4:
+      - 537
+      - 678
+      J4.5:
+      - 556
+      - 678
+      J4.6:
+      - 575
+      - 678
+      J5.1:
+      - 260
+      - 339
+      J5.2:
+      - 280
+      - 339
+      J5.3:
+      - 299
+      - 339
+      J5.4:
+      - 318
+      - 339
+      J5.5:
+      - 337
+      - 339
+      J5.6:
+      - 356
+      - 339
+      J5.7:
+      - 375
+      - 339
+      J5.8:
+      - 396
+      - 339
+      J6.1:
+      - 439
+      - 339
+      J6.2:
+      - 458
+      - 339
+      J6.3:
+      - 477
+      - 339
+      J6.4:
+      - 496
+      - 339
+      J6.5:
+      - 515
+      - 339
+      J6.6:
+      - 534
+      - 339
+      J6.7:
+      - 553
+      - 339
+      J6.8:
+      - 572
+      - 339
+      J7.1:
+      - 341
+      - 658
+      J7.2:
+      - 361
+      - 658
+      J7.3:
+      - 380
+      - 658
+      J7.4:
+      - 400
+      - 658
+      J7.5:
+      - 419
+      - 658
+      J7.6:
+      - 438
+      - 658
+      J8.1:
+      - 481
+      - 658
+      J8.2:
+      - 501
+      - 658
+      J8.3:
+      - 521
+      - 658
+      J8.4:
+      - 540
+      - 658
+      J8.5:
+      - 560
+      - 658
+      J8.6:
+      - 579
+      - 658
+      J9.1:
+      - 191
+      - 372
+      J9.2:
+      - 191
+      - 391
+      J9.3:
+      - 191
+      - 411
+      J9.4:
+      - 191
+      - 430
+    size_mm:
+    - 87
+    - 54
+    source: Keyestudio KS0153-1 nominal dimensions. Pins viewed through front. Raised
+      sockets approximate.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005013820135629.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Joystick
+    - charcoal
+    - 18.3
+    - 29
+    - 0
+    - 24
+    - 23
+    - 12
+  - - Slide
+    - ivory
+    - 11.5
+    - 49.9
+    - 0
+    - 9
+    - 3.5
+    - 4
+  - - F
+    - silver
+    - 35
+    - 42
+    - 0
+    - 8.5
+    - 6
+    - 4
+  - - E
+    - silver
+    - 48.6
+    - 42
+    - 0
+    - 8.5
+    - 6
+    - 4
+  - - Radio
+    - amber
+    - 2.65
+    - 13.5
+    - 0
+    - 5.2
+    - 11
+    - 8.5
+  - - Controls
+    - amber
+    - 64
+    - 3.2
+    - 0
+    - 15.4
+    - 5
+    - 2.5
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Cap
+    - charcoal
+    - 18.3
+    - 29
+    - 12
+    - 14
+    - 8
+  - - A
+    - amber
+    - 65.45
+    - 17.86
+    - 0
+    - 6.8
+    - 9
+  - - B
+    - charcoal
+    - 77.79
+    - 29.45
+    - 0
+    - 6.8
+    - 9
+  - - C
+    - amber
+    - 65.45
+    - 41.45
+    - 0
+    - 6.8
+    - 9
+  - - D
+    - charcoal
+    - 53.53
+    - 29.45
+    - 0
+    - 6.8
+    - 9
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Single pictured KS0153. Qianrui store. G4 Sa90da90c33a, G5 S72c231e89b8 and D3
+    S43c6d417b90 confirmed in live listing. V1.A, HOYA date 2012,10,25. Seller UNO
+    R3 and Mega 2560. Line follower and motor driver fields unrelated.
+  - D3 physical labels, G5 rear horizontally reflected for pass-through count and
+    stepped perimeter. One additional apparent round land beside KEY on front. Rear
+    shows no corresponding through hole. Control switch solder joints treated as internal
+    parts.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Check shield pin offsets, KEY continuity and signal direction.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005013820135629.html
+  question: Dimensions and header assignments
+  sources:
+  - finding: 87 x 54 mm, NRF left NC D11 D10 3V3 and right D12 D13 D9 GND. Bluetooth
+      + 3.3V. V rail selectable. Stick push D8, A to F on D2 to D7.
+    match: KS0153-1 and -2 drawings show V1.A date 2012,10,25, matching three bores,
+      button colours, slide and connector pattern.
+    status: matched
+    url: https://wiki.keyestudio.com/Ks0153_keyestudio_JoyStick_Shield
+    use: Use size, function and legend mappings. UNO underside order and D0 end remain
+      conditional.
 taxonomy_1: electronic
 taxonomy_10: v1_a
 taxonomy_11: black_pcb
@@ -67,6 +1197,7 @@ taxonomy_6: ps2
 taxonomy_7: uno_shield
 taxonomy_8: keyestudio
 taxonomy_9: ks0153
+thickness_mm: 1.6
 title: Keyestudio KS0153 joystick shield V1.A
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005013820135629.html

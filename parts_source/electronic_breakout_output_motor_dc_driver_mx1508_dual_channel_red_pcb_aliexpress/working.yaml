@@ -1,9 +1,192 @@
+breakout_pcb_height: 21
+breakout_pcb_width: 24.7
+components:
+- item: Power
+  marking: Supply pair
+  quantity: 1
+  status: unmatched
+- item: Inputs
+  marking: INT1 through INT4 paired
+  quantity: 2
+  status: unmatched
+- item: Motor
+  marking: MOTOR-A and MOTOR-B pairs
+  quantity: 2
+  status: unmatched
+- item: Driver
+  marking: 1508S 16 leads
+  quantity: 1
+  status: unmatched
+- item: Capacitors
+  marking: 100 16V electrolytic
+  quantity: 2
+  status: unmatched
+- item: Indicator
+  marking: D1 likely LED
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: R1 marking unclear
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Red dual H-bridge module with four input pads, two motor pairs and two
   electrolytic capacitors.
+electronics:
+  function: Red dual H-bridge module with four input pads, two motor pairs and two
+    electrolytic capacitors.
+  matching_notes: Bare pads measured as pairs. Do not assume standard header pitch.
+  placement_assumption: Capacitors above IC, power left, MOTOR-A above MOTOR-B.
+  unknowns: Confirm polarity, input groups, motor direction and limits.
+geometry_evidence: ThinkRobotics planar estimate. G3 corrected SO16 seven lead intervals
+  about 8.93 vs nominal 8.89 mm. G4 rear bore about 30 px over 284 px board width,
+  closer to 2.65 than 2. G3 paired pitches measured independently. Square corners
+  and 1.6 mm laminate assumed.
+hole_diameter_mm: 2.65
 identity_evidence: Single pictured module. G3 and D3 show a 16-lead package marked
   1508S and two 100 16V cans. Distinct from the large L298N carrier, two-chip L9110S
   and TB6612FNG header layout.
 intake_queue_id: N207
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Power
+    label_edge: left
+    location_basis: G3 plated holes. No hardware fitted.
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 1.72
+    - 1.88
+    pads:
+    - 1
+    - 2
+    pitch_mm: 3.22
+    ref: J1
+    signals:
+    - V+
+    - GND
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Inputs
+    label_edge: left
+    location_basis: G3 plated holes. No hardware fitted.
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 5.3
+    - 10.34
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.8
+    ref: J2
+    signals:
+    - INT1
+    - INT2
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Inputs
+    label_edge: left
+    location_basis: G3 plated holes. No hardware fitted.
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 5.3
+    - 16.61
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.83
+    ref: J3
+    signals:
+    - INT3
+    - INT4
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Motor
+    label_edge: right
+    location_basis: G3 plated holes. No hardware fitted.
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 19.84
+    - 10.31
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.9
+    ref: J4
+    signals:
+    - A1
+    - A2
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Motor
+    label_edge: right
+    location_basis: G3 plated holes. No hardware fitted.
+    location_only: true
+    marker_mm: 1.5
+    pad1_mm:
+    - 19.81
+    - 16.62
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.84
+    ref: J5
+    signals:
+    - B1
+    - B2
+  guide_layout: indexed_rows
+  kind: mixed
+  mask: Red
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Single opening by supply. Use unknown, avoid metal hardware until
+    verified.
+  numbering: Local positions in physical order.
+  orientation: Capacitors above IC, power left, MOTOR-A above MOTOR-B.
+  pin_descriptions:
+    A1: Motor A upper
+    A2: Motor A lower
+    B1: Motor B upper
+    B2: Motor B lower
+    GND: Supply return, verify
+    INT1: Control 1 likely A
+    INT2: Control 2 likely A
+    INT3: Control 3 likely B
+    INT4: Control 4 likely B
+    V+: Positive supply
+  pinout_note: Confirm polarity, input groups, motor direction and limits.
+  placement: Capacitors above IC, power left, MOTOR-A above MOTOR-B.
+  row_order: Supply then two input pairs then two motor pairs, downward.
+  survey:
+  - - Driver
+    - 1508S
+  - - Channels
+    - Two
+  - - Control
+    - PWM per seller
+  - - Connections
+    - Unfitted
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -19,6 +202,9 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: BAIHUIWEIYE IC Store
+mounting_holes:
+- - -10.36
+  - 2.31
 observed_interface:
   inputs:
   - INT1
@@ -34,11 +220,160 @@ open_questions:
 - Establish board scale and purpose of the opening. Check supply polarity, input mapping,
   motor order and driver specifications.
 part_number_aliexpress: '1005005881688848'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 350
+      - 333
+    - - 616
+      - 343
+    - - 619
+      - 574
+    - - 345
+      - 566
+    error_px: 3
+    face: front
+    image: G3 native 960
+    option: Single pictured module
+    plane:
+      check_span_mm: 8.89
+      check_span_px:
+      - - 453
+        - 451
+      - - 453
+        - 551
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 24.7
+        - 0
+      - - 24.7
+        - 21
+      - - 0
+        - 21
+      px: *id001
+    points_px:
+      H1:
+      - 370
+      - 423
+      J1.1:
+      - 368
+      - 354
+      J1.2:
+      - 368
+      - 389
+      J2.1:
+      - 406
+      - 448
+      J2.2:
+      - 405
+      - 479
+      J3.1:
+      - 405
+      - 518
+      J3.2:
+      - 405
+      - 550
+      J4.1:
+      - 565
+      - 453
+      J4.2:
+      - 565
+      - 485
+      J5.1:
+      - 565
+      - 523
+      J5.2:
+      - 565
+      - 555
+    source: ThinkRobotics size. Check on seven SO16 intervals, conditional 1.27 mm
+      lead pitch.
 seller_manual:
   status: Generic component instructions. No model-specific evidence used.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S83095c3c564342ee9b7e65d5a0c58573H.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005005881688848.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Driver
+    - charcoal
+    - 12.99
+    - 14.95
+    - 0
+    - 3.95
+    - 10
+    - 1.7
+  - - D1
+    - amber
+    - 20.53
+    - 3.9
+    - 0
+    - 1.55
+    - 3.2
+    - 1.1
+  - - R1
+    - charcoal
+    - 23.25
+    - 4.2
+    - 0
+    - 1.25
+    - 2
+    - 0.7
+  contact_relief_mm: 0.04
+  cylinders:
+  - - C1
+    - silver
+    - 8.34
+    - 4
+    - 0
+    - 3.3
+    - 6
+  - - C2
+    - silver
+    - 15.73
+    - 4.2
+    - 0
+    - 3.3
+    - 6
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - BAIHUIWEIYE IC Store single pictured module. G3 S1b4bddf4023 and G4 Sa32c49c1300
+    reappear in description. Text compares L298N and describes two DC motors or a
+    bipolar stepper. Carrier has 1508S package and two 100 16V cans. No verified ratings.
+  - G3 INT labels retained. G4 rear mirrored, single larger opening below supply.
+    Both control and motor rows have a wider gap between pairs.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Confirm actual opening, pair pitch, current and polarity.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005005881688848.html
+  question: Carrier size and polarity
+  sources:
+  - finding: 24.7 x 21 mm plan, stated 2 mm opening. G3 SO16 span agrees, G4 clear
+      opening about 2.7 mm.
+    match: ThinkRobotics red board first and third photos. Four paired IN labels vs
+      INT, same MOTOR A and B order, plus at upper left, one hole by supply, two cans,
+      D1 R1 and 16 leads.
+    status: matched
+    url: https://thinkrobotics.com/products/mx1508-l298n-dc-motor-driver-module?_pos=228&_sid=3d0b0f601&_ss=r
+    use: Use planar size and polarity. Use photo bore estimate and disregard 5 mm
+      assembly height pending check.
+- checked: '2026-12-31'
+  next_check: Compare actual PCB.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005005881688848.html
+  question: Alternative layout
+  sources:
+  - finding: Different drill pattern.
+    match: A1 A2 B1 B2 labels, additional top corner opening and different pad shapes.
+    status: conflict
+    url: https://einstronic.com/product/mx1508-motor-driver-module/
+    use: Excluded.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -54,6 +389,7 @@ taxonomy_6: driver
 taxonomy_7: mx1508
 taxonomy_8: dual_channel
 taxonomy_9: red_pcb
+thickness_mm: 1.6
 title: MX1508 dual motor driver
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005005881688848.html

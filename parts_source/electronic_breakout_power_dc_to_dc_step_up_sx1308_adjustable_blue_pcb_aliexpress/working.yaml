@@ -1,12 +1,157 @@
 breakout_pcb_height: 16
 breakout_pcb_width: 23
+components:
+- item: Solder lands
+  marking: Pierced square corner lands
+  quantity: 4
+  status: unmatched
+- item: Boost IC
+  marking: U1 six leads, seller SX1308
+  quantity: 1
+  status: unmatched
+- item: Diode
+  marking: D1 SS34
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: 4R7
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: R2 134 apparent
+  quantity: 1
+  status: unmatched
+- item: Resistor
+  marking: R1 102
+  quantity: 1
+  status: unmatched
+- item: Capacitors
+  marking: C1 C2
+  quantity: 2
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Compact adjustable step-up board with a blue upright trimmer, four corner
   connections and a 4R7 inductor.
+electronics:
+  function: Compact adjustable step-up board with a blue upright trimmer, four corner
+    connections and a 4R7 inductor.
+  matching_notes: Wire pads only. Verify clearances and actual copper.
+  placement_assumption: Trimmer above, 4R7 below. Output left and input right.
+  unknowns: Check polarity, U1, trim setting and thermal limits.
 geometry_evidence: G3 and D6 arrows across board edges, trimmer at top. Nominal mm
-  without stated tolerance.
+  without stated tolerance. G3 rotated in plane. Square lands about 96 px on 526 px
+  width or 4.2 mm. Bores about 44 px or 1.9 mm. Marker 4 mm, no drill claim. Assume
+  1.6 mm thickness.
 identity_evidence: Color boost module selected and read back. G6 and G7 match D2.
   Shorter than the MT3608 carrier with its 220 inductor and different trimmer position.
 intake_queue_id: N206
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 2.41
+    - 2.53
+    pads:
+    - 1
+    pitch_mm: 4
+    ref: J1
+    signals:
+    - GL
+    size_mm:
+    - 4
+    - 4
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 2.39
+    - 13.59
+    pads:
+    - 1
+    pitch_mm: 4
+    ref: J2
+    signals:
+    - OUT
+    size_mm:
+    - 4
+    - 4
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 20.72
+    - 2.55
+    pads:
+    - 1
+    pitch_mm: 4
+    ref: J3
+    signals:
+    - GR
+    size_mm:
+    - 4
+    - 4
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 20.79
+    - 13.51
+    pads:
+    - 1
+    pitch_mm: 4
+    ref: J4
+    signals:
+    - VIN
+    size_mm:
+    - 4
+    - 4
+  kind: mixed
+  land_location_note: G3 pad centre from each opening, square illustrative extents.
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: No separate mounting holes. Four corner bores are electrical.
+  numbering: Local positions in physical order.
+  orientation: Trimmer above, 4R7 below. Output left and input right.
+  pin_descriptions:
+    GL: Output side ground
+    GR: Input side ground
+    OUT: Boost output
+    VIN: Supply input
+  pin_names:
+    GL: GND
+    GR: GND
+  pinout_note: Check polarity, U1, trim setting and thermal limits.
+  placement: Trimmer above, 4R7 below. Output left and input right.
+  row_order: Top then bottom on left, repeat at right.
+  survey:
+  - - Type
+    - Step up
+  - - Inductor
+    - 4R7
+  - - Adjustment
+    - R2
+  - - Diode
+    - SS34
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,6 +167,7 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1105387042 Store
+mounting_holes: []
 observed_interface:
   left:
   - GND
@@ -33,8 +179,112 @@ observed_interface:
 open_questions:
 - Confirm U1 identity, operating limits, pad centres, drill sizes and trimmer clearance.
 part_number_aliexpress: '1005011973968747'
+photo_metrology:
+  views:
+  - corners_px:
+    - - 220
+      - 88
+    - - 698
+      - 310
+    - - 545
+      - 636
+    - - 69
+      - 414
+    error_px: 3
+    face: front
+    image: G3 800 square
+    option: boost module
+    points_px:
+      J1.1:
+      - 246
+      - 163
+      J2.1:
+      - 141
+      - 388
+      J3.1:
+      - 626
+      - 340
+      J4.1:
+      - 523
+      - 564
+    size_mm:
+    - 23
+    - 16
+    source: Seller arrows on G3, rotated rectangle. G2 and G5 confirm functions.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005011973968747.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - R2
+    - charcoal
+    - 10.75
+    - 2.65
+    - 0
+    - 10.2
+    - 4.95
+    - 10
+  - - U1
+    - charcoal
+    - 16.79
+    - 8.04
+    - 0
+    - 1.6
+    - 3
+    - 1.1
+  - - D1
+    - charcoal
+    - 7.39
+    - 11.32
+    - 0
+    - 2.9
+    - 4.6
+    - 2.3
+  - - C1
+    - amber
+    - 20.68
+    - 7.71
+    - 0
+    - 1.6
+    - 3.2
+    - 1
+  - - C2
+    - amber
+    - 2.22
+    - 7.82
+    - 0
+    - 1.6
+    - 3.2
+    - 1
+  - - R1
+    - charcoal
+    - 11.97
+    - 7.92
+    - 0
+    - 2
+    - 1.2
+    - 0.6
+  contact_relief_mm: 0.04
+  cylinders:
+  - - 4R7
+    - charcoal
+    - 13.6
+    - 13
+    - 0
+    - 2.85
+    - 4.5
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Shop1105387042 Store boost module selected, G6 and G7 Sde1433d11ca. All ten description
+    panels match. Model field XY-P15W Bluetooth 5.0 conflicts with visible converter
+    and is disregarded. G3 S7359632ae37 top layout and size.
+  - G5 rear S2b77f01fb28. Trimmer joints along GND side, SS34 near OUT with C2, C1
+    near VIN. Rotate G2 rear 90 degrees clockwise then mirror X to G3. U1 code appears
+    B628 family but indistinct. Do not rely on exact converter type or limits.
+  option: boost module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -50,6 +300,7 @@ taxonomy_6: sx1308
 taxonomy_7: adjustable
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: SX1308 adjustable boost converter
 variant: boost module
 webpage_aliexpress: https://www.aliexpress.com/item/1005011973968747.html

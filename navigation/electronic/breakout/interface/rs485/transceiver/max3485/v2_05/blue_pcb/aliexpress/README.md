@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../../)
 
 **[MAX3485 RS485 V2.05 transceiver](../../../../../../../../../../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+19.0 × 13.5 mm · Listing only
 
 Listing only
 

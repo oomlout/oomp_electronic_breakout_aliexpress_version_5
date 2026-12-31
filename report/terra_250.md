@@ -1,12 +1,21 @@
 # Terra drafts and Astra handoff
 
-82 pending · 44 YAML ready · 38 with Astra · 27 reviewed · 59 previously blocked
+0 pending · 121 YAML ready · 53 with Astra · 27 reviewed · 49 previously blocked
 
 [Run instructions](../kicad_agents/TERRA_250.md) · [Full intake and earlier evidence](next_250_progress.md)
 
-Next draft **N136**
+No pending drafts.
 
 YAML readiness covers planning and population only. Builds and visual reviews follow separately.
+
+[Earlier blocks by recovery group](recovery_250.md)
+
+| Status | Boards | Share |
+|---|---:|---:|
+| Astra | 53 | 21.2% |
+| Blocked | 49 | 19.6% |
+| Ready | 121 | 48.4% |
+| Reviewed | 27 | 10.8% |
 
 ## Questions for Astra
 
@@ -200,9 +209,85 @@ YAML readiness covers planning and population only. Builds and visual reviews fo
   - **Reason** PCB outline and slot offsets lack matched scale; seller dimensions are lens only
   - **Evidence** Selected BAA GY-MCU90640 has two mounting holes, two long slots and one transverse slot; candidate user manual recorded
   - **Needed** Find matched dimensioned carrier view or sample, then establish PCB outline, mounting-hole and slot centres and dimensions; preserve BAA lens and connector identities
+- [N136 · W5100 Ethernet shield](https://www.aliexpress.com/item/1005012118911457.html) · [YAML](../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Shield connector geometry
+  - **Reason** Multiple stacked header banks and jack/card contacts cannot be mapped confidently to this revision from the angled photos
+  - **Evidence** Exact listing shows 68.8 x 53.4 mm shield, four mounting holes, four header banks and 2x3 connector; similar HW-476 sales references found
+  - **Needed** Match a front and underside view or schematic to this physical revision, map all header and socket contacts, then measure the outline and connector locations
+- [N144 · RJ45 8P8C breakout](https://www.aliexpress.com/item/1005013011724832.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_adapter_rj45_8p8c_straight_header_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Connector mapping
+  - **Reason** Jack contact to header continuity and fifth inner label cannot be established from current images
+  - **Evidence** Selected With Pin board is 26.3 x 27.55 mm, has unequal 5- and 8-contact rows with numbered and G/Y markings; generic RJ45 component results not revision-matched
+  - **Needed** Match jack and board with continuity or pin diagram, identify all header and indicator contacts, then complete connector study and locate holes and socket
+- [N150 · MCP4728 quad DAC](https://www.aliexpress.com/item/1005009420344428.html) · [YAML](../config/part_details/electronic_breakout_output_digital_to_analog_i2c_mcp4728_gy_mcp4728_black_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** Both faces oblique without a distinct shared off-axis via for the two-rim check
+  - **Evidence** G8 and G5 ten centres and both rings saved. Rear confirms RDY and LDAC. Loose 10-way strip.
+  - **Needed** Obtain a square-on black 1pcs image and confirm header pitch or bare outline.
+- [N153 · TTP224 four-key panel](https://www.aliexpress.com/item/1005011913171008.html) · [YAML](../config/part_details/electronic_breakout_input_touch_capacitive_ttp224_4_key_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** The fitted header hides the six board joints. The comparison outline gives uncertain link pitch.
+  - **Evidence** D1 all key and link locations, mounting centres, physical signal order and conditional 29 x 35 projection saved.
+  - **Needed** Obtain a face-on rear showing J1 solder joints and bore centres with a scale or documented pitch.
+- [N172 · Mega 2560 Pro Embed](https://www.aliexpress.com/item/1005006400071265.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_mega_2560_pro_embed_atmega2560_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)
+  - **Stage** Pinout layout
+  - **Reason** The 93-position map exceeds nine wrapped key lines and the indexed table capacity.
+  - **Evidence** G2 and D2 map 86 header positions. Five USB tails and two candidate shell tabs recorded. Inventory and dimension checks passed. Indexed key failed at wrap 12.
+  - **Needed** Provide a multi-sheet guide preserving complete rows. Verify USB profile, tab geometry and provisional 38 by 54 outline against a dimensioned sample.
+- [N185 · Nextion NX3224K024](https://www.aliexpress.com/item/1005004740369257.html) · [YAML](../config/part_details/electronic_breakout_output_display_tft_lcd_serial_nextion_nx3224k024_320x240_resistive_touch_black_pcb_aliexpress/working.yaml)
+  - **Stage** Pinout layout
+  - **Reason** The 1 mm P2 row fails indexed print clearance and the ten tails exceed the vertical inset span.
+  - **Evidence** D3 V2.0 and manufacturer drawing agree. The 36-position map and input checks pass. Ordinary leaders reduce labels to 4 px.
+  - **Needed** Provide a larger P2 detail alongside the SD row. Verify J4 sites, hidden socket tabs and controller-side orientation.
+- [N197 · PS2 joystick and button shield](https://www.aliexpress.com/item/1005013820135629.html) · [YAML](../config/part_details/electronic_breakout_input_joystick_dual_axis_ps2_uno_shield_keyestudio_ks0153_v1_a_black_pcb_aliexpress/working.yaml)
+  - **Stage** Pinout layout
+  - **Reason** The 85 positions exceed the 82-contact table capacity and the wrapped key exceeds nine lines.
+  - **Evidence** D3 and G5 plus Keyestudio dimensions and assignments. The 85 contacts and stepped perimeter pass input and dimension checks.
+  - **Needed** Provide a separate shield-pin sheet or multi-page pin guide. Verify KEY and header offsets on sample.
+- [N205 · ST7920 graphical LCD](https://www.aliexpress.com/item/1005012742185201.html) · [YAML](../config/part_details/electronic_breakout_output_display_graphic_lcd_lcd12864_st7920_12864b_v2_0_blue_screen_green_pcb_aliexpress/working.yaml)
+  - **Stage** Pinout layout
+  - **Reason** Position 25 fails indexed clearance. JP1, JP2 and JP3 need magnification at three different sites.
+  - **Evidence** G3 rectified 48.24 mm vs D1 span 48.26. 31 inputs, four holes and dimension checks pass. A pair of insets cannot cover the three groups.
+  - **Needed** Provide three jumper details or a second sheet. Verify link states and J1 mating style.
+- [N217 · Uno ProtoShield](https://www.aliexpress.com/item/1005010572780782.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_prototyping_uno_shield_mini_breadboard_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Drawing layout
+  - **Reason** Prototyping field alone exceeds the contact guide capacity
+  - **Evidence** G5 dimensions and bore offsets, G3 rear rails and separate socket joints, 56 host contacts mapped plus matrix notes
+  - **Needed** Add a separate grid detail and key, check auxiliary sites and socket nets
+- [N229 · ADS1220 converter](https://www.aliexpress.com/item/1005013325612861.html) · [YAML](../config/part_details/electronic_breakout_interface_adc_spi_ads1220_ads1x20_v3_0_black_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** Only oblique component views with elevated connector references and hidden second J4 row
+  - **Evidence** G6 projected width about 54 mm if 2.54 MCU and 3.81 terminal pitch. G2 and G6 give labels. TI EVM differs.
+  - **Needed** Obtain a scaled rear of ADS1X20 Ver 3.0 or a dimension drawing and verify J4 and JP sites
+- [N232 · INA228](https://www.aliexpress.com/item/1005013710404951.html) · [YAML](../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina228_mjkdz_r002_red_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** Rear oblique with no independent vertical scale for the candidate 5P connector
+  - **Evidence** G4 host and screw spans agree with trial width near 21. G1 R002 shows address and auxiliary bridges.
+  - **Needed** Obtain perpendicular rear or vertical dimension for MJKDZ and confirm bridge layout
+- [N233 · JQ6500 voice module](https://www.aliexpress.com/item/1005013270116543.html) · [YAML](../config/part_details/electronic_breakout_output_audio_mp3_player_jq6500_16mbit_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Primary access
+  - **Reason** Item 1005013270116543 returned page not found
+  - **Evidence** Historical G2 and G6 V2.1 and left row only. No current variant selector.
+  - **Needed** Restore access to the exact 16Mbit listing or authorise a separately verified replacement
+- [N239 · SSD1351 colour OLED](https://www.aliexpress.com/item/1005013819198874.html) · [YAML](../config/part_details/electronic_breakout_output_display_oled_ssd1351_spi_rgb_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Drawing layout
+  - **Reason** 51 positions include 30 flex contacts too fine for the current detail panel
+  - **Evidence** Two host rows, BS lands, socket ears and 30 panel tails mapped. First contact fails indexed print clearance with panel inset.
+  - **Needed** Use separate panel and BS details at higher enlargement. Confirm screw drills and panel numbering.
+- [N245 · 40-way FFC adapter](https://www.aliexpress.com/item/1005003715760993.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_adapter_ffc_fpc_40_pin_double_row_green_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** G8 oblique only with hidden header row and both known spans parallel
+  - **Evidence** 40P green artwork, projected width near 53 to 54 mm, numbered positions recorded
+  - **Needed** Obtain full rear normal to PCB and dimension across rows. Verify contact side and provide enlarged 40 tail layout.
+- [N250 · PL2303HX USB to TTL board](https://www.aliexpress.com/item/1005001935278011.html) · [YAML](../config/part_details/electronic_breakout_interface_usb_serial_pl2303hx_hw_474_usb_a_blue_pcb_aliexpress/working.yaml)
+  - **Stage** Geometry
+  - **Reason** G5 oblique only. USB and CON5 rows parallel with no confirmed long axis reference
+  - **Evidence** G5 six USB joints, locator candidates and CON5 measured. G10 validates blue HW-474. Approximate short dimension 14.2 mm.
+  - **Needed** Measure HW-474 length or get a perpendicular view of all five solder joints. Confirm crystal lead spacing and USB anchors.
 
 ## Ready for individual builds
 
+- [N010 · HM-10 BLE carrier](https://www.aliexpress.com/item/1005008852247588.html) · [YAML](../config/part_details/electronic_breakout_wireless_bluetooth_serial_ac_bt_v4_black_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_wireless_bluetooth_serial_ac_bt_v4_black_pcb_aliexpress`
 - [N035 · Heltec WiFi LoRa 32 V3](https://www.aliexpress.com/item/1005012465277597.html) · [YAML](../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress/working.yaml) · 36 contacts · `electronic_breakout_wireless_rf_transceiver_lora_heltec_wifi_lora_32_v3_2_sx1262_863_928_mhz_white_pcb_aliexpress`
 - [N038 · GY-906 MLX90614](https://www.aliexpress.com/item/1005005995826372.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_sensor_temperature_infrared_i2c_mlx90614esf_baa_gy_906_blue_pcb_aliexpress`
 - [N039 · GY-9960 APDS9960](https://www.aliexpress.com/item/1005012674109402.html) · [YAML](../config/part_details/electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_sensor_optical_gesture_i2c_apds9960_gy_9960_purple_pcb_aliexpress`
@@ -228,6 +313,7 @@ YAML readiness covers planning and population only. Builds and visual reviews fo
 - [N077 · DRV8871 single bridge](https://www.aliexpress.com/item/1005010191916956.html) · [YAML](../config/part_details/electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_output_motor_dc_driver_drv8871_single_bridge_black_pcb_aliexpress`
 - [N079 · MAX7219 eight-digit display](https://www.aliexpress.com/item/1005010254471499.html) · [YAML](../config/part_details/electronic_breakout_output_display_seven_segment_max7219_8_digit_blue_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_output_display_seven_segment_max7219_8_digit_blue_pcb_aliexpress`
 - [N082 · USB-A female breakout](https://www.aliexpress.com/item/1005013459574366.html) · [YAML](../config/part_details/electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_interface_usb_a_socket_breakout_zk_usb3_micro_usb_blue_pcb_aliexpress`
+- [N083 · XH-M609 disconnect board](https://www.aliexpress.com/item/1005012437842356.html) · [YAML](../config/part_details/electronic_breakout_output_relay_1_channel_low_voltage_disconnect_xh_m609_blue_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_output_relay_1_channel_low_voltage_disconnect_xh_m609_blue_pcb_aliexpress`
 - [N086 · BNO055 orientation board](https://www.aliexpress.com/item/1005011877767338.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_sensor_motion_orientation_bno055_blue_pcb_aliexpress`
 - [N090 · STM32F411CEU6 Black Pill](https://www.aliexpress.com/item/1005009581155973.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress/working.yaml) · 44 contacts · `electronic_breakout_microcontroller_stm32_black_pill_stm32f411ceu6_25mhz_usb_c_black_pcb_aliexpress`
 - [N092 · AD9833 waveform generator](https://www.aliexpress.com/item/1005006690938965.html) · [YAML](../config/part_details/electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_output_waveform_generator_dds_ad9833_gy_9833_blue_pcb_aliexpress`
@@ -243,10 +329,85 @@ YAML readiness covers planning and population only. Builds and visual reviews fo
 - [N113 · KY-004 push button](https://www.aliexpress.com/item/1005012773377383.html) · [YAML](../config/part_details/electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_input_switch_push_button_ky_004_black_pcb_aliexpress`
 - [N115 · PCM5102A I²S DAC](https://www.aliexpress.com/item/1005013419686940.html) · [YAML](../config/part_details/electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress/working.yaml) · 15 contacts · `electronic_breakout_output_audio_dac_i2s_pcm5102a_purple_pcb_aliexpress`
 - [N116 · Rotary potentiometer module](https://www.aliexpress.com/item/1005011897805317.html) · [YAML](../config/part_details/electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_input_potentiometer_rotary_rv09_black_pcb_aliexpress`
+- [N120 · Tiny RTC DS1307](https://www.aliexpress.com/item/1005013816690556.html) · [YAML](../config/part_details/electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress/working.yaml) · 17 contacts · `electronic_breakout_interface_timekeeping_rtc_tiny_rtc_aa124_blue_pcb_aliexpress`
 - [N123 · 1S Li-ion protection board](https://www.aliexpress.com/item/1005012683640316.html) · [YAML](../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_power_battery_protection_lithium_ion_1s_qs_b401anl_red_pcb_aliexpress`
 - [N127 · GUVA-S12SD UV](https://www.aliexpress.com/item/1005010022028049.html) · [YAML](../config/part_details/electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_sensor_ultraviolet_analog_guva_s12sd_purple_pcb_aliexpress`
 - [N130 · LIS3MDL magnetometer](https://www.aliexpress.com/item/1005010279889278.html) · [YAML](../config/part_details/electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress/working.yaml) · 12 contacts · `electronic_breakout_sensor_magnetic_magnetometer_lis3mdl_purple_pcb_aliexpress`
 - [N133 · NAU7802 bridge ADC](https://www.aliexpress.com/item/1005011531954896.html) · [YAML](../config/part_details/electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress/working.yaml) · 18 contacts · `electronic_breakout_sensor_load_cell_amplifier_nau7802_black_pcb_aliexpress`
+- [N134 · SSD1331 colour OLED](https://www.aliexpress.com/item/1005004166227174.html) · [YAML](../config/part_details/electronic_breakout_output_display_oled_ssd1331_spi_rgb_v2_0_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_output_display_oled_ssd1331_spi_rgb_v2_0_aliexpress`
+- [N137 · XY-LPWM generator](https://www.aliexpress.com/item/1005009718608121.html) · [YAML](../config/part_details/electronic_breakout_output_waveform_generator_pwm_xy_lpwm_blue_pcb_aliexpress/working.yaml) · 11 contacts · `electronic_breakout_output_waveform_generator_pwm_xy_lpwm_blue_pcb_aliexpress`
+- [N138 · 2S protection board](https://www.aliexpress.com/item/1005005825869227.html) · [YAML](../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress`
+- [N139 · MAX3485 RS485](https://www.aliexpress.com/item/1005013023575574.html) · [YAML](../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress`
+- [N140 · Analogue TDS interface](https://www.aliexpress.com/item/1005007511446508.html) · [YAML](../config/part_details/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress`
+- [N141 · Dual-output slide potentiometer](https://www.aliexpress.com/item/1005013400534460.html) · [YAML](../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress`
+- [N142 · Inductive 5 V receiver](https://www.aliexpress.com/item/1005013056953212.html) · [YAML](../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress`
+- [N143 · KY-010 slotted interrupter](https://www.aliexpress.com/item/1005012350597018.html) · [YAML](../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress`
+- [N145 · TPA3116D2 stereo board](https://www.aliexpress.com/item/1005013559316663.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress`
+- [N146 · 74HC595 shift register board](https://www.aliexpress.com/item/1005012970157722.html) · [YAML](../config/part_details/electronic_breakout_interface_shift_register_serial_to_parallel_74hc595_24_output_purple_pcb_aliexpress/working.yaml) · 60 contacts · `electronic_breakout_interface_shift_register_serial_to_parallel_74hc595_24_output_purple_pcb_aliexpress`
+- [N148 · E32-433T20D LoRa](https://www.aliexpress.com/item/1005003527231688.html) · [YAML](../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress`
+- [N149 · IP5328P dual USB board](https://www.aliexpress.com/item/1005012847614138.html) · [YAML](../config/part_details/electronic_breakout_power_power_bank_ip5328p_dual_usb_a_v1_0_black_pcb_aliexpress/working.yaml) · 2 contacts · `electronic_breakout_power_power_bank_ip5328p_dual_usb_a_v1_0_black_pcb_aliexpress`
+- [N152 · TSL2591](https://www.aliexpress.com/item/1005012939693194.html) · [YAML](../config/part_details/electronic_breakout_sensor_ambient_light_i2c_tsl2591_blue_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_sensor_ambient_light_i2c_tsl2591_blue_pcb_aliexpress`
+- [N154 · PAM8610 stereo amplifier](https://www.aliexpress.com/item/1005013550211445.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_stereo_pam8610_volume_control_black_pcb_aliexpress/working.yaml) · 14 contacts · `electronic_breakout_output_audio_amplifier_stereo_pam8610_volume_control_black_pcb_aliexpress`
+- [N155 · SGP30 air quality](https://www.aliexpress.com/item/1005008709547410.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress`
+- [N156 · AMG8833 thermal grid](https://www.aliexpress.com/item/1005006574741252.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress`
+- [N158 · GY-61 ADXL335](https://www.aliexpress.com/item/1005008638017597.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_accelerometer_adxl335_gy_61_blue_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_sensor_motion_accelerometer_adxl335_gy_61_blue_pcb_aliexpress`
+- [N159 · HX710B pressure board](https://www.aliexpress.com/item/1005012408575051.html) · [YAML](../config/part_details/electronic_breakout_sensor_pressure_pneumatic_hx710b_red_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_sensor_pressure_pneumatic_hx710b_red_pcb_aliexpress`
+- [N161 · INA260](https://www.aliexpress.com/item/1005009749471993.html) · [YAML](../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina260_mrs150a_black_pcb_aliexpress/working.yaml) · 20 contacts · `electronic_breakout_sensor_power_monitor_current_voltage_ina260_mrs150a_black_pcb_aliexpress`
+- [N162 · KY-016 RGB LED](https://www.aliexpress.com/item/1005009235505823.html) · [YAML](../config/part_details/electronic_breakout_output_display_led_rgb_ky_016_black_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_output_display_led_rgb_ky_016_black_pcb_aliexpress`
+- [N164 · MAX30102 optical sensor](https://www.aliexpress.com/item/1005010646216333.html) · [YAML](../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml) · 11 contacts · `electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress`
+- [N166 · NE555 adjustable pulse board](https://www.aliexpress.com/item/2043481368.html) · [YAML](../config/part_details/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress`
+- [N167 · PH4502C pH interface](https://www.aliexpress.com/item/1005012842330749.html) · [YAML](../config/part_details/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress/working.yaml) · 11 contacts · `electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress`
+- [N168 · TP5000 charger](https://www.aliexpress.com/item/1005012584313116.html) · [YAML](../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5000_selectable_green_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_power_battery_charger_lithium_tp5000_selectable_green_pcb_aliexpress`
+- [N169 · VL53L5CX depth array](https://www.aliexpress.com/item/1005012700930131.html) · [YAML](../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l5cx_qwiic_red_pcb_aliexpress/working.yaml) · 31 contacts · `electronic_breakout_sensor_distance_time_of_flight_vl53l5cx_qwiic_red_pcb_aliexpress`
+- [N171 · HC-SR505 mini PIR](https://www.aliexpress.com/item/1005012353861330.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml) · 3 contacts · `electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress`
+- [N173 · Raspberry Pi T-cobbler 40-pin](https://www.aliexpress.com/item/1005003222353618.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_gpio_raspberry_pi_t_cobbler_40_pin_v2_4_blue_pcb_aliexpress/working.yaml) · 80 contacts · `electronic_breakout_interface_expansion_gpio_raspberry_pi_t_cobbler_40_pin_v2_4_blue_pcb_aliexpress`
+- [N176 · ESP-01S Wi-Fi module](https://www.aliexpress.com/item/1005008186664169.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress`
+- [N177 · ESP32-C6 development board](https://www.aliexpress.com/item/1005009494694247.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_esp32_c6_kitc_a_v1_0_dual_usb_c_black_pcb_aliexpress/working.yaml) · 56 contacts · `electronic_breakout_microcontroller_esp32_c6_kitc_a_v1_0_dual_usb_c_black_pcb_aliexpress`
+- [N178 · ACS758 Hall current carrier](https://www.aliexpress.com/item/1005010429092255.html) · [YAML](../config/part_details/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress`
+- [N179 · GY-31 TCS3200](https://www.aliexpress.com/item/1005013038259219.html) · [YAML](../config/part_details/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress`
+- [N180 · LR7843 isolated switch](https://www.aliexpress.com/item/1005009178927930.html) · [YAML](../config/part_details/electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_output_switch_mosfet_pwm_hw_532_black_pcb_aliexpress`
+- [N181 · MAX7219 single 8×8 tile](https://www.aliexpress.com/item/1005005960448709.html) · [YAML](../config/part_details/electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress`
+- [N184 · KY-025 reed comparator](https://www.aliexpress.com/item/1005005240752465.html) · [YAML](../config/part_details/electronic_breakout_sensor_magnetic_reed_switch_ky_025_red_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_sensor_magnetic_reed_switch_ky_025_red_pcb_aliexpress`
+- [N187 · ESP-01 breadboard adapter](https://www.aliexpress.com/item/1005012705859822.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress/working.yaml) · 16 contacts · `electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress`
+- [N188 · GY-68 BMP180](https://www.aliexpress.com/item/1005007935373624.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress`
+- [N189 · HC-06 four-pin carrier](https://www.aliexpress.com/item/1005006483572858.html) · [YAML](../config/part_details/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress`
+- [N190 · PAM8302A mono board](https://www.aliexpress.com/item/1005012652875661.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress`
+- [N192 · TPA3118 mono amplifier](https://www.aliexpress.com/item/1005009582364647.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress`
+- [N193 · XL6019 step-up converter](https://www.aliexpress.com/item/1005009476437304.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_xl6019_adjustable_model_b_orange_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_power_dc_to_dc_step_up_xl6019_adjustable_model_b_orange_pcb_aliexpress`
+- [N194 · TMC5160 breakout](https://www.aliexpress.com/item/1005012041940583.html) · [YAML](../config/part_details/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress/working.yaml) · 28 contacts · `electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress`
+- [N195 · MPU9250 nine-axis IMU](https://www.aliexpress.com/item/1005012817833198.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_sensor_motion_imu_zy_mpu9250_blue_pcb_aliexpress`
+- [N198 · DB9 terminal breakout](https://www.aliexpress.com/item/1005009453226850.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml) · 29 contacts · `electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress`
+- [N199 · Turbidity sensor interface](https://www.aliexpress.com/item/1005009317379325.html) · [YAML](../config/part_details/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress`
+- [N202 · GY-BMI160](https://www.aliexpress.com/item/1005006982538047.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress/working.yaml) · 12 contacts · `electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress`
+- [N203 · MAX31855 K-type carrier](https://www.aliexpress.com/item/1005006209059594.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress/working.yaml) · 7 contacts · `electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress`
+- [N206 · SX1308 boost converter](https://www.aliexpress.com/item/1005011973968747.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_sx1308_adjustable_blue_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_power_dc_to_dc_step_up_sx1308_adjustable_blue_pcb_aliexpress`
+- [N207 · MX1508 dual driver](https://www.aliexpress.com/item/1005005881688848.html) · [YAML](../config/part_details/electronic_breakout_output_motor_dc_driver_mx1508_dual_channel_red_pcb_aliexpress/working.yaml) · 10 contacts · `electronic_breakout_output_motor_dc_driver_mx1508_dual_channel_red_pcb_aliexpress`
+- [N208 · SHT40](https://www.aliexpress.com/item/1005012865543976.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress/working.yaml) · 28 contacts · `electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress`
+- [N210 · CH376S USB host](https://www.aliexpress.com/item/1005007582284920.html) · [YAML](../config/part_details/electronic_breakout_interface_storage_usb_host_ch376s_blue_pcb_aliexpress/working.yaml) · 25 contacts · `electronic_breakout_interface_storage_usb_host_ch376s_blue_pcb_aliexpress`
+- [N211 · DR21A01 single DPDT relay](https://www.aliexpress.com/item/1005012761154644.html) · [YAML](../config/part_details/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress`
+- [N212 · DY-SV5W voice playback](https://www.aliexpress.com/item/1005012936718530.html) · [YAML](../config/part_details/electronic_breakout_output_audio_mp3_player_dy_sv5w_blue_pcb_aliexpress/working.yaml) · 40 contacts · `electronic_breakout_output_audio_mp3_player_dy_sv5w_blue_pcb_aliexpress`
+- [N213 · HB100 Doppler board](https://www.aliexpress.com/item/1005012906989933.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_microwave_radar_tdwb_zh100_green_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_sensor_motion_microwave_radar_tdwb_zh100_green_pcb_aliexpress`
+- [N215 · BNO085 motion processor](https://www.aliexpress.com/item/1005009898088463.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress/working.yaml) · 15 contacts · `electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress`
+- [N216 · CC2530 Zigbee core board](https://www.aliexpress.com/item/1005009299352892.html) · [YAML](../config/part_details/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress/working.yaml) · 29 contacts · `electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress`
+- [N218 · ENC28J60 SPI Ethernet](https://www.aliexpress.com/item/1005009295453103.html) · [YAML](../config/part_details/electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress/working.yaml) · 24 contacts · `electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress`
+- [N220 · PCF8563 clock](https://www.aliexpress.com/item/1005013725741002.html) · [YAML](../config/part_details/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress`
+- [N221 · VEML7700](https://www.aliexpress.com/item/1005009267990830.html) · [YAML](../config/part_details/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress`
+- [N223 · ADuM1201 serial isolator](https://www.aliexpress.com/item/1005009578757783.html) · [YAML](../config/part_details/electronic_breakout_interface_isolation_digital_adum1201_short_board_purple_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_interface_isolation_digital_adum1201_short_board_purple_pcb_aliexpress`
+- [N224 · DS1302 clock module](https://www.aliexpress.com/item/1005006627321251.html) · [YAML](../config/part_details/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress`
+- [N225 · HLK-LD2410B radar](https://www.aliexpress.com/item/1005010525480177.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress/working.yaml) · 15 contacts · `electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress`
+- [N226 · BN-220 GNSS](https://www.aliexpress.com/item/1005012053037416.html) · [YAML](../config/part_details/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress/working.yaml) · 4 contacts · `electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress`
+- [N230 · ATGM336H GNSS carrier](https://www.aliexpress.com/item/1005012373253106.html) · [YAML](../config/part_details/electronic_breakout_wireless_gps_receiver_gnss_five_pad_black_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_wireless_gps_receiver_gnss_five_pad_black_pcb_aliexpress`
+- [N231 · BMP388 altimeter](https://www.aliexpress.com/item/1005012067734269.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp388_black_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_sensor_environmental_pressure_temperature_bmp388_black_pcb_aliexpress`
+- [N234 · KY-020 tilt switch](https://www.aliexpress.com/item/1005013524111289.html) · [YAML](../config/part_details/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress`
+- [N235 · KY-026 infrared detector](https://www.aliexpress.com/item/1005006910473428.html) · [YAML](../config/part_details/electronic_breakout_sensor_infrared_flame_detector_ky_026_hw_484_red_pcb_aliexpress/working.yaml) · 9 contacts · `electronic_breakout_sensor_infrared_flame_detector_ky_026_hw_484_red_pcb_aliexpress`
+- [N236 · KY-028 thermistor comparator](https://www.aliexpress.com/item/1005012201589791.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermistor_comparator_ky_028_red_pcb_aliexpress/working.yaml) · 8 contacts · `electronic_breakout_sensor_temperature_thermistor_comparator_ky_028_red_pcb_aliexpress`
+- [N238 · PCA9555 I²C expander](https://www.aliexpress.com/item/1005012952698485.html) · [YAML](../config/part_details/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress/working.yaml) · 24 contacts · `electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress`
+- [N240 · TJA1050 standalone CAN board](https://www.aliexpress.com/item/1005012979326190.html) · [YAML](../config/part_details/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress/working.yaml) · 6 contacts · `electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress`
+- [N241 · TMP117 digital thermometer](https://www.aliexpress.com/item/1005013683687449.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress/working.yaml) · 5 contacts · `electronic_breakout_sensor_temperature_i2c_tmp11x_v1_0_green_pcb_aliexpress`
+- [N243 · CH32V003 minimum system](https://www.aliexpress.com/item/1005007639289248.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/working.yaml) · 41 contacts · `electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress`
+- [N247 · KY-031 knock switch](https://www.aliexpress.com/item/1005001688030454.html) · [YAML](../config/part_details/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress/working.yaml) · 13 contacts · `electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress`
+- [N248 · 4S LiFePO4 protection board](https://www.aliexpress.com/item/1005004409373463.html) · [YAML](../config/part_details/electronic_breakout_power_battery_protection_lifepo4_4s_40_amp_turmera_green_pcb_aliexpress/working.yaml) · 17 contacts · `electronic_breakout_power_battery_protection_lifepo4_4s_40_amp_turmera_green_pcb_aliexpress`
+- [N249 · TPS61088 boost board](https://www.aliexpress.com/item/1005012956781508.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/working.yaml) · 14 contacts · `electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress`
 
 ## Changed studies to review again
 
@@ -284,19 +445,9 @@ None.
   - **Reason** Four angled fronts hide the board-plane terminal and header joints. No confirmed dimensions or PCB-plane reference for even a provisional study.
   - **Evidence** 5v reselected after plan, 16 cases and 48 switched contacts mapped in source. Local 3.5 and 5 mm terminal candidates checked. No reverse image, manual, video or drawing.
   - **Needed** Scaled 5v underside with all connector joints, control header spacing and complete outline. Confirm bores and missing legends.
-- [N211 · DR21A01 single DPDT relay](https://www.aliexpress.com/item/1005012761154644.html) · [YAML](../config/part_details/electronic_breakout_output_relay_1_channel_dpdt_dr21a01_5_volt_green_pcb_aliexpress/working.yaml)
-  - **Stage** Study - oblique relay geometry
-  - **Reason** All three photos are oblique. The stated assembly size does not establish bare dimensions or an independent check span.
-  - **Evidence** Single pictured DR21A01. G3 establishes 5 V mark and nine labels. Description panels repeat the same views. Nine-pin OOMP candidate checked. Hypothetical rear projection gives 20.96 mm versus 20.32 mm across eight candidate intervals. No independent shared via or rim pair.
-  - **Needed** Scaled perpendicular underside with nine solder centres and bare edges or a dimensioned PCB drawing including header offsets. Verify coil and both changeover groups on a sample.
 
 ## Earlier registration blocks
 
-- [N010 · HM-10 BLE carrier](https://www.aliexpress.com/item/1005008852247588.html)
-  - **Stage** Registration - radio identity
-  - **Reason** Seller calls this HM-10 but the sole pictured carrier reads AC-BT-V4 AIO Module. No evidence identifies HM-10 firmware or the fitted module.
-  - **Evidence** Super Electric modules Market, 1005008852247588. Galleries 1-2 show STATE VCC GND TXD RXD BRK. Gallery 3 enlarged shows six pins and blue radio with unreadable IC, unlike existing button-equipped HC-05. Specifications and description claim magnetic sensing. Three description panels show No Photo. Manual link Sb60f640e61cd4b3080c58459ba2f9bf7l.pdf produced no readable document.
-  - **Needed** Obtain a same-item radio marking and matching firmware identification or seller manual explicitly linking this AC-BT-V4 assembly to HM-10. Keep alternate boards separate.
 - [N016 · ZK-4KX bench regulator](https://www.aliexpress.com/item/1005012572182723.html)
   - **Stage** Registration - primary listing
   - **Reason** AliExpress reports page not found in the current UK session.
@@ -347,11 +498,6 @@ None.
   - **Reason** AliExpress reports page not found in the current UK session.
   - **Evidence** Opened the exact CSV item in the visible in-app browser and reloaded once. Both returned the missing-page notice without a product gallery or variant controls. Recommendations excluded.
   - **Needed** Restore access to the same US-100 ultrasonic board including mode jumper item or provide dated same-item screenshots including the selected product, both faces and specifications. A different primary needs a separate replacement review.
-- [N083 · XH-M609 disconnect board](https://www.aliexpress.com/item/1005012437842356.html)
-  - **Stage** Registration - primary relay listing
-  - **Reason** AliExpress page not found. Cannot verify XH-M609 option or relay contacts.
-  - **Evidence** Exact URL opened and reloaded once in visible browser. Both showed the missing page notice. No option, case code, terminal legends or contact diagram available.
-  - **Needed** Restore the original item or supply same-item dated evidence of selected voltage and revision, both faces, relay marking, connector and polarity details, dimensions and switching diagram. Then complete the full relay study.
 - [N091 · AD620 amplifier](https://www.aliexpress.com/item/1005009829423718.html)
   - **Stage** Registration - primary listing
   - **Reason** AliExpress reports page not found in the current UK session.
@@ -382,11 +528,6 @@ None.
   - **Reason** The exact W1209 page is unavailable in the signed-in UK session.
   - **Evidence** Both initial visible browser visit and exact reload returned page not found, no options, gallery, contact symbols or case codes.
   - **Needed** Restore the same listing or supply authenticated same-item option evidence with voltage, one legible relay case, probe and power interface, contact diagram, both faces and dimension views. Complete relay study needed before acceptance.
-- [N120 · Tiny RTC DS1307](https://www.aliexpress.com/item/1005013816690556.html)
-  - **Stage** Registration - contradictory clock IC
-  - **Reason** AA124 is advertised as DS1307 plus EEPROM but both U2 and U3 read 24C32N with the same code.
-  - **Evidence** Checked all six gallery shots and expanded description. Gallery 1 and panel 1 repeat identical markings on the Tiny RTC, P1 and P2, crystal, two holes and reverse holder. Other photos show only the reverse. Text claims 27 × 28 × 8.4 mm.
-  - **Needed** Obtain an unaltered AA124 front image showing DS1307 and 24C32 separately and verify the holder circuit and fitted cell type before any battery guidance.
 - [N125 · USB to CAN analyser](https://www.aliexpress.com/item/1005011664566215.html)
   - **Stage** Registration - exposed board required
   - **Reason** Only an enclosed UTC-T01 is offered. The target requires an exposed USB to CAN board.
@@ -397,11 +538,6 @@ None.
   - **Reason** AliExpress reports page not found in the current UK session.
   - **Evidence** Opened the exact CSV item in the visible in-app browser and reloaded once. Both returned the missing-page notice without a product gallery or variant controls. Recommendations excluded.
   - **Needed** Restore access to the same KY-018 photoresistor item or provide dated same-item screenshots including the selected product, both faces and specifications. A different primary needs a separate replacement review.
-- [N134 · SSD1331 colour OLED](https://www.aliexpress.com/item/1005004166227174.html)
-  - **Stage** Registration - incompatible OLED drawings
-  - **Reason** No matching board photo. Title and text specify 96×64 and seven SPI pins, attributes say 128×64 and the front view shows only six pads.
-  - **Evidence** Selected 1 PCS. Gallery 2 rear V2.0 drawing has seven positions, gallery 3 front six. Both 27.3 × 30.7 mm with 14 × 2 mm notch. Front gives 2 mm holes, 2 mm inset and 2.54 mm pitch. Expanded panels repeat drawings. Video sampled throughout shows factory equipment.
-  - **Needed** Obtain same-option physical front and back photos with seven contacts, resolution and revision and match the correct header offsets to the drawings.
 - [N135 · TRRS audio jack breakout](https://www.aliexpress.com/item/1005011791008085.html)
   - **Stage** Registration - regional availability
   - **Reason** AliExpress states the item is currently unavailable in this location.
@@ -447,16 +583,6 @@ None.
   - **Reason** No internal PCB visible for CH340 and no photo explicitly tied to this choice.
   - **Evidence** CH340 selected. G1–5 and D1–5 show only covered USB-A dongles with two screws. Other cases explicitly say PL2303 or FT232. Seller PDF S649ddd57ace84631a30f284e8653da991.pdf is a generic one-page store notice with no model data.
   - **Needed** Exact CH340 option with cover removed showing board marking, bridge, terminal legends and layout on both faces.
-- [N177 · ESP32-C6 development board](https://www.aliexpress.com/item/1005009494694247.html)
-  - **Stage** model conflict
-  - **Reason** Only selectable Model Number is N4. Every legible radio can and the title identify N8, so the pictured board cannot be verified for the selected model.
-  - **Evidence** Clicked N4 and checked all six images and eleven panels. G1 and G6 read DOIT ESPC6-32 N8. G2 rear ESP32-C6-KITC-A V1.0, two rows of 16 and dual USB-C. D7 illustrates a different WROOM DevKitC-1 and swaps key positions. No N4 photo or manual.
-  - **Needed** Same-item N4 front and reverse or seller correction confirming which radio and carrier the N4 option supplies.
-- [N180 · LR7843 isolated switch](https://www.aliexpress.com/item/1005009178927930.html)
-  - **Stage** transistor variant
-  - **Reason** LR7843 readback but FR120N on every readable power device. No option photo supports the requested transistor.
-  - **Evidence** G2–5, expanded panels and 0–14 s video frames show HW-532 with FR120N and PC817-type input. PWM/GND versus three + LOAD − pads and loose blocks differ from XY-MOS. Shared 23 × 16 mm prose cannot verify the LR7843.
-  - **Needed** Selected LR7843 face showing its fitted device code and board identifier, with matching back and dimensions.
 - [N183 · VS1053B audio shield](https://www.aliexpress.com/item/1005008964009203.html)
   - **Stage** Registration - primary listing unavailable
   - **Reason** The exact VS1053B audio shield page could not be found.
@@ -472,11 +598,6 @@ None.
   - **Reason** The exact TMC2208 StepStick page could not be found.
   - **Evidence** Visible AliExpress item and one direct reload returned page not found. No selectable variant or product photographs.
   - **Needed** Restore the exact listing or authorise separate replacement verification. Confirm TMC2208 StepStick markings, option and PCB layout before registration.
-- [N195 · MPU9250 nine-axis IMU](https://www.aliexpress.com/item/1005012817833198.html)
-  - **Stage** magnetometer verification
-  - **Reason** The required magnetometer cannot be verified from this listing. The annotated schematic does not identify the advertised chip.
-  - **Evidence** ZY-MPU9250 selected. G7 blue carrier has an NP92-like marking and eight edge contacts. D2 and D4 claim integrated magnetometer, D3 mentions external magnetometer, D8 labels U1 MPU9230. G6 arrows say 21 × 14.5 mm but selected photo aspect differs.
-  - **Needed** Exact carrier revision with traceable device marking and evidence of the onboard magnetometer, such as a sample register read and three-axis measurement. Confirm board size.
 - [N196 · G3MB-202P one-channel SSR](https://www.aliexpress.com/item/1005012758007192.html)
   - **Stage** component without breakout
   - **Reason** The exact listing offers a bare four-lead SIP solid-state relay, no assembled board.
@@ -522,21 +643,11 @@ None.
   - **Reason** Only the ENS160 is pictured and described despite CCS811 in the title.
   - **Evidence** Purple was the only selection and was clicked. G2 G3 and D4 D5 show ENS160 with INT ADD CS SDA SCL GND VCC. Seller description and linked PDF both describe ENS160. No selectable CCS811.
   - **Needed** An exact CCS811 option with confirming PCB and chip photos or separately authorised replacement listing. Do not transfer the ENS160 dimensions.
-- [N230 · ATGM336H GNSS carrier](https://www.aliexpress.com/item/1005012373253106.html)
-  - **Stage** Registration - conflicting GNSS identity
-  - **Reason** Title calls this an ATGM336H replacement. The only pictured face does not establish which receiver is fitted.
-  - **Evidence** Suzpng Limited Store standalone module G3 and kit G1 G2 G4 show five pads, backup component and RF socket. D1 shows 15.7 by 13.1 and 2.54 pitch. D2 shows 5V RX TX GND PPS. Prose describes ATGM336H-5N and AT6558. Generic PDF and warehouse video do not resolve the model.
-  - **Needed** A reverse-side photo identifying ATGM336H on this five-pad carrier or a model-specific assembly drawing confirming the installed receiver.
 - [N237 · Nokia 5110 LCD carrier](https://www.aliexpress.com/item/1005003638145694.html)
   - **Stage** Registration - primary listing unavailable
   - **Reason** The exact Nokia 5110 LCD carrier page could not be found.
   - **Evidence** Visible AliExpress item and one direct reload returned page not found. No selectable variant or product photographs.
   - **Needed** Restore the exact listing or authorise separate replacement verification. Confirm Nokia 5110 LCD carrier markings, option and PCB layout before registration.
-- [N241 · TMP117 digital thermometer](https://www.aliexpress.com/item/1005013683687449.html)
-  - **Stage** Registration - contradictory sensor photos
-  - **Reason** TMP117 selector shows a small rectangular package inconsistent with the advertised TMP117AIDRVR. TMP119 cannot be excluded.
-  - **Evidence** Enjoying Goods Store switching TMP117 to TMP119 and back confirms G6 small rectangular vs G7 larger square package on TMP11X V1.0. https://www.ti.com/product/TMP117 lists DRV 2 mm square and YBG, while https://www.ti.com/product/TMP119 lists only YBG. The seller pairs TMP117 with DRV and TMP119 with YBG. PDF is an air filter label. G3/D10 show 32.196 × 13 mm carrier, 11 mm head, 5.126 mm stem, 2.54 mm pitch, SDA SCL ALT GND VDD.
-  - **Needed** Seller confirmation of actual TMP117 order code and matching selector photo or sample device ID for this option. Recheck drawing against that revision.
 - [N242 · VEML6075 UV](https://www.aliexpress.com/item/1005013697574577.html)
   - **Stage** Registration - primary listing unavailable
   - **Reason** The exact VEML6075 UV sensor page could not be found.
@@ -555,85 +666,4 @@ None.
 
 ## Pending drafts in rank order
 
-- [N136 · W5100 Ethernet shield](https://www.aliexpress.com/item/1005012118911457.html) · [YAML](../config/part_details/electronic_breakout_interface_ethernet_spi_w5100_uno_shield_blue_pcb_aliexpress/working.yaml)
-- [N137 · XY-LPWM generator](https://www.aliexpress.com/item/1005009718608121.html) · [YAML](../config/part_details/electronic_breakout_output_waveform_generator_pwm_xy_lpwm_blue_pcb_aliexpress/working.yaml)
-- [N138 · 2S protection board](https://www.aliexpress.com/item/1005005825869227.html) · [YAML](../config/part_details/electronic_breakout_power_battery_protection_lithium_ion_2s_blue_pcb_aliexpress/working.yaml)
-- [N139 · MAX3485 RS485](https://www.aliexpress.com/item/1005013023575574.html) · [YAML](../config/part_details/electronic_breakout_interface_rs485_transceiver_max3485_v2_05_blue_pcb_aliexpress/working.yaml)
-- [N140 · Analogue TDS interface](https://www.aliexpress.com/item/1005007511446508.html) · [YAML](../config/part_details/electronic_breakout_sensor_water_quality_tds_analog_v1_0_blue_pcb_aliexpress/working.yaml)
-- [N141 · Dual-output slide potentiometer](https://www.aliexpress.com/item/1005013400534460.html) · [YAML](../config/part_details/electronic_breakout_input_potentiometer_slide_dual_channel_hw_233_red_pcb_aliexpress/working.yaml)
-- [N142 · Inductive 5 V receiver](https://www.aliexpress.com/item/1005013056953212.html) · [YAML](../config/part_details/electronic_breakout_power_wireless_charging_inductive_receiver_5_volt_1_amp_green_pcb_aliexpress/working.yaml)
-- [N143 · KY-010 slotted interrupter](https://www.aliexpress.com/item/1005012350597018.html) · [YAML](../config/part_details/electronic_breakout_sensor_optical_slotted_interrupter_ky_010_black_pcb_aliexpress/working.yaml)
-- [N144 · RJ45 8P8C breakout](https://www.aliexpress.com/item/1005013011724832.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_adapter_rj45_8p8c_straight_header_blue_pcb_aliexpress/working.yaml)
-- [N145 · TPA3116D2 stereo board](https://www.aliexpress.com/item/1005013559316663.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress/working.yaml)
-- [N146 · 74HC595 shift register board](https://www.aliexpress.com/item/1005012970157722.html) · [YAML](../config/part_details/electronic_breakout_interface_shift_register_serial_to_parallel_74hc595_24_output_purple_pcb_aliexpress/working.yaml)
-- [N148 · E32-433T20D LoRa](https://www.aliexpress.com/item/1005003527231688.html) · [YAML](../config/part_details/electronic_breakout_wireless_rf_transceiver_lora_uart_e32_433t20d_v8_green_pcb_aliexpress/working.yaml)
-- [N149 · IP5328P dual USB board](https://www.aliexpress.com/item/1005012847614138.html) · [YAML](../config/part_details/electronic_breakout_power_power_bank_ip5328p_dual_usb_a_v1_0_black_pcb_aliexpress/working.yaml)
-- [N150 · MCP4728 quad DAC](https://www.aliexpress.com/item/1005009420344428.html) · [YAML](../config/part_details/electronic_breakout_output_digital_to_analog_i2c_mcp4728_gy_mcp4728_black_pcb_aliexpress/working.yaml)
-- [N152 · TSL2591](https://www.aliexpress.com/item/1005012939693194.html) · [YAML](../config/part_details/electronic_breakout_sensor_ambient_light_i2c_tsl2591_blue_pcb_aliexpress/working.yaml)
-- [N153 · TTP224 four-key panel](https://www.aliexpress.com/item/1005011913171008.html) · [YAML](../config/part_details/electronic_breakout_input_touch_capacitive_ttp224_4_key_blue_pcb_aliexpress/working.yaml)
-- [N154 · PAM8610 stereo amplifier](https://www.aliexpress.com/item/1005013550211445.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_stereo_pam8610_volume_control_black_pcb_aliexpress/working.yaml)
-- [N155 · SGP30 air quality](https://www.aliexpress.com/item/1005008709547410.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_air_quality_i2c_sgp30_blue_pcb_aliexpress/working.yaml)
-- [N156 · AMG8833 thermal grid](https://www.aliexpress.com/item/1005006574741252.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermal_array_amg8833_blue_pcb_aliexpress/working.yaml)
-- [N158 · GY-61 ADXL335](https://www.aliexpress.com/item/1005008638017597.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_accelerometer_adxl335_gy_61_blue_pcb_aliexpress/working.yaml)
-- [N159 · HX710B pressure board](https://www.aliexpress.com/item/1005012408575051.html) · [YAML](../config/part_details/electronic_breakout_sensor_pressure_pneumatic_hx710b_red_pcb_aliexpress/working.yaml)
-- [N161 · INA260](https://www.aliexpress.com/item/1005009749471993.html) · [YAML](../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina260_mrs150a_black_pcb_aliexpress/working.yaml)
-- [N162 · KY-016 RGB LED](https://www.aliexpress.com/item/1005009235505823.html) · [YAML](../config/part_details/electronic_breakout_output_display_led_rgb_ky_016_black_pcb_aliexpress/working.yaml)
-- [N164 · MAX30102 optical sensor](https://www.aliexpress.com/item/1005010646216333.html) · [YAML](../config/part_details/electronic_breakout_sensor_optical_reflective_ppg_i2c_max30102_black_pcb_aliexpress/working.yaml)
-- [N166 · NE555 adjustable pulse board](https://www.aliexpress.com/item/2043481368.html) · [YAML](../config/part_details/electronic_breakout_output_signal_pulse_generator_ne555_adjustable_frequency_blue_pcb_aliexpress/working.yaml)
-- [N167 · PH4502C pH interface](https://www.aliexpress.com/item/1005012842330749.html) · [YAML](../config/part_details/electronic_breakout_sensor_liquid_ph_ph4502c_bnc_green_pcb_aliexpress/working.yaml)
-- [N168 · TP5000 charger](https://www.aliexpress.com/item/1005012584313116.html) · [YAML](../config/part_details/electronic_breakout_power_battery_charger_lithium_tp5000_selectable_green_pcb_aliexpress/working.yaml)
-- [N169 · VL53L5CX depth array](https://www.aliexpress.com/item/1005012700930131.html) · [YAML](../config/part_details/electronic_breakout_sensor_distance_time_of_flight_vl53l5cx_qwiic_red_pcb_aliexpress/working.yaml)
-- [N171 · HC-SR505 mini PIR](https://www.aliexpress.com/item/1005012353861330.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_pir_hc_sr505_mini_green_pcb_aliexpress/working.yaml)
-- [N172 · Mega 2560 Pro Embed](https://www.aliexpress.com/item/1005006400071265.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_mega_2560_pro_embed_atmega2560_ch340g_micro_usb_black_pcb_aliexpress/working.yaml)
-- [N173 · Raspberry Pi T-cobbler 40-pin](https://www.aliexpress.com/item/1005003222353618.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_gpio_raspberry_pi_t_cobbler_40_pin_v2_4_blue_pcb_aliexpress/working.yaml)
-- [N176 · ESP-01S Wi-Fi module](https://www.aliexpress.com/item/1005008186664169.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_esp8266_esp_01s_black_pcb_aliexpress/working.yaml)
-- [N178 · ACS758 Hall current carrier](https://www.aliexpress.com/item/1005010429092255.html) · [YAML](../config/part_details/electronic_breakout_sensor_current_hall_effect_acs758_050b_purple_pcb_aliexpress/working.yaml)
-- [N179 · GY-31 TCS3200](https://www.aliexpress.com/item/1005013038259219.html) · [YAML](../config/part_details/electronic_breakout_sensor_colour_rgb_frequency_tcs3200_black_pcb_aliexpress/working.yaml)
-- [N181 · MAX7219 single 8×8 tile](https://www.aliexpress.com/item/1005005960448709.html) · [YAML](../config/part_details/electronic_breakout_output_display_led_matrix_max7219_single_module_green_pcb_aliexpress/working.yaml)
-- [N184 · KY-025 reed comparator](https://www.aliexpress.com/item/1005005240752465.html) · [YAML](../config/part_details/electronic_breakout_sensor_magnetic_reed_switch_ky_025_red_pcb_aliexpress/working.yaml)
-- [N185 · Nextion NX3224K024](https://www.aliexpress.com/item/1005004740369257.html) · [YAML](../config/part_details/electronic_breakout_output_display_tft_lcd_serial_nextion_nx3224k024_320x240_resistive_touch_black_pcb_aliexpress/working.yaml)
-- [N187 · ESP-01 breadboard adapter](https://www.aliexpress.com/item/1005012705859822.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_breadboard_adapter_esp_01_black_pcb_aliexpress/working.yaml)
-- [N188 · GY-68 BMP180](https://www.aliexpress.com/item/1005007935373624.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp180_gy_68_double_hole_blue_pcb_aliexpress/working.yaml)
-- [N189 · HC-06 four-pin carrier](https://www.aliexpress.com/item/1005006483572858.html) · [YAML](../config/part_details/electronic_breakout_wireless_bluetooth_serial_hc_06_blue_pcb_aliexpress/working.yaml)
-- [N190 · PAM8302A mono board](https://www.aliexpress.com/item/1005012652875661.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_mono_pam8302a_purple_pcb_aliexpress/working.yaml)
-- [N192 · TPA3118 mono amplifier](https://www.aliexpress.com/item/1005009582364647.html) · [YAML](../config/part_details/electronic_breakout_output_audio_amplifier_mono_tpa3118_hw_327a_v0_0_2_blue_pcb_aliexpress/working.yaml)
-- [N193 · XL6019 step-up converter](https://www.aliexpress.com/item/1005009476437304.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_xl6019_adjustable_model_b_orange_pcb_aliexpress/working.yaml)
-- [N194 · TMC5160 breakout](https://www.aliexpress.com/item/1005012041940583.html) · [YAML](../config/part_details/electronic_breakout_output_motor_stepper_driver_tmc5160_bob_v1_2_white_pcb_aliexpress/working.yaml)
-- [N197 · PS2 joystick and button shield](https://www.aliexpress.com/item/1005013820135629.html) · [YAML](../config/part_details/electronic_breakout_input_joystick_dual_axis_ps2_uno_shield_keyestudio_ks0153_v1_a_black_pcb_aliexpress/working.yaml)
-- [N198 · DB9 terminal breakout](https://www.aliexpress.com/item/1005009453226850.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_db9_female_screw_terminal_green_pcb_aliexpress/working.yaml)
-- [N199 · Turbidity sensor interface](https://www.aliexpress.com/item/1005009317379325.html) · [YAML](../config/part_details/electronic_breakout_sensor_liquid_turbidity_optical_hjduino_blue_pcb_aliexpress/working.yaml)
-- [N202 · GY-BMI160](https://www.aliexpress.com/item/1005006982538047.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_accelerometer_gyroscope_bmi160_gy_bmi160_purple_pcb_aliexpress/working.yaml)
-- [N203 · MAX31855 K-type carrier](https://www.aliexpress.com/item/1005006209059594.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermocouple_spi_max31855_square_blue_pcb_aliexpress/working.yaml)
-- [N205 · ST7920 graphical LCD](https://www.aliexpress.com/item/1005012742185201.html) · [YAML](../config/part_details/electronic_breakout_output_display_graphic_lcd_lcd12864_st7920_12864b_v2_0_blue_screen_green_pcb_aliexpress/working.yaml)
-- [N206 · SX1308 boost converter](https://www.aliexpress.com/item/1005011973968747.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_sx1308_adjustable_blue_pcb_aliexpress/working.yaml)
-- [N207 · MX1508 dual driver](https://www.aliexpress.com/item/1005005881688848.html) · [YAML](../config/part_details/electronic_breakout_output_motor_dc_driver_mx1508_dual_channel_red_pcb_aliexpress/working.yaml)
-- [N208 · SHT40](https://www.aliexpress.com/item/1005012865543976.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_temperature_humidity_sht40_lcd_black_pcb_aliexpress/working.yaml)
-- [N210 · CH376S USB host](https://www.aliexpress.com/item/1005007582284920.html) · [YAML](../config/part_details/electronic_breakout_interface_storage_usb_host_ch376s_blue_pcb_aliexpress/working.yaml)
-- [N212 · DY-SV5W voice playback](https://www.aliexpress.com/item/1005012936718530.html) · [YAML](../config/part_details/electronic_breakout_output_audio_mp3_player_dy_sv5w_blue_pcb_aliexpress/working.yaml)
-- [N213 · HB100 Doppler board](https://www.aliexpress.com/item/1005012906989933.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_microwave_radar_tdwb_zh100_green_pcb_aliexpress/working.yaml)
-- [N215 · BNO085 motion processor](https://www.aliexpress.com/item/1005009898088463.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_orientation_bno085_gy_bno08x_purple_pcb_aliexpress/working.yaml)
-- [N216 · CC2530 Zigbee core board](https://www.aliexpress.com/item/1005009299352892.html) · [YAML](../config/part_details/electronic_breakout_wireless_rf_transceiver_zigbee_cc2530f256_sma_blue_pcb_aliexpress/working.yaml)
-- [N217 · Uno ProtoShield](https://www.aliexpress.com/item/1005010572780782.html) · [YAML](../config/part_details/electronic_breakout_interface_expansion_prototyping_uno_shield_mini_breadboard_blue_pcb_aliexpress/working.yaml)
-- [N218 · ENC28J60 SPI Ethernet](https://www.aliexpress.com/item/1005009295453103.html) · [YAML](../config/part_details/electronic_breakout_interface_ethernet_spi_enc28j60_mini_blue_pcb_aliexpress/working.yaml)
-- [N220 · PCF8563 clock](https://www.aliexpress.com/item/1005013725741002.html) · [YAML](../config/part_details/electronic_breakout_interface_timekeeping_rtc_pcf8563_hw_689_blue_pcb_aliexpress/working.yaml)
-- [N221 · VEML7700](https://www.aliexpress.com/item/1005009267990830.html) · [YAML](../config/part_details/electronic_breakout_sensor_ambient_light_i2c_veml7700_blue_pcb_aliexpress/working.yaml)
-- [N223 · ADuM1201 serial isolator](https://www.aliexpress.com/item/1005009578757783.html) · [YAML](../config/part_details/electronic_breakout_interface_isolation_digital_adum1201_short_board_purple_pcb_aliexpress/working.yaml)
-- [N224 · DS1302 clock module](https://www.aliexpress.com/item/1005006627321251.html) · [YAML](../config/part_details/electronic_breakout_interface_timekeeping_rtc_ds1302_mh_real_time_clock_modules_2_green_pcb_aliexpress/working.yaml)
-- [N225 · HLK-LD2410B radar](https://www.aliexpress.com/item/1005010525480177.html) · [YAML](../config/part_details/electronic_breakout_sensor_motion_microwave_radar_hlk_ld2410b_with_pin_blue_pcb_aliexpress/working.yaml)
-- [N226 · BN-220 GNSS](https://www.aliexpress.com/item/1005012053037416.html) · [YAML](../config/part_details/electronic_breakout_wireless_gps_receiver_bn_220_integrated_antenna_blue_pcb_aliexpress/working.yaml)
-- [N229 · ADS1220 converter](https://www.aliexpress.com/item/1005013325612861.html) · [YAML](../config/part_details/electronic_breakout_interface_adc_spi_ads1220_ads1x20_v3_0_black_pcb_aliexpress/working.yaml)
-- [N231 · BMP388 altimeter](https://www.aliexpress.com/item/1005012067734269.html) · [YAML](../config/part_details/electronic_breakout_sensor_environmental_pressure_temperature_bmp388_black_pcb_aliexpress/working.yaml)
-- [N232 · INA228](https://www.aliexpress.com/item/1005013710404951.html) · [YAML](../config/part_details/electronic_breakout_sensor_power_monitor_current_voltage_ina228_mjkdz_r002_red_pcb_aliexpress/working.yaml)
-- [N233 · JQ6500 voice module](https://www.aliexpress.com/item/1005013270116543.html) · [YAML](../config/part_details/electronic_breakout_output_audio_mp3_player_jq6500_16mbit_blue_pcb_aliexpress/working.yaml)
-- [N234 · KY-020 tilt switch](https://www.aliexpress.com/item/1005013524111289.html) · [YAML](../config/part_details/electronic_breakout_input_position_tilt_switch_ky_020_black_pcb_aliexpress/working.yaml)
-- [N235 · KY-026 infrared detector](https://www.aliexpress.com/item/1005006910473428.html) · [YAML](../config/part_details/electronic_breakout_sensor_infrared_flame_detector_ky_026_hw_484_red_pcb_aliexpress/working.yaml)
-- [N236 · KY-028 thermistor comparator](https://www.aliexpress.com/item/1005012201589791.html) · [YAML](../config/part_details/electronic_breakout_sensor_temperature_thermistor_comparator_ky_028_red_pcb_aliexpress/working.yaml)
-- [N238 · PCA9555 I²C expander](https://www.aliexpress.com/item/1005012952698485.html) · [YAML](../config/part_details/electronic_breakout_interface_gpio_expander_i2c_pca9555_16_channel_green_pcb_aliexpress/working.yaml)
-- [N239 · SSD1351 colour OLED](https://www.aliexpress.com/item/1005013819198874.html) · [YAML](../config/part_details/electronic_breakout_output_display_oled_ssd1351_spi_rgb_blue_pcb_aliexpress/working.yaml)
-- [N240 · TJA1050 standalone CAN board](https://www.aliexpress.com/item/1005012979326190.html) · [YAML](../config/part_details/electronic_breakout_interface_can_bus_transceiver_tja1050_green_pcb_aliexpress/working.yaml)
-- [N243 · CH32V003 minimum system](https://www.aliexpress.com/item/1005007639289248.html) · [YAML](../config/part_details/electronic_breakout_microcontroller_ch32v003_minimum_system_ch32v003f4u6_v1_0_usb_c_black_pcb_aliexpress/working.yaml)
-- [N245 · 40-way FFC adapter](https://www.aliexpress.com/item/1005003715760993.html) · [YAML](../config/part_details/electronic_breakout_interface_connector_adapter_ffc_fpc_40_pin_double_row_green_pcb_aliexpress/working.yaml)
-- [N247 · KY-031 knock switch](https://www.aliexpress.com/item/1005001688030454.html) · [YAML](../config/part_details/electronic_breakout_sensor_vibration_knock_switch_ky_031_black_pcb_aliexpress/working.yaml)
-- [N248 · 4S LiFePO4 protection board](https://www.aliexpress.com/item/1005004409373463.html) · [YAML](../config/part_details/electronic_breakout_power_battery_protection_lifepo4_4s_40_amp_turmera_green_pcb_aliexpress/working.yaml)
-- [N249 · TPS61088 boost board](https://www.aliexpress.com/item/1005012956781508.html) · [YAML](../config/part_details/electronic_breakout_power_dc_to_dc_step_up_tps61088_9_volt_v1_10_black_pcb_aliexpress/working.yaml)
-- [N250 · PL2303HX USB to TTL board](https://www.aliexpress.com/item/1005001935278011.html) · [YAML](../config/part_details/electronic_breakout_interface_usb_serial_pl2303hx_hw_474_usb_a_blue_pcb_aliexpress/working.yaml)
+None.

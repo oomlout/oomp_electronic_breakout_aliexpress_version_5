@@ -1,9 +1,129 @@
+breakout_pcb_height: 32.5
+breakout_pcb_width: 65
+components:
+- item: Solder lands
+  marking: B+ and B-
+  quantity: 2
+  status: unmatched
+- item: Power controller
+  marking: IP5328P_V1.0 board legend, IC code obscure
+  quantity: 1
+  status: unmatched
+- item: Inductor
+  marking: 2R2
+  quantity: 1
+  status: unmatched
+- item: USB-A sockets
+  marking: Front pair
+  quantity: 2
+  status: unmatched
+- item: USB-C socket
+  marking: Front centre
+  quantity: 1
+  status: unmatched
+- item: Micro USB style socket
+  marking: Right side
+  quantity: 1
+  status: unmatched
+- item: Switch
+  marking: Right edge
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: Percentage bank
+  quantity: 4
+  status: unmatched
+- item: Chip passives
+  marking: Capacitor banks and resistors, values unresolved
+  status: unmatched
+coordinate_system: Component view, mm from upper left, +Y down. Mounting centres from
+  board centre, +Y up.
+corner_radius_mm: 2.5
 description: Black charge and boost board with two USB-A sockets flanking a USB-C
   socket.
+electronics:
+  function: Battery power bank charge and boost controller.
+  matching_notes: OOMP USB-A and Micro receptacles have multiple tab layouts. Hidden
+    joints and exact controller package prevent footprint assignment.
+  placement_assumption: USB-A pair down, LEDs left, component face.
+  unknowns: Verify polarity, protection and hidden pads. Land locations only.
+geometry_evidence: Matching BAT-C-IP5328P dimensions interpreted as bare envelope.
+  G1 virtual corners from straight edge segments. H1 inner span projects to 3.26 mm
+  vs 3 nominal, within 0.50 mm endpoint budget. Edge and land readings about 2 px,
+  plus perspective and revision uncertainty. Round corners estimated from bores. Side
+  switch and micro port may hide shallow relief. Retain full bounding edge for clearance.
+  Thickness 1.6 mm and corner radius 2.5 mm are study assumptions. Verify on sample.
+hole_diameter_mm: 3
 identity_evidence: Only listing photo. IP5328P_V1.0 silkscreen matches model and title.
   Four sockets, four mounting holes and 2R2 inductor distinguish from N111 IP5306
   without USB sockets.
 intake_queue_id: N149
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 8.75
+    - 1.92
+    pads:
+    - 1
+    pitch_mm: 2.5
+    ref: J1
+    signals:
+    - B+
+    size_mm:
+    - 3.8
+    - 2.5
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: rect
+    pad1_mm:
+    - 56.35
+    - 1.96
+    pads:
+    - 1
+    pitch_mm: 2.5
+    ref: J2
+    signals:
+    - B-
+    size_mm:
+    - 3.8
+    - 2.5
+  kind: mixed
+  land_location_note: Visible land extents are photo estimates. Copper dimensions,
+    plating and drill details unverified.
+  mask: Black
+  model_note: Land markers and socket envelopes only. No copper, internal contacts
+    or wiring.
+  mounting_note: Four 3 mm nominal openings with estimated centres. Check narrow edge
+    web.
+  numbering: Local positions in physical order.
+  orientation: USB-A pair down, LEDs left, component face.
+  pin_descriptions:
+    B+: Battery positive legend
+    B-: Battery negative legend
+  pinout_note: Verify polarity, protection and hidden pads. Land locations only.
+  placement: USB-A pair down, LEDs left, component face.
+  port_label: USB-A / C / A
+  row_order: B+ then B- across upper edge.
+  survey:
+  - - Battery
+    - B+ left, B- right
+  - - Front
+    - USB-A, C, A
+  - - Side
+    - Micro and switch
+  - - Study
+    - Two land locations
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -19,15 +139,232 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Connector Assemble Store
+mounting_holes:
+- - -29.98
+  - 13.69
+- - 30.08
+  - 13.76
+- - 29.88
+  - -13.29
+- - -30.01
+  - -13.37
 open_questions:
 - Check controller top code, connector functions, negotiation and battery protection
   evidence. Obtain rear view, PCB dimensions, hole centres, pad sizes and socket extents.
 part_number_aliexpress: '1005012847614138'
+photo_metrology:
+  views:
+  - error_px: 2
+    face: front
+    image: G1 S9e1a0849 800 x 803
+    option: Single pictured IP5328P dual USB module
+    plane:
+      check_span_mm: 3
+      check_span_px:
+      - - 53
+        - 425
+      - - 85
+        - 414
+      edge_samples_px:
+        bottom:
+        - - 210
+          - 619
+        - - 250
+          - 601
+        - - 410
+          - 526
+        - - 550
+          - 460
+        - - 750
+          - 364
+        left:
+        - - 53
+          - 440
+        - - 75
+          - 470
+        - - 107
+          - 514
+        - - 151
+          - 575
+        - - 162
+          - 590
+        right:
+        - - 612
+          - 188
+        - - 622
+          - 198
+        - - 680
+          - 253
+        - - 747
+          - 318
+        - - 763
+          - 333
+        top:
+        - - 65
+          - 400
+        - - 121
+          - 376
+        - - 400
+          - 256
+        - - 548
+          - 192
+      max_error_mm: 0.5
+      mm:
+      - - 0
+        - 0
+      - - 65
+        - 0
+      - - 65
+        - 32.5
+      - - 0
+        - 32.5
+    points_px:
+      H1:
+      - 69
+      - 419
+      H2:
+      - 589
+      - 193
+      H3:
+      - 741
+      - 343
+      H4:
+      - 200
+      - 597
+      J1.1:
+      - 124
+      - 390
+      J2.1:
+      - 536
+      - 212
+    source: STEAM School BAT-C-IP5328P matching V1.0. Check H1 across inner opening,
+      allow 2 px per end at about 0.12 mm/px.
 seller_manual:
-  status: Unverified listing link.
+  status: Checked both pages. Generic electronic component instructions only.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S1e7931e61b3e46c8b37572971b0fc74bO.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005012847614138.html
+study_geometry:
+  basis: G1 placement from projected board joints and edges. Approximate socket and
+    part envelopes only, raised surfaces subject to parallax. Heights illustrative.
+    Thin display relief for B pads.
+  boxes:
+  - - USB_A_Left
+    - silver
+    - 13.6
+    - 28.1
+    - 0
+    - 14.1
+    - 12
+    - 7
+  - - USB_A_Right
+    - silver
+    - 51.4
+    - 28.1
+    - 0
+    - 14.1
+    - 12
+    - 7
+  - - USB_C
+    - silver
+    - 32.5
+    - 29.3
+    - 0
+    - 9
+    - 7.5
+    - 3.4
+  - - Micro
+    - silver
+    - 62.4
+    - 11
+    - 0
+    - 6
+    - 7.8
+    - 3
+  - - Button
+    - charcoal
+    - 63
+    - 21
+    - 0
+    - 4
+    - 5
+    - 3
+  - - Choke
+    - graphite
+    - 21.5
+    - 5.6
+    - 0
+    - 10
+    - 10
+    - 4.5
+  - - LED0
+    - ivory
+    - 1.6
+    - 10
+    - 0
+    - 1.4
+    - 2
+    - 1
+  - - LED1
+    - ivory
+    - 1.6
+    - 14
+    - 0
+    - 1.4
+    - 2
+    - 1
+  - - LED2
+    - ivory
+    - 1.6
+    - 18
+    - 0
+    - 1.4
+    - 2
+    - 1
+  - - LED3
+    - ivory
+    - 1.6
+    - 22
+    - 0
+    - 1.4
+    - 2
+    - 1
+  contact_relief_mm: 0.04
+  rotated_boxes:
+  - - Controller
+    - charcoal
+    - 32
+    - 13.2
+    - 0
+    - 6
+    - 6
+    - 1
+    - 43
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Connector Assemble Store, single board. G1 shows IP5328P_V1.0, 2R2, NTC, B+ and
+    B-, indicator bank, four ports, switch and four bores. Live G1 and D1 match saved
+    IDs. D1 is shipping only, specification confirms IP5328P DC.
+  - The two-page linked manual is general component guidance. No drawing or port assignments.
+    No reverse shown. NTC region partly hidden by choke.
+  option: Single pictured IP5328P dual USB module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Measure hole web, PCB thickness, socket overhang and edge recesses.
+    Inspect reverse.
+  option: Single pictured IP5328P dual USB module
+  primary: https://www.aliexpress.com/item/1005012847614138.html
+  question: Bare size and bore diameter
+  sources:
+  - finding: 65 x 32.5 mm with 3 mm holes. A ports described as outputs, C bidirectional,
+      Micro input.
+    match: Photo rotated 180 degrees shows same black IP5328P_V1.0, 2R2, NTC, diagonal
+      IC, LED bank, battery pads, switch and all four ports and holes.
+    status: matched
+    url: https://bits.steamschool.eu/node/267
+    use: Provisional bare outline and holes only. Verify port roles and electrical
+      protection on sample.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -43,6 +380,7 @@ taxonomy_6: dual_usb_a
 taxonomy_7: v1_0
 taxonomy_8: black_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: IP5328P V1.0 dual USB power bank board
 variant: Single pictured IP5328P dual USB module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012847614138.html

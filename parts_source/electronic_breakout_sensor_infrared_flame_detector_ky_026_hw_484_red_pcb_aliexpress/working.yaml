@@ -1,10 +1,228 @@
+breakout_outline:
+  outer:
+  - - 0
+    - 0
+  - - 34.01
+    - 0
+  - - 34.01
+    - 2.7
+  - - 29.25
+    - 2.7
+  - - 29.25
+    - 11.9
+  - - 34.01
+    - 11.9
+  - - 34.01
+    - 14.6
+  - - 0
+    - 14.6
+breakout_pcb_height: 14.6
+breakout_pcb_width: 34.01
+components:
+- item: Header
+  marking: Four right angle
+  quantity: 1
+  status: unmatched
+- item: Detector
+  marking: Black two lead
+  quantity: 1
+  status: unmatched
+- item: Comparator
+  marking: Eight lead unreadable
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: VR1 W104
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: Two white chips
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: R1 through R5
+  quantity: 5
+  status: unmatched
+- item: Solder lands
+  marking: Five additional sites
+  quantity: 5
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Forked red board with a two-lead infrared detector, adjustable trimmer
   and four-pin header.
+electronics:
+  function: Forked red board with a two-lead infrared detector, adjustable trimmer
+    and four-pin header.
+  matching_notes: Drawing only with provisional pitch. Tab sites and spares have no
+    continuity assignment.
+  placement_assumption: Optical element right, header extends left.
+  unknowns: Check detector polarity and comparator behaviour.
+geometry_evidence: G2 near-normal rear 600 wide rotated. About 41 px bore. Fork inset
+  about 53 px with 30 px arms. Approximate square inside corners. Optical body projects
+  about 8 mm beyond tips. Assume 1.6 thickness.
+hole_diameter_mm: 3.6
 identity_evidence: YI-YUE Store selected 5pcs KY-026. G1 shows HW-484 and a black
   optical package protruding between tabs. G2 confirms two leads. KY-024 uses a similar
   HW-484 carrier with a Hall sensor. KY-038 has a microphone. Neither matches this
   assembly.
 intake_queue_id: N235
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header
+    label_edge: left
+    location_basis: G2 square top solder joint and G1 legends
+    location_only: true
+    marker_mm: 1.3
+    pad1_mm:
+    - 2.22
+    - 3.42
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - AO
+    - G
+    - +
+    - DO
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 31.59
+    - 1.24
+    pads:
+    - 1
+    pitch_mm: 1.22
+    ref: J2
+    signals:
+    - TS
+    size_mm:
+    - 1.22
+    - 1.22
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 31.86
+    - 13.36
+    pads:
+    - 1
+    pitch_mm: 1.22
+    ref: J3
+    signals:
+    - TG
+    size_mm:
+    - 1.22
+    - 1.22
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 26.66
+    - 3.52
+    pads:
+    - 1
+    pitch_mm: 1.22
+    ref: J4
+    signals:
+    - U
+    size_mm:
+    - 1.22
+    - 1.22
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 25.53
+    - 7.29
+    pads:
+    - 1
+    pitch_mm: 1.22
+    ref: J5
+    signals:
+    - M
+    size_mm:
+    - 1.22
+    - 1.22
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 27.13
+    - 11.23
+    pads:
+    - 1
+    pitch_mm: 1.22
+    ref: J6
+    signals:
+    - L
+    size_mm:
+    - 1.22
+    - 1.22
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  kind: mixed
+  land_location_note: G2 five unoccupied sites. Round markers only. Detector joints
+    at 215 330 and 224 362 separate.
+  mask: Red
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Single bore near header. Check clearance.
+  numbering: Local positions in physical order.
+  orientation: Optical element right, header extends left.
+  pin_descriptions:
+    +: Supply input
+    AO: Analogue signal
+    DO: Threshold output
+    G: Supply return
+    L: Lower spare site
+    M: Middle plus site
+    TG: Lower tab near G
+    TS: Upper tab near S
+    U: Upper spare site
+  pinout_note: Check detector polarity and comparator behaviour.
+  placement: Optical element right, header extends left.
+  row_order: Down header, tab sites then inner sites.
+  survey:
+  - - Carrier
+    - HW-484
+  - - Option
+    - KY-026
+  - - Trimmer
+    - W104
+  - - Pitch
+    - Assumed 2.54
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -20,6 +238,9 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: YI-YUE Store
+mounting_holes:
+- - -8.69
+  - 0.08
 observed_interface:
   reference: G1 component side, detector right, header from top down
   row:
@@ -31,8 +252,121 @@ open_questions:
 - Confirm fork geometry, aperture, bore and header centres, detector projection and
   polarity, comparator marking and output behaviour.
 part_number_aliexpress: '1005006910473428'
+photo_metrology:
+  provisional:
+    basis: Four tails on right angle strip. 2.54 gives 9.4 mm trimmer body and 5 mm
+      detector. At 2 mm these would be about 7.4 and 4. Verify pitch.
+    limits: Drawing only. Check pitch, edge offsets and outline on a sample. Lengths
+      scale with actual pitch divided by assumed pitch.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    pitch_mm: 2.54
+  views:
+  - axis: y
+    corners_px:
+    - - 122
+      - 286
+    - - 490
+      - 171
+    - - 534
+      - 329
+    - - 167
+      - 447
+    error_px: 4
+    face: rear
+    image: G2 scaled 600
+    option: 5pcs KY-026
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    points_px:
+      H1:
+      - 422
+      - 278
+      J1.1:
+      - 476
+      - 216
+      J1.2:
+      - 484
+      - 244
+      J1.3:
+      - 492
+      - 271
+      J1.4:
+      - 500
+      - 299
+      J2.1:
+      - 150
+      - 292
+      J3.1:
+      - 188
+      - 424
+      J4.1:
+      - 211
+      - 300
+      J5.1:
+      - 236
+      - 337
+      J6.1:
+      - 232
+      - 385
+    source: G2 rear joints. Slight residual edge skew within four pixel reading uncertainty.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005006910473428.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - VR1
+    - blue
+    - 17
+    - 3
+    - 0
+    - 9.4
+    - 4.7
+    - 9
+  - - IC
+    - charcoal
+    - 17
+    - 10.65
+    - 0
+    - 4.6
+    - 5.2
+    - 1.6
+  - - IR
+    - charcoal
+    - 37.7
+    - 7.3
+    - 0
+    - 8.8
+    - 5.2
+    - 5.2
+  - - L1
+    - ivory
+    - 10
+    - 13.6
+    - 0
+    - 2.1
+    - 1.1
+    - 0.8
+  - - L2
+    - ivory
+    - 10
+    - 0.95
+    - 0
+    - 2.1
+    - 1.1
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - YI-YUE Store 5pcs KY-026 selected. G1 Sda18b7486aa red HW-484, W104, black two-lead
+    package in fork. G2 S8959a0b1824 mirrored solder side with obscured patch below
+    VR1. D1 D2 repeat. Generic temperature classification rejected.
+  option: 5pcs KY-026
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -48,6 +382,7 @@ taxonomy_6: ky_026
 taxonomy_7: hw_484
 taxonomy_8: red_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: KY-026 infrared detector on HW-484 carrier
 variant: 5pcs KY-026
 webpage_aliexpress: https://www.aliexpress.com/item/1005006910473428.html

@@ -13,33 +13,194 @@ part_number_aliexpress: '1005013056953212'
 sources:
   listing: https://www.aliexpress.com/item/1005013056953212.html
 title: 5 V 1 A inductive receiver board
-description: Green receiver PCB with attached inductive coil and two output leads
-  from a wireless power pair.
+description: Green receiver PCB with attached inductive coil and two output leads from a wireless power
+  pair.
 variant: 5V1A
-identity_evidence: 5V1A selected. Gallery 8 explicitly identifies the lower PCB as
-  the 5V1A receiver, distinct from the shorter transmitter above and the 2 A boards
-  in gallery 9. No matching inductive receiver in catalogue.
+identity_evidence: 5V1A selected. Gallery 8 explicitly identifies the lower PCB as the 5V1A receiver,
+  distinct from the shorter transmitter above and the 2 A boards in gallery 9. No matching inductive receiver
+  in catalogue.
 listing_review:
   checked: '2026-12-29'
   item: '1005013056953212'
   store: FLW Technology Store Store
   selected_variant: 5V1A
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - Component side with coil to left has coil leads on left and red over black output
-    leads on right. Eight-lead IC and an inductor visible.
-  - Description quotes 38 mm OD, 28 mm ID and 1.3 mm thickness for the 1 A coils.
-    Seller rates receiver for 1 A.
+  - Component side with coil to left has coil leads on left and red over black output leads on right.
+    Eight-lead IC and an inductor visible.
+  - Description quotes 38 mm OD, 28 mm ID and 1.3 mm thickness for the 1 A coils. Seller rates receiver
+    for 1 A.
   conflicts:
-  - Receiver length 23.5 mm on selected photo vs 24 mm in description. Text gives
-    5.5 mm module height, not PCB thickness. Numbered connections in description include
-    transmitter, do not infer receiver mapping.
+  - Receiver length 23.5 mm on selected photo vs 24 mm in description. Text gives 5.5 mm module height,
+    not PCB thickness. Numbered connections in description include transmitter, do not infer receiver
+    mapping.
 breakout_pcb_width: 23.5
 breakout_pcb_height: 10
 geometry_evidence:
-  source: Gallery 8 lower receiver dimension arrows, 2.35 by 1 cm with coil left.
-    Tolerance unknown. Length provisional given competing rounded text value.
+  basis: Selected receiver image gives 23.5 x 10 mm; description rounds length to 24 mm, use image value.
+    Listing describes 1 A coil 38 mm outside, 28 mm inside, 1.3 mm thickness. Four solder connection centres
+    are visual estimates; PCB thickness and chip height illustrative.
+  uncertainty: Coil offset and lead path are flexible; actual pad copper, board thickness and output polarity
+    require sample measurement.
 open_questions:
-- Resolve receiver length and check PCB thickness, winding and lead clearances, IC
-  identity, polarity, pad centres and mounting provisions.
+- Resolve receiver length and check PCB thickness, winding and lead clearances, IC identity, polarity,
+  pad centres and mounting provisions.
+study_review:
+  checked: '2026-12-30'
+  option: 5V1A
+  evidence: 5V1A selected. Seller option photograph identifies lower PCB as receiver, 2.35 x 1 cm, with
+    coil on left and red/black output leads on right; upper shorter PCB is transmitter.
+thickness_mm: 1.6
+corner_radius_mm: 0
+mounting_holes: []
+coordinate_system: Receiver component face, coil left and output wires right; X right Y down from upper
+  left.
+electronics:
+  function: Inductive wireless power receiver with attached coil and two output leads.
+  seller_claims: 5 V 1 A receiver, subject to operating conditions and independent verification.
+  unknowns: Polarity, current rating, coil connection net, IC marking and thermal limits unverified.
+components:
+- item: Solder lands
+  quantity: 4
+  marking: Two coil connections and red/black output leads
+  status: unmatched
+- item: Receiver coil
+  quantity: 1
+  marking: 38 mm OD, 28 mm ID, 1.3 mm thick per seller
+  status: unmatched
+- item: Output leads
+  quantity: 2
+  marking: Red and black; polarity unverified
+  status: unmatched
+- item: Controller
+  quantity: 1
+  marking: Eight-lead, unread
+  status: unmatched
+- item: Inductor
+  quantity: 1
+  marking: Unread
+  status: unmatched
+interface:
+  kind: mixed
+  mask: Green
+  orientation: Receiver component face, coil left, output wires right.
+  numbering: Each end top to bottom; study numbering only.
+  row_order: Coil A/B; red/black output leads.
+  placement: Connection centres estimated; flexible wires and coil not positioned rigidly.
+  mounting_note: No dedicated mounting holes visible.
+  land_location_note: Photos show attached leads, but copper and exact solder geometry are unknown; four
+    location-only markers.
+  model_note: IC envelope and markers illustrative. Coil remains separate flexible component.
+  pinout_note: Verify lead polarity and coil connections on actual unit.
+  connectors:
+  - ref: J1
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    location_only: true
+    outline: rect
+    size_mm:
+    - 1
+    - 1
+    pad1_mm:
+    - 1.2
+    - 3
+    pitch_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    signals:
+    - COIL_A
+    label_edge: left
+  - ref: J2
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    location_only: true
+    outline: rect
+    size_mm:
+    - 1
+    - 1
+    pad1_mm:
+    - 1.2
+    - 7
+    pitch_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    signals:
+    - COIL_B
+    label_edge: left
+  - ref: J3
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    location_only: true
+    outline: rect
+    size_mm:
+    - 1
+    - 1
+    pad1_mm:
+    - 22.3
+    - 3
+    pitch_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    signals:
+    - RED
+    label_edge: right
+  - ref: J4
+    family: solder_land
+    id: study_solder_land
+    inventory_item: Solder lands
+    location_only: true
+    outline: rect
+    size_mm:
+    - 1
+    - 1
+    pad1_mm:
+    - 22.3
+    - 7
+    pitch_mm: 1
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    signals:
+    - BLACK
+    label_edge: right
+  pin_names:
+    COIL_A: Coil A
+    COIL_B: Coil B
+    RED: Red
+    BLACK: Black
+  pin_descriptions:
+    COIL_A: One winding connection; exact net and position unverified.
+    COIL_B: Other winding connection; exact net and position unverified.
+    RED: Red output lead; polarity unverified.
+    BLACK: Black output lead; polarity unverified.
+  survey:
+  - - Function
+    - Inductive receiver
+  - - PCB
+    - 23.5 x 10 mm seller image
+  - - Coil
+    - 38 mm OD seller claim
+  - - Output
+    - Red and black leads; polarity unverified
+study_geometry:
+  basis: IC box and contact relief illustrative; off-board flexible coil and wires not rigidly modelled.
+  contact_relief_mm: 0.05
+  boxes:
+  - - Controller
+    - charcoal
+    - 12
+    - 5
+    - 0
+    - 5
+    - 4
+    - 1.8

@@ -1,10 +1,207 @@
+breakout_outline:
+  outer:
+  - - 0
+    - 0
+  - - 36
+    - 0
+  - - 36
+    - 2.73
+  - - 31.73
+    - 2.73
+  - - 31.73
+    - 12.15
+  - - 36
+    - 12.15
+  - - 36
+    - 15
+  - - 0
+    - 15
+breakout_pcb_height: 15
+breakout_pcb_width: 36
+components:
+- item: Header
+  marking: Four bent pins
+  quantity: 1
+  status: unmatched
+- item: Thermistor
+  marking: Black likely NTC bead
+  quantity: 1
+  status: unmatched
+- item: Comparator
+  marking: Likely LM393
+  quantity: 1
+  status: unmatched
+- item: Trim
+  marking: VR1
+  quantity: 1
+  status: unmatched
+- item: LED
+  marking: LED1 LED2
+  quantity: 2
+  status: unmatched
+- item: Resistor
+  marking: Six chips
+  quantity: 6
+  status: unmatched
+- item: Solder lands
+  marking: Four apparent sites near fork
+  quantity: 4
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Red forked board with a black bead thermistor, threshold trimmer, two
   indicators and four header contacts.
+electronics:
+  function: Red forked board with a black bead thermistor, threshold trimmer, two
+    indicators and four header contacts.
+  matching_notes: No package grade established. VR1 centre follows rear row.
+  placement_assumption: Bead to right. Header exits left.
+  unknowns: Check polarity and bead characteristic.
+geometry_evidence: NJIT nominal size. G3 690 rear projection gives 7.82 mm header
+  and 5.21 mm trimmer span. 64 px bore roughly 4 mm. Fork 4.3 deep, corners approximated.
+  Assume 1.6 thickness. No quoted tolerance.
+hole_diameter_mm: 4
 identity_evidence: S+S+S+ Store sole pictured module. Title and expanded text both
   name KY-028. G1 and G2 show a bead on two upright leads. G3 confirms fork and single
   mounting hole. The bead, annular ring and rear traces distinguish this from the
   KY-026 optical assembly and KY-024 Hall board.
 intake_queue_id: N236
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Header
+    label_edge: left
+    location_basis: G3 rear square at AO, G2 ends and NJIT
+    location_only: true
+    marker_mm: 1.3
+    pad1_mm:
+    - 2.75
+    - 3.7
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - AO
+    - G
+    - +
+    - DO
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 33.55
+    - 1.15
+    pads:
+    - 1
+    pitch_mm: 1.18
+    ref: J2
+    signals:
+    - P1
+    size_mm:
+    - 1.18
+    - 1.18
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 33.56
+    - 13.55
+    pads:
+    - 1
+    pitch_mm: 1.18
+    ref: J3
+    signals:
+    - P2
+    size_mm:
+    - 1.18
+    - 1.18
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 29.66
+    - 1.15
+    pads:
+    - 1
+    pitch_mm: 1.18
+    ref: J4
+    signals:
+    - P3
+    size_mm:
+    - 1.18
+    - 1.18
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 29.48
+    - 13.58
+    pads:
+    - 1
+    pitch_mm: 1.18
+    ref: J5
+    signals:
+    - P4
+    size_mm:
+    - 1.18
+    - 1.18
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  kind: mixed
+  land_location_note: G3 four bright spots. May be tinned vias. Verify function. Exclude
+    two bead joints.
+  mask: Red
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: One ringed mount near header. Check head clearance.
+  numbering: Local positions in physical order.
+  orientation: Bead to right. Header exits left.
+  pin_descriptions:
+    +: Likely supply
+    AO: Analogue signal
+    DO: Threshold output
+    G: Likely ground
+    P1: Fork site 1 unknown
+    P2: Fork site 2 unknown
+    P3: Fork site 3 unknown
+    P4: Fork site 4 unknown
+  pinout_note: Check polarity and bead characteristic.
+  placement: Bead to right. Header exits left.
+  row_order: Header down, outer then inner sites.
+  survey:
+  - - Sensor
+    - KY-028
+  - - Adjustment
+    - VR1
+  - - Outputs
+    - AO DO
+  - - Pin pitch
+    - Nominal 2.54
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -21,12 +218,143 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: S+S+S+ Store
+mounting_holes:
+- - -9.05
+  - 0.04
 open_questions:
 - Confirm middle contacts and polarity, thermistor value, comparator marking and threshold
   response, fork depth, hole and header geometry.
 part_number_aliexpress: '1005012201589791'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 51
+      - 384
+    - - 517
+      - 81
+    - - 640
+      - 300
+    - - 181
+      - 612
+    error_px: 4
+    face: rear
+    image: G3 scaled 690
+    option: Single pictured module
+    plane:
+      check_span_mm: 7.62
+      check_span_px:
+      - - 513
+        - 156
+      - - 578
+        - 270
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 36
+        - 0
+      - - 36
+        - 15
+      - - 0
+        - 15
+      px: *id001
+    points_px:
+      H1:
+      - 467
+      - 264
+      J1.1:
+      - 513
+      - 156
+      J1.2:
+      - 534
+      - 195
+      J1.3:
+      - 554
+      - 232
+      J1.4:
+      - 578
+      - 270
+      J2.1:
+      - 94
+      - 380
+      J3.1:
+      - 201
+      - 568
+      J4.1:
+      - 146
+      - 346
+      J5.1:
+      - 255
+      - 532
+    source: Rear mirrored X. NJIT size, header check.
 sources:
   listing: https://www.aliexpress.com/item/1005012201589791.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Trim
+    - blue
+    - 18.26
+    - 2.9
+    - 0
+    - 9.4
+    - 4.6
+    - 10
+  - - IC
+    - charcoal
+    - 18.6
+    - 11
+    - 0
+    - 5
+    - 4
+    - 1.6
+  - - NTC
+    - charcoal
+    - 29
+    - 7.4
+    - 0
+    - 2.3
+    - 2.3
+    - 7
+  - - LED1
+    - ivory
+    - 10.8
+    - 13.75
+    - 0
+    - 2
+    - 1.1
+    - 0.8
+  - - LED2
+    - ivory
+    - 11.4
+    - 1.22
+    - 0
+    - 2
+    - 1.1
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - S+S+S+ Store sole KY-028. G1 S4d2ac161826, G2 Sca053d445c3 bead and AO DO ends.
+    G3 S5300a230b1d rear four header joints and fork, repeated D3. Seller code refers
+    to host IO. Voltage regulator field excluded.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Confirm LM393 and thermistor resistance.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005012201589791.html
+  question: Bare size and middle contacts
+  sources:
+  - finding: 36 by 15 mm and AO G + DO. LM393 and NTC reported.
+    match: NJIT Appendix B p1 KY-028 red board, bead, left trimmer when upright, right
+      comparator and matching AO DO ends.
+    status: matched
+    url: https://ecelabs.njit.edu/fed101/resources/appendix_b.pdf
+    use: Use nominal size and pin order checked by primary trimmer and header spans.
+      Package details provisional.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -42,6 +370,7 @@ taxonomy_6: ky_028
 taxonomy_7: red_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: KY-028 thermistor comparator
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005012201589791.html

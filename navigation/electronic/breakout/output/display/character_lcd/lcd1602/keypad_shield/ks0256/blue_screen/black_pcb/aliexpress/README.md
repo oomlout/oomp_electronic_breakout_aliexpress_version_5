@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../../../../)
 
 **[Keyestudio KS0256 LCD1602 keypad shield](../../../../../../../../../../../../config/part_details/electronic_breakout_output_display_character_lcd_lcd1602_keypad_shield_ks0256_blue_screen_black_pcb_aliexpress/working.yaml)**<br>
-80 × 58 mm · Listing only
+Size unknown · Listing only
 
 Listing only
 

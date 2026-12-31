@@ -155,12 +155,9 @@ def report(root, rows, log):
                   f"Next **{row['rank']}** · {phase}" if row else "Run the final catalogue audit."])
     lines.extend(recovery_summary(rows, log))
     snapshots = []
-    for pdf in sorted((root / REPORT).parent.glob("next_250_N*.pdf")):
-        if re.fullmatch(r"next_250_N[0-9]{3}_N[0-9]{3}\.pdf", pdf.name) and pdf.is_file():
-            links = f"- [{pdf.stem.removeprefix('next_250_').replace('_', ' / ')} PDF]({pdf.name})"
-            if pdf.with_suffix(".png").is_file():
-                links += f" · [Preview]({pdf.stem}.png)"
-            snapshots.append(links)
+    for image in sorted((root / REPORT).parent.glob("next_250_N*.png")):
+        if re.fullmatch(r"next_250_N[0-9]{3}_N[0-9]{3}\.png", image.name) and image.is_file():
+            snapshots.append(f"- [{image.stem.removeprefix('next_250_').replace('_', ' / ')} preview]({image.name})")
     if snapshots:
         lines.extend(["", "## Contact sheets", "", "These snapshots show provisional drawings. "
                       "Use the board links below for current files.", "", *snapshots])

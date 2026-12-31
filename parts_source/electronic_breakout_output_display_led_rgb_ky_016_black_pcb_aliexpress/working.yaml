@@ -1,13 +1,132 @@
 breakout_pcb_height: 14.9
 breakout_pcb_width: 18.8
+components:
+- item: RGB LED
+  marking: Clear four-lead lens, common cathode per D1
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: R1-R3 151
+  oomp: electronic_resistor_1206_150_ohm
+  quantity: 3
+  status: candidate
+- item: Bent header
+  marking: '- R G B'
+  quantity: 1
+  status: unmatched
+coordinate_system: Looking at LED, pins point right, minus uppermost. Connector centres
+  in mm from upper left with Y down. Mounts from board centre with Y up.
+corner_radius_mm: 0
 description: Single through-hole RGB LED with three series resistors and four right-angle
   pins for independent colour control.
-geometry_evidence: Description 1 dimension arrows along PCB edges with header on right,
-  excludes projecting pins. Tolerance unspecified.
+electronics:
+  function: RGB LED with independent channel inputs and a common cathode per D1.
+  matching_notes: OOMP electronic_connector_header_2_54_mm_pitch_through_hole_right_angle_short_pin_4_pin
+    agrees in nominal pitch and first-pad shape, but drill and projection are unverified
+    and long-pin version possible. No copper pattern adopted. 151 suggests 150 ohms.
+    Approximate chip lengths around 3 mm support a 1206 candidate.
+  placement_assumption: Lens and resistors up, bent pins right.
+  unknowns: Confirm LED pinout, actual resistor values, allowed current, lens and
+    header fit.
+geometry_evidence:
+  check: Reflect X once since header shifts to left on rear. H1 held out from corner
+    fit. Allow 0.55 mm given 3 px front at roughly 0.04 mm/px, 3 px rear at about
+    0.09 mm/px and corner uncertainty. H2 independently projects to 2.17, 12.72 on
+    G2 versus 1.99, 12.61 on G3. Use rear for joint centres. G2 near inner bore spans
+    roughly 67 px at both holes, about 2.5 mm. Confirm drill sizes and minimum edge
+    web near 0.74 mm.
+  front_reference:
+    corners_mm:
+    - - 0
+      - 0
+    - - 18.8
+      - 0
+    - - 18.8
+      - 14.9
+    - - 0
+      - 14.9
+    corners_px:
+    - - 43
+      - 384
+    - - 510
+      - 193
+    - - 680
+      - 534
+    - - 201
+      - 735
+    error_px: 3
+    image: G2 800 square, LED up
+    via_mm:
+    - 2.19
+    - 2.21
+    via_px:
+    - 121
+    - 412
+  led: G3 four internal lead joints near [473,449], [432,495], [467,517], [430,561]
+    px. Approximate centre from their centroid. Clear lens projects about 130 px across
+    G1, near 5 mm. Height unknown.
+  outline: Description 1 dimension arrows along PCB edges with header on right, excludes
+    projecting pins. Tolerance unspecified. Rectangular corners, assumed 1.6 mm thickness.
+    Provisional interface only. Use PCB face corners, excluding thickness shadow.
+hole_diameter_mm: 2.5
 identity_evidence: Only listed module. KY-016 in description drawing. Gallery 1 to
   3 show a clear LED, two fixing holes and a four-pin header with RGB markings on
   both faces. No addressable ring or controller.
 intake_queue_id: N162
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: rear
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Bent header
+    label_edge: right
+    location_basis: G3 solder centres, observed 2.48 to 2.61 mm gaps support 2.54
+      mm candidate. No confirmed drill.
+    location_only: true
+    marker_mm: 1.4
+    pad1_mm:
+    - 16.14
+    - 3.54
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - K
+    - R
+    - G
+    - B
+  kind: mixed
+  mask: Black
+  model_note: Joint markers and approximate bent header envelope. No header copper
+    or drills.
+  mounting_note: Two estimated 2.5 mm bores. Verify edge web.
+  numbering: Down right edge from minus to B.
+  orientation: Lens up, pins right.
+  pin_descriptions:
+    B: Blue channel input
+    G: Green channel input
+    K: Common cathode per seller
+    R: Red channel input
+  pin_names:
+    K: '-'
+  pinout_note: Confirm common cathode and drive limits before use.
+  placement: G3 rear joints projected onto component view.
+  row_order: Minus, R, G, B.
+  survey:
+  - - Lens
+    - Clear RGB
+  - - Inputs
+    - Separate R G B
+  - - Common
+    - Cathode per D1
+  - - Scope
+    - Joint locations only
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -20,6 +139,11 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: FDKJGECF Authorization Store
+mounting_holes:
+- - -7.2
+  - 5.22
+- - -7.41
+  - -5.16
 observed_interface:
   reference: Gallery 2 top side with pins pointing right, checked against gallery
     3 underside
@@ -32,11 +156,237 @@ open_questions:
 - Confirm resistance and LED package, lens centre and height, board thickness, mounting
   drill and offsets, pin pitch and overhang.
 part_number_aliexpress: '1005009235505823'
+photo_metrology:
+  views:
+  - bounds_px:
+    - - 498
+      - 193
+    - - 617
+      - 510
+    - - 411
+      - 757
+    - - 280
+      - 447
+    error_px: 3
+    face: rear
+    image: G3 rear 800 square
+    option: Single KY-016 four-pin RGB LED board
+    plane:
+      check_mm:
+      - 16.61
+      - 2.21
+      check_px:
+      - 573
+      - 511
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 18.8
+        - 0
+      - - 18.8
+        - 14.9
+      - - 0
+        - 14.9
+      px:
+      - - 498
+        - 193
+      - - 617
+        - 510
+      - - 411
+        - 757
+      - - 280
+        - 447
+    points_px:
+      H1:
+      - 573
+      - 511
+      H2:
+      - 430
+      - 687
+      J1.1:
+      - 465
+      - 298
+      J1.2:
+      - 429
+      - 343
+      J1.3:
+      - 390
+      - 384
+      J1.4:
+      - 355
+      - 429
+    rows:
+      J1:
+        axis: y
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+    source: D1 dimension arrows and G2 upper bore as held-out landmark. Header left
+      on reverse.
 seller_manual:
   status: Unverified listing link.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sced6f6b28d3040e187bee48b8daf599cP.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009235505823.html
+study_geometry:
+  basis: G1 projected chip locations, G3 projected LED leads. Heights, simplified
+    lens envelope and contact relief illustrative. G2 raised tips appear around 5.5
+    mm past edge and G1 nearer 4 mm, allow 5.64 mm nominal projection for study only.
+    Verify actual bent posts.
+  boxes:
+  - - Housing
+    - charcoal
+    - 16.14
+    - 7.35
+    - 0
+    - 2.54
+    - 10.16
+    - 2.5
+  - - R1
+    - graphite
+    - 10.52
+    - 3.61
+    - 0
+    - 3.2
+    - 1.6
+    - 0.65
+  - - R2
+    - graphite
+    - 11.95
+    - 7.31
+    - 0
+    - 1.6
+    - 3.2
+    - 0.65
+  - - R3
+    - graphite
+    - 10.41
+    - 11.88
+    - 0
+    - 3.2
+    - 1.6
+    - 0.65
+  - - Bent0
+    - silver
+    - 16.14
+    - 3.54
+    - 2.5
+    - 0.64
+    - 0.64
+    - 1.1
+  - - Post0
+    - silver
+    - 20.13
+    - 3.54
+    - 3.6
+    - 8.62
+    - 0.64
+    - 0.64
+  - - Bent1
+    - silver
+    - 16.14
+    - 6.08
+    - 2.5
+    - 0.64
+    - 0.64
+    - 1.1
+  - - Post1
+    - silver
+    - 20.13
+    - 6.08
+    - 3.6
+    - 8.62
+    - 0.64
+    - 0.64
+  - - Bent2
+    - silver
+    - 16.14
+    - 8.62
+    - 2.5
+    - 0.64
+    - 0.64
+    - 1.1
+  - - Post2
+    - silver
+    - 20.13
+    - 8.62
+    - 3.6
+    - 8.62
+    - 0.64
+    - 0.64
+  - - Bent3
+    - silver
+    - 16.14
+    - 11.16
+    - 2.5
+    - 0.64
+    - 0.64
+    - 1.1
+  - - Post3
+    - silver
+    - 20.13
+    - 11.16
+    - 3.6
+    - 8.62
+    - 0.64
+    - 0.64
+  contact_relief_mm: 0.04
+  cylinders:
+  - - Collar
+    - silver
+    - 8.5
+    - 8.1
+    - 1
+    - 2.95
+    - 1
+  - - Lens
+    - ivory
+    - 8.5
+    - 8.1
+    - 2
+    - 2.5
+    - 8
+  - - Lead0
+    - silver
+    - 9.718
+    - 5.95
+    - 0
+    - 0.22
+    - 1
+  - - Lead1
+    - silver
+    - 9.818
+    - 8.785
+    - 0
+    - 0.22
+    - 1
+  - - Lead2
+    - silver
+    - 7.223
+    - 7.534
+    - 0
+    - 0.22
+    - 1
+  - - Lead3
+    - silver
+    - 7.218
+    - 10.148
+    - 0
+    - 0.22
+    - 1
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - FDKJGECF Authorization Store, single four-pin module. G1 to G3 and D1 match saved
+    images. D1 KY-016 gives 18.8 and 14.9 mm arrows, common cathode, 5 V and PWM.
+    Generic Voltage Regulator category conflicts with pictured RGB LED.
+  - G1 R1, R2 and R3 read 151. G2 component side pins pointing right reads minus,
+    R, G, B from top to bottom. G3 rear mirrors pin side and confirms minus at square
+    end, B at opposite end. Two fixing holes and offset LED lead group agree.
+  option: Single KY-016 four-pin RGB LED board
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -52,6 +402,7 @@ taxonomy_6: rgb
 taxonomy_7: ky_016
 taxonomy_8: black_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: KY-016 common-cathode RGB LED
 variant: Single KY-016 four-pin RGB LED board
 webpage_aliexpress: https://www.aliexpress.com/item/1005009235505823.html

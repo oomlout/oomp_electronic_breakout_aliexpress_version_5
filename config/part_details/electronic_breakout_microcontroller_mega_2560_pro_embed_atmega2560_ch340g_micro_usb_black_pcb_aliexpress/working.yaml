@@ -13,39 +13,681 @@ part_number_aliexpress: '1005006400071265'
 sources:
   listing: https://www.aliexpress.com/item/1005006400071265.html
 title: Mega 2560 Pro Embed with loose headers
-description: Compact ATmega2560 development board with Micro USB, two double-row side
-  banks and an ICSP block.
+description: Compact ATmega2560 development board with Micro USB, two double-row side banks and an ICSP block.
 variant: Pro mini Mega2560
-identity_evidence: Pro mini Mega2560 shows loose headers beside a black board in gallery
-  3 and 7. MEGA 2560 PRO and ATMEGA2560 legible in gallery 2. Different from N056
-  full-length blue USB-B R3 with barrel jack.
+identity_evidence: Pro mini Mega2560 shows loose headers beside a black board in gallery 3 and 7. MEGA 2560
+  PRO and ATMEGA2560 legible in gallery 2. Different from N056 full-length blue USB-B R3 with barrel jack.
 listing_review:
   checked: '2026-12-29'
   item: '1005006400071265'
   store: AGUHAJSU Global purchase Store
   selected_variant: Pro mini Mega2560
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description. Partial
+    browser export. Recheck missing images and linked documents before CAD.
   observations:
-  - "Gallery 2 front with USB down has reset left, two offset bores, ICSP at top and\
-    \ 12.000 and 16.000 cans. Gallery 4\u20136 show examples with headers installed\
-    \ on different faces."
-  - "Description 2 drawing with USB up identifies 3.2 mm bores, 2\xD721 power and\
-    \ D0\u201331, 2\xD716 A0\u201315 and D32\u201347, 2\xD73 D48\u201353 and 2\xD7\
-    3 ICSP. Description text names CH340G, bridge marking unreadable."
+  - Gallery 2 front with USB down has reset left, two offset bores, ICSP at top and 12.000 and 16.000 cans.
+    Gallery 4–6 show examples with headers installed on different faces.
+  - Description 2 drawing with USB up identifies 3.2 mm bores, 2×21 power and D0–31, 2×16 A0–15 and D32–47,
+    2×3 D48–53 and 2×3 ICSP. Description text names CH340G, bridge marking unreadable.
   conflicts:
-  - "Description 2 shows 7\u201312 V input and 1 A regulators, text gives 6\u2013\
-    9 V and about 800 mA. No verified operating limits."
+  - Description 2 shows 7–12 V input and 1 A regulators, text gives 6–9 V and about 800 mA. No verified operating
+    limits.
 open_questions:
-- Verify bridge and MCU suffix, contact order and numbering across all 86 positions,
-  bore centres and header assembly. Check Micro USB edge profile.
+- Verify bridge and MCU suffix, contact order and numbering across all 86 positions, bore centres and header
+  assembly. Check Micro USB edge profile.
+- 'Astra: 93 proposed locations exceed wrapped key and two-table limits. Recheck projected spacing before manufacturing.
+  Do not omit positions to fit.'
 breakout_pcb_width: 38
-breakout_pcb_height: 55
+breakout_pcb_height: 54
 hole_diameter_mm: 3.2
-geometry_evidence: "Seller text gives 38 \xD7 55 mm. Description panel 2 marks two\
-  \ 3.2 mm screw holes. Portrait orientation with Micro USB at top. Nominal only,\
-  \ no tolerances."
+geometry_evidence: Seller text gives 38 × 55 mm. Description panel 2 marks two 3.2 mm screw holes. Portrait
+  orientation with Micro USB at top. Nominal only, no tolerances. Use 38 x 54 provisional drawing. G2 1000
+  square rotated 180. Bounds x195..791 y78..924, about 3 px reading error. Left outer x213 y103..907, inner
+  x253. Right outer x777 y305..907, inner x737. 804 px/20 intervals at assumed 2.54 gives 53.45 high, 37.66
+  wide. D2 drawing 380 by 540 px. Holes centred near (664,289) and (554,885). Notch flanks near x505 and 655
+  by USB, profile unresolved. Overall scale and 3.2 bore diameters need confirmation. No fit claim.
 seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd9b6d3bc8ace4f87b26b30f7bc9bd1b9c.pdf
-  status: Unverified listing link.
+  status: 2026-12-31 link confirmed, inaccessible in research tool. No data transferred.
+study_review:
+  checked: '2026-12-31'
+  option: Pro mini Mega2560
+  evidence:
+  - AGUHAJSU Global purchase Store. Pro mini Mega2560 selected, loose headers in G3/G7 Scbfca5bb7ab. G2 Sa766838e4ae
+    repeated in D7. D2 S28aa654ed1b drawing and ICSP inset, expanded text 38 x 55. ATmega2560-16AU specification.
+  - Rotate G2 180 degrees. USB at top, reset right. Map all 86 breakout and ICSP holes, five Micro USB tails
+    and two side tabs as drawing candidates only. Confirm socket underside, USB recess and tab count.
+supplementary_reviews:
+- checked: '2026-12-31'
+  primary: https://www.aliexpress.com/item/1005006400071265.html
+  option: Pro mini Mega2560
+  question: Actual dimensions and header grid
+  sources:
+  - url: https://robotdyn.com/mega-2560-pro-embed-ch340g-atmega2560-16au
+    status: candidate
+    match: RobotDyn Embed identified by G2 silk. Source page unavailable for direct drawing inspection.
+    finding: Search lead only. Do not transfer mechanical details.
+    use: None, retain G2 estimates.
+  next_check: Obtain maker drawing or measured sample.
+components:
+- item: Left bank
+  marking: Loose 2 x 21
+  quantity: 1
+  status: unmatched
+- item: Right bank
+  marking: Loose 2 x 16
+  quantity: 1
+  status: unmatched
+- item: Digital block
+  marking: Loose 2 x 3
+  quantity: 1
+  status: unmatched
+- item: ICSP block
+  marking: Loose 2 x 3
+  quantity: 1
+  status: unmatched
+- item: USB connector
+  marking: Micro USB, 5 tails
+  quantity: 1
+  status: unmatched
+- item: MCU
+  marking: ATmega2560
+  quantity: 1
+  status: unmatched
+- item: USB bridge
+  marking: CH340G per seller
+  quantity: 1
+  status: unmatched
+- item: Regulators
+  marking: AMS1117 family
+  quantity: 2
+  status: unmatched
+- item: Crystals
+  marking: 16.000 and 12.000
+  quantity: 2
+  status: unmatched
+- item: Reset switch
+  marking: Red actuator
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: RX TX ON L
+  quantity: 4
+  status: unmatched
+registration_dimensions_mm:
+- 38
+- 55
+corner_radius_mm: 0
+thickness_mm: 1.6
+mounting_holes:
+- - 10.8
+  - 13.7
+- - 3.65
+  - -24.25
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres relative to centre, Y up.
+electronics:
+  function: Compact ATmega2560 development board with Micro USB, two double-row side banks and an ICSP block.
+  placement_assumption: Micro USB up, reset at upper right. Loose strips omitted.
+  matching_notes: No 42-position dual-row OOMP header found. Strip grid approximate. USB tail pitch estimated
+    from 41 px over four intervals. No footprint confirmed.
+  unknowns: Verify USB joints, pin 1, regulator limits and board height.
+interface:
+  kind: mixed
+  mask: Black
+  orientation: Micro USB up, reset at upper right. Loose strips omitted.
+  numbering: Local positions in physical order.
+  row_order: Columns downward from left, then short rows left to right. D2 ICSP inset with reset at upper left.
+  placement: Micro USB up, reset at upper right. Loose strips omitted.
+  mounting_note: Two offset fixing holes. Check annulus next to ICSP.
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  pinout_note: Verify USB joints, pin 1, regulator limits and board height.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_21
+    inventory_item: Left bank
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 1.16
+    - 1.5
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    signals:
+    - VIN_1
+    - GND_1
+    - 5V_1
+    - 3V3_1
+    - RST_1
+    - D1
+    - D3
+    - D5
+    - D7
+    - D9
+    - D11
+    - D13
+    - D15
+    - D17
+    - D19
+    - D21
+    - D23
+    - D25
+    - D27
+    - D29
+    - D31
+    label_edge: left
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_21
+    inventory_item: Left bank
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 3.7
+    - 1.5
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    signals:
+    - VIN_2
+    - GND_2
+    - 5V_2
+    - 3V3_2
+    - AREF_2
+    - D0
+    - D2
+    - D4
+    - D6
+    - D8
+    - D10
+    - D12
+    - D14
+    - D16
+    - D18
+    - D20
+    - D22
+    - D24
+    - D26
+    - D28
+    - D30
+    label_edge: left
+  - ref: J3
+    family: contact_row
+    id: study_contact_row_16
+    inventory_item: Right bank
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 34.52
+    - 14.2
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    signals:
+    - A1
+    - A3
+    - A5
+    - A7
+    - A9
+    - A11
+    - A13
+    - A15
+    - D33
+    - D35
+    - D37
+    - D39
+    - D41
+    - D43
+    - D45
+    - D47
+    label_edge: right
+  - ref: J4
+    family: contact_row
+    id: study_contact_row_16
+    inventory_item: Right bank
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 37.06
+    - 14.2
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    signals:
+    - A0
+    - A2
+    - A4
+    - A6
+    - A8
+    - A10
+    - A12
+    - A14
+    - D32
+    - D34
+    - D36
+    - D38
+    - D40
+    - D42
+    - D44
+    - D46
+    label_edge: right
+  - ref: J5
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Digital block
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 26.94
+    - 49.76
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - D53
+    - D51
+    - D49
+    label_edge: bottom
+  - ref: J6
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Digital block
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 26.94
+    - 52.3
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - D52
+    - D50
+    - D48
+    label_edge: bottom
+  - ref: J7
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: ICSP block
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 14
+    - 49.76
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - IR
+    - SCK
+    - MISO
+    label_edge: bottom
+  - ref: J8
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: ICSP block
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 14
+    - 52.3
+    pitch_mm: 2.54
+    marker_mm: 1.15
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - IG
+    - MOSI
+    - I5
+    label_edge: bottom
+  - ref: J9
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: USB connector
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 23.43
+    - 6.03
+    pitch_mm: 0.65
+    marker_mm: 0.33
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    signals:
+    - U1
+    - U2
+    - U3
+    - U4
+    - U5
+    label_edge: top
+  - ref: J10
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: USB connector
+    location_only: true
+    location_basis: Rotated G2, D2 reference. Approximate centres only.
+    face: front
+    pad1_mm:
+    - 20.93
+    - 2.9
+    pitch_mm: 7.57
+    marker_mm: 1
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - TAB_L
+    - TAB_R
+    label_edge: top
+  pin_descriptions:
+    VIN_1: Unregulated input
+    GND_1: Ground
+    5V_1: 5 V rail
+    3V3_1: 3.3 V rail
+    RST_1: Reset
+    D1: UART0 TX
+    D3: Digital I/O 3
+    D5: Digital I/O 5
+    D7: Digital I/O 7
+    D9: Digital I/O 9
+    D11: Digital I/O 11
+    D13: Digital I/O 13
+    D15: UART3 RX
+    D17: UART2 RX
+    D19: UART1 RX
+    D21: I2C clock
+    D23: Digital I/O 23
+    D25: Digital I/O 25
+    D27: Digital I/O 27
+    D29: Digital I/O 29
+    D31: Digital I/O 31
+    VIN_2: Unregulated input
+    GND_2: Ground
+    5V_2: 5 V rail
+    3V3_2: 3.3 V rail
+    AREF_2: Analog reference
+    D0: UART0 RX
+    D2: Digital I/O 2
+    D4: Digital I/O 4
+    D6: Digital I/O 6
+    D8: Digital I/O 8
+    D10: Digital I/O 10
+    D12: Digital I/O 12
+    D14: UART3 TX
+    D16: UART2 TX
+    D18: UART1 TX
+    D20: I2C data
+    D22: Digital I/O 22
+    D24: Digital I/O 24
+    D26: Digital I/O 26
+    D28: Digital I/O 28
+    D30: Digital I/O 30
+    A1: Analog input 1
+    A3: Analog input 3
+    A5: Analog input 5
+    A7: Analog input 7
+    A9: Analog input 9
+    A11: Analog input 11
+    A13: Analog input 13
+    A15: Analog input 15
+    D33: Digital I/O 33
+    D35: Digital I/O 35
+    D37: Digital I/O 37
+    D39: Digital I/O 39
+    D41: Digital I/O 41
+    D43: Digital I/O 43
+    D45: Digital I/O 45
+    D47: Digital I/O 47
+    A0: Analog input 0
+    A2: Analog input 2
+    A4: Analog input 4
+    A6: Analog input 6
+    A8: Analog input 8
+    A10: Analog input 10
+    A12: Analog input 12
+    A14: Analog input 14
+    D32: Digital I/O 32
+    D34: Digital I/O 34
+    D36: Digital I/O 36
+    D38: Digital I/O 38
+    D40: Digital I/O 40
+    D42: Digital I/O 42
+    D44: Digital I/O 44
+    D46: Digital I/O 46
+    D53: SPI select
+    D51: SPI MOSI
+    D49: Digital I/O 49
+    D52: SPI clock
+    D50: SPI MISO
+    D48: Digital I/O 48
+    IR: ICSP reset
+    SCK: ICSP serial clock
+    MISO: ICSP data out
+    IG: ICSP ground
+    MOSI: ICSP data in
+    I5: ICSP 5 V rail
+    U1: USB tail 1, verify
+    U2: USB tail 2, verify
+    U3: USB tail 3, verify
+    U4: USB tail 4, verify
+    U5: USB tail 5, verify
+    TAB_L: Left shell joint candidate
+    TAB_R: Right shell joint candidate
+  survey:
+  - - Controller
+    - ATmega2560
+  - - Clock
+    - 16 MHz
+  - - Bridge
+    - CH340G claimed
+  - - Grid
+    - Provisional
+  pin_names:
+    VIN_1: VIN
+    GND_1: GND
+    5V_1: 5V
+    3V3_1: 3V3
+    RST_1: RST
+    VIN_2: VIN
+    GND_2: GND
+    5V_2: 5V
+    3V3_2: 3V3
+    AREF_2: AREF
+    IR: RST
+    IG: GND
+    I5: 5V
+    D0: RX
+    D1: TX
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+study_geometry:
+  contact_relief_mm: 0.04
+  basis: Approximate component centres and envelopes from the cited views. Heights and contact markers illustrative
+    only.
+  boxes:
+  - - Bridge
+    - charcoal
+    - 19.7
+    - 16.5
+    - 0
+    - 10.2
+    - 4.2
+    - 1.6
+  - - USB
+    - charcoal
+    - 24.7
+    - 2.8
+    - 0
+    - 7.4
+    - 5.5
+    - 2.75
+  - - Reset
+    - charcoal
+    - 35
+    - 5.1
+    - 0
+    - 5.6
+    - 6
+    - 3
+  - - X12
+    - charcoal
+    - 30
+    - 22.6
+    - 0
+    - 4.5
+    - 11
+    - 3
+  - - X16
+    - charcoal
+    - 8.3
+    - 46.8
+    - 0
+    - 4.5
+    - 11
+    - 3
+  - - Reg1
+    - charcoal
+    - 10
+    - 6.6
+    - 0
+    - 6.5
+    - 3.6
+    - 1.8
+  - - Reg2
+    - charcoal
+    - 10
+    - 17.2
+    - 0
+    - 6.5
+    - 3.6
+    - 1.8
+  rotated_boxes:
+  - - MCU
+    - charcoal
+    - 19.5
+    - 36.4
+    - 0
+    - 15.8
+    - 15.8
+    - 1.6
+    - 45

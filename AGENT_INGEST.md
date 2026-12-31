@@ -109,7 +109,7 @@ uncertainty. Never shift contacts, shrink copper or relax KiCad rules to pass.
 ### Connector drawing
 
 Use straight leaders with short 45-degree bends as in the
-[five-board pinout sheet](report/pinout_examples/contact_sheet.pdf).
+[five-board pinout sheet](report/pinout_examples/contact_sheet.png).
 Follow each coloured line from the numbered marker to its name. Check
 the neighbouring pin and the matching pad, signal and description in
 the table. Keep the marker at the measured position. For close rows

@@ -10,7 +10,7 @@ For AliExpress intake, follow [AGENT_INGEST.md](AGENT_INGEST.md). Open the exact
 
 Keep paired `README.md` and `README_AI.md` files in the project root and generated part folders. Put the purpose, main image, AI origin and finished-file links in the short overview. Keep provenance, reproducible commands, assumptions and open checks in the AI guide. Link existing assets in `oomp_normalized/` directly when present. Run `python action_generate_readmes.py` for a documentation-only refresh and keep manual notes outside the generated markers.
 
-After updating drawings, run `action_documentation_regenerate.bat` to refresh the A4 book, gallery, paired READMEs and navigation. Use `action_documentation_regenerate_all.bat` when the featured boards or their drawings change. It also rebuilds the packed Blender scene. Keep the complete dimensioned A4 sheet beneath each model. See [catalogue maintenance](README_AI.md#catalogue-maintenance).
+After updating drawings, run `action_documentation_regenerate.bat` to refresh the gallery, paired READMEs and navigation. Use `action_documentation_regenerate_all.bat` when the featured boards or their drawings change. It also rebuilds the packed Blender scene. Keep each board's complete dimensioned A4 sheet beneath its model; do not assemble a combined book. See [catalogue maintenance](README_AI.md#catalogue-maintenance).
 
 Create and maintain one [source definition](config/part_details/README.md) per part in
 `config/part_details/<oomp-id>/working.yaml`. Read it before starting work on that part.

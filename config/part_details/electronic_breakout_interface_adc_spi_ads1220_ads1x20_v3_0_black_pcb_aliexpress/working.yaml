@@ -13,30 +13,29 @@ part_number_aliexpress: '1005013325612861'
 sources:
   listing: https://www.aliexpress.com/item/1005013325612861.html
 title: ADS1220 converter on ADS1X20 V3.0
-description: Black converter board with a ten-way analogue terminal, separate supply
-  pair, digital header and supply selection jumper.
+description: Black converter board with a ten-way analogue terminal, separate supply pair, digital header and
+  supply selection jumper.
 variant: As Shown
-identity_evidence: As Shown selected and read back. G2 resolves ADS1220 on chip. G2
-  and G6 show ADS1X20 Ver 3.0. Unlike the small I2C ADS1115, this has SPI legends,
-  four corner holes and screw terminals.
+identity_evidence: As Shown selected and read back. G2 resolves ADS1220 on chip. G2 and G6 show ADS1X20 Ver
+  3.0. Unlike the small I2C ADS1115, this has SPI legends, four corner holes and screw terminals.
 listing_review:
   checked: '2026-12-29'
   item: '1005013325612861'
   store: Shop1102890040 Store
   selected_variant: As Shown
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - G2 MCU labels SDI SDO RDY SCK NSS DNC with DVDD DGND. Silk explains NSS and DNC.
-    G6 shows J2 V+ AGND, AVCC/SEL, AVCC and DVDD indicators.
-  - G6 resolves ten terminal labels. Four larger corner openings and two smaller round
-    features near right edge.
+  - G2 MCU labels SDI SDO RDY SCK NSS DNC with DVDD DGND. Silk explains NSS and DNC. G6 shows J2 V+ AGND, AVCC/SEL,
+    AVCC and DVDD indicators.
+  - G6 resolves ten terminal labels. Four larger corner openings and two smaller round features near right
+    edge.
   conflicts:
-  - G1 selected artwork has vertically reflected text relative to G6. Use readable
-    G2 and G6 for orientation. No bare scale verified.
+  - G1 selected artwork has vertically reflected text relative to G6. Use readable G2 and G6 for orientation.
+    No bare scale verified.
 open_questions:
-- Confirm terminal spacing, underside solder positions, header and selector contact
-  map, aperture purpose and input limits.
+- Confirm terminal spacing, underside solder positions, header and selector contact map, aperture purpose and
+  input limits.
+- Find underside joints and inspect JP1 to JP4 before assigning the pads.
 observed_interface:
   reference: G6 ten screws across top, left to right
   analogue:
@@ -53,3 +52,89 @@ observed_interface:
   power:
   - V+
   - AGND
+  mcu_inner: G2 rotated left. SDI SDO RDY SCK NSS DNC from left
+  mcu_outer: DVDD left three and DGND right three likely, verify continuity.
+  selector: G6 top to bottom likely 3V3 select, common and 5V. Confirm common.
+  legends: SDI serial data in, SDO serial data out, RDY ready, SCK clock, NSS SPI chip select, DNC leave open.
+    AIN0-3 analogue inputs, IDAC1 and IDAC2 current sources, REFP0 and REFN0 reference pair, AVCC and AGND
+    analogue rails. J2 V+ and AGND.
+  locations_px_g6:
+    adc:
+    - 410
+    - 448
+    regulator:
+    - 185
+    - 395
+    capacitor:
+    - 182
+    - 482
+    selector:
+    - 299
+    - 431
+    indicators:
+    - - 483
+      - 459
+    - - 525
+      - 459
+    mcu_first_last:
+    - - 404
+      - 541
+    - - 533
+      - 540
+    power_screws:
+    - - 240
+      - 496
+    - - 279
+      - 496
+study_review:
+  checked: '2026-12-31'
+  option: As Shown
+  evidence:
+  - Shop1102890040 Store As Shown, ADS1220 24 bit. G6 Sd6908c2ac84 and G2 S21ca70cd6a3 readable Ver 3.0. D4
+    and D8 repeats. G1 vertically reversed. No dimensions in text. Generic cm error excluded.
+supplementary_reviews:
+- checked: '2026-12-31'
+  primary: https://www.aliexpress.com/item/1005013325612861.html
+  option: As Shown
+  question: Bare dimensions
+  sources:
+  - url: https://www.ti.com/lit/ug/sbau203/sbau203.pdf
+    status: conflict
+    match: TI ADS1x20EVM differs in carrier and connector layout.
+    finding: Cannot transfer board scale.
+    use: None.
+  next_check: Seek orthogonal rear or measured module.
+components:
+- item: Terminal
+  marking: Ten analogue and two power screws
+  quantity: 2
+  status: unmatched
+- item: Header
+  marking: J4 two by six
+  quantity: 1
+  status: unmatched
+- item: Selector
+  marking: AVCC SEL three with shorting link
+  quantity: 1
+  status: unmatched
+- item: Converter
+  marking: ADS1220
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: AVCC DVDD
+  quantity: 2
+  status: unmatched
+- item: Power
+  marking: Regulator and large electrolytic
+  quantity: 1
+  status: unmatched
+- item: Jumpers
+  marking: JP1 to JP4 probable solder links
+  quantity: 4
+  status: unmatched
+geometry_evidence: Partial estimate only. G6 800 wide oblique corners 157,253 653,244 692,595 137,605. Holes
+  185,270 625,262 171,581 656,571. Two smaller features 629,300 and 652,525. Trial width 54 mm from J4 apparent
+  129 px span for five likely 2.54 pitches at local 545 px width. Analogue strip apparent 321 px over nine
+  likely 3.81 intervals at 503 px local. Both raised. Height uncertain, try 49 to 53 mm when comparing. No
+  scale adopted.

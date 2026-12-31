@@ -1,8 +1,316 @@
+breakout_pcb_height: 30
+breakout_pcb_width: 47
+components:
+- item: Host bus
+  marking: Fitted 2 x 8
+  quantity: 1
+  status: unmatched
+- item: Serial
+  marking: Three pins and yellow shunt
+  quantity: 1
+  status: unmatched
+- item: USB
+  marking: Type A receptacle
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Four USB joints and two shell posts
+  quantity: 6
+  status: unmatched
+- item: Host IC
+  marking: CH376S claimed, SOP28
+  quantity: 1
+  status: unmatched
+- item: Regulator
+  marking: 1117 3.3 per D2
+  quantity: 1
+  status: unmatched
+- item: Crystal
+  marking: 12 MHz per D2
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: D1
+  quantity: 1
+  status: unmatched
+- item: Passives
+  marking: R1 and capacitors
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 2
 description: Blue removable-drive host carrier with a USB Type-A socket, dual-row
   bus header and mode jumper.
+electronics:
+  function: Blue removable-drive host carrier with a USB Type-A socket, dual-row bus
+    header and mode jumper.
+  matching_notes: No verified USB footprint. Lead labels follow solder order only.
+    Three-pin group likely shared UART and mode pins.
+  placement_assumption: Header left, crystal above, USB opens right.
+  unknowns: Check USB tail order, supply and jumper before use.
+geometry_evidence: Roboyol PCB arrows. G5 rectified outer header 17.57 mm vs 17.78
+  for seven 2.54 spaces. Inner 17.59. Bore projection about 2.4 to 2.5. G6 top left
+  bore partly shadowed. Mount offsets estimated individually. Round corners R2 and
+  1.6 thickness assumed. Socket overhang about 1.5 mm.
+hole_diameter_mm: 2.45
 identity_evidence: Single pictured module. G2 and G3 caption CH376S and match G6 with
   USB-A opposite a 2 by 8 header. Distinct from microSD and SPI flash boards.
 intake_queue_id: N210
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Host bus
+    label_edge: left
+    location_basis: G6 outer control column
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 2.82
+    - 6.61
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - A0
+    - RD
+    - WR
+    - RST
+    - INT
+    - CS
+    - GND
+    - 5V
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_8
+    inventory_item: Host bus
+    label_edge: right
+    location_basis: G6 inner column
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 5.4
+    - 6.55
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - D0
+    - D1
+    - D2
+    - D3
+    - D4
+    - D5
+    - D6
+    - D7
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Serial
+    label_edge: top
+    location_basis: G5 three joints, comparison legends
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 28.34
+    - 3.28
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - JG
+    - TXD
+    - RXD
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 32.96
+    - 11.37
+    pads:
+    - 1
+    pitch_mm: 1.3
+    ref: J4
+    signals:
+    - U1
+    size_mm:
+    - 1.3
+    - 1.3
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 32.97
+    - 13.95
+    pads:
+    - 1
+    pitch_mm: 1.3
+    ref: J5
+    signals:
+    - U2
+    size_mm:
+    - 1.3
+    - 1.3
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 32.88
+    - 16.04
+    pads:
+    - 1
+    pitch_mm: 1.3
+    ref: J6
+    signals:
+    - U3
+    size_mm:
+    - 1.3
+    - 1.3
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 32.98
+    - 18.67
+    pads:
+    - 1
+    pitch_mm: 1.3
+    ref: J7
+    signals:
+    - U4
+    size_mm:
+    - 1.3
+    - 1.3
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 35.77
+    - 8.19
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J8
+    signals:
+    - SH1
+    size_mm:
+    - 2.6
+    - 2.6
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: right
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 35.96
+    - 21.69
+    pads:
+    - 1
+    pitch_mm: 2.6
+    ref: J9
+    signals:
+    - SH2
+    size_mm:
+    - 2.6
+    - 2.6
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  kind: mixed
+  land_location_note: J4-J7 nonuniform Type A tails, J8-J9 shell. G5 marker sizes
+    approximate, drill shape unknown.
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four corner bores. Verify near header and socket.
+  numbering: Local positions in physical order.
+  orientation: Header left, crystal above, USB opens right.
+  pin_descriptions:
+    5V: 5 V rail per silk
+    A0: Address select
+    CS: Chip select
+    D0: Bus data bit 0
+    D1: Bus data bit 1
+    D2: Bus data bit 2
+    D3: Bus data bit 3
+    D4: Bus data bit 4
+    D5: Bus data bit 5
+    D6: Bus data bit 6
+    D7: Bus data bit 7
+    GND: Supply return
+    INT: Interrupt request
+    JG: Likely jumper ground
+    RD: Read control
+    RST: Reset line
+    RXD: Likely UART receive
+    SH1: Upper shell post
+    SH2: Lower shell post
+    TXD: Likely UART transmit
+    U1: USB upper, check VBUS
+    U2: USB data, check sign
+    U3: USB data, check sign
+    U4: USB lower, check GND
+    WR: Write control
+  pinout_note: Check USB tail order, supply and jumper before use.
+  placement: Header left, crystal above, USB opens right.
+  row_order: Two columns down then shunt across. USB joints and shell from top.
+  survey:
+  - - Controller
+    - CH376S
+  - - Bus
+    - 8 bit
+  - - Serial
+    - Mode uncertain
+  - - Clock
+    - 12 MHz claimed
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -18,6 +326,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: Shop5596144 Store
+mounting_holes:
+- - -20.38
+  - 12.12
+- - 20.07
+  - 12.19
+- - -20.27
+  - -12.71
+- - 20.35
+  - -11.88
 observed_interface:
   inner:
   - D0
@@ -43,11 +360,213 @@ open_questions:
 - Confirm device marking, header pitch, USB overhang, shunt positions, supply limits
   and mounting dimensions.
 part_number_aliexpress: '1005007582284920'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 199
+      - 194
+    - - 713
+      - 358
+    - - 589
+      - 615
+    - - 89
+      - 448
+    error_px: 4
+    face: rear
+    image: G5 800 square rotated 180
+    option: Single pictured module
+    plane:
+      check_span_mm: 17.78
+      check_span_px:
+      - - 654
+        - 406
+      - - 581
+        - 556
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 47
+        - 0
+      - - 47
+        - 30
+      - - 0
+        - 30
+      px: *id001
+    points_px:
+      H1:
+      - 666
+      - 372
+      H2:
+      - 225
+      - 230
+      H3:
+      - 563
+      - 584
+      H4:
+      - 133
+      - 433
+      J1.1:
+      - 654
+      - 406
+      J1.2:
+      - 644
+      - 427
+      J1.3:
+      - 633
+      - 449
+      J1.4:
+      - 623
+      - 471
+      J1.5:
+      - 612
+      - 493
+      J1.6:
+      - 602
+      - 514
+      J1.7:
+      - 591
+      - 535
+      J1.8:
+      - 581
+      - 556
+      J2.1:
+      - 626
+      - 396
+      J2.2:
+      - 615
+      - 419
+      J2.3:
+      - 605
+      - 440
+      J2.4:
+      - 595
+      - 462
+      J2.5:
+      - 584
+      - 484
+      J2.6:
+      - 574
+      - 505
+      J2.7:
+      - 563
+      - 526
+      J2.8:
+      - 553
+      - 546
+      J3.1:
+      - 388
+      - 287
+      J3.2:
+      - 360
+      - 278
+      J3.3:
+      - 331
+      - 268
+      J4.1:
+      - 306
+      - 340
+      J5.1:
+      - 296
+      - 362
+      J6.1:
+      - 289
+      - 380
+      J7.1:
+      - 278
+      - 402
+      J8.1:
+      - 288
+      - 303
+      J9.1:
+      - 235
+      - 417
+    source: Roboyol size, G5 outline tangents, compare assumed outer 2.54 pitch. Reflect
+      X after rotation.
 seller_manual:
   status: RF interconnect manual, excluded.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S2753541b07ed463ca1a416c275faa04ah.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005007582284920.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - USB
+    - silver
+    - 41.2
+    - 15
+    - 0
+    - 14.5
+    - 14
+    - 7
+  - - Controller
+    - charcoal
+    - 17.1
+    - 15.2
+    - 0
+    - 7.6
+    - 18
+    - 2.5
+  - - Crystal
+    - silver
+    - 16.6
+    - 2.5
+    - 0
+    - 11
+    - 4.3
+    - 3.5
+  - - Regulator
+    - charcoal
+    - 28.5
+    - 20.3
+    - 0
+    - 6.5
+    - 5.8
+    - 1.8
+  - - Shunt
+    - amber
+    - 29.6
+    - 3.3
+    - 0
+    - 5.1
+    - 2.6
+    - 8
+  - - LED
+    - ivory
+    - 28
+    - 7
+    - 0
+    - 2
+    - 1
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Shop5596144 Store single pictured CH376S. G5 Scd2dd6128c9 and G6 Sc25704a0b71,
+    G7 Sd22d5e4c49f, all three panels match. D2 2x8 bus, serial or parallel by jumper,
+    12 MHz and 1117 type 3.3 V regulator. Generic SOP specification and RF sheet do
+    not establish variant.
+  - G5 rear rotate 180 then mirror X to G6. Four USB tails have wider end gaps. Two
+    shell posts flank them. G7 yellow shunt covers two pins near crystal, RX at free
+    end.
+  option: Single pictured module
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Verify jumper configuration, 1117 suffix and tail order.
+  option: Single pictured module
+  primary: https://www.aliexpress.com/item/1005007582284920.html
+  question: Bare size and obscured jumper legends
+  sources:
+  - finding: Arrows on PCB 47 x 30 mm. Header GND TXD RXD from left, 12 MHz crystal.
+    match: Roboyol photos 1 and 2. Same dual rows, D1 and R1 above two chips next
+      to 1117, same crystal and C1 C2 C3 C8 C7 sequence, four bores. Slight right
+      corner relief difference.
+    status: matched
+    url: https://roboyol.com/ch376
+    use: Use nominal outline and conditional three pin names only. Retain G5 rounded
+      corners.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -63,6 +582,7 @@ taxonomy_6: ch376s
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: CH376S USB host module
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005007582284920.html

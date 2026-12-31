@@ -1,14 +1,141 @@
 breakout_pcb_height: 13
 breakout_pcb_width: 18
+components:
+- item: Header
+  marking: 7 and 5 position strips supplied loose
+  quantity: 2
+  status: unmatched
+- item: IMU
+  marking: BMI160 per seller
+  quantity: 1
+  status: unmatched
+- item: LDO
+  marking: D2 ME6211 family, confirm marking
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: 392 likely 3.9k
+  quantity: 4
+  status: unmatched
+- item: Capacitors
+  marking: Ceramics
+  quantity: 4
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 1.5
 description: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
   two holes.
+electronics:
+  axis_note: D1 X arrow toward lower edge and Y arrow toward right. Verify sensor
+    frame before use.
+  function: Purple BMI160 carrier with a seven-pad row, a shorter five-pad row and
+    two holes.
+  matching_notes: D2 P2 is upper J1, P1 lower J2. Four 392 resistors. D2 shows VIN
+    pull-ups, verify actual bus levels.
+  placement_assumption: BMI160 upright, regulator right and two mounting bores near
+    lower edge.
+  unknowns: Check input and IO limits, regulator and pull-up rails.
 geometry_evidence: D1 component side BMI160 upright. 18 x 13 mm outline, 2.54 mm pitch,
   rows 10.16 mm apart. Two 3 mm bores 13.5 mm apart. No tolerance stated. G5 has matching
-  features.
+  features. D1 side view 1.6 mm. Bore line 161 of 238 px below top or 8.8 mm, estimate
+  8.85. Rounded corner estimate 1.5 mm. Symmetric row insets 1.42 mm.
+hole_diameter_mm: 3
 identity_evidence: TENSTAR ROBOT Store single pictured module. G2 underside, G5 BMI160
   face and D1 dimensioned drawing agree on asymmetric 7+5 rows. Distinct from GY-521
   and single accelerometer layouts.
 intake_queue_id: N202
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_7
+    inventory_item: Header
+    label_edge: top
+    location_basis: D1 and G2 mirrored order
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 1.38
+    - 1.42
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - SA0
+    - CS
+    - SDA
+    - SCL
+    - GND
+    - 3V3
+    - VIN
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: D1 and G2 mirrored order
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 3.92
+    - 11.58
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - SDX
+    - SCX
+    - INT1
+    - INT2
+    - OCS
+  kind: mixed
+  mask: Purple
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Two 3 mm bores on 13.5 mm centres. Check screw head clearances.
+  numbering: Local positions in physical order.
+  orientation: BMI160 upright, regulator right and two mounting bores near lower edge.
+  pin_descriptions:
+    3V3: Regulated rail, check use
+    CS: SPI select or bus mode
+    GND: Ground return
+    INT1: Interrupt one
+    INT2: Interrupt two
+    OCS: OIS select per D2
+    SA0: I2C address or SPI MISO
+    SCL: I2C or SPI clock
+    SCX: Auxiliary clock
+    SDA: I2C data or SPI MOSI
+    SDX: Auxiliary data
+    VIN: Regulator input
+  pinout_note: Check input and IO limits, regulator and pull-up rails.
+  placement: BMI160 upright, regulator right and two mounting bores near lower edge.
+  row_order: Both left to right, VIN and OCS at right ends.
+  survey:
+  - - Motion
+    - Six axes
+  - - Bus
+    - I2C or SPI
+  - - Header
+    - 2.54 mm
+  - - Auxiliary
+    - SCX SDX
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +151,11 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: TENSTAR ROBOT Store
+mounting_holes:
+- - -6.75
+  - -2.35
+- - 6.75
+  - -2.35
 observed_interface:
   left:
   - OCS
@@ -46,6 +178,103 @@ open_questions:
 part_number_aliexpress: '1005006982538047'
 sources:
   listing: https://www.aliexpress.com/item/1005006982538047.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - IMU
+    - charcoal
+    - 8.25
+    - 6.45
+    - 0
+    - 3.1
+    - 2.55
+    - 0.85
+  - - Regulator
+    - charcoal
+    - 16.1
+    - 5.25
+    - 0
+    - 3
+    - 1.7
+    - 1.05
+  - - R1
+    - charcoal
+    - 3.55
+    - 5.1
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  - - R2
+    - charcoal
+    - 4.9
+    - 5.1
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  - - R3
+    - charcoal
+    - 7
+    - 3.25
+    - 0
+    - 1.65
+    - 0.85
+    - 0.58
+  - - R4
+    - charcoal
+    - 9.65
+    - 3.25
+    - 0
+    - 1.65
+    - 0.85
+    - 0.58
+  - - C1
+    - amber
+    - 11.65
+    - 8.98
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  - - C2
+    - amber
+    - 11.35
+    - 5.12
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  - - C3
+    - amber
+    - 12.55
+    - 5.12
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  - - C4
+    - amber
+    - 13.75
+    - 5.12
+    - 0
+    - 0.85
+    - 1.65
+    - 0.58
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - TENSTAR ROBOT single item. G2 Ha0aa95469be printed order. G5 H444064843e1 component
+    face upside down. D1 Hd94168d0891 upright BMI160 drawing includes 1.6 mm side
+    view. D2 H38eb395886d0 pin table and circuit. Expanded text 2.54 pitch and LDO.
+    Supply claims disagree.
+  - Rotate G2 counterclockwise so seven pads are above. Reflect X once for front,
+    placing VIN at upper right next to regulator. G5 has three chip capacitors beside
+    regulator where D1 shows generic R artwork. Prefer populated photo and circuit
+    for families.
+  option: Single pictured module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -61,6 +290,7 @@ taxonomy_6: bmi160
 taxonomy_7: gy_bmi160
 taxonomy_8: purple_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: GY-BMI160 six-axis motion sensor
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005006982538047.html

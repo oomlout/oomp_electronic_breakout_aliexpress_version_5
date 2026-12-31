@@ -5,7 +5,7 @@
 [Up one level](../) · [Project overview](../../../../../../../../../../../)
 
 **[XY-502 TPA3116D2 stereo amplifier](../../../../../../../../../../../config/part_details/electronic_breakout_output_audio_amplifier_stereo_tpa3116d2_xy_502_blue_pcb_aliexpress/working.yaml)**<br>
-Size unknown · Listing only
+61.5 × 49.0 mm · Listing only
 
 Listing only
 

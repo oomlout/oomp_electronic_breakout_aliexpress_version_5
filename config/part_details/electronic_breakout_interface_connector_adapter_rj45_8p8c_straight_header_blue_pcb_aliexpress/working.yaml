@@ -13,32 +13,30 @@ part_number_aliexpress: '1005013011724832'
 sources:
   listing: https://www.aliexpress.com/item/1005013011724832.html
 title: Shielded RJ45 8P8C breakout with headers
-description: Passive shielded modular jack adapter with two unequal pin rows on blue
-  PCB.
+description: Passive shielded modular jack adapter with two unequal pin rows on blue PCB.
 variant: With Pin, 1pcs
-identity_evidence: With Pin, 1pcs. Gallery 9 matches fitted headers, gallery 8 shows
-  bare pad legend on same 56-RJ45-8P8C layout. Distinct from active Ethernet boards
-  with LAN8720 or W5x00.
+identity_evidence: With Pin, 1pcs. Gallery 9 matches fitted headers, gallery 8 shows bare pad legend on
+  same 56-RJ45-8P8C layout. Distinct from active Ethernet boards with LAN8720 or W5x00.
 listing_review:
   checked: '2026-12-29'
   item: '1005013011724832'
   store: Since 2010 Store
   selected_variant: With Pin, 1pcs
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description. Partial browser export. Recheck missing images and linked documents
-    before using for CAD.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
+    Partial browser export. Recheck missing images and linked documents before using for CAD.
   observations:
-  - Four large holes flank the shield. Two separate rows of five and eight pins. Gallery
-    6 includes ruler.
+  - Four large holes flank the shield. Two separate rows of five and eight pins. Gallery 6 includes ruler.
   conflicts:
-  - Pitch called 2.54 mm in title/specifications and 2.45 mm on gallery 2. Jack height
-    marked 9 mm needs confirmation.
-  - Seller PoE text names 2- and 2+ but board reads Y+ and Y-. Do not assume power
-    or LED function from description.
+  - Pitch called 2.54 mm in title/specifications and 2.45 mm on gallery 2. Jack height marked 9 mm needs
+    confirmation.
+  - Seller PoE text names 2- and 2+ but board reads Y+ and Y-. Do not assume power or LED function from
+    description.
 breakout_pcb_width: 26.3
 breakout_pcb_height: 27.55
-geometry_evidence: Gallery 2 and seller description, jack facing away, width along
-  headers. No tolerances stated.
+geometry_evidence:
+  basis: Seller image dimensions 26.3 x 27.55 mm. Header pitch reported 2.54 mm in title versus 2.45 mm
+    in image; use standard nominal only after matching physical layout.
+  uncertainty: Jack overhang, bore centres, socket footprint and row separation still need matched measurements.
 observed_interface:
   reference: Gallery 8 top side, jack away, left to right
   inner:
@@ -60,5 +58,35 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S9963171ce9eb44d1b2fa01bdaafc9de2d.pdf
   status: Unverified listing link.
 open_questions:
-- Verify jack and indicator wiring including fifth inner pad, pitch, row separation,
-  mounting centres, diameters, PCB thickness and overhang.
+- Verify jack and indicator wiring including fifth inner pad, pitch, row separation, mounting centres,
+  diameters, PCB thickness and overhang.
+study_review:
+  checked: '2026-12-30'
+  option: With Pin, 1pcs
+  evidence: With Pin, 1pcs selected. Gallery shows blue 56-RJ45-8P8C board with shielded socket, two unequal
+    header rows and four holes. Seller gives 26.3 x 27.55 mm.
+electronics:
+  function: Passive shielded 8P8C jack breakout with numbered and indicator-labelled contacts.
+  unknowns: Physical jack-to-header continuity, fifth inner legend, LED identity and shield continuity
+    unverified. Do not infer PoE or indicator polarity from text alone.
+components:
+- item: Shielded RJ45 socket
+  quantity: 1
+  marking: 8P8C, exact part unknown
+  status: unmatched
+- item: Inner header contacts
+  quantity: 5
+  marking: 1 3 5 7 and ambiguous 0/D
+  status: unmatched
+- item: Outer header contacts
+  quantity: 8
+  marking: G− G+ 2 4 6 8 Y+ Y−
+  status: unmatched
+- item: Mounting holes
+  quantity: 4
+  marking: Flank socket
+  status: unmatched
+supplementary_research:
+  query: 56-RJ45-8P8C breakout pinout jack contacts
+  result: Found generic RJ45-56-8P8C component listings but no established match of jack variant and LED/contact
+    mapping to this board.

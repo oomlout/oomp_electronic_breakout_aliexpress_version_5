@@ -204,7 +204,7 @@ def report(root, rows, log):
     inferred = sum(bool(log[r["id"]].get("scale_warning")) for r in reviewed)
     lines = ["# Terra interface studies", "",
              f"{len(reviewed)} reviewed · {len(blocked)} blocked · {len(rows)-len(reviewed)-len(blocked)} pending", "",
-             "[Dimension book](../presentation/dimensions.pdf) · [Gallery](../presentation/README.md)", ""]
+             "[Gallery](../presentation/README.md)", ""]
     if inferred:
         lines += [f"Studies using provisional connector pitch among the reviewed boards — **{inferred}**.",
                   "Verify the scale on a sample before using these dimensions for fit.", ""]
@@ -263,12 +263,9 @@ def finish(root, rows):
     if not rows:
         return
     from PyPDF2 import PdfReader
-    from collections import Counter
     catalogue = json.loads((root / "navigation/catalogue.json").read_bytes())
     published = {entry["id"]: entry["status"] for entry in catalogue}
     gallery = (root / "presentation/README.md").read_text(encoding="utf-8")
-    pages = Counter(sha256(p.get_contents().get_data()).digest()
-                    for p in PdfReader(root / "presentation/dimensions.pdf").pages)
     for row in rows:
         identity = row["id"]
         verify_one(root, row)
@@ -276,9 +273,8 @@ def finish(root, rows):
                 f"It's time to refresh navigation and gallery for {identity}")
         path = root / "parts" / identity / "oomp_normalized/presentation/images/dimensions_a4.pdf"
         page, = PdfReader(path).pages
-        key = sha256(page.get_contents().get_data()).digest()
-        require(pages[key] > 0, f"Missing A4 sheet for {identity}")
-        pages[key] -= 1
+        require(abs(float(page.mediabox.width)-842) <= 2 and abs(float(page.mediabox.height)-595) <= 2,
+                f"Expected landscape A4 drawing for {identity}")
 
 
 def main():

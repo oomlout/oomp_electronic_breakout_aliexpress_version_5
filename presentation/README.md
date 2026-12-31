@@ -5,7 +5,7 @@ AI-generated CAD images and instructions. Errors possible.
 
 [Catalogue](../navigation/) · [Project overview](../) · [Generation instructions](../README_AI.md#catalogue-maintenance)
 
-[Print all dimensions](dimensions.pdf) · [Blender scene](catalogue.blend) · [Full render](catalogue.png)
+[Blender scene](catalogue.blend) · [Full render](catalogue.png)
 
 Select a model to open its board folder. Select the full drawing below it for the A4 PDF. Each sheet has its own scale. Hole locations are omitted where they lack supporting evidence.
 

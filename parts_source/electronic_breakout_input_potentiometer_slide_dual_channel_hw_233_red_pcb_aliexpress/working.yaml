@@ -1,11 +1,126 @@
 breakout_pcb_height: 21
 breakout_pcb_width: 91
+components:
+- item: Left contacts
+  marking: GND VCC OTB
+  quantity: 3
+  status: unmatched
+- item: Right contacts
+  marking: GND VCC OTA
+  quantity: 3
+  status: unmatched
+- item: Slide potentiometer
+  marking: HW-233; dual 10 kΩ per seller
+  quantity: 1
+  status: unmatched
+- item: Slider cap
+  marking: Yellow
+  quantity: 1
+  status: unmatched
+- item: Mounting holes
+  marking: Corners
+  quantity: 4
+  status: unmatched
+coordinate_system: Component face, track horizontal and pins below. Contact coordinates
+  X right Y down from upper-left; holes X right Y up from centre.
+corner_radius_mm: 1.5
 description: Two analogue outputs follow a single yellow-capped sliding control.
-geometry_evidence: Gallery 2 arrows with track horizontal, nominal mm excluding pins.
-  No mechanical tolerance.
+electronics:
+  function: Two slider-controlled potentiometer outputs on one mechanical travel.
+  seller_claims: Two 10 kΩ linear elements; electrical taper and independence not
+    measured.
+  unknowns: Shared power continuity, travel, output direction and limits require confirmation.
+geometry_evidence:
+  basis: Seller gallery states 91 x 21 mm. From dimensioned view hole centres about
+    x 2.4/88.6 and y 2.1/18.9 mm; 3 mm bore estimated. Header first contacts x 9.2
+    and 20.2 y 18.1 mm with 2.54 mm assumed pitch. Track and slider dimensions and
+    heights estimated.
+  uncertainty: Measure hole bores, header and slider travel before fit-critical use.
+hole_diameter_mm: 3.0
 identity_evidence: 1pcs selected. Gallery 2 Slide Pot and HW-233, two groups of three
   pins and four corner holes. Distinct from rotary RV09.
 intake_queue_id: N141
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Left contacts
+    label_edge: bottom
+    location_basis: Seller dimensioned photo estimate; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 9.2
+    - 18.1
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - GND1
+    - VCC1
+    - OTB
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Right contacts
+    label_edge: bottom
+    location_basis: Seller dimensioned photo estimate; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 20.2
+    - 18.1
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - GND2
+    - VCC2
+    - OTA
+  kind: mixed
+  mask: Red
+  model_note: Track and yellow slider cap are illustrative; cap shown at one approximate
+    position, full travel unverified.
+  mounting_note: Four corner bores estimated.
+  numbering: Each header left to right.
+  orientation: Component face with track horizontal and header pins below.
+  pin_descriptions:
+    GND1: First channel ground marking; continuity unverified.
+    GND2: Second channel ground marking; continuity unverified.
+    OTA: Channel A analogue slider output; direction unverified.
+    OTB: Channel B analogue slider output; direction unverified.
+    VCC1: First channel supply marking; limits unverified.
+    VCC2: Second channel supply marking; limits unverified.
+  pin_names:
+    GND1: GND
+    GND2: GND
+    OTA: OTA
+    OTB: OTB
+    VCC1: VCC
+    VCC2: VCC
+  pinout_note: Verify output direction and shared supply nets.
+  placement: Estimated contact centres only; right-angle pins omitted.
+  row_order: GND VCC OTB; GND VCC OTA.
+  survey:
+  - - Control
+    - Dual-output slide potentiometer
+  - - Resistance
+    - 10 kΩ seller claim
+  - - Mounting
+    - Four corner bores
+  - - Geometry
+    - Seller outline; contact locations estimated
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -19,6 +134,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: Shop1104111898 Store
+mounting_holes:
+- - -43.1
+  - 8.4
+- - 43.1
+  - 8.4
+- - -43.1
+  - -8.4
+- - 43.1
+  - -8.4
 observed_interface:
   left: GND VCC OTB
   reference: Gallery 2 front, pins below, left to right
@@ -29,6 +153,32 @@ open_questions:
 part_number_aliexpress: '1005013400534460'
 sources:
   listing: https://www.aliexpress.com/item/1005013400534460.html
+study_geometry:
+  basis: Track and cap envelopes from photograph; cap position, actual height and
+    travel illustrative.
+  boxes:
+  - - Track
+    - charcoal
+    - 46
+    - 7
+    - 0
+    - 77
+    - 8
+    - 4
+  - - SliderCap
+    - yellow
+    - 76
+    - 7
+    - 4
+    - 14
+    - 9
+    - 7
+study_review:
+  checked: '2026-12-30'
+  evidence: 1pcs selected. Dimensioned gallery 2 shows 91 x 21 mm red HW-233 board
+    with four corner holes and two three-pin groups. Gallery 4 shows right-angle pins
+    and yellow slider cap.
+  option: 1pcs
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -44,6 +194,7 @@ taxonomy_6: dual_channel
 taxonomy_7: hw_233
 taxonomy_8: red_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HW-233 dual slide potentiometer
 variant: 1pcs
 webpage_aliexpress: https://www.aliexpress.com/item/1005013400534460.html

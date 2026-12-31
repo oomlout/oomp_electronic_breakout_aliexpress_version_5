@@ -1,13 +1,101 @@
 breakout_pcb_height: 15
 breakout_pcb_width: 13.5
+components:
+- item: Header
+  marking: Straight loose 5P
+  quantity: 1
+  status: unmatched
+- item: Pressure sensor
+  marking: BMP180 per listing, code faint
+  quantity: 1
+  status: unmatched
+- item: Regulator
+  marking: Likely SOT-23, three terminals
+  quantity: 1
+  status: unmatched
+- item: Resistors
+  marking: 472 likely 4.7k pull-ups
+  quantity: 2
+  status: unmatched
+- item: Capacitors
+  marking: C1 C2 C3 ceramics
+  quantity: 3
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Digital barometric pressure and temperature sensor with two mounting
   bores, regulator and five I²C and power contacts.
+electronics:
+  function: Digital barometric pressure and temperature sensor with two mounting bores,
+    regulator and five I²C and power contacts.
+  matching_notes: Strip pitch plausible but end residual 0.2 mm. Location only.
+  placement_assumption: Row uppermost, vent below. Keep both screw heads away from
+    the sensor.
+  unknowns: Verify sensor ID, VCC limits and 3.3 rail direction.
 geometry_evidence: G6 seller arrows along the two-hole edge 13.5 mm and from sensor
-  to header 15 mm. Orient five pads at top. Tolerance unlisted.
+  to header 15 mm. Orient five pads at top. Tolerance unlisted. G6 rectified. Header
+  span 10.56 versus nominal 10.16 for loose strip. Keep centred nominal pitch and
+  seller outline, check fit. Inner white bore width about 82 px equivalent to 3.22
+  mm. Sharp corners, assumed 1.6 mm laminate.
+hole_diameter_mm: 3.2
 identity_evidence: GY68 Double hole selected, G7. Blue five-hole signal row, two large
   bores flanking the metal sensor and loose strip. G4 rear confirms two distinct layouts.
   Exclude G8 single-hole four-contact carrier and the purple BMP280 family.
 intake_queue_id: N188
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_5
+    inventory_item: Header
+    label_edge: top
+    location_basis: G6 and G7 five holes, loose strip.
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 1.52
+    - 1.56
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VCC
+    - GND
+    - SCL
+    - SDA
+    - '3.3'
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Two bores about 9.3 mm apart. Check edge and head clearance.
+  numbering: Local positions in physical order.
+  orientation: Row uppermost, vent below. Keep both screw heads away from the sensor.
+  pin_descriptions:
+    '3.3': 3.3 V rail, verify role
+    GND: Ground return
+    SCL: I2C clock
+    SDA: I2C bidirectional data
+    VCC: Supply, check range
+  pinout_note: Verify sensor ID, VCC limits and 3.3 rail direction.
+  placement: Row uppermost, vent below. Keep both screw heads away from the sensor.
+  row_order: VCC at left, 3.3 at right.
+  survey:
+  - - Sensor
+    - BMP180 claimed
+  - - Bus
+    - I2C
+  - - Mounts
+    - Two lower bores
+  - - Range
+    - 300 to 1100 hPa
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -23,6 +111,11 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: NUORMK Wholesale Store
+mounting_holes:
+- - -4.7
+  - -4.97
+- - 4.59
+  - -4.95
 observed_interface:
   orientation: G7 component face with row at top, sensor below. Loose five-pin strip.
   row:
@@ -35,8 +128,136 @@ open_questions:
 - Check sensor marking, regulator and 3.3 contact role, pitch and bore locations,
   thickness and component clearance.
 part_number_aliexpress: '1005007935373624'
+photo_metrology:
+  views:
+  - bounds_px: &id001
+    - - 430
+      - 171
+    - - 657
+      - 386
+    - - 368
+      - 613
+    - - 142
+      - 394
+    error_px: 3
+    face: front
+    image: G6 800 square
+    option: GY68 Double hole
+    plane:
+      check_span_mm: 10.16
+      check_span_px:
+      - - 422
+        - 215
+      - - 600
+        - 383
+      max_error_mm: 0.55
+      mm:
+      - - 0
+        - 0
+      - - 13.5
+        - 0
+      - - 13.5
+        - 15
+      - - 0
+        - 15
+      px: *id001
+    points_px:
+      H1:
+      - 225
+      - 389
+      H2:
+      - 381
+      - 539
+      J1.1:
+      - 422
+      - 215
+      J1.2:
+      - 466
+      - 256
+      J1.3:
+      - 510
+      - 299
+      J1.4:
+      - 555
+      - 341
+      J1.5:
+      - 600
+      - 383
+    source: Bare arrows on five-contact carrier. Check loose header nominal 4 x 2.54
+      mm against separate pad endpoints.
 sources:
   listing: https://www.aliexpress.com/item/1005007935373624.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - Sensor
+    - silver
+    - 6.62
+    - 12.3
+    - 0
+    - 3.6
+    - 3.8
+    - 1.1
+  - - Regulator
+    - charcoal
+    - 3.55
+    - 7.4
+    - 0
+    - 1.65
+    - 3
+    - 0.95
+  - - C1
+    - amber
+    - 0.82
+    - 7.25
+    - 0
+    - 0.85
+    - 1.6
+    - 0.6
+  - - C2
+    - amber
+    - 7.06
+    - 7.25
+    - 0
+    - 0.85
+    - 1.6
+    - 0.6
+  - - C3
+    - amber
+    - 8.52
+    - 7.25
+    - 0
+    - 0.85
+    - 1.6
+    - 0.6
+  - - R2
+    - charcoal
+    - 10.36
+    - 7.25
+    - 0
+    - 0.85
+    - 1.6
+    - 0.6
+  - - R1
+    - charcoal
+    - 12.17
+    - 7.25
+    - 0
+    - 0.85
+    - 1.6
+    - 0.6
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - NUORMK Wholesale Store, GY68 Double hole selected G7 S04c391541c9. G6 S4c17d2855e5
+    size, G4 Sba0bbe368e8 left rear. No extra rear contacts. Seller calls BMP180 digital
+    I2C, 300 to 1100 hPa. Chip supply figures do not establish board input limits.
+    D1 four-pin layout excluded.
+  - G7 order confirmed by G6. Loose straight 5P. Two 472 parts beside three small
+    capacitors and three-terminal device. Vented package between large holes.
+  option: GY68 Double hole
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -52,6 +273,7 @@ taxonomy_6: bmp180
 taxonomy_7: gy_68
 taxonomy_8: double_hole
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: GY-68 BMP180 double-hole pressure sensor
 variant: GY68 Double hole
 webpage_aliexpress: https://www.aliexpress.com/item/1005007935373624.html

@@ -1,15 +1,169 @@
+breakout_outline:
+  cutouts:
+  - center:
+    - 10.75
+    - 20.04
+    diameter: 5.3
+  - center:
+    - 10.75
+    - 11.92
+    diameter: 5.3
+  - center:
+    - 10.75
+    - 3.79
+    diameter: 5.3
+  outer:
+  - - 39.8
+    - 24
+  - - 1
+    - 24
+  - - 0
+    - 23
+  - - 0
+    - 0.8
+  - - 0.8
+    - 0
+  - - 39.85
+    - 0
+  - - 41
+    - 1
+  - - 41
+    - 22.8
 breakout_pcb_height: 24
 breakout_pcb_width: 41
+components:
+- item: Probe strip
+  marking: P2 right angle 3P
+  quantity: 1
+  status: unmatched
+- item: Signal connector
+  marking: P1 white shrouded 4P
+  quantity: 1
+  status: unmatched
+- item: Amplifier
+  marking: MCP6002 likely, suffix unclear
+  quantity: 1
+  status: unmatched
+- item: Trimmer
+  marking: '3362'
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: L1 L2
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: 472 391 103 103 101 180 and three 102
+  quantity: 9
+  status: unmatched
+- item: Capacitors
+  marking: 104 per silk
+  quantity: 3
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 0
 description: Optical turbidity probe interface with analogue and digital outputs,
   an adjustable threshold and two indicators.
+electronics:
+  function: Optical turbidity probe interface with analogue and digital outputs, an
+    adjustable threshold and two indicators.
+  matching_notes: G3 spans 64 and 97 px consistent with nominal 2.54. P1 2.5 possible.
+    No exact housing match.
+  placement_assumption: G6 rotated 180 degrees. P2 right and P1 left. Read rows downward.
+  unknowns: Check probe roles, keyed cable, trip threshold and output range.
 geometry_evidence: Selected G6 arrows and D1 give 41 × 24 mm PCB, 48 mm across projecting
   connectors. Four smaller corner holes and three larger openings. Seller nominal
-  without tolerance.
+  without tolerance. G3 rear reflected. Small openings 40 px or 3.2 mm. Larger circles
+  about 67 px clear. Separate cutouts, purpose unknown. Bevels 0.8 to 1.2 mm estimated
+  from G6. Assumed 1.6 mm laminate. P2 tips about 4.7 mm out, P1 body about 3 mm.
+  Study rotated 180 degrees relative to registration for label clearance. G6 overhangs
+  follow the connector. Original P1 right becomes left.
+hole_diameter_mm: 3.2
 identity_evidence: Selected module alone, G6. Blue HJduino PCB with four small corner
   bores, three larger openings in a vertical line and a 3362 trimmer. Distinct from
   the existing TDS, pH and conductive water level carriers. Exclude separate probe
   and cable packages.
 intake_queue_id: N199
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Probe strip
+    label_edge: right
+    location_basis: G3 bent probe strip, V square
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 37.7
+    - 9.51
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - V
+    - T
+    - G
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Signal connector
+    label_edge: left
+    location_basis: G3 shroud projected from rear
+    location_only: true
+    marker_mm: 1
+    pad1_mm:
+    - 4.58
+    - 8.06
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - GND
+    - V5
+    - D
+    - A
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four corner holes plus three vertically aligned cutouts.
+  numbering: Local positions in physical order.
+  orientation: G6 rotated 180 degrees. P2 right and P1 left. Read rows downward.
+  pin_descriptions:
+    A: Analogue output
+    D: Threshold, active low
+    G: Probe ground candidate
+    GND: Supply return
+    T: Probe signal, verify
+    V: Probe supply, verify
+    V5: Supply marked +5
+  pin_names:
+    GND: G
+    V5: V
+  pinout_note: Check probe roles, keyed cable, trip threshold and output range.
+  placement: G6 rotated 180 degrees. P2 right and P1 left. Read rows downward.
+  row_order: J1 is P2 and J2 is P1. V T G and G V D A from top.
+  survey:
+  - - Interface
+    - HJduino
+  - - Threshold
+    - 3362 adjust
+  - - L1
+    - Threshold indicator
+  - - Signal
+    - Analogue and digital
 listing_review:
   checked: '2026-12-29'
   conflicts: []
@@ -24,6 +178,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description. Linked PDF saved separately through the listing.
   store: SUNMINDS Electronic Store
+mounting_holes:
+- - 17.5
+  - -9.32
+- - -18.05
+  - -9.32
+- - 17.5
+  - 9.3
+- - -18.05
+  - 9.3
 observed_interface:
   P1:
   - A
@@ -45,11 +208,133 @@ open_questions:
 - Check probe roles and keyed orientation, IC suffix, signal ranges, calibration,
   opening diameters and centres, edge bevels and connector overhang.
 part_number_aliexpress: '1005009317379325'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 166
+    - 248
+    - 691
+    - 552
+    error_px: 2
+    face: rear
+    image: G3 rear native 800 rotated 180 degrees before measuring
+    option: module
+    points_px:
+      C1:
+      - 553
+      - 502
+      C2:
+      - 553
+      - 399
+      C3:
+      - 553
+      - 296
+      H1:
+      - 205
+      - 519
+      H2:
+      - 660
+      - 519
+      H3:
+      - 205
+      - 282
+      H4:
+      - 659
+      - 282
+      J1.1:
+      - 208
+      - 369
+      J1.2:
+      - 208
+      - 400
+      J1.3:
+      - 208
+      - 433
+      J2.1:
+      - 632
+      - 349
+      J2.2:
+      - 632
+      - 382
+      J2.3:
+      - 632
+      - 414
+      J2.4:
+      - 632
+      - 446
+    size_mm:
+    - 41
+    - 24
+    source: G6 bare dimensions. Reflect horizontally with P1 left in raw view.
+    straight_on: true
 seller_manual:
   status: Generic electronics manual, no carrier-specific data used.
   url: https://ae-pic-a1.aliexpress-media.com/kf/S22cb231b7444441a845efa7a2a3b98e8w.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009317379325.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - P1
+    - ivory
+    - 0.8
+    - 11.7
+    - 0
+    - 7.2
+    - 12.8
+    - 6
+  - - P2
+    - charcoal
+    - 38
+    - 12
+    - 0
+    - 2.54
+    - 7.62
+    - 2.55
+  - - Trim
+    - charcoal
+    - 30.7
+    - 12.06
+    - 0
+    - 7.2
+    - 7.2
+    - 5
+  - - IC
+    - charcoal
+    - 23.2
+    - 13.2
+    - 0
+    - 5
+    - 3.9
+    - 1.6
+  - - L1
+    - ivory
+    - 24.5
+    - 4.1
+    - 0
+    - 3
+    - 1.5
+    - 0.8
+  - - L2
+    - ivory
+    - 24.5
+    - 1.1
+    - 0
+    - 3
+    - 1.5
+    - 0.8
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - SUNMINDS Electronic Store module selected. G6 Sea4a5fb9891 repeated D1 S1a5760a3d60.
+    G3 Sf9deea23482 rear. Five panels and generic manual match. Seller L1 indicates
+    threshold and DOUT goes low. No calibration supplied.
+  - G6 HJduino, MCP6002-like eight-lead IC, 3362, L1 L2. Left P2 G T V and right P1
+    A D V G. G3 mirrored rear gives square AOUT top, square probe V bottom. Do not
+    substitute kit.
+  option: module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -65,6 +350,7 @@ taxonomy_6: optical
 taxonomy_7: hjduino
 taxonomy_8: blue_pcb
 taxonomy_9: ''
+thickness_mm: 1.6
 title: HJduino turbidity sensor interface
 variant: module
 webpage_aliexpress: https://www.aliexpress.com/item/1005009317379325.html

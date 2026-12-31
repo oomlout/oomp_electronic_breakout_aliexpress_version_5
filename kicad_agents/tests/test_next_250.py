@@ -27,10 +27,10 @@ def test_snapshot_links(tmp_path, rows):
     report.with_name("next_250_Nnotes.pdf").touch()
     queue.report(tmp_path, rows, {})
     text = report.read_text(encoding="utf-8")
-    assert pdf.name in text and "Nnotes" not in text and "[Preview]" not in text
+    assert pdf.name not in text and "Nnotes" not in text and "preview]" not in text
     pdf.with_suffix(".png").touch()
     queue.report(tmp_path, rows, {})
-    assert "[Preview](next_250_N001_N006.png)" in report.read_text(encoding="utf-8")
+    assert "[N001 / N006 preview](next_250_N001_N006.png)" in report.read_text(encoding="utf-8")
 
 
 def test_recovery_summary(rows):

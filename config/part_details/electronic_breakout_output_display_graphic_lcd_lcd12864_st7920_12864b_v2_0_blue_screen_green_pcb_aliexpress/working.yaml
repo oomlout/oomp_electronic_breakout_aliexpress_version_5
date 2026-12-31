@@ -15,41 +15,39 @@ part_number_aliexpress: '1005012742185201'
 sources:
   listing: https://www.aliexpress.com/item/1005012742185201.html
 title: LCD12864 blue graphical display
-description: "Green 128 \xD7 64 LCD carrier with blue backlight, 20 edge contacts\
-  \ and a seller-listed ST7920 controller."
+description: Green 128 × 64 LCD carrier with blue backlight, 20 edge contacts and a seller-listed ST7920 controller.
 variant: 1PCS LCD12864 Blue
-identity_evidence: 1PCS LCD12864 Blue read back. G7 with four holes, single 20-way
-  row and right-side backlight tab. G3 rear 12864B V2.0. Different format and interface
-  from LCD1602, LCD2004 and SPI TFT boards.
+identity_evidence: 1PCS LCD12864 Blue read back. G7 with four holes, single 20-way row and right-side backlight
+  tab. G3 rear 12864B V2.0. Different format and interface from LCD1602, LCD2004 and SPI TFT boards.
 listing_review:
   checked: '2026-12-29'
   item: '1005012742185201'
   store: TZT-Five-Star Store
   selected_variant: 1PCS LCD12864 Blue
-  source: Visible AliExpress item, option and gallery review, expanded specifications
-    and description.
+  source: Visible AliExpress item, option and gallery review, expanded specifications and description.
   observations:
-  - G3 rear with row at bottom shows three epoxy-covered packages, VR1, JP2, JP3 and
-    J1 1 through 20. G5 shows the opposite face. G8 to G10 are other packs or colours.
-  - D1 drawing shows 128X64 DOTS, 1.6 mm PCB, 13.5 mm maximum depth, 20 positions
-    at 2.54 mm. D2 gives parallel and serial modes using PSB.
+  - G3 rear with row at bottom shows three epoxy-covered packages, VR1, JP2, JP3 and J1 1 through 20. G5 shows
+    the opposite face. G8 to G10 are other packs or colours.
+  - D1 drawing shows 128X64 DOTS, 1.6 mm PCB, 13.5 mm maximum depth, 20 positions at 2.54 mm. D2 gives parallel
+    and serial modes using PSB.
   conflicts:
-  - Title names ST7920. Covered chips prevent confirming the driver directly. D1 also
-    says 20 characters x 4 lines. G7 has row at top versus bottom in drawing. G3 labels
-    93.1 by 69.8 mm, within D1 tolerance.
+  - Title names ST7920. Covered chips prevent confirming the driver directly. D1 also says 20 characters x
+    4 lines. G7 has row at top versus bottom in drawing. G3 labels 93.1 by 69.8 mm, within D1 tolerance.
 open_questions:
-- Verify actual driver, contrast and backlight connections, J1 contact type, corner
-  centres and display clearance before CAD.
+- Verify actual driver, contrast and backlight connections, J1 contact type, corner centres and display clearance
+  before CAD.
+- Enlarge JP1 to JP3 separately. Indexed marker 25 fails clearance at JP1. Resolve settings under magnification
+  before routing.
 breakout_pcb_width: 93
 breakout_pcb_height: 70
 thickness_mm: 1.6
 hole_diameter_mm: 3
-geometry_evidence: "G7 and D1 outline, \xB10.5 mm each dimension in D1. Four \xD8\
-  3 mm holes on 88 \xB10.3 by 65 \xB10.3 mm centres. D1 screen face row below, pin\
-  \ 20 on left, 14 mm left offset to first visible pad and 48.26 mm span."
+geometry_evidence: G7 and D1 outline, ±0.5 mm each dimension in D1. Four Ø3 mm holes on 88 ±0.3 by 65 ±0.3
+  mm centres. D1 screen face row below, pin 20 on left, 14 mm left offset to first visible pad and 48.26 mm
+  span. Rear x1=93-14-48.26=30.74. G3 rectified J1 30.73 to 78.97 at y67.5. D1 78 x 51 frame, 72 x 40 view,
+  overall depth 13.5 max. D2 93 x 40 x 13 table inconsistent with board outline. Assume square PCB corners.
 observed_interface:
-  reference: G3 back with contacts at bottom, left to right. Check against D2 for
-    alternate serial names.
+  reference: G3 back with contacts at bottom, left to right. Check against D2 for alternate serial names.
   row:
   - GND
   - VCC
@@ -71,3 +69,499 @@ observed_interface:
   - VOUT
   - BLA
   - BLK
+study_review:
+  checked: '2026-12-31'
+  option: 1PCS LCD12864 Blue
+  evidence:
+  - TZT-Five-Star Store selected 1PCS LCD12864 Blue S219a2a2341c. G3 S83564b8fbea rear 12864B V2.0. G5 screen
+    face row below. D1 H6404033b55a drawing and D2 Hac0f868d0df modes. All seven panels match. G7 rotated.
+  - Use rear electronics as drawing front. G3 enlarged shows JP1 pair, JP2 S centre P, JP3 plus, two edge K
+    A pads and two backlight wire joints. C4 to C8 and R11 look unstuffed. J1 appears to be edge lands, hole
+    type uncertain. No claim that tabs are contacts.
+components:
+- item: LCD row
+  marking: J1 1 to 20
+  quantity: 1
+  status: unmatched
+- item: Backlight
+  marking: K and A joints and edge pair
+  quantity: 1
+  status: unmatched
+- item: Links
+  marking: JP1 JP2 JP3
+  quantity: 3
+  status: unmatched
+- item: LCD
+  marking: Blue 128x64 dots
+  quantity: 1
+  status: unmatched
+- item: COB
+  marking: Three encapsulated dies
+  quantity: 3
+  status: unmatched
+- item: Trimmer
+  marking: VR1
+  quantity: 1
+  status: unmatched
+- item: Metal tabs
+  marking: Mechanical bezel retainers
+  quantity: 6
+  status: unmatched
+- item: Passives
+  marking: R1-R5 R7 R10 and others
+  quantity: 1
+  status: unmatched
+corner_radius_mm: 0
+mounting_holes:
+- - -44
+  - 32.5
+- - 44
+  - 32.5
+- - -44
+  - -32.5
+- - 44
+  - -32.5
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres relative to centre, Y up.
+electronics:
+  function: Green 128 × 64 LCD carrier with blue backlight, 20 edge contacts and a seller-listed ST7920 controller.
+  placement_assumption: Controller face shown, J1 bottom. Screen on reverse. G5 is mirrored across X relative
+    to this view.
+  matching_notes: Locations only. J1 contact style and jumper settings unverified. D2 calls A cathode but also
+    positive. Check polarity.
+  unknowns: Check links, contrast, backlight, controller and mating style.
+  bezel_tabs_mm:
+  - - 16.3
+    - 11.3
+  - - 16.3
+    - 57.7
+  - - 46.45
+    - 11.3
+  - - 46.45
+    - 57.7
+  - - 76.7
+    - 11.3
+  - - 76.7
+    - 57.7
+interface:
+  kind: mixed
+  mask: Green
+  orientation: Controller face shown, J1 bottom. Screen on reverse. G5 is mirrored across X relative to this
+    view.
+  numbering: Local positions in physical order.
+  row_order: J1 left to right. K to A downward. JP2 S down to P.
+  placement: Controller face shown, J1 bottom. Screen on reverse. G5 is mirrored across X relative to this
+    view.
+  mounting_note: Four 3 mm holes, 88 by 65 centres.
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  pinout_note: Check links, contrast, backlight, controller and mating style.
+  connectors:
+  - ref: J1
+    family: contact_row
+    id: study_contact_row_20
+    inventory_item: LCD row
+    location_only: true
+    location_basis: G3 rear J1, mirrored through screen drawing X. D1 pitch.
+    face: front
+    pad1_mm:
+    - 30.74
+    - 67.5
+    pitch_mm: 2.54
+    marker_mm: 1.45
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    signals:
+    - GND
+    - VCC
+    - VO
+    - RS
+    - RW
+    - E
+    - DB0
+    - DB1
+    - DB2
+    - DB3
+    - DB4
+    - DB5
+    - DB6
+    - DB7
+    - PSB
+    - NC
+    - RST
+    - VOUT
+    - BLA
+    - BLK
+    label_edge: bottom
+  - ref: J2
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Backlight
+    location_only: true
+    location_basis: Soldered backlight K and A
+    face: front
+    pad1_mm:
+    - 89.15
+    - 18.37
+    pitch_mm: 31.93
+    marker_mm: 1.8
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - K1
+    - A1
+    label_edge: right
+  - ref: J3
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Backlight
+    location_only: true
+    location_basis: Two gold edge pads
+    face: front
+    pad1_mm:
+    - 91.7
+    - 32.74
+    pitch_mm: 3.21
+    marker_mm: 1.3
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - K2
+    - A2
+    label_edge: right
+  - ref: J4
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Links
+    location_only: true
+    location_basis: JP1 two bare lands
+    face: front
+    pad1_mm:
+    - 2.2
+    - 57.53
+    pitch_mm: 1.29
+    marker_mm: 0.72
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - JPL
+    - JPR
+    label_edge: bottom
+  - ref: J5
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Links
+    location_only: true
+    location_basis: JP2 three lands S above P
+    face: front
+    pad1_mm:
+    - 79.73
+    - 40.03
+    pitch_mm: 1.34
+    marker_mm: 0.7
+    angle: 0
+    direction: 1
+    pads:
+    - 1
+    - 2
+    - 3
+    signals:
+    - S
+    - MID
+    - P
+    label_edge: right
+  - ref: J6
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Links
+    location_only: true
+    location_basis: JP3 below VR1, plus right
+    face: front
+    pad1_mm:
+    - 62.94
+    - 51.64
+    pitch_mm: 1.52
+    marker_mm: 0.78
+    angle: 90
+    direction: 1
+    pads:
+    - 1
+    - 2
+    signals:
+    - X1
+    - X2
+    label_edge: top
+  pin_descriptions:
+    GND: Supply return
+    VCC: Supply, 5 V per D1
+    VO: Contrast control
+    RS: Register or chip select
+    RW: Read/write or data in
+    E: Enable or clock
+    PSB: High parallel, low serial
+    NC: No connection
+    RST: Reset active low
+    VOUT: LCD drive output
+    BLA: Backlight A
+    BLK: Backlight K
+    K1: Lamp K joint
+    A1: Lamp A joint
+    K2: Lamp K edge pad
+    A2: Lamp A edge pad
+    JPL: JP1 left, verify
+    JPR: JP1 right, verify
+    S: JP2 S, likely serial
+    MID: JP2 centre, verify
+    P: JP2 P, likely parallel
+    X1: JP3 left, check state
+    X2: JP3 right, plus mark
+    DB0: Parallel data bit 0
+    DB1: Parallel data bit 1
+    DB2: Parallel data bit 2
+    DB3: Parallel data bit 3
+    DB4: Parallel data bit 4
+    DB5: Parallel data bit 5
+    DB6: Parallel data bit 6
+    DB7: Parallel data bit 7
+  survey:
+  - - Display
+    - 128 x 64 blue
+  - - Mode
+    - Serial or parallel
+  - - Chip
+    - ST7920 claimed
+  - - Revision
+    - 12864B V2.0
+  guide_layout: indexed_rows
+  key_columns: 1
+  key_wrap: 12
+  single_table: true
+  pin_names:
+    RW: R/W
+study_geometry:
+  contact_relief_mm: 0.04
+  basis: Approximate component centres and envelopes from the cited views. Heights and contact markers illustrative
+    only.
+  boxes:
+  - - Frame
+    - charcoal
+    - 46.5
+    - 34.6
+    - -10.5
+    - 78
+    - 51
+    - 8.9
+  - - Glass
+    - charcoal
+    - 46.5
+    - 34.6
+    - -10.7
+    - 72
+    - 40
+    - 0.2
+  - - Lamp
+    - ivory
+    - 87.6
+    - 34.6
+    - -8
+    - 4
+    - 41
+    - 6.4
+  - - VR1
+    - silver
+    - 63.16
+    - 47.63
+    - 0
+    - 5
+    - 4.5
+    - 2.5
+  cylinders:
+  - - U1
+    - charcoal
+    - 65.2
+    - 25.78
+    - 0
+    - 8.6
+    - 2.6
+  - - U2
+    - charcoal
+    - 25.54
+    - 25.25
+    - 0
+    - 8.1
+    - 2.6
+  - - U3
+    - charcoal
+    - 39.73
+    - 43.08
+    - 0
+    - 8.1
+    - 2.6
+photo_metrology:
+  views:
+  - image: G3 rear 960 square
+    source: Rear defines study front. D1 outline and header reference.
+    face: front
+    option: 1PCS LCD12864 Blue
+    error_px: 3
+    bounds_px: &id001
+    - - 215
+      - 228
+    - - 858
+      - 363
+    - - 740
+      - 803
+    - - 71
+      - 653
+    plane:
+      px: *id001
+      mm:
+      - - 0
+        - 0
+      - - 93
+        - 0
+      - - 93
+        - 70
+      - - 0
+        - 70
+      check_span_px:
+      - - 294
+        - 686
+      - - 642
+        - 763
+      check_span_mm: 48.26
+      max_error_mm: 0.55
+    points_px:
+      H1:
+      - 226
+      - 244
+      H2:
+      - 836
+      - 375
+      H3:
+      - 94
+      - 637
+      H4:
+      - 728
+      - 779
+      J1.1:
+      - 294
+      - 686
+      J1.2:
+      - 312
+      - 690
+      J1.3:
+      - 330
+      - 694
+      J1.4:
+      - 348
+      - 697
+      J1.5:
+      - 367
+      - 702
+      J1.6:
+      - 385
+      - 706
+      J1.7:
+      - 403
+      - 710
+      J1.8:
+      - 421
+      - 714
+      J1.9:
+      - 440
+      - 718
+      J1.10:
+      - 458
+      - 722
+      J1.11:
+      - 477
+      - 726
+      J1.12:
+      - 495
+      - 730
+      J1.13:
+      - 514
+      - 734
+      J1.14:
+      - 532
+      - 738
+      J1.15:
+      - 550
+      - 742
+      J1.16:
+      - 568
+      - 746
+      J1.17:
+      - 587
+      - 750
+      J1.18:
+      - 605
+      - 754
+      J1.19:
+      - 623
+      - 758
+      J1.20:
+      - 642
+      - 763
+      J2.1:
+      - 801
+      - 469
+      J2.2:
+      - 746
+      - 669
+      J3.1:
+      - 795
+      - 562
+      J3.2:
+      - 789
+      - 582
+      J4.1:
+      - 113
+      - 578
+      J4.2:
+      - 122
+      - 580
+      J5.1:
+      - 696
+      - 589
+      J5.2:
+      - 694
+      - 598
+      J5.3:
+      - 692
+      - 606
+      J6.1:
+      - 555
+      - 636
+      J6.2:
+      - 566
+      - 638

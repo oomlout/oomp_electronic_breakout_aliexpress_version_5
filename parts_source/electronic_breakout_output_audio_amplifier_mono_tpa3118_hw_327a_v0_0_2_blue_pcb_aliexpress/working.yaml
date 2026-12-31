@@ -1,13 +1,172 @@
 breakout_pcb_height: 35.3
 breakout_pcb_width: 46.6
+components:
+- item: Signal pairs
+  marking: IN and MUTE empty 2P
+  quantity: 2
+  status: unmatched
+- item: Power pairs
+  marking: OUT and POWER empty 2P
+  quantity: 2
+  status: unmatched
+- item: Amplifier
+  marking: U4 TPA3118
+  quantity: 1
+  status: unmatched
+- item: Inductors
+  marking: '100'
+  quantity: 2
+  status: unmatched
+- item: Electrolytics
+  marking: 330 25V VT
+  quantity: 4
+  status: unmatched
+- item: Diode
+  marking: D3 large package
+  quantity: 1
+  status: unmatched
+- item: Indicator
+  marking: D4 likely LED
+  quantity: 1
+  status: unmatched
+- item: Passives
+  marking: Chip arrays by U4
+  quantity: 1
+  status: unmatched
+coordinate_system: Component side in mm from upper left, Y down. Mounting centres
+  relative to centre, Y up.
+corner_radius_mm: 2.8
 description: Mono amplifier board with paired audio input, mute, speaker and supply
   connections, two inductors and four corner bores.
+electronics:
+  function: Mono amplifier board with paired audio input, mute, speaker and supply
+    connections, two inductors and four corner bores.
+  matching_notes: No fitted blocks. Location markers only. Check pad and terminal
+    spacing.
+  placement_assumption: U4 left of inductors, D3 lower right. Components on top.
+  unknowns: Confirm supply, speaker load, mute operation and cooling.
 geometry_evidence: D1 arrows span long 46.6 mm and short 35.3 mm edges. Landscape
-  G4 orientation. Seller nominal, tolerance unknown.
+  G4 orientation. Seller nominal, tolerance unknown. G4 four inner openings 31 px
+  or 3.28 mm. Estimate 2.8 corner radius, 1.6 nominal thickness. Small rows 24-25
+  px and large 37 px consistent with 2.54 and about 3.81. Check 4 mm alternative.
+hole_diameter_mm: 3.3
 identity_evidence: Single item. G4 reads HW-327A V0.0.2. TPA3118 visible on U4 in
   gallery 1. Separate mono PCB with four unpopulated two-position groups, unlike the
   stereo XY-502 or the small PAM8302A.
 intake_queue_id: N192
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Signal pairs
+    label_edge: left
+    location_basis: G4 empty pair. Direction per D2.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 3.6
+    - 11
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - IN+
+    - IN-
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Signal pairs
+    label_edge: left
+    location_basis: G4 empty pair. Direction per D2.
+    location_only: true
+    marker_mm: 1.2
+    pad1_mm:
+    - 3.6
+    - 21.25
+    pads:
+    - 1
+    - 2
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - M1
+    - M2
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Power pairs
+    label_edge: right
+    location_basis: G4 empty pair. Direction per D2.
+    location_only: true
+    marker_mm: 1.6
+    pad1_mm:
+    - 43.4
+    - 9.5
+    pads:
+    - 1
+    - 2
+    pitch_mm: 3.81
+    ref: J3
+    signals:
+    - OUT+
+    - OUT-
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_2
+    inventory_item: Power pairs
+    label_edge: right
+    location_basis: G4 empty pair. Direction per D2.
+    location_only: true
+    marker_mm: 1.6
+    pad1_mm:
+    - 43.4
+    - 22.8
+    pads:
+    - 1
+    - 2
+    pitch_mm: 3.81
+    ref: J4
+    signals:
+    - DC-
+    - DC+
+  kind: mixed
+  mask: Blue
+  model_note: Drawing only. Verify footprint, drills and clearance on a sample.
+  mounting_note: Four corner holes approximately 40.5 by 29.8 mm apart.
+  numbering: Local positions in physical order.
+  orientation: U4 left of inductors, D3 lower right. Components on top.
+  pin_descriptions:
+    DC+: DC supply positive
+    DC-: DC supply return
+    IN+: Audio positive
+    IN-: Audio negative
+    M1: Mute link, upper square
+    M2: Mute link, lower round
+    OUT+: Speaker positive
+    OUT-: Speaker negative
+  pinout_note: Confirm supply, speaker load, mute operation and cooling.
+  placement: U4 left of inductors, D3 lower right. Components on top.
+  row_order: Read each pair down. Input and mute left, output and DC right.
+  survey:
+  - - Device
+    - TPA3118
+  - - Revision
+    - HW-327A V0.0.2
+  - - Mute
+    - Link per D2
+  - - Mode
+    - Mono PBTL claimed
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -24,6 +183,15 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: HongWeiWei Store
+mounting_holes:
+- - -20.25
+  - 14.9
+- - 20.25
+  - 14.9
+- - -20.25
+  - -14.9
+- - 20.25
+  - -14.9
 observed_interface:
   left:
   - IN+
@@ -41,8 +209,146 @@ open_questions:
 - Confirm contact pitch, mounting positions and radii, small land function, mute link
   and board limits.
 part_number_aliexpress: '1005009582364647'
+photo_metrology:
+  views:
+  - bounds_px:
+    - 186
+    - 40
+    - 631
+    - 375
+    error_px: 2
+    face: front
+    image: G4 upper 800 square
+    option: Single pictured module
+    points_px:
+      H1:
+      - 215
+      - 66
+      H2:
+      - 602
+      - 66
+      H3:
+      - 215
+      - 348
+      H4:
+      - 602
+      - 348
+      J1.1:
+      - 220
+      - 145
+      J1.2:
+      - 220
+      - 169
+      J2.1:
+      - 220
+      - 242
+      J2.2:
+      - 220
+      - 266
+      J3.1:
+      - 599
+      - 130
+      J3.2:
+      - 599
+      - 167
+      J4.1:
+      - 600
+      - 256
+      J4.2:
+      - 600
+      - 293
+    size_mm:
+    - 46.6
+    - 35.3
+    source: D1 dimensions. G4 lower vertically mirrored to verify paired labels.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005009582364647.html
+study_geometry:
+  basis: Approximate component centres and envelopes from the cited views. Heights
+    and contact markers illustrative only.
+  boxes:
+  - - U4
+    - charcoal
+    - 16.9
+    - 17.7
+    - 0
+    - 6.4
+    - 11.4
+    - 1.25
+  - - L1
+    - charcoal
+    - 32.75
+    - 9
+    - 0
+    - 11.15
+    - 10.3
+    - 4.6
+  - - L2
+    - charcoal
+    - 32.75
+    - 23.1
+    - 0
+    - 11.15
+    - 10.3
+    - 4.6
+  - - D3
+    - charcoal
+    - 34.1
+    - 31
+    - 0
+    - 4.75
+    - 3.7
+    - 2
+  - - D4
+    - ivory
+    - 31
+    - 34.25
+    - 0
+    - 2.4
+    - 1
+    - 0.9
+  contact_relief_mm: 0.04
+  cylinders:
+  - - C37
+    - silver
+    - 11.2
+    - 5.3
+    - 0
+    - 4.1
+    - 10.5
+  - - C10
+    - silver
+    - 21.45
+    - 5.3
+    - 0
+    - 4.1
+    - 10.5
+  - - C8
+    - silver
+    - 11.2
+    - 29.8
+    - 0
+    - 4.1
+    - 10.5
+  - - C36
+    - silver
+    - 21.45
+    - 29.8
+    - 0
+    - 4.1
+    - 10.5
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - Single TPA3118. G1 Sc9de6683149 U4 reads TPA3118. G4 S9f26d80d057 HW-327A V0.0.2
+    both faces. D1 Scb125421921 size, D2 S8a28ded8c66 short pair to mute, plus signs
+    at upper input and output and lower supply. Expanded description mono PBTL. Power,
+    load and supply limits remain claims.
+  - G4 lower rear reflected vertically confirms polarity and pad shape. Two solid
+    round dots near MUTE and OUT have no rear holes or labels, probably alignment
+    targets at G4 (216,301) and (552,85). Underside thermal vias excluded.
+  option: Single pictured module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -58,6 +364,7 @@ taxonomy_6: mono
 taxonomy_7: tpa3118
 taxonomy_8: hw_327a_v0_0_2
 taxonomy_9: blue_pcb
+thickness_mm: 1.6
 title: TPA3118 mono amplifier · HW-327A V0.0.2
 variant: Single pictured module
 webpage_aliexpress: https://www.aliexpress.com/item/1005009582364647.html

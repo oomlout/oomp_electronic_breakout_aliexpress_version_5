@@ -1,13 +1,156 @@
-breakout_pcb_height: 17
-breakout_pcb_width: 19
+breakout_pcb_height: 16.01
+breakout_pcb_width: 18.6
+components:
+- item: Header
+  marking: Six loose posts
+  quantity: 1
+  status: unmatched
+- item: Solder lands
+  marking: Two exposed discs of unknown purpose
+  quantity: 2
+  status: unmatched
+- item: Optical sensor
+  marking: TSL2591 silk, six leads
+  quantity: 1
+  status: unmatched
+- item: Regulator candidate
+  marking: Five leads
+  quantity: 1
+  status: unmatched
+- item: Three-lead devices
+  marking: Codes unclear
+  quantity: 2
+  status: unmatched
+- item: Resistors
+  marking: '103'
+  quantity: 4
+  status: unmatched
+- item: Capacitors
+  marking: Tan
+  quantity: 2
+  status: unmatched
+coordinate_system: Component view, mm from upper left, +Y down. Mounting centres from
+  board centre, +Y up.
+corner_radius_mm: 1.85
 description: Blue light sensor breakout with a six-pin header strip, two mounting
   holes and a central optical package.
-geometry_evidence: Provisional gallery 6 arrows with holes at top, corroborate against
-  measured hardware before CAD.
+electronics:
+  function: Ambient light and IR sensor with I2C.
+  matching_notes: Loose strip and six round pads support conditional pitch. OOMP square
+    pad 1 and drill sizes unconfirmed. No exact TSL2591 package identified locally.
+  placement_assumption: Optical window up, holes at top. Keep sensor clear.
+  unknowns: Verify 3vo, signal levels and both unlabelled spots.
+geometry_evidence: G5 front aspect 410 by 353 and G2 rear 417 by 361 suggest height
+  near 16.4 at 19 mm width. Use provisional pitch instead of either rounded height.
+  G5 280 px over five intervals. Near openings roughly 69 px or 3.1 mm. G3-5 show
+  two distinct silver centres, about 22 px (1 mm) at G5, with larger 42 px halos.
+  The left halo runs off the edge and cannot be represented by a complete circular
+  land. Preserve these as unresolved surface features. Marker extents represent only
+  the silver centres, not copper or mask openings. Thickness 1 mm and corner radius
+  1.85 mm are study assumptions. Verify on sample.
+hole_diameter_mm: 3.1
 identity_evidence: Single listed board. Gallery 5 reads TSL2591 and shows an interrupt
   pin and 3vo pad. Six-pad row and device legend distinguish this layout from BH1750
   and TEMT6000.
 intake_queue_id: N152
+interface:
+  connectors:
+  - angle: 90
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_6
+    inventory_item: Header
+    label_edge: bottom
+    location_basis: G5 round row. G6 shows separate header.
+    location_only: true
+    marker_mm: 1.1
+    pad1_mm:
+    - 2.86
+    - 13.56
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    pitch_mm: 2.54
+    ref: J1
+    signals: &id001
+    - Vin
+    - GND
+    - 3vo
+    - Int
+    - SDA
+    - SCL
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: left
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 0.68
+    - 12.97
+    pads:
+    - 1
+    pitch_mm: 1
+    ref: J2
+    signals:
+    - TP_L
+    size_mm:
+    - 1
+    - 1
+  - angle: 0
+    direction: 1
+    family: solder_land
+    id: study_solder_land
+    label_edge: top
+    location_only: true
+    outline: circle
+    pad1_mm:
+    - 13.79
+    - 4.67
+    pads:
+    - 1
+    pitch_mm: 1
+    ref: J3
+    signals:
+    - TP_R
+    size_mm:
+    - 1
+    - 1
+  kind: mixed
+  land_location_note: G5 silver spots only. Unidentified outer rings about 1.9 mm,
+    left ring clipped by edge. No claim of plated area or electrical function.
+  mask: Blue
+  model_note: Drawing only. Copper, drills and strip fit unverified.
+  mounting_note: Two large bores above sensor. Check diameter and edge web.
+  numbering: Local positions in physical order.
+  orientation: Optical window up, holes at top. Keep sensor clear.
+  pin_descriptions:
+    3vo: Possible 3.3 V out, verify
+    GND: Ground
+    Int: Interrupt line
+    SCL: I2C clock
+    SDA: I2C data
+    TP_L: Left disc, function unknown
+    TP_R: Upper disc, function unknown
+    Vin: Supply input
+  pinout_note: Verify 3vo, signal levels and both unlabelled spots.
+  placement: Optical window up, holes at top. Keep sensor clear.
+  row_order: Bottom row Vin to SCL, then the two unlabelled circles.
+  survey:
+  - - Bus
+    - I2C 0x29 per seller
+  - - Optics
+    - Keep window clear
+  - - Header
+    - Loose six way
+  - - Scale
+    - Provisional 2.54 mm
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -22,21 +165,189 @@ listing_review:
   source: Visible AliExpress item, option and gallery review, expanded specifications
     and description.
   store: A23U Store
+mounting_holes:
+- - -7.08
+  - 5.87
+- - 6.89
+  - 5.87
 observed_interface:
-  left_to_right:
-  - Vin
-  - GND
-  - 3vo
-  - Int
-  - SDA
-  - SCL
+  left_to_right: *id001
   reference: Gallery 5 component side, mounting holes above
+  unidentified_rings:
+    diameter_px: 42
+    left_clipped: true
+    silver_centre_diameter_px: 22
+    status: Check for test points or fiducials before assigning.
 open_questions:
 - Resolve board height and thickness, mounting and header dimensions. Check 3vo function,
   regulator, level shifting and interrupt behaviour.
 part_number_aliexpress: '1005012939693194'
+photo_metrology:
+  provisional:
+    basis: Separate six-way strip, regular row and seller width near 19 mm support
+      2.54 over 2.0 mm.
+    limits: Drawing only. A different true pitch scales every length by actual pitch
+      divided by assumed pitch. Measure pitch, outline and drills before fit.
+    oomp: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    pitch_mm: 2.54
+  views:
+  - axis: x
+    bounds_px:
+    - 195
+    - 222
+    - 605
+    - 575
+    error_px: 2
+    face: front
+    image: G5 S468c8fc0b 800 square
+    option: Single listed TSL2591 with separate header
+    pitch_points:
+    - J1.1
+    - J1.2
+    - J1.3
+    - J1.4
+    - J1.5
+    - J1.6
+    points_px:
+      H1:
+      - 244
+      - 269
+      H2:
+      - 552
+      - 269
+      J1.1:
+      - 258
+      - 521
+      J1.2:
+      - 314
+      - 521
+      J1.3:
+      - 370
+      - 521
+      J1.4:
+      - 426
+      - 521
+      J1.5:
+      - 482
+      - 521
+      J1.6:
+      - 538
+      - 521
+      J2.1:
+      - 210
+      - 508
+      J3.1:
+      - 499
+      - 325
+    rows:
+      J1:
+        axis: x
+        points:
+        - J1.1
+        - J1.2
+        - J1.3
+        - J1.4
+        - J1.5
+        - J1.6
+    source: G5 face-on. G2 and G6 confirm layout.
+    straight_on: true
 sources:
   listing: https://www.aliexpress.com/item/1005012939693194.html
+study_geometry:
+  basis: Approximate component envelopes from front image. Heights illustrative. Marker
+    sizes and relief for display only.
+  boxes:
+  - - Sensor
+    - amber
+    - 9.44
+    - 6.56
+    - 0
+    - 2.2
+    - 2.1
+    - 1
+  - - Regulator
+    - charcoal
+    - 3.16
+    - 7.84
+    - 0
+    - 1.65
+    - 3.15
+    - 1.15
+  - - Q1
+    - charcoal
+    - 9.43
+    - 9.7
+    - 0
+    - 3
+    - 1.5
+    - 1
+  - - Q2
+    - charcoal
+    - 15.96
+    - 7.8
+    - 0
+    - 3
+    - 1.5
+    - 1
+  - - C0
+    - ivory
+    - 3.14
+    - 5.14
+    - 0
+    - 3.25
+    - 1.6
+    - 0.9
+  - - C1
+    - ivory
+    - 3.14
+    - 10.55
+    - 0
+    - 3.25
+    - 1.6
+    - 0.9
+  - - R0
+    - charcoal
+    - 6.4
+    - 5.8
+    - 0
+    - 1.6
+    - 3.2
+    - 0.55
+  - - R1
+    - charcoal
+    - 6.4
+    - 9.5
+    - 0
+    - 1.6
+    - 3.2
+    - 0.55
+  - - R2
+    - charcoal
+    - 12.61
+    - 7.45
+    - 0
+    - 1.6
+    - 3.2
+    - 0.55
+  - - R3
+    - charcoal
+    - 14.25
+    - 10.4
+    - 0
+    - 3.2
+    - 1.5
+    - 0.55
+  contact_relief_mm: 0.04
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - A23U Store, one blue board with loose header. All six live gallery IDs match the
+    local capture. Expanded text omits 3vo and gives 19 x 16 x 1 mm. G6 arrows read
+    19 x 17. No reliable exact stack.
+  - G5 TSL2591 Lux Sensor, Vin GND 3vo Int SDA SCL. G2 plain reverse with six matching
+    holes, two mounting holes, and smaller vias. Two additional round exposed front
+    features have no labels. No continuity inferred.
+  option: Single listed TSL2591 with separate header
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -52,6 +363,7 @@ taxonomy_6: tsl2591
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1
 title: TSL2591 I2C lux sensor
 variant: Single listed TSL2591 with separate header
 webpage_aliexpress: https://www.aliexpress.com/item/1005012939693194.html

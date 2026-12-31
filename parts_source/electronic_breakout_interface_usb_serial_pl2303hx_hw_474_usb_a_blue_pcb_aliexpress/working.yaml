@@ -1,5 +1,35 @@
+components:
+- item: Header
+  marking: CON5 five right angle
+  quantity: 1
+  status: unmatched
+- item: USB
+  marking: Male A, four tails and two anchors
+  quantity: 1
+  status: unmatched
+- item: UART
+  marking: PL2303HX per text
+  quantity: 1
+  status: unmatched
+- item: Crystal
+  marking: Horizontal metal can
+  quantity: 1
+  status: unmatched
+- item: Indicators
+  marking: Three chips
+  quantity: 3
+  status: unmatched
+- item: Passives
+  marking: R and C networks
+  quantity: 1
+  status: unmatched
 description: Blue USB-A adapter with a five-pin right-angle header, metal crystal
   and three indicator packages.
+geometry_evidence: G5 600 square reflected X for component frame with USB at left.
+  Trial rectangle 30 x 14 from rear corners 78 312 / 371 190 / 461 296 / 159 433 projects
+  header span 10.04, USB span 6.99 and crystal leads 5.2. At assumed 2.54 pitch short
+  dimension about 14.2. Crystal pitch unknown. 30 only trial length. No transfer from
+  CP2102.
 identity_evidence: IBUW Official Store switched CP2102 5P to PL2303 Blue 1PCS. Selected
   G10 shows HW-474, CON5 and an exposed five-pin row. G5 rear reads USB-TTL and USB-STC-ISP.
   PL2303 section names HX. Distinct from the red CP2102, black CH340G and USB-C FT232RL
@@ -25,6 +55,14 @@ listing_review:
     and description. Linked PDF saved separately through the listing.
   store: IBUW Official Store
 observed_interface:
+  descriptions:
+  - 3.3 V rail
+  - 5.0 V rail
+  - UART transmit
+  - UART receive
+  - Ground
+  note: Supply directions, USB routing and sleeve dimensions unverified. Crystal below
+    bridge when USB left. Indicators near CON5.
   reference: G5 solder face, USB at right, five header contacts from top down
   row:
   - 3.3V
@@ -32,15 +70,76 @@ observed_interface:
   - TXD
   - RXD
   - GND
+  usb:
+  - Upper USB tail
+  - Upper middle tail
+  - Lower middle tail
+  - Lower USB tail
 open_questions:
 - Verify chip revision, logic levels and supply directions, sleeve, board dimensions,
   header pitch, USB retention holes and crystal clearance.
 part_number_aliexpress: '1005001935278011'
+rear_observations:
+  crystal_px:
+  - - 258
+    - 363
+  - - 310
+    - 339
+  frame: G5 600 before reflection, downwards
+  header_px:
+  - - 108
+    - 318
+  - - 122
+    - 339
+  - - 136
+    - 359
+  - - 151
+    - 381
+  - - 166
+    - 404
+  locator_candidates_px:
+  - - 379
+    - 233
+  - - 407
+    - 267
+  shell_px:
+  - - 356
+    - 209
+  - - 429
+    - 295
+  usb_px:
+  - - 349
+    - 233
+  - - 365
+    - 251
+  - - 378
+    - 267
+  - - 393
+    - 287
 seller_manual:
   status: Generic electronic component cautions. No PL2303-specific data.
   url: https://ae-pic-a1.aliexpress-media.com/kf/Sd7fdc3e8c0e34070a828ea134f33cf82D.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005001935278011.html
+study_review:
+  checked: '2026-12-31'
+  evidence:
+  - IBUW Official Store switched CP2102 5P to PL2303 Blue 1PCS. G10 Se04bf6d0347 HW-474,
+    D6 Hc423511226f. G5 S1c6aa6f5b96 rear legends. Generic DIP and CP2102 supply fields
+    rejected. D3 sleeve not modelled.
+  option: PL2303 Blue 1PCS
+supplementary_reviews:
+- checked: '2026-12-31'
+  next_check: Obtain perpendicular rear and measure connector span.
+  option: PL2303 Blue 1PCS
+  primary: https://www.aliexpress.com/item/1005001935278011.html
+  question: Independent length
+  sources:
+  - finding: No confirmed bare dimensions or calibrated photo obtained.
+    match: HW-474 USB TTL STC programmer model name matches.
+    status: candidate
+    url: https://alexnld.com/product/hw-474-pl2303-module-usb-to-rs232-ttl-converter-board-stc-mcu-online-programmer/
+    use: No geometry transfer.
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''

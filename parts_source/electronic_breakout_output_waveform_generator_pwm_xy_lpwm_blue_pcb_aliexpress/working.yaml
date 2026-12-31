@@ -1,11 +1,172 @@
 breakout_pcb_height: 32
 breakout_pcb_width: 52
+components:
+- item: Power contacts
+  marking: VIN+ unknown unknown VIN−
+  quantity: 4
+  status: unmatched
+- item: Output contacts
+  marking: PWM PWM GND GND
+  quantity: 4
+  status: unmatched
+- item: Serial contacts
+  marking: GND TXD RXD, J3
+  quantity: 3
+  status: unmatched
+- item: LCD
+  marking: Frequency and duty display
+  quantity: 1
+  status: unmatched
+- item: Buttons
+  marking: Frequency and duty plus/minus
+  quantity: 4
+  status: unmatched
+- item: Mounting holes
+  marking: Corners
+  quantity: 4
+  status: unmatched
+- item: ICs and passives
+  marking: Unmarked ICs and 1001 resistor
+  status: unmatched
+coordinate_system: Front, LCD upper centre and buttons lower; contacts top-left X
+  right Y down; holes centred X right Y up.
+corner_radius_mm: 0.7
 description: Adjustable PWM source with an LCD, frequency and duty buttons and serial
   control.
-geometry_evidence: Gallery 4 arrows, buttons below, nominal mm no tolerance.
+electronics:
+  function: Adjustable-frequency and duty-cycle pulse generator with LCD and serial
+    interface.
+  unknowns: Power input inner pad functions, serial levels, output continuity and
+    operating voltage limits require independent verification.
+geometry_evidence:
+  basis: Seller gallery 4 specifies 52 x 32 mm. Hole centres approximately 2 mm inset
+    and bores 2 mm estimated from photos. Contact groups and pitch (assumed 2.54 mm)
+    are provisional photo estimates. Thickness, display, button heights and corner
+    radius illustrative.
+  uncertainty: Verify locations, pitch, hole diameters and component heights on a
+    sample.
+hole_diameter_mm: 2.0
 identity_evidence: Single XY-LPWM module. Gallery 3 FREQ and DUTY key pairs, power
   and output banks on opposite sides. Separate from AD9833 DDS and MOSFET switches.
 intake_queue_id: N137
+interface:
+  connectors:
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Power contacts
+    label_edge: left
+    location_basis: Estimated from dimensioned gallery; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 3
+    - 5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J1
+    signals:
+    - VIN_POS
+    - P2
+    - P3
+    - VIN_NEG
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_4
+    inventory_item: Output contacts
+    label_edge: right
+    location_basis: Estimated from dimensioned gallery; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 49
+    - 5
+    pads:
+    - 1
+    - 2
+    - 3
+    - 4
+    pitch_mm: 2.54
+    ref: J2
+    signals:
+    - PWM1
+    - PWM2
+    - GND1
+    - GND2
+  - angle: 0
+    direction: 1
+    face: front
+    family: contact_row
+    id: study_contact_row_3
+    inventory_item: Serial contacts
+    label_edge: left
+    location_basis: Estimated from dimensioned gallery; 2.54 mm pitch assumed.
+    location_only: true
+    marker_mm: 0.8
+    pad1_mm:
+    - 3
+    - 18
+    pads:
+    - 1
+    - 2
+    - 3
+    pitch_mm: 2.54
+    ref: J3
+    signals:
+    - SER_GND
+    - TXD
+    - RXD
+  kind: mixed
+  mask: Blue
+  model_note: Display and button envelopes approximate; copper and actual contacts
+    not modelled.
+  mounting_note: Four estimated corner holes.
+  numbering: Each group top to bottom.
+  orientation: Front, display above and buttons below.
+  pin_descriptions:
+    GND1: Ground-marked contact; verify continuity.
+    GND2: Second ground-marked contact; verify continuity.
+    P2: Unlabelled power-side contact; function and continuity unverified.
+    P3: Unlabelled power-side contact; function and continuity unverified.
+    PWM1: PWM-marked output; verify continuity and level.
+    PWM2: Second PWM-marked contact; independence unverified.
+    RXD: Serial receive per rear J3 marking; voltage unverified.
+    SER_GND: Serial ground per rear J3 marking.
+    TXD: Serial transmit per rear J3 marking; voltage unverified.
+    VIN_NEG: Power negative per marking.
+    VIN_POS: Power positive per marking; input limits unverified.
+  pin_names:
+    GND1: GND 1
+    GND2: GND 2
+    P2: '? 2'
+    P3: '? 3'
+    PWM1: PWM 1
+    PWM2: PWM 2
+    RXD: RXD
+    SER_GND: GND
+    TXD: TXD
+    VIN_NEG: VIN−
+    VIN_POS: VIN+
+  pinout_note: Unlabelled contacts and continuity unverified.
+  placement: Locations estimated; serial group projected from reverse, verify on hardware.
+  row_order: Power VIN+ ? ? VIN−; output PWM PWM GND GND; serial GND TXD RXD.
+  survey:
+  - - Function
+    - PWM generator
+  - - Controls
+    - Four buttons and LCD
+  - - Interfaces
+    - Power, PWM and serial
+  - - Geometry
+    - Seller outline; positions estimated
 listing_review:
   checked: '2026-12-29'
   conflicts:
@@ -20,6 +181,15 @@ listing_review:
     and description. Partial browser export. Recheck missing images and linked documents
     before using for CAD.
   store: Module Maker Space Co., Ltd Store
+mounting_holes:
+- - -24
+  - 14
+- - 24
+  - 14
+- - -24
+  - -14
+- - 24
+  - -14
 observed_interface:
   left_lower_j3: GND TXD RXD
   left_upper: VIN+ ? ? VIN−
@@ -35,6 +205,56 @@ seller_manual:
   url: https://ae-pic-a1.aliexpress-media.com/kf/S8c9410d00c7f4bb69320ffc08490a036s.pdf
 sources:
   listing: https://www.aliexpress.com/item/1005009718608121.html
+study_geometry:
+  basis: Display and button bodies estimated from photograph; heights and screen opening
+    illustrative.
+  boxes:
+  - - Display
+    - charcoal
+    - 26
+    - 11
+    - 0
+    - 31
+    - 15
+    - 4
+  - - Button1
+    - white
+    - 10
+    - 26
+    - 0
+    - 5
+    - 4
+    - 2
+  - - Button2
+    - white
+    - 20
+    - 26
+    - 0
+    - 5
+    - 4
+    - 2
+  - - Button3
+    - white
+    - 31
+    - 26
+    - 0
+    - 5
+    - 4
+    - 2
+  - - Button4
+    - white
+    - 41
+    - 26
+    - 0
+    - 5
+    - 4
+    - 2
+study_review:
+  checked: '2026-12-30'
+  evidence: Single XY-LPWM option. Gallery 4 gives 52 x 32 mm PCB, LCD and four buttons.
+    Front has four-position power and output groups, rear J3 serial contacts and four
+    corner holes.
+  option: XY-LPWM LCD generator module
 taxonomy_1: electronic
 taxonomy_10: ''
 taxonomy_11: ''
@@ -50,6 +270,7 @@ taxonomy_6: xy_lpwm
 taxonomy_7: blue_pcb
 taxonomy_8: ''
 taxonomy_9: ''
+thickness_mm: 1.6
 title: XY-LPWM LCD pulse generator
 variant: XY-LPWM LCD generator module
 webpage_aliexpress: https://www.aliexpress.com/item/1005009718608121.html

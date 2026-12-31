@@ -10,4 +10,4 @@
 
 | Board and drawing | Model | Files |
 | --- | --- | --- |
-|  | [Uno R4 WiFi ABX00087 V1.1](../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress/working.yaml)<br>Size unknown · [Record](usb_c/blue_pcb/aliexpress/) | Listing only |
+|  | [Uno R4 WiFi ABX00087 V1.1](../../../../../../../config/part_details/electronic_breakout_microcontroller_arduino_uno_r4_wifi_ra4m1_usb_c_blue_pcb_aliexpress/working.yaml)<br>68.85 × 53.34 mm · [Record](usb_c/blue_pcb/aliexpress/) | Listing only |
